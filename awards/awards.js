@@ -289,8 +289,8 @@ function legButtons(choices,rows,target,labels=directions){
 }
 function directionControls(p){
  if(mode!=='u')return '';
- // Specific city pairs keep the selected route, even when the cabin layout changes.
- const local=p.chart?.compare;
+ // Cabin choices follow the selected route or upgrade method in these tables.
+ const local=p.chart?.compare||p.chart?.filterBy;
  const rows=local?p.chart.options[route][1]:p.chart?p.chart.options.flatMap(o=>o[1]):p.rbd||[];
  const labels=local&&rows.some(r=>r[1]==='新航套房')?{...directions,first:'商務 → 套房'}:directions;
  return legButtons(legsIn(rows),rows,'matrix',labels);
@@ -307,7 +307,17 @@ function eligible(){
  const p=content();
  if(mode!=='u')return [];
  const rows=p.chart?p.chart.options[route][1]:p.rbd||[];
- return codesFor(rows);
+ const entries=referenceFares(p,rows);
+ return [...new Set([...codesFor(rows),...entries.flatMap(([,codes])=>codes)])].sort();
+}
+// A published booking-class chart identifies the original cabin. Keep it
+// separate from explicit upgrade eligibility, even when both are searchable.
+function referenceFares(p,rows){
+ if(!p.lookup||mode!=='u')return [];
+ const names=new Set(rows.filter(r=>!direction||upgradeLeg(r)===direction).map(r=>r[0]));
+ return p.lookup.filter(group=>!group.routes||group.routes.includes(route))
+  .flatMap(group=>Object.entries(group.codes).filter(([name])=>names.has(name))
+   .map(([name,codes])=>[name,codes.split('/'),group.note]));
 }
 function partnerCodes(p){
  if(mode!=='u'||!(p?.head||p?.headers))return [];
@@ -316,8 +326,8 @@ function partnerCodes(p){
 function codesFor(rows){
  return [...new Set(rows.filter(r=>!direction||upgradeLeg(r)===direction).flatMap(r=>cabinInfo(r[0]).codes))].sort();
 }
-function codePicker(id,codes){
- return codes.length?pickerHTML(id,'原票子艙等',[['','全部子艙等'],...codes.map(v=>[v,v+' 艙'])],booking):'';
+function codePicker(id,codes,reference=false){
+ return codes.length?pickerHTML(id,'原票子艙等',[['',reference?'全部原票艙碼':'全部子艙等'],...codes.map(v=>[v,v+' 艙'])],booking):'';
 }
 function pickerHTML(id,label,values,current){
  return '<label class="route"><span aria-hidden="true" class="routeValue">'+esc(values.find(v=>v[0]===current)?.[1]||'')+
@@ -354,11 +364,15 @@ function controls(p){
   return '<p class="single">'+esc(p.scope)+'</p>'+zonePickers(c)+directionControls(p)+
    '<div class="selectors"><div id="byCode"></div></div><div id="matrix" aria-live="polite"></div>';
  }
- const opts=routesFor(p,c?.compare?'':direction);
+ const opts=routesFor(p,c?.compare||c?.filterBy?'':direction);
  const destinations=opts.length>1?pickerHTML('routes',c.label,opts,route):c?.options.length>1?'<span class="singleRoute">'+esc(opts[0][1])+'</span>':'';
  const group=c?.levelLabel||(mode==='t'&&selected.id==='CI'?'兌換級別':'搭乘季節');
  const levels=c?.levels?'<div class="leveled" role="group" aria-label="'+esc(group)+'">'+c.levels.map((label,i)=>'<button data-level="'+i+'" type="button" aria-pressed="'+(i===level)+'">'+esc(label)+'</button>').join('')+'</div>':'';
  const scope=c?.options.length===1?[p.scope,c.options[0][0]].filter(Boolean).join(' · '):p.scope;
+ if(c?.filterBy){
+  return (scope?'<p class="single">'+esc(scope)+'</p>':'')+destinations+directionControls(p)+
+   '<div class="selectors"><div id="byCode"></div></div><div id="matrix" aria-live="polite"></div>';
+ }
  return (scope?'<p class="single">'+esc(scope)+'</p>':'')+directionControls(p)+'<div class="selectors">'+destinations+
   '<div id="byCode"></div></div>'+levels+'<div id="matrix" aria-live="polite"></div>';
 }
@@ -367,17 +381,22 @@ function refreshFilters(){
  if(!codes.includes(booking))booking='';
  const wrap=$('#byCode');
  wrap.hidden=codes.length===0;
- wrap.innerHTML=codePicker('rbd',codes);
+ wrap.innerHTML=codePicker('rbd',codes,!!content().lookup);
  const display=$('#routes')?.previousElementSibling;
  if(display)display.textContent=content().chart.options[route][0];
 }
-function fareGuide(p,rows=[]){
- const spec=p.eligibility;
+function fareGuide(p,rows=[],refs=[]){
+ const spec=p.guides?.[route]||p.eligibility;
  if(!spec||mode!=='u')return '';
  const [title,description]=spec;
- const unmarked=booking&&rows.some(r=>(!direction||upgradeLeg(r)===direction)&&!cabinInfo(r[0]).codes.length&&!r[0].includes('各艙碼'));
- return '<div class="fareGuide"><b>'+esc(title)+'</b> '+esc(description)+
-  (unmarked?'<small>已篩選有標註代碼的票種。選「全部子艙等」可一併查看其他方案。</small>':'')+'</div>';
+ const shown=refs.filter(([,codes])=>!booking||codes.includes(booking));
+ const unmarked=booking&&rows.some(r=>(!direction||upgradeLeg(r)===direction)&&
+  !cabinInfo(r[0]).codes.length&&!r[0].includes('各艙碼')&&!refs.some(([name])=>name===r[0]));
+ const key=shown.map(([name,codes])=>'<div>'+cabin(name+' '+codes.join('/'),booking)+'</div>').join('');
+ const lookup=key?'<div class="fareKey"><b>原票對照 · 須另查升等資格</b>'+key+'<small>'+
+   esc([...new Set(shown.map(r=>r[2]))].join(' '))+'</small></div>':'';
+ return '<div class="fareGuide"><b>'+esc(title)+'</b> '+esc(description)+lookup+
+  (unmarked?'<small>目前只列有對應艙碼的票種。清除艙碼篩選可查看其他方案。</small>':'')+'</div>';
 }
 function zoneMessage(rows,upgrade){
  const values=rows.flatMap(r=>r.slice(upgrade?2:1)).filter(v=>v!==null);
@@ -406,9 +425,11 @@ function redemptionTable(p){
   return typeof n==='number'?n.toLocaleString('en-US')+'<small>'+esc(c?.unit||'哩')+'</small>':line(n);
  };
  const head=columns.map(s=>'<th scope="col">'+esc(s)+'</th>').join('');
+ const refs=referenceFares(p,rows);
  // A fare family covering all codes within Economy cannot match a
  // Premium Economy booking just because both appear in this chart.
  const matchBooking=([name])=>!booking||cabinInfo(name).codes.includes(booking)||
+  refs.some(([label,codes])=>label===name&&codes.includes(booking))||
   (name.includes('各艙碼')&&rows.some(([other])=>other.startsWith(name.split(' ')[0]+' ')&&cabinInfo(other).codes.includes(booking)));
  const matrix=rows.filter(r=>!upgrade||((!direction||upgradeLeg(r)===direction)&&matchBooking(r)));
  const body=matrix.map(([name,...values])=>{
@@ -435,7 +456,7 @@ function redemptionTable(p){
  const desc=[selected.zh,label,c?.levels?.[level],names[mode],direction&&directions[direction],booking&&booking+' 艙',c&&rows.some(r=>typeof band(r.at(-1))==='number')?'單位為'+(c.unit||'哩'):''].filter(Boolean).join(' ');
  const style=c?.compare?'amounts w3 compareGrid':upgrade?'upgradeGrid'+(c?'':' flexPrice'):'amounts w'+columns.length+(!c&&columns.length===3?' codePrice':'');
  const overview=c?.zones&&route>=sqZoneOffset?zoneMessage(matrix,upgrade):'';
- return fareGuide(p,rows)+(note?'<p class="context">'+line(note)+'</p>':'')+overview+'<table class="'+style+'" aria-label="'+esc(desc)+'"><thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody></table>';
+ return fareGuide(p,rows,refs)+(note?'<p class="context">'+line(note)+'</p>':'')+overview+'<table class="'+style+'" aria-label="'+esc(desc)+'"><thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody></table>';
 }
 function fillMatrix(){
  $('#matrix').innerHTML=redemptionTable(content());
@@ -445,7 +466,7 @@ function tableTitle(p,upgrade,structured){
  if(p.chart?.compare)return upgrade?'單程升等哩程':'單程兌換哩程';
  if(!structured)return upgrade?'升等條件與方式':'機票兌換方式';
  if(!upgrade)return p.chart?(p.chart.unit==='點'?'酬賓機票所需點數':'酬賓機票所需哩程'):'酬賓票訂位艙等';
- if(!p.chart)return eligible().length?'可升等的子艙等':'升等艙別與條件';
+ if(!p.chart)return !p.lookup&&eligible().length?'可升等的子艙等':'升等艙別與條件';
  const unit=p.chart.unit||'哩';
  return '每航段升等'+({點:'點數',公里:'公里數',哩:'哩程',Avios:' Avios'}[unit]||unit);
 }
@@ -590,7 +611,8 @@ $('#panel').onchange=e=>{
  }
  if(e.target.id==='routes'){
   route=Number(e.target.value);
-  if(content().chart?.compare&&mode==='u'){
+  if((content().chart?.compare||content().chart?.filterBy)&&mode==='u'){
+   if(content().chart.filterBy==='method')booking='';
    if(!legsIn(content().chart.options[route][1]).includes(direction))direction='';
    if(!eligible().includes(booking))booking='';
    draw();remember();$('#routes')?.focus({preventScroll:true});return;
