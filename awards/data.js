@@ -5977,6 +5977,10 @@ const awards = {
       "type": "哩程升等",
       "rows": [
         [
+          "票面判讀",
+          "升等資格依 Skywards 第 14 條及原票票規。艙碼對照參考阿聯酋、愛琴海航空及馬來西亞航空公布的票價表。請以阿聯酋訂位內顯示的票價名稱為準。"
+        ],
+        [
           "台北至杜拜",
           "例如 EK387 使用 A350 時設有豪經艙。請分別確認當班機型與哩程升等是否開放。"
         ],
@@ -5991,6 +5995,10 @@ const awards = {
         [
           "哩程試算",
           "用哩程計算器選擇航線及原票種查詢，購票時可核對升等資格"
+        ],
+        [
+          "自動升等",
+          "若須補稅，自動升等無法使用，可改訂閱升等通知。修改行程後請重新查核原本的設定。"
         ]
       ],
       "note": "各艙等須有可用的升等機位。請依航線和原票價向阿聯酋航空確認所需哩程。",
@@ -6022,6 +6030,14 @@ const awards = {
         [
           "澳航公布的阿聯酋豪經艙對照",
           "https://www.qantas.com/en-nc/frequent-flyer/calculators/earning-tables/categories"
+        ],
+        [
+          "愛琴海航空 · 阿聯酋票種與艙碼",
+          "https://en.aegeanair.com/milesandbonus/partners/airlines/emirates/"
+        ],
+        [
+          "馬來西亞航空 · 阿聯酋票種與艙碼",
+          "https://enrich.malaysiaairlines.com/enrich/partners/airlines/partner-airlines/emirates.html"
         ]
       ],
       "scope": "阿聯酋航空自營航班，限票號 176 開頭且已確認的電子機票。每次兌換單一方向，同筆訂位全員須一起申請。",
@@ -6042,9 +6058,9 @@ const awards = {
           "可提前查詢，也可申請自動升等"
         ],
         [
-          "經濟艙 Saver",
+          "經濟艙 Saver T/L/Q",
           "商務艙",
-          "限報到或機上申請。Special 不適用"
+          "報到時可申請，銀卡以上也可在機上詢問"
         ],
         [
           "豪經艙 Flex Plus",
@@ -6052,27 +6068,66 @@ const awards = {
           "可申請自動升等，依票價及航段試算"
         ],
         [
-          "商務艙",
+          "商務艙 Flex Plus C/J",
           "頭等艙",
-          "限預訂時年滿 9 歲的銀卡、金卡或白金卡會員"
+          "可提前申請或設定自動升等"
+        ],
+        [
+          "商務艙 Flex I",
+          "頭等艙",
+          "可提前申請或設定自動升等"
+        ],
+        [
+          "商務艙 Saver O",
+          "頭等艙",
+          "僅限報到或機上申請，須符合年齡及會籍限制"
         ]
       ],
       "eligibility": [
-        "先查票價名稱",
-        "即使艙碼相同仍須核對票種。Special 不適用。Saver 限報到時申請，銀卡以上也可在機上詢問。"
+        "先核對票價名稱",
+        "Special 不適用。Saver 可在報到時查詢，銀卡以上也可在機上詢問。商務升頭等另限預訂時已滿 9 歲且持 Skywards 銀卡、金卡或白金卡的旅客。"
       ],
       "lookup": [
         {
           "codes": {
-            "經濟艙 Saver": "V/T/L/Q/S"
-          },
-          "note": "這組艙碼涵蓋 Special 和 Saver，僅票面標示 Saver 才能依下表申請。"
-        },
-        {
-          "codes": {
             "豪經艙 Flex Plus": "E/W"
           },
-          "note": "豪經艙 E、W 請核對 Flex Plus。"
+          "note": "E、W 可辨認豪經艙。票面須為 Flex Plus 才能設定自動升等，請再核對原票方案。"
+        }
+      ],
+      "checks": [
+        {
+          "codes": "V",
+          "legs": [
+            "business"
+          ],
+          "status": "核對票種",
+          "note": "V 艙在合作航空的票價表列為 Economy Special。若票面為 Special，不能用 Skywards 哩程升等。票面不同時請向阿聯酋核對。"
+        },
+        {
+          "codes": "H",
+          "legs": [
+            "first"
+          ],
+          "status": "核對票種",
+          "note": "H 艙通常對應 Business Special。Special 不能用 Skywards 哩程升頭等艙，即使持有高卡也不例外。請核對票面方案。"
+        },
+        {
+          "codes": "S",
+          "legs": [
+            "business"
+          ],
+          "status": "依票種",
+          "note": "阿聯酋將 S 列在 Special 和 Saver 的合併清單。Special 不適用，Saver 可在報到時查詢升等。請查看票面票價名稱。"
+        },
+        {
+          "codes": "P",
+          "status": "須核對原票",
+          "note": "合作航空對 P 艙的歸類不一致。請先在阿聯酋訂位確認原座艙、票價方案及能否以哩程升等。",
+          "legs": [
+            "business",
+            "first"
+          ]
         }
       ]
     },
@@ -6797,8 +6852,8 @@ const awards = {
       "type": "哩程升等",
       "rows": [
         [
-          "原票資格",
-          "各版官網的票價名稱有差異，請先確認原票標示可用哩程升等。"
+          "經濟艙票種",
+          "升等頁列 Economy Lite、Economy、Economy Prime。條款另列官網購買的 Economy Comfort 及 Economy Flex。官網名稱不一致，請依票號確認。"
         ],
         [
           "哩程試算",
@@ -6811,6 +6866,10 @@ const awards = {
         [
           "商務艙套房",
           "Business Studio 取代原頭等艙產品，主要見於倫敦和曼谷航線。"
+        ],
+        [
+          "升等券",
+          "限阿曼航空自營單程直飛航段，由經濟升商務。酬賓票、共掛航班與非營收票不適用，搭乘日須在券的有效期內。"
         ]
       ],
       "note": "原機票的改退規定仍適用，因升艙產生的稅費差額另計。",
@@ -6830,14 +6889,18 @@ const awards = {
         [
           "Business Studio 定位",
           "https://services.omanair.com/ae/en/PressRelease/oman-air-introduces-next-level-business-travel-with-business-studio"
+        ],
+        [
+          "美航 · 阿曼航空原票艙碼",
+          "https://www.aa.com/web/i18n/travel-info/partner-airlines/oman-air.html"
         ]
       ],
       "scope": "阿曼航空自營並由阿曼航空開票，每次升一級。Business Studio 是較高級的商務艙套房。",
       "rbd": [
         [
-          "經濟艙 Lite／Economy／Prime",
+          "經濟艙",
           "商務艙",
-          "依 Sindbad 所列方案及航線試算"
+          "核對原票方案及 Sindbad 報價，Super Saver 不適用"
         ],
         [
           "商務艙 J/C/D",
@@ -6847,12 +6910,38 @@ const awards = {
         [
           "官網商務艙 Business／Business Prime",
           "Business Studio",
-          "限官網購票，與 J、C、D 的適用範圍可能重疊"
+          "限官網適用票種。若為 I、P 艙，先洽客服確認須補的票價差。"
         ]
       ],
       "eligibility": [
-        "先看票價方案",
-        "經濟艙除 Super Saver 外可申請，Economy Prime 所需哩程最少。升 Business Studio 可按商務艙票價名稱或原票艙碼核對。"
+        "升等前先看票規",
+        "G 艙團體票、Oman Air Pass、其他航空開票或執飛的共掛班次不適用。商務艙 J、C、D 可查詢升 Business Studio，I、P 須先確認補差額。"
+      ],
+      "lookup": [
+        {
+          "codes": {
+            "經濟艙": "Y/B/H/K/M/L/V/S/N/Q/O/R/T/E"
+          },
+          "note": "美航表列的字母僅供辨認原座艙。經濟艙請再查票價名稱與 Sindbad 升等資格。"
+        }
+      ],
+      "checks": [
+        {
+          "codes": "G",
+          "legs": [
+            "business"
+          ],
+          "status": "團體票受限",
+          "note": "Sindbad 條款第 5.3.6 條排除 G 艙團體票。其他 G 艙原票請依訂位向阿曼航空確認。"
+        },
+        {
+          "codes": "I/P",
+          "legs": [
+            "studio"
+          ],
+          "status": "先補票價差",
+          "note": "依 Sindbad 第 5.3.4 條，I、P 商務艙須先補到合格的艙碼或票價方案，才能用哩程申請 Business Studio。補差額前先確認有升等名額。"
+        }
       ]
     },
     "t": {
@@ -9703,12 +9792,16 @@ const awards = {
         [
           "土航酬賓票艙等及升等資格",
           "https://www.turkishairlines.com/tr-gb/miles-and-smiles/mil-harcama/ucusta-mil-harcama/odul-bilet-kural-ve-kosullar/"
+        ],
+        [
+          "土航原票艙碼對照 · 非升等資格表",
+          "https://www.turkishairlines.com/en-fi/miles-and-smiles/program-partners/airlines/turkish-airlines/"
         ]
       ],
       "scope": "土耳其航空自營單程，以土耳其往返各航區為主。含轉機的行程請分段核對。",
       "eligibility": [
-        "先看票價方案",
-        "付費票分 EcoFly 及其他合格方案。X 為經濟艙酬賓票。夥伴升等表的 Y、B 限制不套用於此表。"
+        "付費票先看方案",
+        "同一艙碼可能對應不同票價，請按原票的 EcoFly 或其他合格方案查表。X 為經濟艙酬賓票。星空聯盟夥伴升等的 Y、B 限制不適用於土航自家哩程升等。"
       ],
       "chart": {
         "label": "土航升等航區",
@@ -9985,6 +10078,25 @@ const awards = {
           ]
         ],
         "linkRoutes": true
+      },
+      "lookup": [
+        {
+          "codes": {
+            "付費經濟艙": "Y/B/M/H/S/E/Q/A/O/T/L/V/G/W/P/F/U"
+          },
+          "appliesTo": [
+            "經濟艙 EcoFly",
+            "經濟艙其他合格付費方案",
+            "合格經濟艙"
+          ],
+          "note": "土航的原票艙碼表只用來辨認經濟艙。請到訂位紀錄核對是否為 EcoFly，再按票價方案查詢升等哩程與名額。"
+        }
+      ],
+      "guides": {
+        "12": [
+          "同區直飛",
+          "限土航自營的同一國際航區直飛航班。此表只列單程費率，原票資格需向土航確認。"
+        ]
       }
     },
     "t": {
@@ -10223,11 +10335,15 @@ const awards = {
       "rows": [
         [
           "適用票種",
-          "公開運價付費票可用 Avios 或升等權益。Finnair Classic 獎勵票須使用升等權益，請看每列「或」後的份數。"
+          "公開運價付費票可用 Avios 或升等權益。Finnair Classic 獎勵票限用升等權益。"
         ],
         [
           "升等費率",
           "Avios 欄採線上單程費率。洽客服以 Avios 升等時，每方向加收 1,000 Avios。"
+        ],
+        [
+          "升等權益",
+          "限 Finnair Plus Gold、Platinum 及 Platinum Lumo 會員使用。"
         ]
       ],
       "note": "豪華經濟艙限長程航班。候補結果最遲於起飛前 48 小時確定。",
@@ -10261,17 +10377,26 @@ const awards = {
               [
                 "經濟艙",
                 "豪華經濟艙",
-                "17,000 Avios 或 2 份權益"
+                [
+                  "17,000 Avios 或 2 份權益",
+                  "2 份升等權益"
+                ]
               ],
               [
                 "豪華經濟艙",
                 "商務艙",
-                "23,000 Avios 或 3 份權益"
+                [
+                  "23,000 Avios 或 3 份權益",
+                  "3 份升等權益"
+                ]
               ],
               [
                 "經濟艙",
                 "商務艙",
-                "40,000 Avios 或 4 份權益"
+                [
+                  "40,000 Avios 或 4 份權益",
+                  "4 份升等權益"
+                ]
               ]
             ],
             "日本航點包括東京、大阪及名古屋。"
@@ -10282,17 +10407,26 @@ const awards = {
               [
                 "經濟艙",
                 "豪華經濟艙",
-                "17,000 Avios 或 2 份權益"
+                [
+                  "17,000 Avios 或 2 份權益",
+                  "2 份升等權益"
+                ]
               ],
               [
                 "豪華經濟艙",
                 "商務艙",
-                "23,000 Avios 或 3 份權益"
+                [
+                  "23,000 Avios 或 3 份權益",
+                  "3 份升等權益"
+                ]
               ],
               [
                 "經濟艙",
                 "商務艙",
-                "40,000 Avios 或 4 份權益"
+                [
+                  "40,000 Avios 或 4 份權益",
+                  "4 份升等權益"
+                ]
               ]
             ],
             "曼谷、香港、首爾、上海、廣州、普吉島、芝加哥、達拉斯、邁阿密、紐約、西雅圖及多倫多。"
@@ -10303,17 +10437,26 @@ const awards = {
               [
                 "經濟艙",
                 "豪華經濟艙",
-                "15,000 Avios 或 2 份權益"
+                [
+                  "15,000 Avios 或 2 份權益",
+                  "2 份升等權益"
+                ]
               ],
               [
                 "豪華經濟艙",
                 "商務艙",
-                "20,000 Avios 或 3 份權益"
+                [
+                  "20,000 Avios 或 3 份權益",
+                  "3 份升等權益"
+                ]
               ],
               [
                 "經濟艙",
                 "商務艙",
-                "35,000 Avios 或 4 份權益"
+                [
+                  "35,000 Avios 或 4 份權益",
+                  "4 份升等權益"
+                ]
               ]
             ],
             "適用德里及孟買。"
@@ -10324,17 +10467,26 @@ const awards = {
               [
                 "經濟艙",
                 "豪華經濟艙",
-                "17,000 Avios 或 2 份權益"
+                [
+                  "17,000 Avios 或 2 份權益",
+                  "2 份升等權益"
+                ]
               ],
               [
                 "豪華經濟艙",
                 "商務艙",
-                "23,000 Avios 或 3 份權益"
+                [
+                  "23,000 Avios 或 3 份權益",
+                  "3 份升等權益"
+                ]
               ],
               [
                 "經濟艙",
                 "商務艙",
-                "40,000 Avios 或 4 份權益"
+                [
+                  "40,000 Avios 或 4 份權益",
+                  "4 份升等權益"
+                ]
               ]
             ],
             ""
@@ -10345,17 +10497,26 @@ const awards = {
               [
                 "經濟艙",
                 "豪華經濟艙",
-                "34,000 Avios 或 4 份權益"
+                [
+                  "34,000 Avios 或 4 份權益",
+                  "4 份升等權益"
+                ]
               ],
               [
                 "豪華經濟艙",
                 "商務艙",
-                "46,000 Avios 或 6 份權益"
+                [
+                  "46,000 Avios 或 6 份權益",
+                  "6 份升等權益"
+                ]
               ],
               [
                 "經濟艙",
                 "商務艙",
-                "80,000 Avios 或 8 份權益"
+                [
+                  "80,000 Avios 或 8 份權益",
+                  "8 份升等權益"
+                ]
               ]
             ],
             "經停曼谷，表列全程單方向升等費率。"
@@ -10366,7 +10527,10 @@ const awards = {
               [
                 "經濟艙",
                 "商務艙",
-                "6,500 Avios 或 1 份權益"
+                [
+                  "6,500 Avios 或 1 份權益",
+                  "1 份升等權益"
+                ]
               ]
             ],
             "包括哥本哈根、奧斯陸及斯德哥爾摩。"
@@ -10377,7 +10541,10 @@ const awards = {
               [
                 "經濟艙",
                 "商務艙",
-                "9,000 Avios 或 1 份權益"
+                [
+                  "9,000 Avios 或 1 份權益",
+                  "1 份升等權益"
+                ]
               ]
             ],
             "包括阿姆斯特丹、倫敦、柏林及維也納。"
@@ -10388,7 +10555,10 @@ const awards = {
               [
                 "經濟艙",
                 "商務艙",
-                "10,000 Avios 或 1 份權益"
+                [
+                  "10,000 Avios 或 1 份權益",
+                  "1 份升等權益"
+                ]
               ]
             ],
             "包括巴黎、羅馬、馬德里及里斯本。"
@@ -10399,17 +10569,25 @@ const awards = {
               [
                 "經濟艙",
                 "商務艙",
-                "11,000 Avios 或 1 份權益"
+                [
+                  "11,000 Avios 或 1 份權益",
+                  "1 份升等權益"
+                ]
               ]
             ],
             "另含馬德拉、埃拉特及特拉維夫，視航班營運情形而定。"
           ]
         ],
-        "headline": "單程升等所需 Avios 或權益"
+        "headline": "單程升等所需 Avios 或權益",
+        "levelLabel": "原票票種",
+        "levels": [
+          "公開運價付費票",
+          "Classic 獎勵票"
+        ]
       },
       "eligibility": [
-        "付費票與獎勵票",
-        "公開運價付費票可用 Avios 或升等權益，須已開票且機位確認。Classic 獎勵票只能使用升等權益。"
+        "付費票升等",
+        "需已開票且機位確認。可使用 Avios，Gold、Platinum 和 Platinum Lumo 會員也可使用升等權益。"
       ],
       "lookup": [
         {
@@ -10417,9 +10595,18 @@ const awards = {
             "經濟艙": "Y/B/H/K/L/M/V/S/N/G/O/Q/Z/A",
             "豪華經濟艙": "W/E/T/P"
           },
-          "note": "艙碼用於辨認付費票的原艙等。請確認票面為 AY 班號的芬航自營定期航班，並核對公開運價與機位。"
+          "note": "限 AY 班號的芬航自營定期航班。獎勵票請切換至「Classic 獎勵票」。",
+          "levels": [
+            0
+          ]
         }
-      ]
+      ],
+      "levelGuides": {
+        "1": [
+          "Classic 獎勵票",
+          "限使用升等權益，無法加付 Avios 升等。請確認持有 Gold、Platinum 或 Platinum Lumo 會籍及足夠權益。限已開票、機位確認的 AY 班號芬航自營定期航班。"
+        ]
+      }
     },
     "t": {
       "type": "固定哩程",
@@ -11396,9 +11583,17 @@ const awards = {
         [
           "付費競標",
           "成功後按新艙等累積哩程，免費託運行李額度仍依原票。"
+        ],
+        [
+          "登機門申請",
+          "可在國航 App、微信小程式或報到後收到的簡訊連結辦理。攜帶嬰幼兒或兒童的成人、嬰幼兒與兒童、候補及需要特殊服務的旅客不適用。"
+        ],
+        [
+          "登機門權益",
+          "哩程、航段與免費行李額度依原經濟艙票計算。升商務艙不含商務艙貴賓室、餐食或服務用品。"
         ]
       ],
-      "note": "電子升等券及預約競標另有專屬機位限制。",
+      "note": "登機門升等的價格與可用名額以當班通知為準。電子券或預約競標成功後的權益請分開核對。",
       "links": [
         [
           "鳳凰知音升艙條款",
@@ -11419,12 +11614,16 @@ const awards = {
         [
           "2026 電子升等券與適用艙碼",
           "https://m.airchina.com.cn/ac/assets/html/ucBuy.html"
+        ],
+        [
+          "國航登機門升等門檻與費用",
+          "https://webresource.airchina.com.cn/zh-CN/content/marketing/yxhdymjh/djksc/"
         ]
       ],
       "scope": "國航自營航班。請先選升等方式，再對照原票條件。",
       "eligibility": [
-        "哩程升等",
-        "用鳳凰知音查詢原票資格。電子券和付費競標的代碼只適用各自方案。"
+        "哩程升等 · 依訂位確認",
+        "鳳凰知音現行手冊未列完整子艙等。請按原付費票與航段查詢。電子券、競標和登機門升等的艙碼各有適用範圍。"
       ],
       "chart": {
         "label": "升等方式",
@@ -11493,6 +11692,38 @@ const awards = {
               ]
             ],
             "限 999 票號、CA 班號且由國航執飛的適用航段。兒童、攜童成人、嬰兒及需要特殊服務的旅客不適用。"
+          ],
+          [
+            "登機門升等 · 中國大陸境內線",
+            [
+              [
+                "經濟艙 Q 艙（含）以上",
+                "超級經濟艙 E",
+                "人民幣 99 元起"
+              ],
+              [
+                "經濟艙 Q 艙（含）以上",
+                "商務艙 I",
+                "人民幣 299 元起"
+              ]
+            ],
+            "通過安檢後，於起飛前 100 至 55 分鐘辦理。建立訂單後須在 4 分鐘內付款。"
+          ],
+          [
+            "登機門升等 · 國際及地區線",
+            [
+              [
+                "經濟艙 T 艙（含）以上",
+                "超級經濟艙 E",
+                "人民幣 500 元起"
+              ],
+              [
+                "經濟艙 T 艙（含）以上",
+                "商務艙 I",
+                "人民幣 990 元起"
+              ]
+            ],
+            "通過安檢後，於起飛前 100 至 65 分鐘辦理。建立訂單後須在 4 分鐘內付款。"
           ]
         ],
         "filterBy": "method"
@@ -11509,6 +11740,14 @@ const awards = {
         "3": [
           "付費競標",
           "僅限國航中國大陸官網開放的航班。起飛前 10 至 3 天預約，依原票、申請時間與機位確認。"
+        ],
+        "4": [
+          "登機門升等 · 以邀請為準",
+          "限國航執飛、票號 999 開頭且收到開放通知的航段。表中列的是最低票價艙等，順序依國航票規，促銷航段可能調整。E、I 是升等後的艙碼。"
+        ],
+        "5": [
+          "登機門升等 · 以邀請為準",
+          "限國航執飛、票號 999 開頭且收到開放通知的航段。表中列的是最低票價艙等，順序依國航票規，促銷航段可能調整。E、I 是升等後的艙碼。"
         ]
       }
     },
@@ -15812,7 +16051,7 @@ const awards = {
   },
   "AS": {
     "u": {
-      "type": "會員優待升等",
+      "type": "Atmos Rewards",
       "rows": [
         [
           "北美適用範圍",
@@ -15825,6 +16064,10 @@ const awards = {
         [
           "資料範圍",
           "訂位時可升等的付費艙碼參考 NerdWallet 與 Upgraded Points。實際適用範圍以阿拉斯加航空訂位結果為準。"
+        ],
+        [
+          "升等券與會籍",
+          "券的艙碼限制及國際航線券數依 One Mile at a Time、ExpertFlyer 整理。實際適用航段與名額以 Atmos 訂位確認為準。"
         ]
       ],
       "note": "國際長程提供的商務艙依航線、原票資格與當日空位確認。",
@@ -15864,41 +16107,17 @@ const awards = {
         [
           "Atmos 付費票原艙等對照",
           "https://www.alaskaair.com/atmosrewards/content/earn-points/flights"
+        ],
+        [
+          "升等券適用艙碼 · ExpertFlyer",
+          "https://www.expertflyer.com/blog/alaska-airlines-upgrade-certificate-how-to-use"
+        ],
+        [
+          "北美及國際線升等券 · One Mile at a Time",
+          "https://onemileatatime.com/guides/atmos-rewards-upgrade-certificates/"
         ]
       ],
-      "scope": "阿拉斯加航空自營航班｜北美頭等艙與國際長程商務艙",
-      "rbd": [
-        [
-          "經濟艙 Main Y/B",
-          "北美頭等艙 U",
-          "Silver 以上可在訂位時申請"
-        ],
-        [
-          "經濟艙 Main H/K",
-          "北美頭等艙 U",
-          "Gold 以上可在訂位時申請"
-        ],
-        [
-          "經濟艙 Main M",
-          "北美頭等艙 U",
-          "Platinum、Titanium 可在訂位時申請"
-        ],
-        [
-          "合格經濟艙 Main Cabin",
-          "北美頭等艙 U",
-          "未能即時升等時，Silver 以上依序候補"
-        ],
-        [
-          "經濟艙 Saver X",
-          "北美頭等艙 U",
-          "Silver 以上限起飛前 2 小時內按空位升等"
-        ],
-        [
-          "合格國際長程機票",
-          "國際商務艙",
-          "Titanium 出發當日免費候補"
-        ]
-      ],
+      "scope": "阿拉斯加航空自營航班。先選升等方式，再查原票艙碼。",
       "eligibility": [
         "訂位時升等",
         "北美頭等艙需有可升等機位。下表按最低會籍分組，其他 Main Cabin 票仍可候補。Saver（X）僅限起飛前 2 小時內。"
@@ -15908,7 +16127,108 @@ const awards = {
           "codes": {
             "合格經濟艙 Main Cabin": "Y/B/H/K/M/L/V/S/N/Q/O/G"
           },
-          "note": "這些 Main Cabin 艙碼可對照候補規則，請按當次訂位確認。訂位時即可申請的艙碼另列於表中。"
+          "note": "這些 Main Cabin 艙碼可對照候補規則，請按當次訂位確認。訂位時即可申請的艙碼另列於表中。",
+          "routes": [
+            0
+          ]
+        }
+      ],
+      "chart": {
+        "label": "選擇航區與升等方式",
+        "filterBy": "eligibility",
+        "columns": [
+          "原票艙等",
+          "升等後",
+          "申請條件"
+        ],
+        "headline": "原票子艙等與升等資格",
+        "options": [
+          [
+            "北美含夏威夷 · 會籍免費升等",
+            [
+              [
+                "經濟艙 Main Y/B",
+                "北美頭等艙 U",
+                "Silver 以上可在訂位時申請"
+              ],
+              [
+                "經濟艙 Main H/K",
+                "北美頭等艙 U",
+                "Gold 以上可在訂位時申請"
+              ],
+              [
+                "經濟艙 Main M",
+                "北美頭等艙 U",
+                "Platinum、Titanium 可在訂位時申請"
+              ],
+              [
+                "合格經濟艙 Main Cabin",
+                "北美頭等艙 U",
+                "未能即時升等時，Silver 以上依序候補"
+              ],
+              [
+                "經濟艙 Saver X",
+                "北美頭等艙 U",
+                "Silver 以上限起飛前 2 小時內按空位升等"
+              ]
+            ],
+            "U 代表頭等艙升等機位。Saver（X）限出發前 2 小時內依空位處理。"
+          ],
+          [
+            "北美含夏威夷 · 升等券",
+            [
+              [
+                "付費經濟艙 Y/B/H/K/M/L/V/S/N",
+                "北美頭等艙 U",
+                "單程 1 張券。有 U 艙名額時可在訂位時確認。"
+              ]
+            ],
+            "限 Alaska 或 Hawaiian 開票並執飛的合格付費票。單程轉機不得超過 4 小時，酬賓票不適用。"
+          ],
+          [
+            "國際長程 · 商務艙",
+            [
+              [
+                "合格經濟艙",
+                "國際商務艙",
+                "Titanium 出發當日免費候補"
+              ],
+              [
+                "合格經濟艙",
+                "國際商務艙",
+                "西雅圖往返東京成田、首爾仁川、羅馬或倫敦等航線，單程 2 張券"
+              ]
+            ],
+            "升等券適用航點依實際班表而定。請先以訂位確認適用原票及所需券數。"
+          ]
+        ]
+      },
+      "guides": {
+        "1": [
+          "北美升等券",
+          "Q、O、G、X 不適用。艙碼參考 ExpertFlyer 及 One Mile at a Time，請以 Atmos 訂位確認。免費候補另見「會籍免費升等」。"
+        ],
+        "2": [
+          "長程升等券",
+          "亞洲、歐洲及大洋洲的適用航線採候補制。可於起飛前 30 天至 72 小時提出申請，最早在起飛前 72 小時確認。北美的艙碼限制不可直接套用。"
+        ]
+      },
+      "checks": [
+        {
+          "codes": "Q/O/G",
+          "routes": [
+            1
+          ],
+          "status": "不可用券",
+          "note": "北美線 Q、O、G 原票不適用 Atmos 升等券。若持菁英會籍，請切換至「會籍免費升等」另查候補條件。 實際資格以 Atmos 訂位為準。"
+        },
+        {
+          "codes": "X",
+          "routes": [
+            1
+          ],
+          "status": "不可用券",
+          "note": "Saver（X）不能使用北美升等券。持 Atmos 菁英會籍者，起飛前 2 小時內仍可依空位免費候補。 實際資格以 Atmos 訂位為準。"
         }
       ]
     },
@@ -15944,11 +16264,15 @@ const awards = {
   },
   "HA": {
     "u": {
-      "type": "會員優待升等",
+      "type": "Atmos Rewards",
       "rows": [
         [
           "同行者",
           "持有合格卡級的會員與 1 名同行者可申請免費升艙，須有空位。"
+        ],
+        [
+          "升等券與會籍",
+          "券的艙碼限制及國際航線券數依 One Mile at a Time、ExpertFlyer 整理。實際適用航段與名額以 Atmos 訂位確認為準。"
         ]
       ],
       "note": "Premium Class 為加大腿部空間的座位，與國際長程豪華經濟艙分開認定。",
@@ -15972,21 +16296,21 @@ const awards = {
         [
           "Atmos 付費票原艙等對照",
           "https://www.alaskaair.com/atmosrewards/content/earn-points/flights"
-        ]
-      ],
-      "scope": "夏威夷航空北美航班｜Atmos Rewards 升等",
-      "rbd": [
-        [
-          "經濟艙 Main Cabin",
-          "北美頭等艙",
-          "合格票依會籍及空位免費候補"
         ],
         [
-          "經濟艙 Saver X",
-          "北美頭等艙",
-          "Silver 以上限起飛前 2 小時內按空位升等"
+          "升等券適用艙碼 · ExpertFlyer",
+          "https://www.expertflyer.com/blog/alaska-airlines-upgrade-certificate-how-to-use"
+        ],
+        [
+          "北美及國際線升等券 · One Mile at a Time",
+          "https://onemileatatime.com/guides/atmos-rewards-upgrade-certificates/"
+        ],
+        [
+          "Alaska 與 Hawaiian 共用訂位系統",
+          "https://news.alaskaair.com/company/alaska-airlines-hawaiian-airlines-transition-to-shared-passenger-service-system-to-deliver-a-more-seamless-guest-experience/"
         ]
       ],
+      "scope": "夏威夷航空品牌航班適用的 Atmos Rewards 升等。先選升等方式，再查原票艙碼。",
       "eligibility": [
         "Saver 限起飛前 2 小時",
         "適用北美航班的 Saver（X）票，Atmos Silver 以上會員可依空位候補。長程國際線另看實際承運及原票方案。"
@@ -15996,7 +16320,93 @@ const awards = {
           "codes": {
             "經濟艙 Main Cabin": "Y/B/H/K/M/L/V/S/N/Q/O/G"
           },
-          "note": "依 Alaska 與 Hawaiian 共用的 Atmos 付費艙碼對照。會籍候補依實際班次及機位排序。"
+          "note": "依 Alaska 與 Hawaiian 共用的 Atmos 付費艙碼對照。會籍候補依實際班次及機位排序。",
+          "routes": [
+            0
+          ]
+        }
+      ],
+      "chart": {
+        "label": "選擇航區與升等方式",
+        "filterBy": "eligibility",
+        "columns": [
+          "原票艙等",
+          "升等後",
+          "申請條件"
+        ],
+        "headline": "原票子艙等與升等資格",
+        "options": [
+          [
+            "北美含夏威夷 · 會籍免費升等",
+            [
+              [
+                "經濟艙 Main Cabin",
+                "北美頭等艙",
+                "合格票依會籍及空位免費候補"
+              ],
+              [
+                "經濟艙 Saver X",
+                "北美頭等艙",
+                "Silver 以上限起飛前 2 小時內按空位升等"
+              ]
+            ],
+            "U 代表頭等艙升等機位。Saver（X）限出發前 2 小時內依空位處理。"
+          ],
+          [
+            "北美含夏威夷 · 升等券",
+            [
+              [
+                "付費經濟艙 Y/B/H/K/M/L/V/S/N",
+                "北美頭等艙 U",
+                "單程 1 張券。有 U 艙名額時可在訂位時確認。"
+              ]
+            ],
+            "限 Alaska 或 Hawaiian 開票並執飛的合格付費票。單程轉機不得超過 4 小時，酬賓票不適用。"
+          ],
+          [
+            "國際長程 · 商務艙",
+            [
+              [
+                "合格經濟艙",
+                "國際商務艙",
+                "檀香山往返東京羽田、大阪關西或雪梨，單程 2 張券"
+              ],
+              [
+                "合格經濟艙",
+                "國際商務艙",
+                "檀香山往返帕哥帕哥、帕皮提或拉羅湯加，單程 1 張券"
+              ]
+            ],
+            "升等券適用航點依實際班表而定。請先以訂位確認適用原票及所需券數。"
+          ]
+        ]
+      },
+      "guides": {
+        "1": [
+          "北美升等券",
+          "Q、O、G、X 不適用。艙碼參考 ExpertFlyer 及 One Mile at a Time，請以 Atmos 訂位確認。免費候補另見「會籍免費升等」。"
+        ],
+        "2": [
+          "長程升等券",
+          "亞洲、歐洲及大洋洲的適用航線採候補制。可於起飛前 30 天至 72 小時提出申請，最早在起飛前 72 小時確認。北美的艙碼限制不可直接套用。"
+        ]
+      },
+      "checks": [
+        {
+          "codes": "Q/O/G",
+          "routes": [
+            1
+          ],
+          "status": "不可用券",
+          "note": "北美線 Q、O、G 原票不適用 Atmos 升等券。若持菁英會籍，請切換至「會籍免費升等」另查候補條件。 實際資格以 Atmos 訂位為準。"
+        },
+        {
+          "codes": "X",
+          "routes": [
+            1
+          ],
+          "status": "不可用券",
+          "note": "Saver（X）不能使用北美升等券。持 Atmos 菁英會籍者，起飛前 2 小時內仍可依空位免費候補。 實際資格以 Atmos 訂位為準。"
         }
       ]
     },

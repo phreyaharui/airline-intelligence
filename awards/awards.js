@@ -321,7 +321,7 @@ function fareOptions(){
  if(mode!=='u')return {codes:[],referenceOnly:[]};
  const rows=p.chart?p.chart.options[route][1]:p.rbd||[];
  const direct=codesFor(rows);
- const refs=referenceFares(p,rows).flatMap(([,codes])=>codes);
+ const refs=referenceFares(p,rows).flatMap(ref=>ref.codes);
  const checks=fareChecks(p);
  const codes=[...new Set([...direct,...refs,...checks.keys()])].sort();
  return {codes,checks,referenceOnly:codes.filter(code=>!direct.includes(code)&&!checks.has(code))};
@@ -334,8 +334,11 @@ function referenceFares(p,rows){
  if(!p.lookup||mode!=='u')return [];
  const names=new Set(rows.filter(r=>!direction||upgradeLeg(r)===direction).map(r=>r[0]));
  return p.lookup.filter(group=>!group.routes||group.routes.includes(route))
-  .flatMap(group=>Object.entries(group.codes).filter(([name])=>names.has(name))
-   .map(([name,codes])=>[name,codes.split('/'),group.note]));
+  .filter(group=>!group.levels||group.levels.includes(level))
+  // A paid cabin can span multiple fare brands with different rates.
+  .flatMap(group=>Object.entries(group.codes).map(([name,codes])=>({
+   name,codes:codes.split('/'),note:group.note,appliesTo:group.appliesTo||[name]
+  }))).filter(ref=>ref.appliesTo.some(name=>names.has(name)));
 }
 function partnerCodes(p){
  if(mode!=='u'||!(p?.head||p?.headers))return [];
@@ -408,15 +411,15 @@ function refreshFilters(){
  if(display)display.textContent=content().chart.options[route][0];
 }
 function fareGuide(p,rows=[],refs=[]){
- const spec=p.guides?.[route]||p.eligibility;
+ const spec=p.levelGuides?.[level]||p.guides?.[route]||p.eligibility;
  if(!spec||mode!=='u')return '';
  const [title,description]=spec;
- const shown=refs.filter(([,codes])=>!booking||codes.includes(booking));
+ const shown=refs.filter(ref=>!booking||ref.codes.includes(booking));
  const unmarked=booking&&rows.some(r=>(!direction||upgradeLeg(r)===direction)&&
-  !cabinInfo(r[0]).codes.length&&!r[0].includes('各艙碼')&&!refs.some(([name])=>name===r[0]));
- const key=shown.map(([name,codes])=>'<div>'+cabin(name+' '+(booking||codes.join('/')),booking)+'</div>').join('');
+  !cabinInfo(r[0]).codes.length&&!r[0].includes('各艙碼')&&!refs.some(ref=>ref.appliesTo.includes(r[0])));
+ const key=shown.map(({name,codes})=>'<div>'+cabin(name+' '+(booking||codes.join('/')),booking)+'</div>').join('');
  const lookup=key?'<div class="fareKey"><b>原票對照 · 須另查升等資格</b>'+key+'<small>'+
-   esc([...new Set(shown.map(r=>r[2]))].join(' '))+'</small></div>':'';
+   esc([...new Set(shown.map(ref=>ref.note))].join(' '))+'</small></div>':'';
  return '<div class="fareGuide"><b>'+esc(title)+'</b> '+esc(description)+lookup+
   (unmarked?'<small>目前只列有對應艙碼的票種。清除艙碼篩選可查看其他方案。</small>':'')+'</div>';
 }
@@ -458,7 +461,7 @@ function redemptionTable(p){
  // A fare family covering all codes within Economy cannot match a
  // Premium Economy booking just because both appear in this chart.
  const matchBooking=([name])=>!booking||cabinInfo(name).codes.includes(booking)||
-  refs.some(([label,codes])=>label===name&&codes.includes(booking))||
+  refs.some(ref=>ref.appliesTo.includes(name)&&ref.codes.includes(booking))||
   (name.includes('各艙碼')&&rows.some(([other])=>other.startsWith(name.split(' ')[0]+' ')&&cabinInfo(other).codes.includes(booking)));
  const matrix=rows.filter(r=>!upgrade||((!direction||upgradeLeg(r)===direction)&&matchBooking(r)));
  const body=matrix.map(([name,...values])=>{
