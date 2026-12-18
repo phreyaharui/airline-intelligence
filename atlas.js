@@ -1,0 +1,1184 @@
+'use strict';
+const $=s=>document.querySelector(s);
+const groups=[
+ {id:'all',name:'全部航空公司',short:'全部',en:'All airlines'},
+ {id:'star',name:'星空聯盟',en:'Star Alliance',about:'1997 年由五家航空公司共同成立。韓亞航空於 2026 年 12 月 16 日退出，其沿革及會員轉換資訊可搜尋「韓亞」。',link:'https://www.evaair.com/zh-tw/about-eva-air/news/star-alliance-press-releases/2026-06-23-oz-news.html'},
+ {id:'sky',name:'天合聯盟',en:'SkyTeam',about:'2000 年成立，華航於 2011 年加入，成為台灣首家加入國際航空聯盟的航空公司。',link:'https://www.vietnamairlines.com/tw/zh-tw/skyteam'},
+ {id:'one',name:'寰宇一家',en:'oneworld',about:'聯盟列有 15 個正式成員。阿拉斯加航空與夏威夷航空合列為一個成員，圖鑑保留兩個品牌供查詢，合計 16 筆。',link:'https://www.oneworld.com/news/its-a-wrap-oneworld-recaps-a-year-of-growth-innovation-and-industry-recognition'},
+ {id:'indie',name:'獨立航空',en:'Independent',about:'本區收錄未加入三大聯盟的航空公司，區域及低成本業者另列。「航空夥伴」列出其他可累積的計畫，「共用計畫」代表使用同一個會員帳戶。點計畫名稱可查看限制。'},
+ {id:'regional',name:'區域航空',en:'Regional',about:'選列各國主要區域航空，涵蓋城際、離島及鄰近國家的定期客運。集團接駁航班的承運資訊可在所屬航空公司的「基本資料」查詢。'},
+ {id:'low',name:'廉價航空',en:'Low-cost carriers',about:'以低成本模式營運的航空公司，常把行李、餐點與選位分開計價。母公司的聯盟資格不會自動延伸到旗下廉航。'}
+];
+const regions={台灣:'Taiwan TW',日本:'Japan JP',香港:'Hong Kong HK',新加坡:'Singapore SG',泰國:'Thailand TH',美國:'United States USA US',法國:'France FR',荷蘭:'Netherlands NL',越南:'Vietnam VN',英國:'UK United Kingdom GB',卡達:'Qatar QA',澳洲:'Australia AU',阿拉伯聯合大公國:'阿聯 阿聯酋 UAE United Arab Emirates AE',菲律賓:'Philippines PH'};
+Object.assign(regions,{'中國大陸':'中國 China CN 大陸',加拿大:'Canada',印度:'India',紐西蘭:'New Zealand',奧地利:'Austria',哥倫比亞:'Colombia',比利時:'Belgium',巴拿馬:'Panama',克羅埃西亞:'Croatia 克羅地亞',埃及:'Egypt',衣索比亞:'Ethiopia',義大利:'Italy 意大利',波蘭:'Poland',德國:'Germany',南非:'South Africa',瑞士:'Switzerland',葡萄牙:'Portugal',土耳其:'Türkiye Turkey',阿根廷:'Argentina',墨西哥:'Mexico',西班牙:'Spain',印尼:'Indonesia 印度尼西亞',肯亞:'Kenya',韓國:'Korea 南韓',黎巴嫩:'Lebanon',沙烏地阿拉伯:'Saudi Arabia',羅馬尼亞:'Romania',斐濟:'Fiji',芬蘭:'Finland',馬來西亞:'Malaysia',阿曼:'Oman',摩洛哥:'Morocco',約旦:'Jordan',斯里蘭卡:'Sri Lanka',愛爾蘭:'Ireland',希臘:'Greece','丹麥／挪威／瑞典':'Denmark Norway Sweden'});
+const icons={
+past:'<path d="M3 4v6h6M3.5 9.3a9 9 0 1 1 .8 7.3M12 7v5l3 2"/>',
+carry:'<rect x="3" y="9" width="18" height="11" rx="3"/><path d="M8 9V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M7.5 9v11m9-11v11"/>',
+case:'<rect x="5" y="6" width="14" height="14" rx="3"/><path d="M9 6V2h6v4M9 10v6m6-6v6M8 20v2m8-2v2"/>',
+card:'<rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/>',
+regional:'<g stroke="#127a98"><circle cx="5" cy="16" r="2.4"/><circle cx="19" cy="6" r="2.4"/><path d="M7.4 16h8a3 3 0 1 0 0-6H9a2 2 0 0 1 0-4h7.6"/></g>',
+all:'<g fill="currentColor" stroke="none"><rect x="3" y="3" width="7.9" height="7.9" rx="1.6"/><rect x="13.1" y="3" width="7.9" height="7.9" rx="1.6"/><rect x="3" y="13.1" width="7.9" height="7.9" rx="1.6"/><rect x="13.1" y="13.1" width="7.9" height="7.9" rx="1.6"/></g>',
+star:Array.from({length:5},(_,i)=>'<g transform="rotate('+(72*i)+' 12 12)" stroke="none"><path d="M12 0.6 8.1 7.1 12 8.9Z" fill="#263548"/><path d="M12 0.6 15.9 7.1 12 8.9Z" fill="#8494a7"/></g>').join(''),
+sky:'<circle cx="12" cy="12" r="10.6" fill="#174da2" stroke="none"/><path d="M4 12C10 1 14 21 20 10M4 14C10 3 14 23 20 12M5 16C10 7 14 23 19 15" stroke="#fff" stroke-width="1.05"/>',
+one:'<circle cx="12" cy="12" r="10.8" fill="#5645b4" stroke="none"/><path d="M4.5 11.5a8 8 0 0 1 14-4" stroke="#b8b5ff" stroke-width="1.2"/><text x="12" y="15.4" text-anchor="middle" fill="#fff" stroke="none" font-size="8.5" font-weight="600" letter-spacing="-.2">one</text>',
+indie:'<path d="m21 3-7 17-3.7-6.4L4 10Z" stroke="#067965" stroke-width="1.8"/><path d="m11 13 9-9" stroke="#067965"/>',
+low:'<g stroke="#c46323"><path d="M3 12V4h8l10 10-8 8Z"/><circle cx="7.5" cy="8.3" r="1.2"/><path d="m11 16 6-2"/></g>',
+down:'<path d="m6 9 6 6 6-6"/>',
+add:'<path d="M5 12h14M12 5v14"/>',
+pin:'<path d="M19.5 10c0 5-7.5 11-7.5 11S4.5 15 4.5 10A7.5 7.5 0 1 1 19.5 10Z"/><circle cx="12" cy="10" r="2.5"/>'
+};
+function icon(id){return '<svg class="ic '+id+'" aria-hidden="true" viewBox="0 0 24 24">'+icons[id]+'</svg>'}
+function esc(s){return String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]))}
+const findGroup=id=>groups.find(g=>g.id===id);
+const primary=a=>a.category||a.alliance||(a.lcc?'low':a.regional?'regional':'indie');
+const matchGroup=(a,id)=>id==='all'||primary(a)===id;
+const input=$('#search'),sel=$('#country'),dlg=$('#detail');
+const params=new URLSearchParams(location.search);
+const linkKey=params.get('airline')?.trim().toUpperCase();
+const deepLink=profileById.get(linkedBrandId(linkKey));
+const legacyOperator=formerOperators.has(linkKey);
+const regionalStart=params.get('group')==='regional'||params.get('view')==='brief'||localOnlyIds.has(linkKey);
+const requested=params.get('topic')||(params.has('airline')||params.has('view')?'membership':'brand');
+let section=deepLink?'all':regionalStart?'regional':params.get('group')==='indie'?'indie':'all';
+let topic=Math.max(0,['membership','baggage','lounge','brand'].indexOf(requested));
+let brandView=deepLink?.category==='past'||(!deepLink&&!regionalStart&&params.get('view')==='archive')?'past':'live';
+if(legacyOperator||localOnlyIds.has(linkKey)||brandView==='past'||params.get('view')==='brief')topic=3;
+if(deepLink&&(introOnly(deepLink)||(deepLink.category&&(topic!==0||!deepLink.program))))topic=3;
+let memberView=requested==='cross'||params.get('view')==='cross'?'cross':
+ requested==='upgrade'||params.get('view')==='upgrade'?'upgrade':'program';
+let creditTarget='';
+const expandedBrands=new Set();
+let showMemberBags=params.get('view')==='member';
+const closed=new Set();
+const terms=s=>s.normalize('NFKC').replaceAll('臺','台').replaceAll('托運','託運').replaceAll('公斤','kg').replaceAll('星盟金卡','星空聯盟金卡').replace(/star alliance gold/gi,'星空聯盟金卡').toLowerCase().replace(/(\d)\s*kg/g,'$1kg').trim();
+const collator=new Intl.Collator('zh-Hant-TW');
+Object.assign(regions,{'澳門':'Macau Macao','冰島':'Iceland','汶萊':'Brunei','巴西':'Brazil','智利':'Chile','拉脫維亞':'Latvia','巴林':'Bahrain','盧安達':'Rwanda','模里西斯':'Mauritius','法屬玻里尼西亞':'French Polynesia Tahiti','新喀里多尼亞':'New Caledonia','哈薩克':'Kazakhstan','科威特':'Kuwait'});
+$('#coverage').textContent=directoryBrands.length;
+function menuItem(g){
+ return '<button type="button" data-group="'+g.id+'" aria-pressed="false">'+icon(g.id)+'<span class="navlabel"><b>'+(g.short?'<span class="mob">'+g.short+'</span><span class="desk">'+g.name+'</span>':g.name)+'</b>'+(g.id==='all'?'':'<small>'+g.en+'</small>')+'</span><span class="count">'+directoryBrands.filter(a=>matchGroup(a,g.id)).length+'</span></button>'
+}
+$('#menu').innerHTML=menuItem(groups[0])+'<h3>三大航空聯盟</h3>'+groups.slice(1,4).map(menuItem).join('')+'<h3>其他分類</h3>'+groups.slice(4).map(menuItem).join('');
+let optionKey='';
+function options(){
+ const available=brandScope()?archivedBrands:activeList();
+ const key=[section,topic,brandView,available.length].join('/');
+ if(optionKey===key)return;
+ optionKey=key;
+ const previous=sel.value;const values=[...new Set(available.filter(a=>matchGroup(a,section)).flatMap(a=>a.country.split('／')))].sort((a,b)=>a==='台灣'?-1:b==='台灣'?1:collator.compare(a,b));sel.replaceChildren(new Option('所有國家／地區',''),...values.map(v=>new Option(v,v)));if(values.includes(previous))sel.value=previous}
+// Artwork and reference notes are keyed by editorial brand ID, never by the booking code.
+const markings = {
+ "BR":{"tail":"BR","note":"綠色尾翼上，八角羅盤星外圍有橘色的地球經緯線。立榮則以白色羅盤星為主。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/eva-air"]]},
+ "NH":{"tail":"NH","note":"深藍底上的白色 ANA 字樣沿著尾翼斜邊排列，後緣留有一條淺藍色窄帶。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/all-nippon-airways"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/ana/modern.svg"]]},
+ "SQ":{"tail":"SQ","note":"深藍底襯著金色飛鳥，三道平行線從翼尖折向鳥身。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/singapore-airlines"]]},
+ "TG":{"tail":"TG","note":"紫色底上的金邊圖案有三個圓弧，中央點綴桃紅色。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/thai-airways-international"]]},
+ "UA":{"tail":"UA","note":"藍色尾翼上只露出地球的一部分，淺藍色弧線沿著球面交錯。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/united-airlines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/united/modern.svg"]]},
+ "CI":{"tail":"CI","note":"白底淡藍漸層上有一朵粉紅色梅花，花瓣以水墨般的深淺變化呈現。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/china-airlines"]]},
+ "AF":{"tail":"AF","note":"紅、白、藍色帶沿前緣向下延伸，接近機身處轉為弧線。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/air-france"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/air-france/modern.svg"]]},
+ "KL":{"tail":"KL","note":"白色尾翼上的藍色皇冠由十字、圓點和橫線組成，下方是 KLM 字樣。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/klm"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/klm/modern.svg"]]},
+ "DL":{"tail":"DL","note":"深藍色尾翼上的紅色三角形分成深淺兩面，沿著前緣展開。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/delta-air-lines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/delta/modern.svg"]]},
+ "VN":{"tail":"VN","note":"藍綠色的尾翼上有一朵金色蓮花，中央花瓣最高，兩側逐漸展開。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/vietnam-airlines"]]},
+ "CX":{"tail":"CX","note":"墨綠底上的白色筆觸勾勒出展翅的鳥，筆鋒末端留有刷痕。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/cathay-pacific"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/cathay-pacific/modern.svg"]]},
+ "JL":{"tail":"JL","note":"白底上有紅色的鶴丸，丹頂鶴的雙翼向上圍成圓形，下方留白寫著 JAL。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/japan-airlines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/japan-airlines/modern.svg"]]},
+ "BA":{"tail":"BA","note":"紅、白、藍色帶呈波浪狀，取自飄動的英國國旗局部。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/british-airways"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/british-airways/modern.svg"]]},
+ "QR":{"tail":"QR","note":"淺灰色橫紋上有酒紅色的羚羊側臉，細長的角一直延伸到尾翼上方。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/qatar-airways"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/qatar-airways/modern.svg"]]},
+ "QF":{"tail":"QF","note":"紅色底上是一隻白色袋鼠，長尾巴沿著尾翼斜邊延伸。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/qantas"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/qantas/modern.svg"]]},
+ "JX":{"tail":"JX","note":"白色尾翼上，兩道金棕色弧形排成斜向的 S，右側點綴一枚星芒。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/starlux-airlines"],["塗裝設計","https://www.daikido.com.tw/portfolio-daikido/str-corporate-identity-aircraft-livery"]]},
+ "EK":{"tail":"EK","note":"紅、綠、白、黑四色來自阿聯國旗，色帶在尾翼上彎成波浪。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/emirates"]]},
+ "EY":{"tail":"EY","note":"由金、沙褐與米白色的三角形拼接，遠看像不同方向的切面。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/etihad-airways"]]},
+ "PR":{"tail":"PR","note":"紅藍色塊斜向交會，黃色日光從交界處向藍色區域放射。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/philippine-airlines"]]},
+ "PG":{"tail":"PG","note":"白底上有藍、紅、金色的弧線，向上收束成細長的尖端。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/bangkok-airways"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/bangkok-airways/modern.svg"]]},
+ "IT":{"tail":"IT","note":"橙黃色尾翼兩側交錯伸出黑色虎紋，遠看也能靠條紋辨認。","links":[["品牌標誌","https://github.com/spydogenesis/airlines-logo/blob/main/airlines-logo/200x200/IT.png"]]},
+ "MM":{"tail":"MM","note":"紫紅色尾翼上有斜排的白色 peach 小寫字樣，跨過尾翼前後緣。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/peach-aviation"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/peach-aviation/modern.svg"]]},
+ "TR":{"tail":"TR","note":"黃色底搭配放大的黑邊白色字母，只呈現 scoot 字樣的一部分。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/scoot"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/scoot/modern.svg"]]},
+ "UO":{"tail":"UO","note":"紫色底搭配白色小寫 e，右下方有一小塊亮藍色。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/hk-express"]]},
+ "JQ":{"tail":"JQ","note":"銀灰色底上露出黑色 Jet 字樣，橘色星形的一角落在下緣。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/jetstar"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/jetstar/modern.svg"]]},
+ "A3":{"tail":"A3","note":"深藍底上的兩道淺色弧線上下相對，像一對並飛的鳥翼。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/aegean-airlines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/aegean-airlines/modern.svg"]]},
+ "AC":{"tail":"AC","note":"黑色尾翼下方有紅色楓葉，外圍以同色細圓環圈起。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/air-canada"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/air-canada/modern.svg"]]},
+ "CA":{"tail":"CA","note":"白色尾翼上是以紅色曲線勾勒的鳳凰，長長的尾羽向上捲起。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/air-china"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/air-china/modern.svg"]]},
+ "AI":{"tail":"AI","note":"白底與紅色色塊之間有一道金色折線，尾翼下方還能看到紫色和暗紅色花紋。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/air-india"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/air-india/modern.svg"]]},
+ "NZ":{"tail":"NZ","note":"黑底上有白色的螺旋紋，取自紐西蘭銀蕨捲曲的嫩芽。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/air-new-zealand"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/air-new-zealand/modern.svg"]]},
+ "OS":{"tail":"OS","note":"紅、白、紅三道色塊橫向排列，中央白帶帶有紅色箭形標誌。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/austrian-airlines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/austrian-airlines/modern.svg"]]},
+ "AV":{"tail":"AV","note":"紅色尾翼以不同深淺的弧形疊出層次，最上方有一面小國旗。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/avianca"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/avianca/modern.svg"]]},
+ "SN":{"tail":"SN","note":"白色尾翼上以大小不同的紅點和灰點排出斜向圖案。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/brussels-airlines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/brussels-airlines/modern.svg"]]},
+ "CM":{"tail":"CM","note":"深藍色尾翼上，多道弧線向外展開，構成地球經緯線的局部。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/copa-airlines"]]},
+ "OU":{"tail":"OU","note":"紅白相間的棋盤格取自克羅埃西亞國徽，方塊向尾翼兩側延伸。","links":[["品牌標誌","https://github.com/spydogenesis/airlines-logo/blob/main/airlines-logo/200x200/OU.png"]]},
+ "MS":{"tail":"MS","note":"藍色漸層中可以看見荷魯斯的鷹首側面，羽毛延伸成一排曲線。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/egyptair"]]},
+ "ET":{"tail":"ET","note":"白底上的綠、黃、紅三道弧形色帶，沿著尾翼向下方收攏。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/ethiopian-airlines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/ethiopian-airlines/modern.svg"]]},
+ "AZ":{"tail":"AZ","note":"藍色底上沿著後緣排列綠、白、紅三色，呼應義大利國旗。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/ita-airways"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/ita-airways/modern.svg"]]},
+ "LO":{"tail":"LO","note":"深藍底的白色圓框中是一隻線條簡潔的飛鳥，兩翼橫跨圓框。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/lot-polish-airlines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/lot-polish-airlines/modern.svg"]]},
+ "LH":{"tail":"LH","note":"深藍色尾翼上有白色圓環，圓內是向前伸頸的飛鶴。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/lufthansa"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/lufthansa/modern.svg"]]},
+ "ZH":{"tail":"ZH","note":"紅色底上有金黃色的飛鳥圖案，頭部上方另有一道獨立的彎線。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/shenzhen-airlines"]]},
+ "SA":{"tail":"SA","note":"南非國旗的綠色 Y 字橫過尾翼，兩側分別是紅色和藍色。","links":[["品牌標誌","https://github.com/spydogenesis/airlines-logo/blob/main/airlines-logo/200x200/SA.png"]]},
+ "LX":{"tail":"LX","note":"紅底中央是白色等臂十字，近看可以看到四邊留出的紅色空間。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/swiss-international-air-lines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/swiss-air/modern.svg"]]},
+ "TP":{"tail":"TP","note":"紅、綠色塊組成放大的 TAP 字母，葡萄牙國名以白字直排。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/tap-air-portugal"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/tap-air-portugal/modern.svg"]]},
+ "TK":{"tail":"TK","note":"紅底上的白色圓環內有一隻向上飛的雁，鳥翼和尾羽延伸到圓環。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/turkish-airlines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/turkish-airlines/modern.svg"]]},
+ "AR":{"tail":"AR","note":"藍色漸層尾翼上有一隻白色飛鳥，翼尖水平向後拉長。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/aerolineas-argentinas"]]},
+ "AM":{"tail":"AM","note":"深藍色尾翼上有戴著鷹形頭飾的武士側影，頂端另有一小塊紅色。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/aeromexico"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/aeromexico/modern.svg"]]},
+ "UX":{"tail":"UX","note":"藍色尾翼的中央是連寫的白色小寫 ae，兩個字母共用一段筆畫。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/air-europa"]]},
+ "MU":{"tail":"MU","note":"白底上，紅色外弧與深藍色內弧組成一隻飛燕。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/china-eastern-airlines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/china-eastern/modern.svg"]]},
+ "GA":{"tail":"GA","note":"深藍、淺藍和青綠色帶從尾翼頂端展開，形成層疊的扇形。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/garuda-indonesia"]]},
+ "KQ":{"tail":"KQ","note":"紅底的白色圓環內嵌有斜體 K，下緣另有一道綠色弧帶。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/kenya-airways"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/kenya-airways/modern.svg"]]},
+ "KE":{"tail":"KE","note":"新版塗裝以淺藍色尾翼搭配深藍色太極圖案，中央留出一條彎曲的淺色帶。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/korean-air"]]},
+ "ME":{"tail":"ME","note":"一棵綠色雪松位於白色區域中央，上下兩端各有一道紅色橫帶。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/middle-east-airlines"]]},
+ "SK":{"tail":"SK","note":"深藍底下方有白色斜體 SAS 字樣，三個字母緊密相連。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/scandinavian-airlines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/sas/modern.svg"]]},
+ "SV":{"tail":"SV","note":"新版塗裝使用綠色尾翼，白色棕櫚樹下方有兩把交叉的劍。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/saudia"]]},
+ "RO":{"tail":"RO","note":"深藍底上的白色圓框中，有一隻由尖角與弧線構成的飛鳥。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/tarom"]]},
+ "VS":{"tail":"VS","note":"紅色尾翼以白色手寫體寫著 Virgin，字樣下方帶有一道斜線。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/virgin-atlantic"]]},
+ "MF":{"tail":"MF","note":"藍色底上有一隻展翅的白鷺，兩翼從身體向左右延伸。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/xiamenair"]]},
+ "AS":{"tail":"AS","note":"深藍色底上有一張白色微笑人像，頭巾邊緣帶有藍綠色條紋。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/alaska-airlines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/alaska-airlines/modern.svg"]]},
+ "AA":{"tail":"AA","note":"多條紅、白、藍橫線組成美國國旗的局部，色帶在中央斜向交會。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/american-airlines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/american-airlines/modern.svg"]]},
+ "FJ":{"tail":"FJ","note":"白底以深褐色幾何圖紋裝飾，中央方格中有一朵放射狀花紋。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/fiji-airways"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/fiji-airways/modern.svg"]]},
+ "AY":{"tail":"AY","note":"白色尾翼上有深藍色斜體 F，兩道橫線像向後延伸的機翼。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/finnair"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/finnair/modern.svg"]]},
+ "HA":{"tail":"HA","note":"紫紅漸層底上是一位側臉朝前的女子，髮間別著一朵紅花。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/hawaiian-airlines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/hawaiian-airlines/modern.svg"]]},
+ "IB":{"tail":"IB","note":"紅、黃兩塊弧形色帶之間留有一道白色斜線。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/iberia"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/iberia/modern.svg"]]},
+ "MH":{"tail":"MH","note":"白底上的紅藍圖案取自馬來西亞傳統月亮風箏，上下兩半以細白線分隔。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/malaysia-airlines"]]},
+ "WY":{"tail":"WY","note":"藍綠色尾翼上有金白雙色的弧形標誌，數道金色細線向上延伸。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/oman-air"]]},
+ "AT":{"tail":"AT","note":"白底上的紅色弧線環繞綠色五芒星，弧線末端逐漸變細。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/royal-air-maroc"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/royal-air-maroc/modern.svg"]]},
+ "RJ":{"tail":"RJ","note":"深灰色尾翼上有金色皇冠，最上方另有一道紅色帶。","links":[["品牌標誌","https://github.com/spydogenesis/airlines-logo/blob/main/airlines-logo/200x200/RJ.png"],["尾翼圖案","https://github.com/spydogenesis/airlines-logo/blob/main/airlines-logo/200x200_v2/RJ.png"]]},
+ "UL":{"tail":"UL","note":"白色尾翼上以紅、綠、橘三色勾勒孔雀的頭部和尾羽。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/srilankan-airlines"]]},
+ "B7":{"tail":"B7","note":"綠底、白色八角羅盤星與橘色邊線是立榮的辨識重點。長榮則多了地球經緯線。","links":[["品牌標誌","https://github.com/spydogenesis/airlines-logo/blob/main/airlines-logo/200x200/B7.png"],["塗裝報導","https://tw.news.yahoo.com/%E7%AB%8B%E6%A6%AE%E5%B6%84%E6%96%B0%E6%A8%99%E8%AA%8C-%E6%AF%94%E7%85%A7%E9%95%B7%E6%A6%AE%E9%9B%86%E5%9C%98-090611170.html"]]},
+ "AE":{"tail":"AE","note":"深藍色尾翼上的金色海東青，由兩個相連的弧形組成，輪廓近似字母 M。","links":[["品牌標誌","https://github.com/spydogenesis/airlines-logo/blob/main/airlines-logo/200x200/AE.png"],["尾翼圖案","https://github.com/spydogenesis/airlines-logo/blob/main/airlines-logo/200x200_v2/AE.png"],["品牌設計","https://www.odcdesign.com/%E8%8F%AF%E4%BF%A1%E8%88%AA%E7%A9%BA%E4%BC%81%E6%A5%AD%E8%AD%98%E5%88%A5%E9%80%B2%E5%8C%96-x-odc%E6%AD%90%E5%8E%9F%E5%93%81%E7%89%8C%E5%BD%A2%E8%B1%A1%E8%A8%AD%E8%A8%88/"]]},
+ "HD":{"tail":"HD","note":"AIR DO 黑色字樣位在天藍與黃色之間的白色弧帶上。","links":[["品牌標誌","https://github.com/spydogenesis/airlines-logo/blob/main/airlines-logo/200x200/HD.png"],["尾翼圖案","https://github.com/spydogenesis/airlines-logo/blob/main/airlines-logo/200x200_v2/HD.png"]]},
+ "6J":{"tail":"6J","note":"黃綠色尾翼上有兩個白色圓點和一道彎線，組成微笑的表情。","links":[["品牌標誌","https://github.com/spydogenesis/airlines-logo/blob/main/airlines-logo/200x200/6J.png"],["尾翼圖案","https://github.com/spydogenesis/airlines-logo/blob/main/airlines-logo/200x200_v2/6J.png"]]},
+ "EN":{"tail":"EN","note":"藍綠色尾翼上有白色的幾何圖案，中央的箭頭兩側各有一道斜角。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/air-dolomiti"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/air-dolomiti/modern.svg"]]},
+ "WA":{"tail":"KL","note":"與荷蘭皇家航空共用藍色皇冠及 KLM 尾標。可從機身上的 Cityhopper 字樣分辨。","links":[["品牌標誌","https://github.com/spydogenesis/airlines-logo/blob/main/airlines-logo/200x200/WA.png"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/klm/modern.svg"]]},
+ "JC":{"tail":"JL","note":"與日本航空共用紅色鶴丸尾標，機身上的 JAPAN AIR COMMUTER 字樣才是辨識線索。","links":[["品牌標誌","https://github.com/spydogenesis/airlines-logo/blob/main/airlines-logo/200x200/JC.png"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/japan-airlines/modern.svg"]]},
+ "HC":{"tail":"JL","note":"機尾採日航集團的紅色鶴丸。頁首顯示共用標誌，機身另有 HOKKAIDO AIR SYSTEM 字樣。","links":[["集團標誌","https://github.com/soaring-symbols/soaring-symbols/blob/main/airlines/japan-airlines/icon.svg"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/japan-airlines/modern.svg"],["日航集團公告","https://www.jal.com/ja/press/backnumber/areanews/attaches/pdf/cts_210903.pdf"]]},
+ "QL":{"tail":"QF","note":"與澳洲航空共用紅底白袋鼠。機身上的 QANTASLINK 字樣可以辨別區域品牌。","links":[["品牌標誌","https://github.com/Jxck-S/airline-logos/blob/main/radarbox_banners/QLK.png"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/qantas/modern.svg"]]},
+ "CZ":{"tail":"CZ","note":"藍色尾翼上是一朵紅色木棉花，花瓣和花蕊以白線勾邊。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/china-southern-airlines"]]},
+ "HU":{"tail":"HU","note":"紅色尾翼上，金色圖案頂端有一個圓點，下方的兩道弧線向外捲起。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/hainan-airlines"]]},
+ "AK":{"tail":"AK","note":"紅色底上有白色的 AirAsia 手寫字樣，沿著尾翼斜向排列。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/airasia"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/air-asia/modern.svg"]]},
+ "5J":{"tail":"5J","note":"黃色底上有一道白色弧形，從尾翼頂端一路延伸到下緣。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/cebu-pacific"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/cebu-pacific/modern.svg"]]},
+ "7C":{"tail":"7C","note":"亮橘色底上有白色 JEJUair 字樣，周圍點綴大小不同的黃橘色與藍色圓點。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/jeju-air"]]},
+ "VJ":{"tail":"VJ","note":"紅色底上有白色 VietjetAir.com 字樣，尾翼後緣帶有黃色和橘色色帶。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/vietjet-air"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/vietjet-air/modern.svg"]]},
+ "FR":{"tail":"FR","note":"深藍色尾翼上有一把黃色豎琴，琴弦之間露出藍色底色。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/ryanair"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/ryanair/modern.svg"]]},
+ "U2":{"tail":"U2","note":"橘色底上的白色 easyJet 字樣沿著機尾斜邊排列。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/easyjet"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/easyjet/modern.svg"]]},
+ "WN":{"tail":"WN","note":"黃、紅、藍色帶沿著機尾斜排，各色之間留出白色細線。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/southwest-airlines"],["尾翼圖繪","https://github.com/abbyfour/airline-tails/blob/main/src/southwest/modern.svg"]]}
+};
+function tail(a,inline=false){
+ const m=markings[a.id];
+ if(!m)return sketch(a);
+ return '<span class="tail painted" aria-hidden="true">'+
+  '<img alt="" decoding="async" '+(inline?'':'loading="lazy" ')+'class="fin" width="128" height="115" src="marks/tail/'+m.tail+'.png">'+
+  sketch(a)+'</span>'
+}
+function brandMark(a){
+ const m=markings[a.id];
+ if(!m)return tail(a,true);
+ return '<img class="brandMark" src="marks/logo/'+a.id+'.png" alt="'+
+  (a.id==='HC'?'日航集團共用的鶴丸標誌':esc(a.zh)+'標誌')+'">';
+}
+function fieldNote(a){
+ const m=markings[a.id];if(!m)return '';
+ return '<section class="fieldNote" aria-label="機尾辨識">'+tail(a,true)+
+ '<div><h3>機尾辨識</h3><p>'+esc(m.note)+'</p><div class="artRefs"><span>圖源</span>'+
+ m.links.map(([label,url])=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>').join('')+'</div></div></section>';
+}
+document.addEventListener('error',e=>{
+ const img=e.target;
+ if(img?.classList?.contains('fin'))img.parentElement.classList.add('unavailable');
+ if(img?.classList?.contains('brandMark'))img.hidden=true;
+},true);
+function sketch(a){return '<span class="tail" aria-hidden="true" style="--ink:#'+a.hues[0]+';--stripe:#'+a.hues[1]+'"><svg viewBox="0 0 62 48"><path fill="var(--ink)" d="M2 41c7-.8 11-5 17-13L35 6q2.3-3 5.3-3h13q2.1 0 1.5 2l-6.3 33c2.4 0 8 2 11 4H2z"/><path d="M12 36Q27 19 53.2 14l-1.9 10Q33 21 8 40Z" fill="var(--stripe)"/><path d="M6 40q24-16 45.2-14.5l-.8 4.7Q30 27 6 40Z" fill="#fff" opacity=".96"/><path d="M2 42h57" stroke="#132c54" stroke-width="1.6" opacity=".16"/></svg></span>'}
+
+// The selected view changes the list summary and the initial tab of each profile.
+const shortNames={BR:'長榮',CI:'華航',JX:'星宇',IT:'台灣虎航 虎航',AE:'華信',B7:'立榮',JL:'日航',NH:'全日空',SQ:'新航',CX:'國泰',KE:'大韓',TG:'泰航',PR:'菲航',VN:'越航',UA:'聯航',DL:'達美',AC:'加航',AF:'法航',KL:'荷航',QF:'澳航',NZ:'紐航',BA:'英航',UO:'香港快運',MM:'樂桃',TR:'酷航',MH:'馬航',EK:'阿聯酋 阿聯酋航空',EY:'阿提哈德 阿提哈德航空',HO:'吉祥 吉祥航空',PG:'曼谷航空',QR:'卡達航空',CA:'國航',MU:'東航',CZ:'南航',MF:'廈航',HU:'海航',ZH:'深航',AY:'芬航',VJ:'越捷',AA:'美航',AS:'阿拉斯加 阿拉斯加航空',JQ:'捷星'};
+function upgradeTerms(grid){
+ if(!grid)return [];
+ return [grid.period,grid.label,...grid.columns,...grid.rows.flat(),grid.note,...upgradeTerms(grid.supplement)];
+}
+// Airport and carrier are independent. An airport match never confers lounge access.
+const {airports,records:loungesByCarrier,links:loungeRefs}=loungeGuide;
+const roomList=id=>loungesByCarrier[id]?.stations||[];
+const stationCodes=id=>[...new Set(roomList(id).map(r=>r.code))];
+const stationParam=(params.get('airport')||'').toUpperCase();
+let selectedAirport=Object.hasOwn(airports,stationParam)?stationParam:'',airport=selectedAirport;
+if(airport&&!legacyOperator&&!localOnlyIds.has(linkKey)&&(!deepLink||(!introOnly(deepLink)&&!deepLink.category)))topic=2;
+const roomTerms=r=>terms([r.code,airports[r.code],r.name,r.kind,r.area,
+ r.name.startsWith('United Polaris')?'United Polaris Lounge':'',r.name.includes('SilverKris')?'銀刃':'',r.name.includes('Sakura')?'櫻花':'',r.name.includes('Flagship Lounge')?'旗艦':'',
+ /Plaza Premium|環亞/.test(r.name)?'Plaza Premium 環亞':''].join(' '));
+const airportRank=['TPE','TSA','KHH','RMQ','HKG','NRT','HND','KIX','ICN','SIN','BKK','LAX','SFO','LHR'];
+const sortAirport=(a,b)=>(airportRank.indexOf(a)+1||100)-(airportRank.indexOf(b)+1||100)||a.localeCompare(b);
+const airportCodes=Object.keys(airports).filter(code=>listedAirlines.some(a=>!introOnly(a)&&stationCodes(a.id).includes(code))).sort(sortAirport);
+const airportShortNames={桃園:'TPE',松山:'TSA',高雄:'KHH',台中:'RMQ',關西:'KIX',成田:'NRT',羽田:'HND',仁川:'ICN',新千歲:'CTS',樟宜:'SIN',曼谷:'BKK',希斯洛:'LHR',紐華克:'EWR',歐海爾:'ORD',雅加達:'CGK',戴高樂:'CDG'};
+const airportFromQuery=q=>{
+ if(Object.hasOwn(airportShortNames,q))return airportShortNames[q];
+ const code=q.toUpperCase();
+ if(Object.hasOwn(airports,code))return code;
+ return airportCodes.find(k=>terms(airports[k])===q)||'';
+};
+function matchAirport(q){
+ const direct=airportFromQuery(q);
+ if(direct)return {code:direct,rest:''};
+ // Accept a carrier and a station in either order, without treating a brand as an airport.
+ const parts=q.split(/\s+/);
+ if(parts.length===2){
+  for(const [at,other] of [[0,1],[1,0]]){
+   const code=airportFromQuery(parts[at]);
+   if(code&&listedAirlines.some(a=>[a.zh,a.code,...(shortNames[a.id]||'').split(' '),...a.aliases.split(' ')].some(w=>terms(w)===parts[other])))
+    return {code,rest:parts[other]};
+  }
+ }
+ return {code:'',rest:q};
+}
+const nameHint=/(?:北極星|銀刃|旗艦貴賓室|櫻花貴賓室|環亞貴賓室|delta sky club|admirals club|skyteam lounge|qantas first|寰宇堂|玉衡堂|玲瓏堂|逸連堂|貴賓廳|polaris|united club|silverkris|delta one lounge|貴賓室|環亞|galactic lounge|the private room|梅苑|sakura lounge|clubhouse|concorde room|flagship lounge|al mourjan)/i;
+function airportOptions(codes,chosen){
+ return codes.map(code=>'<option value="'+code+'" '+(code===chosen?'selected':'')+'>'+esc(code+' · '+airports[code])+'</option>').join('');
+}
+function airportPicker(id,codes,chosen,global=false){
+ return '<label class="airportPick">'+icon('pin')+'<select id="'+id+'" aria-label="'+(global?'依機場查貴賓室':'選擇貴賓室機場')+'">'+
+ (global?'<option value="">全部機場 · 依卡別比較</option>':'')+airportOptions(codes,chosen)+'</select>'+icon('down')+'</label>';
+}
+function loungeSearchHeader(){
+ return '<div class="stationBar">'+airportPicker('airportFilter',airportCodes,airport,true)+
+ '<span>'+(airport?'顯示已核對的航空公司及館別。按航空公司查看資格和攜伴限制。':'點選表格標題，展開航空公司的入場資格、外站禮遇或聯盟通則。')+'</span></div>';
+}
+function queryRooms(id){
+ const rows=roomList(id);
+ if(topic!==2||!input.value.trim())return [];
+ const q=queryInfo().q.replace(/\s*貴賓室$/,'').trim();
+ if(!q)return [];
+ const exact=rows.filter(r=>terms(r.name)===q);
+ if(exact.length)return exact;
+ const text=q.split(/\s+/).filter(term=>term&&!travelTerms.get(id)[0].includes(term));
+ if(!text.length)return [];
+ return rows.filter(r=>text.every(w=>roomTerms(r).includes(w)));
+}
+function roomHeading(r){return '<span class="roomKind" data-kind="'+r.kind+'">'+r.kind+'</span><b>'+esc(r.name)+'</b>'}
+function loungeShortcut(a){
+ const codes=stationCodes(a.id);
+ if(!codes.length)return '<span class="noRoom">館別請查航空公司公告</span>';
+ const best=queryRooms(a.id)[0];
+ return '<button type="button" class="stationJump" data-station="'+(best?.code||codes[0])+'" aria-haspopup="dialog">'+icon('pin')+
+ (best?esc(best.code+' · '+best.name):'各地貴賓室 · '+codes.length+' 座機場')+icon('down')+'</button>';
+}
+function airportRow(a){
+ const rows=roomList(a.id).filter(r=>r.code===airport);
+ return '<section class="loungeEntry airportRow" data-code="'+a.id+'" data-station="'+airport+'">'+
+ '<button type="button" class="loungeHeading" aria-haspopup="dialog" aria-label="查看'+esc(a.zh+airports[airport])+'貴賓室">'+tail(a)+
+ '<span class="loungeTitle"><b>'+esc(a.zh)+' <span class="bagCode">'+esc(a.code)+'</span></b><span>'+esc(airport+' · '+airports[airport])+'</span></span>'+
+ '<span class="open">'+icon('add')+'</span></button><div class="stationPreview">'+rows.map(r=>
+ '<div><div class="roomTitle">'+roomHeading(r)+'</div><span class="where">'+esc(r.area||airports[r.code])+'</span></div>').join('')+'</div></section>';
+}
+function roomCard(r,id){
+ const network=r.kind==='聯盟'?loungeSections.get(id).find(part=>part.kind==='alliance'):null;
+ const memberLabel=network&&id==='BR'?'長榮會員':network&&id==='CI'?'華航會員':'會員／票種';
+ let rows=r.rules;
+ if(!rows&&id==='BR'&&r.kind==='聯盟'){
+  const places=['LAX','CDG'].includes(r.code)?'1 人':'2 人';
+  rows=[['長榮銀卡','持豪經艙票或已用哩程、電子憑證確認升等，限本人'],['長榮金卡','1 人，同班機'],['長榮鑽石卡',places+'，同班機']];
+ }
+ // The invitation at this airport belongs to the airline. The link
+ // below leads to the same alliance table used in the other two views.
+ const skyMember=network?.icon==='sky'&&r.access.includes('Elite Plus');
+ const status=skyMember?'<span>Elite Plus 可攜伴 '+esc(elitePlusGuest)+'</span>':'';
+ const reciprocal=network?'<div class="stationNetwork">'+status+
+  '<button type="button" data-network-rules>'+icon(network.icon)+'查看'+esc(network.network)+'通則</button></div>':'';
+ const rules=rows?.length?'<table class="guestRows" aria-label="'+esc(r.name)+'入場與攜伴"><thead><tr><th scope="col">'+memberLabel+'</th><th scope="col">攜伴與限制</th></tr></thead><tbody>'+
+ rows.map(([label,v])=>'<tr><th scope="row">'+esc(label)+'</th><td>'+esc(v)+'</td></tr>').join('')+'</tbody></table>':
+ '<table class="guestRows singleRule" aria-label="'+esc(r.name)+'入場與攜伴"><tbody><tr><th scope="row">入場條件</th><td>'+esc(r.access)+'</td></tr><tr><th scope="row">攜伴</th><td>'+esc(r.guest)+'</td></tr></tbody></table>';
+ const note=id==='BR'&&r.kind==='聯盟'&&rows?.length?'':r.note;
+ const links=r.links.map(i=>loungeRefs[i]);
+ if(network){
+  const more=[...network.sources,...(id==='BR'?travel[id].loungeSources.filter(([n])=>n.includes('銀卡')):[])];
+  for(const entry of more)if(!links.some(link=>link[1]===entry[1]))links.push(entry);
+ }
+ return '<section class="roomCard"><div class="roomTitle">'+roomHeading(r)+'</div>'+
+ (r.area?'<div class="roomWhere">'+icon('pin')+esc(r.area)+'</div>':'')+
+ '<details class="roomAccess"><summary aria-label="'+esc(r.name+'・入場與攜伴規定')+'">入場與攜伴規定'+icon('down')+'</summary>'+
+ (rows?.length?'<p class="roomWho">'+esc(r.access)+'</p>':'')+rules+(note?'<p class="roomNote">'+esc(note)+'</p>':'')+
+ '</details>'+reciprocal+'<details class="roomDetails"><summary>查閱來源'+icon('down')+'</summary>'+travelLinks(links)+'</details></section>';
+}
+function airportBody(id,code){
+ const codes=stationCodes(id),rows=roomList(id).filter(r=>r.code===code);
+ const polaris=id==='UA'?'<div class="polarisStrip"><b>Polaris 北極星貴賓室</b><div>'+roomList(id).filter(r=>r.name.startsWith('United Polaris')).map(r=>
+ '<button type="button" data-airport="'+r.code+'" aria-label="'+esc(airports[r.code])+'北極星貴賓室" aria-pressed="'+(code===r.code)+'">'+r.code+'</button>').join('')+'</div></div>':'';
+ let guidance='';
+ if(id==='BR'&&rows.every(r=>r.kind==='聯盟')){
+  guidance='<p class="stationPolicy">適用 BR 班號、長榮自營國際線。同行者須搭同一航班，孩童計入名額。</p>';
+ }else if(id==='BR'&&!['TPE','KHH','BKK'].includes(code)){
+  guidance='<p class="stationPolicy">搭長榮自營 BR 班號出境，金卡可帶 1 人，鑽石卡可帶 2 人。須搭同班機，孩童計入名額。銀卡須持豪經艙票或以哩程、電子憑證確認升等。以長榮指定館別為準。</p>';
+ }
+ if(id==='JX'&&!['TPE','RMQ'].includes(code))guidance='<p class="stationPolicy">外站會員指定館須搭星宇自營同一航班。EXPLORER 可帶未滿 13 歲孩童，INSIGHTER 可再帶 1 人。頭等艙專用館另按艙等邀請。</p>';
+ return polaris+'<div class="inStation">'+airportPicker('chooseStation',codes,code)+'<span>'+rows.length+' 筆</span></div>'+guidance+
+ '<div class="roomSet" aria-live="polite">'+rows.map(r=>roomCard(r,id)).join('')+'</div>';
+}
+function stationPanel(id,initial){
+ const {guide}=loungesByCarrier[id],codes=stationCodes(id);
+ if(!codes.length)return '<p class="stationMissing">本站尚未收錄個別館名。請依航空公司公布的當班服務確認。</p>'+
+ (travel[id].loungeSources.some(r=>r[1]===loungeRefs[guide][1])?'':travelLinks([loungeRefs[guide]]));
+ return '<div id="airportContent">'+airportBody(id,initial)+'</div><div class="stationMore"><p>僅列已核對的館別。請依當班邀請、營業時間及現場容量確認入場。</p>'+
+ '<a target="_blank" rel="noopener noreferrer" href="'+esc(loungeRefs[guide][1])+'">'+esc(loungeRefs[guide][0])+' ↗</a></div>';
+}
+function stationView(id,pick){
+ const codes=stationCodes(id),initial=codes.includes(pick)?pick:codes[0];
+ const mode=!!pick&&codes.includes(pick);
+ const switcher='<div class="bagSwitch stationSwitch" role="group" aria-label="貴賓室查詢方式">'+
+ [['benefits','卡別與艙等'],['airports','各地貴賓室']].map(([view,label],i)=>'<button type="button" data-lounge-view="'+view+'" aria-pressed="'+(!!i===mode)+'" aria-controls="lounge-'+view+'">'+label+'</button>').join('')+'</div>';
+ return (codes.length?switcher:'')+'<div id="lounge-benefits" '+(mode?'hidden':'')+'>'+lounges(id)+'</div>'+
+ '<div id="lounge-airports" '+(!mode&&codes.length?'hidden':'')+'>'+stationPanel(id,initial)+'</div>';
+}
+function attachStations(id){
+ const panel=$('#panel2'),pick=code=>{
+  if(!stationCodes(id).includes(code))return;
+  $('#airportContent').innerHTML=airportBody(id,code);
+ };
+ $('#detailContent').querySelectorAll('.policyToggle').forEach(btn=>btn.onclick=togglePolicy);
+ $('#detailContent').querySelectorAll('.policyCodes [data-station]').forEach(btn=>{
+  btn.onclick=()=>{
+   $('#detail [data-index="2"]').click();
+   panel.querySelector('[data-lounge-view="airports"]').click();
+   pick(btn.dataset.station);
+   $('#chooseStation').focus({preventScroll:true});
+  };
+ });
+ panel.addEventListener('change',e=>{
+  if(e.target.id!=='chooseStation')return;
+  pick(e.target.value);$('#chooseStation').focus({preventScroll:true});
+ });
+ panel.addEventListener('click',e=>{
+  if(e.target.closest('[data-network-rules]')){
+   panel.querySelector('[data-lounge-view="benefits"]').click();
+   const toggle=panel.querySelector('.policyPart.alliance .policyToggle');
+   if(toggle.getAttribute('aria-expanded')==='false')toggle.click();
+   toggle.focus({preventScroll:true});
+   toggle.scrollIntoView({block:'start'});
+   return;
+  }
+  const target=e.target.closest('[data-airport]'),view=e.target.closest('[data-lounge-view]');
+  if(target){
+   pick(target.dataset.airport);
+   panel.querySelector('[data-airport][aria-pressed="true"]').focus({preventScroll:true});
+  }else if(view){
+   for(const b of panel.querySelectorAll('[data-lounge-view]')){
+    b.setAttribute('aria-pressed',String(b===view));$('#'+b.getAttribute('aria-controls')).hidden=b!==view;
+   }
+  }
+ });
+}
+
+const travelTerms=new Map();
+for(const a of listedAirlines){
+ const v=travel[a.id];
+ const luggage=terms([v.scope,...v.summary,...v.cabin.flat(),v.cabinNote,...v.table.flat(),...(v.exception||[]).flat(),v.checked,v.memberBags.scope,...v.memberBags.columns,...v.memberBags.rows.flat(),v.memberBags.note,v.memberBags.carry,...v.bagSources.map(([name])=>name),'行李額度 手提行李 託運行李 baggage carry-on'].join(' '));
+ const access=terms([v.venue,...roomList(a.id).map(roomTerms),...loungeSections.get(a.id).flatMap(p=>[p.title,p.network,p.scope,...(p.groups||[]).map(g=>g.label),...p.rows.flat(),p.note,p.exception]),...v.loungeSources.map(([name])=>name),'貴賓室 攜伴 lounge'].join(' '));
+ const g=findGroup(primary(a));
+ const identity=terms([a.zh,a.en,a.country,regions[a.country],a.code,a.icao,a.port,a.airport,a.aliases,shortNames[a.id],a.keywords,a.parent,a.relation,a.program.name,a.program.tiers,a.program.type,...upgradeTerms(a.program.upgrades),a.program.accountRule,markings[a.id]?.note,a.history.flat().join(' '),g.name,g.en,a.lcc?'低成本航空 廉航 LCC':''].join(' '));
+ travelTerms.set(a.id,[identity,luggage,access]);
+}
+// Match a carrier first when the query joins a name, tier and 行李 without spaces.
+function memberSearch(raw){
+ const q=raw.trim();
+ const suffix=/(?:^|\s*)(晶鑽卡|白金卡|翡翠卡|銀卡|金卡|鑽石卡|金卡會員|銀卡會員|gold|silver|platinum|diamond)$/i;
+ const grade=q.match(suffix);
+ const prefix=grade?q.slice(0,grade.index).trim():q;
+ const carrier=prefix&&listedAirlines.find(a=>[a.zh,a.en,a.code,a.icao,...(shortNames[a.id]||'').split(' '),...a.aliases.split(' ')].some(n=>n&&terms(n)===prefix));
+ return {q:carrier?terms(carrier.code):q,intent:1,member:true};
+}
+// Keep the requested tier when opening a carrier from a qualification search.
+const upgradeSuffix=/(?:會員|會籍|卡級)?\s*(?:升等|晉級|晉升|續卡)(?:門檻|資格|條件|標準)?$/;
+function requestedGrade(scheme){
+ const raw=terms(input.value);
+ if(!raw||!upgradeSuffix.test(raw))return -1;
+ const prefix=raw.replace(upgradeSuffix,'').trim().replace(/會員$/,'');
+ const matches=scheme.cards.map(({name},index)=>({name:terms(name),index}))
+   .filter(card=>prefix.endsWith(card.name)).sort((a,b)=>b.name.length-a.name.length);
+ if(matches.length)return matches[0].index;
+ const grade=prefix.match(/(白金卡|銀卡|金卡|鑽石卡)$/)?.[0];
+ const word=({白金卡:'platinum',銀卡:'silver',金卡:'gold',鑽石卡:'diamond'})[grade];
+ return word?scheme.cards.findIndex(c=>terms(c.name).split(' ').includes(word)):-1;
+}
+function queryInfo(){
+ const raw=terms(input.value);
+ const cross=raw.match(/(跨聯盟|航空夥伴|夥伴航空|夥伴|共用計畫)(?:\s*(?:哩程|里程|點數))?(?:\s*(?:累積|累計))?/);
+ if(cross)return {q:raw.replace(cross[0],' ').trim(),intent:0,cross:true,creditScope:cross[1]};
+ const redemption=raw.match(/(?:哩程|里程)?(?:座艙升等|艙位升等|機票升等|升艙|免費票兌換|免費機票|免費票|酬賓機票|獎勵機票|換票)$|(?:哩程|里程)(?:升等|兌換)$/);
+ if(redemption)return {q:raw.slice(0,redemption.index).trim(),intent:0,award:/升/.test(redemption[0])?'upgrade':'ticket'};
+ const statusBags=/(?:會員|卡別|卡級|會籍|額外)\s*(?:託運)?行李(?:額度|禮遇)?|(?:會員)?行李(?:加額|禮遇)|行李卡別/;
+ if(statusBags.test(raw))return memberSearch(raw.replace(statusBags,' '));
+ if(/(?:金卡|銀卡|白金卡|鑽石卡|晶鑽卡|翡翠卡|gold|silver|platinum|diamond)\s*行李(?:額度)?$/.test(raw))return memberSearch(raw.replace(/行李(?:額度)?$/,''));
+ if(upgradeSuffix.test(raw)){
+  const prefix=raw.replace(upgradeSuffix,'').trim();
+  const request=memberSearch(prefix);
+  if(prefix&&request.q===prefix){
+   for(const a of listedAirlines){
+    const scheme=tierScheme(a),idx=requestedGrade(scheme);
+    if(idx<0)continue;
+    const carrier=prefix.slice(0,-scheme.cards[idx].name.length).trim();
+    if(carrier&&[a.zh,a.en,a.code,a.icao,...(shortNames[a.id]||'').split(' '),...a.aliases.split(' ')].some(n=>n&&terms(n)===carrier)){
+     request.q=terms(a.code);break;
+    }
+   }
+  }
+  return {q:request.q,intent:0,upgrades:true};
+ }
+ const end=raw.match(/手提行李|託運行李|行李額度|貴賓室|攜伴|行李|^託運$|^手提$|\bbaggage\b|\blounge\b/g);
+ const keyword=end?.at(-1)||(nameHint.test(raw)?'貴賓室':'')||(/^(the garden|the star|the club|the infinity|silverkris|貴賓室|環亞|galactic|clubhouse)$/i.test(raw)?'貴賓室':'');
+ const intent=keyword?(/貴賓室|攜伴|lounge/.test(keyword)?2:1):null;
+ // Keep named lounges and fare products searchable in full.
+ const q=raw.replace(/(手提行李|託運行李|行李額度|貴賓室|攜伴|行李|^託運$|^手提$)$/,'').trim();
+ return {q,intent}
+}
+// Directory and service views have different coverage. Search remains local to the selected list.
+const archiveGroup={id:'past',name:'停航與歷史',en:'Airline archive',about:'暫停客運、已停止營運或併入其他公司的品牌。'};
+const serviceCarriers=listedAirlines.filter(a=>!introOnly(a));
+const programCarriers=serviceCarriers.concat(catalogAdditions.filter(a=>a.program&&!introOnly(a)));
+// Eligibility belongs to a specific flight → programme pair. Shared accounts
+// can also be looked up from another brand, even outside the major alliances.
+const creditByFlight=new Map(),creditByAccount=new Map();
+const localToday=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Taipei'}).format(new Date());
+const earningRules=[...crossAccruals,...partnerAccruals].filter(r=>!r.until||localToday<=r.until);
+const accountKey=a=>a.program?.name;
+const addRule=(map,key,r)=>{
+ if(!map.has(key))map.set(key,[]);
+ map.get(key).push(r);
+};
+for(const r of earningRules){
+ addRule(creditByFlight,r.fly,r);
+ addRule(creditByAccount,accountKey(profileById.get(r.to)),r);
+}
+const creditCarriers=programCarriers.filter(a=>creditByFlight.has(a.id));
+const creditMode=()=>topic===0&&memberView==='cross'&&!queryInfo().award;
+const creditIntro='依執飛航空列出已查證的合作。請核對班號、航線及訂位艙等。';
+const creditTerms='每航段限選一個計畫。會籍與兌換規則另計。';
+function creditKind(r){
+ if(r.shared)return '共用計畫';
+ return profileById.get(r.fly).alliance&&profileById.get(r.to).alliance?'跨聯盟':'航空夥伴';
+}
+function creditMatches(a,q){
+ const rules=creditByFlight.get(a.id)||[];
+ const direct=creditIdentities.get(q);
+ if(direct&&direct!==a.id)return [];
+ const fields=[...identityFields(a),a.country,regions[a.country],findGroup(primary(a)).name].filter(Boolean);
+ const parts=q.split(/\s+/).filter(Boolean);
+ const scope=queryInfo().creditScope;
+ return rules.filter(r=>{
+  if(creditTarget&&creditTarget!==r.to)return false;
+  if(scope==='跨聯盟'&&creditKind(r)!=='跨聯盟'&&section!=='indie'&&!(direct&&!a.alliance))return false;
+  if(scope==='共用計畫'&&!r.shared)return false;
+  if(direct||!q)return true;
+  const target=profileById.get(r.to);
+  const haystack=terms([...fields,creditPrograms[r.to],target.program.name,r.to==='CX'?'Asia Miles':'',r.limit,r.note].join(' '));
+  return parts.every(word=>{
+   if(word.length===2&&profileById.has(word.toUpperCase()))return terms(a.code)===word;
+   return haystack.includes(word);
+  });
+ });
+}
+function creditHeader(rows,q){
+ const count=rows.reduce((n,a)=>n+creditMatches(a,q).length,0);
+ const opts=Object.entries(creditPrograms).filter(([id])=>earningRules.some(r=>r.to===id)).sort((a,b)=>collator.compare(a[1],b[1])).map(([id,name])=>
+  '<option value="'+id+'"'+(creditTarget===id?' selected':'')+'>'+esc(name)+'</option>').join('');
+ return '<div class="creditTools"><label for="creditTarget">累積到</label><span class="airportPick">'+icon('card')+
+  '<select id="creditTarget"><option value="">全部會員計畫</option>'+opts+'</select>'+icon('down')+'</span>'+
+  '<span class="creditCount" role="status">'+count+' 組累積規則</span></div>'+
+  '<p class="creditHint">'+creditIntro+creditTerms+'</p>';
+}
+function creditSource(r){
+ const link=(url,guide)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+
+  esc(profileById.get(r.fly).zh+'累積至'+creditPrograms[r.to]+'的'+guide)+'">'+guide+'</a>';
+ return link(r.url,r.url.includes('.pdf')?'官網規則（PDF）':'官網規則')+(r.more?' '+link(r.more,r.moreLabel):'');
+}
+// Keep these disclosures outside the airline button so they never open a profile.
+function creditPreview(a,show=false){
+ const choices=creditByFlight.get(a.id);
+ if(!choices){
+  if(primary(a)!=='indie'||a.program?.name==='未設飛行常客計畫')return '';
+  return '<p class="earnPending">其他可累積的會員計畫尚待確認</p>';
+ }
+ const first=creditKind(choices[0]);
+ const mixed=choices.some(r=>creditKind(r)!==first);
+ const badge=mixed?'航空夥伴':first;
+ const prompt=badge==='共用計畫'?'哩程累積到':'哩程也可累積到'+(choices.length>1?'（擇一）':'');
+ return '<div class="earnInline" role="group" aria-label="'+esc('搭乘'+a.zh+'可累積的會員計畫')+'">'+
+  '<div class="earnCaption"><span class="creditBadge">'+badge+'</span>'+prompt+'</div>'+
+  '<div class="earnChoices">'+choices.map(r=>{
+   const dest=profileById.get(r.to),group=primary(dest);
+   const plan=creditPrograms[r.to];
+   const kind=creditKind(r);
+   const marker=mixed&&kind!=='航空夥伴'?'<small class="earnScope">'+kind+'</small>':'';
+   return '<details class="earnChoice"'+(show?' open':'')+'>'+
+    '<summary aria-label="'+esc(a.zh+'可累積到'+plan+'，'+r.limit+'，查看條件')+'">'+
+    '<span class="earnName">'+icon(r.shared?'card':group)+'<strong>'+esc(plan)+marker+'</strong></span>'+
+    '<span class="earnWhen">'+esc(r.limit)+'</span>'+icon('down')+'</summary>'+
+    '<div class="earnTerms"><p>'+esc(r.note)+'</p><div><span>'+esc(r.shared?'共用會員帳戶':findGroup(group).name)+'</span>'+creditSource(r)+'</div></div></details>';
+  }).join('')+'</div></div>';
+}
+function creditLine(r,incoming=false){
+ const other=profileById.get(incoming?r.fly:r.to),group=primary(other);
+ const name=incoming?other.zh+' '+other.code:creditPrograms[r.to];
+ const label=r.shared?'共用計畫':findGroup(group).name;
+ return '<div class="creditLine"><div class="creditTitle">'+icon(r.shared?'card':group)+
+  '<strong>'+esc(name)+'</strong><span class="creditAlliance">'+esc(label)+'</span></div>'+
+  '<p><span class="creditLimit">'+esc(r.limit)+'</span>'+esc(r.note)+' '+creditSource(r)+'</p></div>';
+}
+function creditEntry(a,q){
+ return '<section class="creditEntry"><button type="button" class="creditCarrier" data-code="'+a.id+'" aria-haspopup="dialog">'+indexMark(a)+
+  '<span>'+esc(a.zh)+' <span class="bagCode">'+esc(a.code)+'</span></span><span class="open">'+icon('add')+'</span></button>'+
+  '<div class="creditDestinations">'+creditMatches(a,q).map(r=>creditLine(r)).join('')+'</div></section>';
+}
+function incomingCredit(a,show=false){
+ if(!a.program||introOnly(a)||primary(a)==='past')return '';
+ const incoming=(creditByAccount.get(accountKey(a))||[]).filter(r=>r.fly!==a.id);
+ if(!incoming.length)return '';
+ const account=creditPrograms[incoming[0].to];
+ return '<details class="creditDetails"'+(show?' open':'')+'><summary>'+
+  '<span>哪些航班能累積到 '+esc(account)+'？</span>'+icon('down')+'</summary>'+
+  incoming.map(r=>creditLine(r,true)).join('')+'<p class="creditHint">'+creditTerms+'</p></details>';
+}
+function creditDetails(a,show=false){
+ return creditPreview(a,show)+incomingCredit(a,show);
+}
+function brandIntro(content){
+ return content?'<details class="brandIntro"><summary>品牌介紹'+icon('down')+'</summary>'+content+'</details>':'';
+}
+function familyOpen(id,filtered){
+ if(filtered||creditMode())return true;
+ if(topic===3&&section==='all')return expandedBrands.has(id);
+ return !closed.has(id);
+}
+
+const brandScope=()=>topic===3&&brandView==='past';
+const activeList=()=>topic===3?directoryBrands:
+  creditMode()?creditCarriers:
+  topic===0&&memberView==='program'&&!queryInfo().award?programCarriers:serviceCarriers;
+const mainPort=a=>a.category?a.port:[a.port,a.airport].filter(Boolean).join(' · ');
+const needsDirectoryProfile=a=>Boolean(a.category)||introOnly(a);
+const identityFields=a=>[a.zh,a.en,a.code,a.icao,a.display,...(a.aliases||'').split(' '),...(shortNames[a.id]||'').split(' ')].filter(Boolean).map(terms);
+// Resolve aliases against eligible operators first (澳航 can mean QF or NX).
+const creditIdentities=new Map();
+for(const a of [...creditCarriers,...directoryBrands]){
+ for(const key of identityFields(a))if(!creditIdentities.has(key))creditIdentities.set(key,a.id);
+}
+function brandSearch(rows,q){
+ const data=rows.filter(a=>matchGroup(a,section)&&(!sel.value||a.country.split('／').includes(sel.value)));
+ if(!q)return data;
+ // Give an airline's own identifier precedence over references in other brands' stories.
+ const parent=formerOperators.get(q.toUpperCase());
+ if(topic===3&&parent)return data.filter(a=>a.id===parent);
+ const direct=data.filter(a=>[a.zh,a.en,a.code,a.icao,a.display].filter(Boolean).some(s=>terms(s)===q));
+ if(direct.length)return direct;
+ const named=data.filter(a=>identityFields(a).includes(q));
+ if(named.length)return named;
+ const samePlace=data.filter(a=>a.country.split('／').some(c=>terms(c)===q));
+ if(samePlace.length)return samePlace;
+ const parts=q.split(/\s+/);
+ return data.filter(a=>{
+  const g=findGroup(primary(a))||archiveGroup;
+  const basic=regionalIntroductions[a.id];
+  const haystack=terms([a.zh,a.en,a.aliases,shortNames[a.id],a.country,regions[a.country],a.code,a.display,a.icao,
+   mainPort(a),g.name,g.en,primary(a)==='low'?'廉航 LCC 低成本':'',a.status,markings[a.id]?.note,
+   basic?.story||a.story,a.tag,a.parent,a.history?.flat().join(' '),
+   topic===3?regionalOperators[a.id]?.terms.join(' '):'',
+   introOnly(a)?'品牌簡介':a.program?.name,a.program?.note,a.service?.join(' ')].join(' '));
+  return parts.every(p=>haystack.includes(p));
+ });
+}
+function findRows(){
+ const {q,award}=queryInfo();
+ // An old local airline ID can also be an active ICAO designator, e.g. AMX.
+ if(localOnlyIds.has(q.toUpperCase())&&!directoryBrands.some(a=>a.icao===q.toUpperCase()))return [];
+ if(topic===3)return brandSearch(brandScope()?archivedBrands:activeList(),q);
+ if(creditMode())return creditCarriers.filter(a=>matchGroup(a,section)&&
+  (!sel.value||a.country.split('／').includes(sel.value))&&creditMatches(a,q).length);
+ const queried=directBrand(q);
+ if(queried&&introOnly(queried)&&identityFields(queried).includes(q))return [];
+ if(formerOperators.has(q.toUpperCase()))return [];
+ const rows=serviceRows();
+ if(topic!==0||award||memberView==='upgrade')return rows;
+ const more=brandSearch(catalogAdditions.filter(a=>a.program&&!introOnly(a)),q);
+ const exact=q&&more.filter(a=>[a.zh,a.en,a.code,a.display].filter(Boolean).map(terms).includes(q));
+ if(exact?.length)return exact;
+ // Keep a carrier nickname from matching unrelated programme descriptions.
+ if(q&&rows.some(a=>identityFields(a).includes(q)))return rows;
+ return rows.concat(more);
+}
+function brandViews(){
+ if(section!=='all')return '';
+ const tab=(key,label)=>'<button type="button" data-catalog="'+key+'" aria-pressed="'+(brandView===key)+'">'+label+'</button>';
+ return '<div class="bagSwitcher catalogSwitch"><div class="bagSwitch" role="group" aria-label="品牌範圍">'+
+  tab('live','現役品牌')+tab('past','停航與歷史')+'</div>'+
+  (brandScope()?'<span>另列停航、合併與暫停客運的品牌。</span>':'')+'</div>';
+}
+function indexMark(a){
+ if(!a.category)return tail(a);
+ return '<span class="tail directoryMark '+a.category+'" aria-hidden="true">'+icon(a.category)+'</span>';
+}
+function directoryRow(a){
+ const operator=topic===3&&formerOperators.get(terms(input.value).toUpperCase())===a.id;
+ const note=operator?'區域航班承運資訊':topic===0?a.program.name:a.status||mainPort(a);
+ const brief=introOnly(a)?'<span class="shortTag">簡介</span>':'';
+ return '<button type="button" class="entry directoryRow" data-code="'+a.id+'" aria-haspopup="dialog">'+indexMark(a)+
+  '<span class="names"><b>'+esc(a.zh)+'</b><small lang="en">'+esc(a.en)+'</small></span>'+
+  '<span class="planName">'+esc(note)+brief+'</span><span class="place">'+icon('pin')+esc(a.country)+'</span>'+
+  '<span class="codes">'+(a.code?'<b>'+esc(a.code)+'</b>':'')+
+  (a.icao&&a.id!=='QL'?'<small>'+esc(a.icao)+'</small>':'')+'</span><span class="open">'+icon('add')+'</span></button>'+creditPreview(a)+
+  (topic===0||primary(a)==='indie'?incomingCredit(a):'');
+}
+function directoryProfile(a){
+ const b=regionalIntroductions[a.id],simple=introOnly(a),group=findGroup(primary(a))||archiveGroup;
+ const title='<div class="profile"><div class="brandName"><h2 id="modalTitle">'+esc(a.zh)+'</h2><p lang="en">'+esc(a.en)+'</p></div>'+
+  (a.category?indexMark(a):brandMark(a))+'</div>';
+ const geography=[a.country,a.status||group.name,a.code&&a.id!=='QL'?a.code:'',a.icao&&a.id!=='QL'?a.icao:''].filter(Boolean);
+ const info='<div class="geoLine">'+geography.map(s=>'<span>'+esc(s)+'</span>').join('')+'</div>'+
+  '<div class="portLine">'+icon('pin')+esc(mainPort(a))+'</div>';
+ const intro=brandIntro('<p class="storyText">'+esc(b?.story||a.story)+'</p>');
+ const plan=a.program&&!simple?'<section class="programIntro"><span>會員制度</span><h3>'+esc(a.program.name)+'</h3><p>'+esc(a.program.note)+'</p></section>':'';
+ const service=a.service&&!simple?'<section class="programIntro"><h3>'+esc(a.service[0])+'</h3><p>'+esc(a.service[1])+'</p></section>':'';
+ const history=a.history?'<ol class="timeline">'+a.history.map(([year,line])=>'<li><time>'+esc(year)+'</time><p>'+esc(line)+'</p></li>').join('')+'</ol>':'';
+ const follow=a.id==='OZ'?'<a class="nextBrand" href="?topic=brand&amp;airline=KE">查看大韓航空 →</a>':'';
+ popup(title+'<div class="pane directoryPane">'+info+(topic===0?plan+intro:intro+plan)+creditDetails(a,creditMode())+service+follow+history+
+  refs([...(b?.sources||[]),...a.sources],'資料來源')+'</div><p class="asof">資料更新　2026.12.18</p>');
+}
+function chooseBrandView(key){
+ brandView=key;expandedBrands.clear();closed.clear();sel.value='';input.value='';render();
+ $('#groups [data-catalog][aria-pressed=true]')?.focus({preventScroll:true});
+}
+function directBrand(q){
+ if(!q)return;
+ const available=section==='all'?[...archivedBrands,...directoryBrands]:directoryBrands.filter(a=>matchGroup(a,section));
+ const exact=available.find(a=>[a.zh,a.en,a.code,a.icao,a.display].filter(Boolean).some(s=>terms(s)===q))||
+  available.find(a=>identityFields(a).includes(q));
+ if(exact||q.length<2)return exact;
+ const starts=available.filter(a=>[a.zh,a.en].some(s=>terms(s).startsWith(q)));
+ return starts.length===1?starts[0]:undefined;
+}
+
+
+function serviceRows(){
+ const raw=queryInfo().q,geo=sel.value;
+ const q=topic===2?matchAirport(raw).rest:raw;
+ const base=serviceCarriers.filter(a=>matchGroup(a,section)&&(!geo||a.country.split('／').includes(geo))&&
+  (topic!==2||!airport||stationCodes(a.id).includes(airport)));
+ if(!q)return base;
+ if(topic===2&&q.length>1){
+  const exactName=base.filter(a=>roomList(a.id).some(r=>(!airport||r.code===airport)&&(terms(r.name)===q||terms(r.name).startsWith(q+' 北極星'))));
+  if(exactName.length)return exactName;
+  const matching=base.filter(a=>roomList(a.id).some(r=>(!airport||r.code===airport)&&roomTerms(r).includes(q)));
+  if(matching.length&&(nameHint.test(q)||q.startsWith('the ')||/lounge|club|貴賓室|旗艦|櫻花|銀刃/.test(q)))return matching;
+ }
+ if(q.startsWith('the ')&&listedAirlines.some(a=>travelTerms.get(a.id)[2].includes(q)))return base.filter(a=>travelTerms.get(a.id)[2].includes(q));
+ const byIdentity=a=>[a.zh,a.en,a.code,a.icao,a.airport,...a.aliases.split(' '),...(shortNames[a.id]||'').split(' '),...a.country.split('／')].some(v=>terms(v)===q);
+ if(listedAirlines.some(byIdentity))return base.filter(byIdentity);
+ const exactProgram=base.filter(a=>terms(a.program.name)===q);
+ if(exactProgram.length)return exactProgram;
+ const phrase=base.filter(a=>travelTerms.get(a.id).some(field=>field.includes(q)));
+ if(phrase.length&&q.includes(' '))return phrase;
+ const parts=q.split(/\s+/);
+ const code=parts.find(part=>part.length===2&&listedAirlines.some(a=>terms(a.code)===part));
+ return base.filter(a=>{
+  if(code&&terms(a.code)!==code)return false;
+  const fields=travelTerms.get(a.id);
+  return parts.every(w=>fields.some(t=>t.includes(w)))
+ });
+}
+function openTopic(a){
+ if(topic===3)return 4;
+ if(topic||memberView!=='program')return topic;
+ const {q}=queryInfo();
+ if(!q)return 0;
+ const fields=travelTerms.get(a.id);
+ if(fields[0].includes(q))return 0;
+ if(fields[2].includes(q))return 2;
+ if(fields[1].includes(q))return 1;
+ const unmatched=q.split(/\s+/).filter(part=>!fields[0].includes(part));
+ if(!unmatched.length)return 0;
+ if(unmatched.every(w=>fields[2].includes(w)))return 2;
+ if(unmatched.every(w=>fields[1].includes(w)))return 1;
+ return 0;
+}
+// Keep the amount and unit on the same line. Other text can wrap in small cells.
+function bagText(value){
+ return esc(value).replace(/(\d+(?:\.\d+)?)(?: × (\d+))? (kg|磅|件|cm|英吋)/g,
+  (_,count,weight,unit)=>count+(weight?'&nbsp;×&nbsp;'+weight:'')+'&nbsp;'+unit);
+}
+const memberBagGuide='「+」是額外額度，「共」已含機票原有額度。計重與計件依航線擇一，兩者不可相加。';
+function bagViews(){
+ const tab=(key,label,on)=>'<button type="button" data-bagview="'+key+'" aria-pressed="'+on+'">'+label+'</button>';
+ return '<div class="bagSwitcher"><div class="bagSwitch" role="group" aria-label="行李比較方式">'+
+  tab('ticket','機票行李',!showMemberBags)+tab('member','會員行李',showMemberBags)+'</div>'+
+  '<span>'+(showMemberBags?memberBagGuide:'經濟艙常見票種與航線。點選航空公司查看各艙等額度。')+'</span></div>';
+}
+function gradeIndex(a,label){
+ const names=tierScheme(a).cards.map(c=>c.name);
+ const alias={'KrisFlyer 菁英銀卡':'Elite Silver','KrisFlyer 菁英金卡':'Elite Gold','Diamond':'Diamond Medallion','Premier Gold':'Gold','Premier Platinum':'Platinum','Premier 1K':'1K','菁英虎':'菁英虎 tigerexpert','尊榮虎':'尊榮虎 tigerprime'};
+ return names.indexOf(names.includes(label)?label:alias[label]);
+}
+function memberAmount(value,baseKg){
+ if(baseKg&&/^\+\d+ kg$/.test(value)){
+  const total=baseKg+parseInt(value,10);
+  return '<span class="amount added">'+bagText(value)+'<small class="inclTotal">共 '+total+'&nbsp;kg</small></span>';
+ }
+ const match=value.match(/^(共 |\+)(\d+) 件 × (\d+) (kg|磅)$/);
+ const cls=value.startsWith('+')?'added':value.startsWith('共')?'total':'other';
+ const amount=match?'<span>'+match[1]+match[2]+'&nbsp;件</span> <small>每件 '+match[3]+'&nbsp;'+match[4]+'</small>':bagText(value);
+ return '<span class="amount '+cls+'">'+amount+'</span>';
+}
+function memberBagTable(a,options={}){
+ const {scope,rows,columns,note,carry,rowHeading,baseKg}=travel[a.id].memberBags;
+ const label=esc(a.zh+'會員行李額度 · '+scope);
+ const gradeAttr=name=>{
+  if(!options.highlight)return '';
+  const i=gradeIndex(a,name);
+  return i<0?'':' data-bag-grade="'+i+'"'+(i===1?' aria-current="true"':'');
+ };
+ const heading=options.directory?'':'<div class="statusScope">'+esc(scope)+'</div>';
+ const header='<th scope="col">'+esc(rowHeading||'會員卡級')+'</th>'+columns.map(c=>'<th scope="col"'+(rowHeading?gradeAttr(c):'')+'>'+esc(c)+'</th>').join('');
+ const body=rows.map(([name,...vals],rowIndex)=>{
+  const qualifier=vals.length>columns.length?vals.pop():'';
+  const who=esc(name).replace(/([A-Za-z]{9,})/g,'<span class="statusWord">$1</span>').replace(/(菁英[金銀]卡)/g,'<span class="statusTitle">$1</span>');
+  return '<tr'+(!rowHeading?gradeAttr(name):'')+'><th scope="row">'+who+(qualifier?'<small>'+bagText(qualifier)+'</small>':'')+'</th>'+
+   vals.map((value,i)=>'<td'+(rowHeading?gradeAttr(columns[i]):'')+'>'+memberAmount(value,baseKg?.[rowIndex])+'</td>').join('')+'</tr>';
+ }).join('');
+ const table=body?'<table class="statusMatrix c'+columns.length+'" aria-label="'+label+'"><thead><tr>'+header+'</tr></thead><tbody>'+body+'</tbody></table>':'';
+ const notes=(note?'<p class="bagFine">'+bagText(note)+'</p>':'')+(carry?'<p class="bagFine"><b>手提行李</b> '+bagText(carry)+'</p>':'');
+ return '<div class="statusCompare">'+heading+table+notes+'</div>';
+}
+function memberBagEntry(a){
+ const b=travel[a.id].memberBags;
+ return '<section class="loungeEntry statusEntry" data-code="'+a.id+'"><button type="button" class="loungeHeading" aria-haspopup="dialog" aria-label="查看'+esc(a.zh)+'會員行李額度">'+tail(a)+
+  '<span class="loungeTitle"><b>'+esc(a.zh)+' <span class="bagCode">'+esc(a.code)+'</span></b><span>'+esc(b.scope)+'</span></span>'+
+  '<span class="open">'+icon('add')+'</span></button>'+memberBagTable(a,{directory:true})+'</section>';
+}
+function memberBagDetails(a){
+ return '<details class="memberBags"><summary>會員行李額度'+icon('down')+'</summary><div class="accessPanel">'+
+  memberBagTable(a,{highlight:true})+'<button type="button" data-bags-tab>查看機票行李與資料來源</button></div></details>';
+}
+function baggageList(list,group){
+ if(showMemberBags)return '<div class="list">'+list.map(memberBagEntry).join('')+'</div>';
+ const label=(id,title)=>'<span class="bagLabel">'+icon(id)+title+'</span>';
+ const carry=label('carry','手提行李'),checked=label('case','免費託運');
+ const cell=(heading,amount,detail)=>'<td><span class="narrowLabel" aria-hidden="true">'+heading+'</span>'+
+  '<b>'+bagText(amount)+'</b><small>'+bagText(detail)+'</small></td>';
+ const body=list.map(a=>{
+  const v=travel[a.id], [scope,hand,handInfo,hold,holdInfo]=v.summary;
+  const warning=v.warning?'<span class="bagAlert">'+esc(v.warning)+'</span>':'';
+  return '<tr data-code="'+a.id+'"><th scope="row">'+
+   '<button type="button" class="bagAirline" aria-describedby="route-'+a.id+'" aria-haspopup="dialog" aria-label="查看'+esc(a.zh)+'行李額度">'+
+   tail(a)+'<span class="bagIdentity"><span class="bagTitle">'+esc(a.zh)+' <span class="bagCode">'+esc(a.code)+'</span></span>'+
+   '<span class="bagRoute" id="route-'+a.id+'">'+esc(scope)+'</span></span><span class="open">'+icon('add')+'</span></button>'+warning+
+   '</th>'+cell(carry,hand,handInfo)+cell(checked,hold,holdInfo)+'</tr>';
+ }).join('');
+ return '<table class="bagCompare" aria-label="'+esc(group.name)+'行李額度比較"><thead><tr>'+
+  '<th scope="col">航空公司與適用範圍</th><th scope="col">'+carry+'</th><th scope="col">'+checked+'</th>'+
+  '</tr></thead><tbody>'+body+'</tbody></table>';
+}
+const guestHelp='攜伴人數不含會員本人。「未列明」表示現有資料未提供名額。';
+function accessMatrix(rows,label,groups){
+ const lines=items=>items.map(([who,where,guests])=>{
+  const style=guests==='未列明'||guests==='不適用'?'unspecified':guests==='限本人'?'noGuest':'withGuest';
+  return '<tr><th scope="row">'+esc(who).replace(/^(綠寶石|藍寶石) (Emerald|Sapphire)$/,'<span class="tierZh">$1</span> $2').replace(/([a-zA-Z]{9,})/g,'<span class="longStatus">$1</span>').replace(/^無限萬哩遊/,'<span class="programPrefix">無限萬哩遊</span><wbr>')+'</th><td>'+esc(where)+'</td><td class="'+style+'">'+
+   esc(guests).replace(/(\d+) (人|名|位|張|歲|次)/g,'$1&nbsp;$2').replace(/，(同班機|同筆訂位|同行程)$/,'<span class="guestCondition">$1</span>')+'</td></tr>';
+ }).join('');
+ const bodies=groups?groups.map(({label,rows})=>
+  '<tbody><tr class="policyGroup"><th scope="rowgroup" colspan="3">'+esc(label)+'</th></tr>'+lines(rows)+'</tbody>'
+ ).join(''):'<tbody>'+lines(rows)+'</tbody>';
+ return '<div class="accessMatrix"><table aria-label="'+esc(label)+'入場與攜伴規定"><thead>'+
+  '<tr><th scope="col">會員／票種</th><th scope="col">入場條件</th><th scope="col">攜伴</th></tr></thead>'+
+  bodies+'</table></div>';
+}
+function loungeTable(a,context){
+ return '<div class="policyStack">'+loungeSections.get(a.id).map((part,i)=>{
+  const uid='policy-'+context+'-'+a.id+'-'+i;
+  const tag=part.network?'<span class="networkLabel">'+icon(part.icon)+esc(part.network)+'</span>':
+   part.groups?'<span class="networkLabel">含外站禮遇</span>':'';
+  const label=part.network?part.network+'・聯盟通則':a.zh+'・'+part.title;
+  const stationLabel=part.network?'指定聯盟館':'查館別';
+  const stations=part.codes.length>0&&part.codes.length<=4?'<div class="policyCodes"><span>'+stationLabel+'</span>'+part.codes.map(code=>
+   '<button type="button" data-station="'+code+'" aria-label="查看'+esc(a.zh+airports[code]+part.title)+'" title="'+esc(airports[code])+'">'+code+'</button>').join('')+'</div>':'';
+  const hint=part.note?'<p class="loungeNote">'+esc(part.note)+'</p>':'';
+  const exception=part.exception?'<p class="policyException"><b>適用例外</b>'+esc(part.exception)+'</p>':'';
+  return '<div class="policyPart '+part.kind+'">'+
+   '<button class="policyToggle" type="button" aria-expanded="false" aria-controls="'+uid+'" aria-label="'+esc(a.zh+'・'+part.title)+'">'+
+   '<strong>'+esc(part.title)+'</strong>'+tag+icon('down')+'</button>'+
+   '<div class="policyBody" id="'+uid+'" hidden><p class="policyScope">'+esc(part.scope)+'</p>'+
+   accessMatrix(part.rows,label,part.groups)+hint+exception+stations+'</div></div>';
+ }).join('')+'</div>';
+}
+function togglePolicy(e){
+ const button=e.target.closest('.policyToggle');
+ if(!button)return false;
+ const pane=document.getElementById(button.getAttribute('aria-controls'));
+ pane.hidden=!pane.hidden;
+ button.setAttribute('aria-expanded',String(!pane.hidden));
+ return true;
+}
+function loungeEntry(a){
+ if(airport)return airportRow(a);
+ return '<section class="loungeEntry" data-code="'+a.id+'">'+
+  '<button type="button" aria-haspopup="dialog" class="loungeHeading" aria-label="查看'+esc(a.zh)+'貴賓室與攜伴規定">'+tail(a)+
+  '<span class="loungeTitle"><b>'+esc(a.zh)+' <span class="bagCode">'+esc(a.code)+'</span></b><span lang="en">'+esc(a.en)+'</span></span>'+
+  '<span class="open">'+icon('add')+'</span></button>'+loungeTable(a,'list')+loungeShortcut(a)+'</section>';
+}
+function awardLinks(a){
+ if(a.awardMode)return '<div class="awardLinks"><a href="awards/?airline='+a.id+'&amp;view=ticket">'+(a.awardMode==='info'?'會員服務說明':'機票兌換方式')+'</a></div>';
+ return '<div class="awardLinks"><a href="awards/?airline='+a.id+'&amp;view=upgrade">座艙升等</a><a href="awards/?airline='+a.id+'&amp;view=ticket">免費票兌換</a></div>';
+}
+function row(a,award){
+ if(creditMode())return creditEntry(a,queryInfo().q);
+ if(topic===3||a.category)return directoryRow(a);
+ if(topic===0&&award){
+  const label=a.awardMode==='info'?'會員服務說明':a.awardMode==='ticket'?'機票兌換方式':award==='ticket'?'免費票兌換':'座艙升等';
+  if(a.awardMode)award='ticket';
+  return '<a class="entry awardRow" href="awards/?airline='+a.id+'&amp;view='+award+'">'+tail(a)+'<span class="names"><b>'+esc(a.zh)+'</b><small>'+esc(a.en)+'</small></span><span class="planName">'+esc(a.program.name)+'</span><span class="readAward">'+label+'</span></a>';
+ }
+ if(topic===2)return loungeEntry(a);
+ if(topic===0&&memberView==='upgrade')return upgradeEntry(a);
+ return '<button class="entry" data-code="'+a.id+'" aria-haspopup="dialog">'+tail(a)+'<span class="names"><b>'+esc(a.zh)+'</b><small lang="en">'+esc(a.en)+'</small></span><span class="planName">'+esc(a.program.name)+'</span><span class="place">'+icon('pin')+esc(a.country)+'</span><span class="codes"><b>'+a.code+'</b><small>'+(a.id==='QL'?'':a.icao)+'</small></span><span class="open">'+icon('add')+'</span></button>'+creditDetails(a)
+}
+$('#topics').addEventListener('click',e=>{
+ const b=e.target.closest('[data-topic]');
+ if(!b)return;
+ if(queryInfo().cross&&b.dataset.topic!=='0')input.value=queryInfo().q;
+ topic=Number(b.dataset.topic);
+ if(topic!==3)brandView='live';
+ if(topic===3&&directBrand(queryInfo().q)?.category==='past')brandView='past';
+ render();
+});
+function render(){
+ options();
+ const menuSource=topic===3?directoryBrands:activeList();
+ document.querySelectorAll('[data-group]').forEach(b=>{
+  const count=menuSource.filter(a=>matchGroup(a,b.dataset.group)).length;
+  b.querySelector('.count').textContent=count;
+ });
+ document.querySelectorAll('[data-topic]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.topic)===topic)));
+ document.querySelectorAll('[data-group]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.group===section));
+ const {award,q}=queryInfo();
+ airport=topic===2?(matchAirport(q).code||selectedAirport):'';
+ const rows=findRows(),current=findGroup(section),query=!!input.value.trim();
+ $('#clear').hidden=!query;$('kbd').hidden=query;
+ $('#heading').textContent=query?'搜尋結果':brandScope()?'停航與歷史':creditMode()&&section==='all'?'執飛航空':current.name;
+ $('#size').textContent=rows.length+(creditMode()?' 家':' 筆');
+ $('#active').hidden=!(query||sel.value);
+ $('#active').innerHTML='<span>'+[section==='all'?'全部分類':current.name,sel.value,query?'「'+esc(input.value.trim())+'」':''].filter(Boolean).join(' · ')+'</span><button type="button" id="reset">清除篩選</button>';
+ const show=brandScope()?[archiveGroup]:section==='all'?groups.slice(1):[current];
+ let content=show.map(g=>{
+  const list=rows.filter(a=>section==='all'?primary(a)===g.id:matchGroup(a,g.id));
+  if(!list.length)return '';
+  return '<details class="family" data-id="'+g.id+'" '+(familyOpen(g.id,query||sel.value)?'open':'')+'><summary>'+icon(g.id)+'<span class="famtitle">'+g.name+'</span><span class="fameng" lang="en">'+g.en+'</span><span class="famcount">'+(g.id==='one'&&list.length===16?'15 成員 · ':'')+list.length+' 筆</span>'+icon('down')+'</summary>'+(section!=='all'?'<p class="intro">'+g.about+(g.link?' <a href="'+g.link+'" target="_blank" rel="noopener noreferrer">參考來源</a>':'')+'</p>':'')+(topic===1?baggageList(list,g):'<div class="list">'+list.map(a=>row(a,award)).join('')+'</div>')+'</details>';
+ }).join('');
+ if(topic===2)content=loungeSearchHeader()+(content||'<div class="empty"><b>這個範圍未收錄相符的館別</b><p>可換一座機場，或取消機場篩選查看航空公司的官方查詢入口。</p><button type="button" id="showAll">顯示全部航空公司</button></div>');
+ if(topic===1)content=bagViews()+content;
+ if(creditMode())content=creditHeader(rows,q)+(content||'<div class="empty"><b>目前沒有符合的夥伴累積資料</b><p>尚未收錄的組合，請向會員計畫確認。</p><button type="button" id="showAll">清除篩選</button></div>');
+ if(topic===0)content=(award&&rows.length?'<div class="awardIntro">選擇航空公司查看'+(award==='ticket'?'免費票兌換':'座艙升等')+'規則</div>':membershipViews())+content;
+ if(topic===3)content=brandViews()+(content||'<div class="empty"><b>這個範圍內沒有符合的品牌</b><p>圖鑑選列主要區域與國際客運航空，可改用航空公司名稱或代碼查詢。</p><button type="button" id="showAll">顯示全部航空公司</button></div>');
+ if(topic===0&&!creditMode()&&!rows.length)content+='<div class="empty"><b>沒有符合條件的會員資料</b><button type="button" data-browse>查詢品牌介紹</button></div>';
+ if(topic===1&&!rows.length)content+='<div class="empty"><b>沒有符合條件的行李資料</b><button type="button" data-browse>查詢品牌介紹</button></div>';
+ $('#groups').innerHTML=content||'<div class="empty"><b>這個範圍內沒有符合的航空公司</b><p>可改用會員計畫、航空公司名稱或代碼，也可以清除分類限制。</p><button type="button" id="showAll">顯示全部航空公司</button></div>';
+}
+$('#groups').addEventListener('change',e=>{
+ if(e.target.id==='creditTarget'){
+  creditTarget=e.target.value;
+  render();$('#creditTarget').focus({preventScroll:true});return;
+ }
+ if(e.target.id!=='airportFilter')return;
+ selectedAirport=e.target.value;closed.clear();
+ const match=matchAirport(queryInfo().q);
+ if(match.code)input.value=match.rest;
+ render();$('#airportFilter').focus({preventScroll:true});
+});
+function choose(id){section=id;brandView='live';selectedAirport='';closed.clear();expandedBrands.clear();if(id==='all')creditTarget='';input.value='';sel.value='';options();render()}
+$('#menu').addEventListener('click',e=>{let b=e.target.closest('[data-group]');if(b){choose(b.dataset.group);if($('.controls').getBoundingClientRect().top<0) $('main').scrollIntoView({block:'start'})}});
+$('#groups').addEventListener('click',e=>{
+ if(togglePolicy(e))return;
+ const viewKey=e.target.closest('[data-catalog]');
+ if(viewKey)return chooseBrandView(viewKey.dataset.catalog);
+ if(e.target.closest('[data-browse]')){topic=3;input.value=queryInfo().q;brandView=directBrand(input.value)?.category==='past'?'past':'live';render();return}
+ const memberButton=e.target.closest('[data-memberview]');
+ if(memberButton){
+  if(queryInfo().cross)input.value=queryInfo().q;
+  if(memberView!==memberButton.dataset.memberview)creditTarget='';
+  memberView=memberButton.dataset.memberview;
+  render();
+  $('#groups [data-memberview][aria-pressed=true]')?.focus({preventScroll:true});
+  return;
+ }
+ const view=e.target.closest('[data-bagview]');
+ if(view){
+  showMemberBags=view.dataset.bagview==='member';
+  render();
+  $('#groups [data-bagview][aria-pressed=true]')?.focus({preventScroll:true});
+  return;
+ }
+ let b=e.target.closest('[data-code]'),sum=e.target.closest('summary');if(b)openAirline(b.dataset.code,topic===2?(e.target.closest('[data-station]')?.dataset.station||airport||queryRooms(b.dataset.code)[0]?.code):'');else if(sum?.parentElement.matches('.family')){
+  const el=sum.parentElement,id=el.dataset.id;
+  if(input.value.trim()||sel.value||creditMode())return;
+  if(topic===3&&section==='all')el.open?expandedBrands.delete(id):expandedBrands.add(id);
+  else el.open?closed.add(id):closed.delete(id);
+ }else if(e.target.closest('#showAll'))choose('all')
+});
+$('#active').addEventListener('click',e=>{if(e.target.closest('#reset')){choose('all');input.focus({preventScroll:true})}});
+$('#clear').onclick=()=>{input.value='';selectedAirport='';render();input.focus()};
+input.oninput=()=>{
+ const {q,intent,member,upgrades,cross}=queryInfo();
+ if(cross){
+  if(!creditMode())creditTarget='';
+  topic=0;memberView='cross';brandView='live';render();return;
+ }
+ const match=matchAirport(q);
+ const parent=formerOperators.get(q.toUpperCase());
+ if(intent===null&&parent){
+  topic=3;brandView='live';selectedAirport='';
+  if(!matchGroup(profileById.get(parent),section))section='all';
+  if(sel.value&&profileById.get(parent).country!==sel.value)sel.value='';
+ }
+ const brand=directBrand(q);
+ if(match.code&&match.rest&&intent===null&&!brand)topic=2;
+ if(intent===null&&brand){
+  if(brand.category==='past'){topic=3;brandView='past'}
+  else if(needsDirectoryProfile(brand)&&!creditMode()&&(topic!==0||!brand.program||introOnly(brand)||memberView!=='program')){topic=3;brandView='live'}
+  else if(brandView==='past')brandView='live';
+ }
+ if(intent===null&&q&&topic===3&&section==='all'&&!brand){
+  const historical=brandSearch(archivedBrands,q).length>0;
+  if(!historical)brandView='live';
+  else if(!brandSearch(directoryBrands,q).length)brandView='past';
+ }
+ if(!q&&intent===null&&topic===3&&brandView==='past'&&!input.value)brandView='live';
+ if(upgrades)memberView='upgrade';
+ if(intent!==null){topic=intent;brandView='live'}
+ if(intent===null&&topic===3&&q&&!brand&&!brandSearch(directoryBrands,q).length&&!brandSearch(archivedBrands,q).length){
+  if(serviceCarriers.some(a=>travelTerms.get(a.id)[2].includes(q))&&q.length>2)topic=2;
+  else if(serviceCarriers.some(a=>travelTerms.get(a.id)[0].includes(q)))topic=0;
+ }
+ if(member)showMemberBags=true;
+ else if(intent===1&&/(手提|託運|機票)行李/.test(terms(input.value)))showMemberBags=false;
+ render();
+};
+sel.onchange=render;
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!dlg.open&&e.target!==input&&!e.metaKey&&!e.ctrlKey&&!e.altKey){e.preventDefault();input.focus()}});
+function popup(s){$('#detailContent').innerHTML=s;dlg.showModal();dlg.scrollTop=0;document.body.classList.add('locked')}
+// Ordered tiers keep the programme's own spelling. Other products are described separately.
+function tierScheme(a){
+ const [main,extra]=a.program.tiers.split(/，(?=另設|另有)/);
+ const names=main.split(/\s*→\s*/);
+ if(names.length<2)return {cards:[],extra:''};
+ const namedTones={
+  silver:'silver',plata:'silver','銀卡':'silver','silver+':'pewter',gold:'gold',oro:'gold','金卡':'gold',
+  bronze:'bronze',platinum:'platinum',platino:'platinum','白金卡':'platinum','鉑金卡':'platinum',
+  diamond:'midnight',diamante:'midnight','鑽石卡':'midnight','晶鑽卡':'midnight',black:'onyx','黑鑽卡':'onyx',
+  blue:'ocean',red:'red',burgundy:'red','綠卡':'green',emerald:'green','翡翠卡':'green',
+  titanium:'titanium',sapphire:'ocean',crystal:'silver','華夏卡':'pearl'
+ };
+ const schemes={
+  COSMILE:['pearl','marine','bronze','onyx'],
+  'Miles & More':['pearl','silver','gold','onyx'],
+  'KrisFlyer':['midnight','silver','gold'],
+  'SKYPASS':['pearl','ocean','marine','midnight'],
+  'Royal Club':['bronze','silver','gold','titanium'],
+  'tigerclub':['pearl','onyx'],
+  'EGYPTAIR Plus':['ocean','silver','gold','titanium','platinum'],
+  'Aeroplan':['pearl','ocean','silver','gold','titanium','onyx']
+ };
+ const defaults={2:['pearl','midnight'],3:['pearl','silver','midnight'],4:['pearl','silver','gold','midnight'],5:['pearl','ocean','silver','gold','midnight'],6:['pearl','ocean','silver','gold','titanium','onyx']};
+ const cards=names.map((name,i)=>{
+  const label=name.toLowerCase();
+  const tone=schemes[a.program.name]?.[i]||namedTones[label]||
+   (/ silver$/.test(label)?'silver':/ gold$/.test(label)?'gold':/^(platinum |platino )/.test(label)?'titanium':null)||
+   defaults[names.length]?.[i]||'midnight';
+  return {name,tone};
+ });
+ return {cards,extra};
+}
+function tierArt(){
+ // Fine curved engraving, a flight path and a plane, all decorative.
+ const lines=Array.from({length:18},(_,i)=>'<path d="M'+(39+i*4)+' -8 C '+(124+i*2)+' '+(13+i*1.4)+' '+(99+i*2.9)+' '+(62+i*.75)+' '+(191+i*1.5)+' '+(79+i*1.4)+'"/>').join('');
+ return '<svg class="engraving" aria-hidden="true" viewBox="0 0 180 100" preserveAspectRatio="none" fill="none">'+
+  '<g stroke="currentColor" stroke-width=".54" opacity=".37">'+lines+'</g>'+
+  '<path d="M-8 65 Q55 20 142 28" stroke="currentColor" stroke-width=".95" stroke-dasharray="2 3.1" opacity=".69"/></svg>'+
+  '<svg class="wing" viewBox="0 0 32 32" aria-hidden="true"><path d="M29.9 16c0-1.3-2.1-2.1-4.2-2.1l-7.4-.2L11.1 2.2H8.5l3.6 11.6-6.6.6-2.7-3.8H1.2L2.5 16l-1.3 5.4h1.6l2.7-3.8 6.6.6-3.6 11.6h2.6l7.2-11.5 7.4-.2c2.1 0 4.2-.8 4.2-2.1Z" fill="currentColor"/></svg>';
+}
+const tierDecoration=tierArt();
+function membershipViews(){
+ const tab=(key,label)=>'<button type="button" data-memberview="'+key+'" aria-pressed="'+(memberView===key)+'">'+label+'</button>';
+ return '<div class="bagSwitcher"><div class="bagSwitch memberSwitch" role="group" aria-label="會員制度顯示方式">'+
+  tab('program','會員計畫')+tab('upgrade','升等門檻')+tab('cross','夥伴累積')+'</div>'+
+  (memberView==='upgrade'?'<span>依目標卡級查看升等條件。「—」表示該項不適用。</span>':'')+'</div>';
+}
+function upgradeEntry(a){
+ const p=a.program;
+ return '<section class="loungeEntry upgradeEntry" data-code="'+a.id+'">'+
+  '<button type="button" aria-haspopup="dialog" class="loungeHeading" aria-label="查看'+esc(a.zh)+(p.upgrades?'升等門檻':'會籍取得方式')+'">'+tail(a)+
+  '<span class="loungeTitle"><b>'+esc(a.zh)+' <span class="bagCode">'+esc(a.code)+'</span></b><span>'+esc(p.name)+'</span></span>'+
+  '<span class="open">'+icon('add')+'</span></button>'+
+  (p.upgrades?upgradeTable(a,tierScheme(a),false):'<div class="upgradeLine"><b>取得方式</b><span>'+esc(p.accountRule)+'</span></div>')+'</section>';
+}
+function upgradeTable(a,scheme,highlight){
+ const grid=a.program.upgrades;
+ const target=highlight?1:requestedGrade(scheme);
+ const unit=text=>esc(text).replace(/([0-9][0-9,]*) (哩|分|段|班|點|次|個月|天|年|公里|元|XP|UXP)/g,'$1&nbsp;$2');
+ const cell=(value,separator)=>{
+  const [main,...sub]=value.split(separator);
+  const format=part=>unit(part).replace(/(至少|且須|擇一|自營|合格)/g,'<span class="keepUnit">$1</span>');
+  return format(main)+sub.map(part=>'<small>'+format(part)+'</small>').join('');
+ };
+ function matrix(g){
+  const title=g.label||(g.columns.some(c=>c.includes('續卡'))?'升等與續卡':'升等門檻');
+  const head='<div class="upgradeHeader"><b>'+esc(title)+'</b>'+
+    (g.period?'<span>'+unit(g.period)+'</span>':'')+(g.logic?'<strong>'+esc(g.logic)+'</strong>':'')+'</div>';
+  const columns=['目標卡級',...g.columns].map(c=>'<th scope="col">'+cell(c,'｜')+'</th>').join('');
+  const body=g.rows.map(([label,...values])=>{
+   const index=scheme.cards.findIndex(card=>card.name===label);
+   const attr=(highlight&&index>=0?' data-upgrade-grade="'+index+'"':'')+
+    (index>=0&&index===target?' aria-current="true"':'');
+   const mark=index>=0?'<i class="toneKey '+scheme.cards[index].tone+'" aria-hidden="true"></i>':'';
+   const tier=esc(label).replace(/([A-Za-z]{9,})/g,'<span class="statusWord">$1</span>');
+   return '<tr'+attr+'><th scope="row">'+mark+tier+'</th>'+
+    values.map(v=>'<td>'+cell(v,'\n')+'</td>').join('')+'</tr>';
+  }).join('');
+  return head+'<table class="statusMatrix upgradeMatrix c'+g.columns.length+'" aria-label="'+esc(a.zh+' '+title)+'">'+
+    '<thead><tr>'+columns+'</tr></thead><tbody>'+body+'</tbody></table>'+
+    (g.note?'<p class="bagFine">'+unit(g.note)+'</p>':'');
+ }
+ return '<div class="statusCompare upgradeCompare">'+matrix(grid)+(grid.supplement?matrix(grid.supplement):'')+
+  (grid.review?'<div class="review">'+esc(grid.review)+'</div>':'')+'</div>';
+}
+function membershipLevels(a,scheme){
+ const {cards,extra}=scheme,p=a.program;
+ if(!cards.length)return '<section class="account"><h4>帳戶與會籍</h4><p>'+esc(p.tiers)+'</p></section>'+
+  '<div class="upgradeLine"><b>取得方式</b><span>'+esc(p.accountRule)+'</span></div>';
+ const items=cards.map(({name,tone},i)=>{
+  const marks=cards.map((_,idx)=>'<i'+(idx<=i?' class="filled"':'')+'></i>').join('');
+  const label=a.id==='IT'?name.split(' ').map(esc).join('<br>'):esc(name);
+  return '<li><button type="button" class="tier '+tone+'" data-grade="'+i+'" aria-pressed="'+(i===1)+'" aria-controls="upgradeLine">'+
+   tierDecoration+'<span class="tierMarks" aria-hidden="true">'+marks+'</span>'+
+   '<span class="tierName'+(a.id==='JX'?' caps':'')+'">'+label+'</span></button></li>';
+ });
+ return '<section class="levelSection"><div class="levelHeading"><h4>會員級別</h4><span>點選卡片，標示升等條件與行李額度</span></div>'+
+  '<ol role="list" class="tierSet count'+cards.length+'" aria-label="會員級別，由低至高">'+items.join('')+'</ol>'+
+  '<div id="upgradeLine"><div class="entryStatus" hidden><b>'+esc(cards[0].name)+'</b>　'+
+   (a.id==='SA'?'需 3 筆合格的基礎哩程交易。':'此為入門會籍。')+'</div>'+upgradeTable(a,scheme,true)+'</div>'+
+  (extra?'<p class="levelExtra">'+esc(extra)+'。</p>':'')+'</section>';
+}
+function memberAccess(a){
+ return '<details class="memberAccess"><summary>貴賓室與攜伴資格'+icon('down')+'</summary>'+
+  '<div class="accessPanel">'+loungeTable(a,'member')+'<p class="loungeNote">'+guestHelp+'</p>'+
+  '<button type="button" data-lounge-tab>'+ (stationCodes(a.id).length?'查看各地貴賓室與入場規則':'查看貴賓室規則與來源')+'</button></div></details>';
+}
+function membership(a,remark,sharedCount){
+ const p=a.program,scheme=tierScheme(a);
+ const kind=({自有:'自有計畫',共用:'共用計畫'})[p.type]||p.type;
+ const details=(heading,content)=>'<section class="memberNote"><h4>'+heading+'</h4><p>'+esc(content)+'</p></section>';
+ const shared=sharedCount>1?'<button type="button" class="related">查看同一計畫的 '+sharedCount+' 筆資料</button>':'';
+ return '<article class="loyalty"><div class="program"><h3>'+esc(p.name)+'</h3><small>'+esc(kind)+'</small></div>'+
+  creditDetails(a,creditMode())+membershipLevels(a,scheme)+memberBagDetails(a)+memberAccess(a)+
+  (scheme.cards.length?'':'<details class="qualificationDetail"><summary>帳戶與使用條件'+icon('down')+'</summary><p>'+esc(p.qual)+'</p></details>')+
+  details('累積與使用',p.earn)+awardLinks(a)+details('搭機提醒',remark)+shared+'</article>'+refs(p.links,'會員制度來源');
+}
+const refNames=[
+ [/flyon\/status_conditions/,'FLY ON 會籍資格'],[/emirates-skywards-programme-rules/,'會籍條款'],
+ [/united-premier-qualifying-changes/,'2027 年門檻'],[/higher-membership-status-starting-in-2027/,'2027 年升等門檻'],
+ [/requisitos-socios-elite/,'菁英會員資格'],[/ultimallamada/,'外部指南'],[/million-miler/,'Million Miler'],[/faq-revenue-based-sindbad/,'卡級門檻'],[/platino-prime/,'Platino Prime'],[/vietjet-ffp/,'卡級與航班數'],
+ [/status-tiers-explained/,'2027 會員制度'],
+ [/upgrade-and-renewal/,'晉升與續卡標準'],[/mileage-calculator/,'哩程計數器'],[/eva-uni-air/,'國內及國際線換票'],[/member-tiers\?tab=gold/,'金卡規則'],[/member-tiers\?tab=emerald/,'翡翠卡規則'],[/member-tiers\?tab=paragon/,'晶鑽卡規則'],[/china-airlines.com.*member-tiers/,'華夏卡規則'],[/miles\/earning\/flight/,'飛行哩程累積'],[/mandarin-airlines.com.*3b102/,'國內線與企業會員'],[/COSMILE.*page=9$/,'ADVENTURER'],[/COSMILE.*page=10$/,'EXPLORER'],[/COSMILE.*page=11$/,'INSIGHTER'],[/COSMILE.*page=15$/,'酬賓機票'],[/oneskypass/,'韓亞哩程整合'],[/earn-qpoints/,'Qpoints 門檻'],[/loyalty.*membership-tiers|cedarmiles.mea.com.lb/,'航司原表（待核）'],[/dubai[pP]oints|saudiarabiaairports|milescalculator|flyerfolio|upgradedpoints|nerdwallet|doctorofcredit|thepointsguy|taketravelinfo/,'外部指南'],[/iata.org/,'航空代碼'],[/member-tiers|membership-tiers|status-tiers/,'會員級別'],[/tigerclub/i,'tigerclub 回饋辦法'],[/membership-upgrade/,'升等規則'],[/club-jetstar/i,'訂閱條款']
+];
+function refs(links,label){
+ const list=[...new Set(links.filter(Boolean))],seen=new Map();
+ return '<div class="sources"><b>'+esc(label)+'</b>'+list.map((url,i)=>{
+  const u=new URL(url),domain=u.hostname.replace(/^www\./,'');
+  const description=refNames.find(([reg])=>reg.test(url))?.[1];
+  const doc=u.pathname.toLowerCase().includes('.pdf')?' · PDF'+(u.hash.startsWith('#page=')?' '+u.hash.slice(6):''):'';
+  const key=domain+(description?' · '+description:'')+doc;
+  const idx=(seen.get(key)||0)+1;seen.set(key,idx);
+  return '<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(key)+(idx>1?' ('+idx+')':'')+'</a>'
+ }).join('')+'</div>';
+}
+
+function benefitsTable(matrix,label,format=esc){
+ if(!matrix)return '';
+ const [header,...body]=matrix;
+ return '<div class="criteria"><table aria-label="'+esc(label)+'"><thead><tr>'+header.map(cell=>'<th scope="col">'+esc(cell)+'</th>').join('')+'</tr></thead><tbody>'+
+ body.map(([key,...values])=>'<tr><th scope="row">'+esc(key)+'</th>'+values.map(cell=>'<td>'+format(cell)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+}
+function travelLinks(links){
+ return '<div class="sources travelLinks"><b>查閱來源</b>'+links.map(([name,url])=>{
+ const domain=new URL(url).hostname.replace(/^www\./,'');
+ return '<a href="'+esc(url)+'" title="'+esc(domain)+'" target="_blank" rel="noopener noreferrer">'+esc(name)+'</a>'
+ }).join('')+'</div>'
+}
+function bagSection(symbol,title,matrix,note,exception){
+ return '<section class="bagSection"><h3>'+icon(symbol)+esc(title)+'</h3>'+
+  benefitsTable(matrix,title,bagText)+(note?'<p class="tip">'+bagText(note)+'</p>':'')+
+  benefitsTable(exception,'特定航段託運額度',bagText)+'</section>';
+}
+function bags(a,memberFirst=false){
+ const v=travel[a.id];
+ const carry=[['適用項目','件數與限制'],...v.cabin];
+ const general='<div class="scope">'+esc(v.scope)+'</div>'+
+  (v.warning?'<p class="review">'+esc(v.warning)+'</p>':'')+
+  bagSection('carry','手提行李',carry,v.cabinNote)+bagSection('case','託運行李',v.table,v.checked,v.exception);
+ const member='<section class="bagSection statusBlock"><h3>'+icon('card')+'會員行李額度</h3>'+memberBagTable(a)+'</section>';
+ const links=[...new Map([...v.bagSources,...v.memberBags.sources].map(x=>[x[1],x])).values()];
+ return '<article class="travelInfo baggage">'+(memberFirst?member+general:general+member)+
+  '<p class="travelNote">'+(v.table.flat().some(value=>value.includes(' × '))?'計件制以「件數 × 每件限重」表示。':'')+
+  '聯程或共掛班號請核對電子機票的託運額度，手提行李另查實際承運航空公司的規定。</p></article>'+travelLinks(links);
+}
+function lounges(id){
+ const a=airlines.find(item=>item.id===id);
+ const refs=[...travel[id].loungeSources,...loungeSections.get(id).flatMap(part=>part.sources||[])];
+ const unique=[...new Map(refs.map(r=>[r[1],r])).values()];
+ return '<article class="travelInfo lounge">'+loungeTable(a,'card')+
+  '<p class="travelNote">'+guestHelp+'出發前請確認班號、實際承運航空公司與航廈。</p></article>'+travelLinks(unique)
+}
+function openAirline(id,place=''){
+ const a=profileById.get(id);if(!a)return;
+ if(needsDirectoryProfile(a))return directoryProfile(a);
+ const p=a.program;
+ const title='<div class="profile"><div class="brandName"><h2 id="modalTitle">'+esc(a.zh)+'</h2><p lang="en">'+esc(a.en)+'</p></div>'+brandMark(a)+'</div>';
+ const facts=[['國家／地區',a.country],['三大聯盟',a.relation||(a.alliance?findGroup(a.alliance).name:'未加入')],[a.id==='QL'||a.id==='HA'?'訂位班號':'IATA 代碼',a.code],['ICAO 代碼',a.icao],['代表機場',a.port+' · '+a.airport],['分類',a.regional?(a.id==='QL'?'區域營運品牌':'區域航空'):a.lcc?'低成本航空':a.alliance?'聯盟成員':'獨立航空']];
+ if(a.parent)facts.push(['所屬集團',a.parent]);
+ const note=({HA:'舊代碼 HA、HAL 供歷史查詢。現使用 AS 班號，由阿拉斯加航空營運並保留原品牌。',KE:'原韓亞航空（OZ）已併入大韓航空。會員資料請參閱 SKYPASS。'})[id];
+ const operator=regionalOperators[id];
+ const operatingNote=operator?'<article class="programIntro"><h3>區域航班承運資訊</h3><p>'+esc(operator.text)+'</p></article>':'';
+ const basic='<dl>'+facts.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>'+operatingNote+
+  brandIntro(a.story?'<article>'+(a.tag?'<h3>'+esc(a.tag)+'</h3>':'')+'<p>'+esc(a.story)+'</p></article>':'')+
+  creditDetails(a)+fieldNote(a)+(note?'<p class="lead">'+esc(note)+'</p>':'')+refs([a.registry,a.parentSource,...a.sources.slice(0,1),...(operator?.sources||[])],'代碼與資料來源');
+ const shared=serviceCarriers.filter(b=>b.program.name===p.name);
+ const remark=({BR:'金卡與鑽石卡對應星空聯盟金卡。',CI:'金卡對應天合聯盟 Elite，翡翠卡與晶鑽卡對應 Elite Plus。',JX:'家庭帳戶可用於兌獎，卡級則依會員自己的搭乘紀錄計算。續卡達標後再延續 24 個月。'})[id]||p.extra;
+ const members=membership(a,remark,shared.length);
+ const milestones='<ol class="timeline">'+a.history.map(([year,line])=>'<li><time>'+esc(year)+'</time><p>'+esc(line)+'</p></li>').join('')+'</ol>'+refs(a.sources,'沿革來源');
+ const v=travel[id], initial=openTopic(a);
+ const labels=['會員制度','行李額度','貴賓室','重大沿革','基本資料'];
+ const shortLabels=['會員','行李','貴賓室','沿革','資料'];
+ const pages=[members,bags(a,initial===1&&showMemberBags),stationView(id,place),milestones,basic];
+ popup(title+'<div class="tabs" role="group" aria-label="航空公司資訊">'+labels.map((name,i)=>'<button type="button" aria-controls="panel'+i+'" aria-pressed="'+(i===initial)+'" data-index="'+i+'" aria-label="'+name+'"><span class="fullLabel">'+name+'</span><span class="shortLabel">'+shortLabels[i]+'</span></button>').join('')+'</div>'+pages.map((panel,i)=>'<div class="pane" id="panel'+i+'" '+(i===initial?'':'hidden')+'>'+panel+'</div>').join('')+'<p class="asof">資料更新　2026.12.18</p>');
+ attachStations(id);
+ const levelButtons=[...dlg.querySelectorAll('[data-grade]')];
+ function selectGrade(button){
+  for(const other of levelButtons)other.setAttribute('aria-pressed',String(button===other));
+  $('#upgradeLine .entryStatus').hidden=button.dataset.grade!=='0';
+  for(const node of dlg.querySelectorAll('[data-upgrade-grade],[data-bag-grade]')){
+   if((node.dataset.upgradeGrade??node.dataset.bagGrade)===button.dataset.grade)node.setAttribute('aria-current','true');
+   else node.removeAttribute('aria-current');
+  }
+ }
+ for(const button of levelButtons)button.onclick=()=>selectGrade(button);
+ const target=levelButtons[requestedGrade(tierScheme(a))];
+ if(target)selectGrade(target);
+ dlg.querySelector('[data-bags-tab]').onclick=()=>{
+  const tab=dlg.querySelector('[data-index="1"]');
+  tab.click();tab.focus({preventScroll:true});
+ };
+ dlg.querySelector('[data-lounge-tab]').onclick=()=>{
+  const tab=dlg.querySelector('[data-index="2"]');
+  tab.click();tab.focus({preventScroll:true});
+  dlg.querySelector('[data-lounge-view="airports"]')?.click();
+ };
+ const related=dlg.querySelector('.related');
+ if(related)related.onclick=()=>{dlg.close();topic=0;memberView='program';choose('all');input.value=p.name;render();$('main').scrollIntoView({block:'start'})};
+}
+dlg.addEventListener('click',ev=>{
+ const tab=ev.target.closest('[data-index]');if(!tab)return;
+ dlg.querySelectorAll('[data-index]').forEach(b=>{b.setAttribute('aria-pressed',String(b===tab));$('#'+b.getAttribute('aria-controls')).hidden=b!==tab});
+ dlg.scrollTop=0
+});
+$('#help').onclick=()=>popup('<h2 id="modalTitle">圖鑑使用說明 · 1.0</h2><p class="lead">目前收錄 '+directoryBrands.length+' 筆現役航空公司與營運品牌，另有 '+archivedBrands.length+' 筆停航與歷史資料。收錄筆數會隨查詢主題改變。</p><article><p>出發前請用票面航線、訂位艙等和實際承運航空公司核對最新規定。標示「待確認」的資料僅供參考。</p><h3>分類和計數</h3><p>品牌圖鑑的分類預設收合，點選分類標題即可展開。搜尋或選擇國家時會自動展開符合的分類。圖鑑選列國際客運航空與各國主要區域航空。單純接駁或只服務少數地方的業者不另列品牌。查詢 KLM Cityhopper、QantasLink 或日本空中通勤，可在所屬航空公司的「基本資料」確認承運關係。</p><p>「簡介」標記代表僅提供航網與沿革。會員、行李與貴賓室分頁只顯示已整理該項資訊的航空公司。寰宇一家將阿拉斯加與夏威夷航空合列為一個成員，圖鑑分列兩個品牌。</p><h3>機尾與標誌</h3><p>已有圖源的品牌以尾翼圖顯示代表塗裝，其餘使用分類圖示。不同年代、機型和彩繪機可能有別。點開「基本資料」可查看辨識特徵與圖源。各品牌標誌僅供辨識，權利歸原權利人所有。圖鑑與航空公司無隸屬或贊助關係。 <a href="marks/credits.html" target="_blank" rel="noopener noreferrer">圖繪與來源</a></p><h3>行李與貴賓室</h3><p>切換到「行李額度」，可選「機票行李」比較經濟艙票價，或選「會員行李」對照各卡級的禮遇。「+」是額外增加的額度，「共」已包含原票行李。點選航空公司，可按艙等、票種或航線查閱詳細表格、會員禮遇和來源。行李採各家代表航線與常見票種，計件時每件分別限重，計重時以可託運的總重量為準。「貴賓室」第一張表列出航空公司的卡別、艙等及指定外站禮遇。聯盟成員另有第二張表，同一聯盟共用相同的入場與攜伴規則，例外另列。自營館也可能接受聯盟會籍，指定外站也可能使用聯盟館，請依實際入場資格查閱。貴賓室表格預設收合。點標題可分別展開，再點一次即可收合。點機場代碼可查看當站規定。選擇出發機場可查各航空的指定館別，點進「各地貴賓室」可核對位置、資格及來源。自營、夥伴、聯盟、合約與付費館分開列示。未列出的館別仍可洽航空公司確認。攜伴人數不含會員本人，未列明的人數請向航空公司確認。</p><h3>會員制度</h3><p>選「升等門檻」可按航空公司對照各卡級的升等條件，也可以搜尋「長榮升等」。表中「—」代表該項不適用。點開航空公司後，選擇目標卡級即可標示對應的升等與行李額度。展開「會員行李額度」可對照各卡級的額度，展開「貴賓室與攜伴資格」可查入場條件。卡面與配色為圖鑑示意設計。搜尋 Flying Blue 或鳳凰知音可找出共用計畫的航空公司。各頁列出主要晉級途徑，續卡、貴賓室與行李規則依承運人、票價和會員所在地而異。購票前可從頁末來源查閱最新條款。</p><h3>夥伴哩程累積</h3><p>在「品牌圖鑑」或「會員計畫」找到搭乘的航空公司，點計畫名稱可在原處查看航線、班號及艙等限制。每一航段限選一個計畫。「跨聯盟」指兩家航空分屬不同聯盟。「航空夥伴」也包含獨立航空的合作。「共用計畫」代表共用一個會員帳戶。持有會員卡想反查時，展開「哪些航班能累積到…」。要比較多家航空可切換到「夥伴累積」，也能搜尋「星宇 夥伴」或「跨聯盟」。未列出的組合請向會員計畫確認。</p><h3>哩程兌換</h3><p>從頁首進入「哩程兌換」，選擇航空公司後，切換「座艙升等」或「免費票兌換」。可按原票子艙等篩選升等方式，酬賓票代碼另列在兌換頁。也可以搜尋「長榮升艙」或「華航免費票」。</p><h3>怎麼查</h3><p>可輸入中英文名稱、代碼、國家或代表機場。搜尋「韓亞」可查歷史資料，再連到大韓航空，輸入舊代碼 HA 也能查到夏威夷航空。也可以輸入「梅花」、「虎紋」或「鶴丸」辨識機尾。還可以搜尋「長榮 行李」、「新航 會員行李」、「國泰 貴賓室」或貴賓室名稱。</p></article>');
+$('#close').onclick=()=>dlg.close();
+dlg.addEventListener('close',()=>document.body.classList.remove('locked'));
+dlg.addEventListener('click',e=>{if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()}});
+options();render();
+
+// Optional direct link to the selected topic and airline.
+const linkedAirline=deepLink?.id;
+if(linkedAirline)openAirline(linkedAirline,airport||(params.get('view')==='stations'&&loungesByCarrier[linkedAirline]?stationCodes(linkedAirline)[0]:''));

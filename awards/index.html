@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f9fc">
+<title>哩程兌換 · 航空公司圖鑑</title>
+<meta name="description" content="查詢各航空公司哩程升艙與酬賓機票的適用艙等、所需哩程及申請方式。">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="awards.css">
+<script src="../airlines.js" defer></script>
+<script src="../catalog.js" defer></script>
+<script src="data.js" defer></script>
+<script src="partners.js" defer></script>
+<script src="awards.js" defer></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="magnify" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C8.7 3.7 5.6 3.5 2 4.4v14c3.5-1 6.9-.7 10 1.7 3.1-2.4 6.5-2.7 10-1.7v-14c-3.6-.9-6.7-.7-10 1.6v14"/></symbol>
+<symbol id="seat" viewBox="0 0 24 24"><path d="M4.2 3c1.4-.3 2.3.5 2.6 1.8L8.5 13H18a2 2 0 1 1 0 4H8a3 3 0 0 1-3-2.4L2.8 5.4C2.5 4.2 3 3.3 4.2 3ZM10 17l-1 4m6-4 1 4m-9 0h11M12 9h6m-4 0v4"/></symbol>
+<symbol id="ticket" viewBox="0 0 24 24"><path d="M2 6a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1v3a3 3 0 0 0 0 6v3a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-3a3 3 0 0 0 0-6V6Zm13 0v2m0 3v2m0 3v2"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.2"/></symbol>
+</svg>
+<header>
+ <div class="wide top"><a class="word" href="../"><img src="../mark.svg" width="39" height="39" alt="">Airline Atlas</a>
+ <a class="home" href="../"><svg class="icon" aria-hidden="true"><use href="#book"/></svg>航空公司圖鑑</a></div>
+</header>
+<div class="sky"><div class="wide banner"><div class="scene"></div>
+ <div><h1>哩程兌換</h1><p>查座艙升等與免費票<span>自家、同聯盟及跨聯盟</span></p></div>
+</div></div>
+<main class="wide">
+ <aside id="picker" aria-label="航空公司清單">
+  <section id="chooser">
+   <div class="pickTop"><h2 id="pickTitle">選擇航空公司</h2><span id="count" role="status"></span><button id="dismiss" type="button" aria-label="關閉清單">×</button></div>
+   <div class="filter"><svg class="icon" aria-hidden="true"><use href="#magnify"/></svg><input id="query" type="search" autocomplete="off" aria-label="搜尋航空公司、代碼或會員計畫" placeholder="搜尋名稱、代碼或會員計畫"><button id="reset" type="button" aria-label="清除搜尋" hidden>×</button></div>
+   <label class="planFilter">
+    <select id="planFilter" aria-label="篩選哩程計畫">
+     <option value="">全部航空公司</option>
+     <optgroup label="自家航班升等">
+      <option value="own-u-into">自家 · 經濟艙升豪經艙</option>
+      <option value="own-u-business">自家 · 經濟艙升商務艙</option>
+      <option value="own-u-from">自家 · 豪經艙升商務艙</option>
+      <option value="own-u-first">自家 · 商務升頭等／套房</option>
+      <option value="own-u-ecoFirst">自家 · 經濟艙直升頭等艙</option>
+      <option value="own-u-domestic">自家 · 北美頭等艙</option>
+      <option value="own-u-studio">自家 · 商務套房</option>
+      <option value="own-u-residence">自家 · 頭等升空中官邸</option>
+     </optgroup>
+     <optgroup label="夥伴航空升等">
+      <option value="same-u">同聯盟 · 座艙升等</option>
+      <option value="same-u-into">同聯盟 · 經濟艙升豪經艙</option>
+      <option value="same-u-business">同聯盟 · 經濟艙升商務艙</option>
+      <option value="same-u-from">同聯盟 · 豪經艙升商務艙</option>
+      <option value="same-u-first">同聯盟 · 商務艙升頭等艙</option>
+      <option value="other-u">其他夥伴 · 座艙升等</option>
+     </optgroup>
+     <optgroup label="夥伴航空免費票">
+      <option value="same-t">同聯盟 · 免費票兌換</option>
+      <option value="cross-t">跨聯盟 · 免費票兌換</option>
+      <option value="other-t">其他夥伴 · 免費票兌換</option>
+     </optgroup>
+    </select><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
+   </label>
+   <div id="airList"></div>
+  </section>
+ </aside>
+ <div class="detail">
+  <div class="carrier">
+   <div id="chosen"></div>
+   <button id="open" type="button" aria-haspopup="dialog" aria-label="切換航空公司">切換<svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+   <img id="brand" alt="">
+  </div>
+  <div id="network" role="group" aria-label="航空合作關係"></div>
+  <div id="tabs" role="group" aria-label="兌換方式">
+   <button type="button" data-mode="u" aria-pressed="true" aria-controls="panel"><svg class="icon" aria-hidden="true"><use href="#seat"/></svg>座艙升等</button>
+   <button type="button" data-mode="t" aria-pressed="false" aria-controls="panel"><svg class="icon" aria-hidden="true"><use href="#ticket"/></svg>免費票兌換</button>
+  </div>
+  <section id="panel" aria-label="兌換標準"></section>
+  <div id="alert" class="sr" role="status"></div>
+  <details id="reverse">
+   <summary>反查可用哩程計畫<svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
+   <p>選擇想搭的航空公司，查看哪些夥伴的哩程可以使用。</p>
+   <div id="opFilter"></div>
+   <div id="reverseList" aria-live="polite"></div>
+  </details>
+  <a class="profile" id="profile" href="../"></a>
+ </div>
+ <noscript>請開啟 JavaScript 以查閱各家航空公司的兌換規則。</noscript>
+</main>
+<dialog id="mobilePicker" aria-labelledby="pickTitle"></dialog>
+<footer><div class="wide foot"><span>Airline Atlas 1.0　／　哩程兌換</span><span>資料更新　2026.12.18</span></div></footer>
+</body>
+</html>

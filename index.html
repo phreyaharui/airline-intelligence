@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>航空公司圖鑑 · Airline Atlas</title>
+<meta name="description" content="查詢國際客運航空與各國主要區域航空的航網、沿革、會員計畫、行李、貴賓室、跨聯盟與獨立航空夥伴哩程累積及兌換。">
+<meta name="theme-color" content="#f8faff"><link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="atlas.css"><script src="airlines.js" defer></script><script src="catalog.js" defer></script><script src="travel.js" defer></script><script src="lounges.js" defer></script><script src="lounge-rules.js" defer></script><script src="earning.js" defer></script><script src="atlas.js" defer></script>
+</head>
+<body>
+<header><div class="wrap top"><a class="word" href="./" aria-label="航空公司圖鑑首頁"><img src="mark.svg" width="39" height="39" alt="">Airline Atlas</a>
+<div class="tools"><span class="edition">現役品牌 <b id="coverage"></b> 筆</span><a class="awardNav" href="awards/"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 6a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1v3a3 3 0 0 0 0 6v3a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-3a3 3 0 0 0 0-6V6Zm13 0v2m0 3v2m0 3v2"/></svg>哩程兌換</a><button type="button" id="help" aria-label="使用說明"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.1"/></svg><span>使用說明</span></button></div></div></header>
+<section class="sky"><div class="wrap banner">
+<div class="scene" aria-hidden="true"></div>
+<div class="hero">
+<h1>航空公司圖鑑</h1>
+<p>查航空沿革、會員制度、<span>行李額度與貴賓室。</span></p>
+<div class="search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><input id="search" aria-label="搜尋航空公司、會員計畫、夥伴累積、機尾、代碼或貴賓室" type="search" placeholder="搜尋航空、會員、機場或貴賓室" autocomplete="off" autocapitalize="off" spellcheck="false"><kbd>/</kbd><button type="button" id="clear" aria-label="清除搜尋" hidden>×</button></div>
+</div></div></section>
+<main class="wrap">
+<nav aria-label="航空分類" id="menu"></nav>
+<section class="directory" aria-labelledby="heading"><div class="controls"><div class="heading"><h2 id="heading">全部航空公司</h2><span id="size" role="status" aria-live="polite"></span></div>
+<div id="topics" role="group" aria-label="清單顯示內容">
+<button type="button" data-topic="3" aria-pressed="true">品牌圖鑑</button>
+<button type="button" data-topic="0" aria-pressed="false">會員制度</button>
+<button type="button" data-topic="1" aria-pressed="false">行李額度</button>
+<button type="button" data-topic="2" aria-pressed="false">貴賓室</button>
+</div>
+<label class="filter"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 4 5 14 0 18-5-4-5-14 0-18"/></svg><select aria-label="依國家或地區篩選" id="country"></select><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label></div>
+<div id="active" hidden></div>
+<div id="groups"></div>
+<noscript>請開啟 JavaScript 以使用航空圖鑑的分類與搜尋功能。</noscript>
+</section></main>
+<footer><div class="wrap bottom"><span>Airline Atlas <span class="divider">/</span> 航空公司圖鑑 1.0</span><span>資料更新　2026.12.18</span></div></footer>
+<dialog id="detail" aria-labelledby="modalTitle"><div class="inside"><button id="close" aria-label="關閉" type="button" autofocus>×</button><div id="detailContent"></div></div></dialog>
+</body></html>
