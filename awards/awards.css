@@ -349,3 +349,38 @@ footer{border-top:1px solid var(--line)}
 @container (max-width: 263px){
  .cabinTabs button{font-size:.76rem;white-space:normal}
 }
+
+/* Keep fare restrictions next to the relevant upgrade table. */
+.fareGuide{background:#f1f6fc;color:#2c4b69;padding:11px 14px;border-radius:10px;margin:0 0 14px;line-height:1.62;font-size:.94rem}
+.fareGuide b{display:inline-block;color:#154e91;margin-right:.45em}
+.fareGuide small{display:block;font-size:.9rem;margin-top:4px}
+.sqViews{display:flex;gap:20px;margin-bottom:14px;border-bottom:1px solid #d8e2f2}
+.sqViews button{min-height:42px;padding:0 3px;border-bottom:3px solid transparent;font-weight:600;color:#49637f}
+.sqViews button[aria-pressed=true]{color:#1155b8;border-color:#155abc}
+.zonePickers{display:grid;grid-template-columns:minmax(0,1fr) 42px minmax(0,1fr);gap:8px;align-items:center;margin-bottom:16px}
+.zoneLabel{display:block;color:#526b85;font-size:.88rem;margin-bottom:5px;font-weight:550}
+.zonePickers .route{margin:0}
+.zonePickers .routeValue{font-size:.97rem}
+#sqSwap{display:grid;place-items:center;width:42px;height:42px;background:#eef5fe;border:1px solid #d3e4f7;border-radius:50%;color:#1256b0;font-size:1.36rem;margin-top:23px}
+#sqSwap:hover{background:#dfedff}
+.compareGrid .referSQ{font-weight:570;font-size:.92rem;color:#596d82}
+.compareGrid sup{font-size:.74em;line-height:1;color:#1255a0}
+.compareGrid .plan{overflow-wrap:anywhere}
+.zoneNote{font-size:.9rem}
+@media(max-width:660px){
+ .zonePickers{grid-template-columns:minmax(0,1fr) 42px;gap:8px 10px}
+ .zonePickers>div{grid-column:1}
+ #sqSwap{grid-row:1/3;grid-column:2}
+ #sqSwap span{transform:rotate(90deg)}
+ .zoneLabel{font-size:.85rem;margin-bottom:2px}
+ .zonePickers .routeValue{font-size:.93rem;min-height:42px;padding:8px 33px 8px 10px}
+ .zonePickers .route .icon{right:9px}
+ .fareGuide{font-size:.9rem;padding:10px 12px}
+ .zoneNote{font-size:.86rem}
+}
+@media(max-width:490px){
+ .compareGrid td{white-space:normal;overflow-wrap:normal}
+ .compareGrid td small{font-size:.75rem;margin-inline:0}
+ .compareGrid sup{font-size:.66em}
+ .compareGrid .referSQ{font-size:.85rem}
+}

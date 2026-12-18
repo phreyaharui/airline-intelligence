@@ -97,7 +97,8 @@ function positions(fromURL=false){
  }
  mode=selected.awardMode? 't':preference;
  const c=content().chart,previous=saved.get(key());
- route=bounded(fromURL?params.get('route'):previous?.route,c?.options.length);
+ const requestedRoute=fromURL?params.get('route'):previous?.route;
+ route=bounded(requestedRoute??c?.defaultRoute,c?.options.length);
  level=bounded(fromURL?params.get('level'):previous?.level,c?.levels?.length);
  booking=(fromURL?params.get('rbd'):previous?.booking)?.toUpperCase()||'';
  const wanted=fromURL?params.get('direction'):previous?.direction;
@@ -110,7 +111,7 @@ function remember(){
  url.searchParams.set('airline',selected.id);
  url.searchParams.set('view',mode==='u'?'upgrade':'ticket');
  for(const [k,v] of [['network',network==='own'?'':network],['partner',network==='own'?'':operator],['route',route],['level',level],['rbd',booking],['direction',direction]]){
-  if(v)url.searchParams.set(k,String(v));else url.searchParams.delete(k);
+  if(v||(k==='route'&&network==='own'&&content().chart?.zones))url.searchParams.set(k,String(v));else url.searchParams.delete(k);
  }
  history.replaceState(null,'',url);
 }
@@ -294,8 +295,37 @@ function pickerHTML(id,label,values,current){
  return '<label class="route"><span aria-hidden="true" class="routeValue">'+esc(values.find(v=>v[0]===current)?.[1]||'')+
  '</span><select id="'+id+'" aria-label="'+esc(label)+'">'+values.map(([key,name])=>'<option value="'+esc(key)+'" '+(key===current?'selected':'')+'>'+esc(name)+'</option>').join('')+'</select>'+ic('chevron')+'</label>';
 }
+// Route 0–2 remain direct-flight examples for old links. Zone rates use
+// the same numeric route in upgrade and whole-ticket mode.
+let lastZone=awards.SQ.u.chart.defaultRoute,lastExample=0;
+function zonePickers(chart){
+ const zonal=route>=sqZoneOffset;
+ const tabs='<div class="sqViews" role="group" aria-label="查詢方式">'+
+  [['zones','13 航區查詢'],['examples','直飛範例']].map(([key,name])=>
+  '<button type="button" data-sq="'+key+'" aria-pressed="'+(zonal===(key==='zones'))+'">'+name+'</button>').join('')+'</div>';
+ if(!zonal){
+  lastExample=route;
+  return tabs+pickerHTML('routes',chart.label,chart.options.slice(0,sqZoneOffset).map(([name],i)=>[i,name]),route);
+ }
+ lastZone=route;
+ const [origin,dest]=sqZonePair(route);
+ const zone=(id,title,v)=>'<div><span class="zoneLabel">'+title+'</span>'+pickerHTML(id,title,sqZoneLabels,v)+'</div>';
+ return tabs+'<div class="zonePickers">'+zone('sqOrigin','出發航區',origin)+
+  '<button id="sqSwap" type="button" aria-label="對調出發與抵達航區" title="對調航區"><span aria-hidden="true">⇄</span></button>'+
+  zone('sqDest','抵達航區',dest)+'</div>';
+}
+function changeSQRoute(index,focus){
+ route=index;
+ if(!legsIn(content().chart.options[route][1]).includes(direction))direction='';
+ if(!eligible().includes(booking))booking='';
+ draw();remember();$(focus)?.focus({preventScroll:true});
+}
 function controls(p){
  const c=p.chart;
+ if(c?.zones){
+  return '<p class="single">'+esc(p.scope)+'</p>'+zonePickers(c)+directionControls(p)+
+   '<div class="selectors"><div id="byCode"></div></div><div id="matrix" aria-live="polite"></div>';
+ }
  const opts=routesFor(p,c?.compare?'':direction);
  const destinations=opts.length>1?pickerHTML('routes',c.label,opts,route):c?.options.length>1?'<span class="singleRoute">'+esc(opts[0][1])+'</span>':'';
  const group=c?.levelLabel||(mode==='t'&&selected.id==='CI'?'兌換級別':'搭乘季節');
@@ -308,10 +338,35 @@ function refreshFilters(){
  const codes=eligible();
  if(!codes.includes(booking))booking='';
  const wrap=$('#byCode');
- wrap.hidden=codes.length<2;
+ wrap.hidden=codes.length===0;
  wrap.innerHTML=wrap.hidden?'':pickerHTML('rbd','原票子艙等',[['','全部子艙等'],...codes.map(v=>[v,v+' 艙'])],booking);
  const display=$('#routes')?.previousElementSibling;
  if(display)display.textContent=content().chart.options[route][0];
+}
+function fareGuide(p,rows=[]){
+ const spec=p.eligibility;
+ if(!spec||mode!=='u')return '';
+ const [title,description]=spec;
+ const unmarked=booking&&rows.some(r=>(!direction||upgradeLeg(r)===direction)&&!cabinInfo(r[0]).codes.length&&!r[0].includes('各艙碼'));
+ return '<div class="fareGuide"><b>'+esc(title)+'</b> '+esc(description)+
+  (unmarked?'<small>已篩選有標註代碼的票種。選「全部子艙等」可一併查看其他方案。</small>':'')+'</div>';
+}
+function zoneMessage(rows,upgrade){
+ const values=rows.flatMap(r=>r.slice(upgrade?2:1)).filter(v=>v!==null);
+ const marks=values.join(' ');
+ const parts=[];
+ const [from,to]=sqZonePair(route);
+ if(values.every(v=>v==='?'||v==='!'))parts.push('這組航區與艙等沒有可直接套用的哩程，請向新航確認適用航班與條件。');
+ else {
+  if((from===4&&to===1)||(from===1&&to===4))parts.push('第 4 區也包含香港。查台北往返新加坡，請選「直飛範例」查看該航線的客艙。');
+  else parts.push('航區表不代表有直飛航班或所有客艙，請核對當班機型與機位。');
+  if(marks.includes('?'))parts.push('「另查」請洽 KrisFlyer 會員服務中心。');
+ }
+ if(marks.includes('!'))parts.push('正反向表格不一致的欄位以「洽新航」標示。');
+ if(marks.includes('*'))parts.push('＊部分繞行或超距行程不適用。');
+ if(marks.includes('†'))parts.push('† 僅限中途不停站的直飛行程。');
+ if(rows.some(r=>r.at(-1)===null))parts.push('「—」僅有 Saver。');
+ return '<p class="context zoneNote">'+esc(parts.join(' '))+'</p>';
 }
 function redemptionTable(p){
  const c=p.chart;
@@ -323,7 +378,11 @@ function redemptionTable(p){
   return typeof n==='number'?n.toLocaleString('en-US')+'<small>'+esc(c?.unit||'哩')+'</small>':line(n);
  };
  const head=columns.map(s=>'<th scope="col">'+esc(s)+'</th>').join('');
- const matrix=rows.filter(r=>!upgrade||((!direction||upgradeLeg(r)===direction)&&(!booking||cabinInfo(r[0]).codes.includes(booking))));
+ // A fare family covering all codes within Economy cannot match a
+ // Premium Economy booking just because both appear in this chart.
+ const matchBooking=([name])=>!booking||cabinInfo(name).codes.includes(booking)||
+  (name.includes('各艙碼')&&rows.some(([other])=>other.startsWith(name.split(' ')[0]+' ')&&cabinInfo(other).codes.includes(booking)));
+ const matrix=rows.filter(r=>!upgrade||((!direction||upgradeLeg(r)===direction)&&matchBooking(r)));
  const body=matrix.map(([name,...values])=>{
   if(c?.compare){
    const dest=upgrade?values.shift():null;
@@ -332,7 +391,10 @@ function redemptionTable(p){
    const cells=values.map((n,i)=>{
     if(n===null)return '<td class="saverOnly" aria-label="僅提供 Saver">—</td>';
     const code=!upgrade&&p.rbd?.find(([s])=>s===name+' '+columns[i+1])?.[1];
-    return '<td>'+value(n)+(code?'<span class="booking ticketCode">'+esc(code)+'</span>':'')+'</td>';
+    if(n==='?'||n==='!')return '<td class="referSQ">'+(n==='!'?'洽新航':'另查')+'</td>';
+    const special=typeof n==='string'&&n.match(/^(\d+)([†*])$/);
+    const rate=special?value(Number(special[1]))+'<sup>'+special[2]+'</sup>':value(n);
+    return '<td>'+rate+(code?'<span class="booking ticketCode">'+esc(code)+'</span>':'')+'</td>';
    });
    return '<tr><th scope="row">'+origin+target+'</th>'+cells.join('')+'</tr>';
   }
@@ -344,7 +406,8 @@ function redemptionTable(p){
  }).join('');
  const desc=[selected.zh,label,c?.levels?.[level],names[mode],direction&&directions[direction],booking&&booking+' 艙',c&&rows.some(r=>typeof band(r.at(-1))==='number')?'單位為'+(c.unit||'哩'):''].filter(Boolean).join(' ');
  const style=c?.compare?'amounts w3 compareGrid':upgrade?'upgradeGrid'+(c?'':' flexPrice'):'amounts w'+columns.length+(!c&&columns.length===3?' codePrice':'');
- return (note?'<p class="context">'+line(note)+'</p>':'')+'<table class="'+style+'" aria-label="'+esc(desc)+'"><thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody></table>';
+ const overview=c?.zones&&route>=sqZoneOffset?zoneMessage(matrix,upgrade):'';
+ return fareGuide(p,rows)+(note?'<p class="context">'+line(note)+'</p>':'')+overview+'<table class="'+style+'" aria-label="'+esc(desc)+'"><thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody></table>';
 }
 function fillMatrix(){
  $('#matrix').innerHTML=redemptionTable(content());
@@ -368,7 +431,7 @@ function displayPanel(p){
  const tip=!upgrade&&!/折抵|未查得/.test(type)?'<p class="tip">'+ic('info')+'<span>酬賓機票仍可能另收稅金、燃油附加費或開票費。可換機位以訂位時為準。</span></p>':'';
  const guidance=structured&&p.rows.length?'<dl>'+p.rows.map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+line(v)+'</dd>').join('')+'</dl>':'';
  const details=guidance?(p.chart?'<details><summary>'+(upgrade?'適用票種與申請方式':'訂位與開票規則')+ic('chevron')+'</summary>'+guidance+'</details>':'<div class="supplement">'+guidance+'</div>'):'';
- return head+(structured?controls(p):rules(p))+detailsForScope(details,text,tip,!!p.chart)+sources(p.links);
+ return head+(structured?controls(p):fareGuide(p)+rules(p))+detailsForScope(details,text,tip,!!p.chart)+sources(p.links);
 }
 function detailsForScope(details,text,tip,hasChart){
  return hasChart?text+tip+details:details+text+tip;
@@ -482,6 +545,11 @@ $('#panel').onchange=e=>{
   }
   return;
  }
+ if(e.target.id==='sqOrigin'||e.target.id==='sqDest'){
+  const [from,to]=sqZonePair(route),v=Number(e.target.value);
+  changeSQRoute(e.target.id==='sqOrigin'?sqZoneIndex(v,to):sqZoneIndex(from,v),'#'+e.target.id);
+  return;
+ }
  if(e.target.id==='routes'){
   route=Number(e.target.value);
   if(content().chart?.compare&&mode==='u'){
@@ -497,6 +565,16 @@ $('#panel').onchange=e=>{
  fillMatrix();remember();
 };
 $('#panel').onclick=e=>{
+ const sq=e.target.closest('[data-sq],#sqSwap');
+ if(sq){
+  if(sq.id==='sqSwap'){
+   const [from,to]=sqZonePair(route);
+   changeSQRoute(sqZoneIndex(to,from),'#sqSwap');
+  }else if(sq.getAttribute('aria-pressed')!=='true'){
+   changeSQRoute(sq.dataset.sq==='zones'?lastZone:lastExample,'[data-sq="'+sq.dataset.sq+'"]');
+  }
+  return;
+ }
  const d=e.target.closest('[data-dir]');
  if(d){
   if(direction===d.dataset.dir)return;

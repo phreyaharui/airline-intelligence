@@ -2587,8 +2587,12 @@ const awards = {
   },
   "SQ": {
     "u": {
-      "type": "KrisFlyer",
+      "type": "KrisFlyer · 航區定額",
       "rows": [
+        [
+          "原票子艙等",
+          "經濟艙 Standard 為 M、H、W，Flexi 為 Y、B、E。優選經濟艙 Standard 為 P、L，Flexi 為 S、T。商務艙限 Z、C、J、U。"
+        ],
         [
           "適用機票",
           "新航開票、掛 SQ 班號且由新航執飛的 Standard 或 Flexi 付費票。"
@@ -2599,26 +2603,38 @@ const awards = {
         ],
         [
           "計算基準",
-          "新航自 2025 年 11 月 1 日生效的升等表。新加坡屬第 1 區，台北與香港屬第 4 區，倫敦屬第 11 區。來回兩段請按各段票種及兌換級別分別計算。"
+          "適用 2025 年 11 月 1 日起的新航升等表。來回請分方向查詢。轉機或混合票種請向新航確認適用航段與計價。"
+        ],
+        [
+          "不適用",
+          "獎勵機票、其他航空公司執飛的共掛航班，以及不符合兌換條件的票價。mySQupgrade 另按當次報價。"
         ]
       ],
-      "note": "升等須持付費機票。Saver 和 Advantage 各有機位限制，請以訂位查詢為準。",
+      "note": "經濟艙 K、V、N、Q，優選經濟艙 R 及商務艙 D 不適用哩程升等。符合條件的經濟艙可直接升至商務艙，須有升等機位。稅費另計。",
       "links": [
         [
-          "Standard 升商務艙 · 第 3 頁",
+          "新航升等表 · 7 張表",
+          "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/krisflyer/progupdates/awardcharts/SingaporeAirlinesUpgradeChartupdated1Nov25.pdf#page=1"
+        ],
+        [
+          "經濟升商務 · 第 3、4 頁",
           "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/krisflyer/progupdates/awardcharts/SingaporeAirlinesUpgradeChartupdated1Nov25.pdf#page=3"
         ],
         [
-          "Flexi 升商務艙 · 第 4 頁",
-          "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/krisflyer/progupdates/awardcharts/SingaporeAirlinesUpgradeChartupdated1Nov25.pdf#page=4"
+          "豪經升商務 · 第 5、6 頁",
+          "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/krisflyer/progupdates/awardcharts/SingaporeAirlinesUpgradeChartupdated1Nov25.pdf#page=5"
         ],
         [
-          "商務艙升頭等艙或套房 · 第 7 頁",
+          "商務升頭等或套房 · 第 7 頁",
           "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/krisflyer/progupdates/awardcharts/SingaporeAirlinesUpgradeChartupdated1Nov25.pdf#page=7"
         ],
         [
-          "新航升等規則",
-          "https://www.singaporeair.com/zh_TW/tw/ppsclub-krisflyer/use-miles/redeem-miles/"
+          "新航票價與訂位艙等",
+          "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/local/tw/tw-ticketsample-jun26.pdf#page=7"
+        ],
+        [
+          "新航升等資格",
+          "https://www.singaporeair.com/zh_TW/tw/plan-travel/yourbooking/cabin-upgrades/"
         ],
         [
           "台北航線艙等",
@@ -2633,9 +2649,9 @@ const awards = {
           "https://www.singaporeair.com/en_UK/us/flying-withus/cabins/suites-and-first-class/suites/"
         ]
       ],
-      "scope": "新航自營直飛｜每人從原票升等須另付的哩程",
+      "scope": "按出發地、目的地與原票子艙等查單程升等哩程。Saver 和 Advantage 各有機位限制。",
       "chart": {
-        "label": "新航直飛航線",
+        "label": "新航直飛範例",
         "compare": true,
         "unit": "哩",
         "columns": [
@@ -2762,13 +2778,17 @@ const awards = {
       }
     },
     "t": {
-      "type": "固定與浮動",
+      "type": "Saver、Advantage 定額",
       "rows": [],
-      "note": "表內字母為獎勵機票訂位代碼。Access 依需求浮動，請以新航查詢結果為準。",
+      "note": "表內字母是獎勵票的訂位代碼。獎勵票不能再用哩程升等。",
       "links": [
         [
           "新航單程酬賓表",
           "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/krisflyer/progupdates/awardcharts/SingaporeAirlinesOne-WayAdvantageSaverAwardChartupdated1Nov25.pdf"
+        ],
+        [
+          "Access 兌換說明",
+          "https://www.singaporeair.com/zh_TW/hk/faq/krisflyer-miles-earn-and-redeem/earning-and-redeeming-krisflyer-miles/"
         ],
         [
           "新航獎勵票訂位代碼",
@@ -2787,7 +2807,7 @@ const awards = {
           "https://www.singaporeair.com/en_UK/us/flying-withus/cabins/suites-and-first-class/suites/"
         ]
       ],
-      "scope": "新航自營直飛｜每人兌換整張機票所需哩程",
+      "scope": "表內為每人單程兌換整張機票的哩程。Access 另按需求浮動，不適用於哩程升等。",
       "rbd": [
         [
           "經濟艙 Saver",
@@ -2824,11 +2844,19 @@ const awards = {
         [
           "新航套房 Advantage",
           "A"
+        ],
+        [
+          "頭等艙或新航套房 Saver",
+          "O"
+        ],
+        [
+          "頭等艙或新航套房 Advantage",
+          "A"
         ]
       ],
       "unit": "哩程",
       "chart": {
-        "label": "新航直飛航線",
+        "label": "新航直飛範例",
         "compare": true,
         "unit": "哩",
         "columns": [
@@ -4432,6 +4460,10 @@ const awards = {
           "頭等艙",
           "機場報到時可按當班固定報價付費升等"
         ]
+      ],
+      "eligibility": [
+        "依票規查詢",
+        "部分訂位艙等受限。請用票號查點數升等，國內升等券和機場加價另計。"
       ]
     },
     "t": {
@@ -4527,6 +4559,11 @@ const awards = {
           "14,100 哩"
         ],
         [
+          "經濟艙 G",
+          "商務艙 O",
+          "兩個級距皆列 G，須確認扣哩"
+        ],
+        [
           "經濟艙獎勵票 X",
           "商務艙 O",
           "14,100 哩"
@@ -4551,6 +4588,10 @@ const awards = {
           "頭等艙",
           "依實際航段查詢"
         ]
+      ],
+      "eligibility": [
+        "原票子艙等",
+        "升商務艙時，G 同列兩種費率。若要升頭等艙，付費票可用子艙等請另向航司確認。"
       ]
     },
     "t": {
@@ -4806,6 +4847,10 @@ const awards = {
           "付費升等方式",
           "https://www.flyscoot.com/zhtw/manage/add-to-your-trip/upgrade-to-scootplus"
         ]
+      ],
+      "eligibility": [
+        "付費升等",
+        "依訂位提供的補差額、固定加價或競標選項辦理，沒有適用的哩程升等艙碼。"
       ]
     },
     "t": {
@@ -4941,6 +4986,10 @@ const awards = {
           "越捷票種變更及費用",
           "https://seo.vietjetair.com/en/pages/fee-and-charges-1599130343851"
         ]
+      ],
+      "eligibility": [
+        "變更票種",
+        "依原票規定補票價差額，不適用哩程升等子艙等表。"
       ]
     },
     "t": {
@@ -5131,7 +5180,7 @@ const awards = {
       "scope": "阿聯酋航空自營航班，限票號 176 開頭且已確認的電子機票。每次兌換單一方向，同筆訂位全員須一起申請。",
       "rbd": [
         [
-          "經濟艙",
+          "經濟艙 Saver／Flex／Flex Plus",
           "商務艙",
           "可直接升等，依航線與原票價試算"
         ],
@@ -5145,6 +5194,10 @@ const awards = {
           "頭等艙",
           "限預訂時年滿 9 歲的銀卡、金卡或白金卡會員"
         ]
+      ],
+      "eligibility": [
+        "依票價方案",
+        "Special 不可用哩程升等。Saver 限網路報到時申請。Flex、Flex Plus 可提前查詢。"
       ]
     },
     "t": {
@@ -5246,7 +5299,11 @@ const awards = {
           "指定 A380 航班的合格頭等艙票，可另用哩程支付升級費用"
         ]
       ],
-      "scope": "阿提哈德航空自營航班。一般哩程升等每次升一級，適用合格付費票及 Deluxe 優惠酬賓票。"
+      "scope": "阿提哈德航空自營航班。一般哩程升等每次升一級，適用合格付費票及 Deluxe 優惠酬賓票。",
+      "eligibility": [
+        "依票價條款",
+        "請看票規是否允許升等，部分促銷票受限。I、O 是升等機位代碼，不能用來判斷原票資格。"
+      ]
     },
     "t": {
       "type": "優惠酬賓票",
@@ -5316,7 +5373,11 @@ const awards = {
           "https://www.egyptair.com/Documents/plus%20grade%20%20FAQ%20%283%29.pdf"
         ]
       ],
-      "pending": true
+      "pending": true,
+      "eligibility": [
+        "待確認子艙等",
+        "請向 EGYPTAIR Plus 提供原票子艙等、票號和航段。E-Upgrade 另採競標。"
+      ]
     },
     "t": {
       "type": "區域兌換",
@@ -5378,6 +5439,10 @@ const awards = {
           "商務艙 Cloud Nine",
           "單程單一航班號 15,000 哩起"
         ]
+      ],
+      "eligibility": [
+        "待確認子艙等",
+        "用 ShebaMiles 試算航段後，向衣索比亞航空確認原票是否符合升等條件。"
       ]
     },
     "t": {
@@ -5544,6 +5609,10 @@ const awards = {
           "Asante Rewards 會員中心",
           "https://asante.kenya-airways.com/pages/terms-and-conditions"
         ]
+      ],
+      "eligibility": [
+        "待確認子艙等",
+        "Asante Rewards 列有升等權益，原票代碼及扣點須由會員中心確認。"
       ]
     },
     "t": {
@@ -5602,6 +5671,10 @@ const awards = {
           "Cedar Miles 申請表 · PDF",
           "https://meablob.blob.core.windows.net/files/Library/Assets/Gallery/pdfs/CedarMilesRewardRequestForm-021040.pdf#page=1"
         ]
+      ],
+      "eligibility": [
+        "待確認子艙等",
+        "申請表需填原票艙等。請先向 Cedar Miles 確認可升等航段與艙碼。"
       ]
     },
     "t": {
@@ -5653,7 +5726,11 @@ const awards = {
           "https://www.saudia.com/en-SA/loyalty/about-alfursan-program/alfursan-miles/miles-redemption/redemption-table-new"
         ]
       ],
-      "pending": true
+      "pending": true,
+      "eligibility": [
+        "待確認子艙等",
+        "請在訂位管理查詢 Upgrade with Miles。舊版艙等表尚未確認適用於現行票價。"
+      ]
     },
     "t": {
       "type": "區域兌換",
@@ -5720,15 +5797,19 @@ const awards = {
       "scope": "阿曼航空自營並由阿曼航空開票，每次升一級。Business Studio 是較高級的商務艙套房。",
       "rbd": [
         [
-          "經濟艙",
+          "經濟艙 Lite／Economy／Prime",
           "商務艙",
-          "Lite、Smart、Prime 依航線及原票價試算"
+          "依 Sindbad 所列方案及航線試算"
         ],
         [
           "商務艙 J/C/D",
           "Business Studio",
           "限有套房升等名額的航班，依航線及原票價試算"
         ]
+      ],
+      "eligibility": [
+        "依票價方案",
+        "先核對 Sindbad 試算器列出的經濟艙方案。商務艙 J、C、D 可查詢升至 Business Studio。"
       ]
     },
     "t": {
@@ -5769,11 +5850,11 @@ const awards = {
           "購票後登入個人或家庭帳戶，選擇 Upgrade Award 並確認升等名額"
         ]
       ],
-      "note": "請在購票時向航空公司確認原票種及行李方案符合升等資格。",
+      "note": "限合格付費票。未滿 2 歲的嬰兒無法申請哩程升等。",
       "links": [
         [
           "商務艙升等表",
-          "https://www.royalairmaroc.com/uk-en/safar-flyer/upgrades"
+          "https://www.royalairmaroc.com/cv-en/safar-flyer/upgrades"
         ],
         [
           "航點分區",
@@ -5801,6 +5882,10 @@ const awards = {
           "商務艙 U",
           "摩洛哥至北京 26,500 哩"
         ]
+      ],
+      "eligibility": [
+        "排除的子艙等",
+        "X、Z、G、E 不適用。W、P、R 若原票不含託運行李也不適用。U 是升等後代碼。"
       ]
     },
     "t": {
@@ -5922,6 +6007,10 @@ const awards = {
           "商務艙 Crown Class",
           "依航線試算，須有可用的升等機位"
         ]
+      ],
+      "eligibility": [
+        "待確認子艙等",
+        "請以經濟艙原票代碼向 Royal Club 確認可否升至 Crown Class。"
       ]
     },
     "t": {
@@ -7745,6 +7834,10 @@ const awards = {
           "頭等艙 La Première",
           "限 Platinum、Ultimate 會員持合格付費商務艙票"
         ]
+      ],
+      "eligibility": [
+        "依訂位查詢",
+        "報到前先查付費票。獎勵票須等開放報到，且不能升至 La Première。"
       ]
     },
     "t": {
@@ -7830,6 +7923,10 @@ const awards = {
           "商務艙",
           "當班直升選項開放時可申請"
         ]
+      ],
+      "eligibility": [
+        "依訂位查詢",
+        "報到前先到「我的行程」查付費票。獎勵票可在開放報到後查詢。"
       ]
     },
     "t": {
@@ -7960,6 +8057,10 @@ const awards = {
           "商務艙",
           "限設商務艙及開放升等名額的航班，洽客服報價"
         ]
+      ],
+      "eligibility": [
+        "待確認子艙等",
+        "請提供原票艙碼及 TAROM 航段向 Flying Blue 查詢，不能只憑哩程累積表判斷。"
       ]
     },
     "t": {
@@ -8212,6 +8313,10 @@ const awards = {
           "商務艙",
           "單程 65,000 哩"
         ]
+      ],
+      "eligibility": [
+        "依票價方案",
+        "付費票請看 EcoFly 或其他經濟艙方案。Y、B 是星盟夥伴升等表列條件，不能當作自家升等的完整清單。"
       ]
     },
     "t": {
@@ -8450,7 +8555,11 @@ const awards = {
             "另含馬德拉、埃拉特及特拉維夫，視航班營運情形而定。"
           ]
         ]
-      }
+      },
+      "eligibility": [
+        "依票價條款",
+        "使用 Avios 須持已開票、機位確認的公開運價票。Classic 獎勵票另看升等權益券資格。"
+      ]
     },
     "t": {
       "type": "固定哩程",
@@ -8531,6 +8640,10 @@ const awards = {
           "商務艙",
           "依申請時段及會籍查詢每段所需哩程"
         ]
+      ],
+      "eligibility": [
+        "依升等方式",
+        "先區分提前申請、登機門升等與競標。請向 TAP 確認各航段的票價資格。"
       ]
     },
     "t": {
@@ -8608,6 +8721,10 @@ const awards = {
           "國內線 SAS Premium",
           "丹麥、挪威或瑞典國內航線"
         ]
+      ],
+      "eligibility": [
+        "依訂位競標",
+        "訂位可出價時再選目標客艙，EuroBonus 點數競標沒有固定的升等哩程表。"
       ]
     },
     "t": {
@@ -8665,25 +8782,58 @@ const awards = {
         [
           "點數升等條款",
           "https://www.virginatlantic.com/en-US/policies/virgin-atlantic-flying-club-terms-and-conditions-effective-from-30th-october-2024"
+        ],
+        [
+          "維珍原票艙等對照",
+          "https://www.virginatlantic.com/en-US/flying-club/membership-tiers"
         ]
       ],
       "scope": "維珍航空掛班號並自營的適用航班，可單程或往返升等",
       "rbd": [
         [
-          "經濟艙 Classic／Delight",
+          "經濟艙 Classic Y/B/R/L/U/M/E/Q/X/N/O",
           "豪華經濟艙 Premium",
           "依航班及需求浮動"
         ],
         [
-          "經濟艙 Classic／Delight",
+          "經濟艙 Delight V",
+          "豪華經濟艙 Premium",
+          "依航班及需求浮動"
+        ],
+        [
+          "經濟艙獎勵票 A",
+          "豪華經濟艙 Premium",
+          "合格個人獎勵票，依點數差額"
+        ],
+        [
+          "經濟艙 Classic Y/B/R/L/U/M/E/Q/X/N/O",
           "商務艙 Upper Class",
           "依航班及需求浮動"
         ],
         [
-          "豪華經濟艙 Premium",
+          "經濟艙 Delight V",
           "商務艙 Upper Class",
           "依航班及需求浮動"
+        ],
+        [
+          "經濟艙獎勵票 A",
+          "商務艙 Upper Class",
+          "合格個人獎勵票，依點數差額"
+        ],
+        [
+          "豪華經濟艙 Premium W/S/H/K",
+          "商務艙 Upper Class",
+          "依航班及需求浮動"
+        ],
+        [
+          "豪華經濟艙獎勵票 P",
+          "商務艙 Upper Class",
+          "合格個人獎勵票，依點數差額"
         ]
+      ],
+      "eligibility": [
+        "原票子艙等",
+        "Economy Light（T）不適用。A、P 在此僅列合格個人獎勵票，同伴票請另查條款。"
       ]
     },
     "t": {
@@ -8765,7 +8915,11 @@ const awards = {
           "向 Iberia Club 確認票種及 Avios 報價"
         ]
       ],
-      "scope": "伊比利集團合格直飛定期航班，依機型及升等名額辦理"
+      "scope": "伊比利集團合格直飛定期航班，依機型及升等名額辦理",
+      "eligibility": [
+        "原票子艙等",
+        "以 Avios 從經濟艙升等限 Y、B、H。豪經升商務的原票艙碼請另洽 Iberia Club。"
+      ]
     },
     "t": {
       "type": "哩程兌換",
@@ -9113,6 +9267,10 @@ const awards = {
           "頭等艙",
           "只設經濟艙及頭等艙時，合計兩級升等公里數"
         ]
+      ],
+      "eligibility": [
+        "待確認子艙等",
+        "請在鳳凰知音以已開票航段查詢。星空聯盟夥伴升等的艙碼不適用這張自營表。"
       ]
     },
     "t": {
@@ -9956,6 +10114,10 @@ const awards = {
         [
           "白鷺卡級與免費升等",
           "https://cdn-mfemas.xiamenair.com/cms_mobile/newMemberHandbook/fourth/two.html"
+        ],
+        [
+          "全額經濟艙 Y · 會員手冊",
+          "https://www.xiamenair.com/cmsresource/upload/files/2026/5/42306e7c77e5b89c.pdf#page=20"
         ]
       ],
       "scope": "廈航自營航班，國際及台港澳線按區域計算，中國大陸境內線按單程航距計算。",
@@ -10293,12 +10455,12 @@ const awards = {
             "中國大陸境內 1–500 公里",
             [
               [
-                "全額經濟艙",
+                "全額經濟艙 Y",
                 "商務艙",
                 4000
               ],
               [
-                "全額經濟艙",
+                "全額經濟艙 Y",
                 "頭等艙",
                 5000
               ]
@@ -10309,12 +10471,12 @@ const awards = {
             "中國大陸境內 501–1,000 公里",
             [
               [
-                "全額經濟艙",
+                "全額經濟艙 Y",
                 "商務艙",
                 7000
               ],
               [
-                "全額經濟艙",
+                "全額經濟艙 Y",
                 "頭等艙",
                 9000
               ]
@@ -10325,12 +10487,12 @@ const awards = {
             "中國大陸境內 1,001–1,500 公里",
             [
               [
-                "全額經濟艙",
+                "全額經濟艙 Y",
                 "商務艙",
                 10000
               ],
               [
-                "全額經濟艙",
+                "全額經濟艙 Y",
                 "頭等艙",
                 13000
               ]
@@ -10341,12 +10503,12 @@ const awards = {
             "中國大陸境內 1,501–2,000 公里",
             [
               [
-                "全額經濟艙",
+                "全額經濟艙 Y",
                 "商務艙",
                 14000
               ],
               [
-                "全額經濟艙",
+                "全額經濟艙 Y",
                 "頭等艙",
                 18000
               ]
@@ -10357,12 +10519,12 @@ const awards = {
             "中國大陸境內 2,001–3,000 公里",
             [
               [
-                "全額經濟艙",
+                "全額經濟艙 Y",
                 "商務艙",
                 18000
               ],
               [
-                "全額經濟艙",
+                "全額經濟艙 Y",
                 "頭等艙",
                 23000
               ]
@@ -10373,12 +10535,12 @@ const awards = {
             "中國大陸境內 超過 3,000 公里",
             [
               [
-                "全額經濟艙",
+                "全額經濟艙 Y",
                 "商務艙",
                 22000
               ],
               [
-                "全額經濟艙",
+                "全額經濟艙 Y",
                 "頭等艙",
                 28000
               ]
@@ -10403,7 +10565,11 @@ const awards = {
           ]
         ],
         "headline": "升等點數與會籍禮遇"
-      }
+      },
+      "eligibility": [
+        "原票子艙等",
+        "中國大陸境內線的全額經濟艙為 Y。國際及台港澳航段請查各航線表，不共用境內規則。"
+      ]
     },
     "t": {
       "type": "固定點數",
@@ -11550,6 +11716,10 @@ const awards = {
           "機場升等規定",
           "https://www.jejuair.net/en/additionalService/service/preorderedSeat.do"
         ]
+      ],
+      "eligibility": [
+        "付費升等",
+        "限機場現場加價，不適用哩程升等子艙等表。"
       ]
     },
     "t": {
@@ -11619,6 +11789,10 @@ const awards = {
         [
           "豪華經濟艙代碼",
           "https://unitedperksplus.united.com/UPPdetails.aspx"
+        ],
+        [
+          "長程升等原票艙碼 · NerdWallet",
+          "https://www.nerdwallet.com/travel/learn/united-fare-classes"
         ]
       ],
       "scope": "聯航自營航班｜北美 United First、長程 Premium Plus 及 Polaris 升等，另列 Premier 會員即時升艙",
@@ -11634,9 +11808,14 @@ const awards = {
           "依航段查詢 PlusPoints"
         ],
         [
-          "合格經濟艙",
+          "經濟艙 Y/B/M/E/U/H/Q/V/W",
           "Polaris 商務艙",
-          "依原票與航段查詢 PlusPoints"
+          "長程 40 PlusPoints"
+        ],
+        [
+          "折扣經濟艙 S/T/L/K/G",
+          "Polaris 商務艙",
+          "長程 80 PlusPoints"
         ],
         [
           "全額經濟艙 Y/B",
@@ -11648,6 +11827,10 @@ const awards = {
           "北美頭等艙 United First",
           "美國國內及北美適用航班，依訂位查 PlusPoints"
         ]
+      ],
+      "eligibility": [
+        "原票子艙等",
+        "長程升 Polaris 請看經濟艙分組。PlusPoints 點數及艙碼參考 NerdWallet，實際扣點以聯航訂位為準。"
       ]
     },
     "t": {
@@ -11706,6 +11889,10 @@ const awards = {
         [
           "全球升等券規則",
           "https://www.delta.com/us/en/skymiles/medallion-program/medallion-upgrades"
+        ],
+        [
+          "升等券適用原票艙等",
+          "https://www.delta.com/content/www/en_US/skymiles/medallion-program/choice-benefits/systemwide-upgrade-certificates.html"
         ]
       ],
       "scope": "達美自營航班｜哩程升等與升等券依各自的航線及機型條件辦理。",
@@ -11738,12 +11925,17 @@ const awards = {
             "升等券 · 同時設有豪經艙與商務艙",
             [
               [
-                "經濟艙 Main 或 Comfort",
+                "經濟艙 Main Y/B/M/H/Q/K/L/U/T/X/V",
                 "豪經艙 Premium Select",
                 "全球升等券，升等後自動候補商務艙"
               ],
               [
+                "經濟艙 Comfort W/S",
                 "豪經艙 Premium Select",
+                "全球升等券，升等後自動候補商務艙"
+              ],
+              [
+                "豪經艙 Premium Select P/A/G",
                 "Delta One 商務艙",
                 "國際線用全球券，美國國內線亦可用區域券"
               ]
@@ -11754,7 +11946,12 @@ const awards = {
             "升等券 · 有 Delta One 且未設豪經艙",
             [
               [
-                "經濟艙 Main 或 Comfort",
+                "經濟艙 Main Y/B/M/H/Q/K/L/U/T/X/V",
+                "Delta One 商務艙",
+                "國際線用全球券，美國國內線亦可用區域券"
+              ],
+              [
+                "經濟艙 Comfort W/S",
                 "Delta One 商務艙",
                 "國際線用全球券，美國國內線亦可用區域券"
               ]
@@ -11765,7 +11962,12 @@ const awards = {
             "升等券 · 美國國內線 Delta First",
             [
               [
-                "經濟艙 Main 或 Comfort",
+                "經濟艙 Main Y/B/M/H/Q/K/L/U/T/X/V",
+                "美國國內線頭等艙",
+                "全球券可申請，區域券依升等機位確認"
+              ],
+              [
+                "經濟艙 Comfort W/S",
                 "美國國內線頭等艙",
                 "全球券可申請，區域券依升等機位確認"
               ]
@@ -11773,7 +11975,11 @@ const awards = {
             "適用提供 Delta First 的美國國內航班。"
           ]
         ]
-      }
+      },
+      "eligibility": [
+        "原票子艙等",
+        "升等券欄列出公開運價艙碼。哩程升等另有航線與子艙等限制，請先選升等方式。"
+      ]
     },
     "t": {
       "type": "浮動兌換",
@@ -12053,42 +12259,42 @@ const awards = {
             "Aeroplan 獎勵票 · 5,000 哩以內",
             [
               [
-                "經濟艙 Latitude",
+                "經濟艙 Latitude 各艙碼",
                 "豪經艙",
                 "6 點"
               ],
               [
-                "經濟艙 Flex",
+                "經濟艙 Flex 各艙碼",
                 "豪經艙",
                 "11 點"
               ],
               [
-                "經濟艙 Standard",
+                "經濟艙 Standard 各艙碼",
                 "豪經艙",
                 "14 點＋450 加幣"
               ],
               [
-                "豪經艙 Latitude",
+                "豪經艙 Latitude 各艙碼",
                 "商務艙 R",
                 "11 點"
               ],
               [
-                "豪經艙 Standard",
+                "豪經艙 Standard 各艙碼",
                 "商務艙 R",
                 "12 點＋200 加幣"
               ],
               [
-                "經濟艙 Latitude",
+                "經濟艙 Latitude 各艙碼",
                 "商務艙 R",
                 "11 點"
               ],
               [
-                "經濟艙 Flex",
+                "經濟艙 Flex 各艙碼",
                 "商務艙 R",
                 "18 點＋500 加幣"
               ],
               [
-                "經濟艙 Standard",
+                "經濟艙 Standard 各艙碼",
                 "商務艙 R",
                 "21 點＋900 加幣"
               ]
@@ -12098,49 +12304,53 @@ const awards = {
             "Aeroplan 獎勵票 · 5,001 哩以上",
             [
               [
-                "經濟艙 Latitude",
+                "經濟艙 Latitude 各艙碼",
                 "豪經艙",
                 "7 點"
               ],
               [
-                "經濟艙 Flex",
+                "經濟艙 Flex 各艙碼",
                 "豪經艙",
                 "13 點"
               ],
               [
-                "經濟艙 Standard",
+                "經濟艙 Standard 各艙碼",
                 "豪經艙",
                 "16 點＋450 加幣起"
               ],
               [
-                "豪經艙 Latitude",
+                "豪經艙 Latitude 各艙碼",
                 "商務艙 R",
                 "13 點"
               ],
               [
-                "豪經艙 Standard",
+                "豪經艙 Standard 各艙碼",
                 "商務艙 R",
                 "17 點＋200 加幣"
               ],
               [
-                "經濟艙 Latitude",
+                "經濟艙 Latitude 各艙碼",
                 "商務艙 R",
                 "13 點"
               ],
               [
-                "經濟艙 Flex",
+                "經濟艙 Flex 各艙碼",
                 "商務艙 R",
                 "23 點＋500 加幣"
               ],
               [
-                "經濟艙 Standard",
+                "經濟艙 Standard 各艙碼",
                 "商務艙 R",
                 "26 點＋900 加幣"
               ]
             ]
           ]
         ]
-      }
+      },
+      "eligibility": [
+        "原票子艙等",
+        "先區分付費票與 Aeroplan 獎勵票。「各艙碼」表示該票價方案內的所有子艙等。"
+      ]
     },
     "t": {
       "type": "浮動兌換",
@@ -12203,6 +12413,10 @@ const awards = {
           "商務艙 I",
           "按航線及航班報價"
         ]
+      ],
+      "eligibility": [
+        "依票價方案",
+        "先查機票是否為 Classic 或 Flex。I 是升等後的商務艙代碼。"
       ]
     },
     "t": {
@@ -12257,6 +12471,10 @@ const awards = {
           "商務艙",
           "購票後依個別航段查詢所需哩程"
         ]
+      ],
+      "eligibility": [
+        "依訂位查詢",
+        "用原訂位查詢 ConnectMiles 哩程選項。現金競標及會籍升等另有條件。"
       ]
     },
     "t": {
@@ -12344,6 +12562,10 @@ const awards = {
           "商務艙 O",
           "EZE 至邁阿密直飛單程 25,000 哩"
         ]
+      ],
+      "eligibility": [
+        "依票價方案",
+        "以下以 Flex 經濟艙為例，其他票種須向 Aerolíneas Plus 確認。"
       ]
     },
     "t": {
@@ -12462,16 +12684,16 @@ const awards = {
           "https://www.aa.com/pubcontent/en_US/aadvantage-program/miles/earn/special-fares.html"
         ],
         [
-          "北美免費升等",
-          "https://www.aa.com/web/i18n/aadvantage-program/answers-support/upgrades-for-status-members.html"
-        ],
-        [
           "豪華經濟艙選項",
           "https://www.aa.com/web/i18n/travel-info/experience/seats/premium-economy.html"
         ],
         [
           "國際線頭等艙",
           "https://www.aa.com/web/i18n/travel-info/experience/seats/flagship-first-international.html"
+        ],
+        [
+          "會籍升等與升等券限制",
+          "https://www.aa.com/pubcontent/en_US/aadvantage-program/answers-support/upgrades-for-status-members.html"
         ]
       ],
       "scope": "美航｜客艙及可升等選項依當班配置而定",
@@ -12534,7 +12756,7 @@ const awards = {
                 "未設豪經艙的適用班機"
               ]
             ],
-            "美航銷售且執飛的北美航班，具卡級資格的會員持合格付費票或酬賓票可免費候補。"
+            "美航銷售且執飛的合格北美航班，依卡級及原票資格候補。2026 年 5 月 18 日起購買的 Basic Economy 不適用。"
           ],
           [
             "全航線升等券 · Systemwide Upgrade",
@@ -12560,10 +12782,14 @@ const awards = {
                 "限另設頭等艙的合格航班"
               ]
             ],
-            "美航銷售且執飛的合格付費票，每張券單程最多 3 段。商務可升至另設的頭等艙，國際 Flagship First 限設有該艙的 777-300 班次。"
+            "2026 年 5 月 18 日起購買的 Basic Economy 不適用。限美航銷售且執飛的合格付費票，每張券單程最多 3 段。國際頭等艙限有提供的班次。"
           ]
         ]
-      }
+      },
+      "eligibility": [
+        "依升等方式",
+        "Instant Upgrade 以訂位顯示報價為準。W、J、F 是確認後的艙碼，會員候補及升等券另看原票資格。"
+      ]
     },
     "t": {
       "type": "浮動兌換",
@@ -12643,7 +12869,7 @@ const awards = {
           "合格票由 Silver 以上免費候補"
         ],
         [
-          "經濟艙 Saver",
+          "經濟艙 Saver X",
           "北美頭等艙 U",
           "Silver 以上限起飛前 2 小時內按空位升等"
         ],
@@ -12652,6 +12878,10 @@ const awards = {
           "國際商務艙",
           "Titanium 出發當日免費候補"
         ]
+      ],
+      "eligibility": [
+        "依票種及會籍",
+        "Saver 為 X，候補時間較晚。U 是北美頭等艙的升等機位代碼。"
       ]
     },
     "t": {
@@ -12720,10 +12950,14 @@ const awards = {
           "合格票依會籍及空位免費候補"
         ],
         [
-          "經濟艙 Saver",
+          "經濟艙 Saver X",
           "北美頭等艙",
           "Silver 以上限起飛前 2 小時內按空位升等"
         ]
+      ],
+      "eligibility": [
+        "依票種及會籍",
+        "採阿拉斯加航空 Saver 票價時，原票代碼為 X。其他票請按實際承運及票價方案確認。"
       ]
     },
     "t": {
@@ -12812,6 +13046,10 @@ const awards = {
           "寰宇一家夥伴升艙",
           "https://www.aa.com/web/i18n/aadvantage-program/use-miles/upgrades.html"
         ]
+      ],
+      "eligibility": [
+        "依訂位查詢",
+        "從 AAdvantage 夥伴升艙頁輸入原訂位，按可申請的斐濟航空航段確認。"
       ]
     },
     "t": {
@@ -12899,7 +13137,12 @@ const awards = {
                 2300
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "豪經艙",
+                9600
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "豪經艙",
                 9600
               ],
@@ -12919,7 +13162,12 @@ const awards = {
                 5400
               ],
               [
-                "豪經艙酬賓票",
+                "豪經艙 Classic Z",
+                "商務艙",
+                8400
+              ],
+              [
+                "豪經艙 Classic Plus 酬賓票",
                 "商務艙",
                 8400
               ],
@@ -12934,7 +13182,12 @@ const awards = {
                 6500
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "商務艙",
+                14300
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "商務艙",
                 14300
               ],
@@ -12975,7 +13228,12 @@ const awards = {
                 3500
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "豪經艙",
+                14300
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "豪經艙",
                 14300
               ],
@@ -12995,7 +13253,12 @@ const awards = {
                 7700
               ],
               [
-                "豪經艙酬賓票",
+                "豪經艙 Classic Z",
+                "商務艙",
+                12500
+              ],
+              [
+                "豪經艙 Classic Plus 酬賓票",
                 "商務艙",
                 12500
               ],
@@ -13010,7 +13273,12 @@ const awards = {
                 10100
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "商務艙",
+                21600
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "商務艙",
                 21600
               ],
@@ -13051,7 +13319,12 @@ const awards = {
                 4700
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "豪經艙",
+                21600
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "豪經艙",
                 21600
               ],
@@ -13071,7 +13344,12 @@ const awards = {
                 10800
               ],
               [
-                "豪經艙酬賓票",
+                "豪經艙 Classic Z",
+                "商務艙",
+                19100
+              ],
+              [
+                "豪經艙 Classic Plus 酬賓票",
                 "商務艙",
                 19100
               ],
@@ -13086,7 +13364,12 @@ const awards = {
                 13100
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "商務艙",
+                31100
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "商務艙",
                 31100
               ],
@@ -13127,7 +13410,12 @@ const awards = {
                 7200
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "豪經艙",
+                31100
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "豪經艙",
                 31100
               ],
@@ -13147,7 +13435,12 @@ const awards = {
                 16200
               ],
               [
-                "豪經艙酬賓票",
+                "豪經艙 Classic Z",
+                "商務艙",
+                27000
+              ],
+              [
+                "豪經艙 Classic Plus 酬賓票",
                 "商務艙",
                 27000
               ],
@@ -13162,7 +13455,12 @@ const awards = {
                 19700
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "商務艙",
+                41900
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "商務艙",
                 41900
               ],
@@ -13203,7 +13501,12 @@ const awards = {
                 13100
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "豪經艙",
+                49700
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "豪經艙",
                 49700
               ],
@@ -13223,7 +13526,12 @@ const awards = {
                 29400
               ],
               [
-                "豪經艙酬賓票",
+                "豪經艙 Classic Z",
+                "商務艙",
+                47000
+              ],
+              [
+                "豪經艙 Classic Plus 酬賓票",
                 "商務艙",
                 47000
               ],
@@ -13238,7 +13546,12 @@ const awards = {
                 35900
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "商務艙",
+                70600
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "商務艙",
                 70600
               ],
@@ -13279,7 +13592,12 @@ const awards = {
                 15600
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "豪經艙",
+                62800
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "豪經艙",
                 62800
               ],
@@ -13299,7 +13617,12 @@ const awards = {
                 35300
               ],
               [
-                "豪經艙酬賓票",
+                "豪經艙 Classic Z",
+                "商務艙",
+                52300
+              ],
+              [
+                "豪經艙 Classic Plus 酬賓票",
                 "商務艙",
                 52300
               ],
@@ -13314,7 +13637,12 @@ const awards = {
                 43100
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "商務艙",
+                83600
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "商務艙",
                 83600
               ],
@@ -13355,7 +13683,12 @@ const awards = {
                 18200
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "豪經艙",
+                73200
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "豪經艙",
                 73200
               ],
@@ -13375,7 +13708,12 @@ const awards = {
                 41200
               ],
               [
-                "豪經艙酬賓票",
+                "豪經艙 Classic Z",
+                "商務艙",
+                70600
+              ],
+              [
+                "豪經艙 Classic Plus 酬賓票",
                 "商務艙",
                 70600
               ],
@@ -13390,7 +13728,12 @@ const awards = {
                 50400
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "商務艙",
+                104600
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "商務艙",
                 104600
               ],
@@ -13431,7 +13774,12 @@ const awards = {
                 23500
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "豪經艙",
+                91600
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "豪經艙",
                 91600
               ],
@@ -13451,7 +13799,12 @@ const awards = {
                 52900
               ],
               [
-                "豪經艙酬賓票",
+                "豪經艙 Classic Z",
+                "商務艙",
+                88200
+              ],
+              [
+                "豪經艙 Classic Plus 酬賓票",
                 "商務艙",
                 88200
               ],
@@ -13466,7 +13819,12 @@ const awards = {
                 64800
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "商務艙",
+                130800
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "商務艙",
                 130800
               ],
@@ -13507,7 +13865,12 @@ const awards = {
                 26200
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "豪經艙",
+                104600
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "豪經艙",
                 104600
               ],
@@ -13527,7 +13890,12 @@ const awards = {
                 58800
               ],
               [
-                "豪經艙酬賓票",
+                "豪經艙 Classic Z",
+                "商務艙",
+                98000
+              ],
+              [
+                "豪經艙 Classic Plus 酬賓票",
                 "商務艙",
                 98000
               ],
@@ -13542,7 +13910,12 @@ const awards = {
                 72000
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "商務艙",
+                143900
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "商務艙",
                 143900
               ],
@@ -13583,7 +13956,12 @@ const awards = {
                 31300
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "豪經艙",
+                117700
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "豪經艙",
                 117700
               ],
@@ -13603,7 +13981,12 @@ const awards = {
                 70600
               ],
               [
-                "豪經艙酬賓票",
+                "豪經艙 Classic Z",
+                "商務艙",
+                111100
+              ],
+              [
+                "豪經艙 Classic Plus 酬賓票",
                 "商務艙",
                 111100
               ],
@@ -13618,7 +14001,12 @@ const awards = {
                 86300
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "商務艙",
+                162100
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "商務艙",
                 162100
               ],
@@ -13664,7 +14052,12 @@ const awards = {
                 5900
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "豪經艙",
+                9600
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "豪經艙",
                 9600
               ],
@@ -13684,7 +14077,12 @@ const awards = {
                 5600
               ],
               [
-                "豪經艙酬賓票",
+                "豪經艙 Classic Z",
+                "商務艙",
+                8700
+              ],
+              [
+                "豪經艙 Classic Plus 酬賓票",
                 "商務艙",
                 8700
               ],
@@ -13704,7 +14102,12 @@ const awards = {
                 12500
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "商務艙",
+                15000
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "商務艙",
                 15000
               ]
@@ -13730,7 +14133,12 @@ const awards = {
                 8900
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "豪經艙",
+                14300
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "豪經艙",
                 14300
               ],
@@ -13750,7 +14158,12 @@ const awards = {
                 8100
               ],
               [
-                "豪經艙酬賓票",
+                "豪經艙 Classic Z",
+                "商務艙",
+                13100
+              ],
+              [
+                "豪經艙 Classic Plus 酬賓票",
                 "商務艙",
                 13100
               ],
@@ -13770,7 +14183,12 @@ const awards = {
                 21900
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "商務艙",
+                22500
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "商務艙",
                 22500
               ]
@@ -13796,7 +14214,12 @@ const awards = {
                 13100
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "豪經艙",
+                23500
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "豪經艙",
                 23500
               ],
@@ -13816,7 +14239,12 @@ const awards = {
                 11800
               ],
               [
-                "豪經艙酬賓票",
+                "豪經艙 Classic Z",
+                "商務艙",
+                20900
+              ],
+              [
+                "豪經艙 Classic Plus 酬賓票",
                 "商務艙",
                 20900
               ],
@@ -13836,7 +14264,12 @@ const awards = {
                 32600
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "商務艙",
+                34000
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "商務艙",
                 34000
               ]
@@ -13862,7 +14295,12 @@ const awards = {
                 19600
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "豪經艙",
+                34000
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "豪經艙",
                 34000
               ],
@@ -13882,7 +14320,12 @@ const awards = {
                 17600
               ],
               [
-                "豪經艙酬賓票",
+                "豪經艙 Classic Z",
+                "商務艙",
+                29400
+              ],
+              [
+                "豪經艙 Classic Plus 酬賓票",
                 "商務艙",
                 29400
               ],
@@ -13902,7 +14345,12 @@ const awards = {
                 44400
               ],
               [
-                "經濟艙酬賓票",
+                "經濟艙 Classic X",
+                "商務艙",
+                45700
+              ],
+              [
+                "經濟艙 Classic Plus 酬賓票",
                 "商務艙",
                 45700
               ]
@@ -13910,7 +14358,11 @@ const awards = {
             "豪經艙僅限有提供該艙等的國際航班在澳洲境內飛行的航段。"
           ]
         ]
-      }
+      },
+      "eligibility": [
+        "酬賓票子艙等",
+        "Classic 經濟艙為 X、豪經艙為 Z。Classic Plus 另看票種與訂位，不套用 X、Z。"
+      ]
     },
     "t": {
       "type": "固定點數",
@@ -14016,6 +14468,10 @@ const awards = {
           "商務艙",
           "Jetstar Classic Upgrade 依航班收取固定澳航點數"
         ]
+      ],
+      "eligibility": [
+        "依訂位查詢",
+        "用訂位代碼進入捷星升艙頁。出現 Classic Upgrade 選項時才可用澳航點數申請。"
       ]
     },
     "t": {
@@ -14285,7 +14741,11 @@ const awards = {
             "限 Koru Platinum 或 Black 搭乘合格 777、787 短程航班，每人單程計算。"
           ]
         ]
-      }
+      },
+      "eligibility": [
+        "依升等方式",
+        "OneUp 列出可競標的票種與艙碼。固定點數升等請另查原訂位，兩種方式的資格分開計算。"
+      ]
     },
     "t": {
       "type": "點數折抵",
