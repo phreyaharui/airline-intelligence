@@ -303,13 +303,16 @@ function partnerBand(from,to,dir){
  const p=rulesByPair.get(pairKey(from,to,'u'));
  return p?(p.grid||[p.rows]).findIndex((_,i)=>partnerDirections(p,i).includes(dir)):-1;
 }
-function eligible(){
+function fareOptions(){
  const p=content();
- if(mode!=='u')return [];
+ if(mode!=='u')return {codes:[],referenceOnly:[]};
  const rows=p.chart?p.chart.options[route][1]:p.rbd||[];
- const entries=referenceFares(p,rows);
- return [...new Set([...codesFor(rows),...entries.flatMap(([,codes])=>codes)])].sort();
+ const direct=codesFor(rows);
+ const refs=referenceFares(p,rows).flatMap(([,codes])=>codes);
+ const codes=[...new Set([...direct,...refs])].sort();
+ return {codes,referenceOnly:codes.filter(code=>!direct.includes(code))};
 }
+function eligible(){return fareOptions().codes}
 // A published booking-class chart identifies the original cabin. Keep it
 // separate from explicit upgrade eligibility, even when both are searchable.
 function referenceFares(p,rows){
@@ -326,8 +329,9 @@ function partnerCodes(p){
 function codesFor(rows){
  return [...new Set(rows.filter(r=>!direction||upgradeLeg(r)===direction).flatMap(r=>cabinInfo(r[0]).codes))].sort();
 }
-function codePicker(id,codes,reference=false){
- return codes.length?pickerHTML(id,'原票子艙等',[['',reference?'全部原票艙碼':'全部子艙等'],...codes.map(v=>[v,v+' 艙'])],booking):'';
+function codePicker(id,codes,referenceOnly=[]){
+ const items=codes.map(v=>[v,v+' 艙'+(referenceOnly.includes(v)?' · 僅對照':'')]);
+ return codes.length?pickerHTML(id,'原票子艙等',[['',referenceOnly.length?'全部原票艙碼':'全部子艙等'],...items],booking):'';
 }
 function pickerHTML(id,label,values,current){
  return '<label class="route"><span aria-hidden="true" class="routeValue">'+esc(values.find(v=>v[0]===current)?.[1]||'')+
@@ -377,11 +381,11 @@ function controls(p){
   '<div id="byCode"></div></div>'+levels+'<div id="matrix" aria-live="polite"></div>';
 }
 function refreshFilters(){
- const codes=eligible();
+ const {codes,referenceOnly}=fareOptions();
  if(!codes.includes(booking))booking='';
  const wrap=$('#byCode');
  wrap.hidden=codes.length===0;
- wrap.innerHTML=codePicker('rbd',codes,!!content().lookup);
+ wrap.innerHTML=codePicker('rbd',codes,referenceOnly);
  const display=$('#routes')?.previousElementSibling;
  if(display)display.textContent=content().chart.options[route][0];
 }
@@ -392,7 +396,7 @@ function fareGuide(p,rows=[],refs=[]){
  const shown=refs.filter(([,codes])=>!booking||codes.includes(booking));
  const unmarked=booking&&rows.some(r=>(!direction||upgradeLeg(r)===direction)&&
   !cabinInfo(r[0]).codes.length&&!r[0].includes('各艙碼')&&!refs.some(([name])=>name===r[0]));
- const key=shown.map(([name,codes])=>'<div>'+cabin(name+' '+codes.join('/'),booking)+'</div>').join('');
+ const key=shown.map(([name,codes])=>'<div>'+cabin(name+' '+(booking||codes.join('/')),booking)+'</div>').join('');
  const lookup=key?'<div class="fareKey"><b>原票對照 · 須另查升等資格</b>'+key+'<small>'+
    esc([...new Set(shown.map(r=>r[2]))].join(' '))+'</small></div>':'';
  return '<div class="fareGuide"><b>'+esc(title)+'</b> '+esc(description)+lookup+
