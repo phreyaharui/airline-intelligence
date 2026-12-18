@@ -1,4 +1,18 @@
 'use strict';
+// Garuda publishes ticket and upgrade rates for the same one-way routes.
+// Keep the two views in sync, including routes in only one of the two PDFs.
+if(awards.GA?.routes){
+ const {u,t,routes}=awards.GA;
+ const upgrades=[];
+ for(const [name,economy,business,high,low,source] of routes){
+  const note=source?'此航線僅列於其中一份官方表，請確認實際班次及機位。':'';
+  // Both fare bands list G. Do not select a rate on the traveller's behalf.
+  const rates=[low,high,'請洽印尼鷹航',high];
+  upgrades.push([name,u.chart.classes.map((pair,i)=>[...pair,rates[i]]),note]);
+  t.chart.options.push([name,[['經濟艙',economy],['商務艙',business]],note]);
+ }
+ u.chart.options.unshift(...upgrades);
+}
 const $=selector=>document.querySelector(selector);
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ic=name=>'<svg class="icon" aria-hidden="true"><use href="#'+name+'"/></svg>';
@@ -91,8 +105,10 @@ function positions(fromURL=false){
   if(!opts[mode].includes(operator))operator=opts[mode].includes(savedPartner?.operator)?savedPartner.operator:opts[mode][0];
   route=bounded(fromURL?params.get('route'):savedPartner?.operator===operator?savedPartner.route:0,partnerRule()?.bands?.length);
   const wanted=fromURL?params.get('direction'):savedPartner?.operator===operator?savedPartner.direction:'';
-  booking='';level=0;
+  level=0;
   direction=mode==='u'&&partnerDirections(partnerRule(),route).includes(wanted)?wanted:'';
+  booking=(fromURL?params.get('rbd'):savedPartner?.operator===operator?savedPartner.booking:'')?.toUpperCase()||'';
+  if(!partnerCodes(partnerRule()).includes(booking))booking='';
   return;
  }
  mode=selected.awardMode? 't':preference;
@@ -106,7 +122,7 @@ function positions(fromURL=false){
 }
 function remember(){
  if(network==='own')saved.set(key(),{route,level,booking,direction});
- else saved.set(partnerKey(),{route,operator,direction});
+ else saved.set(partnerKey(),{route,operator,direction,booking});
  const url=new URL(location.href);
  url.searchParams.set('airline',selected.id);
  url.searchParams.set('view',mode==='u'?'upgrade':'ticket');
@@ -189,9 +205,10 @@ mobile.addEventListener('change',()=>{if(picker.open)picker.close();else renderL
 $('#tabs').onclick=e=>{
  const b=e.target.closest('[data-mode]');
  if(!b||b.dataset.mode===mode)return;
- const prior=network==='own'&&content().chart?.compare?content().chart.options[route][0]:null;
+ const previous=network==='own'?content().chart:null;
+ const prior=previous&&(previous.compare||previous.linkRoutes)?previous.options[route][0]:null;
  preference=b.dataset.mode;positions();
- if(prior&&content().chart?.compare){
+ if(prior&&(content().chart?.compare||content().chart?.linkRoutes)){
   const next=content().chart.options.findIndex(([label])=>label===prior);
   if(next>=0){
    route=next;
@@ -219,7 +236,7 @@ function cabin(label,active=''){
 // ambiguous across carriers, and a product called a suite need not be First.
 let direction='';
 const directions={'':'全部升等',into:'經濟 → 豪經',business:'經濟 → 商務',from:'豪經 → 商務',
- first:'商務 → 頭等',ecoFirst:'經濟 → 頭等',domestic:'北美頭等艙',studio:'商務套房',residence:'頭等 → 官邸'};
+ first:'商務 → 頭等',ecoFirst:'經濟 → 頭等',premiumFirst:'豪經 → 頭等',domestic:'北美頭等艙',studio:'商務套房',residence:'頭等 → 官邸'};
 function upgradeLeg([source,target]){
  const src=Array.isArray(source)?source[0]:source,dest=Array.isArray(target)?target[0]:target;
  const premium=/(?:豪經艙|豪華經濟艙|優選經濟艙|超級經濟艙|舒適經濟艙|樂享經濟艙|明珠經濟艙)/;
@@ -230,6 +247,7 @@ function upgradeLeg([source,target]){
  if(/頭等艙|新航套房|La Première/.test(dest)){
   if(/商務艙/.test(src))return 'first';
   if(economy)return 'ecoFirst';
+  if(premium.test(src))return 'premiumFirst';
   return '';
  }
  if(premium.test(dest))return economy?'into':'';
@@ -289,7 +307,17 @@ function eligible(){
  const p=content();
  if(mode!=='u')return [];
  const rows=p.chart?p.chart.options[route][1]:p.rbd||[];
+ return codesFor(rows);
+}
+function partnerCodes(p){
+ if(mode!=='u'||!(p?.head||p?.headers))return [];
+ return codesFor(p.grid?.[route]||p.rows);
+}
+function codesFor(rows){
  return [...new Set(rows.filter(r=>!direction||upgradeLeg(r)===direction).flatMap(r=>cabinInfo(r[0]).codes))].sort();
+}
+function codePicker(id,codes){
+ return codes.length?pickerHTML(id,'原票子艙等',[['','全部子艙等'],...codes.map(v=>[v,v+' 艙'])],booking):'';
 }
 function pickerHTML(id,label,values,current){
  return '<label class="route"><span aria-hidden="true" class="routeValue">'+esc(values.find(v=>v[0]===current)?.[1]||'')+
@@ -339,7 +367,7 @@ function refreshFilters(){
  if(!codes.includes(booking))booking='';
  const wrap=$('#byCode');
  wrap.hidden=codes.length===0;
- wrap.innerHTML=wrap.hidden?'':pickerHTML('rbd','原票子艙等',[['','全部子艙等'],...codes.map(v=>[v,v+' 艙'])],booking);
+ wrap.innerHTML=codePicker('rbd',codes);
  const display=$('#routes')?.previousElementSibling;
  if(display)display.textContent=content().chart.options[route][0];
 }
@@ -447,11 +475,15 @@ function carrierPicker(ids,id,active,label){
 function partnerMatrix(p){
  const head=p.headers||p.head;
  const all=p.grid?p.grid[route]:p.rows;
- const rows=mode==='u'&&direction?all.filter(r=>upgradeLeg(r)===direction):all;
+ const rows=mode==='u'?all.filter(r=>(!direction||upgradeLeg(r)===direction)&&(!booking||cabinInfo(r[0]).codes.includes(booking))):all;
  const hdr=head?'<thead><tr>'+head.map(k=>'<th scope="col">'+esc(k)+'</th>').join('')+'</tr></thead>':'';
- const rowLabel=k=>p.grid&&mode==='t'&&/ [A-Z]$/.test(k)?esc(k.slice(0,-2))+'<span class="booking ticketCode">'+esc(k.slice(-1))+'</span>':line(k);
+ const rowLabel=k=>{
+  if(mode==='u'&&head&&cabinInfo(k).codes.length)return cabin(k,booking);
+  if(p.grid&&mode==='t'&&/ [A-Z]$/.test(k))return esc(k.slice(0,-2))+'<span class="booking ticketCode">'+esc(k.slice(-1))+'</span>';
+  return line(k);
+ };
  const body=rows.map(([k,...vals])=>'<tr><th scope="row">'+rowLabel(k)+'</th>'+vals.map(v=>'<td>'+(typeof v==='number'?v.toLocaleString('en-US')+'<small>'+esc(p.unit||'哩')+'</small>':line(v))+'</td>').join('')+'</tr>').join('');
- const caption=[selected.zh,carrierName(operator),names[mode],p.bands?.[route],direction&&directions[direction],p.grid?'單位為'+(p.unit||'哩'):''].filter(Boolean).join(' ');
+ const caption=[selected.zh,carrierName(operator),names[mode],p.bands?.[route],direction&&directions[direction],booking&&booking+' 艙',p.grid?'單位為'+(p.unit||'哩'):''].filter(Boolean).join(' ');
  return '<table class="'+(p.grid?'amounts w'+head.length+(mode==='u'?' awardUp':''):'partnerRows')+'" aria-label="'+esc(caption)+'">'+hdr+'<tbody>'+body+'</tbody></table>';
 }
 function drawPartner(){
@@ -465,10 +497,13 @@ function drawPartner(){
  const legs=mode==='u'?legButtons(partnerDirections(p,route),p.grid?.[route]||p.rows,'partnerMatrix'):'';
  const firstHint=direction==='first'?'<p class="context">僅限當班設有頭等艙並開放夥伴升等的航段。請向執飛航空確認機型及機位。</p>':'';
  const choose=p.bands?pickerHTML('band',p.routeLabel,p.bands.map((v,i)=>[i,v]),route):'';
+ const codes=partnerCodes(p);
+ if(!codes.includes(booking))booking='';
+ const filters=choose||codes.length?'<div class="selectors">'+choose+codePicker('partnerCode',codes)+'</div>':'';
  const note=p.note?'<p class="sourceNote">'+line(p.note)+'</p>':'';
  const tip=mode==='t'?'<p class="tip">'+ic('info')+'<span>須有開放給此計畫的獎勵機位，稅金及附加費另計。</span></p>':'';
  const hint=network==='cross'&&mode==='t'?'<details class="crossHelp"><summary>跨聯盟升等如何確認？'+ic('chevron')+'</summary><p>目前僅確認這組夥伴可兌換機票。購票前請向哩程計畫客服提供執飛航空、班號與原票訂位代碼，確認有無升等合作、所需哩程及可用機位。</p></details>':'';
- $('#panel').innerHTML=top+aliased+who+'<p class="pairScope">'+line(p.scope)+'</p>'+legs+choose+firstHint+'<div id="partnerMatrix" aria-live="polite">'+partnerMatrix(p)+'</div>'+note+tip+hint+sources(p.links);
+ $('#panel').innerHTML=top+aliased+who+'<p class="pairScope">'+line(p.scope)+'</p>'+legs+filters+firstHint+'<div id="partnerMatrix" aria-live="polite">'+partnerMatrix(p)+'</div>'+note+tip+hint+sources(p.links);
  $('#alert').textContent=selected.zh+'，'+titles[network]+'，'+carrierName(operator)+'，'+names[mode];
 }
 $('#network').onclick=e=>{
@@ -534,7 +569,7 @@ function draw(){
 $('#panel').onchange=e=>{
  if(network!=='own'){
   if(e.target.id==='operating'){
-   operator=e.target.value;route=0;
+   operator=e.target.value;route=0;booking='';
    if(!partnerDirections(partnerRule(),route).includes(direction))direction='';
    draw();remember();
    $('#operating')?.focus({preventScroll:true});
@@ -542,6 +577,9 @@ $('#panel').onchange=e=>{
    route=Number(e.target.value);
    if(!partnerDirections(partnerRule(),route).includes(direction))direction='';
    drawPartner();remember();$('#band')?.focus({preventScroll:true});
+  }else if(e.target.id==='partnerCode'){
+   booking=e.target.value;
+   drawPartner();remember();$('#partnerCode')?.focus({preventScroll:true});
   }
   return;
  }

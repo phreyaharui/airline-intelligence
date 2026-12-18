@@ -7344,40 +7344,693 @@ const partnerData = {
     },
     {
      "to": [
-      "NH",
-      "TG",
-      "UA",
-      "A3",
-      "AC",
-      "CA",
-      "NZ",
-      "OS",
-      "AV",
-      "SN",
-      "CM",
-      "OU",
-      "MS",
-      "ET",
-      "LO",
-      "LH",
-      "ZH",
-      "SA",
-      "LX",
-      "TP",
-      "TK"
+      "NH"
      ],
-     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位",
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
      "rows": [
       [
-       "適用機票",
-       "已確認並開票的合格付費機位，依承運航空公司核對訂位代碼"
+       "經濟艙 Y/B",
+       "商務艙"
       ],
       [
-       "申請方式",
-       "向印度航空提供訂位資料並確認點數與升等機位。"
+       "豪華經濟艙 E",
+       "商務艙"
+      ],
+      [
+       "商務艙 Z/C/J/D",
+       "頭等艙"
       ]
      ],
+     "note": "印度航空將一般與豪華經濟艙合併列示，請按原票客艙核對。使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
      "links": [
+      [
+       "印度航空公布的 NH 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/ana.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ],
+      [
+       "ANA 原票艙等對照",
+       "https://www.ana.co.jp/en/jp/guide/amc/upgrade/international/usage/"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "TG"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ],
+      [
+       "商務艙 C/D",
+       "頭等艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 TG 原票艙等",
+       "https://www.airindia.com/jp/en/maharaja-club/partner-offers/thai-airways.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "UA"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 UA 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/united-airlines.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "A3"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 A3 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/aegean.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "AC"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 AC 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/air-canada.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "CA"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ],
+      [
+       "超級經濟艙 G",
+       "商務艙"
+      ],
+      [
+       "商務艙 J/C/D",
+       "頭等艙"
+      ]
+     ],
+     "note": "印度航空將一般與豪華經濟艙合併列示，請按原票客艙核對。使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 CA 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/air-china.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "NZ"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ],
+      [
+       "豪華經濟艙 U/E/O",
+       "商務艙"
+      ]
+     ],
+     "note": "印度航空將一般與豪華經濟艙合併列示，請按原票客艙核對。使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 NZ 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/air-new-zealand.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ],
+      [
+       "原票艙等對照",
+       "https://www.airnewzealand.com/what-is-my-booking-class"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "OS"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 OS 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/austrian-airlines.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "AV"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 AV 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/avianca.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "SN"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 SN 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/brussels-airlines.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "CM"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 CM 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/copa-airlines.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "OU"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 OU 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/croatia-airlines.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "MS"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 MS 原票艙等",
+       "https://www.airindia.com/content/air-india/in/en/maharaja-club/partner-offers/egyptair.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "ET"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/G/S/B",
+       "商務艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 ET 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/ethiopian-airlines.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "LO"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 LO 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/lot-polish-airlines.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "LH"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ],
+      [
+       "商務艙 C/D",
+       "頭等艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 LH 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/lufthansa.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "ZH"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B/M/U",
+       "商務艙"
+      ],
+      [
+       "舒適經濟艙 G",
+       "商務艙"
+      ]
+     ],
+     "note": "印度航空將一般與豪華經濟艙合併列示，請按原票客艙核對。使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 ZH 原票艙等",
+       "https://www.airindia.com/content/air-india/in/en/maharaja-club/partner-offers/shenzhen-airlines.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ],
+      [
+       "原票艙等對照",
+       "https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/BookingServices/MileageAnnouncement/MileageAnnouncement_zh?language_id=105"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "SA"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 SA 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/south-african-airways.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "LX"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ],
+      [
+       "商務艙 J/C",
+       "頭等艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 LX 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/swiss-international-air-lines.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "TP"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 TP 原票艙等",
+       "https://www.airindia.com/in/en/maharaja-club/partner-offers/tap-air-portugal.html"
+      ],
+      [
+       "星盟升等條款",
+       "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+       "點數計算器",
+       "https://www.airindia.com/in/en/maharaja-club/points-calculator.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "TK"
+     ],
+     "scope": "星空聯盟夥伴自營航段，須以實際承運航空公司班號訂位。限已開票且確認的合格付費票。",
+     "head": [
+      "原票子艙等",
+      "升等後"
+     ],
+     "rows": [
+      [
+       "經濟艙 Y/B",
+       "商務艙"
+      ]
+     ],
+     "note": "使用 Maharaja 點數，須另向印度航空確認每段所需點數及升等機位。",
+     "links": [
+      [
+       "印度航空公布的 TK 原票艙等",
+       "https://www.airindia.com/content/air-india/in/en/maharaja-club/partner-offers/turkish-airlines.html"
+      ],
       [
        "星盟升等條款",
        "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
@@ -9617,60 +10270,596 @@ const partnerData = {
      "to": [
       "ZH"
      ],
-     "scope": "深航自營，中國大陸飛台灣單程",
-     "rows": [
+     "scope": "鳳凰知音按單程、每航段計算。限深圳航空自營的合格付費航班。",
+     "headers": [
+      "原票子艙等",
+      "升等後",
+      "單程公里"
+     ],
+     "unit": "公里",
+     "routeLabel": "升等區間",
+     "bands": [
+      "中國大陸至台灣、香港或澳門",
+      "中國大陸至北亞",
+      "中國大陸至東南亞或南亞",
+      "中國大陸至歐洲",
+      "中國大陸至中東或非洲",
+      "中國大陸境內 800 公里以內",
+      "中國大陸境內 801–1,200 公里",
+      "中國大陸境內 1,201–2,000 公里",
+      "中國大陸境內 超過 2,000 公里"
+     ],
+     "grid": [
       [
-       "經濟艙 Y/B",
-       "商務艙 10,000 公里"
+       [
+        "經濟艙 Y/B",
+        "商務艙",
+        10000
+       ],
+       [
+        "經濟艙 M/U/H/Q/V",
+        "商務艙",
+        20000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        30000
+       ],
+       [
+        "經濟艙 L/P/A/K",
+        "商務艙",
+        50000
+       ],
+       [
+        "舒適經濟艙 G",
+        "商務艙",
+        10000
+       ],
+       [
+        "舒適經濟艙 E",
+        "商務艙",
+        13000
+       ]
       ],
       [
-       "經濟艙 M/U/H/Q/V",
-       "商務艙 20,000 公里"
+       [
+        "經濟艙 Y/B",
+        "商務艙",
+        10000
+       ],
+       [
+        "經濟艙 M/U/H/Q/V",
+        "商務艙",
+        20000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        30000
+       ],
+       [
+        "經濟艙 L/P/A/K",
+        "商務艙",
+        50000
+       ],
+       [
+        "舒適經濟艙 G",
+        "商務艙",
+        10000
+       ],
+       [
+        "舒適經濟艙 E",
+        "商務艙",
+        13000
+       ]
       ],
       [
-       "經濟艙 W/S/T",
-       "商務艙 30,000 公里"
+       [
+        "經濟艙 Y/B",
+        "商務艙",
+        15000
+       ],
+       [
+        "經濟艙 M/U/H/Q/V",
+        "商務艙",
+        25000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        40000
+       ],
+       [
+        "經濟艙 L/P/A/K",
+        "商務艙",
+        70000
+       ],
+       [
+        "舒適經濟艙 G",
+        "商務艙",
+        15000
+       ],
+       [
+        "舒適經濟艙 E",
+        "商務艙",
+        18000
+       ]
       ],
       [
-       "經濟艙 L/P/A/K",
-       "商務艙 50,000 公里"
+       [
+        "經濟艙 Y/B",
+        "商務艙",
+        40000
+       ],
+       [
+        "經濟艙 M/U/H/Q/V",
+        "商務艙",
+        60000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        90000
+       ],
+       [
+        "經濟艙 L/P/A/K",
+        "商務艙",
+        170000
+       ],
+       [
+        "舒適經濟艙 G",
+        "商務艙",
+        40000
+       ],
+       [
+        "舒適經濟艙 E",
+        "商務艙",
+        50000
+       ]
       ],
       [
-       "舒適經濟艙 G",
-       "商務艙 10,000 公里"
+       [
+        "經濟艙 Y/B",
+        "商務艙",
+        20000
+       ],
+       [
+        "經濟艙 M/U/H/Q/V",
+        "商務艙",
+        30000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        50000
+       ],
+       [
+        "經濟艙 L/P/A/K",
+        "商務艙",
+        90000
+       ],
+       [
+        "舒適經濟艙 G",
+        "商務艙",
+        20000
+       ],
+       [
+        "舒適經濟艙 E",
+        "商務艙",
+        25000
+       ]
       ],
       [
-       "舒適經濟艙 E",
-       "商務艙 13,000 公里"
+       [
+        "經濟艙 Y/B/M/U",
+        "商務艙",
+        5000
+       ],
+       [
+        "經濟艙 H/Q/V",
+        "商務艙",
+        8000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        10000
+       ],
+       [
+        "經濟艙 L/P/A/K",
+        "商務艙",
+        15000
+       ],
+       [
+        "舒適經濟艙 G",
+        "商務艙",
+        5000
+       ],
+       [
+        "舒適經濟艙 E",
+        "商務艙",
+        6000
+       ]
+      ],
+      [
+       [
+        "經濟艙 Y/B/M/U",
+        "商務艙",
+        6000
+       ],
+       [
+        "經濟艙 H/Q/V",
+        "商務艙",
+        12000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        15000
+       ],
+       [
+        "經濟艙 L/P/A/K",
+        "商務艙",
+        18000
+       ],
+       [
+        "舒適經濟艙 G",
+        "商務艙",
+        6000
+       ],
+       [
+        "舒適經濟艙 E",
+        "商務艙",
+        7000
+       ]
+      ],
+      [
+       [
+        "經濟艙 Y/B/M/U",
+        "商務艙",
+        8000
+       ],
+       [
+        "經濟艙 H/Q/V",
+        "商務艙",
+        15000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        18000
+       ],
+       [
+        "經濟艙 L/P/A/K",
+        "商務艙",
+        22000
+       ],
+       [
+        "舒適經濟艙 G",
+        "商務艙",
+        8000
+       ],
+       [
+        "舒適經濟艙 E",
+        "商務艙",
+        9000
+       ]
+      ],
+      [
+       [
+        "經濟艙 Y/B/M/U",
+        "商務艙",
+        12000
+       ],
+       [
+        "經濟艙 H/Q/V",
+        "商務艙",
+        20000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        22000
+       ],
+       [
+        "經濟艙 L/P/A/K",
+        "商務艙",
+        25000
+       ],
+       [
+        "舒適經濟艙 G",
+        "商務艙",
+        12000
+       ],
+       [
+        "舒適經濟艙 E",
+        "商務艙",
+        10000
+       ]
       ]
      ],
-     "note": "依深航升艙表試算，請先向客服確認航班配置及可用升等機位。",
-     "head": [
-      "付費原票",
-      "目標艙等與單程公里數"
-     ],
+     "note": "分區表不代表有直飛航班。請向承運航空確認機型、當班銷售的艙等及升等機位。",
      "links": [
       [
        "深航升等表",
        "https://ffp.airchina.com.cn/app/notice/details?articleId=209"
       ],
       [
+       "鳳凰知音兌換規則",
+       "https://ffp.airchina.com.cn/cms/handbook?language=cn&type=ORDINARY_MEMBER#page=15"
+      ],
+      [
        "里程兌換計算器",
        "https://ffp.airchina.com.cn/plan/mileage_conversion_calculator_core.html"
+      ]
+     ]
+    },
+    {
+     "to": [
+      "SC"
+     ],
+     "scope": "鳳凰知音按單程、每航段計算。限山東航空自營的合格付費航班。",
+     "headers": [
+      "原票子艙等",
+      "升等後",
+      "單程公里"
+     ],
+     "unit": "公里",
+     "routeLabel": "升等區間",
+     "bands": [
+      "中國大陸至台灣、香港或澳門",
+      "中國大陸至北亞",
+      "中國大陸至東南亞或南亞",
+      "中國大陸境內 800 公里以內",
+      "中國大陸境內 801–1,200 公里",
+      "中國大陸境內 1,201–2,000 公里",
+      "中國大陸境內 超過 2,000 公里"
+     ],
+     "grid": [
+      [
+       [
+        "經濟艙 Y/B",
+        "商務艙",
+        10000
+       ],
+       [
+        "經濟艙 M/U/H/Q/V",
+        "商務艙",
+        20000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        30000
+       ],
+       [
+        "經濟艙 L/K/P",
+        "商務艙",
+        50000
+       ],
+       [
+        "超級經濟艙 G",
+        "商務艙",
+        10000
+       ],
+       [
+        "超級經濟艙 E",
+        "商務艙",
+        13000
+       ]
+      ],
+      [
+       [
+        "經濟艙 Y/B",
+        "商務艙",
+        10000
+       ],
+       [
+        "經濟艙 M/U/H/Q/V",
+        "商務艙",
+        20000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        30000
+       ],
+       [
+        "經濟艙 L/K/P",
+        "商務艙",
+        50000
+       ],
+       [
+        "超級經濟艙 G",
+        "商務艙",
+        10000
+       ],
+       [
+        "超級經濟艙 E",
+        "商務艙",
+        13000
+       ]
+      ],
+      [
+       [
+        "經濟艙 Y/B",
+        "商務艙",
+        15000
+       ],
+       [
+        "經濟艙 M/U/H/Q/V",
+        "商務艙",
+        25000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        40000
+       ],
+       [
+        "經濟艙 L/K/P",
+        "商務艙",
+        70000
+       ],
+       [
+        "超級經濟艙 G",
+        "商務艙",
+        15000
+       ],
+       [
+        "超級經濟艙 E",
+        "商務艙",
+        18000
+       ]
+      ],
+      [
+       [
+        "經濟艙 Y/B/M/U",
+        "商務艙",
+        5000
+       ],
+       [
+        "經濟艙 H/Q/V",
+        "商務艙",
+        8000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        10000
+       ],
+       [
+        "經濟艙 L/K/P",
+        "商務艙",
+        15000
+       ],
+       [
+        "超級經濟艙 G",
+        "商務艙",
+        5000
+       ],
+       [
+        "超級經濟艙 E",
+        "商務艙",
+        6000
+       ]
+      ],
+      [
+       [
+        "經濟艙 Y/B/M/U",
+        "商務艙",
+        6000
+       ],
+       [
+        "經濟艙 H/Q/V",
+        "商務艙",
+        12000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        15000
+       ],
+       [
+        "經濟艙 L/K/P",
+        "商務艙",
+        18000
+       ],
+       [
+        "超級經濟艙 G",
+        "商務艙",
+        6000
+       ],
+       [
+        "超級經濟艙 E",
+        "商務艙",
+        7000
+       ]
+      ],
+      [
+       [
+        "經濟艙 Y/B/M/U",
+        "商務艙",
+        8000
+       ],
+       [
+        "經濟艙 H/Q/V",
+        "商務艙",
+        15000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        18000
+       ],
+       [
+        "經濟艙 L/K/P",
+        "商務艙",
+        22000
+       ],
+       [
+        "超級經濟艙 G",
+        "商務艙",
+        8000
+       ],
+       [
+        "超級經濟艙 E",
+        "商務艙",
+        9000
+       ]
+      ],
+      [
+       [
+        "經濟艙 Y/B/M/U",
+        "商務艙",
+        12000
+       ],
+       [
+        "經濟艙 H/Q/V",
+        "商務艙",
+        20000
+       ],
+       [
+        "經濟艙 W/S/T",
+        "商務艙",
+        22000
+       ],
+       [
+        "經濟艙 L/K/P",
+        "商務艙",
+        25000
+       ],
+       [
+        "超級經濟艙 G",
+        "商務艙",
+        12000
+       ],
+       [
+        "超級經濟艙 E",
+        "商務艙",
+        10000
+       ]
+      ]
+     ],
+     "note": "分區表不代表有直飛航班。請向承運航空確認機型、當班銷售的艙等及升等機位。",
+     "links": [
+      [
+       "山航升等表",
+       "https://ffp.airchina.com.cn/app/notice/details?articleId=208&currentType=ALL"
       ],
       [
        "鳳凰知音兌換規則",
        "https://ffp.airchina.com.cn/cms/handbook?language=cn&type=ORDINARY_MEMBER#page=15"
       ],
       [
-       "深航機艙配置",
-       "https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/CabinServices/CabinLayout/CabinLayout_zh?language_id=105"
+       "里程兌換計算器",
+       "https://ffp.airchina.com.cn/plan/mileage_conversion_calculator_core.html"
       ]
      ]
     },
     {
      "to": [
-      "SC",
       "NX",
       "KY"
      ],
