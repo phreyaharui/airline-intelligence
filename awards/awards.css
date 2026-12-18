@@ -355,6 +355,8 @@ footer{border-top:1px solid var(--line)}
 .fareGuide{background:#f1f6fc;color:#2c4b69;padding:11px 14px;border-radius:10px;margin:0 0 14px;line-height:1.62;font-size:.94rem}
 .fareGuide b{display:inline-block;color:#154e91;margin-right:.45em}
 .fareGuide small{display:block;font-size:.9rem;margin-top:4px}
+.eligibilityLink{display:block;width:fit-content;max-width:100%;margin-top:6px;padding:3px 0;color:#175699;font-size:.92rem;line-height:1.55;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:#96b7da;text-underline-offset:3px}
+.eligibilityLink:hover,.eligibilityLink:focus-visible{text-decoration-color:currentColor}
 .fareKey{margin-top:10px;padding-top:9px;border-top:1px solid #d8e3f1}
 .fareKey b{color:#7c5213}
 .fareKey>div{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 10px;margin-top:5px}

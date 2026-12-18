@@ -311,15 +311,23 @@ function fareChecks(p){
  const checks=new Map();
  for(const rule of p.checks){
   if(rule.routes&&!rule.routes.includes(route))continue;
+  if(rule.levels&&!rule.levels.includes(level))continue;
   if(direction&&rule.legs&&!rule.legs.includes(direction))continue;
   for(const code of rule.codes.split('/'))checks.set(code,rule);
  }
  return checks;
 }
+// A fare family can have its own upgrade table without a unique booking code.
+// Keep the one common rate when an airline doesn't split a route by fare.
+function fareRows(p){
+ const rows=p.chart?p.chart.options[route][1]:p.rbd||[];
+ const family=p.chart?.rowLabels?.[level];
+ return family&&rows.length>1?rows.filter(([name])=>name.includes(family)):rows;
+}
 function fareOptions(){
  const p=content();
  if(mode!=='u')return {codes:[],referenceOnly:[]};
- const rows=p.chart?p.chart.options[route][1]:p.rbd||[];
+ const rows=fareRows(p);
  const direct=codesFor(rows);
  const refs=referenceFares(p,rows).flatMap(ref=>ref.codes);
  const checks=fareChecks(p);
@@ -410,6 +418,15 @@ function refreshFilters(){
  const display=$('#routes')?.previousElementSibling;
  if(display)display.textContent=content().chart.options[route][0];
 }
+// Reuse the source list so the next step follows the selected upgrade method.
+function eligibilityLink(p){
+ const v=p.verify;
+ if(mode!=='u'||!v)return '';
+ const label=v.levels?.[level]||v.routes?.[route]||v.source;
+ const url=p.links.find(([name])=>name===label)?.[1];
+ if(!url)return '';
+ return '<a class="eligibilityLink" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' <span aria-hidden="true">↗</span></a>';
+}
 function fareGuide(p,rows=[],refs=[]){
  const spec=p.levelGuides?.[level]||p.guides?.[route]||p.eligibility;
  if(!spec||mode!=='u')return '';
@@ -421,7 +438,7 @@ function fareGuide(p,rows=[],refs=[]){
  const lookup=key?'<div class="fareKey"><b>原票對照 · 須另查升等資格</b>'+key+'<small>'+
    esc([...new Set(shown.map(ref=>ref.note))].join(' '))+'</small></div>':'';
  return '<div class="fareGuide"><b>'+esc(title)+'</b> '+esc(description)+lookup+
-  (unmarked?'<small>目前只列有對應艙碼的票種。清除艙碼篩選可查看其他方案。</small>':'')+'</div>';
+  (unmarked?'<small>目前只列有對應艙碼的票種。清除艙碼篩選可查看其他方案。</small>':'')+eligibilityLink(p)+'</div>';
 }
 function zoneMessage(rows,upgrade){
  const values=rows.flatMap(r=>r.slice(upgrade?2:1)).filter(v=>v!==null);
@@ -442,14 +459,15 @@ function zoneMessage(rows,upgrade){
 }
 function redemptionTable(p){
  const c=p.chart;
- const [label,rows,note]=c?c.options[route]:[p.scope,p.rbd,''];
+ const [label,allRows,note]=c?c.options[route]:[p.scope,p.rbd,''];
  const upgrade=mode==='u';
+ const rows=upgrade?fareRows(p):allRows;
  const check=booking&&fareChecks(p).get(booking);
  if(check){
   const title=selected.zh+' '+(label||'')+' '+booking+' 艙升等限制';
   return '<table aria-label="'+esc(title)+'"><tbody><tr><th scope="row">'+
    '<span class="booking"><mark>'+esc(booking)+'</mark> 艙</span></th><td><strong>'+
-   esc(check.status)+'</strong><br>'+line(check.note)+'</td></tr></tbody></table>';
+   esc(check.status)+'</strong><br>'+line(check.note)+eligibilityLink(p)+'</td></tr></tbody></table>';
  }
  const columns=c?.columns||(upgrade?['原票艙等','升等後','兌換條件']:rows[0].length===3?['座艙','代碼','單程'+(p.unit||'點數')]:['座艙','酬賓票代碼']);
  const value=v=>{
