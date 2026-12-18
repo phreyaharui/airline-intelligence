@@ -4391,7 +4391,7 @@ const awards = {
   },
   "AI": {
     "u": {
-      "type": "點數、升等券與付費升等",
+      "type": "點數與機場付費",
       "rows": [
         [
           "點數票",
@@ -4400,6 +4400,10 @@ const awards = {
         [
           "點數適用票種",
           "限印度航空銷售且執飛的合格付費票、點數票及現金加點數票。"
+        ],
+        [
+          "付費票限制",
+          "Maharaja Club 條款第 17 節排除部分原票子艙等，未逐一列出代碼。機票仍可售不代表有升等機位。"
         ],
         [
           "查所需點數",
@@ -4412,13 +4416,9 @@ const awards = {
         [
           "印度國內升等券",
           "限已確認的純印度國內行程，可升一級。經濟升豪經或豪經升商務，兩艙等班機可從經濟升商務。"
-        ],
-        [
-          "機場付費升等",
-          "商務升頭等可於機場報到時詢問 Get Upfront Upgrade，須有空位。"
         ]
       ],
-      "note": "點數升等後，訂位紀錄顯示新艙等，機票保留原代碼。",
+      "note": "",
       "links": [
         [
           "印度航空訂位代碼與條款",
@@ -4435,79 +4435,192 @@ const awards = {
         [
           "機場付費升等",
           "https://www.airindia.com/in/en/manage/select-upgrade-seat/upfront-upgrades.html"
+        ],
+        [
+          "印度航空付費票艙碼通告 · PDF",
+          "https://www.easemytrip.com/pdf/airline/Circular-no-208-Introduction-of-Premium-Econmy-Class-24feb-2023.pdf#page=2"
         ]
       ],
-      "scope": "自家航班可用點數申請升至更高客艙，須有開放升等的機位。機場加價另列。",
-      "rbd": [
-        [
-          "付費票 · 經濟艙",
-          "豪經艙 E",
-          "依航段試算點數"
-        ],
-        [
-          "付費票 · 經濟艙",
-          "商務艙 I",
-          "可直接升等，依航段試算點數"
-        ],
-        [
-          "付費票 · 豪經艙",
-          "商務艙 I",
-          "依航段試算點數"
-        ],
-        [
-          "付費票 · 經濟艙",
-          "頭等艙 O",
-          "可直接升等，依航段試算點數"
-        ],
-        [
-          "付費票 · 豪經艙",
-          "頭等艙 O",
-          "依航段試算點數"
-        ],
-        [
-          "付費票 · 商務艙",
-          "頭等艙 O",
-          "依航段試算點數"
-        ],
-        [
-          "獎勵票 · 經濟艙 X",
-          "豪經艙 E",
-          "限合格點數票，依航段試算"
-        ],
-        [
-          "獎勵票 · 經濟艙 X",
-          "商務艙 I",
-          "限合格點數票，依航段試算"
-        ],
-        [
-          "獎勵票 · 豪經艙 E",
-          "商務艙 I",
-          "限合格點數票，依航段試算"
-        ],
-        [
-          "獎勵票 · 經濟艙 X",
-          "頭等艙 O",
-          "限合格點數票，依航段試算"
-        ],
-        [
-          "獎勵票 · 豪經艙 E",
-          "頭等艙 O",
-          "限合格點數票，依航段試算"
-        ],
-        [
-          "獎勵票 · 商務艙 I",
-          "頭等艙 O",
-          "限合格點數票，依航段試算"
-        ],
-        [
-          "付費票 · 商務艙",
-          "頭等艙",
-          "機場報到時可按當班報價加價升等"
-        ]
-      ],
+      "scope": "印度航空銷售且執飛的合格航段。請先選擇點數升等或機場加價。",
       "eligibility": [
-        "原票子艙等",
-        "X、E、I 限下表所列的 Maharaja 點數票。付費票及現金加點數票請用票號查詢，不可直接套用獎勵票艙碼。"
+        "分辨原票與升等機位",
+        "X、E、I 分別是下表獎勵票的經濟、豪經與商務艙。付費票和現金加點數票另有受限票種，須查票號。升等後的 E、I、O 代表開放兌換的機位。"
+      ],
+      "chart": {
+        "label": "選擇升等方式",
+        "filterBy": "method",
+        "columns": [
+          "原票艙等",
+          "升等後",
+          "申請條件"
+        ],
+        "headline": "原票子艙等與升等資格",
+        "options": [
+          [
+            "Maharaja Club · 點數升等",
+            [
+              [
+                "付費票 · 經濟艙",
+                "豪經艙 E",
+                "依航段試算點數"
+              ],
+              [
+                "付費票 · 經濟艙",
+                "商務艙 I",
+                "可直接升等，依航段試算點數"
+              ],
+              [
+                "付費票 · 豪經艙",
+                "商務艙 I",
+                "依航段試算點數"
+              ],
+              [
+                "付費票 · 經濟艙",
+                "頭等艙 O",
+                "可直接升等，依航段試算點數"
+              ],
+              [
+                "付費票 · 豪經艙",
+                "頭等艙 O",
+                "依航段試算點數"
+              ],
+              [
+                "付費票 · 商務艙",
+                "頭等艙 O",
+                "依航段試算點數"
+              ],
+              [
+                "獎勵票 · 經濟艙 X",
+                "豪經艙 E",
+                "限合格點數票，依航段試算"
+              ],
+              [
+                "獎勵票 · 經濟艙 X",
+                "商務艙 I",
+                "限合格點數票，依航段試算"
+              ],
+              [
+                "獎勵票 · 豪經艙 E",
+                "商務艙 I",
+                "限合格點數票，依航段試算"
+              ],
+              [
+                "獎勵票 · 經濟艙 X",
+                "頭等艙 O",
+                "限合格點數票，依航段試算"
+              ],
+              [
+                "獎勵票 · 豪經艙 E",
+                "頭等艙 O",
+                "限合格點數票，依航段試算"
+              ],
+              [
+                "獎勵票 · 商務艙 I",
+                "頭等艙 O",
+                "限合格點數票，依航段試算"
+              ]
+            ],
+            "須有開放兌換的升等機位。點數升等後訂位紀錄顯示新座艙，機票保留原代碼。"
+          ],
+          [
+            "Get Upfront Upgrade · 機場付費",
+            [
+              [
+                "付費票 · 經濟艙",
+                "豪經艙",
+                "依現場報價"
+              ],
+              [
+                "付費票 · 經濟艙",
+                "商務艙",
+                "可直接升等"
+              ],
+              [
+                "付費票 · 經濟艙",
+                "頭等艙",
+                "當班設有頭等艙時可直升"
+              ],
+              [
+                "付費票 · 豪經艙",
+                "商務艙",
+                "依現場報價"
+              ],
+              [
+                "付費票 · 商務艙",
+                "頭等艙",
+                "依現場報價"
+              ]
+            ],
+            "起飛前 4 小時至報到截止，由本人到機場依序辦理，視空位及當次報價而定。"
+          ]
+        ]
+      },
+      "guides": {
+        "1": [
+          "只限有效付費票",
+          "機場付費方案排除以點數兌換的獎勵票。經濟艙可直升商務艙或頭等艙，須視當班客艙配置與空位。"
+        ]
+      },
+      "lookup": [
+        {
+          "routes": [
+            0
+          ],
+          "codes": {
+            "付費票 · 經濟艙": "Y/B/M/H/K/Q/V/W/G/L/U/T/S",
+            "付費票 · 豪經艙": "R/A/N",
+            "付費票 · 商務艙": "C/D/J/Z"
+          },
+          "note": "這些是付費原票的艙碼。Maharaja Club 未列出所有受限票種，請以票號確認。"
+        },
+        {
+          "routes": [
+            1
+          ],
+          "codes": {
+            "付費票 · 經濟艙": "Y/B/M/H/K/Q/V/W/G/L/U/T/S",
+            "付費票 · 豪經艙": "R/A/N",
+            "付費票 · 商務艙": "C/D/J/Z"
+          },
+          "note": "請先確認該航段持有效付費票。費用及空位由機場確認。"
+        }
+      ],
+      "checks": [
+        {
+          "codes": "X",
+          "routes": [
+            1
+          ],
+          "legs": [
+            "into",
+            "business",
+            "ecoFirst"
+          ],
+          "status": "獎勵票不適用",
+          "note": "經濟艙 X 獎勵票不能使用機場付費升等。請切換至 Maharaja Club 點數升等查詢。"
+        },
+        {
+          "codes": "E",
+          "routes": [
+            1
+          ],
+          "legs": [
+            "from"
+          ],
+          "status": "獎勵票不適用",
+          "note": "豪經艙 E 獎勵票不能使用機場付費升等。請切換至 Maharaja Club 點數升等查詢。"
+        },
+        {
+          "codes": "I",
+          "routes": [
+            1
+          ],
+          "legs": [
+            "first"
+          ],
+          "status": "獎勵票不適用",
+          "note": "商務艙 I 獎勵票不能使用機場付費升等。請切換至 Maharaja Club 點數升等查詢。"
+        }
       ]
     },
     "t": {
@@ -4571,8 +4684,8 @@ const awards = {
           "國內升商務最晚起飛前 1 小時，國際升商務前 2 小時，升頭等艙前 4 小時。"
         ],
         [
-          "頭等艙適用票種",
-          "在有提供頭等艙且仍有升等名額的航班，可查付費經濟艙、商務艙及 X、O 酬賓票的升等條件。"
+          "另有付費競標",
+          "BidUpgrade 的 126 票號說明列 Y、B、W、M、K、N、Q、T、V、G。超過 9 人的 G 艙團體票、X 或 O 獎勵票、免費票及帶嬰兒旅客不適用。其他票號請以競標入口查詢。"
         ],
         [
           "票價表範圍",
@@ -4592,6 +4705,14 @@ const awards = {
         [
           "GarudaMiles 跨艙升等",
           "https://www.garuda-indonesia.com/static/en/special-offers/sales-promotion/promo-garudamiles-kenyamanan-kelas-upgrade.html"
+        ],
+        [
+          "印尼鷹航原票艙碼",
+          "https://www.garuda-indonesia.com/static/en/garudamiles/perolehan-miles/terbang/garuda-indonesia.html"
+        ],
+        [
+          "BidUpgrade 票種及排除條件",
+          "https://www.garuda-indonesia.com/static/en/contact/faq.html?lang=en&loc=au"
         ]
       ],
       "scope": "先選航線與原票子艙等，查經濟艙升商務艙的單程哩程。升頭等艙請選「頭等艙資格」。",
@@ -4614,7 +4735,7 @@ const awards = {
             "頭等艙資格 · 限設有頭等艙的班次",
             [
               [
-                "合格經濟艙",
+                "付費經濟艙 Y/W/B/M/K/N/Q/T/V/S/H/L/G",
                 "頭等艙",
                 "可用哩程直升，依實際航段查詢"
               ],
@@ -4624,7 +4745,7 @@ const awards = {
                 "依實際航段查詢"
               ],
               [
-                "合格商務艙",
+                "付費商務艙 J/C/D/I",
                 "頭等艙",
                 "依原票與實際航段查詢"
               ],
@@ -4634,7 +4755,7 @@ const awards = {
                 "依實際航段查詢"
               ]
             ],
-            "頭等艙須另查當班名額及報價。"
+            "頭等艙扣哩請查 FlyGaruda。這裡列的是常見原票艙碼，其他特殊票種請用訂位確認。"
           ]
         ],
         "classes": [
@@ -4654,6 +4775,10 @@ const awards = {
             "經濟艙獎勵票 X",
             "商務艙 O"
           ]
+        ],
+        "firstGuide": [
+          "可跨艙升頭等",
+          "GarudaMiles 允許從原座艙直升頭等艙，包括低價經濟艙。下表依官網跨艙規定及原票艙碼整理，限有頭等艙且開放升等的班次。"
         ]
       }
     },
@@ -6083,7 +6208,7 @@ const awards = {
       "scope": "阿提哈德自營航班。哩程升等一次升一級，依開票地及購票當時的票規判斷。",
       "eligibility": [
         "先分辨付費票與 Promo",
-        "經濟艙 Basic、Promo Value／Comfort、業界票 S 及 N、I、X 原票不適用。N、I、X 若為 Promo Deluxe 則例外，仍須核對票規。"
+        "經濟艙 Basic、Promo Value／Comfort 及 S 艙 ID／AD 業界優惠票不適用。N、I、X 原票限 Promo Deluxe 例外，仍須核對票規。"
       ],
       "lookup": [
         {
@@ -6093,6 +6218,26 @@ const awards = {
             "頭等艙": "F/A"
           },
           "note": "請另查票價方案及開票地限制。Promo Deluxe 的例外規則見上方。"
+        }
+      ],
+      "checks": [
+        {
+          "codes": "N/I/X",
+          "legs": [
+            "business",
+            "first"
+          ],
+          "status": "限特定票種",
+          "note": "原票限 Promo Deluxe 才可能用哩程升等。請先確認票價方案與原座艙，再向 Etihad Guest 查機位。出現在升等機位欄的 I 是另一種用途。"
+        },
+        {
+          "codes": "S",
+          "legs": [
+            "business",
+            "first"
+          ],
+          "status": "業界票受限",
+          "note": "Etihad Guest 條款排除 S 艙的 ID／AD 業界優惠票。其他 S 艙票請先核對票規。"
         }
       ]
     },
@@ -10312,7 +10457,7 @@ const awards = {
       "rows": [
         [
           "一般升等",
-          "可上網或洽客服申請，須有升等機位。"
+          "可上網或洽客服申請。現行線上申請最晚起飛前 24 小時，每次限一段、最多 4 人。2027 年 1 月 18 日起適用新時限。"
         ],
         [
           "提前升等",
@@ -10364,8 +10509,8 @@ const awards = {
       ],
       "scope": "葡航自營航班，每人每航段計算。轉機行程請將各段哩程相加。",
       "eligibility": [
-        "一般付費票適用",
-        "團體票與哩程兌換票不適用。登機門升等限 Silver、Gold 或 Navigator 會員本人，須於開始登機前辦妥。"
+        "依票種判斷",
+        "葡航開放各種一般個人付費票，團體票及哩程兌換票除外。登機門升等限 Silver、Gold 或 Navigator 會員本人於開始登機前辦妥。"
       ],
       "chart": {
         "label": "選擇航區或航線",
@@ -10636,7 +10781,7 @@ const awards = {
           "codes": {
             "經濟艙": "Y/B/M/H/Q/W/S/K/L/V/U/G/P"
           },
-          "note": "可先用艙碼找出原座艙。是否屬於團體票或兌換票仍須查票種。"
+          "note": "請核對個人付費票資格。星盟夥伴的 Y、B 艙限制不套用於這張葡航自營表。"
         }
       ]
     },
@@ -10879,7 +11024,7 @@ const awards = {
       "rows": [
         [
           "適用航班",
-          "Iberia、Iberia Express、Air Nostrum 的合格自營直飛航班"
+          "限 Iberia、Iberia Express、Air Nostrum 的合格自營直飛航班。排除 Air Shuttle 空中快線及其他業者執飛的航班。"
         ],
         [
           "申請方式",
@@ -10932,7 +11077,7 @@ const awards = {
           "codes": {
             "豪華經濟艙": "W/E/T"
           },
-          "note": "僅用於辨識豪經艙。Iberia 未在升等頁逐一列出其中哪些代碼可以使用 Avios。"
+          "note": "官網列有豪經升商務，但未逐一確認 W、E、T 的適用資格。請以票號查詢。"
         }
       ]
     },
@@ -13863,35 +14008,31 @@ const awards = {
   },
   "UA": {
     "u": {
-      "type": "升等點數與會籍禮遇",
+      "type": "PlusPoints 升等",
       "rows": [
+        [
+          "Y、B、M 艙",
+          "自 2025 年 8 月 21 日起，Premier 會員不再享有開票時的免費即時升等。符合資格者仍可依會籍候補。"
+        ],
         [
           "升等點數",
           "Premier Platinum、1K 會員可在官網或 App 申請，確認後才扣點。"
         ],
         [
-          "豪華經濟艙代碼",
-          "Premium Plus 票面為 O/A/R，升等資格依個別票價及訂位確認。"
+          "豪華經濟艙",
+          "O、A、R 是 Premium Plus 原票。升至短程 United Business 或長程 Polaris，所需點數不同。"
         ],
         [
-          "Silver 候補",
-          "一般會員優待升艙最早在出發當日確認。"
+          "免費候補",
+          "適用指定航班，Silver 最早出發當日、Gold 提前 48 小時、Platinum 提前 72 小時、1K 提前 96 小時確認。"
         ],
         [
-          "Gold 候補",
-          "一般會員優待升艙最早在起飛前 48 小時確認。"
-        ],
-        [
-          "點數費率",
-          "定額、適用原票及調整日期參考 NerdWallet 整理，跳過候補的報價另計。"
+          "費率範圍",
+          "本表列一般升等所需點數。Skip Waitlist 另有資格限制，須依當次報價申請。"
         ]
       ],
       "note": "PlusPoints 與 MileagePlus 哩程分開計算。表列定額適用至 2027 年 1 月 31 日搭乘，2 月 1 日起預計改為浮動點數。實際以聯航訂位顯示為準。",
       "links": [
-        [
-          "Premier 會籍禮遇",
-          "https://unitedperksplus.united.com/chart.aspx"
-        ],
         [
           "聯航升艙查詢",
           "https://www.united.com/en/us/fly/mileageplus/upgrades.html"
@@ -13911,14 +14052,30 @@ const awards = {
         [
           "PlusPoints 費率 · NerdWallet",
           "https://www.nerdwallet.com/travel/learn/what-are-united-pluspoints"
+        ],
+        [
+          "取消開票即時升等 · One Mile at a Time",
+          "https://onemileatatime.com/news/united-mileageplus-devaluation-upgrade-stopover-changes/"
+        ],
+        [
+          "候補與 PlusPoints · Upgraded Points",
+          "https://upgradedpoints.com/travel/airlines/united-mileageplus-elite-status-value-seating-upgrades/"
+        ],
+        [
+          "各艙碼與點數 · CWSI",
+          "https://cwsi.net/fares/united/"
+        ],
+        [
+          "短程與長程費率 · The Points Guy",
+          "https://thepointsguy.com/loyalty-programs/ultimate-guide-upgrades-on-united-airlines"
         ]
       ],
-      "scope": "聯航自營航班｜北美 United First、長程 Premium Plus 及 Polaris 升等，另列 Premier 會員即時升艙",
+      "scope": "聯航自營航班的合格付費票。先查票價限制，再對照原票子艙等和航程。",
       "rbd": [
         [
-          "合格經濟艙",
+          "經濟艙 Y/B/M/E/U/H/Q/V/W/S/T/L/K/G",
           "豪華經濟艙 Premium Plus",
-          "20 PlusPoints"
+          "短程或長程 20 PlusPoints"
         ],
         [
           "豪華經濟艙 O/A/R",
@@ -13936,24 +14093,36 @@ const awards = {
           "長程 80 PlusPoints"
         ],
         [
-          "經濟艙 Y/B",
-          "較高艙等",
-          "適用航線的 Premier 會員有名額時可即時升等"
-        ],
-        [
-          "經濟艙 M",
-          "較高艙等",
-          "即時升等限 Premier 1K，須有名額"
-        ],
-        [
-          "合格經濟艙",
+          "經濟艙 Y/B/M/E/U/H/Q/V/W/S/T/L/K/G",
           "北美頭等艙 United First",
           "短程 20 PlusPoints"
+        ],
+        [
+          "經濟艙 Y/B/M/E/U/H/Q/V/W/S/T/L/K/G",
+          "商務艙 United Business",
+          "短程 20 PlusPoints"
+        ],
+        [
+          "豪華經濟艙 O/A/R",
+          "商務艙 United Business",
+          "短程 10 PlusPoints"
         ]
       ],
       "eligibility": [
-        "原票子艙等",
-        "Basic Economy 不適用。長程升 Polaris 依艙碼分組。即時升等另看會籍及航線，同一子艙等可能有不同方式。"
+        "先排除受限票種",
+        "Basic Economy（含 N 艙）及票面註明首件行李收費且不得更改的限制票不適用。Y、B、M 艙已取消開票即時升等，仍可查詢下表的 PlusPoints 方案。"
+      ],
+      "checks": [
+        {
+          "codes": "N",
+          "legs": [
+            "into",
+            "business",
+            "domestic"
+          ],
+          "status": "不適用",
+          "note": "聯航 Basic Economy 原票不能用 PlusPoints 升等。即使當班有空位，仍須先核對原票限制。"
+        }
       ]
     },
     "t": {
@@ -14867,29 +15036,29 @@ const awards = {
         ]
       },
       "eligibility": [
-        "付費票",
-        "同一艙碼可能對應多種票價。請對照票面方案，「各艙碼」限表列的客艙及票價方案。"
+        "先看票價名稱",
+        "經濟艙 Latitude 適用該方案所有子艙等。Comfort、Flex、Standard 則依下表分組。同一字母可能有多種票價，請以原票方案為準。"
       ],
       "guides": {
         "2": [
           "Aeroplan 獎勵票",
-          "同一客艙按票價方案計算，該方案的各子艙等適用相同費率。請另確認升等名額。"
+          "各列所示票價方案的所有子艙等均適用，不需再按英文字母分組。請核對原座艙、方案與升等名額。"
         ],
         "3": [
           "Aeroplan 獎勵票",
-          "同一客艙按票價方案計算，該方案的各子艙等適用相同費率。請另確認升等名額。"
+          "各列所示票價方案的所有子艙等均適用，不需再按英文字母分組。請核對原座艙、方案與升等名額。"
         ],
         "7": [
           "Aeroplan 獎勵票",
-          "同一客艙按票價方案計算，該方案的各子艙等適用相同費率。請另確認升等名額。"
+          "各列所示票價方案的所有子艙等均適用，不需再按英文字母分組。請核對原座艙、方案與升等名額。"
         ],
         "8": [
           "Aeroplan 獎勵票",
-          "同一客艙按票價方案計算，該方案的各子艙等適用相同費率。請另確認升等名額。"
+          "各列所示票價方案的所有子艙等均適用，不需再按英文字母分組。請核對原座艙、方案與升等名額。"
         ],
         "9": [
           "Aeroplan 獎勵票",
-          "同一客艙按票價方案計算，該方案的各子艙等適用相同費率。請另確認升等名額。"
+          "各列所示票價方案的所有子艙等均適用，不需再按英文字母分組。請核對原座艙、方案與升等名額。"
         ]
       }
     },
@@ -15445,6 +15614,10 @@ const awards = {
         [
           "美航一般機票艙碼對照",
           "https://www.aa.com/web/i18n/travel-info/partner-airlines/american-airlines.html"
+        ],
+        [
+          "美航 Basic Economy 購票日限制",
+          "https://www.aa.com/pubcontent/en_US/travel-info/experience/seats/basic-economy.html"
         ]
       ],
       "scope": "美航｜客艙及可升等選項依當班配置而定",
@@ -15533,7 +15706,7 @@ const awards = {
                 "限有國際頭等艙的合格商務艙票"
               ]
             ],
-            "適用美航銷售且執飛的合格票，每張券單程最多 3 段。先前購買 Basic Economy 的會籍旅客，請另查升等券資格。"
+            "美航銷售且執飛的合格航班，每張券單程最多 3 段。須在券到期前確認升等。"
           ]
         ],
         "filterBy": "method"
@@ -15576,9 +15749,36 @@ const awards = {
         ],
         "2": [
           "全航線升等券",
-          "須符合美航適用的公開票價條件。2026 年 5 月 18 日起購買的 Basic Economy（B）不適用。"
+          "限個人公開運價票。酬賓票、免費票、軍公務優惠票、嬰兒票及額外購買的座位不適用。Basic Economy（B）另看購票日。"
         ]
-      }
+      },
+      "checks": [
+        {
+          "codes": "B",
+          "routes": [
+            1
+          ],
+          "legs": [
+            "into",
+            "business",
+            "domestic"
+          ],
+          "status": "依購票日",
+          "note": "2026 年 5 月 18 日起購買的 Basic Economy 不適用免費候補。此前購買者，具會籍資格的會員可為本人及同班 1 名同行者申請，仍須符合航班條件。"
+        },
+        {
+          "codes": "B",
+          "routes": [
+            2
+          ],
+          "legs": [
+            "business",
+            "domestic"
+          ],
+          "status": "依購票日",
+          "note": "2026 年 5 月 18 日起購買的 Basic Economy 不可用全航線升等券。此前購買的票，使用升等券者須具 AAdvantage 菁英會籍。"
+        }
+      ]
     },
     "t": {
       "type": "浮動兌換",
@@ -15959,7 +16159,11 @@ const awards = {
         ],
         [
           "Classic Plus",
-          "請選「全部子艙等」並查看對應原客艙的 Classic Plus 列。即使與付費票同艙，仍依 Classic Plus 專屬點數計算。"
+          "請先清除子艙等篩選，依原客艙查看 Classic Plus 列。同一客艙的付費票與 Classic Plus 點數可能不同。"
+        ],
+        [
+          "已升等的航段",
+          "已透過付費或競標等方式升等的航段，不得再用 Classic Upgrade Reward 升一次。"
         ]
       ],
       "note": "每段需備妥足夠點數，確認升等後扣點。經濟艙及豪經艙酬賓票包含 Classic 與 Classic Plus，商務艙酬賓票限 Classic Plus。",
@@ -17225,12 +17429,94 @@ const awards = {
             ],
             "豪經艙僅限有提供該艙等的國際航班在澳洲境內飛行的航段。"
           ]
-        ]
+        ],
+        "headline": "原票子艙等與升等點數"
       },
       "eligibility": [
         "酬賓票子艙等",
         "Classic 經濟艙 X、豪經艙 Z。Classic 商務艙不可用點數升頭等，Classic Plus 商務艙可按條款申請。Classic Plus 請按票名查表。"
-      ]
+      ],
+      "checks": [
+        {
+          "codes": "E/N/O/Q",
+          "routes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "legs": [
+            "into",
+            "business"
+          ],
+          "status": "不適用",
+          "note": "澳航國際線 E、N、O、Q 折扣經濟艙不能申請 Classic Upgrade Reward。澳洲國內段另有 Red e-Deal 費率，請切換航段查詢。"
+        }
+      ],
+      "guides": {
+        "0": [
+          "國際線限制",
+          "E、N、O、Q 折扣經濟艙及 Classic 商務艙獎勵票不適用。Classic Plus 可按票名查表，請與付費票分開判斷。"
+        ],
+        "1": [
+          "國際線限制",
+          "E、N、O、Q 折扣經濟艙及 Classic 商務艙獎勵票不適用。Classic Plus 可按票名查表，請與付費票分開判斷。"
+        ],
+        "2": [
+          "國際線限制",
+          "E、N、O、Q 折扣經濟艙及 Classic 商務艙獎勵票不適用。Classic Plus 可按票名查表，請與付費票分開判斷。"
+        ],
+        "3": [
+          "國際線限制",
+          "E、N、O、Q 折扣經濟艙及 Classic 商務艙獎勵票不適用。Classic Plus 可按票名查表，請與付費票分開判斷。"
+        ],
+        "4": [
+          "國際線限制",
+          "E、N、O、Q 折扣經濟艙及 Classic 商務艙獎勵票不適用。Classic Plus 可按票名查表，請與付費票分開判斷。"
+        ],
+        "5": [
+          "國際線限制",
+          "E、N、O、Q 折扣經濟艙及 Classic 商務艙獎勵票不適用。Classic Plus 可按票名查表，請與付費票分開判斷。"
+        ],
+        "6": [
+          "國際線限制",
+          "E、N、O、Q 折扣經濟艙及 Classic 商務艙獎勵票不適用。Classic Plus 可按票名查表，請與付費票分開判斷。"
+        ],
+        "7": [
+          "國際線限制",
+          "E、N、O、Q 折扣經濟艙及 Classic 商務艙獎勵票不適用。Classic Plus 可按票名查表，請與付費票分開判斷。"
+        ],
+        "8": [
+          "國際線限制",
+          "E、N、O、Q 折扣經濟艙及 Classic 商務艙獎勵票不適用。Classic Plus 可按票名查表，請與付費票分開判斷。"
+        ],
+        "9": [
+          "國際線限制",
+          "E、N、O、Q 折扣經濟艙及 Classic 商務艙獎勵票不適用。Classic Plus 可按票名查表，請與付費票分開判斷。"
+        ],
+        "10": [
+          "澳洲國內段",
+          "E、N、O、Q 在合格的 Red e-Deal 票種可依表申請，與國際線不同。Classic Plus 請按票名查表。"
+        ],
+        "11": [
+          "澳洲國內段",
+          "E、N、O、Q 在合格的 Red e-Deal 票種可依表申請，與國際線不同。Classic Plus 請按票名查表。"
+        ],
+        "12": [
+          "澳洲國內段",
+          "E、N、O、Q 在合格的 Red e-Deal 票種可依表申請，與國際線不同。Classic Plus 請按票名查表。"
+        ],
+        "13": [
+          "澳洲國內段",
+          "E、N、O、Q 在合格的 Red e-Deal 票種可依表申請，與國際線不同。Classic Plus 請按票名查表。"
+        ]
+      }
     },
     "t": {
       "type": "固定點數",
@@ -17676,7 +17962,25 @@ const awards = {
           "OneUp 排除條件",
           "長程低價 X 艙、星盟升等獎勵票、業界優惠票、獎品票及促銷票不適用。另須遵守 Koru 對 F 艙等低價票的限制。"
         ]
-      }
+      },
+      "checks": [
+        {
+          "codes": "F",
+          "status": "不適用",
+          "note": "Koru 條款排除 F 艙低價票。持有升等券或足夠點數，也無法用這張原票申請。"
+        },
+        {
+          "codes": "X",
+          "routes": [
+            0
+          ],
+          "legs": [
+            "into"
+          ],
+          "status": "不適用",
+          "note": "長程 X 艙低價票不能參加 OneUp 競標。短程固定點數升等另查適用航線和原票限制。"
+        }
+      ]
     },
     "t": {
       "type": "點數折抵",

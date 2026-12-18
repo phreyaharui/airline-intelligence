@@ -11,6 +11,7 @@ if(awards.GA?.routes){
   upgrades.push([name,u.chart.classes.map((pair,i)=>[...pair,rates[i]]),note]);
   t.chart.options.push([name,[['經濟艙',economy],['商務艙',business]],note]);
  }
+ if(u.chart.firstGuide)u.guides={[upgrades.length]:u.chart.firstGuide};
  u.chart.options.unshift(...upgrades);
 }
 const $=selector=>document.querySelector(selector);
@@ -303,15 +304,29 @@ function partnerBand(from,to,dir){
  const p=rulesByPair.get(pairKey(from,to,'u'));
  return p?(p.grid||[p.rows]).findIndex((_,i)=>partnerDirections(p,i).includes(dir)):-1;
 }
+// Some original codes have only a restriction, never a price. Scope them
+// to the selected method and cabin before applying a saved filter.
+function fareChecks(p){
+ if(mode!=='u'||!p.checks)return new Map();
+ const checks=new Map();
+ for(const rule of p.checks){
+  if(rule.routes&&!rule.routes.includes(route))continue;
+  if(direction&&rule.legs&&!rule.legs.includes(direction))continue;
+  for(const code of rule.codes.split('/'))checks.set(code,rule);
+ }
+ return checks;
+}
 function fareOptions(){
  const p=content();
  if(mode!=='u')return {codes:[],referenceOnly:[]};
  const rows=p.chart?p.chart.options[route][1]:p.rbd||[];
  const direct=codesFor(rows);
  const refs=referenceFares(p,rows).flatMap(([,codes])=>codes);
- const codes=[...new Set([...direct,...refs])].sort();
- return {codes,referenceOnly:codes.filter(code=>!direct.includes(code))};
+ const checks=fareChecks(p);
+ const codes=[...new Set([...direct,...refs,...checks.keys()])].sort();
+ return {codes,checks,referenceOnly:codes.filter(code=>!direct.includes(code)&&!checks.has(code))};
 }
+// Options valid for the filter, including codes that show an exclusion.
 function eligible(){return fareOptions().codes}
 // A published booking-class chart identifies the original cabin. Keep it
 // separate from explicit upgrade eligibility, even when both are searchable.
@@ -329,9 +344,12 @@ function partnerCodes(p){
 function codesFor(rows){
  return [...new Set(rows.filter(r=>!direction||upgradeLeg(r)===direction).flatMap(r=>cabinInfo(r[0]).codes))].sort();
 }
-function codePicker(id,codes,referenceOnly=[]){
- const items=codes.map(v=>[v,v+' 艙'+(referenceOnly.includes(v)?' · 僅對照':'')]);
- return codes.length?pickerHTML(id,'原票子艙等',[['',referenceOnly.length?'全部原票艙碼':'全部子艙等'],...items],booking):'';
+function codePicker(id,codes,referenceOnly=[],checks=new Map()){
+ const items=codes.map(v=>{
+  const status=checks.get(v)?.status||(referenceOnly.includes(v)?'僅對照':'');
+  return [v,v+' 艙'+(status?' · '+status:'')];
+ });
+ return codes.length?pickerHTML(id,'原票子艙等',[['',referenceOnly.length||checks.size?'全部原票艙碼':'全部子艙等'],...items],booking):'';
 }
 function pickerHTML(id,label,values,current){
  return '<label class="route"><span aria-hidden="true" class="routeValue">'+esc(values.find(v=>v[0]===current)?.[1]||'')+
@@ -381,11 +399,11 @@ function controls(p){
   '<div id="byCode"></div></div>'+levels+'<div id="matrix" aria-live="polite"></div>';
 }
 function refreshFilters(){
- const {codes,referenceOnly}=fareOptions();
+ const {codes,referenceOnly,checks}=fareOptions();
  if(!codes.includes(booking))booking='';
  const wrap=$('#byCode');
  wrap.hidden=codes.length===0;
- wrap.innerHTML=codePicker('rbd',codes,referenceOnly);
+ wrap.innerHTML=codePicker('rbd',codes,referenceOnly,checks);
  const display=$('#routes')?.previousElementSibling;
  if(display)display.textContent=content().chart.options[route][0];
 }
@@ -423,6 +441,13 @@ function redemptionTable(p){
  const c=p.chart;
  const [label,rows,note]=c?c.options[route]:[p.scope,p.rbd,''];
  const upgrade=mode==='u';
+ const check=booking&&fareChecks(p).get(booking);
+ if(check){
+  const title=selected.zh+' '+(label||'')+' '+booking+' 艙升等限制';
+  return '<table aria-label="'+esc(title)+'"><tbody><tr><th scope="row">'+
+   '<span class="booking"><mark>'+esc(booking)+'</mark> 艙</span></th><td><strong>'+
+   esc(check.status)+'</strong><br>'+line(check.note)+'</td></tr></tbody></table>';
+ }
  const columns=c?.columns||(upgrade?['原票艙等','升等後','兌換條件']:rows[0].length===3?['座艙','代碼','單程'+(p.unit||'點數')]:['座艙','酬賓票代碼']);
  const value=v=>{
   const n=band(v);
@@ -470,7 +495,7 @@ function tableTitle(p,upgrade,structured){
  if(p.chart?.compare)return upgrade?'單程升等哩程':'單程兌換哩程';
  if(!structured)return upgrade?'升等條件與方式':'機票兌換方式';
  if(!upgrade)return p.chart?(p.chart.unit==='點'?'酬賓機票所需點數':'酬賓機票所需哩程'):'酬賓票訂位艙等';
- if(!p.chart)return !p.lookup&&eligible().length?'可升等的子艙等':'升等艙別與條件';
+ if(!p.chart)return !p.lookup&&!p.checks&&eligible().length?'可升等的子艙等':'升等艙別與條件';
  const unit=p.chart.unit||'哩';
  return '每航段升等'+({點:'點數',公里:'公里數',哩:'哩程',Avios:' Avios'}[unit]||unit);
 }
