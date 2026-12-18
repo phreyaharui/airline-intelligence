@@ -395,7 +395,7 @@ function controls(p){
  const levels=c?.levels?'<div class="leveled" role="group" aria-label="'+esc(group)+'">'+c.levels.map((label,i)=>'<button data-level="'+i+'" type="button" aria-pressed="'+(i===level)+'">'+esc(label)+'</button>').join('')+'</div>':'';
  const scope=c?.options.length===1?[p.scope,c.options[0][0]].filter(Boolean).join(' · '):p.scope;
  if(c?.filterBy){
-  return (scope?'<p class="single">'+esc(scope)+'</p>':'')+destinations+directionControls(p)+
+  return (scope?'<p class="single">'+esc(scope)+'</p>':'')+destinations+levels+directionControls(p)+
    '<div class="selectors"><div id="byCode"></div></div><div id="matrix" aria-live="polite"></div>';
  }
  return (scope?'<p class="single">'+esc(scope)+'</p>':'')+directionControls(p)+'<div class="selectors">'+destinations+
