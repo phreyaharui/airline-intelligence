@@ -1678,6 +1678,46 @@ const loungeGuide = {
   [
    "Inclusive Plus 指定機場",
    "https://www.easyjet.com/en/help/booking-and-check-in/our-routes-fares-and-products"
+  ],
+  [
+   "菲航攜伴與同班規定",
+   "https://www.philippineairlines.com/us/en/before-you-fly/at-the-airport/domestic-lounge.html"
+  ],
+  [
+   "百萬哩會員與共掛限制",
+   "https://www.philippineairlines.com/ca/en/be-a-member/million-miler.html"
+  ],
+  [
+   "全日空國內線同行者",
+   "https://www.ana.co.jp/en/jp/guide/lounge/domestic/enter/"
+  ],
+  [
+   "日本出發各艙等資格",
+   "https://www.jal.co.jp/jp/ja/inter/service/lounge/member/class.html"
+  ],
+  [
+   "越南境內扣哩攜伴",
+   "https://www.vietnamairlines.com/us/en/lotusmiles/redeem-mile/other-redemption/business-lounge"
+  ],
+  [
+   "兌換券與兒童點數",
+   "https://flyerbonus-official-store.bangkokair.com/airline-services/brc-lounges"
+  ],
+  [
+   "吉隆坡入場時段與轉機例外",
+   "https://www.malaysiaairlines.com/my/en/experience/lounge.html"
+  ],
+  [
+   "預購及現場購券條款",
+   "https://www.malaysiaairlines.com/my/en/terms-and-conditions.html"
+  ],
+  [
+   "都柏林 The Martello Lounge",
+   "https://www.dublinairport.com/enhance-your-journey/lounges/the-martello-lounge"
+  ],
+  [
+   "都柏林 The Phoenix Lounge",
+   "https://www.dublinairport.com/enhance-your-journey/lounges/the-phoenix-lounge"
   ]
  ],
  "records": {
@@ -4518,7 +4558,7 @@ const loungeGuide = {
      "name": "Plaza Premium Lounge",
      "kind": "付費",
      "access": "另外購買，視當日容量。ScootPlus 或星盟金卡本身不含新航 SilverKris 入場。",
-     "guest": "按購買人數",
+     "guest": "按人購買，成人陪同的 2 至 11 歲兒童現場價七折",
      "links": [
       91,
       92,
@@ -4537,7 +4577,7 @@ const loungeGuide = {
      "name": "Plaza Premium Lounge",
      "kind": "付費",
      "access": "持有效登機證另行購買，機票本身未含入場。",
-     "guest": "按購買人數",
+     "guest": "按人購買，2 歲以下免費",
      "links": [
       95,
       94
@@ -5197,7 +5237,7 @@ const loungeGuide = {
       ],
       [
        "經濟艙 Flex Y",
-       "限本人，韓國、關島航線除外"
+       "限本人，首爾、關島航線除外"
       ],
       [
        "JMB Diamond、Sapphire、JGC Premier、JGC",
@@ -5207,7 +5247,8 @@ const loungeGuide = {
      "links": [
       119,
       120,
-      121
+      121,
+      389
      ]
     },
     {
@@ -5247,7 +5288,7 @@ const loungeGuide = {
       ],
       [
        "經濟艙 Flex Y",
-       "限本人，韓國、關島航線除外"
+       "限本人，首爾、關島航線除外"
       ],
       [
        "JMB Diamond、Sapphire、JGC Premier、JGC",
@@ -5257,7 +5298,8 @@ const loungeGuide = {
      "links": [
       122,
       120,
-      121
+      121,
+      389
      ]
     },
     {
@@ -5399,10 +5441,15 @@ const loungeGuide = {
       [
        "Lotusmiles 百萬哩會員",
        "3 位"
+      ],
+      [
+       "另以哩程兌換",
+       "同班機每次金卡、白金卡 1 位，百萬哩會員 3 位。須符合指定班號及承運條件。"
       ]
      ],
      "links": [
-      126
+      126,
+      390
      ]
     },
     {
@@ -5424,10 +5471,15 @@ const loungeGuide = {
       [
        "Lotusmiles 百萬哩會員",
        "3 位"
+      ],
+      [
+       "另以哩程兌換",
+       "同班機每次金卡、白金卡 1 位，百萬哩會員 3 位。須符合指定班號及承運條件。"
       ]
      ],
      "links": [
-      126
+      126,
+      390
      ]
     },
     {
@@ -5511,11 +5563,13 @@ const loungeGuide = {
      "name": "Mabuhay Lounge",
      "kind": "自營",
      "access": "菲航國際線商務艙、Mabuhay Miles Elite、Premier Elite、Million Miler 會員憑當日搭機資料入場。",
-     "guest": "Premier Elite 可攜 1 位同行者",
+     "guest": "Premier Elite 1 位、Million Miler 2 位，均須同班機",
      "links": [
       131,
       132,
-      133
+      133,
+      386,
+      387
      ]
     },
     {
@@ -5575,10 +5629,11 @@ const loungeGuide = {
      "area": "國際線 D 區 3 樓",
      "name": "Blue Ribbon Club Lounge（國際線）",
      "kind": "自營",
-     "access": "曼谷航空商務艙可免費入場。FlyerBonus Premier、Premier Plus 會員可用 4,000 點兌換。",
-     "guest": "依當站確認",
+     "access": "曼谷航空商務艙可免費入場。FlyerBonus 兌換券限曼谷航空出發航班，成人 4,000 點、2 至 12 歲兒童 2,000 點。",
+     "guest": "兌換券一人一券，商務艙免費攜伴名額另查",
      "links": [
-      136
+      136,
+      391
      ]
     },
     {
@@ -5598,10 +5653,11 @@ const loungeGuide = {
      "area": "國內線 A 區 2 樓",
      "name": "Blue Ribbon Club Lounge（國內線）",
      "kind": "自營",
-     "access": "曼谷航空商務艙可免費入場。FlyerBonus Premier、Premier Plus 會員可用 4,000 點兌換。",
-     "guest": "依當站確認",
+     "access": "曼谷航空商務艙可免費入場。FlyerBonus 兌換券限曼谷航空出發航班，成人 4,000 點、2 至 12 歲兒童 2,000 點。",
+     "guest": "兌換券一人一券，商務艙免費攜伴名額另查",
      "links": [
-      136
+      136,
+      391
      ]
     },
     {
@@ -5609,10 +5665,11 @@ const loungeGuide = {
      "area": "國際線 6 號登機門 · 出境查驗櫃台旁",
      "name": "Blue Ribbon Club Lounge",
      "kind": "自營",
-     "access": "曼谷航空商務艙可免費入場。FlyerBonus Premier、Premier Plus 會員可用 4,000 點兌換。",
-     "guest": "依當站確認",
+     "access": "曼谷航空商務艙可免費入場。FlyerBonus 兌換券限曼谷航空出發航班，成人 4,000 點、2 至 12 歲兒童 2,000 點。",
+     "guest": "兌換券一人一券，商務艙免費攜伴名額另查",
      "links": [
-      136
+      136,
+      391
      ]
     }
    ]
@@ -5626,12 +5683,13 @@ const loungeGuide = {
      "kind": "夥伴",
      "area": "T2 國內線 · 北側 60 號門旁、南側 3 樓 62 號門旁",
      "access": "須以全日空 NH 班號預訂、由 Solaseed Air 執飛，並另具 ANA 日本國內線貴賓室資格。",
-     "guest": "依全日空承認的會籍或憑證確認",
+     "guest": "ANA 鑽石、白金及 Super Flyers 會員可帶同班機 1 人。其他資格另查。",
      "note": "若機票只有 6J 班號，即不適用這項共掛規則。",
      "links": [
       138,
       139,
-      140
+      140,
+      388
      ]
     }
    ]
@@ -5645,12 +5703,13 @@ const loungeGuide = {
      "kind": "夥伴",
      "area": "T2 國內線 · 北側 60 號門旁、南側 3 樓 62 號門旁",
      "access": "須以全日空 NH 班號預訂、由 AIRDO 執飛，並另具 ANA 日本國內線貴賓室資格。",
-     "guest": "依全日空承認的會籍或憑證確認",
+     "guest": "ANA 鑽石、白金及 Super Flyers 會員可帶同班機 1 人。其他資格另查。",
      "note": "若機票只有 HD 班號，即不適用這項共掛規則。",
      "links": [
       138,
       139,
-      141
+      141,
+      388
      ]
     }
    ]
@@ -5831,11 +5890,13 @@ const loungeGuide = {
      "area": "T1 · 衛星航廈西區 2 樓夾層",
      "name": "International Golden Lounge",
      "kind": "自營",
-     "access": "馬航商務套房、商務艙免費使用，其他旅客可預購或現場購買單次入場券。",
-     "guest": "依當站確認",
+     "access": "商務套房、商務艙可免費入場。其他合資格旅客可購單次券，共掛票不適用現場購券。",
+     "guest": "付費入場一人一券，未滿 2 歲由合格成人陪同免費。其他攜伴依入場資格確認。",
      "links": [
       146,
-      147
+      147,
+      392,
+      393
      ]
     },
     {
@@ -5843,11 +5904,13 @@ const loungeGuide = {
      "area": "T1 · 國際線主航廈 H 區 4 樓夾層",
      "name": "Regional Golden Lounge",
      "kind": "自營",
-     "access": "馬航商務套房、商務艙免費使用，其他旅客可預購或現場購買單次入場券。",
-     "guest": "依當站確認",
+     "access": "商務套房、商務艙可免費入場。其他合資格旅客可購單次券，共掛票不適用現場購券。",
+     "guest": "付費入場一人一券，未滿 2 歲由合格成人陪同免費。其他攜伴依入場資格確認。",
      "links": [
       146,
-      147
+      147,
+      392,
+      393
      ]
     },
     {
@@ -8427,7 +8490,7 @@ const loungeGuide = {
      "name": "Pride Lounge",
      "kind": "自營",
      "access": "肯亞航空商務艙可入場，經濟艙可購買入場券。",
-     "guest": "依當站確認",
+     "guest": "付費入場逐人計費，2 至 12 歲半價。商務艙免費攜伴名額另查。",
      "note": "經濟艙 3 小時內 40 美元，3 至 6 小時 75 美元。",
      "links": [
       257
@@ -8439,7 +8502,7 @@ const loungeGuide = {
      "name": "Simba Lounge",
      "kind": "自營",
      "access": "肯亞航空商務艙可入場，經濟艙可購買入場券。",
-     "guest": "依當站確認",
+     "guest": "付費入場逐人計費，2 至 12 歲半價。商務艙免費攜伴名額另查。",
      "note": "經濟艙 3 小時內 40 美元，3 至 6 小時 75 美元。",
      "links": [
       257
@@ -8451,7 +8514,7 @@ const loungeGuide = {
      "name": "Asante Lounge",
      "kind": "自營",
      "access": "肯亞航空商務艙可入場，經濟艙可購買入場券。",
-     "guest": "依當站確認",
+     "guest": "付費入場逐人計費，2 至 12 歲半價。商務艙免費攜伴名額另查。",
      "note": "經濟艙 3 小時內 40 美元，3 至 6 小時 75 美元。",
      "links": [
       257
@@ -11161,13 +11224,25 @@ const loungeGuide = {
     {
      "code": "DUB",
      "area": "第 1、2 航廈安檢後的連通道",
-     "name": "The East Lounge",
+     "name": "The Martello Lounge",
      "kind": "付費",
      "access": "可向都柏林機場另購，瑞安票價未含。",
-     "guest": "依當站確認",
+     "guest": "成人逐人付費",
      "links": [
-      382,
-      383
+      383,
+      394
+     ]
+    },
+    {
+     "code": "DUB",
+     "name": "The Phoenix Lounge",
+     "area": "第 1 航廈安檢後",
+     "kind": "付費",
+     "access": "可向都柏林機場另購，瑞安票價未含。",
+     "guest": "逐人付費",
+     "links": [
+      383,
+      395
      ]
     }
    ]

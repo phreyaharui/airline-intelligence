@@ -1,4 +1,6 @@
 'use strict';
+// Apply the same Taipei date to lounge offers and earning rules.
+const localToday=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Taipei'}).format(new Date());
 // All members of an alliance share this exact policy. A lounge's operator
 // and the carrier issuing an invitation are independent of alliance status.
 const networkLoungePolicies = {
@@ -91,7 +93,7 @@ const atmosRestriction='Atmos Rewards 會員的行程若全程限於美國、加
 const allianceExceptions={
  UA:'MileagePlus 金卡以上會員憑星盟金卡使用美國境內 United Club，須有合格的國際行程。',
  DL:'達美金卡、白金卡及鑽石卡會員搭乘法航、荷航時，純申根區內行程不適用。同日銜接合格的申根區外國際線仍可適用。',
- AA:'AAdvantage 會員僅飛美國國內線或美、加、墨、巴哈馬、百慕達及加勒比地區間航線，通常不適用。墨西哥城及紐約 JFK 直飛洛杉磯、舊金山的指定頭等艙與商務艙另有規定。紐約 JFK 的 Chelsea Lounge 不適用聯盟資格。',
+ AA:'此處為聯盟資格，Admirals Club 另有自營館規則。AAdvantage 會員僅飛美國國內線或美、加、墨、巴哈馬、百慕達及加勒比地區間航線，通常不適用。墨西哥城及紐約 JFK 直飛洛杉磯、舊金山的指定頭等艙與商務艙另有規定。紐約 JFK 的 Chelsea Lounge 不適用聯盟資格。',
  AS:atmosRestriction,
  HA:atmosRestriction+'夏威夷航空 Premier Club 不適用聯盟資格。',
  BA:'Concorde Room 與紐約 JFK 的 Chelsea Lounge 不適用聯盟入場資格。',
@@ -123,7 +125,12 @@ function buildLoungeSections(a){
   kind:own.length?'own':'other',rows:carrierRows,scope:v.venue,note:v.loungeNote,
   codes:own.length?own:codes('夥伴','合約','付費')
  };
+ if(v.loungeReviewed)primary.reviewed=v.loungeReviewed;
  if(['BR','GA','HU'].includes(id))primary.reviewed='2026-12-19';
+ if(id==='7C'&&localToday>v.loungeOfferUntil){
+  primary.rows=carrierRows.filter(([who])=>who!=='THE LOUNGE 合作使用券');
+  primary.note='THE LOUNGE 原公告期間已過，續約及使用券效期請查濟州航空最新公告。';
+ }
  if(id==='BR'){
   primary.scope='長榮會員攜伴以 BR 班號、長榮自營國際線為例。';
   const taoyuan=carrierRows.filter(([who])=>!who.includes(' · '));

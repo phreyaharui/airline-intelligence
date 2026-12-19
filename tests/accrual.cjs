@@ -102,6 +102,66 @@ for (const [time, active] of [['15:59:59', true], ['16:00:00', false]]) {
   }
 }
 
+// Exact operating carrier / account direction, including the PR codeshare
+// requirement. Do not apply operating-carrier fares to another marketing code.
+assert.deepEqual(search('BI PR'), ['BI>PR']);
+assert.match(html(), /限 PR 共掛班號/);
+assert.match(html(), /MNL–BWN/);
+assert.deepEqual(search('CI PR'), ['CI>PR']);
+assert.match(html(), /高雄–馬尼拉/);
+assert.deepEqual(search('PR 共掛班號'), selected(r => r.marketing === 'PR'));
+assert.deepEqual(search('Mabuhay Miles'), selected(r => r.to === 'PR'));
+assert.deepEqual(search('華航', 'B6'), []);
+assert.match(html(), /不適用/);
+
+// Exercise real input events for every prefix. Pasting a full airport code
+// alone misses switches caused by two-letter airline IDs such as KU in KUL.
+function typeQuery(value) {
+  run('input.value=""');
+  for (const char of value) run('input.value+=' + JSON.stringify(char) + '; input.oninput()');
+}
+for (const id of programs) {
+  const name = run('profileById.get("' + id + '").program.name');
+  run('topic=0; memberView="cross"; choose("all")');
+  typeQuery(name);
+  assert.ok(run('creditMode()'), name);
+  const hits = run('findRows().flatMap(a => creditMatches(a, queryInfo().q))');
+  assert.deepEqual(Array.from(hits, key).sort(), selected(r => r.to === id), name);
+}
+const airports = Array.from(run('airportCodes'));
+for (const code of airports) {
+  const expected = run('serviceCarriers.filter(a=>stationCodes(a.id).includes("' + code + '")).map(a=>a.id)');
+  for (const paste of [true, false]) {
+    run('topic=2; section="all"; brandView="live"; sel.value=""; selectedAirport=""');
+    if (paste) run('input.value="' + code + '"; input.oninput()');
+    else typeQuery(code);
+    assert.equal(run('topic'), 2, code);
+    assert.equal(run('airport'), code);
+    assert.deepEqual(run('findRows().map(a=>a.id)'), expected, code);
+  }
+}
+for (const [q, station, carrier] of [
+  ['臺灣桃園國際機場', 'TPE'], ['桃園機場 長榮', 'TPE', 'BR'],
+  ['CI TPE', 'TPE', 'CI'], ['HND ANA', 'HND', 'NH'], ['ANA HND', 'HND', 'NH']
+]) {
+  run('topic=2; section="all"; brandView="live"; sel.value=""; selectedAirport=""');
+  typeQuery(q);
+  assert.equal(run('airport'), station, q);
+  if (carrier) assert.deepEqual(Array.from(run('findRows().map(a=>a.id)')), [carrier], q);
+}
+run('topic=3; input.value="CEB"; input.oninput()');
+assert.equal(run('topic'), 3);
+assert.equal(run('findRows()[0].id'), '5J');
+const lounges = run('serviceCarriers.flatMap(a => roomList(a.id).map(room => roomCard(room, a.id)))');
+for (const room of lounges) assert.doesNotMatch(room, /undefined|NaN|\[object Object\]/);
+for (const [time, active] of [['15:59:59', true], ['16:00:00', false]]) {
+  const next = app('2026-12-31T' + time + 'Z');
+  const table = next.run('loungeTable(profileById.get("7C"),"member")');
+  assert.equal(table.includes('THE LOUNGE 合作使用券'), active);
+  assert.equal(table.includes('續約'), !active);
+}
+console.log('PASS', airports.length, 'airports (paste and typing),', lounges.length, 'lounge listings');
+
 // Exercise the profile renderer for service, directory and historical entries.
 run('topic=0; memberView="program"; choose("all")');
 for (const id of run('profileById.keys()')) {

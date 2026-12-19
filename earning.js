@@ -1,7 +1,7 @@
 'use strict';
 // Each entry covers ONE direction, keyed by operating
 // airline and receiving programme. Never infer eligibility from an award chart.
-// 2026-12-19: reviewed KrisFlyer, TrueBlue and Saga Club partners. Other entries as of 2026-12-18.
+// 2026-12-19: reviewed KrisFlyer, TrueBlue, Saga Club and PR codeshares. Other entries as of 2026-12-18.
 // Shared accounts use a representative airline for their alliance and name.
 const creditPrograms = {
   CX:'國泰・亞洲萬里通', NH:'全日空 ANA Mileage Club', JL:'日本航空 JAL Mileage Bank',
@@ -84,7 +84,32 @@ Object.assign(creditPrograms, {
   "BT": "波羅的海航空 airBaltic Club",
   "3U": "四川航空 金熊貓俱樂部"
 });
+// PAL codeshare chart effective 2026-10-20. Use the PR marketing code and
+// route-specific one-way mileage, never an airline-wide earning percentage.
+// NH also has a separate own-code arrangement and expiry, kept below.
+const palCodeshares = [
+  ["BI","馬尼拉 ↔ 汶萊","限汶萊皇家航空執飛的 MNL–BWN。單程依票面艙等累積，O/U 78 哩、T/E/K 391 哩、X/B/V/Q 586 哩、H/M/L/S/Y 或 N/W 781 哩、Z/I 976 哩、D/C/J 1,172 哩。單憑 BI 班號不適用這張表。"],
+  ["CI","馬尼拉、宿霧往返台灣","華航執飛。台北–馬尼拉單程依票面艙等累積，O/U 73 哩、T/E/K 366 哩、X/B/V/Q 548 哩、H/M/L/S/Y 或 N/W 731 哩、Z/I 914 哩、D/C/J 1,097 哩。高雄–馬尼拉及台北–宿霧也有列入，哩程另計。"],
+  ["GF","巴林 ↔ 馬尼拉","海灣航空執飛的 BAH–MNL，O/U、T/E/K 均為 0 哩。X/B/V/Q、N/W 或 Z/I 單程 2,290 哩、H/M/L/S/Y 3,435 哩、D/C/J 4,580 哩。"],
+  ["TK","伊斯坦堡 ↔ 馬尼拉","土航執飛的 IST–MNL，O/U、T/E/K 均為 0 哩。X/B/V/Q、N/W 或 Z/I 單程 2,833 哩、H/M/L/S/Y 4,250 哩、D/C/J 5,666 哩。"],
+  ["PG","曼谷往返指定泰國航點","曼谷航空執飛，曼谷往返清邁、蘇美島、喀比、南邦、普吉島、素可泰及桐艾。以曼谷–清邁為例，Y 艙單程 424 哩。"],
+  ["MH","吉隆坡往返指定航點","馬航執飛，含吉隆坡往返馬尼拉、檳城、古晉、亞庇等表列航點。以吉隆坡–馬尼拉為例，Y 艙單程 1,545 哩。"],
+  ["CX","香港 ↔ 宿霧","國泰執飛的 HKG–CEB。單程 O/U 106 哩、T/E/K 530 哩、X/B/V/Q 795 哩、H/M/L/S/Y 或 N/W 1,060 哩、Z/I 1,325 哩、D/C/J 1,590 哩。"],
+  ["WS","加拿大境內指定航段","西捷執飛，限多倫多、溫哥華往返表列航點。以溫哥華–卡加利為例，Y 艙單程 427 哩。"],
+  ["HA","檀香山往返夏威夷各島","菲航列為夏威夷航空的島際航段，限檀香山往返 ITO、KOA、LIH、OGG。以檀香山–希洛為例，Y 艙單程 216 哩。請認明 PR 票面班號，勿套用於一般 AS 班號。"],
+  ["MF","馬尼拉往返廈門、泉州","廈門航空執飛。Y 艙單程馬尼拉–廈門 714 哩、馬尼拉–泉州 729 哩。其他艙等依菲航聯營表。"],
+  ["SQ","新加坡往返指定航點","新航執飛，限新加坡往返 MNL、CPH、FRA、MXP、CDG、FCO、ZRH。以新加坡–馬尼拉為例，Y 艙單程 1,476 哩。"],
+  ["AA","美國境內指定航段","美航執飛，限洛杉磯、舊金山、西雅圖往返表列航點。以洛杉磯–亞特蘭大為例，Y 艙單程 1,943 哩。"],
+  ["GA","雅加達往返指定印尼航點","印尼鷹航執飛，限雅加達往返峇里島（DPS）、班賈爾馬辛（BDJ）及泗水（SUB）。雅加達–峇里島 Y 艙單程 602 哩。"],
+  ["SV","馬尼拉及沙國境內指定航段","沙烏地阿拉伯航空執飛，含馬尼拉往返吉達、利雅德及指定沙國境內航段。以馬尼拉–吉達為例，Y 艙單程 5,341 哩。"],
+  ["QR","杜哈往返指定菲律賓及歐洲航點","卡達航空執飛，含杜哈往返馬尼拉、宿霧、克拉克、達沃及指定歐洲航點。以杜哈–馬尼拉為例，Y 艙單程 4,526 哩。"]
+].map(([fly,route,note])=>({
+  fly,to:'PR',marketing:'PR',limit:'限 PR 共掛班號 · '+route,note,
+  url:'https://www.philippineairlines.com/tw/zh_tw/earn-miles/categories-partner/flight/partner-airlines/codeshare-partners-accrual.html',reviewed:'2026-12-19'
+}));
+
 const partnerAccruals = [
+  ...palCodeshares,
   {"fly":"TR","to":"SQ","limit":"單獨購票與聯程分開算","note":"酷航官網單獨購票，每 1 新加坡元合格票價與加購消費累積 1 哩，稅費及哩程、代金券折抵部分不計。與新航聯程時，酷航航段按飛行距離計算，C/D/I/J/U/Z 為 25%、A/F/P/R/S/Y 為 20%、B/H/M/W 為 15%、N/O/X 為 10%。","url":"https://www.flyscoot.com/zhtw/krisflyer/earn-krisflyer-miles","more":"https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/charts/KFOALLevels_Nov2026.pdf#page=1","moreLabel":"聯程艙等表","shared":true,"reviewed":"2026-12-19"},
   {"fly":"B6","to":"SQ","limit":"依捷藍實際訂位艙等","note":"捷藍執飛的合格航班按飛行距離計算。J/C/D/I 累積 125%、Y/E/K/H/Q/B/V/R/W/M/N 為 100%、Z/O/U/S/P 為 50%、L 為 25%。共掛航班請確認捷藍實際訂位艙等。","url":"https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/charts/KFOALLevels_Nov2026.pdf#page=3","reviewed":"2026-12-19"},
   {"fly":"SQ","to":"B6","limit":"限指定艙等，不計會籍","note":"新航執飛的頭等艙 F/A 及商務艙 Z/C/J/U/D 按飛行距離累積 100%。豪經艙 S/T/P 及經濟艙 Y/B/E/M/H/W 為 50%。其他艙等含 N 不累積，亦不計入 Mosaic 會籍。","url":"https://www.jetblue.com/airline-partners/singapore-airlines","reviewed":"2026-12-19"},

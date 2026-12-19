@@ -200,8 +200,9 @@ const roomTerms=r=>terms([r.code,airports[r.code],r.name,r.kind,r.area,
 const airportRank=['TPE','TSA','KHH','RMQ','HKG','NRT','HND','KIX','ICN','SIN','BKK','LAX','SFO','LHR'];
 const sortAirport=(a,b)=>(airportRank.indexOf(a)+1||100)-(airportRank.indexOf(b)+1||100)||a.localeCompare(b);
 const airportCodes=Object.keys(airports).filter(code=>listedAirlines.some(a=>!introOnly(a)&&stationCodes(a.id).includes(code))).sort(sortAirport);
-const airportShortNames={桃園:'TPE',松山:'TSA',高雄:'KHH',台中:'RMQ',關西:'KIX',成田:'NRT',羽田:'HND',仁川:'ICN',新千歲:'CTS',樟宜:'SIN',曼谷:'BKK',希斯洛:'LHR',紐華克:'EWR',歐海爾:'ORD',雅加達:'CGK',戴高樂:'CDG'};
+const airportShortNames={桃園:'TPE',台灣桃園:'TPE',台北桃園:'TPE',松山:'TSA',台北松山:'TSA',高雄:'KHH',小港:'KHH',台中:'RMQ',關西:'KIX',成田:'NRT',羽田:'HND',仁川:'ICN',新千歲:'CTS',樟宜:'SIN',曼谷:'BKK',希斯洛:'LHR',紐華克:'EWR',歐海爾:'ORD',雅加達:'CGK',戴高樂:'CDG'};
 const airportFromQuery=q=>{
+ q=q.replace(/(?:國際)?機場$/,'').trim();
  if(Object.hasOwn(airportShortNames,q))return airportShortNames[q];
  const code=q.toUpperCase();
  if(Object.hasOwn(airports,code))return code;
@@ -215,7 +216,7 @@ function matchAirport(q){
  if(parts.length===2){
   for(const [at,other] of [[0,1],[1,0]]){
    const code=airportFromQuery(parts[at]);
-   if(code&&listedAirlines.some(a=>[a.zh,a.code,...(shortNames[a.id]||'').split(' '),...a.aliases.split(' ')].some(w=>terms(w)===parts[other])))
+   if(code&&listedAirlines.some(a=>identityFields(a).includes(parts[other])))
     return {code,rest:parts[other]};
   }
  }
@@ -438,7 +439,6 @@ const programCarriers=serviceCarriers.concat(catalogAdditions.filter(a=>a.progra
 // Eligibility belongs to a specific flight → programme pair. Shared accounts
 // can also be looked up from another brand, even outside the major alliances.
 const creditByFlight=new Map(),creditByAccount=new Map();
-const localToday=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Taipei'}).format(new Date());
 const earningRules=[...crossAccruals,...partnerAccruals].filter(r=>!r.until||localToday<=r.until);
 const accountKey=a=>a.program?.name;
 const addRule=(map,key,r)=>{
@@ -481,7 +481,9 @@ function creditMatches(a,q){
   const target=profileById.get(r.to);
   const haystack=terms([...fields,creditPrograms[r.to],target.program.name,r.to==='CX'?'Asia Miles':'',r.limit,r.note].join(' '));
   return parts.every(word=>{
-   if(word.length===2&&profileById.has(word.toUpperCase()))return terms(a.code)===word;
+   if(word.length===2&&profileById.has(word.toUpperCase())){
+    return terms(a.code)===word||terms(a.id)===word||terms(r.marketing||'')===word;
+   }
    return haystack.includes(word);
   });
  });
@@ -604,6 +606,8 @@ function brandSearch(rows,q){
 }
 function findRows(){
  const {q,award}=queryInfo();
+ // A station may also be an airline alias or a retired designator.
+ if(topic===2&&airport&&!matchAirport(q).rest)return serviceRows();
  // An old local airline ID can also be an active ICAO designator, e.g. AMX.
  if(localOnlyIds.has(q.toUpperCase())&&!directoryBrands.some(a=>a.icao===q.toUpperCase()))return [];
  if(topic===3)return brandSearch(brandScope()?archivedBrands:activeList(),q);
@@ -800,7 +804,7 @@ function baggageList(list,group){
   '<th scope="col">航空公司與適用範圍</th><th scope="col">'+carry+'</th><th scope="col">'+checked+'</th>'+
   '</tr></thead><tbody>'+body+'</tbody></table>';
 }
-const guestHelp='攜伴人數不含會員本人。「未列明」表示現有資料未提供名額。';
+const guestHelp='攜伴人數不含本人。付費、扣哩程或使用入場券須另計。「未列明」表示尚未確認名額。';
 function accessMatrix(rows,label,groups){
  const lines=items=>items.map(([who,where,guests])=>{
   const style=guests==='未列明'||guests==='不適用'?'unspecified':guests==='限本人'?'noGuest':'withGuest';
@@ -962,6 +966,18 @@ input.oninput=()=>{
   topic=0;memberView='cross';brandView='live';render();return;
  }
  const match=matchAirport(q);
+ // Do not leave partner search halfway through typing a programme name
+ // (e.g. AIR is also an archived airline alias).
+ if(intent===null&&creditMode()&&q&&[...planTargets.keys()].some(name=>name.startsWith(q))){
+  render();return;
+ }
+ // The first two letters of KUL, ICN, etc. can switch to the directory.
+ // A complete airport takes precedence over loose brand aliases. Preserve
+ // exact airline ICAO searches in the directory (e.g. Cebu Pacific / CEB).
+ if(intent===null&&match.code&&airportCodes.includes(match.code)&&
+    (topic===2||(topic===3&&!directoryBrands.some(a=>a.icao===q.toUpperCase())))){
+  topic=2;brandView='live';render();return;
+ }
  const parent=formerOperators.get(q.toUpperCase());
  if(intent===null&&parent){
   topic=3;brandView='live';selectedAirport='';
