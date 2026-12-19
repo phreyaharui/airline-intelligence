@@ -391,6 +391,12 @@ function changeSQRoute(index,focus){
  if(!eligible().includes(booking))booking='';
  draw();remember();$(focus)?.focus({preventScroll:true});
 }
+function distanceGuide(guide){
+ if(!guide)return '';
+ const [title,description,example]=guide;
+ return '<div class="fareGuide"><b>'+esc(title)+'</b>'+esc(description)+
+  (example?'<small>'+esc(example)+'</small>':'')+'</div>';
+}
 function controls(p){
  const c=p.chart;
  if(c?.zones){
@@ -402,9 +408,7 @@ function controls(p){
  const group=c?.levelLabel||(mode==='t'&&selected.id==='CI'?'兌換級別':'搭乘季節');
  const levels=c?.levels?'<div class="leveled" role="group" aria-label="'+esc(group)+'">'+c.levels.map((label,i)=>'<button data-level="'+i+'" type="button" aria-pressed="'+(i===level)+'">'+esc(label)+'</button>').join('')+'</div>':'';
  const scope=c?.options.length===1?[p.scope,c.options[0][0]].filter(Boolean).join(' · '):p.scope;
- const guide=p.distanceGuide;
- const intro=guide?'<div class="fareGuide"><b>'+esc(guide[0])+'</b>'+esc(guide[1])+'<small>'+esc(guide[2])+'</small></div>':
-  (scope?'<p class="single">'+esc(scope)+'</p>':'');
+ const intro=scope&&!p.distanceGuide?'<p class="single">'+esc(scope)+'</p>':'';
  if(c?.filterBy){
   return intro+destinations+levels+directionControls(p)+
    '<div class="selectors"><div id="byCode"></div></div><div id="matrix" aria-live="polite"></div>';
@@ -533,7 +537,7 @@ function displayPanel(p){
  const tip=!upgrade&&!/折抵|未查得/.test(type)?'<p class="tip">'+ic('info')+'<span>酬賓機票仍可能另收稅金、燃油附加費或開票費。可換機位以訂位時為準。</span></p>':'';
  const guidance=structured&&p.rows.length?'<dl>'+p.rows.map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+line(v)+'</dd>').join('')+'</dl>':'';
  const details=guidance?(p.chart?'<details><summary>'+(upgrade?'適用票種與申請方式':'訂位與開票規則')+ic('chevron')+'</summary>'+guidance+'</details>':'<div class="supplement">'+guidance+'</div>'):'';
- return head+(structured?controls(p):fareGuide(p)+rules(p))+detailsForScope(details,text,tip,!!p.chart)+sources(p.links);
+ return head+distanceGuide(p.distanceGuide)+(structured?controls(p):fareGuide(p)+rules(p))+detailsForScope(details,text,tip,!!p.chart)+sources(p.links);
 }
 function detailsForScope(details,text,tip,hasChart){
  return hasChart?text+tip+details:details+text+tip;
@@ -577,7 +581,8 @@ function drawPartner(){
  const note=p.note?'<p class="sourceNote">'+line(p.note)+'</p>':'';
  const tip=mode==='t'?'<p class="tip">'+ic('info')+'<span>須有開放給此計畫的獎勵機位，稅金及附加費另計。</span></p>':'';
  const hint=network==='cross'&&mode==='t'?'<details class="crossHelp"><summary>跨聯盟升等如何確認？'+ic('chevron')+'</summary><p>目前僅確認這組夥伴可兌換機票。購票前請向哩程計畫客服提供執飛航空、班號與原票訂位代碼，確認有無升等合作、所需哩程及可用機位。</p></details>':'';
- $('#panel').innerHTML=top+aliased+who+'<p class="pairScope">'+line(p.scope)+'</p>'+legs+filters+firstHint+'<div id="partnerMatrix" aria-live="polite">'+partnerMatrix(p)+'</div>'+note+tip+hint+sources(p.links);
+ const guide=mode==='t'?distanceGuide(p.ticketGuide??programs[from].ticketGuide):'';
+ $('#panel').innerHTML=top+aliased+who+'<p class="pairScope">'+line(p.scope)+'</p>'+guide+legs+filters+firstHint+'<div id="partnerMatrix" aria-live="polite">'+partnerMatrix(p)+'</div>'+note+tip+hint+sources(p.links);
  $('#alert').textContent=selected.zh+'，'+titles[network]+'，'+carrierName(operator)+'，'+names[mode];
 }
 $('#network').onclick=e=>{

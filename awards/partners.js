@@ -4831,7 +4831,7 @@ const partnerData = {
        "https://www.ana.co.jp/en/jp/guide/amc/award/tk/zone/"
       ]
      ],
-     "note": "依整段行程的起訖區域計算，實際可組合航段與艙等以全日空查詢為準。",
+     "note": "實際可組合的航段、艙等和獎勵機位以全日空查詢結果為準。",
      "head": [
       "計價區域",
       "經濟艙／商務艙"
@@ -4976,6 +4976,10 @@ const partnerData = {
       ]
      ]
     }
+   ],
+   "ticketGuide": [
+    "夥伴機票怎麼查？",
+    "只要行程含夥伴航空航段，就用起訖區域和艙等查 ANA 夥伴兌換表。無須加總飛行距離，也不分淡旺季。"
    ]
   },
   "SQ": {
@@ -9709,7 +9713,11 @@ const partnerData = {
       ],
       [
        "多家航空獎勵",
-       "可用兩家其他寰宇一家成員，或含國泰共三家以上"
+       "限兩家不含國泰的寰宇一家成員，或包含國泰在內的三家以上成員。"
+      ],
+      [
+       "全程計算",
+       "寰宇一家多家航空獎勵須加總整趟行程所有航段的飛行距離，依全程距離級距與最高艙等計算所需哩程。"
       ],
       [
        "行程上限",
@@ -9723,12 +9731,16 @@ const partnerData = {
        "https://www.cathaypacific.com/cx/zh_TW/faqs/cathay-membership-programme/asia-miles/spend-miles-when-you-fly/how-can-i-redeem-a-ticket-online.html"
       ],
       [
-       "寰宇一家獎勵",
-       "https://www.cathaypacific.com/content/dam/cx/membership/tncs/cathay-membership-programme-tncs-20260817_en.pdf#page=26"
+       "寰宇一家多家航空獎勵",
+       "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=23"
       ],
       [
        "合作夥伴新制",
        "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
+      ],
+      [
+       "國泰單程距離規則",
+       "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
       ]
      ]
     },
@@ -9745,7 +9757,11 @@ const partnerData = {
       ],
       [
        "多家航空獎勵",
-       "可用兩家其他寰宇一家成員，或含國泰共三家以上"
+       "限兩家不含國泰的寰宇一家成員，或包含國泰在內的三家以上成員。"
+      ],
+      [
+       "全程計算",
+       "寰宇一家多家航空獎勵須加總整趟行程所有航段的飛行距離，依全程距離級距與最高艙等計算所需哩程。"
       ],
       [
        "行程上限",
@@ -9759,12 +9775,16 @@ const partnerData = {
        "https://www.cathaypacific.com/cx/en_TW/rewards-and-partnerships/oneworld/frequent-flyer-benefits.html"
       ],
       [
-       "寰宇一家獎勵",
-       "https://www.cathaypacific.com/content/dam/cx/membership/tncs/cathay-membership-programme-tncs-20260817_en.pdf#page=26"
+       "寰宇一家多家航空獎勵",
+       "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=23"
       ],
       [
        "合作夥伴新制",
        "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
+      ],
+      [
+       "國泰單程距離規則",
+       "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
       ]
      ]
     },
@@ -9793,6 +9813,10 @@ const partnerData = {
       [
        "合作夥伴新制",
        "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
+      ],
+      [
+       "國泰單程距離規則",
+       "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
       ]
      ]
     },
@@ -9824,6 +9848,10 @@ const partnerData = {
       [
        "申請方式",
        "https://www.cathaypacific.com/cx/zh_TW/faqs/cathay-membership-programme/asia-miles/spend-miles-when-you-fly/how-can-i-use-my-miles-to-redeem-a-ticket-that-cannot-be-redeemed-online-instantly.html"
+      ],
+      [
+       "國泰單程距離規則",
+       "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
       ]
      ]
     },
@@ -9855,6 +9883,10 @@ const partnerData = {
       [
        "申請方式",
        "https://www.cathaypacific.com/cx/zh_TW/faqs/cathay-membership-programme/asia-miles/spend-miles-when-you-fly/how-can-i-use-my-miles-to-redeem-a-ticket-that-cannot-be-redeemed-online-instantly.html"
+      ],
+      [
+       "國泰單程距離規則",
+       "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
       ]
      ]
     },
@@ -9886,6 +9918,10 @@ const partnerData = {
       [
        "申請方式",
        "https://www.cathaypacific.com/cx/zh_TW/faqs/cathay-membership-programme/asia-miles/spend-miles-when-you-fly/how-can-i-use-my-miles-to-redeem-a-ticket-that-cannot-be-redeemed-online-instantly.html"
+      ],
+      [
+       "國泰單程距離規則",
+       "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
       ]
      ]
     },
@@ -9917,6 +9953,10 @@ const partnerData = {
       [
        "申請方式",
        "https://www.cathaypacific.com/cx/zh_TW/faqs/cathay-membership-programme/asia-miles/spend-miles-when-you-fly/how-can-i-use-my-miles-to-redeem-a-ticket-that-cannot-be-redeemed-online-instantly.html"
+      ],
+      [
+       "國泰單程距離規則",
+       "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
       ]
      ]
     },
@@ -9948,6 +9988,10 @@ const partnerData = {
       [
        "申請方式",
        "https://www.cathaypacific.com/cx/zh_TW/faqs/cathay-membership-programme/asia-miles/spend-miles-when-you-fly/how-can-i-use-my-miles-to-redeem-a-ticket-that-cannot-be-redeemed-online-instantly.html"
+      ],
+      [
+       "國泰單程距離規則",
+       "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
       ]
      ]
     },
@@ -9979,6 +10023,10 @@ const partnerData = {
       [
        "申請方式",
        "https://www.cathaypacific.com/cx/zh_TW/faqs/cathay-membership-programme/asia-miles/spend-miles-when-you-fly/how-can-i-use-my-miles-to-redeem-a-ticket-that-cannot-be-redeemed-online-instantly.html"
+      ],
+      [
+       "國泰單程距離規則",
+       "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
       ]
      ]
     },
@@ -10006,6 +10054,10 @@ const partnerData = {
       [
        "申請方式",
        "https://www.cathaypacific.com/cx/zh_TW/faqs/cathay-membership-programme/asia-miles/spend-miles-when-you-fly/how-can-i-use-my-miles-to-redeem-a-ticket-that-cannot-be-redeemed-online-instantly.html"
+      ],
+      [
+       "國泰單程距離規則",
+       "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
       ]
      ]
     },
@@ -10028,14 +10080,26 @@ const partnerData = {
        "含 1 件隨身物品與 1 件 20 kg 託運行李"
       ]
      ],
-     "note": "使用亞洲萬里通哩程，實際所需哩程以香港快運訂位畫面為準。",
+     "note": "",
      "links": [
       [
        "全里數兌換機票",
        "https://www.hkexpress.com/zh-tw/book/full-miles-for-flight-ticket?sc_lang=zh-TW"
+      ],
+      [
+       "國泰標準獎勵適用範圍",
+       "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=20"
       ]
+     ],
+     "ticketGuide": [
+      "香港快運另有規則",
+      "香港快運不適用國泰標準獎勵的單程距離級距，請在香港快運訂票時查詢所需哩程。"
      ]
     }
+   ],
+   "ticketGuide": [
+    "標準獎勵怎麼算？",
+    "同一單程的各段飛行距離相加後決定兌換級距，回程另計。再依執飛航空和艙等查所需哩程。"
    ]
   },
   "CA": {

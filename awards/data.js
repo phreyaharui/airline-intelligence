@@ -1875,22 +1875,34 @@ const awards = {
       ]
     },
     "t": {
-      "type": "依季節計算",
+      "type": "依區域與季節",
       "rows": [
         [
           "航線分區",
-          "台灣屬亞洲 1（第 3 區），日本為第 1 區。此為 ANA 國際線自營航班範例。"
+          "台灣屬亞洲 1（第 3 區），日本為第 1 區。表中列出 ANA 自營國際線的部分區域。"
         ],
         [
-          "旅行日期",
-          "依各段搭乘日對照官網季節表。若去回程季節不同，請分別查單程再相加。"
+          "搭乘季節",
+          "查 ANA 官網季節表，按各方向的出發日選淡季（L）、一般（R）或旺季（H）。"
+        ],
+        [
+          "日本國內線",
+          "單獨兌換日本國內線時，請改查國內線表，依航段基本哩程和搭乘季節判斷所需哩程。"
         ]
       ],
-      "note": "來回欄以去回程同一季節、同一艙等計算。",
+      "note": "來回欄適用於去回程同季節、同艙等。季節或艙等不同時，請分別查單程所需哩程再相加。",
       "links": [
         [
-          "ANA 國際線酬賓表",
-          "https://www.ana.co.jp/en/us/amc/international-flight-awards/"
+          "ANA 國際線季節與哩程表",
+          "https://www.ana.co.jp/zh/tw/amc/international-flight-awards/"
+        ],
+        [
+          "國際線單程哩程表（PDF）",
+          "https://www.ana.co.jp/guide/amc/award/international/usage/images/mileage_chart_int_oneway_en_250325.pdf"
+        ],
+        [
+          "日本國內線酬賓機票",
+          "https://www.ana.co.jp/zh/tw/amc/domestic-flight-awards/"
         ]
       ],
       "chart": {
@@ -2010,7 +2022,12 @@ const awards = {
           "一般",
           "旺季"
         ]
-      }
+      },
+      "distanceGuide": [
+        "國際線換票要算距離嗎？",
+        "搭 ANA 自營國際線不用加總飛行距離。先選出發地與目的地所屬的區域，再按搭乘日期查淡旺季和艙等。",
+        "例如台北往返東京，選「日本與亞洲 1（含台灣）」。經濟艙淡季去程 8,500 哩，加上旺季回程 15,000 哩，共需 23,500 哩。"
+      ]
     },
     "short": "全日空"
   },
@@ -12253,19 +12270,36 @@ const awards = {
       "rows": [
         [
           "查詢方式",
-          "登入國泰會員，在「飛行獎勵」選擇標準獎勵，按航線、艙等查詢"
+          "登入國泰「兌換飛行獎勵」，輸入起訖地、日期及艙等。實際所需哩程以訂位畫面為準。"
+        ],
+        [
+          "短途分級",
+          "單程 751 至 2,750 哩時，還要看起點、終點或折返點。若其中一地在日本、印度、印尼、孟加拉、尼泊爾或斯里蘭卡，適用短途類別 2，僅在當地轉機或中停則不算。其餘適用短途類別 1。"
         ],
         [
           "不同艙等",
-          "去回程分開計算，各航段按飛行距離比例計入所需哩程"
+          "同一單程若混搭艙等，依各航段占該單程飛行距離的比例，分別計算各艙等所需哩程。"
         ]
       ],
       "note": "",
       "links": [
         [
+          "國泰兌換飛行獎勵",
+          "https://www.cathaypacific.com/cx/zh_TW/book-a-trip/redeem-flights/redeem-flight-awards.html"
+        ],
+        [
+          "距離與短途分級",
+          "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=18"
+        ],
+        [
           "標準獎勵條款",
-          "https://www.cathaypacific.com/content/dam/cx/membership/tncs/cathay-membership-programme-tncs-20260817_en.pdf#page=23"
+          "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=20"
         ]
+      ],
+      "distanceGuide": [
+        "為什麼要算飛行距離？",
+        "國泰用單程總飛行距離決定標準獎勵的兌換級距。轉機時要把同一單程的航段距離相加，回程另計。",
+        "例如台北經香港飛倫敦，去程距離為「台北－香港」加上「香港－倫敦」。再依搭乘艙等查所需哩程。"
       ]
     },
     "short": "國泰"
