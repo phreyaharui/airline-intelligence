@@ -388,10 +388,22 @@ function requestedGrade(scheme){
  const word=({白金卡:'platinum',銀卡:'silver',金卡:'gold',鑽石卡:'diamond'})[grade];
  return word?scheme.cards.findIndex(c=>terms(c.name).split(' ').includes(word)):-1;
 }
+// The first code names the operating airline, the second the receiving account.
+// Keep both directions independent, even if only one of them exists.
+function creditPair(q){
+ const match=/^([a-z0-9]{2})(?:\s*(?:→|->|>|累積到|累積至)\s*|\s+)([a-z0-9]{2})$/i.exec(q);
+ if(!match)return;
+ const fly=match[1].toUpperCase(),to=match[2].toUpperCase();
+ if(!profileById.has(fly)||!profileById.has(to))return;
+ // A second brand can represent the same account (e.g. KL and AF).
+ const program=accountKey(profileById.get(to));
+ return {fly,to:(program&&planTargets.get(terms(program)))||to};
+}
 function queryInfo(){
  const raw=terms(input.value);
  const cross=raw.match(/(跨聯盟|航空夥伴|夥伴航空|夥伴|共用計畫)(?:\s*(?:哩程|里程|點數))?(?:\s*(?:累積|累計))?/);
  if(cross)return {q:raw.replace(cross[0],' ').trim(),intent:0,cross:true,creditScope:cross[1]};
+ if(creditPair(raw))return {q:raw,intent:0,cross:true};
  const redemption=raw.match(/(?:哩程|里程)?(?:座艙升等|艙位升等|機票升等|升艙|免費票兌換|免費機票|免費票|酬賓機票|獎勵機票|換票)$|(?:哩程|里程)(?:升等|兌換)$/);
  if(redemption)return {q:raw.slice(0,redemption.index).trim(),intent:0,award:/升/.test(redemption[0])?'upgrade':'ticket'};
  const statusBags=/(?:會員|卡別|卡級|會籍|額外)\s*(?:託運)?行李(?:額度|禮遇)?|(?:會員)?行李(?:加額|禮遇)|行李卡別/;
@@ -439,24 +451,33 @@ for(const r of earningRules){
 }
 const creditCarriers=programCarriers.filter(a=>creditByFlight.has(a.id));
 const creditMode=()=>topic===0&&memberView==='cross'&&!queryInfo().award;
-const creditIntro='依執飛航空列出已查證的合作。請核對班號、航線及訂位艙等。';
+const creditIntro='輸入「GA → SQ」可查搭印尼鷹航累積到新航。請核對班號、航線及訂位艙等。';
 const creditTerms='每航段限選一個計畫。會籍與兌換規則另計。';
 function creditKind(r){
  if(r.shared)return '共用計畫';
  return profileById.get(r.fly).alliance&&profileById.get(r.to).alliance?'跨聯盟':'航空夥伴';
 }
+// An exact programme query must not match other programmes mentioned in a note.
+const planTargets=new Map();
+for(const [id,label] of Object.entries(creditPrograms)){
+ for(const name of [label,profileById.get(id).program.name])planTargets.set(terms(name),id);
+}
+for(const [name,id] of Object.entries({'asia miles':'CX','亞洲萬里通':'CX','無限萬哩遊':'BR','infinity mileagelands':'BR','lotusmiles':'VN','velocity':'VA','phoenixmiles':'CA','sky pearl club':'CZ','fortune wings club':'HU','eastern miles':'MU'}))planTargets.set(name,id);
 function creditMatches(a,q){
  const rules=creditByFlight.get(a.id)||[];
- const direct=creditIdentities.get(q);
+ const pair=creditPair(q);
+ const targetId=pair?.to||planTargets.get(q);
+ const direct=pair?.fly||(targetId?undefined:creditIdentities.get(q));
  if(direct&&direct!==a.id)return [];
  const fields=[...identityFields(a),a.country,regions[a.country],findGroup(primary(a)).name].filter(Boolean);
  const parts=q.split(/\s+/).filter(Boolean);
  const scope=queryInfo().creditScope;
  return rules.filter(r=>{
   if(creditTarget&&creditTarget!==r.to)return false;
+  if(targetId&&targetId!==r.to)return false;
   if(scope==='跨聯盟'&&creditKind(r)!=='跨聯盟'&&section!=='indie'&&!(direct&&!a.alliance))return false;
   if(scope==='共用計畫'&&!r.shared)return false;
-  if(direct||!q)return true;
+  if(direct||targetId||!q)return true;
   const target=profileById.get(r.to);
   const haystack=terms([...fields,creditPrograms[r.to],target.program.name,r.to==='CX'?'Asia Miles':'',r.limit,r.note].join(' '));
   return parts.every(word=>{
@@ -476,7 +497,7 @@ function creditHeader(rows,q){
 }
 function creditSource(r){
  const link=(url,guide)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+
-  esc(profileById.get(r.fly).zh+'累積至'+creditPrograms[r.to]+'的'+guide)+'">'+guide+'</a>';
+  esc(profileById.get(r.fly).zh+'與'+creditPrograms[r.to]+'的'+guide)+'">'+guide+'</a>';
  return link(r.url,r.url.includes('.pdf')?'官網規則（PDF）':'官網規則')+(r.more?' '+link(r.more,r.moreLabel):'');
 }
 // Keep these disclosures outside the airline button so they never open a profile.
@@ -503,6 +524,13 @@ function creditPreview(a,show=false){
     '<span class="earnWhen">'+esc(r.limit)+'</span>'+icon('down')+'</summary>'+
     '<div class="earnTerms"><p>'+esc(r.note)+'</p><div><span>'+esc(r.shared?'共用會員帳戶':findGroup(group).name)+'</span>'+creditSource(r)+'</div></div></details>';
   }).join('')+'</div></div>';
+}
+function creditEmpty(q){
+ const pair=creditPair(q)||{fly:creditIdentities.get(q),to:creditTarget};
+ const exception=creditExceptions.find(r=>r.fly===pair.fly&&r.to===pair.to);
+ const info=exception?'<b>'+exception.fly+' → '+exception.to+' 不適用</b><p>'+esc(exception.note)+' '+creditSource(exception)+'</p>':
+  '<b>目前沒有符合的夥伴累積資料</b><p>尚未收錄的組合，請向會員計畫確認。</p>';
+ return '<div class="empty">'+info+'<button type="button" id="showAll">清除篩選</button></div>';
 }
 function creditLine(r,incoming=false){
  const other=profileById.get(incoming?r.fly:r.to),group=primary(other);
@@ -615,6 +643,15 @@ function directoryRow(a){
   (a.icao&&a.id!=='QL'?'<small>'+esc(a.icao)+'</small>':'')+'</span><span class="open">'+icon('add')+'</span></button>'+creditPreview(a)+
   (topic===0||primary(a)==='indie'?incomingCredit(a):'');
 }
+function profileUpdated(id){
+ const a=profileById.get(id);
+ let date=a.reviewed||'2026-12-18';
+ for(const r of earningRules){
+  if(r.reviewed>date&&(r.fly===id||accountKey(profileById.get(r.to))===accountKey(a)))date=r.reviewed;
+ }
+ for(const part of loungeSections.get(id)||[])if(part.reviewed>date)date=part.reviewed;
+ return date.replaceAll('-','.');
+}
 function directoryProfile(a){
  const b=regionalIntroductions[a.id],simple=introOnly(a),group=findGroup(primary(a))||archiveGroup;
  const title='<div class="profile"><div class="brandName"><h2 id="modalTitle">'+esc(a.zh)+'</h2><p lang="en">'+esc(a.en)+'</p></div>'+
@@ -628,7 +665,7 @@ function directoryProfile(a){
  const history=a.history?'<ol class="timeline">'+a.history.map(([year,line])=>'<li><time>'+esc(year)+'</time><p>'+esc(line)+'</p></li>').join('')+'</ol>':'';
  const follow=a.id==='OZ'?'<a class="nextBrand" href="?topic=brand&amp;airline=KE">查看大韓航空 →</a>':'';
  popup(title+'<div class="pane directoryPane">'+info+(topic===0?plan+intro:intro+plan)+creditDetails(a,creditMode())+service+follow+history+
-  refs([...(b?.sources||[]),...a.sources],'資料來源')+'</div><p class="asof">資料更新　2026.12.18</p>');
+  refs([...(b?.sources||[]),...a.sources],'資料來源')+'</div><p class="asof">資料更新　'+profileUpdated(a.id)+'</p>');
 }
 function chooseBrandView(key){
  brandView=key;expandedBrands.clear();closed.clear();sel.value='';input.value='';render();
@@ -829,7 +866,7 @@ function row(a,award){
 $('#topics').addEventListener('click',e=>{
  const b=e.target.closest('[data-topic]');
  if(!b)return;
- if(queryInfo().cross&&b.dataset.topic!=='0')input.value=queryInfo().q;
+ if(queryInfo().cross&&b.dataset.topic!=='0')input.value=creditPair(queryInfo().q)?.fly||queryInfo().q;
  topic=Number(b.dataset.topic);
  if(topic!==3)brandView='live';
  if(topic===3&&directBrand(queryInfo().q)?.category==='past')brandView='past';
@@ -860,7 +897,7 @@ function render(){
  }).join('');
  if(topic===2)content=loungeSearchHeader()+(content||'<div class="empty"><b>這個範圍未收錄相符的館別</b><p>可換一座機場，或取消機場篩選查看航空公司的官方查詢入口。</p><button type="button" id="showAll">顯示全部航空公司</button></div>');
  if(topic===1)content=bagViews()+content;
- if(creditMode())content=creditHeader(rows,q)+(content||'<div class="empty"><b>目前沒有符合的夥伴累積資料</b><p>尚未收錄的組合，請向會員計畫確認。</p><button type="button" id="showAll">清除篩選</button></div>');
+ if(creditMode())content=creditHeader(rows,q)+(content||creditEmpty(q));
  if(topic===0)content=(award&&rows.length?'<div class="awardIntro">選擇航空公司查看'+(award==='ticket'?'免費票兌換':'座艙升等')+'規則</div>':membershipViews())+content;
  if(topic===3)content=brandViews()+(content||'<div class="empty"><b>這個範圍內沒有符合的品牌</b><p>圖鑑選列主要區域與國際客運航空，可改用航空公司名稱或代碼查詢。</p><button type="button" id="showAll">顯示全部航空公司</button></div>');
  if(topic===0&&!creditMode()&&!rows.length)content+='<div class="empty"><b>沒有符合條件的會員資料</b><button type="button" data-browse>查詢品牌介紹</button></div>';
@@ -869,7 +906,9 @@ function render(){
 }
 $('#groups').addEventListener('change',e=>{
  if(e.target.id==='creditTarget'){
+  const pair=creditPair(queryInfo().q);
   creditTarget=e.target.value;
+  if(pair&&creditTarget!==pair.to)input.value=pair.fly;
   render();$('#creditTarget').focus({preventScroll:true});return;
  }
  if(e.target.id!=='airportFilter')return;
@@ -887,7 +926,7 @@ $('#groups').addEventListener('click',e=>{
  if(e.target.closest('[data-browse]')){topic=3;input.value=queryInfo().q;brandView=directBrand(input.value)?.category==='past'?'past':'live';render();return}
  const memberButton=e.target.closest('[data-memberview]');
  if(memberButton){
-  if(queryInfo().cross)input.value=queryInfo().q;
+  if(queryInfo().cross&&memberButton.dataset.memberview!=='cross')input.value=creditPair(queryInfo().q)?.fly||queryInfo().q;
   if(memberView!==memberButton.dataset.memberview)creditTarget='';
   memberView=memberButton.dataset.memberview;
   render();
@@ -913,7 +952,13 @@ $('#clear').onclick=()=>{input.value='';selectedAirport='';render();input.focus(
 input.oninput=()=>{
  const {q,intent,member,upgrades,cross}=queryInfo();
  if(cross){
-  if(!creditMode())creditTarget='';
+  const pair=creditPair(q);
+  if(!creditMode()||pair)creditTarget='';
+  if(pair){
+   const flight=profileById.get(pair.fly);
+   if(!matchGroup(flight,section))section='all';
+   if(sel.value&&!flight.country.split('／').includes(sel.value))sel.value='';
+  }
   topic=0;memberView='cross';brandView='live';render();return;
  }
  const match=matchAirport(q);
@@ -1142,7 +1187,7 @@ function openAirline(id,place=''){
  const labels=['會員制度','行李額度','貴賓室','重大沿革','基本資料'];
  const shortLabels=['會員','行李','貴賓室','沿革','資料'];
  const pages=[members,bags(a,initial===1&&showMemberBags),stationView(id,place),milestones,basic];
- popup(title+'<div class="tabs" role="group" aria-label="航空公司資訊">'+labels.map((name,i)=>'<button type="button" aria-controls="panel'+i+'" aria-pressed="'+(i===initial)+'" data-index="'+i+'" aria-label="'+name+'"><span class="fullLabel">'+name+'</span><span class="shortLabel">'+shortLabels[i]+'</span></button>').join('')+'</div>'+pages.map((panel,i)=>'<div class="pane" id="panel'+i+'" '+(i===initial?'':'hidden')+'>'+panel+'</div>').join('')+'<p class="asof">資料更新　2026.12.18</p>');
+ popup(title+'<div class="tabs" role="group" aria-label="航空公司資訊">'+labels.map((name,i)=>'<button type="button" aria-controls="panel'+i+'" aria-pressed="'+(i===initial)+'" data-index="'+i+'" aria-label="'+name+'"><span class="fullLabel">'+name+'</span><span class="shortLabel">'+shortLabels[i]+'</span></button>').join('')+'</div>'+pages.map((panel,i)=>'<div class="pane" id="panel'+i+'" '+(i===initial?'':'hidden')+'>'+panel+'</div>').join('')+'<p class="asof">資料更新　'+profileUpdated(a.id)+'</p>');
  attachStations(id);
  const levelButtons=[...dlg.querySelectorAll('[data-grade]')];
  function selectGrade(button){
@@ -1173,7 +1218,7 @@ dlg.addEventListener('click',ev=>{
  dlg.querySelectorAll('[data-index]').forEach(b=>{b.setAttribute('aria-pressed',String(b===tab));$('#'+b.getAttribute('aria-controls')).hidden=b!==tab});
  dlg.scrollTop=0
 });
-$('#help').onclick=()=>popup('<h2 id="modalTitle">圖鑑使用說明 · 1.0</h2><p class="lead">目前收錄 '+directoryBrands.length+' 筆現役航空公司與營運品牌，另有 '+archivedBrands.length+' 筆停航與歷史資料。收錄筆數會隨查詢主題改變。</p><article><p>出發前請用票面航線、訂位艙等和實際承運航空公司核對最新規定。標示「待確認」的資料僅供參考。</p><h3>分類和計數</h3><p>品牌圖鑑的分類預設收合，點選分類標題即可展開。搜尋或選擇國家時會自動展開符合的分類。圖鑑選列國際客運航空與各國主要區域航空。單純接駁或只服務少數地方的業者不另列品牌。查詢 KLM Cityhopper、QantasLink 或日本空中通勤，可在所屬航空公司的「基本資料」確認承運關係。</p><p>「簡介」標記代表僅提供航網與沿革。會員、行李與貴賓室分頁只顯示已整理該項資訊的航空公司。寰宇一家將阿拉斯加與夏威夷航空合列為一個成員，圖鑑分列兩個品牌。</p><h3>機尾與標誌</h3><p>已有圖源的品牌以尾翼圖顯示代表塗裝，其餘使用分類圖示。不同年代、機型和彩繪機可能有別。點開「基本資料」可查看辨識特徵與圖源。各品牌標誌僅供辨識，權利歸原權利人所有。圖鑑與航空公司無隸屬或贊助關係。 <a href="marks/credits.html" target="_blank" rel="noopener noreferrer">圖繪與來源</a></p><h3>行李與貴賓室</h3><p>切換到「行李額度」，可選「機票行李」比較經濟艙票價，或選「會員行李」對照各卡級的禮遇。「+」是額外增加的額度，「共」已包含原票行李。點選航空公司，可按艙等、票種或航線查閱詳細表格、會員禮遇和來源。行李採各家代表航線與常見票種，計件時每件分別限重，計重時以可託運的總重量為準。「貴賓室」第一張表列出航空公司的卡別、艙等及指定外站禮遇。聯盟成員另有第二張表，同一聯盟共用相同的入場與攜伴規則，例外另列。自營館也可能接受聯盟會籍，指定外站也可能使用聯盟館，請依實際入場資格查閱。貴賓室表格預設收合。點標題可分別展開，再點一次即可收合。點機場代碼可查看當站規定。選擇出發機場可查各航空的指定館別，點進「各地貴賓室」可核對位置、資格及來源。自營、夥伴、聯盟、合約與付費館分開列示。未列出的館別仍可洽航空公司確認。攜伴人數不含會員本人，未列明的人數請向航空公司確認。</p><h3>會員制度</h3><p>選「升等門檻」可按航空公司對照各卡級的升等條件，也可以搜尋「長榮升等」。表中「—」代表該項不適用。點開航空公司後，選擇目標卡級即可標示對應的升等與行李額度。展開「會員行李額度」可對照各卡級的額度，展開「貴賓室與攜伴資格」可查入場條件。卡面與配色為圖鑑示意設計。搜尋 Flying Blue 或鳳凰知音可找出共用計畫的航空公司。各頁列出主要晉級途徑，續卡、貴賓室與行李規則依承運人、票價和會員所在地而異。購票前可從頁末來源查閱最新條款。</p><h3>夥伴哩程累積</h3><p>在「品牌圖鑑」或「會員計畫」找到搭乘的航空公司，點計畫名稱可在原處查看航線、班號及艙等限制。每一航段限選一個計畫。「跨聯盟」指兩家航空分屬不同聯盟。「航空夥伴」也包含獨立航空的合作。「共用計畫」代表共用一個會員帳戶。持有會員卡想反查時，展開「哪些航班能累積到…」。要比較多家航空可切換到「夥伴累積」，也能搜尋「星宇 夥伴」或「跨聯盟」。未列出的組合請向會員計畫確認。</p><h3>哩程兌換</h3><p>從頁首進入「哩程兌換」，選擇航空公司後，切換「座艙升等」或「免費票兌換」。可按原票子艙等篩選升等方式，酬賓票代碼另列在兌換頁。也可以搜尋「長榮升艙」或「華航免費票」。</p><h3>怎麼查</h3><p>可輸入中英文名稱、代碼、國家或代表機場。搜尋「韓亞」可查歷史資料，再連到大韓航空，輸入舊代碼 HA 也能查到夏威夷航空。也可以輸入「梅花」、「虎紋」或「鶴丸」辨識機尾。還可以搜尋「長榮 行李」、「新航 會員行李」、「國泰 貴賓室」或貴賓室名稱。</p></article>');
+$('#help').onclick=()=>popup('<h2 id="modalTitle">圖鑑使用說明 · 1.0</h2><p class="lead">目前收錄 '+directoryBrands.length+' 筆現役航空公司與營運品牌，另有 '+archivedBrands.length+' 筆停航與歷史資料。收錄筆數會隨查詢主題改變。</p><article><p>出發前請用票面航線、訂位艙等和實際承運航空公司核對最新規定。標示「待確認」的資料僅供參考。</p><h3>分類和計數</h3><p>品牌圖鑑的分類預設收合，點選分類標題即可展開。搜尋或選擇國家時會自動展開符合的分類。圖鑑選列國際客運航空與各國主要區域航空。單純接駁或只服務少數地方的業者不另列品牌。查詢 KLM Cityhopper、QantasLink 或日本空中通勤，可在所屬航空公司的「基本資料」確認承運關係。</p><p>「簡介」標記代表僅提供航網與沿革。會員、行李與貴賓室分頁只顯示已整理該項資訊的航空公司。寰宇一家將阿拉斯加與夏威夷航空合列為一個成員，圖鑑分列兩個品牌。</p><h3>機尾與標誌</h3><p>已有圖源的品牌以尾翼圖顯示代表塗裝，其餘使用分類圖示。不同年代、機型和彩繪機可能有別。點開「基本資料」可查看辨識特徵與圖源。各品牌標誌僅供辨識，權利歸原權利人所有。圖鑑與航空公司無隸屬或贊助關係。 <a href="marks/credits.html" target="_blank" rel="noopener noreferrer">圖繪與來源</a></p><h3>行李與貴賓室</h3><p>切換到「行李額度」，可選「機票行李」比較經濟艙票價，或選「會員行李」對照各卡級的禮遇。「+」是額外增加的額度，「共」已包含原票行李。點選航空公司，可按艙等、票種或航線查閱詳細表格、會員禮遇和來源。行李採各家代表航線與常見票種，計件時每件分別限重，計重時以可託運的總重量為準。「貴賓室」第一張表列出航空公司的卡別、艙等及指定外站禮遇。聯盟成員另有第二張表，同一聯盟共用相同的入場與攜伴規則，例外另列。自營館也可能接受聯盟會籍，指定外站也可能使用聯盟館，請依實際入場資格查閱。貴賓室表格預設收合。點標題可分別展開，再點一次即可收合。點機場代碼可查看當站規定。選擇出發機場可查各航空的指定館別，點進「各地貴賓室」可核對位置、資格及來源。自營、夥伴、聯盟、合約與付費館分開列示。未列出的館別仍可洽航空公司確認。攜伴人數不含會員本人，未列明的人數請向航空公司確認。</p><h3>會員制度</h3><p>選「升等門檻」可按航空公司對照各卡級的升等條件，也可以搜尋「長榮升等」。表中「—」代表該項不適用。點開航空公司後，選擇目標卡級即可標示對應的升等與行李額度。展開「會員行李額度」可對照各卡級的額度，展開「貴賓室與攜伴資格」可查入場條件。卡面與配色為圖鑑示意設計。搜尋 Flying Blue 或鳳凰知音可找出共用計畫的航空公司。各頁列出主要晉級途徑，續卡、貴賓室與行李規則依承運人、票價和會員所在地而異。購票前可從頁末來源查閱最新條款。</p><h3>夥伴哩程累積</h3><p>在「品牌圖鑑」或「會員計畫」找到搭乘的航空公司，點計畫名稱可在原處查看航線、班號及艙等限制。每一航段限選一個計畫。「跨聯盟」指兩家航空分屬不同聯盟。「航空夥伴」也包含獨立航空的合作。「共用計畫」代表共用一個會員帳戶。持有會員卡想反查時，展開「哪些航班能累積到…」。要比較多家航空可切換到「夥伴累積」，也能搜尋「星宇 夥伴」或「跨聯盟」。輸入「GA → SQ」或「GA SQ」，第一個代碼是執飛航空，第二個是要累積的會員計畫所屬航空。未列出的組合請向會員計畫確認。</p><h3>哩程兌換</h3><p>從頁首進入「哩程兌換」，選擇航空公司後，切換「座艙升等」或「免費票兌換」。可按原票子艙等篩選升等方式，酬賓票代碼另列在兌換頁。也可以搜尋「長榮升艙」或「華航免費票」。</p><h3>怎麼查</h3><p>可輸入中英文名稱、代碼、國家或代表機場。搜尋「韓亞」可查歷史資料，再連到大韓航空，輸入舊代碼 HA 也能查到夏威夷航空。也可以輸入「梅花」、「虎紋」或「鶴丸」辨識機尾。還可以搜尋「長榮 行李」、「新航 會員行李」、「國泰 貴賓室」或貴賓室名稱。</p></article>');
 $('#close').onclick=()=>dlg.close();
 dlg.addEventListener('close',()=>document.body.classList.remove('locked'));
 dlg.addEventListener('click',e=>{if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()}});

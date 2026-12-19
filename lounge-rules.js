@@ -123,6 +123,7 @@ function buildLoungeSections(a){
   kind:own.length?'own':'other',rows:carrierRows,scope:v.venue,note:v.loungeNote,
   codes:own.length?own:codes('夥伴','合約','付費')
  };
+ if(['BR','GA','HU'].includes(id))primary.reviewed='2026-12-19';
  if(id==='BR'){
   primary.scope='長榮會員攜伴以 BR 班號、長榮自營國際線為例。';
   const taoyuan=carrierRows.filter(([who])=>!who.includes(' · '));
@@ -140,7 +141,7 @@ function buildLoungeSections(a){
     ['鑽石卡','首爾仁川及其他指定外站','2 人，同班機']
    ]}
   ]);
-  primary.note='同行者須搭同班機。桃園及高雄的金卡、鑽石卡可另帶未滿 12 歲孩童，其他機場孩童計入名額。聯營班號另依卡別規定。';
+  primary.note='同行者須搭同班機。桃園及高雄的金卡、鑽石卡可另帶未滿 12 歲孩童，其他機場孩童計入名額。桃園每日 04:30 至 09:30 暫停銀卡以上會員扣哩程攜伴入場，免費攜伴依原卡級條件。聯營班號另依卡別規定。';
  }
  if(id==='CI'){
   primary.scope='華航、華信自營國際線出境';
@@ -174,6 +175,23 @@ function buildLoungeSections(a){
   primary.note='桃園的 EXPLORER、INSIGHTER 可另帶未滿 13 歲孩童。受邀者須搭同一班星宇自營航班。';
   return [primary,{title:'合作貴賓室',kind:'other',scope:'外站指定的非自營館',codes:codes('夥伴','合約'),
    rows:v.loungeRows.filter(([,where])=>where.includes('非自營')),note:'限同一班星宇自營航班，INSIGHTER 可另帶未滿 13 歲孩童。'}];
+ }
+ if(id==='GA'){
+  // Reuse airport-specific conditions without extending them to every route.
+  const fromBaliOrJakarta=rooms.filter(r=>['CGK','DPS'].includes(r.code)&&r.name==='Garuda Executive Lounge');
+  const [first,second]=fromBaliOrJakarta;
+  if(first?.rules&&second&&fromBaliOrJakarta.every(r=>r.access.includes('新加坡'))&&
+    JSON.stringify(first.rules)===JSON.stringify(second.rules)){
+   setCarrierGroups(primary,[
+    {label:'一般入場資格',rows:carrierRows},
+    {label:'雅加達、峇里島出發至新加坡',rows:first.rules.map(([who,guest])=>[who,first.access,guest])}
+   ]);
+   primary.sources=first.links.map(i=>loungeGuide.links[i]);
+  }
+ }
+ if(id==='HU'){
+  primary.note='金鵬俱樂部一般規定為白金卡可帶 2 位、金卡 1 位同行程旅客。桃園合約館未公布適用卡級及攜伴名額，請以海航當班邀請為準。';
+  primary.sources=[['金鵬會員手冊 · 卡級通則','https://ffp.hnair.com/FFPClub/cn/jpjh/hysc/201809/P020260807583597344901.pdf#page=28']];
  }
  if(id==='JQ'){
   primary.rows=[...v.loungeRows,...rooms.filter(r=>r.kind==='聯盟').map(r=>['商務艙 Max 套票','仁川 '+r.name+'，限 JQ 或 QF 班號國際線出發',r.guest])];
