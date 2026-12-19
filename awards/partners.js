@@ -2142,11 +2142,11 @@ const partnerData = {
      "to": [
       "BR"
      ],
-     "scope": "星空聯盟升等獎勵，依每一單程航段的基本哩程分級",
+     "scope": "用 ANA 哩程升等星空聯盟航班時，每段的基本哩程決定適用級距。轉機請逐段查表，再加總想升等的各段所需哩程。",
      "links": [
       [
        "全日空星盟升等資格與哩程",
-       "https://www.ana.co.jp/en/jp/amc/star_upgrade/"
+       "https://www.ana.co.jp/zh/tw/amc/star-alliance-upgrade-awards/"
       ],
       [
        "原票艙等對照",
@@ -2325,11 +2325,11 @@ const partnerData = {
      "to": [
       "CA"
      ],
-     "scope": "星空聯盟升等獎勵，依每一單程航段的基本哩程分級",
+     "scope": "用 ANA 哩程升等星空聯盟航班時，每段的基本哩程決定適用級距。轉機請逐段查表，再加總想升等的各段所需哩程。",
      "links": [
       [
        "全日空星盟升等資格與哩程",
-       "https://www.ana.co.jp/en/jp/amc/star_upgrade/"
+       "https://www.ana.co.jp/zh/tw/amc/star-alliance-upgrade-awards/"
       ],
       [
        "原票艙等對照",
@@ -2568,11 +2568,11 @@ const partnerData = {
      "to": [
       "AC"
      ],
-     "scope": "星空聯盟升等獎勵，依每一單程航段的基本哩程分級",
+     "scope": "用 ANA 哩程升等星空聯盟航班時，每段的基本哩程決定適用級距。轉機請逐段查表，再加總想升等的各段所需哩程。",
      "links": [
       [
        "全日空星盟升等資格與哩程",
-       "https://www.ana.co.jp/en/jp/amc/star_upgrade/"
+       "https://www.ana.co.jp/zh/tw/amc/star-alliance-upgrade-awards/"
       ],
       [
        "原票艙等對照",
@@ -2751,11 +2751,11 @@ const partnerData = {
      "to": [
       "NZ"
      ],
-     "scope": "星空聯盟升等獎勵，依每一單程航段的基本哩程分級",
+     "scope": "用 ANA 哩程升等星空聯盟航班時，每段的基本哩程決定適用級距。轉機請逐段查表，再加總想升等的各段所需哩程。",
      "links": [
       [
        "全日空星盟升等資格與哩程",
-       "https://www.ana.co.jp/en/jp/amc/star_upgrade/"
+       "https://www.ana.co.jp/zh/tw/amc/star-alliance-upgrade-awards/"
       ],
       [
        "原票艙等對照",
@@ -2935,11 +2935,11 @@ const partnerData = {
       "OS",
       "SN"
      ],
-     "scope": "星空聯盟升等獎勵，依每一單程航段的基本哩程分級",
+     "scope": "用 ANA 哩程升等星空聯盟航班時，每段的基本哩程決定適用級距。轉機請逐段查表，再加總想升等的各段所需哩程。",
      "links": [
       [
        "全日空星盟升等資格與哩程",
-       "https://www.ana.co.jp/en/jp/amc/star_upgrade/"
+       "https://www.ana.co.jp/zh/tw/amc/star-alliance-upgrade-awards/"
       ],
       [
        "OS 訂位艙等",
@@ -3122,11 +3122,11 @@ const partnerData = {
      "to": [
       "LH"
      ],
-     "scope": "星空聯盟升等獎勵，依每一單程航段的基本哩程分級",
+     "scope": "用 ANA 哩程升等星空聯盟航班時，每段的基本哩程決定適用級距。轉機請逐段查表，再加總想升等的各段所需哩程。",
      "links": [
       [
        "全日空星盟升等資格與哩程",
-       "https://www.ana.co.jp/en/jp/amc/star_upgrade/"
+       "https://www.ana.co.jp/zh/tw/amc/star-alliance-upgrade-awards/"
       ],
       [
        "原票艙等對照",
@@ -3365,11 +3365,11 @@ const partnerData = {
      "to": [
       "LX"
      ],
-     "scope": "星空聯盟升等獎勵，依每一單程航段的基本哩程分級",
+     "scope": "用 ANA 哩程升等星空聯盟航班時，每段的基本哩程決定適用級距。轉機請逐段查表，再加總想升等的各段所需哩程。",
      "links": [
       [
        "全日空星盟升等資格與哩程",
-       "https://www.ana.co.jp/en/jp/amc/star_upgrade/"
+       "https://www.ana.co.jp/zh/tw/amc/star-alliance-upgrade-awards/"
       ],
       [
        "原票艙等對照",
@@ -3608,11 +3608,11 @@ const partnerData = {
      "to": [
       "ET"
      ],
-     "scope": "星空聯盟升等獎勵，依每一單程航段的基本哩程分級",
+     "scope": "用 ANA 哩程升等星空聯盟航班時，每段的基本哩程決定適用級距。轉機請逐段查表，再加總想升等的各段所需哩程。",
      "links": [
       [
        "全日空星盟升等資格與哩程",
-       "https://www.ana.co.jp/en/jp/amc/star_upgrade/"
+       "https://www.ana.co.jp/zh/tw/amc/star-alliance-upgrade-awards/"
       ]
      ],
      "note": "請以承運航空公司的班號訂位並開票。須確認當班有提供目標艙別及升等機位。",
@@ -3727,11 +3727,11 @@ const partnerData = {
      "to": [
       "SQ"
      ],
-     "scope": "星空聯盟升等獎勵，依每一單程航段的基本哩程分級",
+     "scope": "用 ANA 哩程升等星空聯盟航班時，每段的基本哩程決定適用級距。轉機請逐段查表，再加總想升等的各段所需哩程。",
      "links": [
       [
        "全日空星盟升等資格與哩程",
-       "https://www.ana.co.jp/en/jp/amc/star_upgrade/"
+       "https://www.ana.co.jp/zh/tw/amc/star-alliance-upgrade-awards/"
       ],
       [
        "新航台北航線艙等",
@@ -3974,11 +3974,11 @@ const partnerData = {
      "to": [
       "UA"
      ],
-     "scope": "星空聯盟升等獎勵，依每一單程航段的基本哩程分級",
+     "scope": "用 ANA 哩程升等星空聯盟航班時，每段的基本哩程決定適用級距。轉機請逐段查表，再加總想升等的各段所需哩程。",
      "links": [
       [
        "全日空星盟升等資格與哩程",
-       "https://www.ana.co.jp/en/jp/amc/star_upgrade/"
+       "https://www.ana.co.jp/zh/tw/amc/star-alliance-upgrade-awards/"
       ],
       [
        "原票艙等對照",
@@ -4157,11 +4157,11 @@ const partnerData = {
      "to": [
       "ZH"
      ],
-     "scope": "星空聯盟升等獎勵，依每一單程航段的基本哩程分級",
+     "scope": "用 ANA 哩程升等星空聯盟航班時，每段的基本哩程決定適用級距。轉機請逐段查表，再加總想升等的各段所需哩程。",
      "links": [
       [
        "全日空星盟升等資格與哩程",
-       "https://www.ana.co.jp/en/jp/amc/star_upgrade/"
+       "https://www.ana.co.jp/zh/tw/amc/star-alliance-upgrade-awards/"
       ],
       [
        "原票艙等對照",
@@ -4341,11 +4341,11 @@ const partnerData = {
       "AI",
       "TG"
      ],
-     "scope": "星空聯盟升等獎勵，依每一單程航段的基本哩程分級",
+     "scope": "用 ANA 哩程升等星空聯盟航班時，每段的基本哩程決定適用級距。轉機請逐段查表，再加總想升等的各段所需哩程。",
      "links": [
       [
        "全日空星盟升等資格與哩程",
-       "https://www.ana.co.jp/en/jp/amc/star_upgrade/"
+       "https://www.ana.co.jp/zh/tw/amc/star-alliance-upgrade-awards/"
       ]
      ],
      "note": "請以承運航空公司的班號訂位並開票。須確認當班有提供目標艙別及升等機位。",
@@ -4529,11 +4529,11 @@ const partnerData = {
       "TP",
       "TK"
      ],
-     "scope": "星空聯盟升等獎勵，依每一單程航段的基本哩程分級",
+     "scope": "用 ANA 哩程升等星空聯盟航班時，每段的基本哩程決定適用級距。轉機請逐段查表，再加總想升等的各段所需哩程。",
      "links": [
       [
        "全日空星盟升等資格與哩程",
-       "https://www.ana.co.jp/en/jp/amc/star_upgrade/"
+       "https://www.ana.co.jp/zh/tw/amc/star-alliance-upgrade-awards/"
       ]
      ],
      "note": "請以承運航空公司的班號訂位並開票。須確認當班有提供目標艙別及升等機位。",
@@ -4648,11 +4648,11 @@ const partnerData = {
      "to": [
       "VL"
      ],
-     "scope": "星空聯盟升等獎勵，依每一單程航段的基本哩程分級",
+     "scope": "用 ANA 哩程升等星空聯盟航班時，每段的基本哩程決定適用級距。轉機請逐段查表，再加總想升等的各段所需哩程。",
      "links": [
       [
        "全日空星盟升等資格與哩程",
-       "https://www.ana.co.jp/en/jp/amc/star_upgrade/"
+       "https://www.ana.co.jp/zh/tw/amc/star-alliance-upgrade-awards/"
       ]
      ],
      "note": "請以承運航空公司的班號訂位並開票。須確認當班有提供目標艙別及升等機位。",

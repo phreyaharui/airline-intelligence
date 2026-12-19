@@ -1673,8 +1673,8 @@ const awards = {
       "type": "依飛行距離",
       "rows": [
         [
-          "選擇航段",
-          "以 ANA 國際線各航段的基本哩程，對照目標艙等。"
+          "如何查距離",
+          "請看 ANA 國際線哩程表的「100%」欄，無須乘上原票艙等的哩程累積比例。"
         ],
         [
           "升等次數",
@@ -1689,11 +1689,15 @@ const awards = {
           "限 J、C、D、Z 艙，並須確認當班設有頭等艙及升等機位。"
         ]
       ],
-      "note": "出發地以整趟國際行程的第一段為準。每段依基本飛行哩程計算。",
+      "note": "出發地以整趟行程第一段國際線的起點為準。請確認當班有銷售目標艙等，且有可供升等的機位。",
       "links": [
         [
           "ANA 國際線升等",
-          "https://www.ana.co.jp/en/us/amc/ana-upgrade-awards/"
+          "https://www.ana.co.jp/zh/tw/amc/ana-upgrade-awards/"
+        ],
+        [
+          "ANA 航段基本哩程表",
+          "https://www.ana.co.jp/zh/tw/amc/ana-international-flights/"
         ],
         [
           "ANA 機型與座位圖",
@@ -1713,7 +1717,7 @@ const awards = {
         "columns": [
           "原票艙等",
           "升等後",
-          "每段哩程"
+          "升等所需哩程"
         ],
         "options": [
           [
@@ -1863,7 +1867,12 @@ const awards = {
         ],
         "levelLabel": "國際行程起點"
       },
-      "scope": "單段距離費率｜請確認當班有銷售目標艙等"
+      "scope": "單段距離費率｜請確認當班有銷售目標艙等",
+      "distanceGuide": [
+        "為什麼要看飛行距離？",
+        "先用單段飛行距離（航段基本哩程）選級距，再看原票艙等和目標艙等，就能查到升等要扣多少哩。轉機時請逐段查表，再加總各段升等所需的哩程。",
+        "以台北飛東京為例，航段基本哩程為 1,330 哩，請選「2,000 哩以內」。符合資格的經濟艙升商務艙需扣 12,000 哩。"
+      ]
     },
     "t": {
       "type": "依季節計算",
@@ -12168,7 +12177,7 @@ const awards = {
   },
   "CX": {
     "u": {
-      "type": "哩程升等",
+      "type": "按單程距離",
       "rows": [
         [
           "適用機票",
@@ -12191,11 +12200,15 @@ const awards = {
           "國泰 777-300 的 77A 配置含 6 席頭等艙，請再確認當班開放的升等機位。"
         ]
       ],
-      "note": "限同一航空公司、同一艙等的訂位，每次升一級。按確認升等機位時的單程報價扣哩。",
+      "note": "限同一航空公司、同一艙等的訂位，每次升一級。機場臨櫃用哩程升等只限出發地的第一班航班，後續轉機航段不適用。",
       "links": [
         [
           "升等查詢",
           "https://www.cathaypacific.com/cx/zh_TW/manage-booking/travel-extras/upgrade-your-flight.html"
+        ],
+        [
+          "單程距離與轉機規則",
+          "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
         ],
         [
           "適用艙等與票種",
@@ -12228,6 +12241,11 @@ const awards = {
           "頭等艙",
           "限開放頭等艙的班次，依航班報價"
         ]
+      ],
+      "distanceGuide": [
+        "為什麼要算單程距離？",
+        "國泰依單程總飛行距離劃分升等級距。轉機時，同一單程的航段距離要相加，回程另計。實際扣哩以國泰確認升等時的報價為準。",
+        "例如台北經香港飛倫敦，去程距離為「台北－香港」加上「香港－倫敦」。"
       ]
     },
     "t": {

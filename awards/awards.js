@@ -402,11 +402,14 @@ function controls(p){
  const group=c?.levelLabel||(mode==='t'&&selected.id==='CI'?'兌換級別':'搭乘季節');
  const levels=c?.levels?'<div class="leveled" role="group" aria-label="'+esc(group)+'">'+c.levels.map((label,i)=>'<button data-level="'+i+'" type="button" aria-pressed="'+(i===level)+'">'+esc(label)+'</button>').join('')+'</div>':'';
  const scope=c?.options.length===1?[p.scope,c.options[0][0]].filter(Boolean).join(' · '):p.scope;
+ const guide=p.distanceGuide;
+ const intro=guide?'<div class="fareGuide"><b>'+esc(guide[0])+'</b>'+esc(guide[1])+'<small>'+esc(guide[2])+'</small></div>':
+  (scope?'<p class="single">'+esc(scope)+'</p>':'');
  if(c?.filterBy){
-  return (scope?'<p class="single">'+esc(scope)+'</p>':'')+destinations+levels+directionControls(p)+
+  return intro+destinations+levels+directionControls(p)+
    '<div class="selectors"><div id="byCode"></div></div><div id="matrix" aria-live="polite"></div>';
  }
- return (scope?'<p class="single">'+esc(scope)+'</p>':'')+directionControls(p)+'<div class="selectors">'+destinations+
+ return intro+directionControls(p)+'<div class="selectors">'+destinations+
   '<div id="byCode"></div></div>'+levels+'<div id="matrix" aria-live="polite"></div>';
 }
 function refreshFilters(){
