@@ -9,7 +9,8 @@ if(awards.GA?.routes){
   // Both fare bands list G. Do not select a rate on the traveller's behalf.
   const rates=[low,high,'請洽印尼鷹航',high];
   upgrades.push([name,u.chart.classes.map((pair,i)=>[...pair,rates[i]]),note]);
-  t.chart.options.push([name,[['經濟艙',economy],['商務艙',business]],note]);
+  const ticketNote=source?'此航線僅列於第'+(source===1?'一':'二')+'份官方表，請向印尼鷹航確認哩程與機位。':'';
+  t.chart.options.push([name,[['經濟艙',economy],['商務艙',business]],ticketNote]);
  }
  if(u.chart.firstGuide)u.guides={[upgrades.length]:u.chart.firstGuide};
  u.chart.options.unshift(...upgrades);

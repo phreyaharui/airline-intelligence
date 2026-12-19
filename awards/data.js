@@ -344,11 +344,23 @@ const awards = {
         ],
         [
           "轉機與停留",
-          "單程可轉機，不可中途停留。來回行程須另核對中停與開口規則。"
+          "單程只可轉機。亞洲區內來回不可中停。含歐洲、美洲或大洋洲的來回票，去回程合計最多中停一次。台灣出發的來回票不可經台灣轉機。"
         ],
         [
           "訂位與開票",
           "先確認酬賓機位，於開票期限前扣除有效哩程並繳清稅費。"
+        ],
+        [
+          "混搭艙等",
+          "以長程段的艙等為準。行程有三段以上且扣哩標準不同時，依較高標準計算。"
+        ],
+        [
+          "開口行程",
+          "來回票在出發地與折返點各可有一次開口，兩端須在同一區域。台灣出發時，回程開口限台灣地區。"
+        ],
+        [
+          "機票效期",
+          "自開票日起一年，不能延長。"
         ]
       ],
       "note": "只列有兌換標準的艙等。實際提供的座艙依執飛機型而定。",
@@ -356,6 +368,10 @@ const awards = {
         [
           "長榮與立榮酬賓機票",
           "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/"
+        ],
+        [
+          "國際線與立榮國內線訂位代碼",
+          "https://www.evaair.com/en-tw/infinity-mileageLands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/"
         ]
       ],
       "chart": {
@@ -441,7 +457,7 @@ const awards = {
             ""
           ],
           [
-            "亞洲與美洲 · 美西等",
+            "亞洲與美洲（下列六城除外）",
             [
               [
                 "經濟艙",
@@ -462,7 +478,7 @@ const awards = {
             "不含芝加哥、紐約、休士頓、達拉斯、華盛頓特區和多倫多。"
           ],
           [
-            "亞洲與美洲 · 美東等",
+            "亞洲與美洲（芝加哥、紐約等六城）",
             [
               [
                 "經濟艙",
@@ -497,6 +513,11 @@ const awards = {
           "商務艙",
           "I"
         ]
+      ],
+      "distanceGuide": [
+        "先查哪一區？",
+        "依起訖區域與艙等查表，單程是來回的一半。台灣往返港澳有獨立標準，美洲要再看城市。",
+        "例如台北直飛東京，經濟艙單程 17,500 哩。台北直飛香港則為 10,000 哩。"
       ]
     },
     "short": "長榮"
@@ -557,14 +578,18 @@ const awards = {
         ],
         [
           "開票",
-          "國際航段另查長榮與立榮的國際線標準。"
+          "請洽長榮航空非機場票務櫃檯。以英文姓名開票，搭機請攜帶英文姓名相符的政府核發附照片證件。"
         ]
       ],
-      "note": "限符合條件的立榮自營定期航班，機票自開票日起六個月內有效。",
+      "note": "表列立榮自營國內定期航班，單程為來回的一半。自開票日起六個月內有效，國際線另查長榮標準。",
       "links": [
         [
           "長榮與立榮酬賓機票",
           "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/"
+        ],
+        [
+          "國際線與立榮國內線訂位代碼",
+          "https://www.evaair.com/en-tw/infinity-mileageLands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/"
         ]
       ],
       "chart": {
@@ -891,21 +916,37 @@ const awards = {
         ],
         [
           "多段行程",
-          "全程按所需哩程最高的兌換級別計算。單程及來回均不可中途停留。"
+          "供需級別取全程最高，艙等則依長程段計算。亞洲短程段因機型缺少同艙等時，改提供次一艙等。單程及來回均不可中停。"
         ],
         [
           "開票",
           "登入會員專區，選擇「哩程運用」內的酬賓機票功能，查詢日期與班次。"
+        ],
+        [
+          "轉機及開口",
+          "台灣出發的來回行程不可在台灣轉機。出發地或目的地可開口，兩端城市須在同一區域。"
+        ],
+        [
+          "兒童與效期",
+          "兒童與成人所需哩程相同。開票後一年內須完成全程。"
+        ],
+        [
+          "臨櫃開票",
+          "透過華航各地分公司開票，須按「稀少／候補」級別兌換。除香港出發外，含華航或華信國際線的行程另收不可退的訂位服務費。"
+        ],
+        [
+          "關島行程",
+          "無法開立關島經台北往返美國的酬賓行程。"
         ]
       ],
-      "note": "請先查航班的兌換級別。候補須等機位確認後才能開票。",
+      "note": "表中列出部分航點。出發前請在華航「酬賓空位查詢」確認班次適用級別及機位。",
       "links": [
         [
           "華航與華信酬賓機票",
           "https://www.china-airlines.com/tw/zh/member/miles/redeem/reward-ticket.html"
         ],
         [
-          "亞洲分區參考",
+          "亞洲航點分區參考（非官方）",
           "https://www.pointsjourney.com/blog/guide-china-airlines/"
         ]
       ],
@@ -1329,6 +1370,11 @@ const awards = {
           "商務艙",
           "O"
         ]
+      ],
+      "distanceGuide": [
+        "同一航線為什麼有三種價格？",
+        "華航按酬賓機位供需分級。先查指定班次顯示「充足」「有限」或「稀少／候補」，再選對應級別。單程為來回的一半。",
+        "例如台北飛東京，經濟艙單程依序為 17,500、19,000、20,000 哩。候補確認後才能開票。"
       ]
     },
     "short": "華航"
@@ -1407,7 +1453,15 @@ const awards = {
         ],
         [
           "使用限制",
-          "國際線與國內線須分開開票，春節管制期間不可使用。"
+          "國際線與國內線分開開票。農曆春節管制期間不可使用，禁用日期依華信公告。"
+        ],
+        [
+          "退票",
+          "每張收取新台幣 100 元，請洽華信客服。"
+        ],
+        [
+          "搭機證件",
+          "使用護照上的英文姓名訂位，劃位及登機時須攜帶護照。"
         ]
       ],
       "note": "國際航段另查華航與華信的國際線標準。",
@@ -1572,14 +1626,34 @@ const awards = {
         ],
         [
           "轉機與停留",
-          "單程不可中途停留。亞洲區內來回限轉機，跨美歐來回可在去程或回程擇一中停。"
+          "單程不可中停。亞洲區內來回只限轉機，每次不超過 24 小時。亞洲往返美洲、歐洲或大洋洲，去回合計可中停一次。台灣出發的來回票不可在台灣轉機。"
+        ],
+        [
+          "多段行程",
+          "整趟按長程航線或較高訂位艙等的標準計算。折返點及中途點不得與起點或終點在同一地區，澳洲與紐西蘭之間例外。"
+        ],
+        [
+          "頭等艙舊票",
+          "2026 年 9 月 30 日以前開票，亞洲區內單程 50,000 哩、來回 100,000 哩。亞洲與美洲或歐洲間單程 120,000 哩、來回 240,000 哩。"
+        ],
+        [
+          "開票與效期",
+          "開票後一年內有效。2026 年 7 月 1 日起開票或改票，另收不可退的訂位服務費，行程自香港出發者除外。"
         ]
       ],
       "note": "表列星宇自營航班，實際開放艙等依機型及酬賓機位而定。",
       "links": [
         [
-          "星宇酬賓機票表",
-          "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Manual%28zh-TW%29_651%29_tcm5-15727.pdf#page=15"
+          "COSMILE 兌換表與行程規則",
+          "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=16"
+        ],
+        [
+          "頭等艙新舊標準",
+          "https://www.starlux-airlines.com/zh-TW/cosmile/cosmile-plan/starlux-airlines/redeem-award-ticket-Asia-America-Europe"
+        ],
+        [
+          "大洋洲開航公告",
+          "https://latestnews.starlux-airlines.com/en-US/about-us/travel-advisories/advisories/latest-news/oceania-sale"
         ]
       ],
       "chart": {
@@ -1610,11 +1684,11 @@ const awards = {
               ],
               [
                 "頭等艙",
-                50000,
-                100000
+                60000,
+                120000
               ]
             ],
-            "台灣往返港澳另有標準。"
+            "台灣往返港澳另有標準。頭等艙依 2026 年 10 月 1 日起開票標準。"
           ],
           [
             "台灣與港澳",
@@ -1638,7 +1712,7 @@ const awards = {
             ""
           ],
           [
-            "亞洲與美洲、歐洲",
+            "亞洲與美洲、歐洲或大洋洲",
             [
               [
                 "經濟艙",
@@ -1657,14 +1731,44 @@ const awards = {
               ],
               [
                 "頭等艙",
-                120000,
-                240000
+                130000,
+                260000
               ]
             ],
-            ""
+            "頭等艙依 2026 年 10 月 1 日起開票標準。台北經雪梨至奧克蘭預計 2027 年 3 月 23 日開航。"
+          ],
+          [
+            "澳洲與紐西蘭",
+            [
+              [
+                "經濟艙",
+                17500,
+                35000
+              ],
+              [
+                "豪華經濟艙",
+                20000,
+                40000
+              ],
+              [
+                "商務艙",
+                30000,
+                60000
+              ],
+              [
+                "頭等艙",
+                60000,
+                120000
+              ]
+            ],
+            "雪梨至奧克蘭預計 2027 年 3 月 23 日開航。以下為航區標準，實際可換艙等依機型與機位而定。"
           ]
         ]
-      }
+      },
+      "distanceGuide": [
+        "要算飛行距離嗎？",
+        "星宇自營航班按區域與艙等查表。台灣往返香港或澳門須另選「台灣與港澳」。兌換夥伴航班時才要查直飛航段距離。"
+      ]
     },
     "short": "星宇"
   },
@@ -2286,15 +2390,15 @@ const awards = {
       "type": "基本哩程與 PLUS",
       "rows": [
         [
-          "基本哩程",
-          "表列日航國際線單程最低兌換標準。"
+          "查詢方式",
+          "查日航國際線單程表時請確認機場。同一城市有多座機場時，基本哩程與上限可能不同。"
         ],
         [
-          "機位供需",
-          "基本機位額滿時，可能改以 PLUS 額外扣哩，實際金額依班次與日期。"
+          "表格範圍",
+          "僅列部分台北出發或抵達航線，兌換以當班實際開放艙等為準。"
         ]
       ],
-      "note": "以 JAL Mileage Bank 兌換日航國際線。",
+      "note": "上限已包含基本哩程，無須再相加。",
       "links": [
         [
           "日航基本哩程與 PLUS",
@@ -2305,7 +2409,8 @@ const awards = {
         "label": "台北往返日本",
         "columns": [
           "艙等",
-          "單程基本哩程"
+          "單程基本哩程",
+          "含 PLUS 上限"
         ],
         "options": [
           [
@@ -2313,24 +2418,28 @@ const awards = {
             [
               [
                 "經濟艙",
-                11000
+                11000,
+                88000
               ],
               [
                 "商務艙",
-                26000
+                26000,
+                121000
               ]
             ]
           ],
           [
-            "台北與成田、關西或名古屋",
+            "台北與東京成田",
             [
               [
                 "經濟艙",
-                9000
+                9000,
+                88000
               ],
               [
                 "商務艙",
-                24000
+                24000,
+                121000
               ]
             ]
           ],
@@ -2339,16 +2448,38 @@ const awards = {
             [
               [
                 "經濟艙",
-                7500
+                7500,
+                37000
               ],
               [
                 "豪華經濟艙",
-                15000
+                15000,
+                40000
+              ]
+            ]
+          ],
+          [
+            "台北與大阪關西或名古屋中部",
+            [
+              [
+                "經濟艙",
+                9000,
+                59000
+              ],
+              [
+                "商務艙",
+                24000,
+                158000
               ]
             ]
           ]
         ]
-      }
+      },
+      "distanceGuide": [
+        "基本哩程和 PLUS 差在哪裡？",
+        "基本酬賓機位額滿時，PLUS 會依預估剩餘機位提高兌換哩程。表中列出基本值和含加額的上限，實際扣哩請查搭乘日。",
+        "台北飛羽田與成田適用不同標準。頭等艙不適用 PLUS。"
+      ]
     },
     "short": "日航"
   },
@@ -2383,6 +2514,10 @@ const awards = {
           "日航國內線兌換表",
           "https://www.jal.co.jp/jp/en/jalmile/use/jal/domestic-award/miles/"
         ]
+      ],
+      "distanceGuide": [
+        "日本國內線怎麼算？",
+        "依起訖機場對照日航國內線航段分區，查單段、單人的基本哩程。下列 A 區金額只適用於列出的範例。"
       ]
     },
     "tail": "JL"
@@ -2418,6 +2553,10 @@ const awards = {
           "日航國內線兌換表",
           "https://www.jal.co.jp/jp/en/jalmile/use/jal/domestic-award/miles/"
         ]
+      ],
+      "distanceGuide": [
+        "日本國內線怎麼算？",
+        "依起訖機場對照日航國內線航段分區，查單段、單人的基本哩程。下列 A 區金額只適用於列出的範例。"
       ]
     },
     "tail": "JL"
@@ -2447,7 +2586,7 @@ const awards = {
           "登入 tigerclub 核對 tigerpoints 餘額、有效期及可兌換的抵用券。"
         ]
       ],
-      "note": "未查得按航線、艙等公布的免費機票兌換表。",
+      "note": "以抵用券折抵票款，請先比對可折抵金額與實際票價。",
       "links": [
         [
           "台灣虎航會員計畫",
@@ -2480,6 +2619,10 @@ const awards = {
         [
           "使用者",
           "同一筆訂位中，至少一位旅客須為點數持有人。"
+        ],
+        [
+          "付款限制",
+          "點數須與訂單幣別相同，每次付款最多使用 5 組點數。"
         ]
       ],
       "note": "需要的點數取決於實際票價。",
@@ -2566,7 +2709,11 @@ const awards = {
           "一般",
           "旺季"
         ]
-      }
+      },
+      "distanceGuide": [
+        "去回程跨季怎麼算？",
+        "同一航線在不同搭乘日可能適用不同季節。分別查去程與回程所需的單程哩程，再把兩者相加。"
+      ]
     }
   },
   "6J": {
@@ -2608,6 +2755,10 @@ const awards = {
           "空之子酬賓機票",
           "https://www.solaseedair.jp/smileclub/awardtickets/"
         ]
+      ],
+      "distanceGuide": [
+        "去回程跨季怎麼算？",
+        "同一航線在不同搭乘日可能適用不同季節。分別查去程與回程所需的單程哩程，再把兩者相加。"
       ]
     }
   },
@@ -2804,13 +2955,26 @@ const awards = {
       }
     },
     "t": {
-      "type": "Saver、Advantage 定額",
-      "rows": [],
+      "type": "固定與浮動",
+      "rows": [
+        [
+          "Saver",
+          "單程不含免費中停，來回可免費中停一次。"
+        ],
+        [
+          "Advantage、Access",
+          "單程可免費中停一次，來回兩次。各票種每次免費中停最多 30 天，限符合規定的行程。"
+        ],
+        [
+          "中停如何扣哩",
+          "預訂免費中停且全程同一獎勵類型時，系統比較分段加總與整趟行程所需的哩程，採較低者。"
+        ]
+      ],
       "note": "表內字母是獎勵票的訂位代碼。獎勵票不能再用哩程升等。",
       "links": [
         [
           "新航單程酬賓表",
-          "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/krisflyer/progupdates/awardcharts/SingaporeAirlinesOne-WayAdvantageSaverAwardChartupdated1Nov25.pdf"
+          "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/krisflyer/progupdates/awardcharts/SingaporeAirlinesOne-WayAdvantageSaverAwardChartupdated1Nov25%20.pdf"
         ],
         [
           "Access 兌換說明",
@@ -2831,9 +2995,13 @@ const awards = {
         [
           "新航套房與 A380 航班",
           "https://www.singaporeair.com/en_UK/us/flying-withus/cabins/suites-and-first-class/suites/"
+        ],
+        [
+          "Access 兌換條款",
+          "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub_krisflyer/others/AccessRedemptionTC.pdf"
         ]
       ],
-      "scope": "表內為每人單程兌換整張機票的哩程。Access 另按需求浮動，不適用於哩程升等。",
+      "scope": "每人單程。查轉機行程請選起訖航區，最後以訂位頁顯示的總哩程為準。",
       "rbd": [
         [
           "經濟艙 Saver",
@@ -2960,7 +3128,12 @@ const awards = {
             "新航套房（Suites）限 A380 班次。請核對當班機型及可用機位。"
           ]
         ]
-      }
+      },
+      "distanceGuide": [
+        "同一航線的哩程會變嗎？",
+        "Saver 和 Advantage 依航區及艙等查單程表。Access 另按機位需求報價，請查指定班次。",
+        "台北飛新加坡經濟艙，Saver 需 15,500 哩，Advantage 需 33,000 哩。兩者都須有對應機位。航區表的 † 表示只限直飛，中轉不適用。"
+      ]
     },
     "short": "新航"
   },
@@ -3206,6 +3379,10 @@ const awards = {
         [
           "曼谷轉機",
           "單程續接清邁等指定泰國國內站，經濟艙共 21,250 哩，商務艙共 35,000 哩"
+        ],
+        [
+          "來回與混艙",
+          "同航線、同艙等來回為單程的兩倍。同一方向若混搭不同艙等，按該方向最高艙等扣哩。"
         ]
       ],
       "note": "直飛與轉機行程分別查表。",
@@ -3237,6 +3414,10 @@ const awards = {
           "頭等艙",
           "O"
         ]
+      ],
+      "distanceGuide": [
+        "直飛還是經曼谷轉機？",
+        "依實際行程選用直飛表或曼谷轉機表。下方轉機數字已含適用的國內接駁段，不必再加一次直飛費率。"
       ]
     },
     "short": "泰航"
@@ -4218,6 +4399,10 @@ const awards = {
           "商務艙",
           "O"
         ]
+      ],
+      "distanceGuide": [
+        "先按搭乘日查季節",
+        "越航依起訖區域、艙等及一般或高峰時段計算單程哩程。去回程日期可適用不同費率。"
       ]
     },
     "short": "越航"
@@ -4353,7 +4538,7 @@ const awards = {
           "https://flyerbonus.bangkokair.com/redeem/flight-awards/bangkok-airways"
         ]
       ],
-      "scope": "曼谷航空自營航班獎勵票",
+      "scope": "以下是曼谷航空自營航班每人單程、單一航段所需的 FlyerBonus 點數。",
       "rbd": [
         [
           "經濟艙",
@@ -4719,7 +4904,7 @@ const awards = {
       }
     },
     "t": {
-      "type": "分級兌換",
+      "type": "Value／Prime",
       "rows": [
         [
           "Value",
@@ -4880,7 +5065,7 @@ const awards = {
     "t": {
       "type": "航線哩程表",
       "rows": [],
-      "note": "表列一般單程標準，假期可能調整哩程，稅費另付。",
+      "note": "請確認所選方向、日期及可兌換機位，稅費另付。",
       "links": [
         [
           "GarudaMiles 兌換表",
@@ -4891,7 +5076,7 @@ const awards = {
           "https://www.garuda-indonesia.com/static/content/dam/garuda/files/pdf/garudamiles/MilesRedemptionTable-1Apr2026.pdf"
         ]
       ],
-      "scope": "印尼鷹航自營航線的單程酬賓票。選擇航線可查經濟艙與商務艙，頭等艙請向 FlyGaruda 確認。",
+      "scope": "印尼鷹航按航線及艙等列出單程標準。節日或假期可能調整，頭等艙請洽 FlyGaruda。",
       "rbd": [
         [
           "經濟艙",
@@ -5647,7 +5832,7 @@ const awards = {
           "https://enrich.malaysiaairlines.com/en/partners/airlines/malaysia-airlines.html"
         ]
       ],
-      "scope": "吉隆坡飛台北單程，限馬航自營航班的 Enrich Saver 獎勵票",
+      "scope": "下表只列吉隆坡飛台北的 Enrich Saver 單程點數，浮動兌換須另查訂位頁。",
       "rbd": [
         [
           "經濟艙",
@@ -5789,6 +5974,10 @@ const awards = {
         [
           "預訂方式",
           "登入 KrisFlyer，於酷航官網或 App 搜尋時選「兌換航班」"
+        ],
+        [
+          "適用範圍",
+          "酷航經濟艙有獨立兌換表，請勿套用新加坡航空自營航班的級距。"
         ]
       ],
       "note": "獎勵票僅含基本票價，稅費與加購另付，哩程加現金折抵另有規則。",
@@ -6046,7 +6235,7 @@ const awards = {
         ],
         [
           "Flexi 酬賓票",
-          "一般名額用完時，部分卡達航空自營航班可用兩倍 Avios 兌換"
+          "一般機位額滿時，部分卡達自營航班另開放 Flexi 名額。"
         ],
         [
           "開票條件",
@@ -6063,6 +6252,10 @@ const awards = {
           "Avios 試算",
           "https://www.qatarairways.com/en/Privilege-Club/qcalculator.html"
         ]
+      ],
+      "distanceGuide": [
+        "一般與 Flexi 如何比較？",
+        "先查同航線、同艙等的一般酬賓票所需 Avios。若當班開放 Flexi，再以兩倍 Avios 比較，稅費另計。"
       ]
     },
     "short": "卡達航空"
@@ -6237,12 +6430,8 @@ const awards = {
       "type": "經典酬賓票",
       "rows": [
         [
-          "經濟艙單程",
-          "阿聯酋航空自營航班可選 Saver 或 Flex Plus"
-        ],
-        [
           "商務艙單程",
-          "自營航班適用 Flex Plus，單程為同航點 Flex Plus 來回哩程的 50%"
+          "同航線 Flex Plus 來回哩程的一半。"
         ],
         [
           "頭等艙",
@@ -6251,6 +6440,10 @@ const awards = {
         [
           "費用",
           "票價以 Skywards Miles 兌換，稅金須另付"
+        ],
+        [
+          "單程與中停",
+          "限不同航區之間的行程，須朝同一方向飛行，不可折返，途中最多可中停一次。"
         ]
       ],
       "note": "以上為阿聯酋航空的 Classic Rewards，flydubai 的單程規則另計。",
@@ -6263,6 +6456,10 @@ const awards = {
           "Classic Rewards 條款",
           "https://www.emirates.com/english/skywards/emirates-skywards-programme-rules/"
         ]
+      ],
+      "distanceGuide": [
+        "單程能選 Saver 嗎？",
+        "阿聯酋自營經濟艙的單程票有 Saver 和 Flex Plus。單程商務艙只適用 Flex Plus，須用同一票種的來回標準換算。"
       ]
     },
     "short": "阿聯酋航空"
@@ -6421,7 +6618,7 @@ const awards = {
           "優惠機位的兒童哩程同成人，嬰兒按成人哩程的 10% 計"
         ]
       ],
-      "note": "稅費與適用的航空公司附加費另計，單程所需哩程請直接查詢。",
+      "note": "上列兒童與嬰兒標準限阿提哈德自營的 Promo seat。夥伴票須另查承運航空規則，稅費另計。",
       "links": [
         [
           "以哩程購票",
@@ -6853,7 +7050,7 @@ const awards = {
           "依原票價規則辦理，變更訂位艙等可能須退票重訂"
         ]
       ],
-      "note": "限時票須在同次交易中完成兌換和開票，機場稅金及適用附加費另付。",
+      "note": "限時票須在同次交易中完成開票，開票後不可變更或退款。機場稅與附加費另計。",
       "links": [
         [
           "JourneyBlitz 代碼與單程哩程",
@@ -6864,7 +7061,7 @@ const awards = {
           "https://voyager.flysaa.com/sa-dynamic-award"
         ]
       ],
-      "scope": "訂位代碼限南非航空自營的 JourneyBlitz 限時酬賓票，適用航線與期間依當期公告。",
+      "scope": "以下為限時活動的單程標準，僅限指定南非航空自營航班。一般浮動報價另查。",
       "rbd": [
         [
           "經濟艙",
@@ -6909,7 +7106,8 @@ const awards = {
             ]
           ]
         ],
-        "unit": "哩"
+        "unit": "哩",
+        "headline": "JourneyBlitz 限時酬賓票"
       }
     }
   },
@@ -7609,7 +7807,11 @@ const awards = {
           ]
         ],
         "unit": "哩"
-      }
+      },
+      "distanceGuide": [
+        "自營與夥伴怎麼分？",
+        "摩洛哥皇家航空自營航班按起訖區域和艙等查表。改用同一帳戶兌換寰宇一家夥伴時，另查單程航距級距。"
+      ]
     }
   },
   "RJ": {
@@ -8052,7 +8254,7 @@ const awards = {
       "rows": [
         [
           "計價方式",
-          "按訂位時間、航線、出發日、艙等及票種計算"
+          "訂位時間也會影響所需哩程，請以選定航班當下顯示為準。"
         ],
         [
           "查詢方式",
@@ -8060,7 +8262,7 @@ const awards = {
         ],
         [
           "轉機限制",
-          "歐洲境內同一方向轉機，須符合動態計價航空公司的組合規則"
+          "歐洲境內同一方向的轉機行程，德國漢莎航空、奧地利航空、瑞航和 Lufthansa City 的航班不能與其他 Miles & More 夥伴混搭。"
         ]
       ],
       "note": "稅金與附加費另計。",
@@ -8072,7 +8274,15 @@ const awards = {
         [
           "開票與轉機條款",
           "https://www.miles-and-more.com/row/en/general-information/terms-and-conditions/flight-awards.html"
+        ],
+        [
+          "Miles & More 轉機與混搭",
+          "https://www.miles-and-more.com/ch/en/general-information/help-and-contact/help/award-flight-partner-combinations.html"
         ]
+      ],
+      "distanceGuide": [
+        "為什麼沒有固定哩程表？",
+        "Miles & More 對這家航空的自營航班採浮動報價。請輸入日期和起訖地，再按艙等、票種比較所需哩程。"
       ]
     }
   },
@@ -8398,7 +8608,7 @@ const awards = {
       "rows": [
         [
           "計價方式",
-          "按訂位時間、航線、出發日、艙等及票種計算"
+          "訂位時間也會影響所需哩程，請以選定航班當下顯示為準。"
         ],
         [
           "查詢方式",
@@ -8406,7 +8616,7 @@ const awards = {
         ],
         [
           "轉機限制",
-          "歐洲境內同一方向轉機，須符合動態計價航空公司的組合規則"
+          "歐洲境內同一方向的轉機行程，德國漢莎航空、奧地利航空、瑞航和 Lufthansa City 的航班不能與其他 Miles & More 夥伴混搭。"
         ]
       ],
       "note": "稅金與附加費另計。",
@@ -8418,7 +8628,15 @@ const awards = {
         [
           "開票與轉機條款",
           "https://www.miles-and-more.com/row/en/general-information/terms-and-conditions/flight-awards.html"
+        ],
+        [
+          "Miles & More 轉機與混搭",
+          "https://www.miles-and-more.com/ch/en/general-information/help-and-contact/help/award-flight-partner-combinations.html"
         ]
+      ],
+      "distanceGuide": [
+        "為什麼沒有固定哩程表？",
+        "Miles & More 對這家航空的自營航班採浮動報價。請輸入日期和起訖地，再按艙等、票種比較所需哩程。"
       ]
     }
   },
@@ -8595,7 +8813,7 @@ const awards = {
       "rows": [
         [
           "計價方式",
-          "按訂位時間、航線、出發日、艙等及票種計算"
+          "訂位時間也會影響所需哩程，請以選定航班當下顯示為準。"
         ],
         [
           "查詢方式",
@@ -8603,7 +8821,7 @@ const awards = {
         ],
         [
           "轉機限制",
-          "歐洲境內同一方向轉機，須符合動態計價航空公司的組合規則"
+          "歐洲境內同一方向的轉機行程，德國漢莎航空、奧地利航空、瑞航和 Lufthansa City 的航班不能與其他 Miles & More 夥伴混搭。"
         ]
       ],
       "note": "稅金與附加費另計。",
@@ -8615,7 +8833,15 @@ const awards = {
         [
           "開票與轉機條款",
           "https://www.miles-and-more.com/row/en/general-information/terms-and-conditions/flight-awards.html"
+        ],
+        [
+          "Miles & More 轉機與混搭",
+          "https://www.miles-and-more.com/ch/en/general-information/help-and-contact/help/award-flight-partner-combinations.html"
         ]
+      ],
+      "distanceGuide": [
+        "為什麼沒有固定哩程表？",
+        "Miles & More 對這家航空的自營航班採浮動報價。請輸入日期和起訖地，再按艙等、票種比較所需哩程。"
       ]
     }
   },
@@ -8810,6 +9036,10 @@ const awards = {
         [
           "查詢方式",
           "登入 Miles & More 查 Award Flights 的可兌換座位"
+        ],
+        [
+          "轉機限制",
+          "歐洲境內同一方向的轉機行程，德國漢莎航空、奧地利航空、瑞航和 Lufthansa City 的航班不能與其他 Miles & More 夥伴混搭。"
         ]
       ],
       "note": "限適用夥伴兌換表的跨國行程，另付稅費。",
@@ -8821,7 +9051,15 @@ const awards = {
         [
           "計價方式",
           "https://www.miles-and-more.com/at/en/general-information/help-and-contact/help/award-flight-mileage-values.html"
+        ],
+        [
+          "Miles & More 轉機與混搭",
+          "https://www.miles-and-more.com/ch/en/general-information/help-and-contact/help/award-flight-partner-combinations.html"
         ]
+      ],
+      "distanceGuide": [
+        "怎麼看這組數字？",
+        "此處是適用 Miles & More 夥伴表的歐洲跨國來回範例。請先核對每段執飛航空，混搭浮動計價航班時須另查整趟報價。"
       ]
     }
   },
@@ -9055,6 +9293,10 @@ const awards = {
         [
           "查詢方式",
           "登入 Miles & More 查 Award Flights 的可兌換座位"
+        ],
+        [
+          "轉機限制",
+          "歐洲境內同一方向的轉機行程，德國漢莎航空、奧地利航空、瑞航和 Lufthansa City 的航班不能與其他 Miles & More 夥伴混搭。"
         ]
       ],
       "note": "限適用夥伴兌換表的跨國行程，另付稅費。",
@@ -9066,7 +9308,15 @@ const awards = {
         [
           "計價方式",
           "https://www.miles-and-more.com/at/en/general-information/help-and-contact/help/award-flight-mileage-values.html"
+        ],
+        [
+          "Miles & More 轉機與混搭",
+          "https://www.miles-and-more.com/ch/en/general-information/help-and-contact/help/award-flight-partner-combinations.html"
         ]
+      ],
+      "distanceGuide": [
+        "怎麼看這組數字？",
+        "此處是適用 Miles & More 夥伴表的歐洲跨國來回範例。請先核對每段執飛航空，混搭浮動計價航班時須另查整趟報價。"
       ]
     }
   },
@@ -9096,7 +9346,7 @@ const awards = {
       "rows": [
         [
           "計價方式",
-          "按訂位時間、航線、出發日、艙等及票種計算"
+          "訂位時間也會影響所需哩程，請以選定航班當下顯示為準。"
         ],
         [
           "查詢方式",
@@ -9104,7 +9354,7 @@ const awards = {
         ],
         [
           "轉機限制",
-          "歐洲境內同一方向轉機，須符合動態計價航空公司的組合規則"
+          "歐洲境內同一方向的轉機行程，德國漢莎航空、奧地利航空、瑞航和 Lufthansa City 的航班不能與其他 Miles & More 夥伴混搭。"
         ]
       ],
       "note": "稅金與附加費另計。",
@@ -9116,7 +9366,15 @@ const awards = {
         [
           "開票與轉機條款",
           "https://www.miles-and-more.com/row/en/general-information/terms-and-conditions/flight-awards.html"
+        ],
+        [
+          "Miles & More 轉機與混搭",
+          "https://www.miles-and-more.com/ch/en/general-information/help-and-contact/help/award-flight-partner-combinations.html"
         ]
+      ],
+      "distanceGuide": [
+        "為什麼沒有固定哩程表？",
+        "Miles & More 對這家航空的自營航班採浮動報價。請輸入日期和起訖地，再按艙等、票種比較所需哩程。"
       ]
     }
   },
@@ -9176,6 +9434,10 @@ const awards = {
         [
           "查詢方式",
           "登入 Miles & More 查 Award Flights 的可兌換座位"
+        ],
+        [
+          "轉機限制",
+          "歐洲境內同一方向的轉機行程，德國漢莎航空、奧地利航空、瑞航和 Lufthansa City 的航班不能與其他 Miles & More 夥伴混搭。"
         ]
       ],
       "note": "限適用夥伴兌換表的跨國行程，另付稅費。",
@@ -9187,7 +9449,15 @@ const awards = {
         [
           "計價方式",
           "https://www.miles-and-more.com/at/en/general-information/help-and-contact/help/award-flight-mileage-values.html"
+        ],
+        [
+          "Miles & More 轉機與混搭",
+          "https://www.miles-and-more.com/ch/en/general-information/help-and-contact/help/award-flight-partner-combinations.html"
         ]
+      ],
+      "distanceGuide": [
+        "怎麼看這組數字？",
+        "此處是適用 Miles & More 夥伴表的歐洲跨國來回範例。請先核對每段執飛航空，混搭浮動計價航班時須另查整趟報價。"
       ]
     }
   },
@@ -9438,6 +9708,10 @@ const awards = {
         [
           "查詢方式",
           "登入 Miles & More 查 Award Flights 的可兌換座位"
+        ],
+        [
+          "轉機限制",
+          "歐洲境內同一方向的轉機行程，德國漢莎航空、奧地利航空、瑞航和 Lufthansa City 的航班不能與其他 Miles & More 夥伴混搭。"
         ]
       ],
       "note": "限適用夥伴兌換表的跨國行程，另付稅費。",
@@ -9449,7 +9723,15 @@ const awards = {
         [
           "計價方式",
           "https://www.miles-and-more.com/at/en/general-information/help-and-contact/help/award-flight-mileage-values.html"
+        ],
+        [
+          "Miles & More 轉機與混搭",
+          "https://www.miles-and-more.com/ch/en/general-information/help-and-contact/help/award-flight-partner-combinations.html"
         ]
+      ],
+      "distanceGuide": [
+        "怎麼看這組數字？",
+        "此處是適用 Miles & More 夥伴表的歐洲跨國來回範例。請先核對每段執飛航空，混搭浮動計價航班時須另查整趟報價。"
       ]
     }
   },
@@ -9706,7 +9988,7 @@ const awards = {
       }
     },
     "t": {
-      "type": "浮動兌換",
+      "type": "浮動哩程與票種",
       "rows": [
         [
           "適用航班",
@@ -9718,11 +10000,11 @@ const awards = {
         ],
         [
           "所需哩程",
-          "依目的地、日期與艙等報價，另查稅費"
+          "比價時請選相同日期、航班、艙等和票種，再核對稅費與附加費。"
         ],
         [
           "促銷航線",
-          "指定 Promo Rewards 可享最高 25% 哩程折扣"
+          "Promo Rewards 每月更新指定航線。折扣、訂位期間和旅行日期依當期公告。"
         ]
       ],
       "note": "",
@@ -9730,7 +10012,16 @@ const awards = {
         [
           "Flying Blue 酬賓機票",
           "https://www.flyingblue.com/en/spend/partners/airline-air-france"
+        ],
+        [
+          "Flying Blue 三種酬賓票規則",
+          "https://www.flyingblue.com/en/news/light-standard-flex-reward-tickets-september-2026?pubDate=20261202"
         ]
+      ],
+      "distanceGuide": [
+        "為什麼同一航班有不同價格？",
+        "法航、荷航自營且掛自家班號的酬賓票分為 Light、Standard 和 Flex。官網起價為 Light，另兩種需要更多哩程。",
+        "2026 年 9 月 8 日前開出的機票仍適用原訂票條件。"
       ]
     },
     "short": "法航"
@@ -9958,7 +10249,7 @@ const awards = {
       }
     },
     "t": {
-      "type": "浮動兌換",
+      "type": "浮動哩程與票種",
       "rows": [
         [
           "適用航班",
@@ -9970,11 +10261,11 @@ const awards = {
         ],
         [
           "所需哩程",
-          "依目的地、日期與艙等報價，另查稅費"
+          "比價時請選相同日期、航班、艙等和票種，再核對稅費與附加費。"
         ],
         [
           "促銷航線",
-          "指定 Promo Rewards 可享最高 25% 哩程折扣"
+          "Promo Rewards 每月更新指定航線。折扣、訂位期間和旅行日期依當期公告。"
         ]
       ],
       "note": "",
@@ -9982,7 +10273,16 @@ const awards = {
         [
           "Flying Blue 酬賓機票",
           "https://www.flyingblue.com/en/spend/partners/airline-klm"
+        ],
+        [
+          "Flying Blue 三種酬賓票規則",
+          "https://www.flyingblue.com/en/news/light-standard-flex-reward-tickets-september-2026?pubDate=20261202"
         ]
+      ],
+      "distanceGuide": [
+        "為什麼同一航班有不同價格？",
+        "法航、荷航自營且掛自家班號的酬賓票分為 Light、Standard 和 Flex。官網起價為 Light，另兩種需要更多哩程。",
+        "2026 年 9 月 8 日前開出的機票仍適用原訂票條件。"
       ]
     },
     "short": "荷航"
@@ -10248,6 +10548,10 @@ const awards = {
           "酬賓機位搜尋",
           "https://www.britishairways.com/travel/flightfinderhome/public/en_gb"
         ]
+      ],
+      "distanceGuide": [
+        "如何比較 Avios 和現金？",
+        "同一航線先查搭乘日是否為尖峰日，再選艙等。比較訂位頁的不同方案時，請同時看所需 Avios 和現金。"
       ]
     },
     "short": "英航"
@@ -10922,7 +11226,11 @@ const awards = {
           ]
         ],
         "linkRoutes": true
-      }
+      },
+      "distanceGuide": [
+        "怎麼看單程表？",
+        "先選土耳其與另一端所在的航區，再比較同一艙等的促銷與一般機位。經土耳其轉往第三國時，請查完整行程報價。"
+      ]
     }
   },
   "AY": {
@@ -11227,12 +11535,17 @@ const awards = {
           "62,500 Avios 加附加費 120 歐元"
         ]
       ],
-      "note": "稅費另計，轉機通常分段扣點，第 1 區接駁航班有例外。",
+      "note": "表列 Avios 及附加費為單程標準，稅金和旅客服務費另計。",
       "links": [
         [
           "芬航 Classic 兌換表",
           "https://www.finnair.com/cn-en/finnair-plus/collect-and-use-avios/use-avios-on-finnair-award-flights"
         ]
+      ],
+      "distanceGuide": [
+        "轉機怎麼算？",
+        "芬航 Classic 以赫爾辛基為基準按區域查單程價。轉機通常逐段扣 Avios，第 1 區內接駁航班例外。",
+        "例如倫敦經赫爾辛基飛新加坡，倫敦到赫爾辛基、赫爾辛基到新加坡須分段計算。"
       ]
     },
     "short": "芬航"
@@ -11797,24 +12110,36 @@ const awards = {
       "type": "固定點數",
       "rows": [
         [
-          "北歐國內線",
-          "丹麥、挪威或瑞典國內線經濟艙單程 5,000 點"
+          "丹麥、挪威、瑞典國內線",
+          "經濟艙 5,000 點，豪華經濟艙 10,000 點。"
         ],
         [
-          "北歐區至歐洲區",
-          "Nordic+ 至歐洲單程經濟艙 15,000 點，商務艙 35,000 點"
+          "Nordic+ 區內",
+          "經濟艙 10,000 點，商務艙 20,000 點。"
         ],
         [
-          "亞洲或北美線",
-          "單程經濟艙 30,000 點、豪經 45,000 點、商務艙 60,000 點"
+          "Nordic+ 與歐洲區之間",
+          "經濟艙 15,000 點，商務艙 35,000 點。"
+        ],
+        [
+          "歐洲區內",
+          "經濟艙 25,000 點，商務艙 40,000 點。"
+        ],
+        [
+          "往返亞洲或北美的航線",
+          "經濟艙 30,000 點，豪華經濟艙 45,000 點，商務艙 60,000 點。"
         ]
       ],
-      "note": "限 SAS 酬賓座位，另付稅費，Nordic+ 按官網分區。",
+      "note": "限實際開放的酬賓座位，稅費另計。夥伴航班另用夥伴表。",
       "links": [
         [
           "SAS 單程兌換表",
           "https://www.flysas.com/en/eurobonus/award-flights"
         ]
+      ],
+      "distanceGuide": [
+        "怎麼選兌換區域？",
+        "以下均為北歐航空自營酬賓票的單程價格。Nordic+ 包含丹麥、挪威、瑞典、芬蘭、德國、波蘭、愛沙尼亞、拉脫維亞和立陶宛。"
       ]
     }
   },
@@ -11905,7 +12230,7 @@ const awards = {
     "t": {
       "type": "浮動兌換",
       "rows": [],
-      "note": "在官網尋找紅色 Saver 標籤，票價另加稅金、費用及附加費。",
+      "note": "稅金、費用和附加費須另外支付。",
       "links": [
         [
           "Saver 單程點數示例",
@@ -11933,7 +12258,11 @@ const awards = {
           "29,000 點起"
         ]
       ],
-      "scope": "維珍航空自營，倫敦至紐約單程 Saver 起價"
+      "scope": "維珍航空自營，倫敦至紐約單程 Saver 起價",
+      "distanceGuide": [
+        "Saver 起價代表什麼？",
+        "這是倫敦飛紐約單程的最低參考點數。實際所需點數跟著日期和機位變動，請在訂位頁找紅色 Saver 標籤。"
+      ]
     }
   },
   "IB": {
@@ -12088,7 +12417,7 @@ const awards = {
         ],
         [
           "兌換標準",
-          "以馬德里為基準，按距離和艙等查表，島際航線另列"
+          "亞松森屬官網的美洲第 2 類，島際航線另有標準。"
         ],
         [
           "全額哩程票",
@@ -12109,6 +12438,10 @@ const awards = {
           "SUMA 巴拉圭出發兌換表",
           "https://www.aireuropa.com/py/es/aea/suma/nuestro-programa/nuestros-partners/financiero/sudameris.html"
         ]
+      ],
+      "distanceGuide": [
+        "為什麼要查距離？",
+        "全額哩程票依馬德里與航點之間的距離、區域及艙等分級。表列起價只適用於有相應名額的航班。"
       ]
     }
   },
@@ -12549,7 +12882,7 @@ const awards = {
       "rows": [
         [
           "兌換資格",
-          "先累積 4 個定級航段，2024 年 6 月 1 日起入會者另須實搭 4 次合格航班"
+          "須累積 4 個定級航段。2024 年 6 月 1 日起入會者，同時須實搭至少 4 班可累積定級航段的航班，定級航段數與實搭次數可能不同。"
         ],
         [
           "適用航班",
@@ -12965,6 +13298,10 @@ const awards = {
           "里程兌換計算器",
           "https://ffp.airchina.com.cn/plan/mileage_conversion_calculator_core.html"
         ]
+      ],
+      "distanceGuide": [
+        "來回跨季怎麼算？",
+        "以去程出發地的季節表查兩個搭乘日。若去程平季、回程旺季，兩段均按旺季計算。"
       ]
     },
     "short": "深航"
@@ -14514,6 +14851,10 @@ const awards = {
           "動態兌換說明",
           "https://www.csair.com/cn/tourguide/faq/club/1cv1u5654qdsg.shtml"
         ]
+      ],
+      "distanceGuide": [
+        "為什麼先查航距？",
+        "南航的標準兌換按航段距離分級，單位是公里。下方示範飛行距離 801 至 1,700 公里的國際及兩岸航線，其他距離請另查。"
       ]
     },
     "short": "南航"
@@ -14869,7 +15210,11 @@ const awards = {
           "J"
         ]
       ],
-      "scope": "海南航空自營航班，以下代碼適用於傳統獎勵機票"
+      "scope": "海南航空自營航班，以下代碼適用於傳統獎勵機票",
+      "distanceGuide": [
+        "什麼時候要查航距？",
+        "傳統獎勵票按飛行距離分級，先查航段距離再對照艙等。彈性獎勵票則隨當班票價變動，須查訂位頁。"
+      ]
     },
     "short": "海航"
   },
@@ -14929,11 +15274,15 @@ const awards = {
         ],
         [
           "淡旺季",
-          "韓國出發或抵達按各段搭乘日，國際線經韓國轉機按首段搭乘日"
+          "以韓國為起點或終點時，各段分別看搭乘日。兩個海外地點間經韓國轉機時，去程、回程各以該方向首段的搭乘日判斷。"
         ],
         [
           "國內接駁",
           "韓國國內航段另扣哩程，稅費和燃油附加費另付"
+        ],
+        [
+          "轉機時間",
+          "在目的地以外的轉機點須於 24 小時內轉機。"
         ]
       ],
       "note": "國際線獎勵票須事先完成預訂及開票。",
@@ -15324,8 +15673,8 @@ const awards = {
       "note": "S 也可用於一般購票及座位升級，請以開票明細確認票種。",
       "links": [
         [
-          "SkyMiles 機票兌換",
-          "https://www.delta.com/content/www/en_US/skymiles/use-miles/award-travel/award-service-fees.html"
+          "達美哩程訂票與稅費",
+          "https://www.delta.com/us/en/skymiles/how-to-use-miles/travel-with-miles"
         ],
         [
           "Comfort 訂位代碼",
@@ -16145,6 +16494,11 @@ const awards = {
           "Aeroplan 兌換表 · PDF",
           "https://www.aircanada.com/content/dam/aircanada/loyalty-content/documents/flight-rewards-chart-en.pdf"
         ]
+      ],
+      "distanceGuide": [
+        "為什麼要算飛行距離？",
+        "Aeroplan 先看起訖航區，再看單程實際飛行總距離。轉機須加總各段，同一起訖地經不同城市可能落在不同級距。",
+        "下方是加航自營班次的參考起價。查到符合距離的級距，仍須按搭乘日期確認點數。"
       ]
     },
     "short": "加航"
@@ -16374,7 +16728,7 @@ const awards = {
           "Saver 20,000 哩，Standard 40,000 哩。"
         ]
       ],
-      "note": "官網按客艙列出代碼，Saver 和 Standard 的實際訂位艙別請查票面。",
+      "note": "墨西哥至巴拿馬為原表範例，哩程待確認。請在 ConnectMiles 核對當班 Saver 和 Standard 的哩程及艙別。",
       "links": [
         [
           "ConnectMiles 兌換表",
@@ -16395,7 +16749,8 @@ const awards = {
           "商務艙",
           "P/I"
         ]
-      ]
+      ],
+      "pending": true
     }
   },
   "AR": {
@@ -17248,7 +17603,7 @@ const awards = {
         ],
         [
           "單程起價",
-          "含夥伴航線的計畫起價為每人單程 4,500 點。"
+          "4,500 點是整個計畫含夥伴的每人單程起價。個別航線不一定有此價格。"
         ],
         [
           "實際點數",
@@ -17463,7 +17818,7 @@ const awards = {
         ],
         [
           "單程起價",
-          "含夥伴航線的計畫起價為每人單程 4,500 點。"
+          "4,500 點是整個計畫含夥伴的每人單程起價。個別航線不一定有此價格。"
         ],
         [
           "實際點數",
@@ -19071,7 +19426,16 @@ const awards = {
         [
           "澳航 Classic 兌換表",
           "https://www.qantas.com/en-au/frequent-flyer/use-points/classic-flight-rewards/tables"
+        ],
+        [
+          "Classic Plus 計價說明",
+          "https://www.qantas.com/en-ca/frequent-flyer/use-points/classic-plus-flight-rewards"
         ]
+      ],
+      "distanceGuide": [
+        "為什麼要先看航距？",
+        "Classic 按每趟行程的飛行哩數、適用航空及艙等分級。請先確認班號，再用澳航的點數計算器查航距。",
+        "Classic Plus 所需點數會隨票價變動，請另查指定日期及航班。"
       ]
     },
     "short": "澳航"
@@ -19119,6 +19483,11 @@ const awards = {
           "QantasLink 航線",
           "https://www.qantas.com/en-au/where-we-fly/qantaslink"
         ]
+      ],
+      "distanceGuide": [
+        "為什麼要先看航距？",
+        "Classic 按每趟行程的飛行哩數、適用航空及艙等分級。請先確認班號，再用澳航的點數計算器查航距。",
+        "Classic Plus 所需點數會隨票價變動，請另查指定日期及航班。"
       ]
     },
     "tail": "QF"
@@ -19206,6 +19575,10 @@ const awards = {
           "航線點數範例",
           "https://www.qantas.com/travelinsider/en/points-insider/qantas-frequent-flyer-points-calculator-book-flights"
         ]
+      ],
+      "distanceGuide": [
+        "捷星可以套用澳航表嗎？",
+        "全程只有 JQ 或 GK 班號時，用捷星的距離表。混搭適用澳航表的班號時，系統比較整趟用澳航表和依班號切段的總點數，採較低者。"
       ]
     },
     "short": "捷星"
