@@ -201,26 +201,41 @@ const airportRank=['TPE','TSA','KHH','RMQ','HKG','NRT','HND','KIX','ICN','SIN','
 const sortAirport=(a,b)=>(airportRank.indexOf(a)+1||100)-(airportRank.indexOf(b)+1||100)||a.localeCompare(b);
 const airportCodes=Object.keys(airports).filter(code=>listedAirlines.some(a=>!introOnly(a)&&stationCodes(a.id).includes(code))).sort(sortAirport);
 const airportShortNames={桃園:'TPE',台灣桃園:'TPE',台北桃園:'TPE',松山:'TSA',台北松山:'TSA',高雄:'KHH',小港:'KHH',台中:'RMQ',關西:'KIX',成田:'NRT',羽田:'HND',仁川:'ICN',新千歲:'CTS',樟宜:'SIN',曼谷:'BKK',希斯洛:'LHR',紐華克:'EWR',歐海爾:'ORD',雅加達:'CGK',戴高樂:'CDG'};
+const airportByName=new Map(airportCodes.map(code=>[terms(airports[code]),code]));
 const airportFromQuery=q=>{
  q=q.replace(/(?:國際)?機場$/,'').trim();
  if(Object.hasOwn(airportShortNames,q))return airportShortNames[q];
  const code=q.toUpperCase();
  if(Object.hasOwn(airports,code))return code;
- return airportCodes.find(k=>terms(airports[k])===q)||'';
+ return airportByName.get(q)||'';
 };
 function matchAirport(q){
- const direct=airportFromQuery(q);
+ const value=q.replace(/\s+lounge$/,'').replace(/\s+/g,' ');
+ const direct=airportFromQuery(value);
  if(direct)return {code:direct,rest:''};
- // Accept a carrier and a station in either order, without treating a brand as an airport.
- const parts=q.split(/\s+/);
- if(parts.length===2){
-  for(const [at,other] of [[0,1],[1,0]]){
-   const code=airportFromQuery(parts[at]);
-   if(code&&listedAirlines.some(a=>identityFields(a).includes(parts[other])))
-    return {code,rest:parts[other]};
+ // Require two complete names or codes. Both Chinese and multi-word
+ // carrier names can touch the airport name in either order.
+ const miss={code:'',rest:q};
+ if(stationCarriers.has(value)||value.length>longestStationQuery)return miss;
+ let found;
+ for(let i=2;i<=value.length-2;i++){
+  if(value[i-1]===' ')continue;
+  const left=value.slice(0,i),right=value.slice(i).trimStart();
+  for(const [station,rest] of [[left,right],[right,left]]){
+   if(!stationCarriers.has(rest))continue;
+   const code=airportFromQuery(station);
+   if(!code)continue;
+   // An ambiguous abbreviation should not pick an arbitrary airport.
+   if(found&&(found.code!==code||found.rest!==rest)){
+    const listed=(c,name)=>serviceCarriers.some(a=>stationCodes(a.id).includes(c)&&identityFields(a).includes(name));
+    const current=listed(code,rest),previous=listed(found.code,found.rest);
+    if(current===previous)return miss;
+    if(previous)continue;
+   }
+   found={code,rest};
   }
  }
- return {code:'',rest:q};
+ return found||miss;
 }
 const nameHint=/(?:北極星|銀刃|旗艦貴賓室|櫻花貴賓室|環亞貴賓室|delta sky club|admirals club|skyteam lounge|qantas first|寰宇堂|玉衡堂|玲瓏堂|逸連堂|貴賓廳|polaris|united club|silverkris|delta one lounge|貴賓室|環亞|galactic lounge|the private room|梅苑|sakura lounge|clubhouse|concorde room|flagship lounge|al mourjan)/i;
 function airportOptions(codes,chosen){
@@ -404,6 +419,8 @@ function queryInfo(){
  const raw=terms(input.value);
  const cross=raw.match(/(跨聯盟|航空夥伴|夥伴航空|夥伴|共用計畫)(?:\s*(?:哩程|里程|點數))?(?:\s*(?:累積|累計))?/);
  if(cross)return {q:raw.replace(cross[0],' ').trim(),intent:0,cross:true,creditScope:cross[1]};
+ const marketed=/^([a-z0-9]{2})\s*共掛班號$/.exec(raw);
+ if(marketed)return {q:raw,intent:0,cross:true,marketing:marketed[1].toUpperCase()};
  if(creditPair(raw))return {q:raw,intent:0,cross:true};
  const redemption=raw.match(/(?:哩程|里程)?(?:座艙升等|艙位升等|機票升等|升艙|免費票兌換|免費機票|免費票|酬賓機票|獎勵機票|換票)$|(?:哩程|里程)(?:升等|兌換)$/);
  if(redemption)return {q:raw.slice(0,redemption.index).trim(),intent:0,award:/升/.test(redemption[0])?'upgrade':'ticket'};
@@ -471,9 +488,10 @@ function creditMatches(a,q){
  if(direct&&direct!==a.id)return [];
  const fields=[...identityFields(a),a.country,regions[a.country],findGroup(primary(a)).name].filter(Boolean);
  const parts=q.split(/\s+/).filter(Boolean);
- const scope=queryInfo().creditScope;
+ const {creditScope:scope,marketing}=queryInfo();
  return rules.filter(r=>{
   if(creditTarget&&creditTarget!==r.to)return false;
+  if(marketing)return r.marketing===marketing||r.alsoMarketing===marketing;
   if(targetId&&targetId!==r.to)return false;
   if(scope==='跨聯盟'&&creditKind(r)!=='跨聯盟'&&section!=='indie'&&!(direct&&!a.alliance))return false;
   if(scope==='共用計畫'&&!r.shared)return false;
@@ -482,7 +500,7 @@ function creditMatches(a,q){
   const haystack=terms([...fields,creditPrograms[r.to],target.program.name,r.to==='CX'?'Asia Miles':'',r.limit,r.note].join(' '));
   return parts.every(word=>{
    if(word.length===2&&profileById.has(word.toUpperCase())){
-    return terms(a.code)===word||terms(a.id)===word||terms(r.marketing||'')===word;
+    return terms(a.code)===word||terms(a.id)===word||terms(r.marketing||'')===word||terms(r.alsoMarketing||'')===word;
    }
    return haystack.includes(word);
   });
@@ -575,6 +593,10 @@ const activeList=()=>topic===3?directoryBrands:
 const mainPort=a=>a.category?a.port:[a.port,a.airport].filter(Boolean).join(' · ');
 const needsDirectoryProfile=a=>Boolean(a.category)||introOnly(a);
 const identityFields=a=>[a.zh,a.en,a.code,a.icao,a.display,...(a.aliases||'').split(' '),...(shortNames[a.id]||'').split(' ')].filter(Boolean).map(terms);
+const stationCarriers=new Set(listedAirlines.flatMap(identityFields));
+const maxTextLength=items=>Math.max(...Array.from(items,item=>item.length));
+const longestStationQuery=maxTextLength(stationCarriers)+
+ maxTextLength([...airportByName.keys(),...Object.keys(airportShortNames),...airportCodes])+' 國際機場 '.length;
 // Resolve aliases against eligible operators first (澳航 can mean QF or NX).
 const creditIdentities=new Map();
 for(const a of [...creditCarriers,...directoryBrands]){
@@ -688,10 +710,12 @@ function directBrand(q){
 
 function serviceRows(){
  const raw=queryInfo().q,geo=sel.value;
- const q=topic===2?matchAirport(raw).rest:raw;
+ const station=topic===2?matchAirport(raw):null;
+ const q=station?.rest??raw;
  const base=serviceCarriers.filter(a=>matchGroup(a,section)&&(!geo||a.country.split('／').includes(geo))&&
   (topic!==2||!airport||stationCodes(a.id).includes(airport)));
  if(!q)return base;
+ if(station?.code)return base.filter(a=>identityFields(a).includes(q));
  if(topic===2&&q.length>1){
   const exactName=base.filter(a=>roomList(a.id).some(r=>(!airport||r.code===airport)&&(terms(r.name)===q||terms(r.name).startsWith(q+' 北極星'))));
   if(exactName.length)return exactName;

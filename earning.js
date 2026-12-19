@@ -1,7 +1,7 @@
 'use strict';
 // Each entry covers ONE direction, keyed by operating
 // airline and receiving programme. Never infer eligibility from an award chart.
-// 2026-12-19: reviewed KrisFlyer, TrueBlue, Saga Club and PR codeshares. Other entries as of 2026-12-18.
+// 2026-12-19: reviewed KrisFlyer, TrueBlue, Saga Club, Etihad Guest, Eastern Miles and PR codeshares. Other entries as of 2026-12-18.
 // Shared accounts use a representative airline for their alliance and name.
 const creditPrograms = {
   CX:'國泰・亞洲萬里通', NH:'全日空 ANA Mileage Club', JL:'日本航空 JAL Mileage Bank',
@@ -25,7 +25,7 @@ const crossAccruals = (()=>{
   {"fly":"SQ","to":"MH","limit":"限新加坡往返 11 個航點","note":"新航執飛新加坡往返 KUL、PEN、BCN、BRU、CPH、FCO、LHR、ZRH、IST、CPT、JNB。頭等艙 F/A 累積 150%，商務艙 Z/C/J/U 為 125%、D 為 110%，豪經艙 S/T/P 為 110%、L/R 為 100%，經濟艙 Y/B/E 為 100%、M/H/W 為 50%、Q/N/V/K 為 25%。","url":"https://enrich.malaysiaairlines.com/en/partners/airlines/singapore-airlines.html","reviewed":"2026-12-19"},
   {"fly":"SQ","to":"GA","limit":"僅限指定合作航段","note":"搭新航執飛的指定航段可累積 GarudaMiles，例如新加坡往返雅加達及峇里島。請於訂位時提供會員號碼，實際適用航段、艙等及累積比例須由印尼鷹航確認。","url":"https://www.singaporeair.com/zh_TW/tw/plan-travel/partner-airlines/Garuda-Indonesia/","reviewed":"2026-12-19"},
   {"fly":"SQ","to":"AS","limit":"限指定購票通路","note":"2025 年 9 月 1 日後訂購、2026 年起搭乘的新航航班，須透過 alaskaair.com 購買合格機票才能累積 Atmos 點數。2025 年 8 月 31 日前（含）已訂妥的舊票，請保留訂位日期證明並申請補登。","url":"https://www.alaskaair.com/atmosrewards/content/partners/airlines/singapore-airlines","reviewed":"2026-12-19"},
-  {fly:'CI',to:'QF',limit:'限 QF 班號',note:'華航執飛的共掛航班（如台北往返雪梨），須持合資格的 QF 班號機票，才能累積澳航點數與 Status Credits。CI 班號不適用。',url:'https://www.qantas.com/en-au/where-we-fly/partner-airlines/china-airlines'},
+  {fly:'CI',to:'QF',"marketing":"QF",limit:'限 QF 班號',note:'華航執飛的共掛航班（如台北往返雪梨），須持合資格的 QF 班號機票，才能累積澳航點數與 Status Credits。CI 班號不適用。',url:'https://www.qantas.com/en-au/where-we-fly/partner-airlines/china-airlines'},
   {fly:'NH',to:'VS',limit:'限指定艙等',note:'限全日空執飛的合資格付費機票。經濟艙 Y、B、M 累積 100% Virgin Points，L、K 為 30%。另可累積 Tier Points。',url:virgin+'all-nippon-airways'},
   {fly:'NH',to:'VN',limit:'限 NH 班號及共掛航線',note:'限全日空執飛且掛 NH 班號，航線須在兩家共掛清單內。依全日空訂位艙等累積獎勵哩程，經濟艙 L、K 為 30%。',url:'https://www.vietnamairlines.com/go/en/lotusmiles/earn-miles/earn-miles-after-flights/20'},
   {fly:'SQ',to:'SK',limit:'指定艙等含會籍點數',note:'合資格機票可同時累積 Bonus Points 和 Level Points。依飛行距離與訂位艙等計算，經濟艙 K、N、Q、V 為 50%。',url:'https://www.flysas.com/us-en/eurobonus/partners/airlines/singapore-airlines/'},
@@ -108,8 +108,60 @@ const palCodeshares = [
   url:'https://www.philippineairlines.com/tw/zh_tw/earn-miles/categories-partner/flight/partner-airlines/codeshare-partners-accrual.html',reviewed:'2026-12-19'
 }));
 
+// Only partner flights with an earning table. A redemption page alone
+// (for example PG or DE) does not establish mileage accrual.
+const etihadPartners = [
+  ["NZ","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/air-new-zealand","紐西蘭國內線經濟艙 Y/B/M/H/Q/V 為 100%。跨塔斯曼海及太平洋島嶼航線，經濟艙 Y/B/M/H/Q 為 100%，商務艙 C/D/Z/J 為 150%。亞洲、北美、歐洲航線經濟艙 Y/B/M/H/Q/V/W/T 及豪經艙 U/E/O/A 為 100%，商務艙 C/D/Z/J 為 150%。"],
+  ["MU","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/china-eastern-airlines","經濟艙 H 在中國境內線為 25%，國際線為 100%。Y/B/M/E 為 100%，K/L/N/R/S/V 為 50%，T/G/Z 為 25%。豪經艙 W/P 為 110%，商務艙 U 為 150%、J/C/D/Q/I 為 125%，頭等艙 F 為 150%。"],
+  ["GA","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/garuda-indonesia","經濟艙 Y/B 為 100%、M/K/N 為 50%、Q/T 為 25%。豪經艙 W 為 100%，商務艙 J/C 為 125%、D/I 為 100%，頭等艙 F/A/P 分別為 200%、175%、160%。"],
+  ["SN","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/brussels-airlines","商務艙 J/C/D/Z 為 150%。經濟艙 Y/B 為 100%、M/U/H/Q/V 為 50%、W/S/L/K 為 25%。T、O 另有星號註記，請先確認票種。"],
+  ["SK","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/scandinavian-airlines","商務艙 C/D/Z 為 200%，J/Y/S/B/P/A 為 150%。經濟艙 E/M/H/Q/W 為 100%，U/K/L/T/O/V/G 為 50%。"],
+  ["TP","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/tap-air-portugal","依票種計算。商務艙 Top Executive、Executive 為 150%，Top Prime、Prime 為 100%。經濟艙 Plus、Classic、Basic、Discount 依序為 100%、70%、30%、10%。"],
+  ["UL","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/srilankan-airlines","商務艙 J/C/D/I 分別為 200%、175%、150%、125%。經濟艙 Y/B/P/H 為 125%、K/W/M/E 為 100%、L/R/V/S 為 80%、N/Q/O 為 50%。"],
+  ["ET","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/ethiopian-airlines","商務艙 C/J/D 為 125%、P 為 100%。經濟艙 Y/G/S/B 為 100%、M/K/L 為 75%、V/H 為 50%、U/Q/T/E/O/W 為 25%。"],
+  ["AT","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/royal-air-maroc","商務艙 J/C/D 為 150%、I 為 125%。Y 為 100%。經濟艙 Q/K/H/B/M/V/S/N/L 為 75%、O/T/R/W 為 50%。"],
+  ["SV","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/saudia","頭等艙 F 為 250%、A/P 為 200%。商務艙 J 為 175%、D/C 為 150%、I 為 125%。經濟艙 Y/E/M/B 為 100%、H/K/Q/L 為 75%、V/N/T 為 50%。"],
+  ["HX","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/hong-kong-airlines","商務艙 C/D 為 200%、J 為 150%、Z 為 130%、I 為 100%。經濟艙 Y 為 130%、B/H/K 為 100%、L 為 75%、M/N 為 50%、S/X 為 30%、Q/T/V/W 為 10%。"],
+  ["MH","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/malaysia-airlines","商務艙 F/A 為 150%、P 為 140%、J/C/D 為 125%、Z 為 100%。經濟艙 Y/B 為 100%、H 為 75%、K/M 為 50%、L 為 25%。"],
+  ["VN","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/vietnam-airlines","商務艙 Flex 為 150%、Classic 為 125%。豪經艙 Flex、Classic 為 100%。經濟艙 Flex、Classic、Lite、Super Lite 依序為 90%、55%、20%、10%。"],
+  ["AC","https://www.etihad.com/en/etihadguest/our-partners/airlines/air-canada","商務艙 J/C/D/Z/P 為 125%，豪經艙 O/E/N 為 110%。經濟艙 Y/B/M/U/H/Q/V 為 100%、W/G/S/T/L/A 為 50%、K 為 25%。"],
+  ["KL","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/klm-royal-dutch-airlines","商務艙 J/C 為 175%、D/I 為 150%、Z 為 125%、O 為 100%。豪經艙 W/S 為 125%、A 為 100%。經濟艙 Y 為 100%、B/M 為 75%、U/K/H/P/F/W 為 50%、L/Q/T/E/N/S/A 為 25%、R/V/G/X 為 20%。"],
+  ["AD","https://www.etihad.com/en-us/etihadguest/our-partners/airlines/azul-brazilian-airlines","商務艙為 125%。經濟艙 Full Economy、Discounted、Deep Discounted 分別為 100%、50%、25%。"]
+].map(([fly,url,rates])=>({
+  fly,to:'EY',limit:fly+' 自營 · 不計會籍',
+  note:fly+' 班號且由該航空執飛的合格定期航班，按飛行距離累積。'+rates,
+  url,reviewed:'2026-12-19'
+}));
+
+// These two carriers have confirmed EY marketing. The partner's own
+// flight number is outside this rule, even on the same aircraft.
+const etihadCodeshares = [
+  ['OD','馬來西亞巴澤航空','吉隆坡轉機時，請逐段核對班號。'],
+  ['KU','科威特航空','阿布達比轉機時，請逐段核對班號。']
+].map(([fly,operator,example])=>({
+  fly,to:'EY',marketing:'EY',limit:'限 EY 共掛班號',
+  note:operator+'執飛、阿提哈德以 EY 班號銷售的合格航段可累積獎勵哩程。'+example+'票面為 '+fly+' 班號時，本條不適用。酬賓票、包機除外。',
+  url:'https://www.etihad.com/en/help/faq/etihad-guest',
+  more:'https://www.etihad.com/en/fly-etihad/our-partners',moreLabel:'共掛夥伴名單',reviewed:'2026-12-19'
+}));
+
+// Eastern Miles distinguishes the marketing code on the same operator.
+// A JL ticket and a China Eastern codeshare have different status credit.
+const easternCodeshares = [
+  {fly:'JL',marketing:'MU',limit:'JL 或 MU 班號',
+   note:'日航執飛。JL 班號國際線經濟艙 Y/B 為 100%、H/K/M 為 70%、L/V/S 為 50%、O/G/Q/N/Z 為 30%，不計定級哩程與次數。MU 共掛班號另按東航表計算，例如 Y 艙基本 100% 加獎勵 25%，可計定級。FM 班號不適用。',
+   more:'https://easternmiles.ceair.com/member/huiyuanshouce/app/parter-line/RBline.html',moreLabel:'日航班號累積表'},
+  {fly:'QF',marketing:'MU',limit:'MU 共掛班號',
+   note:'澳航執飛、東航銷售。經濟艙 Y 為基本 100% 加獎勵 25%，B/M/E 為 100%，K/L/N/R/S/V 為 50%，T/G/Z 為 30%。合格航段按標準里程 100% 定級並計 1 次。FM 班號不適用。'},
+  {fly:'EY',marketing:'MU',alsoMarketing:'FM',limit:'MU 或 FM 共掛班號',
+   note:'阿提哈德執飛、東航或上航銷售，適用 2025 年 6 月 1 日起的合格航段。經濟艙 Y 為基本 100% 加獎勵 25%，B/M/E 為 100%，K/L/N/R/S/V 為 50%，T/G/Z 為 30%。合格航段按標準里程 100% 定級並計 1 次。'}
+].map(r=>({...r,url:'https://easternmiles.ceair.com/member/huiyuanshouce/app/US-jflj/lineJF/integralAccumula.html?20200914=',to:'MU',reviewed:'2026-12-19'}));
+
 const partnerAccruals = [
+  ...easternCodeshares,
   ...palCodeshares,
+  ...etihadPartners,
+  ...etihadCodeshares,
   {"fly":"TR","to":"SQ","limit":"單獨購票與聯程分開算","note":"酷航官網單獨購票，每 1 新加坡元合格票價與加購消費累積 1 哩，稅費及哩程、代金券折抵部分不計。與新航聯程時，酷航航段按飛行距離計算，C/D/I/J/U/Z 為 25%、A/F/P/R/S/Y 為 20%、B/H/M/W 為 15%、N/O/X 為 10%。","url":"https://www.flyscoot.com/zhtw/krisflyer/earn-krisflyer-miles","more":"https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/charts/KFOALLevels_Nov2026.pdf#page=1","moreLabel":"聯程艙等表","shared":true,"reviewed":"2026-12-19"},
   {"fly":"B6","to":"SQ","limit":"依捷藍實際訂位艙等","note":"捷藍執飛的合格航班按飛行距離計算。J/C/D/I 累積 125%、Y/E/K/H/Q/B/V/R/W/M/N 為 100%、Z/O/U/S/P 為 50%、L 為 25%。共掛航班請確認捷藍實際訂位艙等。","url":"https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/charts/KFOALLevels_Nov2026.pdf#page=3","reviewed":"2026-12-19"},
   {"fly":"SQ","to":"B6","limit":"限指定艙等，不計會籍","note":"新航執飛的頭等艙 F/A 及商務艙 Z/C/J/U/D 按飛行距離累積 100%。豪經艙 S/T/P 及經濟艙 Y/B/E/M/H/W 為 50%。其他艙等含 N 不累積，亦不計入 Mosaic 會籍。","url":"https://www.jetblue.com/airline-partners/singapore-airlines","reviewed":"2026-12-19"},
@@ -127,14 +179,14 @@ const partnerAccruals = [
   {"fly":"JX","to":"EY","limit":"限指定艙等，不計會籍","note":"星宇自營定期航班依訂位艙等計算。經濟艙 Y、B、H 累積 100%，K、M、L、V 為 75%，S 為 50%。包機不適用。","url":"https://www.etihad.com/en-us/etihadguest/our-partners/airlines/starlux-airlines"},
   {"fly":"AS","to":"JX","limit":"限 AS 班號及指定承運人","note":"須掛 AS 班號，由阿拉斯加航空、SkyWest 或 Horizon Air 執飛。經濟艙 Y、B 累積 100%，G、X 為 30%。AS 班號由星宇執飛不適用。","url":"https://www.starlux-airlines.com/zh-TW/cosmile/my-cosmile/airline-alliance"},
   {"fly":"EY","to":"JX","limit":"限 EY 班號","note":"限 EY 班號且由阿提哈德或星宇執飛。經濟艙 Y、B、H 獎勵哩程為 100%，K、M、Q、L 為 70%，E、T、G 為 30%。","url":"https://www.starlux-airlines.com/zh-TW/cosmile/my-cosmile/airline-alliance/airline-alliance-EY"},
-  {"fly":"EK","to":"QF","limit":"EK 或 QF 班號","note":"阿聯酋執飛的合資格 EK、QF 班號都能累積澳航點數。若要累積會籍點數（Status Credits），須選合資格的 QF 班號。","url":"https://www.qantas.com/en-au/where-we-fly/partner-airlines/emirates"},
+  {"fly":"EK","to":"QF","marketing":"QF","limit":"EK 或 QF 班號","note":"阿聯酋執飛的合資格 EK、QF 班號都能累積澳航點數。若要累積會籍點數（Status Credits），須選合資格的 QF 班號。","url":"https://www.qantas.com/en-au/where-we-fly/partner-airlines/emirates"},
   {"fly":"EK","to":"JL","limit":"日本往返杜拜有限制","note":"阿聯酋自營 EK 班號按訂位艙等累積。日本往返杜拜的 U、B、M、K、T、L、Q、V 艙不適用。地面接駁巴士不計。","url":"https://www.jal.co.jp/jp/en/jmb/earn/travel/flight/ek/index.html"},
-  {"fly":"EK","to":"PG","limit":"EK 或 PG 班號，不計會籍","note":"阿聯酋執飛的合資格 EK 或 PG 班號可累積 FlyerBonus 點數。包機及 Cash+Miles 機票不適用，經濟艙 V 不累積。","url":"https://flyerbonus.bangkokair.com/earn-points/airline/emirates-airline"},
+  {"fly":"EK","to":"PG","marketing":"PG","limit":"EK 或 PG 班號，不計會籍","note":"阿聯酋執飛的合資格 EK 或 PG 班號可累積 FlyerBonus 點數。包機及 Cash+Miles 機票不適用，經濟艙 V 不累積。","url":"https://flyerbonus.bangkokair.com/earn-points/airline/emirates-airline"},
   {"fly":"QF","to":"EK","limit":"澳洲國內線有居住地限制","note":"澳航自營 QF 班號依艙等累積。澳洲國內線須銜接阿聯酋或澳航的國際行程，居住於澳洲以外的會員也可累積單獨購買的澳洲國內線。","url":"https://www.emirates.com/english/skywards/partners/qantas/"},
   {"fly":"JL","to":"EK","limit":"日航自營，國內外分表","note":"JL 班號由日航執飛，國內線與國際線分表計算。國際線經濟艙 Y、B 累積 100%，U、T 不累積。","url":"https://www.emirates.com/english/skywards/partners/japan-airlines/"},
   {"fly":"KE","to":"EK","limit":"大韓自營，國內外分表","note":"KE 班號由大韓航空執飛，依航線及艙等計算。國際線經濟艙 Y、B、M、H、E 累積 100%，Q、T 不累積。","url":"https://www.emirates.com/english/skywards/partners/korean-air/"},
-  {"fly":"UA","to":"EK","limit":"UA 或 EK 班號分表計算","note":"限聯合航空或 United Express 執飛的合資格航班。依機票上的 UA 或 EK 班號查表，其他航空公司的共掛班號不適用。","url":"https://www.emirates.com/english/skywards/partners/united/"},
-  {"fly":"AC","to":"EK","limit":"限 AC 或 EK 班號","note":"加航執飛，先按票面 AC 或 EK 班號查表。AC 班號的加拿大境內線另有規定，例如經濟艙 Y、B、M、U、H 累積 70%，Q、V、W 為 50%。","url":"https://www.emirates.com/english/skywards/partners/air-canada/"},
+  {"fly":"UA","to":"EK","marketing":"EK","limit":"UA 或 EK 班號分表計算","note":"限聯合航空或 United Express 執飛的合資格航班。依機票上的 UA 或 EK 班號查表，其他航空公司的共掛班號不適用。","url":"https://www.emirates.com/english/skywards/partners/united/"},
+  {"fly":"AC","to":"EK","marketing":"EK","limit":"限 AC 或 EK 班號","note":"加航執飛，先按票面 AC 或 EK 班號查表。AC 班號的加拿大境內線另有規定，例如經濟艙 Y、B、M、U、H 累積 70%，Q、V、W 為 50%。","url":"https://www.emirates.com/english/skywards/partners/air-canada/"},
   {"fly":"PG","to":"EK","limit":"限曼谷航空自營 PG 班號","note":"依飛行距離及艙等計算。經濟艙 Y、M、K、N、T、L、H 累積 100%，其他航空公司的共掛班號不適用。","url":"https://www.emirates.com/english/skywards/partners/bangkok-airways/"},
   {"fly":"MK","to":"EK","limit":"限 MK 自營航班","note":"模里西斯航空自營 MK 班號按訂位艙等計算。經濟艙 Y、K、H 累積 100%，N、Z 不累積。","url":"https://www.emirates.com/english/skywards/partners/air-mauritius/"},
   {"fly":"AD","to":"EK","limit":"限 AD 自營航班","note":"巴西藍色航空自營 AD 班號按艙等累積。經濟艙 F、E、B、A、Y 累積 100%，T、U、Z 為 25%。入會前航班不適用。","url":"https://www.emirates.com/us/english/skywards/partners/azul/"},
@@ -145,38 +197,38 @@ const partnerAccruals = [
   {"fly":"NH","to":"PR","limit":"核對票號，合作至 2027/3/27","note":"全日空執飛。NH 班號搭配 205 開頭票號，只計可兌換哩程。符合共掛航線表的 PR 班號搭配 079 開頭票號，可另計入會籍。兩航司已公告合作將於 2027 年 3 月 27 日終止，出發前請向菲航確認。","url":"https://www.philippineairlines.com/content/palportal/us/en/home/about-us/faqs-mabuhay-miles/earning-miles.html","more":"https://cad.www.ana.co.jp/en/jp/notice/2026/2612-pr/","moreLabel":"合作截止公告","until":"2027-03-27"},
   {"fly":"CZ","to":"AA","limit":"CZ 班號不計會籍點數","note":"南航自營 CZ 班號須符合指定航線、公開票價及訂位艙等。經濟艙 Y 累積 100%，P、B、M、H、K 為 50%。CZ 班號不計 Loyalty Points。","url":"https://www.aa.com/web/i18n/travel-info/partner-airlines/china-southern-airlines.html"},
   {"fly":"AA","to":"CZ","limit":"限美航指定訂位艙等","note":"美航合資格航班依艙等累積南航明珠哩程。經濟艙 Y、H、K、L、M 累積 100%，V、G 為 50%，N、S、Q、O 為 25%。","url":"https://skypearl.csair.com/cn/newsletter/2019/0314_1.html"},
-  {"fly":"CZ","to":"QF","limit":"限 QF 共掛班號","note":"南航執飛且掛 QF 班號的合資格航班可累積澳航點數與會籍點數。購票時先確認票面班號。","url":"https://www.qantas.com/en-de/where-we-fly/partner-airlines/china-southern-airlines"},
+  {"fly":"CZ","to":"QF","marketing":"QF","limit":"限 QF 共掛班號","note":"南航執飛且掛 QF 班號的合資格航班可累積澳航點數與會籍點數。購票時先確認票面班號。","url":"https://www.qantas.com/en-de/where-we-fly/partner-airlines/china-southern-airlines"},
   {"fly":"CZ","to":"3U","limit":"僅限中國大陸境內線","note":"限南航執飛的中國大陸境內航班，不含港澳台。南航自營航班僅累積非定級哩程，川航共掛票須使用 876 開頭票號，另依川航境內線規則計算。","url":"https://serviceapp.sichuanair.com/views/staticinfo/staticc6149353a80344cba4acd93ab59d56fe.html"},
   {"fly":"3U","to":"CZ","limit":"僅限中國大陸境內線","note":"限川航在中國大陸境內的自營航班及與南航共掛的合資格航班。依艙等計算，不含包機，不計升等航段。","url":"https://skypearl.csair.com/cn/earning/fly_other.html?jCountry=us"},
   {"fly":"PG","to":"JL","limit":"限 PG 自營及指定艙等","note":"曼谷航空執飛的 PG 班號依訂位艙等累積。經濟艙 Y、M、K、N、T、L、H 為 100%，V、Q、G、B 為 50%。","url":"https://www.jal.co.jp/jp/en/jmb/earn/travel/flight/pg/"},
-  {"fly":"PG","to":"QF","limit":"限 QF 共掛班號","note":"曼谷航空執飛、機票列 QF 班號的合資格航班可累積澳航點數與會籍點數。請先確認班號和訂位艙等。","url":"https://www.qantas.com/en-kr/where-we-fly/partner-airlines/bangkok-airways"},
-  {"fly":"JL","to":"PG","limit":"JL 或 PG 班號，不計會籍","note":"日航執飛的合資格 JL 或 PG 班號可累積 FlyerBonus 點數，排除包機。國內線和國際線的艙等表不同。","url":"https://flyerbonus.bangkokair.com/earn-points/airline/japan-airlines"},
+  {"fly":"PG","to":"QF","marketing":"QF","limit":"限 QF 共掛班號","note":"曼谷航空執飛、機票列 QF 班號的合資格航班可累積澳航點數與會籍點數。請先確認班號和訂位艙等。","url":"https://www.qantas.com/en-kr/where-we-fly/partner-airlines/bangkok-airways"},
+  {"fly":"JL","to":"PG","marketing":"PG","limit":"JL 或 PG 班號，不計會籍","note":"日航執飛的合資格 JL 或 PG 班號可累積 FlyerBonus 點數，排除包機。國內線和國際線的艙等表不同。","url":"https://flyerbonus.bangkokair.com/earn-points/airline/japan-airlines"},
   {"fly":"HU","to":"VA","limit":"限澳紐與大中華地區航線","note":"限海南航空執飛的合資格 HU 班號，航段須在澳洲、紐西蘭、中國大陸、香港、澳門及台灣範圍內，依訂位艙等計算。","url":"https://www.velocityfrequentflyer.com/partners-offers/airlines/hainan-airlines"},
   {"fly":"HO","to":"BR","limit":"優連夥伴，限指定艙等","note":"吉祥航空為星空聯盟優連夥伴。經濟艙 Y、B、M、U 累積 100%，H、Q 為 75%，V、W 為 50%。S、T、K、L 等艙不累積。","url":"https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/earning-mileage/star-alliance-airline-partners/mileage-table/juneyao.html"},
   {"fly":"HO","to":"SQ","limit":"限指定艙等","note":"吉祥航空執飛的合格航班，商務艙 J/C/D/A/R 累積 125%，經濟艙 B/M/U/Y 為 100%、H/Q/V 為 75%、W 為 50%。","url":"https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/charts/KFOALLevels_Nov2026.pdf#page=2","reviewed":"2026-12-19"},
   {"fly":"HO","to":"NH","limit":"限指定艙等","note":"吉祥航空執飛的 HO 班號按訂位艙等計算。經濟艙 Y、B、M 累積 100%，U、H、Q 為 70%，V、W 為 50%。","url":"https://www.ana.co.jp/en/ph/amc/partner-airlines/juneyao-airlines/"},
   {"fly":"KC","to":"LH","limit":"限指定定期航班","note":"限 Miles & More 列出的定期航班，例如法蘭克福往返阿斯塔納。請核對旅行日期、航段及訂位艙等。","url":"https://www.miles-and-more.com/ch/en/program/partners/air-astana.html"},
-  {"fly":"BT","to":"AF","limit":"須掛 AF 或 KL 班號","note":"波羅的海航空執飛時，機票須列法航 AF 或荷航 KL 班號。BT 自營且掛 BT 班號及酬賓票不累積。","url":"https://www.flyingblue.com/zh-hk/earn/partners/airline-airbaltic?country=HK"},
+  {"fly":"BT","to":"AF","marketing":"AF","alsoMarketing":"KL","limit":"須掛 AF 或 KL 班號","note":"波羅的海航空執飛時，機票須列法航 AF 或荷航 KL 班號。BT 自營且掛 BT 班號及酬賓票不累積。","url":"https://www.flyingblue.com/zh-hk/earn/partners/airline-airbaltic?country=HK"},
   {"fly":"WB","to":"QR","limit":"限合資格 WB 航班","note":"卡達航空會員可在符合資格的盧安達航空航班累積 Avios。請於購票前向 Privilege Club 核對班號及訂位艙等，官網合作頁未列個別比例。","url":"https://www.qatarairways.com/en-us/partners-codeshare/rwandair.html"},
   {"fly":"MK","to":"AF","limit":"限 MK 自營，不計 XP","note":"限模里西斯航空執飛、掛 MK 班號且列於累積表的艙等。不累積 XP 或菁英會員額外哩程。","url":"https://www.flyingblue.com/en/earn/partners/airline-air-mauritius?country=UK"},
   {"fly":"WS","to":"DL","limit":"限 WS 班號及指定艙等","note":"西捷自營 WS 班號按飛行距離及艙等累積。經濟艙 Y、B 為 100%，M 為 50%，T、K、L 為 25%。酬賓票不適用。","url":"https://www.delta.com/us/en/skymiles/how-to-earn-miles/airline-partners"},
   {"fly":"LA","to":"DL","limit":"限指定 LA 航班及艙等","note":"南美航空自營 LA 班號按距離與艙等計算。經濟艙 K、M 為 100%，L、V 為 75%，N、Q 為 50%。酬賓票不適用。","url":"https://www.delta.com/ca/en/skymiles/how-to-earn-miles/airline-partners"},
-  {"fly":"LA","to":"QF","limit":"LA 或 QF 班號","note":"南美航空執飛的合資格 LA 或 QF 班號可累積澳航點數。若要同時計入會籍，須選合資格的 QF 班號。","url":"https://www.qantas.com/en-us/where-we-fly/partner-airlines/latam-airlines"},
+  {"fly":"LA","to":"QF","marketing":"QF","limit":"LA 或 QF 班號","note":"南美航空執飛的合資格 LA 或 QF 班號可累積澳航點數。若要同時計入會籍，須選合資格的 QF 班號。","url":"https://www.qantas.com/en-us/where-we-fly/partner-airlines/latam-airlines"},
   {"fly":"VA","to":"SQ","limit":"澳洲往返杜哈除外","note":"維珍澳洲航空執飛的合格航班，商務艙 A/C/D/J 累積 200%，經濟艙 B/H/K/L/W/Y 為 100%、E/F/G/I/N/O/P/R/Q/S/T/U/V 為 50%、M 為 25%。澳洲往返杜哈不適用。","url":"https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/charts/KFOALLevels_Nov2026.pdf#page=3","more":"https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/charts/KFOALLevels_Nov2026.pdf#page=4","moreLabel":"航線及限制","reviewed":"2026-12-19"},
-  {"fly":"TN","to":"AA","limit":"限 AA 共掛班號","note":"大溪地航空執飛的航班必須掛美航 AA 班號，才能累積 AAdvantage 哩程與 Loyalty Points。TN 班號不適用。","url":"https://www.aa.com/pubcontent/en_US/travel-info/partner-airlines/air-tahiti-nui.html"},
-  {"fly":"SQ","to":"VA","limit":"SQ 或 VA 班號","note":"新航執飛的指定 SQ、VA 班號分表計算。以 KrisFlyer 哩程支付全部或部分票款的訂位不累積。","url":"https://www.velocityfrequentflyer.com/partners-offers/airlines/singapore-airlines"},
-  {"fly":"NH","to":"VA","limit":"NH 或 VA 班號","note":"須由全日空執飛，依機票上的 NH 或 VA 班號及訂位艙等查表，合資格票價按距離計算。","url":"https://www.velocityfrequentflyer.com/partners-offers/airlines/all-nippon-airways"},
-  {"fly":"QR","to":"VA","limit":"限指定通路及 QR、VA 班號","note":"依 Velocity 公告，須向維珍澳洲航空直接購買合資格票價並由卡達航空執飛。QR 與 VA 班號分表計算。","url":"https://www.velocityfrequentflyer.com/partners-offers/airlines/qatar-airways"},
-  {"fly":"UA","to":"VA","limit":"UA 或 VA 班號","note":"聯合航空執飛且掛 UA 或 VA 班號，依票面班號及合資格訂位艙等計算 Velocity 點數。","url":"https://www.velocityfrequentflyer.com/partners-offers/airlines/united-airlines"},
+  {"fly":"TN","to":"AA","marketing":"AA","limit":"限 AA 共掛班號","note":"大溪地航空執飛的航班必須掛美航 AA 班號，才能累積 AAdvantage 哩程與 Loyalty Points。TN 班號不適用。","url":"https://www.aa.com/pubcontent/en_US/travel-info/partner-airlines/air-tahiti-nui.html"},
+  {"fly":"SQ","to":"VA","marketing":"VA","limit":"SQ 或 VA 班號","note":"新航執飛的指定 SQ、VA 班號分表計算。以 KrisFlyer 哩程支付全部或部分票款的訂位不累積。","url":"https://www.velocityfrequentflyer.com/partners-offers/airlines/singapore-airlines"},
+  {"fly":"NH","to":"VA","marketing":"VA","limit":"NH 或 VA 班號","note":"須由全日空執飛，依機票上的 NH 或 VA 班號及訂位艙等查表，合資格票價按距離計算。","url":"https://www.velocityfrequentflyer.com/partners-offers/airlines/all-nippon-airways"},
+  {"fly":"QR","to":"VA","marketing":"VA","limit":"限指定通路及 QR、VA 班號","note":"依 Velocity 公告，須向維珍澳洲航空直接購買合資格票價並由卡達航空執飛。QR 與 VA 班號分表計算。","url":"https://www.velocityfrequentflyer.com/partners-offers/airlines/qatar-airways"},
+  {"fly":"UA","to":"VA","marketing":"VA","limit":"UA 或 VA 班號","note":"聯合航空執飛且掛 UA 或 VA 班號，依票面班號及合資格訂位艙等計算 Velocity 點數。","url":"https://www.velocityfrequentflyer.com/partners-offers/airlines/united-airlines"},
   {"fly":"DL","to":"LA","limit":"依售票航空與艙等","note":"達美執飛的合資格航班，依售票航空、票價和艙等選擇累積表。例如由南美航空售出的 LA 共掛班號適用 LA／DL 表。","url":"https://latampass.latam.com/us/en/associated-airlines/delta"},
-  {"fly":"QF","to":"LA","limit":"依 LA 或 QF 班號分表","note":"澳航執飛時，掛 LA 班號請查 LA／QF 表，掛 QF 班號請查 QF／QF 表。須同時符合票價與艙等規定。","url":"https://latampass.latam.com/us/en/associated-airlines/qantas"},
+  {"fly":"QF","to":"LA","marketing":"LA","limit":"依 LA 或 QF 班號分表","note":"澳航執飛時，掛 LA 班號請查 LA／QF 表，掛 QF 班號請查 QF／QF 表。須同時符合票價與艙等規定。","url":"https://latampass.latam.com/us/en/associated-airlines/qantas"},
   {"fly":"AS","to":"PD","limit":"依購票通路計算","note":"加入 VIPorter 會員號碼。從波特航空購票按合資格消費金額計點，從阿拉斯加航空或旅行社購票則依距離、艙等及適用加成計算。","url":"https://www.flyporter.com/en-us/about-porter/our-airline-partners"},
   {"fly":"FZ","to":"EK","limit":"依航線、票價與卡級","note":"杜拜航空與阿聯酋航空共用 Skywards 帳戶。合資格 FZ 航班可累積獎勵哩程及會籍哩程。","url":"https://www.flydubai.com/en/skywards/earning/","shared":true},
   {"fly":"HX","to":"HU","limit":"依港航累積表","note":"香港航空與海南航空共用金鵬俱樂部帳戶。依港航實際航程、票種與訂位艙等查表，訂位時請使用登記在帳戶內的證件資料。","url":"https://content.hongkongairlines.com/zh_TW/FFP/earn/earn_hx","shared":true},
   {"fly":"NX","to":"CA","limit":"核對班號與訂位艙等","note":"澳門航空使用鳳凰知音帳戶。請核對實際承運人、班號及付費艙等，共掛航班須另查累積比例。","url":"https://static.airchina.com.cn/cms/1516733086690181120.pdf#page=7","shared":true},
   {"fly":"SC","to":"CA","limit":"核對班號與訂位艙等","note":"山東航空使用鳳凰知音帳戶。以實際執飛的航班、票面班號和合資格艙等判斷哩程及定級資格。","url":"https://static.airchina.com.cn/cms/1516733086690181120.pdf#page=7","shared":true},
-  {"fly":"FM","to":"MU","limit":"核對班號及票號開頭","note":"上海航空與中國東方航空共用東方萬里行帳戶。上航執飛、掛 FM 或 MU 班號的合資格航班，請按 781 或 822 開頭的票號查表。","url":"https://www.ceair.com/global/easternmiles/zh/aboutus/dataDownLoad/memberManual/202406/W020241204488742515864.pdf#page=4","shared":true},
-  {"fly":"SB","to":"AF","limit":"SB 100–899 或 AF、KL 班號","note":"喀里多尼亞航空執飛的合資格 SB 100–899、AF 或 KL 班號可累積哩程及 XP。酬賓票與瓦利斯往返富圖納的航班不適用。","url":"https://www.flyingblue.com/en/earn/partners/airline-aircalin","shared":true},
+  {"fly":"FM","to":"MU","marketing":"MU","limit":"核對班號及票號開頭","note":"上海航空與中國東方航空共用東方萬里行帳戶。上航執飛、掛 FM 或 MU 班號的合資格航班，請按 781 或 822 開頭的票號查表。","url":"https://www.ceair.com/global/easternmiles/zh/aboutus/dataDownLoad/memberManual/202406/W020241204488742515864.pdf#page=4","shared":true},
+  {"fly":"SB","to":"AF","marketing":"AF","alsoMarketing":"KL","limit":"SB 100–899 或 AF、KL 班號","note":"喀里多尼亞航空執飛的合資格 SB 100–899、AF 或 KL 班號可累積哩程及 XP。酬賓票與瓦利斯往返富圖納的航班不適用。","url":"https://www.flyingblue.com/en/earn/partners/airline-aircalin","shared":true},
   {"fly":"EK","to":"AC","limit":"依出票航空及艙等","note":"阿聯酋執飛的合資格航班可累積 Aeroplan 點數。加航開立的機票（票號以 014 開頭）按合資格金額計算，其他航空公司開票依距離計算。","url":"https://www.aircanada.com/us/en/ado/home/aeroplan/news/emirates.html","more":"https://www.aircanada.com/ca/en/aco/home/aeroplan/partners.html","moreLabel":"出票規則"},
   {"fly":"HO","to":"AC","limit":"限加航認列的航班","note":"吉祥航空列出 Aeroplan 合作。搭乘前請向加航確認實際承運人、班號及訂位艙等，並非所有票價都能累積。","url":"https://www.juneyaoair.com/about/star-alliance"},
   {"fly":"HO","to":"CA","limit":"限鳳凰知音認列的航班","note":"吉祥航空與中國國際航空合作。請按鳳凰知音公布的可累積航段和艙等核對，不適用其他星空聯盟成員的累積表。","url":"https://www.juneyaoair.com/about/star-alliance"},

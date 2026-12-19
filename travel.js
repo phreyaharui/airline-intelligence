@@ -115,7 +115,7 @@ const travel = {
       [
         "無限萬哩遊銀卡",
         "The Club，須預訂並搭乘長榮或立榮航班",
-        "限本人"
+        "免費限本人"
       ],
       [
         "無限萬哩遊金卡",
@@ -163,7 +163,7 @@ const travel = {
         "2 人，同班機"
       ]
     ],
-    "loungeNote": "表中長榮會員攜伴以 BR 班號、長榮自營國際線為例。桃園及高雄金卡、鑽石卡可另攜未滿 12 歲孩童，其他站孩童計入名額。聯營班號另查卡別條款，分館依現場安排。",
+    "loungeNote": "已具入場資格的銀卡、金卡及鑽石卡搭乘長榮航班，可視空位扣 5,000 哩，另邀 1 位同班旅客使用自營館。桃園 04:30 至 09:30 暫停扣哩攜伴，免費名額依原卡級。",
     "loungeSources": [
       [
         "會員禮遇",
@@ -217,7 +217,8 @@ const travel = {
         "歐洲指定貴賓室",
         "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/lounges/partner-lounges/europe/"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-19"
   },
   "NH": {
     "scope": "台灣出發前往日本",
@@ -923,7 +924,7 @@ const travel = {
       [
         "金卡",
         "華航或華信自營國際線",
-        "限本人"
+        "免費限本人"
       ],
       [
         "翡翠卡",
@@ -941,6 +942,16 @@ const travel = {
         "1 人"
       ],
       [
+        "金卡、翡翠卡、晶鑽卡",
+        "另邀親友進商務區，依現場容量受理",
+        "每人 5,000 哩"
+      ],
+      [
+        "翡翠卡、晶鑽卡",
+        "另邀親友進專屬區，限設有該區的自營館",
+        "每人 10,000 哩"
+      ],
+      [
         "天合聯盟 Elite Plus",
         "桃園機場，須符合聯盟入場條件",
         "未列明"
@@ -951,7 +962,7 @@ const travel = {
         "未列明"
       ]
     ],
-    "loungeNote": "華夏卡哩程兌換限搭乘華航或華信自營班機出境，適用桃園、高雄、曼谷、東京成田及舊金山自營貴賓室。搭機當天現場申請，視容量受理。",
+    "loungeNote": "扣哩適用桃園、高雄、曼谷、東京成田及舊金山自營館。會員與受邀人皆須搭乘當日華航或華信自營國際線出境。當天到館申請，視容量受理。未滿 2 歲同行嬰兒免扣哩，滿 2 歲比照成人。",
     "loungeSources": [
       [
         "桃園貴賓室",
@@ -981,7 +992,8 @@ const travel = {
         "曼谷機場",
         "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-19"
   },
   "AF": {
     "scope": "法航自營經濟艙",
@@ -2603,6 +2615,16 @@ const travel = {
     "venue": "曼谷航空 · 自營貴賓室",
     "loungeRows": [
       [
+        "FlyerBonus Premier Plus",
+        "當日搭乘曼谷航空自營航班出發，出示有效會員卡及登機證",
+        "1 人，同班機"
+      ],
+      [
+        "FlyerBonus Premier",
+        "當日搭乘曼谷航空自營航班出發，出示有效會員卡及登機證",
+        "攜伴禮遇限 Premier Plus"
+      ],
+      [
         "FlyerBonus 兌換券",
         "搭乘曼谷航空出發航班，指定 Blue Ribbon Club Lounge，成人 4,000 點、2 至 12 歲兒童 2,000 點",
         "一券一人"
@@ -2630,9 +2652,13 @@ const travel = {
       [
         "兌換券與兒童點數",
         "https://flyerbonus-official-store.bangkokair.com/airline-services/brc-lounges"
+      ],
+      [
+        "Premier 與 Premier Plus 入場規定",
+        "https://flyerbonus.bangkokair.com/flyerbonus/type-of-membership/premier-lounge-access-conditions"
       ]
     ],
-    "loungeNote": "兌換券自開立日起 180 天內有效。入場須出示兌換券及登機證，仍視現場名額而定。",
+    "loungeNote": "上述兩卡適用指定 Blue Ribbon Club Lounge。Premier Plus 同行者須一同入場並出示登機證，未滿 2 歲嬰兒不占名額。兌換券自開立日起 180 天內有效。入場須出示兌換券及登機證，仍視現場名額而定。",
     "loungeReviewed": "2026-12-19"
   },
   "IT": {
@@ -3697,14 +3723,24 @@ const travel = {
     "venue": "維也納機場 · 奧地利航空",
     "loungeRows": [
       [
+        "HON Circle 會員",
+        "HON Circle Lounge，持當日奧航或星盟航班登機證",
+        "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+        "Miles & More Senator",
+        "Senator Lounge，持當日奧航或星盟航班登機證",
+        "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
         "星空聯盟金卡",
         "Senator Lounge，出示會員卡及當日奧地利航空或星盟航班登機證",
         "1 人，同班機"
       ],
       [
         "一般旅客",
-        "Business Lounge，視空位付費使用",
-        "未列明"
+        "Business Lounge，持維也納當日出發登機證，可視空位現場購券",
+        "一人一券，不可轉讓"
       ]
     ],
     "loungeSources": [
@@ -3712,7 +3748,9 @@ const travel = {
         "維也納貴賓室",
         "https://www.austrian.com/us/en/lounges-vienna-airport"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-19",
+    "loungeNote": "Business Lounge 現場購券 39 歐元起，依航空公司與艙等計價。限信用卡付款，不可退款。"
   },
   "AV": {
     "scope": "哥倫比亞國內線 · 經濟艙",
@@ -5633,8 +5671,13 @@ const travel = {
     "loungeRows": [
       [
         "GarudaMiles 白金卡",
-        "憑合格會籍入場",
-        "未列明"
+        "印尼鷹航國際線或銜接國際線的合格航段",
+        "1 人，同班機"
+      ],
+      [
+        "GarudaMiles 白金卡或天合聯盟 Elite Plus",
+        "雅加達、峇里島 Garuda Executive Lounge，搭印尼鷹航國內線，不限艙等",
+        "1 人，同班機"
       ],
       [
         "天合聯盟 Elite Plus",
@@ -5655,8 +5698,14 @@ const travel = {
       [
         "同行規定",
         "https://enews.vietnamairlines.com/2025/03/changes-to-skyteam-lounge-access-policy/"
+      ],
+      [
+        "GarudaMiles 白金卡入場與攜伴",
+        "https://www.garuda-indonesia.com/static/en/garudamiles/tentang-garudamiles/garudamiles-regular.html?lang=en&loc=id"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-19",
+    "loungeNote": "雅加達、峇里島兩站，白金卡持印尼鷹航機票可於起飛前 4 小時入場。搭其他天合聯盟成員航班則依 Elite Plus 資格，起飛前 3 小時入場。"
   },
   "KQ": {
     "scope": "非洲往返亞洲經濟艙",
@@ -7293,9 +7342,14 @@ const travel = {
     "venue": "曼谷蘇凡納布機場 · Oman Air Lounge",
     "loungeRows": [
       [
-        "Sindbad 銀卡、金卡",
-        "憑會籍入場",
+        "Sindbad 銀卡",
+        "限國際線，憑銀卡入場",
         "未列明"
+      ],
+      [
+        "Sindbad 金卡",
+        "相當於寰宇一家藍寶石，限本人與受邀者皆搭乘聯盟成員銷售且執飛的合格航班",
+        "1 人"
       ],
       [
         "商務艙",
@@ -7308,13 +7362,18 @@ const travel = {
         "未列明"
       ]
     ],
-    "loungeNote": "其他機場的適用資格另查。",
+    "loungeNote": "銀卡相當於寰宇一家紅寶石。曼谷館的銀卡禮遇限阿曼航空自有規定，其他站另查。",
     "loungeSources": [
       [
         "曼谷貴賓室",
         "https://services.omanair.com/au/en/lounges-bangkok"
+      ],
+      [
+        "Sindbad 卡別與聯盟對應",
+        "https://sindbad.omanair.com/benefits"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-19"
   },
   "AT": {
     "scope": "國際線經濟艙",

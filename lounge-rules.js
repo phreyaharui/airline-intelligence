@@ -126,7 +126,7 @@ function buildLoungeSections(a){
   codes:own.length?own:codes('夥伴','合約','付費')
  };
  if(v.loungeReviewed)primary.reviewed=v.loungeReviewed;
- if(['BR','GA','HU'].includes(id))primary.reviewed='2026-12-19';
+ if(id==='HU')primary.reviewed='2026-12-19';
  if(id==='7C'&&localToday>v.loungeOfferUntil){
   primary.rows=carrierRows.filter(([who])=>who!=='THE LOUNGE 合作使用券');
   primary.note='THE LOUNGE 原公告期間已過，續約及使用券效期請查濟州航空最新公告。';
@@ -137,7 +137,7 @@ function buildLoungeSections(a){
   setCarrierGroups(primary,[
    {label:'桃園自營館',rows:taoyuan},
    {label:'高雄、曼谷自營館',rows:[
-    ['銀卡','搭乘合格長榮國際線，不限艙等','限本人'],
+    ['銀卡','搭乘合格長榮國際線，不限艙等','免費限本人'],
     ['金卡','搭乘合格長榮國際線','1 人，同班機'],
     ['鑽石卡','搭乘合格長榮國際線','2 人，同班機']
    ]},
@@ -148,7 +148,7 @@ function buildLoungeSections(a){
     ['鑽石卡','首爾仁川及其他指定外站','2 人，同班機']
    ]}
   ]);
-  primary.note='同行者須搭同班機。桃園及高雄的金卡、鑽石卡可另帶未滿 12 歲孩童，其他機場孩童計入名額。桃園每日 04:30 至 09:30 暫停銀卡以上會員扣哩程攜伴入場，免費攜伴依原卡級條件。聯營班號另依卡別規定。';
+  primary.note='同行者須搭同班機。桃園及高雄的金卡、鑽石卡可另帶未滿 12 歲孩童，其他機場孩童計入名額。聯營班號另依卡別規定。'+v.loungeNote;
  }
  if(id==='CI'){
   primary.scope='華航、華信自營國際線出境';
@@ -191,7 +191,7 @@ function buildLoungeSections(a){
     JSON.stringify(first.rules)===JSON.stringify(second.rules)){
    setCarrierGroups(primary,[
     {label:'一般入場資格',rows:carrierRows},
-    {label:'雅加達、峇里島出發至新加坡',rows:first.rules.map(([who,guest])=>[who,first.access,guest])}
+    {label:'雅加達、峇里島出發至新加坡',rows:first.rules.map(([who,guest])=>[who,'印尼鷹航自營航班前往新加坡',guest])}
    ]);
    primary.sources=first.links.map(i=>loungeGuide.links[i]);
   }
