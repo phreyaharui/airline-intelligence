@@ -194,6 +194,16 @@ function upgradeResults(p,partner,model){
 function upToolbar(title){
  return '<div class="upToolbar"><h3>'+esc(title)+'</h3><button type="button" data-up-table aria-haspopup="dialog">'+ic('table')+'查看全表</button></div>';
 }
+function upgradeGuide(guide){
+ if(!guide)return '';
+ return '<details class="upDistance"><summary>'+esc(guide[0])+ic('chevron')+'</summary>'+
+  guide.slice(1).filter(Boolean).map(t=>'<p>'+line(t)+'</p>').join('')+'</details>';
+}
+function upgradeMethods(methods){
+ if(!methods)return '';
+ return '<h3 class="upMethodsTitle">升等方式</h3><dl class="upMethods">'+methods.summary.map(([name,description])=>
+  '<div><dt>'+esc(name)+'</dt><dd>'+line(description)+'</dd></div>').join('')+'</dl>'+upgradeGuide(methods.guide);
+}
 function upgradePanel(p,partner=false,prefix=''){
  const structured=partner?partnerHasFares(p):!!(p.chart||p.rbd);
  const scope=p.scope?'<p class="upScope">'+line(p.scope)+'</p>':'';
@@ -206,9 +216,7 @@ function upgradePanel(p,partner=false,prefix=''){
  const details=!partner&&structured&&p.rows.length?'<details class="upRules"><summary>適用票種與申請方式'+ic('chevron')+'</summary><dl>'+
   p.rows.map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+line(v)+'</dd>').join('')+'</dl></details>':'';
  const guide=p.distanceGuide;
- const distance=guide?'<details class="upDistance"><summary>'+esc(guide[0])+ic('chevron')+'</summary>'+
-  guide.slice(1).filter(Boolean).map(t=>'<p>'+line(t)+'</p>').join('')+'</details>':'';
- const intro=prefix+type+(guide?distance:scope)+market;
+ const intro=prefix+upgradeMethods(p.methods)+type+(guide?upgradeGuide(guide):scope)+market;
  let content;
  if(structured){
   const model=upgradeModel(p,partner);
@@ -227,7 +235,7 @@ function upgradePanel(p,partner=false,prefix=''){
 }
 function renderUpgradeDialog(help){
  const partner=network!=='own',p=partner?partnerRule():content();
- $('#sheetTitle').textContent=help?'在哪裡看訂位艙等？':selected.zh+(partner?' · '+carrierName(operator):'')+'升等全表';
+ $('#sheetTitle').textContent=help?'在哪裡看訂位艙等？':selected.zh+(partner?' · '+carrierName(operator):'')+(p.methods?' · '+p.type+'全表':'升等全表');
  let body;
  if(help){
   body='<p>在電子機票或訂位明細找「訂位艙等」或「Booking class」，通常是單一英文字母。請核對要升等的那一段。</p>'+

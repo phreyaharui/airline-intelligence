@@ -133,6 +133,59 @@ const panel = query => {
 // These representative cases catch misrouted programmes and units.
 assert.match(panel('NH&partner=BR'), /11,500／21,500/);
 assert.match(panel('NH&partner=BR'), /30,000／59,000/);
+{
+ const nh=app('?view=ticket&airline=NH');
+ const c=records.NH.t.chart;
+ assert.equal(c.options.length,25);
+ assert.equal(c.options.reduce((n,o)=>n+o[1].length,0),93);
+ assert.match(panel('NH'),/亞洲 1（含台北）.*8,500.*17,000/);
+ assert.match(panel('NH&route=1&level=2'),/亞洲 2.*85,500.*171,000/);
+ assert.match(panel('NH&nhFrom=1'),/id="nhFrom".*value="1" selected/);
+ for(const [i,[,rows,,[a,b]]] of c.options.entries()){
+  assert.equal(nh('nhRoute('+a+','+b+')'),i);
+  assert.equal(nh('nhRoute('+b+','+a+')'),i);
+  for(const [,one,both] of rows)for(const [j,value] of one.entries()){
+   assert(value>0&&value*2===both[j]);
+  }
+ }
+ for(const [a,b] of [[5,6],[5,7],[6,7],[3,3]])assert.equal(nh('nhRoute('+a+','+b+')'),-1);
+ const change=(id,value)=>nh("$('#panel').onchange({target:"+JSON.stringify({id,value})+"})");
+ const view=()=>nh("$('#matrix').innerHTML");
+ change('nhTo','6');
+ assert.match(view(),/北美.*54,000.*108,000/);
+ assert.doesNotMatch(nh("$('#panel').innerHTML"),/data-nh-date/);
+ nh("changeNH('nhSwap')");
+ assert.equal(nh("nhSelection().join()"),'6,3');
+ change('nhTo','1');
+ change('nhFrom','7');
+ assert.match(view(),/82,500.*165,000/);
+ change('nhFrom','3');
+ nh("nh.byDate=true;draw()");
+ change('nhOut','2027-02-03');
+ assert.match(view(),/淡季 L.*8,500/);
+ change('nhBack','2027-02-04');
+ assert.match(view(),/旺季 H.*8,500.*15,000.*23,500/);
+ assert.match(view(),/24,000.*32,500.*56,500/);
+ change('nhBack','2027-01-30');
+ assert.doesNotMatch(view(),/<table/);
+ change('nhBack','2028-04-01');
+ assert.doesNotMatch(view(),/<table/);
+ change('nhBack','');
+ change('nhOut','2028-02-29');
+ assert.match(view(),/一般 R.*10,000/);
+ change('nhTo','1');
+ assert.equal(nh("nhSeason(nhChart.ana.calendars[1],'2028-02-29')"),0);
+ assert.equal(nh("nhSeason(nhChart.ana.calendars[2],'2026-04-28')"),2);
+ // Each calendar must cover every published day exactly once, including leap day.
+ for(const cal of c.ana.calendars){
+  for(let d=Date.UTC(2026,0,1);d<Date.UTC(2028,3,1);d+=86400000){
+   const iso=new Date(d).toISOString(),day=iso.slice(5,10).replace('-','');
+   const ranges=cal.years[iso.slice(0,4)].join(' ').split(' ');
+   assert.equal(ranges.filter(r=>r.slice(0,4)<=day&&day<=r.slice(-4)).length,1,cal.label+iso);
+  }
+ }
+ console.log('PASS ANA 25 zone pairs, 93 cabin rows, three calendars, mixed seasons and legacy links');
+}
 assert.match(panel('CI&partner=QF'), /22,500/);
 assert.match(panel('CI&partner=DL&route=2'), /110,000/);
 assert.match(panel('CI&partner=VS&route=3'), /120,000/);
@@ -269,6 +322,25 @@ console.log('PASS grouped routes, original rates and previous links');
  assert.match(desktop('OS&partner=BR'),/升等後<\/th>.*每段哩程<\/th>.*商務艙.*30,000/);
  assert.match(desktop('BR&partner=NH'),/升等後艙別<\/th>/);
  assert.match(desktop('CX'),/依航班報價/);
+}
+
+// United publishes a points table, not a conversion to MileagePlus miles.
+{
+ const ua=app('?view=upgrade&airline=UA&rbd=W');
+ for(const small of [false,true]){
+  ua('mobile.matches='+small+';draw()');
+  const view=ua("$('#panel').innerHTML");
+  assert.match(view,/哩程升等.*一般會員.*先扣哩程.*現金.*PlusPoints.*確認升等後才扣點/);
+  assert.match(view,/MileagePlus Upgrade Awards.*下表只列 PlusPoints.*2027 年 1 月 31 日.*40 PlusPoints/);
+  assert.doesNotMatch(view,/80 PlusPoints/);
+ }
+ ua('openUpgradeDialog(false)');
+ assert.match(ua("$('#sheetTitle').textContent"),/PlusPoints/);
+ assert.match(ua("$('#sheetBody').innerHTML"),/不適用哩程升等.*80 PlusPoints/);
+ const restricted=app('?view=upgrade&airline=UA&rbd=N')("$('#panel').innerHTML");
+ assert.match(restricted,/Basic Economy 不能申請 PlusPoints 或 MileagePlus 哩程升等/);
+ assert.doesNotMatch(restricted,/40 PlusPoints/);
+ assert.doesNotMatch(panel('UA'),/upMethods/);
 }
 
 // Exercise the actual selectors for every market, season, cabin and code.

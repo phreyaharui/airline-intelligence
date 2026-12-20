@@ -205,6 +205,8 @@ function remember(){
  for(const [k,v] of [['network',network==='own'?'':network],['partner',network==='own'?'':operator],['route',publicRoute],['level',level],['rbd',booking],['cabin',originCabin],['direction',direction]]){
   if(v||(k==='route'&&network==='own'&&content().chart?.zones))url.searchParams.set(k,String(v));else url.searchParams.delete(k);
  }
+ if(network==='own'&&content().chart?.ana&&nhSelection()[0]!==nhPair(route)[0])url.searchParams.set('nhFrom',String(nh.from));
+ else url.searchParams.delete('nhFrom');
  history.replaceState(null,'',url);
 }
 const planFilter=$('#planFilter');
@@ -433,6 +435,91 @@ function changeSQRoute(index,focus){
  route=index;
  draw();remember();$(focus)?.focus({preventScroll:true});
 }
+// ANA publishes one row per unordered zone pair. Preserve the two existing
+// route IDs and use the same price in either direction, including on reload.
+const nhChart=awards.NH.t.chart;
+const nh={from:Number(params.get('nhFrom')),byDate:false,out:'',back:''};
+const nhPair=i=>nhChart.options[i][3];
+function nhRoute(a,b){
+ return a===b?-1:nhChart.options.findIndex(o=>o[3].includes(a)&&o[3].includes(b));
+}
+function nhSelection(){
+ const [a,b]=nhPair(route);
+ return nh.from===b?[b,a]:[a,b];
+}
+function changeNH(id,value){
+ const [from,to]=nhSelection();
+ const origin=id==='nhSwap'?to:id==='nhFrom'?Number(value):from;
+ let dest=id==='nhSwap'?from:id==='nhTo'?Number(value):to;
+ if(id==='nhFrom'&&nhRoute(origin,dest)<0)dest=nhRoute(origin,from)>=0?from:1;
+ const next=nhRoute(origin,dest);
+ if(next<0)return;
+ nh.from=origin;
+ route=next;
+ if(!nhPair(route).includes(1))nh.byDate=false;
+ draw();remember();$('#'+id)?.focus({preventScroll:true});
+}
+// The source calendar lists inclusive MMDD ranges for each season.
+// Never extrapolate into dates outside the published calendar.
+function nhSeason(calendar,date){
+ if(!/^\d{4}-\d\d-\d\d$/.test(date))return -1;
+ const year=calendar.years[date.slice(0,4)],day=date.slice(5).replace('-','');
+ return year?.findIndex(s=>s.split(' ').some(interval=>{
+  const [a,b]=interval.split('-');
+  return a<=day&&day<=b;
+ }))??-1;
+}
+function nhCalendars(){
+ const pair=nhPair(route);
+ return nhChart.ana.calendars.filter(c=>c.zones.some(z=>pair.includes(z)));
+}
+function nhControls(){
+ const c=nhChart,[from,to]=nhSelection(),japan=nhPair(route).includes(1);
+ const zones=Object.entries(c.ana.zones).map(([id,name])=>[+id,name]);
+ const picker=(id,label,items,current)=>'<div><span class="zoneLabel">'+label+'</span>'+pickerHTML(id,label,items,current)+'</div>';
+ const selectors='<div class="zonePickers nhZones">'+picker('nhFrom','出發區域',zones,from)+
+  '<button type="button" id="nhSwap" aria-label="對調出發與目的區域"><span aria-hidden="true">⇄</span></button>'+
+  picker('nhTo','目的區域',zones.filter(([z])=>nhRoute(from,z)>=0),to)+'</div>';
+ const dates=japan&&nh.byDate;
+ const tabs='<div class="leveled nhModes" role="group" aria-label="搭乘季節">'+
+  c.levels.map((s,i)=>'<button type="button" data-level="'+i+'" aria-pressed="'+(!dates&&level===i)+'">'+esc(s)+'</button>').join('')+
+  (japan?'<button type="button" data-nh-date aria-pressed="'+dates+'">依日期</button>':'')+'</div>';
+ const input=(id,label,value)=>'<label>'+label+'<input id="'+id+'" type="date" min="2026-01-01" max="2028-03-31" value="'+esc(value)+'"></label>';
+ const fields=dates?'<div class="nhDates">'+input('nhOut','去程日期',nh.out)+input('nhBack','回程日期（選填）',nh.back)+'</div>':'';
+ const text=japan?'':'<p class="context">經日本轉機，請按起訖區域查表。各航段季節不同時，請向 ANA 確認適用季節。</p>';
+ return selectors+text+tabs+fields+'<div id="matrix" aria-live="polite"></div>';
+}
+function nhGuide(){
+ const {zones,cities}=nhChart.ana;
+ const pair=nhPair(route),calendars=nhCalendars();
+ const details=(title,body)=>'<details class="nhGuide"><summary>'+esc(title)+ic('chevron')+'</summary>'+body+'</details>';
+ const date=s=>Number(s.slice(0,2))+'/'+Number(s.slice(2));
+ const ranges=s=>s.split(' ').map(r=>'<span>'+r.split('-').map(date).join('–')+'</span>').join('、');
+ const calendar=calendars.map(cal=>'<h4>'+esc(cal.label)+'</h4>'+
+  Object.entries(cal.years).map(([year,periods])=>'<section><b>'+year+' 年'+(year==='2028'?'（至 3 月 31 日）':'')+'</b><dl>'+
+   periods.map((s,i)=>'<dt>'+esc(nhChart.levels[i])+'</dt><dd>'+ranges(s)+'</dd>').join('')+'</dl></section>').join('')).join('');
+ const list='<dl>'+Object.entries(zones).map(([id,name])=>'<dt>第 '+id+' 區</dt><dd><b>'+esc(name)+'</b>'+
+  (id==='1'?'':' · '+esc(cities[id]))+'</dd>').join('')+'</dl>';
+ const correction=pair.includes(1)&&pair.includes(7)?'<p class="sourceNote">頭等艙淡季單程依 ANA 官方 PDF 列為 82,500 哩，來回為 165,000 哩。</p>':'';
+ return correction+details('查看淡旺季日期',calendar)+details('查看各區域包含的城市',list);
+}
+function nhDatedTable(){
+ const {out,back}=nh,cal=nhCalendars()[0];
+ const [title,rows]=nhChart.options[route];
+ const message=s=>'<p class="nhMessage">'+esc(s)+'</p>';
+ if(!out)return message('選擇去程日期查單程哩程。加選回程日期可計算同艙等來回總額。');
+ const a=nhSeason(cal,out),b=nhSeason(cal,back);
+ if(a<0||back&&b<0)return message('目前只收錄 2026 年 1 月 1 日至 2028 年 3 月 31 日的季節表。');
+ if(back&&back<out)return message('回程日期不可早於去程日期。');
+ const label='去程 '+nhChart.levels[a]+(back?' · 回程 '+nhChart.levels[b]:'')+'（哩）';
+ const columns=back?['艙等','去程','回程','來回合計']:['艙等','單程哩程'];
+ const body=rows.map(([name,prices])=>{
+  const values=back?[prices[a],prices[b],prices[a]+prices[b]]:[prices[a]];
+  return '<tr><th scope="row">'+esc(name)+'</th>'+values.map(n=>'<td>'+n.toLocaleString('en-US')+'</td>').join('')+'</tr>';
+ }).join('');
+ return '<p class="nhSummary">'+esc(label)+'</p><table class="amounts nhTotal w'+columns.length+'" aria-label="'+esc(title+' '+label)+'"><thead><tr>'+
+  columns.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+body+'</tbody></table>';
+}
 function distanceGuide(guide){
  if(!guide)return '';
  const [title,description,example]=guide;
@@ -443,6 +530,7 @@ function distanceGuide(guide){
 }
 // Whole tickets retain the published route and season selectors.
 function controls(p){
+ if(p.chart?.ana)return nhControls();
  const c=p.chart;
  const opts=routesFor(p,'');
  const destinations=c?.zones?zonePickers(c):opts.length>1?pickerHTML('routes',c.label,opts,route):'';
@@ -548,7 +636,10 @@ function redemptionTable(p,subset=null){
  return fareGuide(p,rows,referenceFares(p,rows),'')+(note?'<p class="context">'+line(note)+'</p>':'')+overview+table;
 }
 function fillMatrix(){
- $('#matrix').innerHTML=redemptionTable(content());
+ const p=content();
+ const dated=p.chart?.ana&&nh.byDate&&nhPair(route).includes(1);
+ const note=p.chart?.ana&&!dated?'<p class="sourceNote">來回欄限同季節、同艙等。跨季請將去、回程單程哩程相加。</p>':'';
+ $('#matrix').innerHTML=dated?nhDatedTable():redemptionTable(p)+note;
 }
 function tableTitle(p,upgrade,structured){
  if(p.chart?.headline)return p.chart.headline;
@@ -569,7 +660,7 @@ function displayPanel(p){
  const tip=!/折抵|未查得/.test(type)?'<p class="tip">'+ic('info')+'<span>酬賓機票仍可能另收稅金、燃油附加費或開票費。可換機位以訂位時為準。</span></p>':'';
  const guidance=structured&&p.rows.length?'<dl>'+p.rows.map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+line(v)+'</dd>').join('')+'</dl>':'';
  const details=guidance?(p.chart?'<details><summary>訂位與開票規則'+ic('chevron')+'</summary>'+guidance+'</details>':'<div class="supplement">'+guidance+'</div>'):'';
- return head+distanceGuide(p.distanceGuide)+(structured?controls(p):fareGuide(p)+rules(p))+detailsForScope(details,text,tip,!!p.chart)+sources(p.links);
+ return head+distanceGuide(p.distanceGuide)+(structured?controls(p):fareGuide(p)+rules(p))+(p.chart?.ana?nhGuide():'')+detailsForScope(details,text,tip,!!p.chart)+sources(p.links);
 }
 function detailsForScope(details,text,tip,hasChart){
  return hasChart?text+tip+details:details+text+tip;
@@ -715,6 +806,13 @@ $('#panel').onchange=e=>{
   }
   return;
  }
+ if(e.target.id==='nhFrom'||e.target.id==='nhTo'){
+  changeNH(e.target.id,e.target.value);return;
+ }
+ if(e.target.id==='nhOut'||e.target.id==='nhBack'){
+  nh[e.target.id==='nhOut'?'out':'back']=e.target.value;
+  fillMatrix();return;
+ }
  if(e.target.id==='sqOrigin'||e.target.id==='sqDest'){
   const [from,to]=sqZonePair(route),v=Number(e.target.value);
   changeSQRoute(e.target.id==='sqOrigin'?sqZoneIndex(v,to):sqZoneIndex(from,v),'#'+e.target.id);
@@ -735,6 +833,7 @@ $('#upgradeSheet').onclick=e=>{
  if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)e.target.close();
 };
 $('#panel').onclick=e=>{
+ if(e.target.closest('#nhSwap')){changeNH('nhSwap');return}
  const sq=e.target.closest('[data-sq],#sqSwap');
  if(sq){
   if(sq.id==='sqSwap'){
@@ -745,15 +844,23 @@ $('#panel').onclick=e=>{
   }
   return;
  }
- const action=e.target.closest('[data-origin],[data-code],[data-level],[data-up-help],[data-up-table]');
+ const action=e.target.closest('[data-origin],[data-code],[data-level],[data-up-help],[data-up-table],[data-nh-date]');
  if(!action)return;
  const data=action.dataset;
  if('upHelp' in data||'upTable' in data){openUpgradeDialog('upHelp' in data);return}
  if(action.getAttribute('aria-pressed')==='true')return;
+ if('nhDate' in data){
+  nh.byDate=true;draw();
+  $('#nhOut').focus({preventScroll:true});
+  return;
+ }
  let focus;
  if('origin' in data){originCabin=data.origin;booking='';focus='[data-origin]'}
  else if('code' in data){booking=data.code;focus='[data-code]'}
- else{level=Number(data.level);focus='[data-level]'}
+ else{
+  if(network==='own'&&content().chart?.ana)nh.byDate=false;
+  level=Number(data.level);focus='[data-level]';
+ }
  draw();remember();
  $('#panel '+focus+'[aria-pressed="true"]')?.focus({preventScroll:true});
 };
