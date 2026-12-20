@@ -238,6 +238,10 @@ function startGuide(guide, host=null){
       const label=p.label+(currentPlan(opt.value,day)?'':'（非適用期間）');
       if(opt.text!==label) opt.text=label;
     }
+    // Mirror the actual option after date-specific labels, deep links and resets.
+    for(const field of [airport,program]){
+      field.nextElementSibling.textContent=field.selectedOptions[0]?.text||'';
+    }
     const expired=id&&!currentPlan(id,day);
     $('guide').innerHTML=plan?'<p>'+(expired?'本期權益已不在適用期間，請查閱最新公告。':plan.applyUntil&&day>plan.applyUntil?'請依簡訊及電子卡顯示的期限確認可用日期。':plan.tip)+
       (plan.until?' <b>'+validTime(plan)+'</b>':'')+' '+(id==='vac'?link('vipVisa','聖保羅條款')+' '+link('vipEze','布宜諾斯艾利斯條款'):link(plan.terms,'官方說明'))+(id==='vca'?' '+link('vac.ca.list','查完整名錄'):'')+(id==='pp'?' '+link('at.1','美國運通條款'):'')+'</p>':

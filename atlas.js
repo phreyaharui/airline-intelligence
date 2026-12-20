@@ -295,11 +295,14 @@ function airportLabel(code){
 function airportOptions(codes,chosen){
  return codes.map(code=>'<option value="'+code+'" '+(code===chosen?'selected':'')+'>'+esc(airportLabel(code))+'</option>').join('');
 }
+function pickerValue(text){
+ return '<span class="pickerValue" aria-hidden="true">'+esc(text)+'</span>';
+}
 function airportPicker(id,codes,chosen,global=false,notices=[]){
  return '<label class="airportPick">'+icon('pin')+'<select id="'+id+'" aria-label="'+(global?'依機場查貴賓室':'選擇貴賓室機場')+'">'+
  (global?'<option value="">全部機場</option>':'')+airportOptions(codes,chosen)+
  (notices.length?'<optgroup label="服務說明（未列入館別）">'+airportOptions(notices,chosen)+'</optgroup>':'')+'</select>'+
- (global?'<span class="airportValue" aria-hidden="true">'+(chosen?esc(airportLabel(chosen)):'全部機場')+'</span>':'')+
+ pickerValue(chosen?airportLabel(chosen):'全部機場')+
  icon('down')+'</label>';
 }
 function loungeSearchHeader(onlyNotices){
@@ -577,7 +580,8 @@ function creditHeader(rows,q){
  const opts=Object.entries(creditPrograms).filter(([id])=>earningRules.some(r=>r.to===id)).sort((a,b)=>collator.compare(a[1],b[1])).map(([id,name])=>
   '<option value="'+id+'"'+(creditTarget===id?' selected':'')+'>'+esc(name)+'</option>').join('');
  return '<div class="creditTools"><label for="creditTarget">累積到</label><span class="airportPick">'+icon('card')+
-  '<select id="creditTarget"><option value="">全部會員計畫</option>'+opts+'</select>'+icon('down')+'</span>'+
+  '<select id="creditTarget"><option value="">全部會員計畫</option>'+opts+'</select>'+
+  pickerValue(creditPrograms[creditTarget]||'全部會員計畫')+icon('down')+'</span>'+
   '<span class="creditCount" role="status">'+count+' 組累積規則</span></div>'+
   '<p class="creditHint">'+creditIntro+creditTerms+'</p>';
 }

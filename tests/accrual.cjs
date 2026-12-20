@@ -67,6 +67,7 @@ for (const id of programs) {
   const expected = selected(r => r.to === id);
   assert.deepEqual(search('', id), expected, id);
   const labels = run('[creditPrograms["' + id + '"], profileById.get("' + id + '").program.name]');
+  assert.ok(html().includes(run('pickerValue(creditPrograms[creditTarget])')), id);
   for (const label of labels) assert.deepEqual(search(label), expected, label);
 }
 for (const scope of ['跨聯盟', '共用計畫']) {
@@ -242,6 +243,7 @@ run('showMemberBags=false');
   const picker = code => run('airportPicker("airportFilter", ["TPE","OTP"], '+JSON.stringify(code)+', true)');
   assert.match(picker(''), /<option value="">全部機場<\/option>/);
   assert.match(picker(''), /aria-hidden="true">全部機場<\/span>/);
+  assert.ok(run('airportPicker("chooseStation", ["OTP"], "OTP").includes(pickerValue(airportLabel("OTP")))'));
   for (const code of ['TPE','OTP']) {
     const markup = picker(code);
     const label = markup.match(/selected>([^<]+)<\/option>/)[1];

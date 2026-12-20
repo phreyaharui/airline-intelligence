@@ -575,15 +575,14 @@ a.awardRow{color:var(--navy);text-decoration:none;grid-template-columns:50px min
 .stationBar,.inStation{display:flex;align-items:center;gap:8px 17px;line-height:1.6;color:#4d6581;font-size:.91rem;margin:4px 0 16px}
 .stationBar{flex-wrap:wrap}
 .airportPick{position:relative;display:inline-flex;align-items:center;min-width:0;max-width:100%;font-weight:600;color:#214d86}
-.airportPick select{appearance:none;width:100%;max-width:100%;min-height:44px;border-radius:10px;border:1px solid #c5d7ec;background:white;padding:9px 34px 9px 40px;line-height:1.42;font-size:.97rem;text-overflow:ellipsis}
 .airportPick .ic{position:absolute;left:13px;width:18px;height:18px;color:#1b5fc4;pointer-events:none}
 .airportPick .ic.down{left:auto;right:12px;width:16px;height:16px;color:#527298}
 .stationBar .airportPick{flex:0 1 18rem}
-/* Keep the native picker, but let the displayed airport name wrap on narrow screens. */
-#airportFilter{position:absolute;inset:0;height:100%;opacity:0;z-index:1}
-.airportValue{display:flex;align-items:center;width:100%;min-height:44px;padding:9px 34px 9px 40px;border:1px solid #c5d7ec;border-radius:10px;background:#fff;color:#334967;font-size:1rem;line-height:1.42;overflow-wrap:anywhere;text-wrap:balance}
-#airportFilter:focus-visible+.airportValue{outline:3px solid #487cec;outline-offset:2px}
-#airportFilter:hover+.airportValue{border-color:#799cc8}
+/* Keep the native picker and wrap the selected label without shrinking the text. */
+.airportPick select{position:absolute;inset:0;width:100%;min-width:0;height:100%;font-size:1rem;appearance:none;opacity:0;z-index:1}
+.pickerValue{display:flex;align-items:center;width:100%;min-width:0;word-break:keep-all;min-height:44px;padding:9px 34px 9px 40px;border:1px solid #c5d7ec;border-radius:10px;background:#fff;color:#334967;font-size:1rem;line-height:1.42;overflow-wrap:anywhere;text-wrap:balance}
+.airportPick select:focus-visible+.pickerValue{outline:3px solid #487cec;outline-offset:2px}
+.airportPick select:hover+.pickerValue{border-color:#799cc8}
 .stationJump{display:inline-flex;justify-content:flex-start;align-items:center;max-width:100%;gap:7px;color:#1556b4;border-radius:9px;margin-top:12px;padding:9px 12px;background:#eef5ff;font-size:.92rem;font-weight:600;line-height:1.4;text-align:left;overflow-wrap:anywhere}
 .stationJump .ic{width:17px;height:17px}.stationJump .down{transform:rotate(-90deg);width:14px;height:14px}
 .stationJump:hover{background:#e0edff}.noRoom{display:block;margin-top:10px;color:#556e8d;font-size:.89rem}
@@ -655,7 +654,6 @@ a.awardRow{color:var(--navy);text-decoration:none;grid-template-columns:50px min
  .roomCard .roomTitle{font-size:1rem}
  .guestRows{font-size:.89rem}
  .guestRows th,.guestRows td{padding:8px}
- .airportPick select{font-size:1rem}
  .inStation{gap:10px;margin-bottom:10px}
  .polarisStrip{padding:12px}
  .polarisStrip button{font-size:.83rem}
@@ -790,7 +788,7 @@ a.awardRow{color:var(--navy);text-decoration:none;grid-template-columns:50px min
 .creditTitle strong{font-size:1rem;overflow-wrap:anywhere;min-width:0}
 .creditAlliance{color:#51667f;font-size:.875rem}
 .creditLine p,.pane .creditLine p{margin:6px 0 0;line-height:1.76;font-size:1rem;color:#354f6c;overflow-wrap:anywhere}
-.creditLimit{margin-right:8px;font-size:.875rem}
+.creditLimit{max-width:calc(100% - 8px);margin-right:8px;white-space:normal;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance;font-size:.875rem}
 .creditLine a{white-space:nowrap;font-size:.9rem;font-weight:550;text-underline-offset:3px}
 .creditDetails .creditLine{margin-inline:15px;padding-top:8px}
 .creditDetails .creditHint{margin:12px 15px;font-size:.875rem}
@@ -808,7 +806,6 @@ a.awardRow{color:var(--navy);text-decoration:none;grid-template-columns:50px min
 @media(max-width:420px){
  .controls .heading{flex-wrap:wrap;column-gap:7px;row-gap:2px}
  .controls .heading h2{white-space:nowrap}
- .creditTools .airportPick select{font-size:1rem}
 }
 
 /* Show where a flight can be credited before opening its airline profile. */
@@ -873,7 +870,6 @@ a.awardRow{color:var(--navy);text-decoration:none;grid-template-columns:50px min
 .earnPending+.entry{border-top:1px solid #e8edf4}
 .earnTerms>div a+a{margin-left:3px}
 .creditTools .airportPick{min-width:0;max-width:100%}
-.creditTools select{width:100%;text-overflow:ellipsis}
 .earnCaption .creditBadge{flex:none}
 .earnWhen{overflow-wrap:anywhere}
 @media(max-width:660px){.list>.earnPending{margin-inline:14px}.earnCaption{flex-wrap:wrap}}
@@ -989,7 +985,7 @@ body:has(#filterSheet[open]){overflow:hidden}
  .catalogSwitch:has(.rosterSwitch) .memberSwitch button{padding-inline:clamp(3px,calc(8vw - 22px),10px)}
 }
 @media(max-width:374px){
- .stationBar:has(.rosterSwitch) .airportValue{padding-inline:27px 23px}
+ .stationBar:has(.rosterSwitch) .pickerValue{padding-inline:27px 23px}
  .stationBar:has(.rosterSwitch) .airportPick .ic{left:6px;width:15px}
  .stationBar:has(.rosterSwitch) .airportPick .down{left:auto;right:5px}
 }

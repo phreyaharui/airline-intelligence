@@ -28,13 +28,15 @@ h1{font-size:clamp(2.28rem,4vw,2.95rem);line-height:1.36;margin:5px 0;letter-spa
 .filters{padding:20px 24px 15px;box-shadow:0 4px 16px #21467909}
 .fields{display:grid;grid-template-columns:.94fr 1.1fr 1fr;gap:18px}
 label{font-size:.88rem;font-weight:650;color:#405b7e;min-width:0}
-select,input{display:block;width:100%;border-radius:10px;height:47px;padding:0 12px;border:1px solid #c9d7e9;background-color:white;font-size:1rem;font-weight:500;margin:6px 0 0;color:var(--ink);text-overflow:ellipsis}
-select{padding-right:30px;appearance:none;background-image:linear-gradient(45deg,transparent 50%,#48658c 50%),linear-gradient(135deg,#48658c 50%,transparent 50%);background-position:calc(100% - 18px) center,calc(100% - 12px) center;background-repeat:no-repeat;background-size:6px 6px}
-select:focus,input:focus{outline:2px solid #356ed9;outline-offset:1px}
+input,.choiceValue{display:block;width:100%;border-radius:10px;min-height:47px;padding:0 12px;border:1px solid #c9d7e9;background-color:white;font-size:1rem;font-weight:500;margin:6px 0 0;color:var(--ink)}
+.cardChoice{display:block;position:relative}
+.cardChoice select{position:absolute;inset:0;width:100%;min-width:0;height:100%;font-size:1rem;appearance:none;opacity:0}
+.choiceValue{display:flex;align-items:center;padding:8px 30px 8px 12px;line-height:1.4;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance;background-image:linear-gradient(45deg,transparent 50%,#48658c 50%),linear-gradient(135deg,#48658c 50%,transparent 50%);background-position:calc(100% - 18px) center,calc(100% - 12px) center;background-repeat:no-repeat;background-size:6px 6px}
+.cardChoice select:focus-visible+.choiceValue,input:focus{outline:2px solid #356ed9;outline-offset:1px}
 .query span{display:block;position:relative}
 .query svg,.line svg,article summary svg{flex:none;width:18px;height:18px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none}
 .query svg{position:absolute;top:14px;left:14px;color:#48658c;width:20px;height:20px}
-input{padding-left:41px;appearance:none}
+input{padding-left:41px;appearance:none;text-overflow:ellipsis}
 input::placeholder{opacity:1;color:#657792}
 .facets,.links,.tags{flex-wrap:wrap}
 .facets{gap:6px;margin-top:14px}
@@ -102,7 +104,7 @@ footer .wrap{gap:6px;padding:23px 0;flex-wrap:wrap}
  .intro{padding-bottom:13px}.intro p{max-width:11em;line-height:1.5;font-size:.85rem}
  h1{font-size:clamp(1.5rem,6.8vw,2rem);margin:4px 0}
  .fields{grid-template-columns:1fr;gap:10px}.query{grid-column:auto;font-size:0}
- .filters{padding:13px 14px 10px}.query input{margin-top:1px}input,select{height:44px;margin-top:3px}
+ .filters{padding:13px 14px 10px}.query input{margin-top:1px}input,.choiceValue{min-height:44px;margin-top:3px}
  .query svg{top:12px}.meta{display:block}.meta span{display:block}
  #guide,.help{font-size:.86rem}#guide{margin-top:11px}
  .facets{margin-top:12px}.facets button{padding:5px 13px}
@@ -115,6 +117,7 @@ footer .wrap{gap:6px;padding:23px 0;flex-wrap:wrap}
  .panorama{height:120px}.intro p{font-size:.82rem;max-width:10em}.intro{padding-bottom:0}
 }
 @media(max-width:365px){
+ .query input::placeholder{font-size:min(1rem,5.5vw)}
  .art{height:98px;right:-23%}.panorama{height:108px}.back{font-size:.79rem}.brand{font-size:1.06rem}.brand img{width:26px;height:26px}
  article{padding:14px 12px 0}.tag{font-size:.785rem;padding:4px 6px}
 }
