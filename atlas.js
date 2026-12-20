@@ -45,7 +45,7 @@ let section=deepLink?'all':regionalStart?'regional':params.get('group')==='indie
 let topic=Math.max(0,['membership','baggage','lounge','brand'].indexOf(requested));
 let brandView=deepLink?.category==='past'||(!deepLink&&!regionalStart&&params.get('view')==='archive')?'past':'live';
 if(legacyOperator||localOnlyIds.has(linkKey)||brandView==='past'||params.get('view')==='brief')topic=3;
-if(deepLink&&(introOnly(deepLink)||(deepLink.category&&(topic!==0||!deepLink.program))))topic=3;
+if(deepLink&&topic!==1&&topic!==2&&(introOnly(deepLink)||(deepLink.category&&(topic!==0||!deepLink.program))))topic=3;
 let memberView=requested==='cross'||params.get('view')==='cross'?'cross':
  requested==='upgrade'||params.get('view')==='upgrade'?'upgrade':'program';
 let creditTarget='';
@@ -191,18 +191,20 @@ function upgradeTerms(grid){
 }
 // Airport and carrier are independent. An airport match never confers lounge access.
 const {airports,records:loungesByCarrier,links:loungeRefs}=loungeGuide;
+const bagCarriers=directoryBrands.filter(a=>travel[a.id]||serviceNotes[a.id]);
+const loungeCarriers=directoryBrands.filter(a=>loungeSections.has(a.id)||serviceNotes[a.id]?.access);
 const roomList=id=>loungesByCarrier[id]?.stations||[];
 const stationCodes=id=>[...new Set(roomList(id).map(r=>r.code))];
 const stationParam=(params.get('airport')||'').toUpperCase();
 let selectedAirport=Object.hasOwn(airports,stationParam)?stationParam:'',airport=selectedAirport;
-if(airport&&!legacyOperator&&!localOnlyIds.has(linkKey)&&(!deepLink||(!introOnly(deepLink)&&!deepLink.category)))topic=2;
+if(airport&&!legacyOperator&&!localOnlyIds.has(linkKey)&&(!deepLink||loungeCarriers.includes(deepLink)))topic=2;
 const roomTerms=r=>terms([r.code,airports[r.code],r.name,r.kind,r.area,
  r.name.startsWith('United Polaris')?'United Polaris Lounge':'',r.name.includes('SilverKris')?'銀刃':'',r.name.includes('Sakura')?'櫻花':'',r.name.includes('Flagship Lounge')?'旗艦':'',
  /Plaza Premium|環亞/.test(r.name)?'Plaza Premium 環亞':''].join(' '));
 const airportRank=['TPE','TSA','KHH','RMQ','HKG','NRT','HND','KIX','ICN','SIN','BKK','LAX','SFO','LHR'];
 const sortAirport=(a,b)=>(airportRank.indexOf(a)+1||100)-(airportRank.indexOf(b)+1||100)||a.localeCompare(b);
-const airportCodes=Object.keys(airports).filter(code=>listedAirlines.some(a=>!introOnly(a)&&stationCodes(a.id).includes(code))).sort(sortAirport);
-const airportShortNames={桃園:'TPE',台灣桃園:'TPE',台北桃園:'TPE',松山:'TSA',台北松山:'TSA',高雄:'KHH',小港:'KHH',台中:'RMQ',關西:'KIX',成田:'NRT',羽田:'HND',仁川:'ICN',新千歲:'CTS',樟宜:'SIN',曼谷:'BKK',希斯洛:'LHR',紐華克:'EWR',歐海爾:'ORD',雅加達:'CGK',戴高樂:'CDG'};
+const airportCodes=Object.keys(airports).filter(code=>loungeCarriers.some(a=>stationCodes(a.id).includes(code))).sort(sortAirport);
+const airportShortNames={桃園:'TPE',台灣桃園:'TPE',台北桃園:'TPE',松山:'TSA',台北松山:'TSA',台灣松山:'TSA',台灣台北松山:'TSA',日本松山:'MYJ',高雄:'KHH',小港:'KHH',台中:'RMQ',關西:'KIX',成田:'NRT',羽田:'HND',仁川:'ICN',新千歲:'CTS',樟宜:'SIN',曼谷:'BKK',希斯洛:'LHR',紐華克:'EWR',歐海爾:'ORD',雅加達:'CGK',戴高樂:'CDG'};
 const airportByName=new Map(airportCodes.map(code=>[terms(airports[code]),code]));
 const airportFromQuery=q=>{
  q=q.replace(/(?:國際)?機場$/,'').trim();
@@ -212,7 +214,7 @@ const airportFromQuery=q=>{
  return airportByName.get(q)||'';
 };
 function matchAirport(q){
- const value=q.replace(/\s+lounge$/,'').replace(/\s+/g,' ');
+ const value=q.replace(/\s+lounge$/,'').replace(/\s*(?:航空公司)?(?:聯合|環亞(?:機場)?)$/,'').trim().replace(/\s+/g,' ');
  const direct=airportFromQuery(value);
  if(direct)return {code:direct,rest:''};
  // Require two complete names or codes. Both Chinese and multi-word
@@ -229,7 +231,7 @@ function matchAirport(q){
    if(!code)continue;
    // An ambiguous abbreviation should not pick an arbitrary airport.
    if(found&&(found.code!==code||found.rest!==rest)){
-    const listed=(c,name)=>serviceCarriers.some(a=>stationCodes(a.id).includes(c)&&identityFields(a).includes(name));
+    const listed=(c,name)=>loungeCarriers.some(a=>stationCodes(a.id).includes(c)&&identityFields(a).includes(name));
     const current=listed(code,rest),previous=listed(found.code,found.rest);
     if(current===previous)return miss;
     if(previous)continue;
@@ -249,7 +251,7 @@ function airportPicker(id,codes,chosen,global=false){
 }
 function loungeSearchHeader(){
  return topicControls(airportPicker('airportFilter',airportCodes,airport,true),
-  airport?'顯示已核對的航空公司及館別。按航空公司查看資格和攜伴限制。':'點航空公司查入場資格與攜伴規定，或選機場查館別。','stationBar');
+  airport?'顯示已核對的航空公司及館別。按航空公司查看資格和攜伴限制。':'選機場查指定館別。「機場另購」須自行付費，不代表機票含入場。','stationBar');
 }
 function queryRooms(id){
  const rows=roomList(id);
@@ -265,15 +267,17 @@ function queryRooms(id){
 function roomHeading(r){return '<span class="roomKind" data-kind="'+r.kind+'">'+r.kind+'</span><b>'+esc(r.name)+'</b>'}
 function loungeShortcut(a){
  const codes=stationCodes(a.id);
+ if(!codes.length&&serviceNotes[a.id])return '';
  if(!codes.length)return '<span class="noRoom">館別請查航空公司公告</span>';
  const best=queryRooms(a.id)[0];
  return '<button type="button" class="stationJump" data-station="'+(best?.code||codes[0])+'" aria-haspopup="dialog">'+icon('pin')+
  (best?esc(best.code+' · '+best.name):'各地貴賓室 · '+codes.length+' 座機場')+icon('down')+'</button>';
 }
 function airportRow(a){
- const rows=roomList(a.id).filter(r=>r.code===airport);
+ const name=matchAirport(queryInfo().q).code?queryInfo().q.match(/(聯合|環亞)(?:機場)?$/)?.[1]:null;
+ const rows=roomList(a.id).filter(r=>r.code===airport&&(!name||roomTerms(r).includes(name)));
  return '<section class="loungeEntry airportRow" data-code="'+a.id+'" data-station="'+airport+'">'+
- '<button type="button" class="loungeHeading" aria-haspopup="dialog" aria-label="查看'+esc(a.zh+airports[airport])+'貴賓室">'+tail(a)+
+ '<button type="button" class="loungeHeading" aria-haspopup="dialog" aria-label="查看'+esc(a.zh+airports[airport])+'貴賓室">'+indexMark(a)+
  '<span class="loungeTitle"><b>'+esc(a.zh)+' <span class="bagCode">'+esc(a.code)+'</span></b><span>'+esc(airport+' · '+airports[airport])+'</span></span>'+
  '<span class="open">'+icon('add')+'</span></button><div class="stationPreview">'+rows.map(r=>
  '<div><div class="roomTitle">'+roomHeading(r)+'</div><span class="where">'+esc(r.area||airports[r.code])+'</span></div>').join('')+'</div></section>';
@@ -329,10 +333,11 @@ function stationPanel(id,initial){
  '<a target="_blank" rel="noopener noreferrer" href="'+esc(loungeRefs[guide][1])+'">'+esc(loungeRefs[guide][0])+' ↗</a></div>';
 }
 function stationView(id,pick){
+ if(serviceNotes[id]&&!stationCodes(id).length)return lounges(id);
  const codes=stationCodes(id),initial=codes.includes(pick)?pick:codes[0];
  const mode=!!pick&&codes.includes(pick);
  const switcher='<div class="bagSwitch stationSwitch" role="group" aria-label="貴賓室查詢方式">'+
- [['benefits','卡別與艙等'],['airports','各地貴賓室']].map(([view,label],i)=>'<button type="button" data-lounge-view="'+view+'" aria-pressed="'+(!!i===mode)+'" aria-controls="lounge-'+view+'">'+label+'</button>').join('')+'</div>';
+ [['benefits',serviceNotes[id]?'入場條件':'卡別與艙等'],['airports','各地貴賓室']].map(([view,label],i)=>'<button type="button" data-lounge-view="'+view+'" aria-pressed="'+(!!i===mode)+'" aria-controls="lounge-'+view+'">'+label+'</button>').join('')+'</div>';
  return (codes.length?switcher:'')+'<div id="lounge-benefits" '+(mode?'hidden':'')+'>'+lounges(id)+'</div>'+
  '<div id="lounge-airports" '+(!mode&&codes.length?'hidden':'')+'>'+stationPanel(id,initial)+'</div>';
 }
@@ -605,12 +610,22 @@ function familyOpen(id){
 
 const brandScope=()=>topic===3&&brandView==='past';
 const activeList=()=>topic===3?directoryBrands:
+  topic===1?(showMemberBags?listedAirlines:bagCarriers):topic===2?loungeCarriers:
   creditMode()?creditCarriers:
   topic===0&&memberView==='program'&&!queryInfo().award?programCarriers:serviceCarriers;
 const mainPort=a=>a.category?a.port:[a.port,a.airport].filter(Boolean).join(' · ');
 const needsDirectoryProfile=a=>Boolean(a.category)||introOnly(a);
 const identityFields=a=>[a.zh,a.en,a.code,a.icao,a.display,...(a.aliases||'').split(' '),...(shortNames[a.id]||'').split(' ')].filter(Boolean).map(terms);
-const stationCarriers=new Set(listedAirlines.flatMap(identityFields));
+for(const a of directoryBrands){
+ const note=serviceNotes[a.id];
+ if(!note)continue;
+ travelTerms.set(a.id,[
+  terms([...identityFields(a),a.country,regions[a.country],a.port,a.program?.name].join(' ')),
+  terms([...note.summary,'行李額度 手提行李 託運行李 baggage carry-on'].join(' ')),
+  terms([note.label,note.access,note.guest,...roomList(a.id).map(roomTerms),'貴賓室 攜伴 lounge'].join(' '))
+ ]);
+}
+const stationCarriers=new Set(loungeCarriers.flatMap(identityFields));
 const maxTextLength=items=>Math.max(...Array.from(items,item=>item.length));
 const longestStationQuery=maxTextLength(stationCarriers)+
  maxTextLength([...airportByName.keys(),...Object.keys(airportShortNames),...airportCodes])+' 國際機場 '.length;
@@ -653,7 +668,7 @@ function findRows(){
  if(creditMode())return creditCarriers.filter(a=>matchGroup(a,section)&&
   (!sel.value||a.country.split('／').includes(sel.value))&&creditMatches(a,q).length);
  const queried=directBrand(q);
- if(queried&&introOnly(queried)&&identityFields(queried).includes(q))return [];
+ if(topic===0&&queried&&introOnly(queried)&&identityFields(queried).includes(q))return [];
  if(formerOperators.has(q.toUpperCase()))return [];
  const rows=serviceRows();
  if(topic!==0||award||memberView==='upgrade')return rows;
@@ -738,13 +753,14 @@ function directoryRow(a){
 function profileUpdated(id){
  const a=profileById.get(id);
  let date=a.reviewed||'2026-12-18';
+ if(date<'2026-12-20'&&(serviceNotes[id]||['B7','AE','EN','JL','NH','BR','MU'].includes(id)))date='2026-12-20';
  for(const r of earningRules){
   if(r.reviewed>date&&(r.fly===id||accountKey(profileById.get(r.to))===accountKey(a)))date=r.reviewed;
  }
  for(const part of loungeSections.get(id)||[])if(part.reviewed>date)date=part.reviewed;
  return date.replaceAll('-','.');
 }
-function directoryProfile(a){
+function directoryProfile(a,place){
  const b=regionalIntroductions[a.id],simple=introOnly(a),group=findGroup(primary(a))||archiveGroup;
  const title='<div class="profile"><div class="brandName"><h2 id="modalTitle">'+esc(a.zh)+'</h2><p lang="en">'+esc(a.en)+'</p></div>'+
   (a.category?indexMark(a):brandMark(a))+'</div>';
@@ -756,8 +772,21 @@ function directoryProfile(a){
  const service=a.service&&!simple?'<section class="programIntro"><h3>'+esc(a.service[0])+'</h3><p>'+esc(a.service[1])+'</p></section>':'';
  const history=a.history?'<ol class="timeline">'+a.history.map(([year,line])=>'<li><time>'+esc(year)+'</time><p>'+esc(line)+'</p></li>').join('')+'</ol>':'';
  const follow=a.id==='OZ'?'<a class="nextBrand" href="?topic=brand&amp;airline=KE">查看大韓航空 →</a>':'';
- popup('<div class="profileDock">'+title+'</div><div class="pane directoryPane">'+info+(topic===0?plan+intro:intro+plan)+creditDetails(a,creditMode())+service+follow+history+
-  refs([...(b?.sources||[]),...a.sources],'資料來源')+'</div><p class="asof">資料更新　'+profileUpdated(a.id)+'</p>');
+ const overview=info+(topic===0?plan+intro:intro+plan)+creditDetails(a,creditMode())+service+follow+history+
+  refs([...(b?.sources||[]),...a.sources],'資料來源');
+ const date='<p class="asof">資料更新　'+profileUpdated(a.id)+'</p>';
+ if(!bagCarriers.includes(a)&&!loungeCarriers.includes(a)){
+  popup('<div class="profileDock">'+title+'</div><div class="pane directoryPane">'+overview+'</div>'+date);
+  return;
+ }
+ const pages=[[4,plan?'品牌與會員':'基本資料',overview]];
+ if(bagCarriers.includes(a))pages.push([1,'行李額度',bags(a,topic===1&&showMemberBags)]);
+ if(loungeCarriers.includes(a))pages.push([2,'貴賓室',stationView(a.id,place)]);
+ const initial=pages.some(([i])=>i===topic)?topic:4;
+ const tabs=pages.map(([i,label])=>'<button type="button" aria-controls="panel'+i+'" aria-pressed="'+(i===initial)+'" data-index="'+i+'">'+label+'</button>').join('');
+ const panes=pages.map(([i,,panel])=>'<div class="pane'+(i===4?' directoryPane':'')+'" id="panel'+i+'" '+(i===initial?'':'hidden')+'>'+panel+'</div>').join('');
+ popup('<div class="profileDock">'+title+'<div class="tabs" role="group" aria-label="航空公司資訊">'+tabs+'</div></div>'+panes+date);
+ if(loungeCarriers.includes(a))attachStations(a.id);
 }
 function chooseBrandView(key){
  brandView=key;expandedGroups.clear();closed.clear();
@@ -780,25 +809,30 @@ function serviceRows(){
  const raw=queryInfo().q,geo=sel.value;
  const station=topic===2?matchAirport(raw):null;
  const q=station?.rest??raw;
- const base=serviceCarriers.filter(a=>matchGroup(a,section)&&(!geo||a.country.split('／').includes(geo))&&
+ const pool=topic===1||topic===2?activeList():serviceCarriers;
+ const base=pool.filter(a=>matchGroup(a,section)&&(!geo||a.country.split('／').includes(geo))&&
   (topic!==2||!airport||stationCodes(a.id).includes(airport)));
+ if(station?.code){
+  const name=raw.match(/(聯合|環亞)(?:機場)?$/)?.[1];
+  return base.filter(a=>(!q||identityFields(a).includes(q))&&
+   (!name||roomList(a.id).some(r=>r.code===station.code&&roomTerms(r).includes(name))));
+ }
  if(!q)return base;
- if(station?.code)return base.filter(a=>identityFields(a).includes(q));
  if(topic===2&&q.length>1){
   const exactName=base.filter(a=>roomList(a.id).some(r=>(!airport||r.code===airport)&&(terms(r.name)===q||terms(r.name).startsWith(q+' 北極星'))));
   if(exactName.length)return exactName;
   const matching=base.filter(a=>roomList(a.id).some(r=>(!airport||r.code===airport)&&roomTerms(r).includes(q)));
   if(matching.length&&(nameHint.test(q)||q.startsWith('the ')||/lounge|club|貴賓室|旗艦|櫻花|銀刃/.test(q)))return matching;
  }
- if(q.startsWith('the ')&&listedAirlines.some(a=>travelTerms.get(a.id)[2].includes(q)))return base.filter(a=>travelTerms.get(a.id)[2].includes(q));
- const byIdentity=a=>[a.zh,a.en,a.code,a.icao,a.airport,...a.aliases.split(' '),...(shortNames[a.id]||'').split(' '),...a.country.split('／')].some(v=>terms(v)===q);
- if(listedAirlines.some(byIdentity))return base.filter(byIdentity);
- const exactProgram=base.filter(a=>terms(a.program.name)===q);
+ if(q.startsWith('the ')&&pool.some(a=>travelTerms.get(a.id)[2].includes(q)))return base.filter(a=>travelTerms.get(a.id)[2].includes(q));
+ const byIdentity=a=>identityFields(a).includes(q)||terms(a.airport||'')===q||a.country.split('／').some(country=>terms(country)===q);
+ if(pool.some(byIdentity))return base.filter(byIdentity);
+ const exactProgram=base.filter(a=>terms(a.program?.name||'')===q);
  if(exactProgram.length)return exactProgram;
  const phrase=base.filter(a=>travelTerms.get(a.id).some(field=>field.includes(q)));
  if(phrase.length&&q.includes(' '))return phrase;
  const parts=q.split(/\s+/);
- const code=parts.find(part=>part.length===2&&listedAirlines.some(a=>terms(a.code)===part));
+ const code=parts.find(part=>part.length===2&&pool.some(a=>terms(a.code)===part));
  return base.filter(a=>{
   if(code&&terms(a.code)!==code)return false;
   const fields=travelTerms.get(a.id);
@@ -830,7 +864,7 @@ function bagViews(){
  const tab=(key,label,on)=>'<button type="button" data-bagview="'+key+'" aria-pressed="'+on+'">'+label+'</button>';
  return topicControls('<div class="bagSwitch" role="group" aria-label="行李比較方式">'+
   tab('ticket','機票行李',!showMemberBags)+tab('member','會員行李',showMemberBags)+'</div>',
-  showMemberBags?memberBagGuide:'展開分類比較經濟艙額度，點航空公司查看各艙等規定。');
+  showMemberBags?memberBagGuide:'各列採代表票價或航線。點航空公司查看適用條件與來源。');
 }
 function gradeIndex(a,label){
  const names=tierScheme(a).cards.map(c=>c.name);
@@ -884,11 +918,11 @@ function baggageList(list,group){
  const cell=(heading,amount,detail)=>'<td><span class="narrowLabel" aria-hidden="true">'+heading+'</span>'+
   '<b>'+bagText(amount)+'</b><small>'+bagText(detail)+'</small></td>';
  const body=list.map(a=>{
-  const v=travel[a.id], [scope,hand,handInfo,hold,holdInfo]=v.summary;
+  const v=travel[a.id]||serviceNotes[a.id], [scope,hand,handInfo,hold,holdInfo]=v.summary;
   const warning=v.warning?'<span class="bagAlert">'+esc(v.warning)+'</span>':'';
   return '<tr data-code="'+a.id+'"><th scope="row">'+
    '<button type="button" class="bagAirline" aria-describedby="route-'+a.id+'" aria-haspopup="dialog" aria-label="查看'+esc(a.zh)+'行李額度">'+
-   tail(a)+'<span class="bagIdentity"><span class="bagTitle">'+esc(a.zh)+' <span class="bagCode">'+esc(a.code)+'</span></span>'+
+   indexMark(a)+'<span class="bagIdentity"><span class="bagTitle">'+esc(a.zh)+' <span class="bagCode">'+esc(a.code)+'</span></span>'+
    '<span class="bagRoute" id="route-'+a.id+'">'+esc(scope)+'</span></span><span class="open">'+icon('add')+'</span></button>'+warning+
    '</th>'+cell(carry,hand,handInfo)+cell(checked,hold,holdInfo)+'</tr>';
  }).join('');
@@ -911,6 +945,16 @@ function accessMatrix(rows,label,groups){
   bodies+'</table></div>';
 }
 function loungeTable(a,context){
+ const note=serviceNotes[a.id];
+ if(note){
+  const uid='policy-'+context+'-'+a.id;
+  const body='<p class="policyScope">'+esc(note.access)+'</p>'+
+   (note.guest?'<p class="loungeNote">'+esc(note.guest)+'</p>':'');
+  if(context==='card')return body;
+  return '<div class="policyStack"><div class="policyPart other">'+
+   '<button type="button" class="policyToggle" aria-expanded="false" aria-controls="'+uid+'"><strong>'+
+   esc(note.label||'入場條件')+'</strong>'+icon('down')+'</button><div class="policyBody" id="'+uid+'" hidden>'+body+'</div></div></div>';
+ }
  return '<div class="policyStack">'+loungeSections.get(a.id).map((part,i)=>{
   const uid='policy-'+context+'-'+a.id+'-'+i;
   const tag=part.network?'<span class="networkLabel">'+icon(part.icon)+esc(part.network)+'</span>':
@@ -939,7 +983,7 @@ function togglePolicy(e){
 function loungeEntry(a){
  if(airport)return airportRow(a);
  return '<section class="loungeEntry" data-code="'+a.id+'">'+
-  '<button type="button" aria-haspopup="dialog" class="loungeHeading" aria-label="查看'+esc(a.zh)+'貴賓室與攜伴規定">'+tail(a)+
+  '<button type="button" aria-haspopup="dialog" class="loungeHeading" aria-label="查看'+esc(a.zh)+'貴賓室與攜伴規定">'+indexMark(a)+
   '<span class="loungeTitle"><b>'+esc(a.zh)+' <span class="bagCode">'+esc(a.code)+'</span></b><span lang="en">'+esc(a.en)+'</span></span>'+
   '<span class="open">'+icon('add')+'</span></button>'+loungeTable(a,'list')+loungeShortcut(a)+'</section>';
 }
@@ -949,7 +993,7 @@ function awardLinks(a){
 }
 function row(a,award){
  if(creditMode())return creditEntry(a,queryInfo().q);
- if(topic===3||a.category)return directoryRow(a);
+ if(topic===3||topic===0&&a.category)return directoryRow(a);
  if(topic===0&&award){
   const label=a.awardMode==='info'?'會員服務說明':a.awardMode==='ticket'?'機票兌換方式':award==='ticket'?'免費票兌換':'座艙升等';
   if(a.awardMode)award='ticket';
@@ -1157,7 +1201,7 @@ input.oninput=()=>{
  if(match.code&&match.rest&&intent===null&&!brand)topic=2;
  if(intent===null&&brand){
   if(brand.category==='past'){topic=3;brandView='past'}
-  else if(needsDirectoryProfile(brand)&&!creditMode()&&(topic!==0||!brand.program||introOnly(brand)||memberView!=='program')){topic=3;brandView='live'}
+  else if(needsDirectoryProfile(brand)&&topic!==1&&topic!==2&&!creditMode()&&(topic!==0||!brand.program||introOnly(brand)||memberView!=='program')){topic=3;brandView='live'}
   else if(brandView==='past')brandView='live';
  }
  if(intent===null&&q&&topic===3&&section==='all'&&!brand){
@@ -1169,7 +1213,7 @@ input.oninput=()=>{
  if(upgrades)memberView='upgrade';
  if(intent!==null){topic=intent;brandView='live'}
  if(intent===null&&topic===3&&q&&!brand&&!brandSearch(directoryBrands,q).length&&!brandSearch(archivedBrands,q).length){
-  if(serviceCarriers.some(a=>travelTerms.get(a.id)[2].includes(q))&&q.length>2)topic=2;
+  if(loungeCarriers.some(a=>travelTerms.get(a.id)[2].includes(q))&&q.length>2)topic=2;
   else if(serviceCarriers.some(a=>travelTerms.get(a.id)[0].includes(q)))topic=0;
  }
  if(member)showMemberBags=true;
@@ -1350,6 +1394,15 @@ function bagSection(symbol,title,matrix,note,exception){
   benefitsTable(exception,'特定航段託運額度',bagText)+'</section>';
 }
 function bags(a,memberFirst=false){
+ const note=serviceNotes[a.id];
+ if(note){
+  const [scope,hand,handInfo,hold,holdInfo]=note.summary;
+  return '<article class="travelInfo baggage"><div class="scope">'+esc(scope)+'</div>'+
+   (note.warning?'<p class="review">'+esc(note.warning)+'</p>':'')+
+   bagSection('carry','手提行李',[['額度','適用條件'],[hand,handInfo]])+
+   bagSection('case','託運行李',[['額度','適用條件'],[hold,holdInfo]])+
+   '<p class="travelNote">以票面航段和票價為準。共掛航班另查實際承運航空公司的手提規定。</p></article>'+travelLinks(note.bagSources);
+ }
  const v=travel[a.id];
  const carry=[['適用項目','件數與限制'],...v.cabin];
  const general='<div class="scope">'+esc(v.scope)+'</div>'+
@@ -1362,7 +1415,9 @@ function bags(a,memberFirst=false){
   '聯程或共掛班號請核對電子機票的託運額度，手提行李另查實際承運航空公司的規定。</p></article>'+travelLinks(links);
 }
 function lounges(id){
- const a=airlines.find(item=>item.id===id);
+ const a=profileById.get(id),note=serviceNotes[id];
+ if(note)return '<article class="travelInfo lounge"><h3>'+esc(note.label||'入場條件')+'</h3>'+loungeTable(a,'card')+
+  '<p class="travelNote">出發前請核對航班、航廈與當日服務。未列攜伴名額時，請另查同行者資格。</p></article>'+travelLinks(note.loungeSources);
  const refs=[...travel[id].loungeSources,...loungeSections.get(id).flatMap(part=>part.sources||[])];
  const unique=[...new Map(refs.map(r=>[r[1],r])).values()];
  return '<article class="travelInfo lounge">'+loungeTable(a,'card')+
@@ -1370,7 +1425,7 @@ function lounges(id){
 }
 function openAirline(id,place=''){
  const a=profileById.get(id);if(!a)return;
- if(needsDirectoryProfile(a))return directoryProfile(a);
+ if(needsDirectoryProfile(a))return directoryProfile(a,place);
  const p=a.program;
  const title='<div class="profile"><div class="brandName"><h2 id="modalTitle">'+esc(a.zh)+'</h2><p lang="en">'+esc(a.en)+'</p></div>'+brandMark(a)+'</div>';
  const facts=[['國家／地區',a.country],['三大聯盟',a.relation||(a.alliance?findGroup(a.alliance).name:'未加入')],[a.id==='QL'||a.id==='HA'?'訂位班號':'IATA 代碼',a.code],['ICAO 代碼',a.icao],['代表機場',a.port+' · '+a.airport],['分類',a.regional?(a.id==='QL'?'區域營運品牌':'區域航空'):a.lcc?'低成本航空':a.alliance?'聯盟成員':'獨立航空']];
@@ -1420,7 +1475,7 @@ dlg.addEventListener('click',ev=>{
  dlg.querySelectorAll('[data-index]').forEach(b=>{b.setAttribute('aria-pressed',String(b===tab));$('#'+b.getAttribute('aria-controls')).hidden=b!==tab});
  dlg.scrollTop=0
 });
-$('#help').onclick=()=>popup('<h2 id="modalTitle">圖鑑使用說明 · 1.0</h2><p class="lead">目前收錄 '+directoryBrands.length+' 筆現役航空公司與營運品牌，另有 '+archivedBrands.length+' 筆停航與歷史資料。收錄筆數會隨查詢主題改變。</p><article><p>出發前請用票面航線、訂位艙等和實際承運航空公司核對最新規定。標示「待確認」的資料僅供參考。</p><h3>分類和計數</h3><p>四個主題都依聯盟與航空類型分類，預設收合。點分類標題即可展開。「名單速覽」可左右滑動，點航空公司就能查看目前主題的資料。點右側「全部」可查看該分類的完整名單。搜尋或選擇國家時會自動展開符合的分類。圖鑑選列國際客運航空與各國主要區域航空。單純接駁或只服務少數地方的業者不另列品牌。查詢 KLM Cityhopper、QantasLink 或日本空中通勤，可在所屬航空公司的「基本資料」確認承運關係。</p><p>「簡介」標記代表僅提供航網與沿革。會員、行李與貴賓室分頁只顯示已整理該項資訊的航空公司。寰宇一家將阿拉斯加與夏威夷航空合列為一個成員，圖鑑分列兩個品牌。</p><h3>機尾與標誌</h3><p>已有圖源的品牌以尾翼圖顯示代表塗裝，其餘在速覽列顯示代碼，展開分類後使用分類圖示。不同年代、機型和彩繪機可能有別。點開「基本資料」可查看辨識特徵與圖源。各品牌標誌僅供辨識，權利歸原權利人所有。圖鑑與航空公司無隸屬或贊助關係。 <a href="marks/credits.html" target="_blank" rel="noopener noreferrer">圖繪與來源</a></p><h3>行李與貴賓室</h3><p>切換到「行李額度」，可選「機票行李」比較經濟艙票價，或選「會員行李」對照各卡級的禮遇。「+」是額外增加的額度，「共」已包含原票行李。點選航空公司，可按艙等、票種或航線查閱詳細表格、會員禮遇和來源。行李採各家代表航線與常見票種，計件時每件分別限重，計重時以可託運的總重量為準。「貴賓室」第一張表列出航空公司的卡別、艙等及指定外站禮遇。聯盟成員另有第二張表，同一聯盟共用相同的入場與攜伴規則，例外另列。自營館也可能接受聯盟會籍，指定外站也可能使用聯盟館，請依實際入場資格查閱。貴賓室表格預設收合。點標題可分別展開，再點一次即可收合。點機場代碼可查看當站規定。選擇出發機場可查各航空的指定館別，點進「各地貴賓室」可核對位置、資格及來源。自營、夥伴、聯盟、合約與付費館分開列示。未列出的館別仍可洽航空公司確認。攜伴人數不含會員本人，未列明的人數請向航空公司確認。</p><h3>會員制度</h3><p>選「升等門檻」可按航空公司對照各卡級的升等條件，也可以搜尋「長榮升等」。表中「—」代表該項不適用。點開航空公司後，選擇目標卡級即可標示對應的升等與行李額度。展開「會員行李額度」可對照各卡級的額度，展開「貴賓室與攜伴資格」可查入場條件。卡面與配色為圖鑑示意設計。搜尋 Flying Blue 或鳳凰知音可找出共用計畫的航空公司。各頁列出主要晉級途徑，續卡、貴賓室與行李規則依承運人、票價和會員所在地而異。購票前可從頁末來源查閱最新條款。</p><h3>夥伴哩程累積</h3><p>在「品牌圖鑑」或「會員計畫」找到搭乘的航空公司，點計畫名稱可在原處查看航線、班號及艙等限制。每一航段限選一個計畫。「跨聯盟」指兩家航空分屬不同聯盟。「航空夥伴」也包含獨立航空的合作。「共用計畫」代表共用一個會員帳戶。持有會員卡想反查時，展開「哪些航班能累積到…」。要比較多家航空可切換到「夥伴累積」，也能搜尋「星宇 夥伴」或「跨聯盟」。輸入「GA → SQ」或「GA SQ」，第一個代碼是執飛航空，第二個是要累積的會員計畫所屬航空。未列出的組合請向會員計畫確認。</p><h3>哩程兌換</h3><p>從頁首進入「哩程兌換」，選擇航空公司後，切換「座艙升等」或「免費票兌換」。可按原票子艙等篩選升等方式，酬賓票代碼另列在兌換頁。也可以搜尋「長榮升艙」或「華航免費票」。</p><h3>怎麼查</h3><p>可輸入中英文名稱、代碼、國家或代表機場。搜尋「韓亞」可查歷史資料，再連到大韓航空，輸入舊代碼 HA 也能查到夏威夷航空。也可以輸入「梅花」、「虎紋」或「鶴丸」辨識機尾。還可以搜尋「長榮 行李」、「新航 會員行李」、「國泰 貴賓室」或貴賓室名稱。</p></article>');
+$('#help').onclick=()=>popup('<h2 id="modalTitle">圖鑑使用說明 · 1.0</h2><p class="lead">目前收錄 '+directoryBrands.length+' 筆現役航空公司與營運品牌，另有 '+archivedBrands.length+' 筆停航與歷史資料。收錄筆數會隨查詢主題改變。</p><article><p>出發前請用票面航線、訂位艙等和實際承運航空公司核對最新規定。標示「待確認」的資料僅供參考。</p><h3>分類和計數</h3><p>四個主題都依聯盟與航空類型分類，預設收合。點分類標題即可展開。「名單速覽」可左右滑動，點航空公司就能查看目前主題的資料。點右側「全部」可查看該分類的完整名單。搜尋或選擇國家時會自動展開符合的分類。圖鑑選列國際客運航空與各國主要區域航空。單純接駁或只服務少數地方的業者不另列品牌。查詢 KLM Cityhopper、QantasLink 或日本空中通勤，可在所屬航空公司的「基本資料」確認承運關係。</p><p>「簡介」品牌不另列完整會員制度，仍可查行李與貴賓室。機票行李依代表航線或票種列示，會員行李只列已整理卡級額度的品牌。貴賓室標示「機場另購」或「尚待確認」時，請勿視為機票權益。寰宇一家將阿拉斯加與夏威夷航空合列為一個成員，圖鑑分列兩個品牌。</p><h3>機尾與標誌</h3><p>已有圖源的品牌以尾翼圖顯示代表塗裝，其餘在速覽列顯示代碼，展開分類後使用分類圖示。不同年代、機型和彩繪機可能有別。點開「基本資料」可查看辨識特徵與圖源。各品牌標誌僅供辨識，權利歸原權利人所有。圖鑑與航空公司無隸屬或贊助關係。 <a href="marks/credits.html" target="_blank" rel="noopener noreferrer">圖繪與來源</a></p><h3>行李與貴賓室</h3><p>切換到「行李額度」，可選「機票行李」比較經濟艙票價，或選「會員行李」對照各卡級的禮遇。「+」是額外增加的額度，「共」已包含原票行李。點選航空公司，可按艙等、票種或航線查閱詳細表格、會員禮遇和來源。行李採各家代表航線與常見票種，計件時每件分別限重，計重時以可託運的總重量為準。「貴賓室」第一張表列出航空公司的卡別、艙等及指定外站禮遇。聯盟成員另有第二張表，同一聯盟共用相同的入場與攜伴規則，例外另列。自營館也可能接受聯盟會籍，指定外站也可能使用聯盟館，請依實際入場資格查閱。貴賓室表格預設收合。點標題可分別展開，再點一次即可收合。點機場代碼可查看當站規定。選擇出發機場可查各航空的指定館別，點進「各地貴賓室」可核對位置、資格及來源。自營、夥伴、聯盟、合約與付費館分開列示。未列出的館別仍可洽航空公司確認。攜伴人數不含會員本人，未列明的人數請向航空公司確認。</p><h3>會員制度</h3><p>選「升等門檻」可按航空公司對照各卡級的升等條件，也可以搜尋「長榮升等」。表中「—」代表該項不適用。點開航空公司後，選擇目標卡級即可標示對應的升等與行李額度。展開「會員行李額度」可對照各卡級的額度，展開「貴賓室與攜伴資格」可查入場條件。卡面與配色為圖鑑示意設計。搜尋 Flying Blue 或鳳凰知音可找出共用計畫的航空公司。各頁列出主要晉級途徑，續卡、貴賓室與行李規則依承運人、票價和會員所在地而異。購票前可從頁末來源查閱最新條款。</p><h3>夥伴哩程累積</h3><p>在「品牌圖鑑」或「會員計畫」找到搭乘的航空公司，點計畫名稱可在原處查看航線、班號及艙等限制。每一航段限選一個計畫。「跨聯盟」指兩家航空分屬不同聯盟。「航空夥伴」也包含獨立航空的合作。「共用計畫」代表共用一個會員帳戶。持有會員卡想反查時，展開「哪些航班能累積到…」。要比較多家航空可切換到「夥伴累積」，也能搜尋「星宇 夥伴」或「跨聯盟」。輸入「GA → SQ」或「GA SQ」，第一個代碼是執飛航空，第二個是要累積的會員計畫所屬航空。未列出的組合請向會員計畫確認。</p><h3>哩程兌換</h3><p>從頁首進入「哩程兌換」，選擇航空公司後，切換「座艙升等」或「免費票兌換」。可按原票子艙等篩選升等方式，酬賓票代碼另列在兌換頁。也可以搜尋「長榮升艙」或「華航免費票」。</p><h3>怎麼查</h3><p>可輸入中英文名稱、代碼、國家或代表機場。搜尋「韓亞」可查歷史資料，再連到大韓航空，輸入舊代碼 HA 也能查到夏威夷航空。也可以輸入「梅花」、「虎紋」或「鶴丸」辨識機尾。還可以搜尋「長榮 行李」、「新航 會員行李」、「國泰 貴賓室」或貴賓室名稱。</p></article>');
 $('#close').onclick=()=>dlg.close();
 dlg.addEventListener('close',()=>document.body.classList.remove('locked'));
 dlg.addEventListener('click',e=>{if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()}});

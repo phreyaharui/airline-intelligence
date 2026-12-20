@@ -13,6 +13,7 @@
 | `airlines.js`、`catalog.js` | 航空公司、分類與會員計畫 |
 | `earning.js` | 夥伴哩程累積方向與適用條件 |
 | `travel.js` | 機票與會員行李、貴賓室資格 |
+| `services.js` | 補充品牌的代表票價、貴賓室入場方式及來源。機場另購與待查項目不納入航空公司指定館別。 |
 | `lounges.js`、`lounge-rules.js` | 機場館別及聯盟規則 |
 | `awards/` | 哩程升等與夥伴換票 |
 | `marks/` | 機尾與品牌圖例 |

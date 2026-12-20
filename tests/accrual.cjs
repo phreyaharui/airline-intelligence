@@ -148,9 +148,26 @@ for (const id of programs) {
   const hits = run('findRows().flatMap(a => creditMatches(a, queryInfo().q))');
   assert.deepEqual(Array.from(hits, key).sort(), selected(r => r.to === id), name);
 }
+for(const topic of [1,2]){
+  run('topic='+topic+'; showMemberBags=false; choose("all")');
+  const rows=run('findRows().map(a=>a.id)');
+  assert.deepEqual(rows,run('directoryBrands.map(a=>a.id)'));
+  assert.doesNotMatch(html(),/undefined|NaN|\[object Object\]/);
+  for(const id of rows){
+    const panel=run('openAirline("'+id+'"); $("#detailContent").innerHTML');
+    assert.match(panel,new RegExp('id="panel'+topic+'" >'),id);
+    assert.doesNotMatch(panel,/undefined|NaN|\[object Object\]/,id);
+    run('dlg.close()');
+  }
+}
+run('topic=1; showMemberBags=true; choose("all")');
+assert.ok(run('findRows().every(a=>travel[a.id]?.memberBags)'));
+run('showMemberBags=false');
+assert.ok(run('Object.values(serviceNotes).every(n=>n.summary.length===5&&n.access&&n.bagSources.length&&n.loungeSources.length&&[...n.bagSources,...n.loungeSources].every(([,url])=>new URL(url).protocol==="https:"))'));
+assert.ok(run('Object.keys(serviceNotes).every(id=>!["機場另購","航廈限制","尚待確認"].includes(serviceNotes[id].label)||!stationCodes(id).length)'));
 const airports = Array.from(run('airportCodes'));
 for (const code of airports) {
-  const expected = run('serviceCarriers.filter(a=>stationCodes(a.id).includes("' + code + '")).map(a=>a.id)');
+  const expected = run('loungeCarriers.filter(a=>stationCodes(a.id).includes("' + code + '")).map(a=>a.id)');
   for (const paste of [true, false]) {
     run('topic=2; section="all"; brandView="live"; sel.value=""; selectedAirport=""');
     if (paste) run('input.value="' + code + '"; input.oninput()');
@@ -161,6 +178,9 @@ for (const code of airports) {
   }
 }
 for (const [q, station, carrier] of [
+  ['日本航空台灣松山機場', 'TSA', 'JL'], ['日航松山', 'TSA', 'JL'], ['TSA JL', 'TSA', 'JL'],
+  ['日航松山聯合貴賓室','TSA','JL'], ['日航日本松山','MYJ','JL'],
+  ['JAL TSA', 'TSA', 'JL'], ['日本航空台北松山機場', 'TSA', 'JL'], ['桃園 NU','TPE','NU'],
   ['臺灣桃園國際機場', 'TPE'], ['TPE lounge', 'TPE'], ['桃園機場 長榮', 'TPE', 'BR'],
   ['長榮桃園', 'TPE', 'BR'], ['桃園長榮貴賓室', 'TPE', 'BR'],
   ['台北桃園機場星宇', 'TPE', 'JX'], ['華航成田', 'NRT', 'CI'],
@@ -177,7 +197,7 @@ for (const [q, station, carrier] of [
 // Every indexed station must match in both orders, with or without a space.
 const stationChecks = run(`(()=>{
  let count=0;
- for(const a of serviceCarriers)for(const code of stationCodes(a.id)){
+ for(const a of loungeCarriers)for(const code of stationCodes(a.id)){
   for(const alias of [a.id,a.zh,a.en])for(const q of [alias+code,code+alias,alias+' '+code,code+' '+alias]){
    const match=matchAirport(terms(q));
    if(match.code!==code||match.rest!==terms(alias))throw Error('Station mismatch: '+q);
@@ -209,6 +229,19 @@ for (const code of ['TPE','KHH','NRT','BKK','SFO']) {
   assert.match(card, /未滿 2 歲/);
 }
 assert.doesNotMatch(roomHTML('CI','SFO','夥伴')+roomHTML('CI','HND'), /10,000 哩/);
+for(const id of ['JL','NH']){
+  const card=roomHTML(id,'TSA');
+  assert.match(card,/航空公司聯合貴賓室/);
+  assert.match(card,/Plaza Premium Lounge/);
+  assert.match(card,/管制區 3 樓/);
+  assert.match(card,/tsa.gov.tw/);
+}
+assert.match(roomHTML('JL','TSA'),/經濟艙 Flex Y/);
+assert.match(roomHTML('JL','TSA'),/JMB Crystal.*單憑此會籍無法入場/);
+assert.doesNotMatch(roomHTML('JL','TSA'),/櫻花貴賓室|梅苑|第 2、3 位/);
+assert.doesNotMatch(roomHTML('JL','MYJ'),/環亞機場貴賓室|聯合貴賓室/);
+assert.match(roomHTML('NU','TPE'),/當日在機場升等不適用/);
+assert.match(roomHTML('9G','TPE'),/付費/);
 assert.match(memberTable('BR'), /5,000 哩/);
 for (const code of ['TPE','KHH','BKK']) {
   const card = roomHTML('BR', code, '自營');
@@ -229,8 +262,8 @@ assert.match(memberTable('OS'), /一人一券/);
 assert.match(roomHTML('OS','VIE'), /一人一券/);
 assert.match(roomHTML('OS','VIE'), /Austrian Senator Lounge/);
 assert.match(roomHTML('OS','VIE'), /Austrian HON Circle Lounge/);
-assert.ok(run('serviceCarriers.every(a=>roomList(a.id).every(r=>r.links.length && r.links.every(i=>loungeRefs[i]?.[1]?.startsWith("http"))))'));
-const lounges = run('serviceCarriers.flatMap(a => roomList(a.id).map(room => roomCard(room, a.id)))');
+assert.ok(run('loungeCarriers.every(a=>roomList(a.id).every(r=>r.links.length && r.links.every(i=>loungeRefs[i]?.[1]?.startsWith("http"))))'));
+const lounges = run('loungeCarriers.flatMap(a => roomList(a.id).map(room => roomCard(room, a.id)))');
 for (const room of lounges) assert.doesNotMatch(room, /undefined|NaN|\[object Object\]/);
 for (const [time, active] of [['15:59:59', true], ['16:00:00', false]]) {
   const next = app('2026-12-31T' + time + 'Z');

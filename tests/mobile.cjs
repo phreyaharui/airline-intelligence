@@ -80,6 +80,27 @@ async function test() {
       assert.equal(await page.locator('.glance').count(),0);
       await page.goto(base);
     }
+    await page.setViewportSize({width:375,height:812});
+    await page.goto(base);
+    await page.fill('#search','日航松山');
+    await tap('.airportRow[data-code="JL"] .loungeHeading');
+    assert.equal(await page.inputValue('#chooseStation'),'TSA');
+    assert.equal(await page.locator('#airportContent .roomCard').count(),2);
+    await tap('#airportContent .roomAccess summary');
+    assert.match(await page.innerText('#airportContent'),/經濟艙 Flex Y/);
+    await page.selectOption('#chooseStation','MYJ');
+    assert.match(await page.innerText('#airportContent'),/櫻花貴賓室/);
+    assert.doesNotMatch(await page.innerText('#airportContent'),/Plaza Premium/);
+    await tap('#close');
+    await page.goto(base+'?topic=lounge&airline=NU&airport=TPE');
+    assert.match(await page.innerText('#panel2'),/梅苑/);
+    await tap('#detail [data-index="1"]');
+    assert.match(await page.innerText('#panel1'),/23/);
+    await tap('#close');
+    await page.goto(base+'?topic=lounge&airline=RF');
+    assert.match(await page.innerText('#panel2'),/尚待確認/);
+    assert.equal(await page.locator('#chooseStation').count(),0);
+    console.log('PASS Taipei Songshan, Matsuyama and additional service profiles');
     for (const [width,height] of [[320,640],[360,800],[375,667],[390,844],[430,932]]) {
       await page.setViewportSize({width,height});
       await page.goto(base);
