@@ -163,28 +163,37 @@ for(const topic of [1,2]){
 run('topic=1; showMemberBags=true; choose("all")');
 assert.ok(run('findRows().every(a=>memberBagsFor(a.id))'));
 assert.ok(run('listedAirlines.every(a=>findRows().includes(a))'));
-// A grant of extra pieces must include a weight or a visible explanation of how to check it.
+// Show the extra piece count in the cell and its weight rules once below the table.
 // Keep weight-only, total and carry-on benefits separate from additional checked pieces.
 let extraProfiles=0, extraCells=0;
 for(const id of run('memberBagCarriers.map(a=>a.id)')){
   const b=run('memberBagsFor("'+id+'")');
   const values=b.rows.flatMap(row=>row.slice(1,1+b.columns.length));
   const extra=values.filter(value=>/^\+\d+ 件/.test(value));
-  const unweighted=extra.filter(value=>/^\+\d+ 件$/.test(value));
-  assert.equal(!!b.pieceLabel,unweighted.length>0,id);
   if(!extra.length)continue;
   extraProfiles++;
   extraCells+=extra.length;
   assert.ok(b.pieceNote&&b.sources.length,id);
-  const views=['memberBagEntry(a)','bags(a,true)','memberBagDetails(a)'];
-  for(const view of views){
+  const expected=Array.from(extra,value=>value.split(' × ')[0]);
+  for(const value of extra){
+    const weight=value.split(' × ')[1];
+    if(weight)assert.ok(b.pieceNote.includes(weight),id+' missing '+weight+' in weight note');
+  }
+  for(const view of ['memberBagEntry(a)','bags(a,true)','memberBagDetails(a)']){
     const markup=run('(a=>'+view+')(profileById.get("'+id+'"))').replaceAll('&nbsp;',' ');
     assert.equal(markup.split('class="bagFine pieceLimit"').length-1,1,id+' '+view);
     assert.ok(markup.includes(b.pieceNote),id);
-    assert.equal((markup.match(/class="amount added">(?:<span>)?\+\d+ 件(?:<\/span>)? <small>[^<]+<\/small>/g)||[]).length,extra.length,id);
-    if(unweighted.length)assert.equal(markup.split('<small>'+b.pieceLabel+'</small>').length-1,unweighted.length,id);
+    const counts=Array.from(markup.matchAll(/class="amount added">(\+\d+ 件)<\/span>/g),m=>m[1]);
+    assert.deepEqual(counts,expected,id+' '+view);
   }
 }
+const amountMarkup=(value,note='依艙等')=>run('memberAmount('+JSON.stringify(value)+',null,'+JSON.stringify(note)+')').replaceAll('&nbsp;',' ');
+assert.match(amountMarkup('+2 件 × 28 kg'),/>\+2 件<\/span>$/);
+assert.match(amountMarkup('+1 件'),/>\+1 件<\/span>$/);
+assert.match(amountMarkup('+20 kg'),/>\+20 kg</);
+assert.match(amountMarkup('共 3 件 × 32 kg'),/共 3 件.*每件 32 kg/);
+assert.match(amountMarkup('+1 件 × 23 kg',''),/每件 23 kg/);
+assert.match(amountMarkup('+1 件',''),/限重待確認/);
 assert.match(run('memberBagsFor("BR").pieceNote'),/訂位艙等.*23 kg.*32 kg/);
 assert.match(run('memberBagsFor("CI").pieceNote'),/搭乘艙等.*23 kg.*28 kg.*32 kg/);
 assert.match(run('memberBagsFor("TG").pieceNote'),/銀卡.*23 kg.*32 kg/);

@@ -940,7 +940,7 @@ function bagText(value){
  return esc(value).replace(/(\d+(?:\.\d+)?)(?: × (\d+))? (kg|磅|件|cm|英吋)/g,
   (_,count,weight,unit)=>count+(weight?'&nbsp;×&nbsp;'+weight:'')+'&nbsp;'+unit);
 }
-const memberBagGuide='「+」是加贈額度，「共」已含原票。計件制加贈行李也有每件限重，依艙等、票種或卡級而定。計重與計件擇一，不可相加。';
+const memberBagGuide='「+」表示加贈，「共」已含原票。加贈行李的每件限重列在表格下方。計重與計件擇一，不可相加。';
 function bagViews(){
  const tab=(key,label,on)=>'<button type="button" data-bagview="'+key+'" aria-pressed="'+on+'">'+label+'</button>';
  const controls=topicControls('<div class="bagSwitch" role="group" aria-label="行李比較方式">'+
@@ -959,14 +959,16 @@ function gradeIndex(a,label){
  const alias={'KrisFlyer 菁英銀卡':'Elite Silver','KrisFlyer 菁英金卡':'Elite Gold','Diamond':'Diamond Medallion','Premier Gold':'Gold','Premier Platinum':'Platinum','Premier 1K':'1K','菁英虎':'菁英虎 tigerexpert','尊榮虎':'尊榮虎 tigerprime'};
  return names.indexOf(names.includes(label)?label:alias[label]);
 }
-function memberAmount(value,baseKg,pieceLabel){
+function memberAmount(value,baseKg,pieceNote){
  if(baseKg&&/^\+\d+ kg$/.test(value)){
   const total=baseKg+parseInt(value,10);
   return '<span class="amount added">'+bagText(value)+'<small class="inclTotal">共 '+total+'&nbsp;kg</small></span>';
  }
- // Only qualify an extra checked piece. Never apply the ticket example to a status benefit.
- if(/^\+\d+ 件$/.test(value)){
-  return '<span class="amount added">'+bagText(value)+' <small>'+esc(pieceLabel||'限重待確認')+'</small></span>';
+ // The note covers all applicable cabins and tier exceptions, even when a row uses one fare as an example.
+ const extra=value.match(/^(\+\d+ 件)(?: × \d+ (?:kg|磅))?$/);
+ if(extra){
+  if(pieceNote)return '<span class="amount added">'+bagText(extra[1])+'</span>';
+  if(value===extra[1])return '<span class="amount added">'+bagText(value)+' <small>限重待確認</small></span>';
  }
  const match=value.match(/^(共 |\+)(\d+) 件 × (\d+) (kg|磅)$/);
  const cls=value.startsWith('+')?'added':value.startsWith('共')?'total':'other';
@@ -974,7 +976,7 @@ function memberAmount(value,baseKg,pieceLabel){
  return '<span class="amount '+cls+'">'+amount+'</span>';
 }
 function memberBagTable(a,options={}){
- const {scope,rows,columns,note,carry,rowHeading,baseKg,pieceNote,pieceLabel}=memberBagsFor(a.id);
+ const {scope,rows,columns,note,carry,rowHeading,baseKg,pieceNote}=memberBagsFor(a.id);
  const label=esc(a.zh+'會員行李額度 · '+scope);
  const gradeAttr=name=>{
   if(!options.highlight)return '';
@@ -987,7 +989,7 @@ function memberBagTable(a,options={}){
   const qualifier=vals.length>columns.length?vals.pop():'';
   const who=esc(name).replace(/([A-Za-z]{9,})/g,'<span class="statusWord">$1</span>').replace(/(菁英[金銀]卡)/g,'<span class="statusTitle">$1</span>');
   return '<tr'+(!rowHeading?gradeAttr(name):'')+'><th scope="row">'+who+(qualifier?'<small>'+bagText(qualifier)+'</small>':'')+'</th>'+
-   vals.map((value,i)=>'<td'+(rowHeading?gradeAttr(columns[i]):'')+'>'+memberAmount(value,baseKg?.[rowIndex],pieceLabel)+'</td>').join('')+'</tr>';
+   vals.map((value,i)=>'<td'+(rowHeading?gradeAttr(columns[i]):'')+'>'+memberAmount(value,baseKg?.[rowIndex],pieceNote)+'</td>').join('')+'</tr>';
  }).join('');
  const table=body?'<table class="statusMatrix c'+columns.length+'" aria-label="'+label+'"><thead><tr>'+header+'</tr></thead><tbody>'+body+'</tbody></table>':'';
  const limit=pieceNote?'<p class="bagFine pieceLimit"><b>加贈行李限重</b> '+bagText(pieceNote)+'</p>':'';
