@@ -8963,7 +8963,7 @@ const travel = {
       [
         "付費入場",
         "桃園第一航廈出境區 4 樓 D 區，須出示有效登機證",
-        "按人購買，2 歲以下免費"
+        "按人購買，未滿 2 歲免費"
       ]
     ],
     "loungeSources": [
@@ -8976,7 +8976,8 @@ const travel = {
         "https://www.plazapremiumlounge.com/en-uk/find/china-regions/taiwan/taipei/taiwan-taoyuan-international-airport/international-departures-terminal-one-zone-d"
       ]
     ],
-    "loungeReviewed": "2026-12-19"
+    "loungeReviewed": "2026-12-20",
+    "loungeNote": "由環亞貴賓室另售，機票未含入場服務。"
   },
   "7C": {
     "scope": "台灣往返韓國國際線",
@@ -9177,7 +9178,7 @@ const travel = {
         "未列明"
       ],
       [
-        "台南機場 TNN",
+        "台中 RMQ、台南 TNN",
         "受設施限制，暫不提供貴賓室服務",
         "不適用"
       ],
@@ -9202,7 +9203,7 @@ const travel = {
       ],
       [
         "越捷各站名單",
-        "https://www.vietjetair.com/vi/pages/luxury-service-1689910019892/luxury-lounge-1607076580222"
+        "https://newweb.vietjetair.com/zh-tw/pages/%E5%B0%8A%E4%BA%AB%E6%9C%8D%E5%8B%99-1774498268949/%E8%B1%AA%E8%8F%AF%E5%80%99%E6%A9%9F%E5%AE%A4-1703678994780"
       ],
       [
         "胡志明市與河內航線攜伴優惠",
@@ -9210,7 +9211,7 @@ const travel = {
       ]
     ],
     "loungeNote": "上述攜伴優惠限提供服務的機場。Business 自 2026 年 1 月 1 日起至另行通知，SkyBoss 只計 2026 年 1 月至 6 月完成訂購及付款的票。",
-    "loungeReviewed": "2026-12-19"
+    "loungeReviewed": "2026-12-20"
   },
   "FR": {
     "scope": "歐洲航線",

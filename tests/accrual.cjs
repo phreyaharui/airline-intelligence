@@ -165,6 +165,8 @@ assert.ok(run('findRows().every(a=>travel[a.id]?.memberBags)'));
 run('showMemberBags=false');
 assert.ok(run('Object.values(serviceNotes).every(n=>n.summary.length===5&&n.access&&n.bagSources.length&&n.loungeSources.length&&[...n.bagSources,...n.loungeSources].every(([,url])=>new URL(url).protocol==="https:"))'));
 assert.ok(run('Object.keys(serviceNotes).every(id=>!["機場另購","航廈限制","尚待確認"].includes(serviceNotes[id].label)||!stationCodes(id).length)'));
+assert.match(run('bags(profileById.get("GJ"),false)').replaceAll('&nbsp;',' '),/超級經濟艙各 20 kg，公務艙 40 kg/);
+assert.match(run('bags(profileById.get("SL"),false)'),/依電子機票/);
 const airports = Array.from(run('airportCodes'));
 for (const code of airports) {
   const expected = run('loungeCarriers.filter(a=>stationCodes(a.id).includes("' + code + '")).map(a=>a.id)');
@@ -235,6 +237,30 @@ for(const id of ['JL','NH']){
   assert.match(card,/Plaza Premium Lounge/);
   assert.match(card,/管制區 3 樓/);
   assert.match(card,/tsa.gov.tw/);
+}
+// A notice alone must never be counted as an invitation to a named lounge.
+for(const [id,code,title] of [
+ ['5J','TPE','機場另購'],['VJ','TPE','指定館別待確認'],['VJ','TNN','未提供貴賓室'],
+ ['NZ','HBA','整修暫停開放'],['SQ','DRW','暫停提供貴賓室'],['TR','SIN','機場另購'],
+ ['FR','DUB','機場另購'],['RF','CJJ','入場資格待確認'],['GJ','HGH','現行資格待確認']
+]){
+ run('topic=2; section="all"; sel.value=""; selectedAirport=""');
+ typeQuery(id+' '+code);
+ assert.equal(run('findRows().length'),0,id+' '+code);
+ assert.ok(html().includes(title)&&!html().includes('class="empty"'),id+' '+code);
+ assert.ok(run('stationView("'+id+'","'+code+'")').includes(title));
+}
+assert.ok(run('Object.entries(stationAdvisories).every(([id,notices])=>loungeCarriers.some(a=>a.id===id)&&Object.entries(notices).every(([c,n])=>airportCodes.includes(c)&&n.links.length&&n.links.every(i=>new URL(loungeRefs[i][1]).protocol==="https:")))'));
+assert.match(run('airportBody("CX","HKG")'),/寰宇堂商務館暫停開放/);
+assert.match(roomHTML('JL','TPE'),/第二航廈.*4 樓/);
+assert.match(roomHTML('SQ','NRT'),/SQ637 僅限第 5 衛星廊/);
+assert.match(roomHTML('SQ','KIX'),/KIX Lounge Premium.*Solitaire PPS Club.*KIX Lounge Kansai/);
+assert.match(roomHTML('NZ','TPE'),/兒童計入攜伴名額/);
+for(const [date,temporary] of [['2026-10-11T15:59:59Z',false],['2026-10-11T16:00:00Z',true],
+ ['2026-12-21T15:59:59Z',true],['2026-12-21T16:00:00Z',false]]){
+ const view=app(date).run('airportBody("SQ","CEB")');
+ assert.equal(view.includes('15 號登機門'),temporary,date);
+ assert.equal(view.includes('安檢後、證照查驗前'),!temporary,date);
 }
 assert.match(roomHTML('JL','TSA'),/經濟艙 Flex Y/);
 assert.match(roomHTML('JL','TSA'),/JMB Crystal.*單憑此會籍無法入場/);

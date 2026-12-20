@@ -297,10 +297,10 @@ const serviceNotes = {
  "SL": {
   "summary": [
    "泰獅航台灣通路機票",
-   "7 kg",
-   "以台灣旅行社公布的指定商品為例",
-   "依訂位",
-   "該商品列含 20 kg，裸票與其他航線不可比照。加購請查管理訂位。"
+   "1 件 7 kg",
+   "56 × 36 × 23 cm 內，電腦包或隨身小包併計。台灣售票通路列示。",
+   "依電子機票",
+   "部分台灣通路商品含 20 kg。一般機票請查票面免費託運額度，加購請查管理訂位。"
   ],
   "access": "曼谷廊曼國際線第一航廈管制區有 Miracle Lounge、The Coral Executive Lounge。國內線第二航廈另設館別，不能跨區使用。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
   "label": "機場另購",
@@ -313,6 +313,14 @@ const serviceNotes = {
    [
     "泰獅航管理訂位",
     "https://mmb.lionairthai.com/"
+   ],
+   [
+    "山富旅遊 · 泰獅航手提行李",
+    "https://www.travel4u.com.tw/flight/airline/SL/"
+   ],
+   [
+    "獅航集團條款 · 泰獅航 SL 託運額度",
+    "https://www.lionair.co.id/en/terms-conditions"
    ]
   ],
   "loungeSources": [
@@ -672,14 +680,14 @@ const serviceNotes = {
    "依票面規定",
    "隨身行李每件 20 × 40 × 55 cm 內，重量另查。",
    "20 kg",
-   "運送條款列超級經濟艙 30 kg，公務艙 40 kg。特別票價依票面。"
+   "中國境內線經濟艙與超級經濟艙各 20 kg，公務艙 40 kg。依 2025 年 3 月 30 日生效的修訂表，特殊票種另查票面。"
   ],
-  "access": "長龍航空曾在訪談中提到杭州蕭山的自營館。目前的館別、適用票種與攜伴條件請向航空公司確認。",
+  "access": "航司訪談及浙江媒體都提到長龍航空貴賓室。杭州蕭山的現行適用票種、卡級與攜伴名額請向航空公司確認。",
   "label": "杭州館別與資格待核",
   "warning": "運送條款轉載，請核對票面",
   "bagSources": [
    [
-    "旅客運送條款轉載",
+    "行李條款修訂表 · 第 7.4.3.3 條（轉載）",
     "https://meiyacommonfile.oss-cn-shenzhen.aliyuncs.com/policy/content61041d1741855614306.pdf#page=2"
    ],
    [
@@ -699,6 +707,10 @@ const serviceNotes = {
    [
     "長龍航空聯絡方式",
     "https://www.loongair.cn/Others/AboutUs/Contact.html"
+   ],
+   [
+    "浙江在線 · 長龍航空貴賓室",
+    "https://zjnews.zjol.com.cn/ymkzj/202503/t20250307_30866733.shtml"
    ]
   ]
  },

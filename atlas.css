@@ -620,6 +620,13 @@ a.awardRow{color:var(--navy);text-decoration:none;grid-template-columns:50px min
 .roomAccess>summary{display:flex;align-items:center;min-height:44px;padding:9px 12px;background:#edf4fd;color:#15497e;border:0;border-radius:8px;font-size:1rem;font-weight:630}
 .roomAccess>summary:is(:hover,:focus-visible){background:#e2eefb}
 .roomAccess>summary .down{margin-left:auto;width:17px;height:17px}
+.stationNotice{margin:10px 0;border:1px solid #ead9b9;border-radius:12px;padding:0 14px;background:#fffaf0;overflow-wrap:anywhere}
+.stationNotice summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:9px 0;font-weight:600;font-size:.93rem;line-height:1.55;color:#78521d;cursor:pointer;list-style:none}
+.stationNotice summary::-webkit-details-marker{display:none}
+.stationNotice .down{width:16px;height:16px;flex:none}
+.stationNotice[open] .down{transform:rotate(180deg)}
+.stationNotice p{margin:2px 0 10px;color:#4b443a;font-size:.91rem;line-height:1.7}
+.stationNotice .travelLinks{margin:0;padding:0 0 10px;border:0}
 .roomDetails{margin:11px 0 0;padding:0;border-top:1px solid #e5ecf5}
 .roomDetails summary{cursor:pointer;display:inline-flex;align-items:center;gap:7px;color:#175bb3;min-height:35px;padding:8px 0 0;font-size:.9rem;font-weight:570;list-style:none}
 .roomDetails summary::-webkit-details-marker{display:none}
