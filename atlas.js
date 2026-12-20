@@ -435,7 +435,7 @@ function attachStations(id){
 const travelTerms=new Map();
 for(const a of listedAirlines){
  const v=travel[a.id];
- const luggage=terms([v.scope,...v.summary,...v.cabin.flat(),v.cabinNote,...v.table.flat(),...(v.exception||[]).flat(),v.checked,v.memberBags.scope,...v.memberBags.columns,...v.memberBags.rows.flat(),v.memberBags.note,v.memberBags.carry,...v.bagSources.map(([name])=>name),'行李額度 手提行李 託運行李 baggage carry-on'].join(' '));
+ const luggage=terms([v.scope,...v.summary,...v.cabin.flat(),v.cabinNote,...v.table.flat(),...(v.exception||[]).flat(),v.checked,v.memberBags.scope,...v.memberBags.columns,...v.memberBags.rows.flat(),v.memberBags.pieceLabel,v.memberBags.pieceNote,v.memberBags.note,v.memberBags.carry,...v.bagSources.map(([name])=>name),'行李額度 手提行李 託運行李 baggage carry-on'].join(' '));
  const access=terms([v.venue,...roomList(a.id).map(roomTerms),...loungeSections.get(a.id).flatMap(p=>[p.title,p.network,p.scope,...(p.groups||[]).map(g=>g.label),...p.rows.flat(),p.note,p.exception]),...v.loungeSources.map(([name])=>name),'貴賓室 攜伴 lounge'].join(' '));
  const g=findGroup(primary(a));
  const identity=terms([a.zh,a.en,a.country,regions[a.country],a.code,a.icao,a.port,a.airport,a.aliases,shortNames[a.id],a.keywords,a.parent,a.relation,a.program.name,a.program.tiers,a.program.type,...upgradeTerms(a.program.upgrades),a.program.accountRule,markings[a.id]?.note,a.history.flat().join(' '),g.name,g.en,a.lcc?'低成本航空 廉航 LCC':''].join(' '));
@@ -673,7 +673,7 @@ for(const a of directoryBrands){
  if(!note)continue;
  travelTerms.set(a.id,[
   terms([...identityFields(a),a.country,regions[a.country],a.port,a.program?.name].join(' ')),
-  terms([...note.summary,note.memberBags?.scope,...(note.memberBags?.rows.flat()||[]),note.memberBags?.note,'行李額度 手提行李 託運行李 baggage carry-on'].join(' ')),
+  terms([...note.summary,note.memberBags?.scope,...(note.memberBags?.rows.flat()||[]),note.memberBags?.pieceLabel,note.memberBags?.pieceNote,note.memberBags?.note,'行李額度 手提行李 託運行李 baggage carry-on'].join(' ')),
   terms([note.label,note.access,note.guest,...roomList(a.id).map(roomTerms),'貴賓室 攜伴 lounge'].join(' '))
  ]);
 }
@@ -823,7 +823,7 @@ function directoryRow(a){
 function profileUpdated(id){
  const a=profileById.get(id);
  let date=a.reviewed||'2026-12-18';
- if(date<'2026-12-20'&&(serviceNotes[id]||['B7','AE','EN','JL','NH','BR','MU','NU','SQ','HU','NZ','5J','VJ','TK','DL','CI','PR','JX','CX','HX','FJ','MH','QF','EK','TR','FR'].includes(id)))date='2026-12-20';
+ if(date<'2026-12-20'&&(serviceNotes[id]||memberBagsFor(id)?.pieceNote||['B7','AE','EN','JL','NH','BR','MU','NU','SQ','HU','NZ','5J','VJ','TK','DL','CI','PR','JX','CX','HX','FJ','MH','QF','EK','TR','FR'].includes(id)))date='2026-12-20';
  for(const r of earningRules){
   if(r.reviewed>date&&(r.fly===id||accountKey(profileById.get(r.to))===accountKey(a)))date=r.reviewed;
  }
@@ -838,7 +838,8 @@ function directoryProfile(a,place){
  const info='<div class="geoLine">'+geography.map(s=>'<span>'+esc(s)+'</span>').join('')+'</div>'+
   '<div class="portLine">'+icon('pin')+esc(mainPort(a))+'</div>';
  const intro=brandIntro('<p class="storyText">'+esc(b?.story||a.story)+'</p>');
- const plan=a.program&&!simple?'<section class="programIntro"><span>會員制度</span><h3>'+esc(a.program.name)+'</h3><p>'+esc(a.program.note)+'</p></section>':'';
+ const allowances=a.program&&!simple&&memberBagsFor(a.id)?'<div class="loyalty">'+memberBagDetails(a)+'</div>':'';
+ const plan=a.program&&!simple?'<section class="programIntro"><span>會員制度</span><h3>'+esc(a.program.name)+'</h3><p>'+esc(a.program.note)+'</p></section>'+allowances:'';
  const service=a.service&&!simple?'<section class="programIntro"><h3>'+esc(a.service[0])+'</h3><p>'+esc(a.service[1])+'</p></section>':'';
  const history=a.history?'<ol class="timeline">'+a.history.map(([year,line])=>'<li><time>'+esc(year)+'</time><p>'+esc(line)+'</p></li>').join('')+'</ol>':'';
  const follow=a.id==='OZ'?'<a class="nextBrand" href="?topic=brand&amp;airline=KE">查看大韓航空 →</a>':'';
@@ -939,7 +940,7 @@ function bagText(value){
  return esc(value).replace(/(\d+(?:\.\d+)?)(?: × (\d+))? (kg|磅|件|cm|英吋)/g,
   (_,count,weight,unit)=>count+(weight?'&nbsp;×&nbsp;'+weight:'')+'&nbsp;'+unit);
 }
-const memberBagGuide='「+」是額外額度，「共」已含機票原有額度。計重與計件依航線擇一，兩者不可相加。';
+const memberBagGuide='「+」是加贈額度，「共」已含原票。計件制加贈行李也有每件限重，依艙等、票種或卡級而定。計重與計件擇一，不可相加。';
 function bagViews(){
  const tab=(key,label,on)=>'<button type="button" data-bagview="'+key+'" aria-pressed="'+on+'">'+label+'</button>';
  const controls=topicControls('<div class="bagSwitch" role="group" aria-label="行李比較方式">'+
@@ -958,10 +959,14 @@ function gradeIndex(a,label){
  const alias={'KrisFlyer 菁英銀卡':'Elite Silver','KrisFlyer 菁英金卡':'Elite Gold','Diamond':'Diamond Medallion','Premier Gold':'Gold','Premier Platinum':'Platinum','Premier 1K':'1K','菁英虎':'菁英虎 tigerexpert','尊榮虎':'尊榮虎 tigerprime'};
  return names.indexOf(names.includes(label)?label:alias[label]);
 }
-function memberAmount(value,baseKg){
+function memberAmount(value,baseKg,pieceLabel){
  if(baseKg&&/^\+\d+ kg$/.test(value)){
   const total=baseKg+parseInt(value,10);
   return '<span class="amount added">'+bagText(value)+'<small class="inclTotal">共 '+total+'&nbsp;kg</small></span>';
+ }
+ // Only qualify an extra checked piece. Never apply the ticket example to a status benefit.
+ if(/^\+\d+ 件$/.test(value)){
+  return '<span class="amount added">'+bagText(value)+' <small>'+esc(pieceLabel||'限重待確認')+'</small></span>';
  }
  const match=value.match(/^(共 |\+)(\d+) 件 × (\d+) (kg|磅)$/);
  const cls=value.startsWith('+')?'added':value.startsWith('共')?'total':'other';
@@ -969,7 +974,7 @@ function memberAmount(value,baseKg){
  return '<span class="amount '+cls+'">'+amount+'</span>';
 }
 function memberBagTable(a,options={}){
- const {scope,rows,columns,note,carry,rowHeading,baseKg}=memberBagsFor(a.id);
+ const {scope,rows,columns,note,carry,rowHeading,baseKg,pieceNote,pieceLabel}=memberBagsFor(a.id);
  const label=esc(a.zh+'會員行李額度 · '+scope);
  const gradeAttr=name=>{
   if(!options.highlight)return '';
@@ -982,11 +987,12 @@ function memberBagTable(a,options={}){
   const qualifier=vals.length>columns.length?vals.pop():'';
   const who=esc(name).replace(/([A-Za-z]{9,})/g,'<span class="statusWord">$1</span>').replace(/(菁英[金銀]卡)/g,'<span class="statusTitle">$1</span>');
   return '<tr'+(!rowHeading?gradeAttr(name):'')+'><th scope="row">'+who+(qualifier?'<small>'+bagText(qualifier)+'</small>':'')+'</th>'+
-   vals.map((value,i)=>'<td'+(rowHeading?gradeAttr(columns[i]):'')+'>'+memberAmount(value,baseKg?.[rowIndex])+'</td>').join('')+'</tr>';
+   vals.map((value,i)=>'<td'+(rowHeading?gradeAttr(columns[i]):'')+'>'+memberAmount(value,baseKg?.[rowIndex],pieceLabel)+'</td>').join('')+'</tr>';
  }).join('');
  const table=body?'<table class="statusMatrix c'+columns.length+'" aria-label="'+label+'"><thead><tr>'+header+'</tr></thead><tbody>'+body+'</tbody></table>':'';
+ const limit=pieceNote?'<p class="bagFine pieceLimit"><b>加贈行李限重</b> '+bagText(pieceNote)+'</p>':'';
  const notes=(note?'<p class="bagFine">'+bagText(note)+'</p>':'')+(carry?'<p class="bagFine"><b>手提行李</b> '+bagText(carry)+'</p>':'');
- return '<div class="statusCompare">'+heading+table+notes+'</div>';
+ return '<div class="statusCompare">'+heading+table+limit+notes+'</div>';
 }
 function memberBagEntry(a){
  const b=memberBagsFor(a.id);
@@ -996,7 +1002,7 @@ function memberBagEntry(a){
 }
 function memberBagDetails(a){
  return '<details class="memberBags"><summary>會員行李額度'+icon('down')+'</summary><div class="accessPanel">'+
-  memberBagTable(a,{highlight:true})+'<button type="button" data-bags-tab>查看機票行李與資料來源</button></div></details>';
+  memberBagTable(a,{highlight:!needsDirectoryProfile(a)})+'<button type="button" data-bags-tab>查看機票行李與資料來源</button></div></details>';
 }
 function baggageList(list,group){
  if(showMemberBags)return '<div class="list">'+list.map(memberBagEntry).join('')+'</div>';
@@ -1592,10 +1598,6 @@ function openAirline(id,place=''){
  for(const button of levelButtons)button.onclick=()=>selectGrade(button);
  const target=levelButtons[requestedGrade(tierScheme(a))];
  if(target)selectGrade(target);
- dlg.querySelector('[data-bags-tab]').onclick=()=>{
-  const tab=dlg.querySelector('[data-index="1"]');
-  tab.click();tab.focus({preventScroll:true});
- };
  dlg.querySelector('[data-lounge-tab]').onclick=()=>{
   const tab=dlg.querySelector('[data-index="2"]');
   tab.click();tab.focus({preventScroll:true});
@@ -1605,6 +1607,10 @@ function openAirline(id,place=''){
  if(related)related.onclick=()=>{dlg.close();if(rosterDlg.open)rosterDlg.close();topic=0;memberView='program';choose('all');input.value=p.name;render();$('main').scrollIntoView({block:'start'})};
 }
 dlg.addEventListener('click',ev=>{
+ if(ev.target.closest('[data-bags-tab]')){
+  const bagsTab=dlg.querySelector('[data-index="1"]');
+  bagsTab.click();bagsTab.focus({preventScroll:true});return;
+ }
  const tab=ev.target.closest('[data-index]');if(!tab)return;
  dlg.querySelectorAll('[data-index]').forEach(b=>{b.setAttribute('aria-pressed',String(b===tab));$('#'+b.getAttribute('aria-controls')).hidden=b!==tab});
  dlg.scrollTop=0

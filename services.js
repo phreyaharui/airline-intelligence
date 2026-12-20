@@ -718,7 +718,9 @@ const serviceNotes = {
      "+1 件"
     ]
    ],
-   "note": "境內線須同時為川航班號及川航執飛。國際及地區線限自營航線，單件重量按適用航線規則。",
+   "pieceLabel": "依航線規則",
+   "pieceNote": "依國際及地區航線規則查詢。一般經濟艙每件 23 kg、商務艙 32 kg，請按票面確認加贈件限重。",
+   "note": "境內線須同時為川航班號及川航執飛。國際及地區線限自營航線。",
    "sources": [
     [
      "金熊貓俱樂部 · 境內航班會員權益",
@@ -727,6 +729,10 @@ const serviceNotes = {
     [
      "金熊貓俱樂部 · 國際及地區航線",
      "https://serviceapp.sichuanair.com/views/staticinfo/static6368297f87ec4c25ac1a96fbc8168256.html"
+    ],
+    [
+     "川航國際及地區航線託運規則",
+     "https://serviceapp.sichuanair.com/views/staticinfo/static4fe7724a41f14a779a63107e1b537fde.html"
     ]
    ]
   }

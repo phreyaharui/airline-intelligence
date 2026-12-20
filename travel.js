@@ -2,6 +2,7 @@
 // Each summary lists the route or fare, carry-on amount and qualification, then checked amount and qualification.
 // Lounge rows list the qualifying status or fare, access conditions and guest policy. Unspecified guest limits are not zero.
 // memberBags rows hold the status, one value per column, then an optional qualifier. + means additional, 共 includes the ticket.
+// pieceNote describes the extra bag limit. pieceLabel qualifies only +N 件 cells without an explicit weight.
 const travel = {
   "BR": {
     "scope": "長榮自營國際線 · 一般個人機票",
@@ -84,7 +85,8 @@ const travel = {
           "+1 件 × 32 kg"
         ]
       ],
-      "note": "限會員本人，依訂位艙等計算。商務艙系列含皇璽桂冠艙及桂冠艙。其他班號的聯營航班另依會員資格確認。",
+      "pieceNote": "依訂位艙等。經濟艙、豪經艙每件 23 kg，商務艙系列每件 32 kg。",
+      "note": "限會員本人。商務艙系列含皇璽桂冠艙及桂冠艙。其他班號的聯營航班另依會員資格確認。",
       "sources": [
         [
           "會員禮遇",
@@ -272,7 +274,8 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "台灣往返日本經濟艙原含 1 件或 2 件，符合資格時分別為 2 件或 3 件。商務艙、頭等艙加 1 件，每件限 32 kg。聯營或跨航空公司行程可能不適用。",
+      "pieceNote": "國際線依艙等。經濟艙、豪經艙每件 23 kg，商務艙、頭等艙加 1 件 32 kg。",
+      "note": "台日線經濟艙原含 1 件或 2 件，加贈後共 2 件或 3 件。聯營或跨航空公司行程可能不適用。",
       "sources": [
         [
           "ANA 會員託運規則",
@@ -457,7 +460,8 @@ const travel = {
           "Standard、Flexi"
         ]
       ],
-      "note": "PPS 的託運額度為原票的兩倍。美加以外航線的經濟艙共 50 或 60 kg，優選經濟艙、商務艙、頭等艙與套房分別共 70、80、100 kg。美加線商務艙以上每件限 32 kg。",
+      "pieceNote": "往返美加按搭乘艙等。經濟艙、優選經濟艙每件 23 kg，商務艙、頭等艙及套房每件 32 kg。",
+      "note": "PPS 的託運額度為原票的兩倍。美加以外航線的經濟艙共 50 或 60 kg，優選經濟艙、商務艙、頭等艙與套房分別共 70、80、100 kg。",
       "sources": [
         [
           "新航會員託運對照",
@@ -578,7 +582,8 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "2025 年 11 月 25 日起開立或重開的全未用機票，行程自 2026 年 3 月 2 日起出發採計件制。豪華經濟艙 Plus、商務艙及頭等艙的金卡與白金卡加額每件 32 kg，銀卡仍為 23 kg。",
+      "pieceNote": "銀卡各艙等均為 23 kg。金卡（含星盟金卡）及白金卡搭豪經艙 Plus、商務艙或頭等艙每件 32 kg，其他艙等每件 23 kg。",
+      "note": "2025 年 11 月 25 日起開立或重開的全未用機票，行程自 2026 年 3 月 2 日起出發採計件制。",
       "sources": [
         [
           "皇家風蘭會員託運",
@@ -884,7 +889,8 @@ const travel = {
           "+2 件 × 32 kg"
         ]
       ],
-      "note": "額外行李每件限重依搭乘艙等計算。例如經濟艙原含 2 件，晶鑽卡加 2 件後共 4 件，每件限 23 kg。",
+      "pieceNote": "依搭乘艙等。經濟艙 23 kg、豪經艙 28 kg、商務艙 32 kg。",
+      "note": "例如晶鑽卡搭豪經艙，原含 2 件再加 2 件，共 4 件，每件限 28 kg。",
       "sources": [
         [
           "託運及會員額度",
@@ -1050,7 +1056,8 @@ const travel = {
           "+2 件 × 23 kg"
         ]
       ],
-      "note": "依搭機日的 Flying Blue 卡級計算。豪華經濟艙每件限 23 kg，商務艙每件限 32 kg。其他天合聯盟航空公司另依各家規定。",
+      "pieceNote": "依搭乘艙等。經濟艙、豪經艙每件 23 kg，商務艙每件 32 kg。",
+      "note": "依搭機日的 Flying Blue 卡級計算。限法航或荷航銷售並執飛的航班，其他天合聯盟航班另查。",
       "carry": "Flying Blue 金卡以上，Basic 可免費帶 1 件登機箱。",
       "sources": [
         [
@@ -1156,7 +1163,8 @@ const travel = {
           "+2 件 × 23 kg"
         ]
       ],
-      "note": "依搭機日的 Flying Blue 卡級計算。豪華經濟艙每件限 23 kg，商務艙每件限 32 kg。其他天合聯盟航空公司另依各家規定。",
+      "pieceNote": "依搭乘艙等。經濟艙、豪經艙每件 23 kg，商務艙每件 32 kg。",
+      "note": "依搭機日的 Flying Blue 卡級計算。限法航或荷航銷售並執飛的航班，其他天合聯盟航班另查。",
       "sources": [
         [
           "法航與荷航會員額外託運",
@@ -1368,11 +1376,16 @@ const travel = {
           "+2 件 × 23 kg"
         ]
       ],
-      "note": "每件額外託運行李限 23 kg。優先行李服務與額外件數分開認定。",
+      "pieceNote": "各卡級加贈件數不同，額外行李一律每件 23 kg。",
+      "note": "優先行李服務與額外件數分開認定。",
       "sources": [
         [
           "越航各卡級禮遇",
           "https://www.vietnamairlines.com/tw/zh-tw/lotusmiles/member-benefits/tier-benefits-eligibility"
+        ],
+        [
+          "越航會員加贈件數與限重",
+          "https://www.vietnamairlines.com/mo/en/travel-information/baggage/baggage-allowance-checked-baggage"
         ]
       ]
     },
@@ -1483,11 +1496,12 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "金卡、鑽石卡持輕便票共 2 件，標準或彈性票共 3 件。其他航空的 Sapphire 限輕便票、哩程兌換票或原含 1 件的團體旅遊票。手提重量含小型隨身物品。",
+      "pieceNote": "台港線金卡、鑽石卡及寰宇一家 Emerald 依艙等與票種。經濟艙、豪經艙每件 23 kg，商務艙、頭等艙每件 32 kg。Sapphire 適用票種限 23 kg。",
+      "note": "金卡、鑽石卡搭經濟艙輕便票共 2 件，標準或彈性票共 3 件。其他航空的 Sapphire 限輕便票、哩程兌換票或原含 1 件的團體旅遊票。手提重量含小型隨身物品。",
       "sources": [
         [
-          "國泰託運條款 B",
-          "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf#page=7"
+          "國泰託運條款 B · 第 8 頁",
+          "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf#page=8"
         ]
       ]
     },
@@ -1831,7 +1845,9 @@ const travel = {
           "+2 件"
         ]
       ],
-      "note": "亞洲往返杜哈採計重制，往返非洲或美洲採計件制。加贈件數的單件限重依機票艙等。若與其他寰宇一家成員聯程，首段由卡達航空執飛才適用本表，否則依聯盟規定。",
+      "pieceLabel": "依機票艙等",
+      "pieceNote": "往返非洲或美洲，依機票艙等。經濟艙每件 23 kg，商務艙、頭等艙每件 32 kg。",
+      "note": "亞洲往返杜哈採計重制。與其他寰宇一家成員聯程時，請另查聯盟規則。",
       "sources": [
         [
           "卡達航空會員行李",
@@ -2085,6 +2101,7 @@ const travel = {
           "+1 件 × 32 kg"
         ]
       ],
+      "pieceNote": "按艙等查每件上限。經濟艙、豪經艙 23 kg，商務艙、頭等艙 32 kg。",
       "note": "訂位、開票時請輸入會員卡號，依搭機日卡級認定。團體票也適用，同行者的優先提領禮遇不含額外件數。",
       "sources": [
         [
@@ -2244,7 +2261,8 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "計件欄以經濟艙及豪華經濟艙為例。全程搭乘商務艙或頭等艙時，金卡與白金卡可加 1 件 32 kg。計件制含原額度最多 3 件，含他航執飛航段的機票不適用。",
+      "pieceNote": "金卡、白金卡搭經濟艙或豪經艙加 1 件 23 kg。全程搭商務艙或頭等艙則加 1 件 32 kg。",
+      "note": "計件欄以經濟艙及豪經艙為例，含原額度最多 3 件。行程含他航執飛航段時不適用。",
       "sources": [
         [
           "Skywards 各級託運條款",
@@ -2481,7 +2499,9 @@ const travel = {
           "+2 件"
         ]
       ],
-      "note": "Elite 的 10 kg 依會籍匹配合作頁列示，限符合條件的計重航線。計件制加贈行李依搭乘艙等限重。共用班號依合作航空公司另訂規則。",
+      "pieceLabel": "依票面艙等",
+      "pieceNote": "依票面艙等及航線。例如馬尼拉往返洛杉磯，經濟艙每件 23 kg、豪經艙 25 kg、商務艙 32 kg。",
+      "note": "Elite 的 10 kg 依會籍匹配合作頁列示，限符合條件的計重航線。共用班號依合作航空公司另訂規則。",
       "sources": [
         [
           "Elite 與 Premier Elite · 會籍匹配合作頁",
@@ -2489,7 +2509,7 @@ const travel = {
         ],
         [
           "Premier Elite 託運規則",
-          "https://www.philippineairlines.com/content/palportal/us/en/home/be-a-member/premier-elite.html"
+          "https://www.philippineairlines.com/us/en/be-a-member/premier-elite.html"
         ],
         [
           "Million Miler 託運規則",
@@ -3185,7 +3205,8 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "須在訂位中登記會員號碼。額外件限重依訂位艙等，表列為經濟艙。",
+      "pieceNote": "依訂位艙等。經濟艙每件 23 kg，金卡及星盟金卡搭商務艙加 1 件 32 kg。",
+      "note": "須在訂位中登記會員號碼。",
       "sources": [
         [
           "愛琴海會員各票價託運對照",
@@ -3198,6 +3219,10 @@ const travel = {
         [
           "各卡級加額",
           "https://en.aegeanair.com/milesandbonus/about-the-program/"
+        ],
+        [
+          "愛琴海金卡與星盟金卡加贈限重",
+          "https://en.about.aegeanair.com/conditions/"
         ]
       ]
     },
@@ -3298,7 +3323,8 @@ const travel = {
           "共 3 件 × 32 kg"
         ]
       ],
-      "note": "25K 按票價額度增加，35K 以上直接列免費託運總額。部分航點另有季節性件數限制。",
+      "pieceNote": "經濟艙 25K 加贈 1 件 23 kg，合計最多 2 件。35K 以上表列為總額，每件 32 kg。",
+      "note": "部分航點另有季節性件數限制。",
       "sources": [
         [
           "Aeroplan 各級託運規則",
@@ -3405,7 +3431,8 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "計重制額外額度限 1 件。計件制搭乘頭等艙或商務艙時，鳳凰知音銀卡以上加 1 件 32 kg，其他星盟金卡加 1 件 23 kg。",
+      "pieceNote": "鳳凰知音銀卡以上依艙等。經濟艙、豪經艙每件 23 kg，商務艙、頭等艙每件 32 kg。其他星盟金卡各艙等均為 23 kg。",
+      "note": "計重制額外額度限 1 件。",
       "sources": [
         [
           "鳳凰知音計重制",
@@ -3413,7 +3440,7 @@ const travel = {
         ],
         [
           "計件制會員額度",
-          "https://www.airchina.com.tw/go/2025.1-9/Baggage/Ordinary_Checked_Baggage/CNPiececonceptroutes_20241224.pdf#page=6"
+          "https://www.airchina.com.tw/go/2026.9-22/Baggage/Ordinary_Checked_Baggage/Free%20Baggage-Piece-20260710CN.pdf#page=6"
         ]
       ]
     },
@@ -3508,7 +3535,8 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "金卡與白金卡對應星空聯盟金卡。搭乘其他星盟成員的航班，請依實際承運航空公司的行李規定確認。",
+      "pieceNote": "金卡、白金卡的計件制加贈行李每件 23 kg，不隨商務艙原票限重提高。",
+      "note": "搭乘其他星盟成員航班時，依實際承運航空公司規定。",
       "sources": [
         [
           "Maharaja Club 會員託運",
@@ -3591,7 +3619,7 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "Koru Gold 以上會員的額外 1 件須搭配已含託運的票價。",
+      "pieceNote": "加贈的 1 件限 23 kg，須搭配已含託運的票價。",
       "carry": "Koru Gold 以上及星空聯盟金卡可帶 2 件手提行李，合計 14 kg，單件限 10 kg。另可帶 1 件小型個人物品。",
       "sources": [
         [
@@ -3821,11 +3849,16 @@ const travel = {
           "+2 件 × 23 kg"
         ]
       ],
-      "note": "表列為票價額度外可增加的上限。Basic、Light 不享此加額，訂位中每一航段都須由 avianca 執飛。",
+      "pieceNote": "經濟艙 Classic、Flex 每件 23 kg。商務艙 Classic、Flex 僅 Gold、Diamond、Magno 加 1 件 32 kg。",
+      "note": "限 avianca 開票且全程由其執飛。Basic、Light 不享此加額。",
       "sources": [
         [
           "LifeMiles 會員行李對照",
           "https://www.lifemiles.com/landing/partners/airline/AV-elite"
+        ],
+        [
+          "avianca 會員各艙等加贈額度",
+          "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage/elite-baggage"
         ]
       ]
     },
@@ -4119,6 +4152,7 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
+      "pieceNote": "此表僅列經濟艙，每件 23 kg。商務艙請另查會員及票價條件。",
       "note": "FlyEasy 票價不適用會員額外免費託運禮遇。",
       "sources": [
         [
@@ -4221,7 +4255,8 @@ const travel = {
           "+1 件 × 32 kg"
         ]
       ],
-      "note": "表列為星空聯盟金卡託運禮遇，請以會員卡上的聯盟標誌確認。Silver 個別航線優惠須另查。會籍對應參考 Upgraded Points，託運件數與重量依埃及航空公告。",
+      "pieceNote": "星盟金卡依搭乘艙等，經濟艙每件 23 kg，商務艙每件 32 kg。",
+      "note": "以會員卡上的聯盟標誌確認資格。Silver 個別航線優惠須另查。會籍對應參考 Upgraded Points，件數與重量依埃及航空公告。",
       "sources": [
         [
           "國際線行李",
@@ -4330,7 +4365,8 @@ const travel = {
           "+2 件 × 23 kg"
         ]
       ],
-      "note": "Blue 的 5 kg 僅適用國際線。採計件制時可在原有件數內增加重量，單件仍不得超過 32 kg。",
+      "pieceNote": "依卡級。Silver 加 1 件 23 kg，Gold 加 1 件 32 kg，Platinum 加 2 件，每件 23 kg。",
+      "note": "Blue 僅在國際線加 5 kg，計件制不增加件數，單件仍不得超過 32 kg。",
       "sources": [
         [
           "ShebaMiles 各級託運",
@@ -4436,7 +4472,8 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "經濟艙 Basic、Light 不適用。符合資格的豪華經濟艙與國內線 Superior 加 1 件 23 kg，國際線商務艙加 1 件 32 kg。",
+      "pieceNote": "依艙等及航線。經濟艙、豪經艙及國內線 Superior 每件 23 kg，國際線商務艙每件 32 kg。",
+      "note": "經濟艙 Basic、Light 不適用。",
       "sources": [
         [
           "Miles & More 各級行李規定（註 15–19）",
@@ -4535,6 +4572,7 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
+      "pieceNote": "經濟艙每件 23 kg。其他艙等請按票種確認加贈件限重。",
       "note": "Saver 加額後共 1 件 23 kg。Frequent Traveller 限經濟艙，其他三種資格搭乘豪華經濟艙與商務艙也可加 1 件。",
       "sources": [
         [
@@ -4731,7 +4769,7 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "計件制搭乘頭等艙或商務艙時，鳳凰知音銀卡以上加 1 件 32 kg，其他星盟金卡加 1 件 23 kg。",
+      "pieceNote": "鳳凰知音銀卡以上依艙等。經濟艙、豪經艙每件 23 kg，商務艙、頭等艙每件 32 kg。其他星盟金卡各艙等均為 23 kg。",
       "sources": [
         [
           "深航會員行李規則",
@@ -4820,8 +4858,7 @@ const travel = {
         ],
         [
           "Gold",
-          "+1 件",
-          "限重依艙等"
+          "+1 件"
         ],
         [
           "Platinum",
@@ -4833,11 +4870,12 @@ const travel = {
         ],
         [
           "星空聯盟金卡",
-          "+1 件",
-          "限重依艙等"
+          "+1 件"
         ]
       ],
-      "note": "Silver、Platinum 及 Lifetime Platinum 的加額限重不分艙等。若同一行程另含其他星盟航段，請核對各航段的承運規則。",
+      "pieceLabel": "依訂位艙等",
+      "pieceNote": "Voyager 金卡及星盟金卡依訂位艙等，經濟艙每件 23 kg、商務艙 32 kg。銀卡固定 23 kg，白金及終身白金卡固定每件 32 kg。",
+      "note": "另含其他星盟航段時，請核對聯程適用的會員條款。",
       "sources": [
         [
           "Voyager 額外行李",
@@ -4933,7 +4971,8 @@ const travel = {
           "Comfort、Flex"
         ]
       ],
-      "note": "經濟艙 Basic、Light 不含免費託運。商務艙一般票價的 Frequent Traveller 可託運 2 件，Senator 及 HON Circle 可託運 3 件，每件 32 kg。",
+      "pieceNote": "Comfort、Flex 經濟艙加贈件限 23 kg。商務艙一般票價每件 32 kg。",
+      "note": "經濟艙 Basic、Light 不含免費託運。商務艙一般票價的 Frequent Traveller 共 2 件，Senator 及 HON Circle 共 3 件。",
       "carry": "星空聯盟金卡、Senator、HON Circle，Basic 可多帶 1 件 8 kg 登機行李。",
       "sources": [
         [
@@ -5028,7 +5067,8 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "TAP 自營各票價按件計，商務艙加 1 件 32 kg。搭乘兩家以上星盟成員航空公司的合格聯程才適用計重欄，計重與計件擇一。",
+      "pieceNote": "依艙等。經濟艙每件 23 kg，商務艙加 1 件 32 kg。",
+      "note": "TAP 自營各票價按件計。搭乘兩家以上星盟成員的合格聯程才適用計重欄，計重與計件擇一。",
       "sources": [
         [
           "TAP 會員與聯程託運額度",
@@ -5148,7 +5188,8 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "依機票的行李制度擇一。商務艙計件制每件限 32 kg。Classic Plus 的 10 kg 僅限計重制航線。",
+      "pieceNote": "依艙等。經濟艙每件 23 kg，商務艙每件 32 kg。",
+      "note": "Classic Plus 的 10 kg 僅限計重制航線。",
       "sources": [
         [
           "Miles&Smiles 卡級與託運規則（註 10）",
@@ -5251,7 +5292,8 @@ const travel = {
           "+1 件 × 15 kg"
         ]
       ],
-      "note": "額外 1 件依航線與艙等限重。此例原票含 1 件 15 kg，符合資格可共帶 2 件。特殊行李另有規定。",
+      "pieceNote": "依航線及艙等。此例國內線 Flex 經濟艙加 1 件 15 kg，連同原票共 2 件，每件 15 kg。",
+      "note": "特殊行李另有規定。",
       "sources": [
         [
           "Aerolíneas Plus 額外託運",
@@ -5338,7 +5380,8 @@ const travel = {
           "首件免費"
         ]
       ],
-      "note": "Básica 原票不含託運。各級會員可免首件費用，實際限重請查票面。Titanio 在 Básica、Light 票價不可改用免費運動器材託運。",
+      "pieceNote": "免收首件費用，單件限重請查票面。",
+      "note": "Básica 原票不含託運。Titanio 在 Básica、Light 票價不可改用免費運動器材託運。",
       "sources": [
         [
           "Aeroméxico Rewards 各級禮遇",
@@ -5446,7 +5489,8 @@ const travel = {
           "第 1 件額外行李免費"
         ]
       ],
-      "note": "所有行李合計須在原核定總重量內。此優惠不增加免費總公斤數。聯營及轉機航段另查實際承運航空公司規定。",
+      "pieceNote": "經濟艙每件 23 kg，商務艙每件 32 kg。多託運 1 件可免件費，但全部行李仍須在原票總重量內。",
+      "note": "聯營及轉機航段另查實際承運航空公司規定。",
       "sources": [
         [
           "Air Europa 額外行李免件費條件",
@@ -5545,7 +5589,8 @@ const travel = {
           "+1 件 × 32 kg"
         ]
       ],
-      "note": "境內指中國大陸境內線。兩岸航線適用表列國際線額度，依票面選計重或計件。限 MU 或 FM 班號且由東航或上航執飛，銀卡額外單件限重依艙等。",
+      "pieceNote": "銀卡依艙等，經濟艙每件 23 kg、商務艙及頭等艙 32 kg。金卡、白金卡在表列經濟艙也可加 1 件 32 kg。",
+      "note": "境內指中國大陸境內線。兩岸航線適用表列國際線額度，依票面選計重或計件。限 MU 或 FM 班號且由東航或上航執飛。",
       "sources": [
         [
           "東方萬里行卡級禮遇",
@@ -5655,7 +5700,9 @@ const travel = {
           "+1 件"
         ]
       ],
-      "note": "Blue、Silver 為首件額外行李預購折扣。Gold、Platinum 加贈行李每件限重與原票相同，原票不含託運時請另洽航空公司。舊制機票請另依開票日與原會籍條款查詢。",
+      "pieceLabel": "同原票限重",
+      "pieceNote": "Gold、Platinum 加贈的 1 件與原票每件限重相同。例如原票含 2 件、每件 23 kg，加贈後共 3 件，每件仍限 23 kg。",
+      "note": "原票不含託運時請洽航空公司。Blue、Silver 僅享首件預購折扣。舊制機票按開票日及當時會籍條款辦理。",
       "sources": [
         [
           "GarudaMiles 各級禮遇",
@@ -5773,7 +5820,8 @@ const travel = {
           "+1 件 × 32 kg"
         ]
       ],
-      "note": "額外 1 件限重依搭乘艙等計算。其他航空公司執飛的 KQ 班號可能適用不同規則。",
+      "pieceNote": "依搭乘艙等。經濟艙每件 23 kg，商務艙每件 32 kg。",
+      "note": "其他航空公司執飛的 KQ 班號可能適用不同規則。",
       "sources": [
         [
           "Asante 託運加額",
@@ -5866,7 +5914,8 @@ const travel = {
           "+1 件 × 32 kg"
         ]
       ],
-      "note": "Morning Calm 搭乘往返美洲的經濟艙不享額外一件。三種卡級搭乘商務艙或頭等艙均加 1 件，限 32 kg。",
+      "pieceNote": "Morning Calm、Morning Calm Premium 依艙等，經濟艙每件 23 kg、商務艙及頭等艙 32 kg。Million Miler 各艙等均為 32 kg。",
+      "note": "Morning Calm 搭乘往返美洲的經濟艙不享額外一件。",
       "sources": [
         [
           "Morning Calm 託運",
@@ -5971,7 +6020,9 @@ const travel = {
           "+1 件"
         ]
       ],
-      "note": "依天合聯盟卡級列示，請以卡面聯盟資格及實際承運航空公司為準。部分達美航空航線有例外，一般 Elite 搭大韓航空跨太平洋線經濟艙不加件。",
+      "pieceLabel": "限重待確認",
+      "pieceNote": "天合聯盟通則只列加贈件數，請向實際承運航空公司確認每件限重及適用票種。",
+      "note": "請核對會員卡的聯盟資格。部分達美航空航線有例外，Elite 搭大韓航空跨太平洋線經濟艙不加件。",
       "sources": [
         [
           "天合聯盟卡級與託運表 · PDF",
@@ -6061,7 +6112,8 @@ const travel = {
           "+2 件 × 23 kg"
         ]
       ],
-      "note": "Standard 原本含 1 件 23 kg。Light 及其他航空公司執飛的航段請查訂位所列額度。",
+      "pieceNote": "此表適用歐洲線 Standard 經濟艙，原票和加贈行李每件均限 23 kg。",
+      "note": "Standard 原含 1 件。Light 及其他航空公司執飛的航段請查訂位所列額度。",
       "sources": [
         [
           "EuroBonus 會員卡級權益",
@@ -6147,7 +6199,9 @@ const travel = {
           "Elite Plus"
         ]
       ],
-      "note": "依天合聯盟卡級列示，單件限重與適用票價請向承運航空公司確認。部分達美航空航線有例外，一般 Elite 搭大韓航空跨太平洋線經濟艙不加件。",
+      "pieceLabel": "限重待確認",
+      "pieceNote": "天合聯盟通則只列加贈件數，請向實際承運航空公司確認每件限重及適用票種。",
+      "note": "請核對會員卡的聯盟資格。部分達美航空航線有例外，Elite 搭大韓航空跨太平洋線經濟艙不加件。",
       "sources": [
         [
           "天合聯盟卡級與託運表 · PDF",
@@ -6241,7 +6295,8 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "依天合聯盟 Elite 或 Elite Plus 資格計算，商務艙加 1 件 32 kg。安曼、貝魯特、開羅往返歐洲另有票種規則。",
+      "pieceNote": "依艙等。經濟艙每件 23 kg，商務艙加 1 件 32 kg。",
+      "note": "限天合聯盟 Elite 或 Elite Plus。安曼、貝魯特、開羅往返歐洲另有票種規則。",
       "sources": [
         [
           "TAROM 聯盟會員額度",
@@ -6333,6 +6388,7 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
+      "pieceNote": "Flying Club 銀卡、金卡的加贈件均限 23 kg。",
       "note": "限會員本人使用。搭乘其他天合聯盟航空公司的航班請另查實際承運航空公司規則。",
       "sources": [
         [
@@ -6445,7 +6501,8 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "限 MF、NS 或 RY 班號且由廈門、河北或江西航空執飛。計件制頭等艙、商務艙加 1 件 32 kg。升艙後基本額度仍按原訂艙等計。",
+      "pieceNote": "依艙等。經濟艙每件 23 kg，商務艙及頭等艙每件 32 kg。",
+      "note": "限 MF、NS 或 RY 班號且由廈門、河北或江西航空執飛。升艙後基本額度仍按原訂艙等計。",
       "sources": [
         [
           "白鷺各卡級行李額度",
@@ -6776,7 +6833,9 @@ const travel = {
           "Emerald"
         ]
       ],
-      "note": "按 AAdvantage 對應的寰宇一家通則列示。Sapphire 額外件限 23 kg，Emerald 單件限重及特殊票種適用性以斐濟航空確認為準。",
+      "pieceLabel": "限重待確認",
+      "pieceNote": "Sapphire 加贈件限 23 kg。寰宇一家未列 Emerald 的單件公斤數，請向斐濟航空確認。",
+      "note": "按 AAdvantage 對應的寰宇一家國際線通則列示，特殊票種另查。",
       "sources": [
         [
           "斐濟航空會員待遇",
@@ -6882,6 +6941,7 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
+      "pieceNote": "Gold、Platinum、Platinum Lumo 加贈的 1 件限 23 kg。Silver 的折扣也適用 23 kg 行李。",
       "note": "Silver 於訂票、管理訂位或芬航 App 加購時享折扣。Platinum、Platinum Lumo 另可攜帶 1 套高爾夫、滑雪或潛水裝備。",
       "sources": [
         [
@@ -7091,7 +7151,8 @@ const travel = {
           "+1 件 × 23 kg"
         ]
       ],
-      "note": "以上卡級原票內含的託運行李單件可放寬至 32 kg，額外件不享此放寬。LEVEL 航班不適用。",
+      "pieceNote": "每件 23 kg。原票行李的 32 kg 放寬優惠不適用於加贈件。",
+      "note": "LEVEL 航班不適用。",
       "sources": [
         [
           "Iberia Club 分航程與艙等規則",
@@ -7330,7 +7391,9 @@ const travel = {
           "+1 件"
         ]
       ],
-      "note": "金卡依加入寰宇一家後的新制，計重加額已從 20 kg 調整為 15 kg。銀卡限阿曼航空自營航班，員工票不適用。",
+      "pieceLabel": "限重待確認",
+      "pieceNote": "Sindbad 只列加贈 1 件，未列每件公斤數，請按航線及票種向阿曼航空確認。",
+      "note": "金卡計重制加贈 15 kg。銀卡限阿曼航空自營航班，員工票不適用。",
       "sources": [
         [
           "Sindbad 行李禮遇",
@@ -7447,6 +7510,7 @@ const travel = {
           "寰宇一家 Emerald"
         ]
       ],
+      "pieceNote": "表列國際線經濟艙加贈件限 23 kg，其他艙等請另查。",
       "note": "Silver 的自營優惠不延伸至後續寰宇一家航段。僅按聯盟 Sapphire 資格適用的國際線，含原票最多 2 件。自有卡與聯盟身分的加額不可重複計算。",
       "sources": [
         [
@@ -7546,7 +7610,8 @@ const travel = {
           "+1 件 × 32 kg"
         ]
       ],
-      "note": "銀卡在北美線經濟艙僅加重量，沒有額外件數。金卡及白金卡的額外件數適用經濟艙與 Crown Class。",
+      "pieceNote": "依卡級。Silver Jay 與 Gold Sparrow 加贈件限 23 kg，Platinum Hawk 限 32 kg。",
+      "note": "Silver Jay 在北美線經濟艙僅加重量，不加件。Gold Sparrow 和 Platinum Hawk 的加贈件適用經濟艙與 Crown Class。",
       "sources": [
         [
           "Royal Club 航線與艙等對照",
@@ -7644,21 +7709,27 @@ const travel = {
         [
           "Gold",
           "+15 kg",
-          "+1 件",
+          "+1 件 × 23 kg",
           "計件限票面原含 1 件"
         ],
         [
           "Platinum",
           "+20 kg",
-          "+1 件",
+          "+1 件 × 23 kg",
           "計件不限原件數"
         ]
       ],
-      "note": "Classic 限斯里蘭卡航空自營航班。Silver 另適用個別會籍條款，計件制不加贈。",
+      "pieceLabel": "限重待確認",
+      "pieceNote": "往返南北美洲的適用計件航線，Gold、Platinum 加贈件均限 23 kg。Classic 的單件限重請向斯里蘭卡航空確認。",
+      "note": "Classic 限斯里蘭卡航空自營航班。Silver 計件制不加贈。",
       "sources": [
         [
           "FlySmiLes 行李條款第 5 頁 · PDF",
           "https://flysmiles.com/assets/pdf/FFP_T_C.pdf#page=5"
+        ],
+        [
+          "FlySmiLes 美洲線加贈件限重 · PDF",
+          "https://www.flysmiles.com/assets/pdf/FlySmiLesMemberGuide.pdf#page=14"
         ]
       ]
     },
@@ -7743,7 +7814,8 @@ const travel = {
           "+1 件 × 32 kg"
         ]
       ],
-      "note": "台灣國內線經濟艙基本額度為 10 kg，表列加額僅適用國際線。限會員本人，依訂位艙等計算。商務艙系列含皇璽桂冠艙及桂冠艙。其他班號的聯營航班另依會員資格確認。",
+      "pieceNote": "依訂位艙等。經濟艙、豪經艙每件 23 kg，商務艙系列每件 32 kg。",
+      "note": "台灣國內線經濟艙基本額度為 10 kg，表列加額僅適用國際線。限會員本人。商務艙系列含皇璽桂冠艙及桂冠艙。其他班號的聯營航班另依會員資格確認。",
       "sources": [
         [
           "會員禮遇",
@@ -7865,7 +7937,8 @@ const travel = {
           "+2 件 × 32 kg"
         ]
       ],
-      "note": "華信台灣國內線基本額度為 10 kg，表列加額僅適用國際線。額外行李每件限重依搭乘艙等計算。例如經濟艙原含 2 件，晶鑽卡加 2 件後共 4 件，每件限 23 kg。",
+      "pieceNote": "依搭乘艙等。經濟艙 23 kg、豪經艙 28 kg、商務艙 32 kg。",
+      "note": "華信台灣國內線基本額度為 10 kg，表列加額僅適用國際線。例如晶鑽卡搭豪經艙，原含 2 件再加 2 件，共 4 件，每件限 28 kg。",
       "sources": [
         [
           "託運及會員額度",
@@ -8255,7 +8328,8 @@ const travel = {
           "+2 件 × 23 kg"
         ]
       ],
-      "note": "依搭機日的 Flying Blue 卡級計算。表列為 KL 班號、採荷航行李規則的經濟艙，其他航空公司班號另查訂位所列額度。",
+      "pieceNote": "採荷航規則的經濟艙每件 23 kg。",
+      "note": "依搭機日的 Flying Blue 卡級及訂位所列承運條件認定，其他航空公司班號另查。",
       "sources": [
         [
           "法航與荷航會員額外託運",
@@ -8657,11 +8731,17 @@ const travel = {
           "+1 件"
         ]
       ],
-      "note": "計件制額外行李的單件限重及尺寸依機票艙等。兩岸線按計件制查閱。",
+      "pieceLabel": "依機票艙等",
+      "pieceNote": "依機票艙等。經濟艙、明珠經濟艙每件 23 kg，商務艙、頭等艙每件 32 kg。",
+      "note": "加贈件尺寸也依機票艙等。兩岸線按計件制查閱。",
       "sources": [
         [
           "南航明珠卡級禮遇",
           "https://skypearl.csair.com/en/about/member.html?jCountry=us"
+        ],
+        [
+          "南航各艙等單件限重",
+          "https://www.csair.com/tw/en/tourguide/luggage_service/checked_luggage/free_checked/"
         ]
       ]
     },
@@ -8762,11 +8842,17 @@ const travel = {
           "+1 件"
         ]
       ],
-      "note": "僅適用會員本人。須出示有效會員卡，且班號與實際承運人皆屬金鵬俱樂部成員。兩岸線按計件制查閱。",
+      "pieceLabel": "限重待確認",
+      "pieceNote": "原票各艙等有不同限重。金鵬條款只列額外 1 件，請向海航確認加贈件可免費託運的重量。",
+      "note": "限會員本人，須出示有效會員卡。班號與實際承運人皆須屬金鵬俱樂部成員。兩岸線按計件制查閱。",
       "sources": [
         [
           "金鵬俱樂部額外行李",
           "https://ffp.hnair.com/FFPClub/big5/jpjh/cjwt/index.html"
+        ],
+        [
+          "海航國際線單件限制與金鵬禮遇",
+          "https://www.hnair.com/lvxingxinxi/xlxx/mftyxl/ppyjxl/202306/t20230627_60657.html"
         ]
       ]
     },

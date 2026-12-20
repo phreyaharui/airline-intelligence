@@ -163,6 +163,39 @@ for(const topic of [1,2]){
 run('topic=1; showMemberBags=true; choose("all")');
 assert.ok(run('findRows().every(a=>memberBagsFor(a.id))'));
 assert.ok(run('listedAirlines.every(a=>findRows().includes(a))'));
+// A grant of extra pieces must include a weight or a visible explanation of how to check it.
+// Keep weight-only, total and carry-on benefits separate from additional checked pieces.
+let extraProfiles=0, extraCells=0;
+for(const id of run('memberBagCarriers.map(a=>a.id)')){
+  const b=run('memberBagsFor("'+id+'")');
+  const values=b.rows.flatMap(row=>row.slice(1,1+b.columns.length));
+  const extra=values.filter(value=>/^\+\d+ 件/.test(value));
+  const unweighted=extra.filter(value=>/^\+\d+ 件$/.test(value));
+  assert.equal(!!b.pieceLabel,unweighted.length>0,id);
+  if(!extra.length)continue;
+  extraProfiles++;
+  extraCells+=extra.length;
+  assert.ok(b.pieceNote&&b.sources.length,id);
+  const views=['memberBagEntry(a)','bags(a,true)','memberBagDetails(a)'];
+  for(const view of views){
+    const markup=run('(a=>'+view+')(profileById.get("'+id+'"))').replaceAll('&nbsp;',' ');
+    assert.equal(markup.split('class="bagFine pieceLimit"').length-1,1,id+' '+view);
+    assert.ok(markup.includes(b.pieceNote),id);
+    assert.equal((markup.match(/class="amount added">(?:<span>)?\+\d+ 件(?:<\/span>)? <small>[^<]+<\/small>/g)||[]).length,extra.length,id);
+    if(unweighted.length)assert.equal(markup.split('<small>'+b.pieceLabel+'</small>').length-1,unweighted.length,id);
+  }
+}
+assert.match(run('memberBagsFor("BR").pieceNote'),/訂位艙等.*23 kg.*32 kg/);
+assert.match(run('memberBagsFor("CI").pieceNote'),/搭乘艙等.*23 kg.*28 kg.*32 kg/);
+assert.match(run('memberBagsFor("TG").pieceNote'),/銀卡.*23 kg.*32 kg/);
+assert.match(run('memberBagsFor("GA").pieceNote'),/原票每件限重相同/);
+assert.match(run('memberBagsFor("QR").pieceNote'),/23 kg.*32 kg/);
+assert.match(run('memberBagsFor("IB").pieceNote'),/23 kg.*32 kg.*不適用/);
+assert.match(run('memberBagsFor("ME").pieceNote'),/承運航空公司確認/);
+assert.equal(run('memberBagsFor("UL").rows.find(r=>r[0]==="Gold")[2]'),'+1 件 × 23 kg');
+assert.doesNotMatch(run('memberBagTable(profileById.get("MH"))'),/pieceLimit|限重待確認/);
+assert.doesNotMatch(run('memberBagTable(profileById.get("BT"))'),/pieceLimit|限重待確認/);
+console.log('PASS per-piece status allowances', {extraProfiles,extraCells});
 for(const [id,pattern] of [['QH',/\+20\s*kg/],['3U',/\+25\s*kg/],['BT',/24\s*kg/]]){
  assert.ok(run('findRows().some(a=>a.id==="'+id+'")'));
  const detail=run('bags(profileById.get("'+id+'"),true)').replaceAll('&nbsp;',' ');

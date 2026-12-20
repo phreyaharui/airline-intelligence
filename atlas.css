@@ -472,6 +472,8 @@ dialog{width:min(630px,94vw);overscroll-behavior:contain}
 .statusMatrix thead th[aria-current=true]{box-shadow:inset 0 3px #236bd6}
 .statusCompare p.bagFine{font-size:.91rem;color:#516984;margin:9px 0 0;line-height:1.65;overflow-wrap:anywhere;text-wrap:pretty}
 .statusCompare p.bagFine b{font-size:.86rem;color:#314e74}
+.statusCompare p.pieceLimit{padding:9px 12px;background:#eff8f6;border-radius:8px;color:#264c4c}
+.statusCompare p.pieceLimit b{color:#096457;margin-right:.45em;white-space:nowrap}
 .statusCompare .statusScope+p.bagFine{margin-top:0}
 @container (max-width:560px){
  .statusMatrix :is(th,td){padding:10px 6px}
