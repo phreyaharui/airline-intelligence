@@ -4347,7 +4347,7 @@ const travel = {
         [
           "Blue",
           "+5 kg",
-          "+5 kg（不增件）"
+          "加重不加件"
         ],
         [
           "Silver",
