@@ -288,18 +288,24 @@ function matchAirport(q){
  return found||miss;
 }
 const nameHint=/(?:北極星|銀刃|旗艦貴賓室|櫻花貴賓室|環亞貴賓室|delta sky club|admirals club|skyteam lounge|qantas first|寰宇堂|玉衡堂|玲瓏堂|逸連堂|貴賓廳|polaris|united club|silverkris|delta one lounge|貴賓室|環亞|galactic lounge|the private room|梅苑|sakura lounge|clubhouse|concorde room|flagship lounge|al mourjan)/i;
+function airportLabel(code){
+ const name=airports[code]||cardLoungeGuide.airports[code]?.[0];
+ return name?code+' · '+name:code;
+}
 function airportOptions(codes,chosen){
- return codes.map(code=>'<option value="'+code+'" '+(code===chosen?'selected':'')+'>'+esc(code+' · '+(airports[code]||cardLoungeGuide.airports[code]?.[0]||code))+'</option>').join('');
+ return codes.map(code=>'<option value="'+code+'" '+(code===chosen?'selected':'')+'>'+esc(airportLabel(code))+'</option>').join('');
 }
 function airportPicker(id,codes,chosen,global=false,notices=[]){
  return '<label class="airportPick">'+icon('pin')+'<select id="'+id+'" aria-label="'+(global?'依機場查貴賓室':'選擇貴賓室機場')+'">'+
- (global?'<option value="">全部機場 · 依航空會員卡級比較</option>':'')+airportOptions(codes,chosen)+
- (notices.length?'<optgroup label="服務說明（未列入館別）">'+airportOptions(notices,chosen)+'</optgroup>':'')+'</select>'+icon('down')+'</label>';
+ (global?'<option value="">全部機場</option>':'')+airportOptions(codes,chosen)+
+ (notices.length?'<optgroup label="服務說明（未列入館別）">'+airportOptions(notices,chosen)+'</optgroup>':'')+'</select>'+
+ (global?'<span class="airportValue" aria-hidden="true">'+(chosen?esc(airportLabel(chosen)):'全部機場')+'</span>':'')+
+ icon('down')+'</label>';
 }
 function loungeSearchHeader(onlyNotices){
  const codes=airport&&!airportCodes.includes(airport)?[airport,...airportCodes]:airportCodes;
  return topicControls(airportPicker('airportFilter',codes,airport,true),
-  onlyNotices?'此查詢僅列服務說明，未列入指定館別。':airport?'顯示已核對的航空公司及館別。按航空公司查看資格和攜伴限制。':'選機場查指定館別。「機場另購」須自行付費，不代表機票含入場。','stationBar');
+  onlyNotices?'此查詢僅列服務說明，未列入指定館別。':airport?'顯示已核對的航空公司及館別。按航空公司查看資格和攜伴限制。':'依航空會員卡級比較，或選機場查詢館別。「機場另購」須自費，不代表機票含入場。','stationBar');
 }
 function queryRooms(id){
  const rows=roomList(id);

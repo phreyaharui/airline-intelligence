@@ -238,6 +238,17 @@ for (const [q,id] of [['川航白金卡行李','3U'],['越竹Diamond行李','QH'
  assert.deepEqual(Array.from(run('findRows().map(a=>a.id)')),[id],q);
 }
 run('showMemberBags=false');
+{
+  const picker = code => run('airportPicker("airportFilter", ["TPE","OTP"], '+JSON.stringify(code)+', true)');
+  assert.match(picker(''), /<option value="">全部機場<\/option>/);
+  assert.match(picker(''), /aria-hidden="true">全部機場<\/span>/);
+  for (const code of ['TPE','OTP']) {
+    const markup = picker(code);
+    const label = markup.match(/selected>([^<]+)<\/option>/)[1];
+    assert.ok(label.startsWith(code+' · '));
+    assert.ok(markup.includes('aria-hidden="true">'+label+'</span>'));
+  }
+}
 assert.ok(run('Object.values(serviceNotes).every(n=>n.summary.length===5&&n.access&&n.bagSources.length&&n.loungeSources.length&&[...n.bagSources,...n.loungeSources].every(([,url])=>new URL(url).protocol==="https:"))'));
 assert.ok(run('Object.keys(serviceNotes).every(id=>!["機場另購","航廈限制","尚待確認"].includes(serviceNotes[id].label)||!stationCodes(id).length)'));
 assert.match(run('bags(profileById.get("GJ"),false)').replaceAll('&nbsp;',' '),/超級經濟艙各 20 kg，公務艙 40 kg/);

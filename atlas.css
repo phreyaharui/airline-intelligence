@@ -579,6 +579,11 @@ a.awardRow{color:var(--navy);text-decoration:none;grid-template-columns:50px min
 .airportPick .ic{position:absolute;left:13px;width:18px;height:18px;color:#1b5fc4;pointer-events:none}
 .airportPick .ic.down{left:auto;right:12px;width:16px;height:16px;color:#527298}
 .stationBar .airportPick{flex:0 1 18rem}
+/* Keep the native picker, but let the displayed airport name wrap on narrow screens. */
+#airportFilter{position:absolute;inset:0;height:100%;opacity:0;z-index:1}
+.airportValue{display:flex;align-items:center;width:100%;min-height:44px;padding:9px 34px 9px 40px;border:1px solid #c5d7ec;border-radius:10px;background:#fff;color:#334967;font-size:1rem;line-height:1.42;overflow-wrap:anywhere;text-wrap:balance}
+#airportFilter:focus-visible+.airportValue{outline:3px solid #487cec;outline-offset:2px}
+#airportFilter:hover+.airportValue{border-color:#799cc8}
 .stationJump{display:inline-flex;justify-content:flex-start;align-items:center;max-width:100%;gap:7px;color:#1556b4;border-radius:9px;margin-top:12px;padding:9px 12px;background:#eef5ff;font-size:.92rem;font-weight:600;line-height:1.4;text-align:left;overflow-wrap:anywhere}
 .stationJump .ic{width:17px;height:17px}.stationJump .down{transform:rotate(-90deg);width:14px;height:14px}
 .stationJump:hover{background:#e0edff}.noRoom{display:block;margin-top:10px;color:#556e8d;font-size:.89rem}
@@ -984,7 +989,7 @@ body:has(#filterSheet[open]){overflow:hidden}
  .catalogSwitch:has(.rosterSwitch) .memberSwitch button{padding-inline:clamp(3px,calc(8vw - 22px),10px)}
 }
 @media(max-width:374px){
- .stationBar:has(.rosterSwitch) .airportPick select{padding-inline:27px 23px;font-size:clamp(.9rem,4.5vw,1rem)}
+ .stationBar:has(.rosterSwitch) .airportValue{padding-inline:27px 23px}
  .stationBar:has(.rosterSwitch) .airportPick .ic{left:6px;width:15px}
  .stationBar:has(.rosterSwitch) .airportPick .down{left:auto;right:5px}
 }
@@ -1004,13 +1009,21 @@ body:has(#filterSheet[open]){overflow:hidden}
  border-radius:0 0 15px 15px;background:#fff;box-shadow:0 3px 9px #244a7d04;margin-bottom:16px;
  padding:2px 14px 10px 12px;gap:4px
 }
-.glanceRail{display:flex;gap:4px;min-width:0;flex:1;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scrollbar-width:none;scroll-padding-inline:4px;align-items:center}
+.glanceRail{display:flex;container-type:inline-size;min-width:0;flex:1;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;align-items:center}
 .glanceRail::-webkit-scrollbar{display:none}
 .glanceItem,.rosterAll,.rosterAir{display:flex;gap:7px;flex:none;align-items:center;text-align:left;border-radius:9px;color:#28486e}
 .glanceItem,.rosterAll{font-size:.93rem;font-weight:565;min-height:44px;padding:5px 10px;scroll-snap-align:start;white-space:nowrap;line-height:1.4}
 .glanceItem:focus-visible,.rosterAir:focus-visible{outline-offset:-2px}
 .glanceItem:hover,.rosterAir:hover,.rosterAll:hover{background:#edf4ff;color:var(--blue)}
-.glanceItem .tail.painted{width:26px;max-width:26px}
+/* Fit whole airline buttons between the card edge and the fixed 全部 action. */
+.glanceItem{flex:0 0 50%;min-width:0;justify-content:center;gap:5px;padding:4px 2px;white-space:normal;text-align:center}
+.glanceItem>span:last-child{min-width:0;overflow-wrap:anywhere;text-wrap:balance}
+.glanceItem .tail.painted{width:26px;max-width:26px;flex:none}
+@container (min-width:14.5rem){.glanceItem{flex-basis:calc(100% / 3)}}
+@container (min-width:17.75rem){.glanceItem{flex-basis:25%}}
+@container (min-width:27rem){.glanceItem{flex-basis:20%}}
+@container (min-width:35rem){.glanceItem{flex-basis:calc(100% / 6)}}
+@container (min-width:42rem){.glanceItem{flex-basis:calc(100% / 7)}}
 .rosterCode{color:#34537d;background:#eef3fa;line-height:1;font:600 .81rem/1.2 ui-monospace,Consolas,monospace;border-radius:5px;padding:3px 4px}
 .rosterAll{position:relative;color:#1556b3;justify-content:center;font-size:.89rem;gap:5px;padding-inline:9px}
 .rosterAll:before{content:'';background:#dce6f2;position:absolute;left:-3px;height:21px;width:1px}
@@ -1038,9 +1051,9 @@ body:has(#roster[open]){overflow:hidden}
  .rosterSwitch[aria-checked=true] span:after{left:14px}
  #groups[data-glance="true"] .family:not([open]):has(+.glance)>summary{min-height:44px;padding:9px 13px 4px}
  #groups[data-glance="true"] .family:not([open])+.glance{padding:0 7px 6px 6px;gap:4px;margin-bottom:10px}
- .glanceRail{gap:0}
  .glanceItem,.rosterAll{padding:5px 7px;gap:5px;font-size:.88rem}
- .glanceItem .tail.painted{width:22px;max-width:22px}
+ .glanceItem{gap:3px;padding:4px 1px}
+ .glanceItem .tail.painted{width:21px;max-width:21px}
  .rosterAll{padding-inline:6px}
  #roster{width:100%;max-width:100%;max-height:86dvh;padding:0 4vw max(18px,env(safe-area-inset-bottom));margin:auto 0 0;inset:auto 0 0;border-radius:22px 22px 0 0}
  #rosterGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
@@ -1059,12 +1072,10 @@ body:has(#roster[open]){overflow:hidden}
  .rosterAir b{font-size:.865rem}
  #rosterTitle{font-size:1rem}
 }
-.glanceRail{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent)}
-.glanceRail:after{content:'';flex:0 0 20px}
 
 /* Ticket allowances use the same cabin and route in both comparison views. */
-.cabinFilter{display:flex;align-items:stretch;gap:3px;border-radius:12px;padding:4px;margin:0 0 15px;background:#ecf2fa;width:fit-content;max-width:100%}
-.cabinFilter button{flex:1 0 auto;color:#355777;font-weight:600;font-size:.92rem;min-height:40px;border-radius:9px;padding:6px 16px}
+.cabinFilter{display:flex;flex-wrap:wrap;align-items:stretch;gap:3px;border-radius:12px;padding:4px;margin:0 0 15px;background:#ecf2fa;width:fit-content;max-width:100%}
+.cabinFilter button{flex:1 0 auto;justify-content:center;text-align:center;white-space:nowrap;line-height:1.4;color:#355777;font-weight:600;font-size:.92rem;min-height:40px;border-radius:9px;padding:6px 16px}
 .cabinFilter button:hover{background:#f6faff}
 .cabinFilter button[aria-pressed=true]{color:#154f98;background:white;box-shadow:0 1px 4px #24497229}
 .bagCompare small:empty{display:none}
