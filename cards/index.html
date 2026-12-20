@@ -9,12 +9,12 @@
 <meta name="description" content="按信用卡權益、會籍和航廈，查詢機場貴賓室位置、當地營業時間、入場證件及攜伴規定。">
 <meta name="theme-color" content="#f7f9fc">
 <link rel="icon" href="../mark.svg">
-<link rel="stylesheet" href="cards.css?v=f7f8a5721daf">
+<link rel="stylesheet" href="cards.css?v=4a69ba364466">
 <script src="../source-links.js?v=sec1" defer></script>
-<script src="data.js?v=2cf214698387" defer></script>
-<script src="cards.js?v=9c6dc8fdb2bc" defer></script>
+<script src="data.js?v=eb08a22b25b7" defer></script>
+<script src="cards.js?v=3da345fefa18" defer></script>
 </head>
-<body id="top">
+<body id="top" data-card-guide>
 <header><div class="wrap top">
  <a class="brand" href="../"><img src="../mark.svg" alt="" width="37" height="37">Airline Atlas</a>
  <a class="back" id="back" href="../?topic=lounge"><span aria-hidden="true">←</span> 航空公司貴賓室</a>
@@ -74,8 +74,8 @@
  <div class="meta"><span lang="en">Last update date <b id="date">2026.12.20</b></span><span>資訊所有異動，一切以官方網站為準</span></div>
  <section class="filters" aria-label="查詢條件">
   <div class="fields">
-   <label>信用卡或會籍<select id="program"><option value="">全部入場方案</option></select></label>
    <label>機場<select id="airport"><option value="">全部機場</option></select></label>
+   <label>信用卡或會籍<select id="program"><option value="">全部入場方案</option></select></label>
    <label class="query">搜尋<span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" maxlength="80" placeholder="機場代碼、館名或設施" autocomplete="off" enterkeyhint="search"></span></label>
   </div>
   <div class="facets" id="facets" role="group" aria-label="航廈" hidden></div>

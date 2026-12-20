@@ -30,6 +30,8 @@ PAGES = {
         "lounge-rules.js",
         "earning.js",
         "services.js",
+        "cards/data.js",
+        "cards/cards.js",
         "atlas.js"
     ],
     "marks/credits.html": []

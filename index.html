@@ -8,10 +8,10 @@
 <title>航空公司圖鑑 · Airline Atlas</title>
 <meta name="description" content="查詢國際客運航空與各國主要區域航空的航網、沿革、會員計畫、行李、貴賓室、跨聯盟與獨立航空夥伴哩程累積及兌換。">
 <meta name="theme-color" content="#f8faff"><link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="atlas.css?v=6ad074c70d0c">
+<link rel="stylesheet" href="atlas.css?v=742ed8757b84">
 <link rel="stylesheet" href="site-credit.css?v=4564edd189">
 <script src="source-links.js?v=sec1" defer></script>
-<script src="airlines.js" defer></script><script src="catalog.js?v=20261219b" defer></script><script src="travel.js?v=677de05b195f" defer></script><script src="lounges.js?v=stations3" defer></script><script src="lounge-rules.js?v=stations2" defer></script><script src="earning.js?v=20261219c" defer></script><script src="services.js?v=member-limits1" defer></script><script src="atlas.js?v=22a0b674c9c8" defer></script>
+<script src="airlines.js" defer></script><script src="catalog.js?v=20261219b" defer></script><script src="travel.js?v=677de05b195f" defer></script><script src="lounges.js?v=stations3" defer></script><script src="lounge-rules.js?v=stations2" defer></script><script src="earning.js?v=20261219c" defer></script><script src="services.js?v=member-limits1" defer></script><script src="cards/data.js?v=eb08a22b25b7" defer></script><script src="cards/cards.js?v=3da345fefa18" defer></script><script src="atlas.js?v=3a43644e1b3f" defer></script>
 </head>
 <body>
 <header><div class="wrap top"><a class="word" href="./" aria-label="航空公司圖鑑首頁"><img src="mark.svg" width="39" height="39" alt="">Airline Atlas</a>
@@ -41,6 +41,25 @@
  <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h5m4 0h9M3 17h9m4 0h5"/><circle cx="10" cy="7" r="2"/><circle cx="14" cy="17" r="2"/></svg>
  篩選<span id="filterCount" hidden></span>
 </button></div>
+<div id="loungeViews" role="group" aria-label="貴賓室類別" hidden>
+ <button type="button" data-lounge="air" aria-pressed="true" aria-controls="groups">航空公司貴賓室</button>
+ <button type="button" data-lounge="cards" aria-pressed="false" aria-controls="cardPanel">信用卡貴賓室</button>
+</div>
+<div id="cardPanel" hidden></div>
+<template id="cardTemplate">
+ <link rel="stylesheet" href="cards/cards.css?v=4a69ba364466">
+ <section class="filters" aria-label="查詢條件">
+  <div class="fields">
+   <label>機場<select id="airport"><option value="">全部機場</option></select></label>
+   <label>信用卡或會籍<select id="program"><option value="">全部入場方案</option></select></label>
+  </div>
+  <div class="facets" id="facets" role="group" aria-label="航廈" hidden></div>
+  <div id="guide"></div>
+  <details class="help"><summary>不知道我的卡適用哪個方案？</summary><div id="helptext"></div></details>
+ </section>
+ <div class="results"><p id="count" aria-live="polite" aria-atomic="true"></p><button id="clear" type="button">清除篩選</button></div>
+ <div id="list"></div>
+</template>
 <div id="active" hidden></div>
 <div id="groups"></div>
 <noscript>請開啟 JavaScript 以使用航空圖鑑的分類與搜尋功能。</noscript>

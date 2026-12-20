@@ -6,7 +6,7 @@ const assert=require('node:assert/strict');
 const load=name=>readFileSync(join(__dirname,'..',name),'utf8');
 const {guide,plans,findRooms,currentPlan,sourceAddress}=vm.runInNewContext(
   ['source-links.js','cards/data.js','cards/cards.js'].map(load).join('\n')+
-  '\n({guide:loungeGuide,plans:accessPlans,findRooms,currentPlan,sourceAddress})',{URL});
+  '\n({guide:cardLoungeGuide,plans:accessPlans,findRooms,currentPlan,sourceAddress})',{URL});
 const keys=new Set();
 const checkSource=id=>assert.ok(id && sourceAddress(guide.links[id]),'Missing official link '+id);
 for(const [id,plan] of Object.entries(plans)){
@@ -32,7 +32,7 @@ for(const r of [...guide.rooms,...guide.pending]){
     assert.ok(plans[id],key);
     checkSource(method.source);
     const host=new URL(guide.links[method.source]).hostname;
-    assert.equal(host,{pp:'www.prioritypass.com',lk:'www.tw.jcb',jp:'www.tw.jcb',amex:'www.americanexpress.com',dp:'en.dragonpass.com.cn'}[id]);
+    assert.equal(host,{pp:'www.prioritypass.com',mc:'airport.mastercard.com',lk:'www.tw.jcb',jp:'www.tw.jcb',amex:'www.americanexpress.com',dp:'en.dragonpass.com.cn'}[id]);
   }
 }
 const find=(airport='',program='',terminal='',query='',day='2026-12-20')=>
@@ -55,3 +55,21 @@ assert.equal(find('','','','JCB','2027-04-01').length,0);
 assert.equal(find('ZZZ').length,0);
 assert.equal(find('','','','<img src=x>').length,0);
 console.log('Lounge guide checks passed.',guide.rooms.length,'rooms,',Object.keys(guide.airports).length,'airports.');
+
+assert.equal(find('TSA','mc').length,1);
+assert.equal(find('TPE','mc').length,4);
+assert.equal(find('TPE','lk').length,0);
+assert.equal(find('TPE','','','LoungeKey').length,4);
+assert.equal(find('TPE','','','Visa').length,0);
+assert.equal(find('TPE','','','JCB').length,0);
+assert.equal(find('FUK','jp','國際線')[0].room.name,'LOUNGE TIME INTERNATIONAL');
+assert.equal(find('FUK','pp','國際線')[0].room.name,'Lounge Fukuoka');
+assert.equal(find('KIX','jp','T1').length,1);
+assert.equal(find('HNL','jp').length,1);
+assert.equal(find('HNL','','','日本').length,0);
+assert.equal(find('','jp').length,48);
+assert.equal(find('','lk').length,18);
+assert.equal(find('','','','LoungeKey','2027-01-01').length,find('','mc').length);
+assert.equal(find('ICN','mc').length,4);
+assert.equal(find('ICN').length,4);
+assert.equal(find('HKG','mc','','60')[0].room.methods.mc.window,'08:00–翌日 01:00');

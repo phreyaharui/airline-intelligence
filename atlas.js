@@ -241,7 +241,7 @@ function airportAdvisories(){
  return list.map(a=>stationNotice(a.id,airport,!!q||list.length===1)).join('');
 }
 const stationParam=(params.get('airport')||'').toUpperCase();
-let selectedAirport=Object.hasOwn(airports,stationParam)?stationParam:'',airport=selectedAirport;
+let selectedAirport=(Object.hasOwn(airports,stationParam)||Object.hasOwn(cardLoungeGuide.airports,stationParam))?stationParam:'',airport=selectedAirport;
 if(airport&&!legacyOperator&&!localOnlyIds.has(linkKey)&&(!deepLink||loungeCarriers.includes(deepLink)))topic=2;
 const roomTerms=r=>terms([r.code,airports[r.code],r.name,r.kind,roomArea(r),
  r.name.startsWith('United Polaris')?'United Polaris Lounge':'',r.name.includes('SilverKris')?'銀刃':'',r.name.includes('Sakura')?'櫻花':'',r.name.includes('Flagship Lounge')?'旗艦':'',
@@ -289,17 +289,16 @@ function matchAirport(q){
 }
 const nameHint=/(?:北極星|銀刃|旗艦貴賓室|櫻花貴賓室|環亞貴賓室|delta sky club|admirals club|skyteam lounge|qantas first|寰宇堂|玉衡堂|玲瓏堂|逸連堂|貴賓廳|polaris|united club|silverkris|delta one lounge|貴賓室|環亞|galactic lounge|the private room|梅苑|sakura lounge|clubhouse|concorde room|flagship lounge|al mourjan)/i;
 function airportOptions(codes,chosen){
- return codes.map(code=>'<option value="'+code+'" '+(code===chosen?'selected':'')+'>'+esc(code+' · '+airports[code])+'</option>').join('');
+ return codes.map(code=>'<option value="'+code+'" '+(code===chosen?'selected':'')+'>'+esc(code+' · '+(airports[code]||cardLoungeGuide.airports[code]?.[0]||code))+'</option>').join('');
 }
 function airportPicker(id,codes,chosen,global=false,notices=[]){
  return '<label class="airportPick">'+icon('pin')+'<select id="'+id+'" aria-label="'+(global?'依機場查貴賓室':'選擇貴賓室機場')+'">'+
- (global?'<option value="">全部機場 · 依卡別比較</option>':'')+airportOptions(codes,chosen)+
+ (global?'<option value="">全部機場 · 依航空會員卡級比較</option>':'')+airportOptions(codes,chosen)+
  (notices.length?'<optgroup label="服務說明（未列入館別）">'+airportOptions(notices,chosen)+'</optgroup>':'')+'</select>'+icon('down')+'</label>';
 }
 function loungeSearchHeader(onlyNotices){
- const cardUrl='cards/'+(airport?'?airport='+encodeURIComponent(airport):'');
- const link='<a class="cardGate" href="'+cardUrl+'"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg><b>信用卡貴賓室</b><span>依卡別或會籍查詢</span><strong aria-hidden="true">→</strong></a>';
- return link+topicControls(airportPicker('airportFilter',airportCodes,airport,true),
+ const codes=airport&&!airportCodes.includes(airport)?[airport,...airportCodes]:airportCodes;
+ return topicControls(airportPicker('airportFilter',codes,airport,true),
   onlyNotices?'此查詢僅列服務說明，未列入指定館別。':airport?'顯示已核對的航空公司及館別。按航空公司查看資格和攜伴限制。':'選機場查指定館別。「機場另購」須自行付費，不代表機票含入場。','stationBar');
 }
 function queryRooms(id){
@@ -1102,14 +1101,81 @@ function row(a,award){
  if(topic===0&&memberView==='upgrade')return upgradeEntry(a);
  return '<button class="entry" data-code="'+a.id+'" aria-haspopup="dialog">'+tail(a)+'<span class="names"><b>'+esc(a.zh)+'</b><small lang="en">'+esc(a.en)+'</small></span><span class="planName">'+esc(a.program.name)+'</span><span class="place">'+icon('pin')+esc(a.country)+'</span><span class="codes"><b>'+a.code+'</b><small>'+(a.id==='QL'?'':a.icao)+'</small></span><span class="open">'+icon('add')+'</span></button>'+creditDetails(a)
 }
+// Only the airport is shared. Airline queries and membership filters never limit the card directory.
+let cardView=topic===2&&!deepLink&&params.get('view')==='cards';
+let cardPanel=null,airQuery='',cardQuery='';
+const baseSearchHint=input.placeholder;
+const baseSearchLabel=input.getAttribute?.('aria-label');
+function loungeUrl(state){
+ if(!/^https?:$/.test(location.protocol))return;
+ const query=new URLSearchParams();
+ if(topic===2){
+  query.set('topic','lounge');
+  if(cardView)query.set('view','cards');
+  if(state.airport)query.set('airport',state.airport);
+  if(cardView&&state.program)query.set('program',state.program);
+  if(cardView&&state.terminal)query.set('terminal',state.terminal);
+ }else query.set('topic',['membership','baggage','lounge','brand'][topic]);
+ const next=location.pathname+'?'+query+location.hash;
+ if(next!==location.pathname+location.search+location.hash)history.replaceState(null,'',next);
+}
+function leaveCardView(){
+ cardQuery=input.value;
+ input.value=airQuery;
+ input.placeholder=baseSearchHint;
+ input.setAttribute('aria-label',baseSearchLabel);
+ cardView=false;
+}
+function cardSelection(state){
+ selectedAirport=airport=state.airport;
+ $('#clear').hidden=!state.query;
+ $('kbd').hidden=!!state.query;
+ $('#size').textContent=state.count+' 間';
+ loungeUrl(state);
+}
+function renderCardDirectory(){
+ input.placeholder='搜尋機場、信用卡、會籍或館名';
+ input.setAttribute('aria-label',input.placeholder);
+ $('#active').hidden=true;
+ $('#heading').textContent='信用卡貴賓室';
+ $('.directory').dataset.quick='false';
+ $('.awardNav').href='awards/';
+ $('.awardNav').ariaLabel='哩程兌換';
+ if(cardPanel){cardPanel.show(selectedAirport);return}
+ const root=$('#cardPanel').attachShadow({mode:'open'});
+ root.append($('#cardTemplate').content.cloneNode(true));
+ cardPanel=startGuide(cardLoungeGuide,{root,search:input,airport:selectedAirport,visible:()=>cardView,change:cardSelection});
+}
+$('#loungeViews').addEventListener('click',e=>{
+ const button=e.target.closest('[data-lounge]');
+ if(!button||cardView===(button.dataset.lounge==='cards'))return;
+ if(cardView){
+  const typed=airportFromQuery(terms(input.value))||Object.keys(cardLoungeGuide.airports).find(key=>key===input.value.trim().toUpperCase()||terms(cardLoungeGuide.airports[key][0])===terms(input.value));
+  if(!selectedAirport&&typed){selectedAirport=typed;input.value=''}
+  leaveCardView();
+ }else{
+  selectedAirport=airport;
+  const typed=matchAirport(queryInfo().q);
+  airQuery=typed.code?typed.rest:input.value;
+  input.value=cardQuery;
+  cardView=true;
+ }
+ render();
+ if(!cardView)loungeUrl({airport});
+});
 $('#topics').addEventListener('click',e=>{
  const b=e.target.closest('[data-topic]');
  if(!b)return;
+ if(cardView){
+  if(b.dataset.topic==='2')return;
+  leaveCardView();
+ }
  if(queryInfo().cross&&b.dataset.topic!=='0')input.value=creditPair(queryInfo().q)?.fly||queryInfo().q;
  topic=Number(b.dataset.topic);
  if(topic!==3)brandView='live';
  if(topic===3&&directBrand(queryInfo().q)?.category==='past')brandView='past';
  render();
+ if(cardPanel||params.get('topic')==='lounge'||location.search.includes('topic=lounge'))loungeUrl({airport});
 });
 function syncMobileSearch(rows,query,current,award){
  const single=query&&rows.length===1?rows[0]:null;
@@ -1140,6 +1206,16 @@ function groupIntro(group){
  return compact?.matches?'<details class="groupNote"><summary>關於'+group.name+icon('down')+'</summary>'+intro+'</details>':intro;
 }
 function render(){
+ $('#loungeViews').hidden=topic!==2;
+ $('#cardPanel').hidden=!cardView;
+ $('#groups').hidden=cardView;
+ $('main').dataset.cardView=String(cardView);
+ for(const b of document.querySelectorAll('[data-lounge]'))b.setAttribute('aria-pressed',String((b.dataset.lounge==='cards')===cardView));
+ if(cardView){
+  document.querySelectorAll('[data-topic]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.topic==='2')));
+  renderCardDirectory();
+  return;
+ }
  bagCabin=topic===1&&!showMemberBags?(requestedCabin(input.value)||selectedCabin):'all';
  options();
  const menuSource=topic===3?directoryBrands:activeList();
@@ -1194,7 +1270,7 @@ $('#groups').addEventListener('change',e=>{
  selectedAirport=e.target.value;closed.clear();
  const match=matchAirport(queryInfo().q);
  if(match.code)input.value=match.rest;
- render();$('#airportFilter').focus({preventScroll:true});
+ render();loungeUrl({airport});$('#airportFilter').focus({preventScroll:true});
 });
 function choose(id){section=id;brandView='live';selectedAirport='';closed.clear();expandedGroups.clear();if(id==='all')creditTarget='';input.value='';sel.value='';options();render()}
 // Reuse the live controls in the mobile sheet so that counts and selections cannot diverge.
@@ -1283,8 +1359,13 @@ $('#groups').addEventListener('click',e=>{
  }else if(e.target.closest('#showAll'))choose('all')
 });
 $('#active').addEventListener('click',e=>{if(e.target.closest('#clearConditions'))setConditions('all',true);else if(e.target.closest('#reset')){if(comparingCabin())selectedCabin='all';choose('all');input.focus({preventScroll:true})}});
-$('#clear').onclick=()=>{input.value='';selectedAirport='';render();input.focus()};
+$('#clear').onclick=()=>{
+ if(cardView)cardPanel.clearQuery();
+ else{input.value='';selectedAirport='';render();if(topic===2)loungeUrl({airport})}
+ input.focus();
+};
 input.oninput=()=>{
+ if(cardView){cardPanel.render();return}
  const {q,intent,member,upgrades,cross}=queryInfo();
  if(cross){
   const pair=creditPair(q);
@@ -1617,7 +1698,7 @@ dlg.addEventListener('click',ev=>{
  dlg.querySelectorAll('[data-index]').forEach(b=>{b.setAttribute('aria-pressed',String(b===tab));$('#'+b.getAttribute('aria-controls')).hidden=b!==tab});
  dlg.scrollTop=0
 });
-$('#help').onclick=()=>popup('<h2 id="modalTitle">圖鑑使用說明 · 1.0</h2><p class="lead">目前收錄 '+directoryBrands.length+' 筆現役航空公司與營運品牌，另有 '+archivedBrands.length+' 筆停航與歷史資料。收錄筆數會隨查詢主題改變。</p><article><p>出發前請用票面航線、訂位艙等和實際承運航空公司核對最新規定。標示「待確認」的資料僅供參考。</p><h3>分類和計數</h3><p>四個主題都依聯盟與航空類型分類，預設收合。點分類標題即可展開。「名單速覽」可左右滑動，點航空公司就能查看目前主題的資料。點右側「全部」可查看該分類的完整名單。搜尋或選擇國家時會自動展開符合的分類。圖鑑選列國際客運航空與各國主要區域航空。單純接駁或只服務少數地方的業者不另列品牌。查詢 KLM Cityhopper、QantasLink 或日本空中通勤，可在所屬航空公司的「基本資料」確認承運關係。</p><p>「簡介」品牌不另列完整會員制度，仍可查行李與貴賓室。機票行李依代表航線或票種列示，會員行李只列已整理卡級額度的品牌。貴賓室標示「機場另購」或「尚待確認」時，請勿視為機票權益。寰宇一家將阿拉斯加與夏威夷航空合列為一個成員，圖鑑分列兩個品牌。</p><h3>機尾與標誌</h3><p>已有圖源的品牌以尾翼圖顯示代表塗裝，其餘在速覽列顯示代碼，展開分類後使用分類圖示。不同年代、機型和彩繪機可能有別。點開「基本資料」可查看辨識特徵與圖源。各品牌標誌僅供辨識，權利歸原權利人所有。圖鑑與航空公司無隸屬或贊助關係。 <a href="marks/credits.html" target="_blank" rel="noopener noreferrer">圖繪與來源</a></p><h3>行李與貴賓室</h3><p>切換到「行李額度」，可選「機票行李」比較經濟艙票價，或選「會員行李」對照各卡級的禮遇。「+」是額外增加的額度，「共」已包含原票行李。點選航空公司，可按艙等、票種或航線查閱詳細表格、會員禮遇和來源。行李採各家代表航線與常見票種，計件時每件分別限重，計重時以可託運的總重量為準。「貴賓室」第一張表列出航空公司的卡別、艙等及指定外站禮遇。聯盟成員另有第二張表，同一聯盟共用相同的入場與攜伴規則，例外另列。自營館也可能接受聯盟會籍，指定外站也可能使用聯盟館，請依實際入場資格查閱。貴賓室表格預設收合。點標題可分別展開，再點一次即可收合。點機場代碼可查看當站規定。選擇出發機場可查各航空的指定館別，點進「各地貴賓室」可核對位置、資格及來源。自營、夥伴、聯盟、合約與付費館分開列示。未列出的館別仍可洽航空公司確認。攜伴人數不含會員本人，未列明的人數請向航空公司確認。</p><h3>會員制度</h3><p>選「升等門檻」可按航空公司對照各卡級的升等條件，也可以搜尋「長榮升等」。表中「—」代表該項不適用。點開航空公司後，選擇目標卡級即可標示對應的升等與行李額度。展開「會員行李額度」可對照各卡級的額度，展開「貴賓室與攜伴資格」可查入場條件。卡面與配色為圖鑑示意設計。搜尋 Flying Blue 或鳳凰知音可找出共用計畫的航空公司。各頁列出主要晉級途徑，續卡、貴賓室與行李規則依承運人、票價和會員所在地而異。購票前可從頁末來源查閱最新條款。</p><h3>夥伴哩程累積</h3><p>在「品牌圖鑑」或「會員計畫」找到搭乘的航空公司，點計畫名稱可在原處查看航線、班號及艙等限制。每一航段限選一個計畫。「跨聯盟」指兩家航空分屬不同聯盟。「航空夥伴」也包含獨立航空的合作。「共用計畫」代表共用一個會員帳戶。持有會員卡想反查時，展開「哪些航班能累積到…」。要比較多家航空可切換到「夥伴累積」，也能搜尋「星宇 夥伴」或「跨聯盟」。輸入「GA → SQ」或「GA SQ」，第一個代碼是執飛航空，第二個是要累積的會員計畫所屬航空。未列出的組合請向會員計畫確認。</p><h3>哩程兌換</h3><p>從頁首進入「哩程兌換」，選擇航空公司後，切換「座艙升等」或「免費票兌換」。可按原票子艙等篩選升等方式，酬賓票代碼另列在兌換頁。也可以搜尋「長榮升艙」或「華航免費票」。</p><h3>怎麼查</h3><p>可輸入中英文名稱、代碼、國家或代表機場。搜尋「韓亞」可查歷史資料，再連到大韓航空，輸入舊代碼 HA 也能查到夏威夷航空。也可以輸入「梅花」、「虎紋」或「鶴丸」辨識機尾。還可以搜尋「長榮 行李」、「新航 會員行李」、「國泰 貴賓室」或貴賓室名稱。</p></article>');
+$('#help').onclick=()=>popup('<h2 id="modalTitle">圖鑑使用說明 · 1.0</h2><p class="lead">目前收錄 '+directoryBrands.length+' 筆現役航空公司與營運品牌，另有 '+archivedBrands.length+' 筆停航與歷史資料。收錄筆數會隨查詢主題改變。</p><article><p>出發前請用票面航線、訂位艙等和實際承運航空公司核對最新規定。標示「待確認」的資料僅供參考。</p><h3>分類和計數</h3><p>四個主題都依聯盟與航空類型分類，預設收合。點分類標題即可展開。「名單速覽」可左右滑動，點航空公司就能查看目前主題的資料。點右側「全部」可查看該分類的完整名單。搜尋或選擇國家時會自動展開符合的分類。圖鑑選列國際客運航空與各國主要區域航空。單純接駁或只服務少數地方的業者不另列品牌。查詢 KLM Cityhopper、QantasLink 或日本空中通勤，可在所屬航空公司的「基本資料」確認承運關係。</p><p>「簡介」品牌不另列完整會員制度，仍可查行李與貴賓室。機票行李依代表航線或票種列示，會員行李只列已整理卡級額度的品牌。貴賓室標示「機場另購」或「尚待確認」時，請勿視為機票權益。寰宇一家將阿拉斯加與夏威夷航空合列為一個成員，圖鑑分列兩個品牌。</p><h3>機尾與標誌</h3><p>已有圖源的品牌以尾翼圖顯示代表塗裝，其餘在速覽列顯示代碼，展開分類後使用分類圖示。不同年代、機型和彩繪機可能有別。點開「基本資料」可查看辨識特徵與圖源。各品牌標誌僅供辨識，權利歸原權利人所有。圖鑑與航空公司無隸屬或贊助關係。 <a href="marks/credits.html" target="_blank" rel="noopener noreferrer">圖繪與來源</a></p><h3>行李與貴賓室</h3><p>切換到「行李額度」，可選「機票行李」比較經濟艙票價，或選「會員行李」對照各卡級的禮遇。「+」是額外增加的額度，「共」已包含原票行李。點選航空公司，可按艙等、票種或航線查閱詳細表格、會員禮遇和來源。行李採各家代表航線與常見票種，計件時每件分別限重，計重時以可託運的總重量為準。「貴賓室」第一張表列出航空公司的卡別、艙等及指定外站禮遇。聯盟成員另有第二張表，同一聯盟共用相同的入場與攜伴規則，例外另列。自營館也可能接受聯盟會籍，指定外站也可能使用聯盟館，請依實際入場資格查閱。貴賓室表格預設收合。點標題可分別展開，再點一次即可收合。點機場代碼可查看當站規定。選擇出發機場可查各航空的指定館別，點進「各地貴賓室」可核對位置、資格及來源。自營、夥伴、聯盟、合約與付費館分開列示。未列出的館別仍可洽航空公司確認。攜伴人數不含會員本人，未列明的人數請向航空公司確認。</p><h3>會員制度</h3><p>選「升等門檻」可按航空公司對照各卡級的升等條件，也可以搜尋「長榮升等」。表中「—」代表該項不適用。點開航空公司後，選擇目標卡級即可標示對應的升等與行李額度。展開「會員行李額度」可對照各卡級的額度，展開「貴賓室與攜伴資格」可查入場條件。卡面與配色為圖鑑示意設計。搜尋 Flying Blue 或鳳凰知音可找出共用計畫的航空公司。各頁列出主要晉級途徑，續卡、貴賓室與行李規則依承運人、票價和會員所在地而異。購票前可從頁末來源查閱最新條款。</p><h3>夥伴哩程累積</h3><p>在「品牌圖鑑」或「會員計畫」找到搭乘的航空公司，點計畫名稱可在原處查看航線、班號及艙等限制。每一航段限選一個計畫。「跨聯盟」指兩家航空分屬不同聯盟。「航空夥伴」也包含獨立航空的合作。「共用計畫」代表共用一個會員帳戶。持有會員卡想反查時，展開「哪些航班能累積到…」。要比較多家航空可切換到「夥伴累積」，也能搜尋「星宇 夥伴」或「跨聯盟」。輸入「GA → SQ」或「GA SQ」，第一個代碼是執飛航空，第二個是要累積的會員計畫所屬航空。未列出的組合請向會員計畫確認。</p><h3>哩程兌換</h3><p>從頁首進入「哩程兌換」，選擇航空公司後，切換「座艙升等」或「免費票兌換」。可按原票子艙等篩選升等方式，酬賓票代碼另列在兌換頁。也可以搜尋「長榮升艙」或「華航免費票」。</p><h3>怎麼查</h3><p>可輸入中英文名稱、代碼、國家或代表機場。搜尋「韓亞」可查歷史資料，再連到大韓航空，輸入舊代碼 HA 也能查到夏威夷航空。也可以輸入「梅花」、「虎紋」或「鶴丸」辨識機尾。還可以搜尋「長榮 行李」、「新航 會員行李」、「國泰 貴賓室」或貴賓室名稱。查詢信用卡權益時，在「貴賓室」切換至「信用卡貴賓室」，已選機場會保留。</p></article>');
 $('#close').onclick=()=>dlg.close();
 dlg.addEventListener('close',()=>document.body.classList.remove('locked'));
 dlg.addEventListener('click',e=>{if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()}});

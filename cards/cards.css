@@ -1,4 +1,4 @@
-:root{--ink:#112d51;--blue:#1456cd;--muted:#536984;--line:#dce5ef;--paper:#f7f9fc;color:var(--ink);background:var(--paper);font:100%/1.6 "Inter","Avenir Next",Arial,"PingFang TC","Microsoft JhengHei",sans-serif;-webkit-text-size-adjust:100%}
+:root,:host{--ink:#112d51;--blue:#1456cd;--muted:#536984;--line:#dce5ef;--paper:#f7f9fc;color:var(--ink);background:var(--paper);font:100%/1.6 "Inter","Avenir Next",Arial,"PingFang TC","Microsoft JhengHei",sans-serif;-webkit-text-size-adjust:100%}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body,h1,h2,h3,h4,p{margin:0}
@@ -26,7 +26,7 @@ h1{font-size:clamp(2.28rem,4vw,2.95rem);line-height:1.36;margin:5px 0;letter-spa
 .meta{color:var(--muted);font-size:.82rem;margin:14px 1px;gap:2px 12px;flex-wrap:wrap}.meta b{font-variant-numeric:tabular-nums;margin-left:5px}
 .filters,article,.empty{background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:0 4px 12px #21467906}
 .filters{padding:20px 24px 15px;box-shadow:0 4px 16px #21467909}
-.fields{display:grid;grid-template-columns:1.1fr .94fr 1fr;gap:18px}
+.fields{display:grid;grid-template-columns:.94fr 1.1fr 1fr;gap:18px}
 label{font-size:.88rem;font-weight:650;color:#405b7e;min-width:0}
 select,input{display:block;width:100%;border-radius:10px;height:47px;padding:0 12px;border:1px solid #c9d7e9;background-color:white;font-size:1rem;font-weight:500;margin:6px 0 0;color:var(--ink);text-overflow:ellipsis}
 select{padding-right:30px;appearance:none;background-image:linear-gradient(45deg,transparent 50%,#48658c 50%),linear-gradient(135deg,#48658c 50%,transparent 50%);background-position:calc(100% - 18px) center,calc(100% - 12px) center;background-repeat:no-repeat;background-size:6px 6px}
@@ -130,4 +130,18 @@ footer .wrap{gap:6px;padding:23px 0;flex-wrap:wrap}
  article:not(:has(details[open])):has(+ article details[open]):nth-child(odd),
  article:has(details[open]):nth-child(odd) + article{align-self:start}
  .tags{margin-top:auto;padding-top:12px}
+}
+
+.mc{color:#8c4216;background:#fff0e4}
+:host{display:block;background:none}
+:host .fields{grid-template-columns:1fr 1fr}
+:host .filters{box-shadow:none}
+:host .results{margin-top:12px}
+@media(max-width:660px){
+ :host .fields{grid-template-columns:1fr;gap:10px}
+ :host .filters{padding:13px 14px 10px}
+}
+@media(max-width:540px){
+ .tag{font-size:.81rem;padding:4px 8px}
+ .tags{gap:6px}
 }
