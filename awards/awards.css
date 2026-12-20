@@ -324,33 +324,7 @@ footer{border-top:1px solid var(--line)}
  .amounts.compareGrid .nextCabin{font-size:.78rem}
 }
 
-.cabinTabs{display:flex;gap:3px;background:#edf3fb;border-radius:10px;margin:0 0 14px;padding:4px;max-width:100%}
-.cabinTabs button{display:block;flex:1 1 0;padding:7px 1px;border-radius:7px;min-height:36px;font-size:.92rem;font-weight:560;color:#395676;white-space:nowrap}
-.cabinTabs button[aria-pressed=true]{background:white;color:#124a9e;box-shadow:0 1px 4px #294b7730}
-.cabinTabs button:hover{color:#104d9d;background:#f8fbff}
 .singleRoute{flex:1 1 15rem;display:flex;align-items:center;min-height:44px;margin:0 0 15px;border-left:3px solid #2b66bf;padding:6px 10px;background:#f5f9ff;color:#194779;line-height:1.55;font-size:.96rem;font-weight:560}
-@media(max-width:520px){
- .cabinTabs{margin-bottom:10px}
- .cabinTabs button{font-size:.85rem;min-height:38px}
- .singleRoute{margin-bottom:10px;font-size:.92rem}
-}
-@media(max-width:355px){.cabinTabs button{font-size:.78rem}.cabinTabs{padding:3px;gap:1px}}
-
-#panel{container-type:inline-size}
-.oneLeg{display:inline-block;color:#204f8a;border-radius:7px;background:#edf4ff;font-size:.92rem;padding:6px 12px;font-weight:580;margin-bottom:12px}
-.cabinTabs[data-count="2"],.cabinTabs[data-count="3"]{max-width:31rem}
-@container (max-width: 617px){
- .cabinTabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
- .cabinTabs button{grid-column:span 2;min-height:40px;font-size:.86rem}
- .cabinTabs:is([data-count="2"],[data-count="4"]) button,.cabinTabs[data-count="5"] button:nth-child(-n+2){grid-column:span 3}
-}
-@container (max-width: 326px){
- .cabinTabs button{font-size:.79rem}
-}
-@container (max-width: 263px){
- .cabinTabs button{font-size:.76rem;white-space:normal}
-}
-
 /* Keep fare restrictions next to the relevant upgrade table. */
 .fareGuide{background:#f1f6fc;color:#2c4b69;padding:11px 14px;border-radius:10px;margin:0 0 14px;line-height:1.62;font-size:.94rem}
 .fareGuide b{display:inline-block;color:#154e91;margin-right:.45em}
@@ -443,3 +417,146 @@ footer{border-top:1px solid var(--line)}
  .upgradeGrid .cabinRate{display:flex;align-items:center;justify-content:flex-end;gap:2px}
  .upgradeGrid .rateLabel{margin-right:auto}
 }
+
+/* Choose the original ticket, then compare destination cabins. */
+#panel.upgradePanel{background:transparent;border:0;padding:0;box-shadow:none}
+.upSearch,.upCard,.upInfo,.upRestriction{background:white;border:1px solid #d9e4f1;border-radius:16px;box-shadow:0 3px 10px #28446706}
+.upSearch{padding:18px 20px}
+.upSearch .meta{margin-bottom:9px}
+.upSearch .meta h3{font-size:1.03rem}
+.upScope,.upContext,.upNote,.upRestriction p,#sheetBody p{font-size:.935rem;line-height:1.65;color:#496383;text-wrap:pretty}
+.upScope:not(:last-child){margin:0 0 12px}
+.upSearch .route:last-child,.upSearch .leveled:last-child{margin-bottom:0}
+.upContext{border-top:1px solid var(--line);margin-top:14px;padding-top:10px}
+.upFields{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.upFields>*{min-width:0}
+.upSingle,.upLabel,.upToolbar,.upToolbar button,.upHelp,.upTitle,.upTitle h4,.upLine,.upFare,.upFamily,.sheetTop{display:flex;align-items:center}
+.upLabel,.upToolbar,.upSingle,.upTitle,.upLine,.sheetTop{justify-content:space-between;gap:8px}
+.upLabel{font-weight:650;font-size:.96rem;min-height:23px;margin-bottom:8px}
+.upLabel small{font-size:.82rem;font-weight:450;color:var(--light);padding-left:6px}
+.upSingle{background:#f2f6fb;padding:11px 13px;border-radius:10px;font-size:.96rem}
+.upSingle .upLabel{margin:0;font-weight:500;color:var(--light);flex:none}
+.upToolbar button,.upHelp{justify-content:center;color:#1756ae;font-weight:600;font-size:.92rem;gap:5px;min-height:44px}
+.upHelp{font-size:.87rem;flex:none;margin:-10px 0}
+.upHelp .icon,.upToolbar button .icon{width:17px;height:17px}
+.upTabs,.upCodes{display:flex;gap:5px;flex-wrap:wrap}
+.upTabs{padding:4px;background:#edf3fa;border-radius:12px}
+.upFields button{border-radius:9px}
+.upTabs button{color:#385978;min-height:44px;font-weight:570;flex:1 0 4.5em;line-height:1.4;padding:6px}
+.upTabs button:hover,.upCodes button:hover{background:#e0edff}
+.upTabs button[aria-pressed=true]{background:#1556b4;color:white;box-shadow:0 2px 4px #122f5615}
+.upFixed,.upCodes button{font-weight:600;font-size:1rem;line-height:1.5}
+.upFixed{color:#163d6c;letter-spacing:.03em;padding-block:4px}
+.upCodes button{min-height:44px;border:1px solid #cbdcf0;color:#284c75;flex:1 0 40px}
+.upCodes button:first-child{flex-basis:56px;font-size:.94rem}
+.upCodes button[aria-pressed=true]{background:#edf4ff;color:#114caa;border-color:#2262bd;box-shadow:inset 0 0 0 .5px #2262bd}
+.upCode .route{margin:0}
+.upCode .routeValue{background:#f5f9ff;color:#174e97}
+.upToolbar{margin:14px 2px 8px}
+.upToolbar h3{font-size:1.18rem}
+.upToolbar button:hover,.upHelp:hover{text-decoration:underline;text-underline-offset:3px}
+.upCards{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:start}
+.upCard,.upRestriction{padding:0 16px;min-width:0;line-height:1.5}
+.upTitle{padding:13px 0;min-height:60px}
+.upTitle h4{font-size:1.07rem;margin:0;gap:9px;line-height:1.45;text-wrap:balance}
+.upTitle>small{color:var(--light);font-size:.83rem;text-align:right}
+.upSeat{width:32px;height:32px;border-radius:9px;color:#1c60c0;background:#e9f2ff;display:grid;place-items:center;flex:none}
+.business .upSeat{color:#086c63;background:#e1f4ef}
+.first .upSeat{color:#795717;background:#f9f0da}
+.upLine,.upFamily{border-top:1px solid #e4ebf4;min-height:48px;padding:10px 0;font-size:.94rem}
+.upLine{flex-wrap:wrap;row-gap:5px}
+.upFare,.upFamily{gap:4px 10px;color:#405d79;flex-wrap:wrap}
+.upFare b,.upFamily b{color:#203f65;font-weight:650;letter-spacing:.04em}
+.upPrice{color:#174981;line-height:1.6;font-weight:550}
+.upPrice .upText{font-size:.94rem}
+.upAmount{white-space:nowrap;color:#104fa8;font:700 1.2rem/1.35 Arial,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.025em}
+.upAmount small{font-size:.87rem;margin-left:4px;color:#436284;font-weight:500}
+.upGrid{border:0;border-radius:0;line-height:1.5;text-align:right;table-layout:fixed}
+.upGrid :is(th,td){border:0;border-top:1px solid #e0e9f4;background:none;text-align:right;padding:9px 0 9px 4px;font-size:.92rem}
+.upGrid thead th{font-weight:500;color:var(--light);font-size:.86rem}
+.upGrid th:first-child{text-align:left;width:34%;padding-left:0}
+.upGrid th span{display:block;font-size:.82rem;color:var(--light);font-weight:450}
+.upGrid .upAmount{font-size:1.06rem}
+.upGrid .upAmount small,.upGrid sup{font-size:.78rem;margin-left:2px}
+.upNote{display:flex;gap:7px;margin:13px 2px}
+.upNote .icon{width:17px;height:17px;margin-top:3px}
+.upFoot{margin-top:14px}
+.upRules,.upFoot .referenceLinks{border-top:1px solid var(--line);margin:0}
+.upRules summary{min-height:50px}
+.upInfo{margin:0;padding:0 16px}
+.upInfo>div{padding:13px 0;line-height:1.65}
+.upInfo>div+div{border-top:1px solid var(--line)}
+.upInfo dt{font-weight:650}.upInfo dd{margin:3px 0 0;color:#405c7a}
+.upRestriction{padding-block:16px}
+.upRestriction p{margin-top:6px}
+.upgradePanel .context{margin:0 0 12px}
+.upgradePanel .fareGuide{border:1px solid #dbe6f5;background:#eaf2fd}
+.upSearch .leveled button{min-height:44px}
+#upgradeSheet{color:var(--ink);border:0;max-height:88dvh;overscroll-behavior:contain;padding-top:0;overflow-wrap:anywhere}
+#upgradeSheet::backdrop{background:#132e5170}
+body:has(#upgradeSheet[open]){overflow:hidden}
+.sheetTop{background:white;position:sticky;top:0;border-bottom:1px solid var(--line);padding-block:8px;z-index:1;margin-bottom:12px}
+.sheetTop h2{font-size:1.15rem;line-height:1.5}
+#closeSheet{margin-right:-8px;min-width:44px;height:44px;font-size:1.65rem;color:#355274}
+#sheetBody{container-type:inline-size}
+#sheetBody p{margin:10px 0}
+@media(min-width:761px){
+ #upgradeSheet{width:min(720px,92vw);max-width:92vw;border-radius:20px;padding:0 24px 26px}
+ .upgradePanel .sources{margin-top:0}
+}
+@container(min-width:640px){
+ .upFields:has(.upCode){grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px}
+ .upFields .upSingle{margin-top:31px;min-height:48px}
+ .upFields:not(:has(.upCode)) .upSingle{margin-top:0}
+ .upFixed{min-height:48px;display:flex;align-items:center}
+ .upCodes button{min-height:50px}
+ .upCode .routeValue{min-height:50px;padding-block:11px}
+ .upCards:has(.upCard:nth-child(2)){grid-template-columns:repeat(2,minmax(0,1fr))}
+ .upCards .upCard:last-child:nth-child(odd){grid-column:1/-1}
+ .upInfo>div{display:grid;grid-template-columns:minmax(125px,26%) 1fr;gap:16px}
+ .upInfo dd{margin:0}
+}
+@container(max-width:480px){
+ .upSearch,.upCard,.upInfo{padding-inline:14px;border-radius:14px}
+ .upSearch{padding-block:14px}
+ .upScope,.upContext,.upNote,.upRestriction p,.upPrice .upText{font-size:.9rem}
+ .upLabel{font-size:.92rem}
+ .upToolbar{margin:8px 1px 5px}
+ .upToolbar h3{font-size:1.1rem}
+ .upGrid .upAmount{font-size:1rem}
+ .upGrid .upAmount small{display:none}
+ .upCodes button{flex-basis:37px}
+}
+@container(max-width:332px){
+ .upSearch,.upCard{padding-inline:11px}
+ .upHelp{font-size:.81rem}
+ .upHelp .icon{width:15px}
+ .upCodes button{flex-basis:32px}
+ .upCodes button:first-child{flex-basis:46px}
+ .upLabel{font-size:.87rem}
+ .upTabs button{font-size:.93rem}
+ .upGrid th:first-child{width:33%}
+ .upGrid :is(th,td){font-size:.845rem}
+ .upGrid .upAmount{font-size:.96rem}
+}
+
+.upSearch .operating{margin-bottom:10px}
+.upSearch .upDistance{margin:0 0 11px;background:#eef5ff;border-radius:10px;padding-inline:12px}
+.upDistance summary{font-size:.94rem;min-height:44px;color:#15529e}
+.upDistance p{font-size:.92rem;line-height:1.65;padding-bottom:10px;color:#3a587a}
+.upCodes[data-size="8"]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+@container(min-width:640px){
+ .upCodes[data-size="8"]{grid-template-columns:50px repeat(7,minmax(0,1fr))}
+ .upCards:has(.upCard:nth-child(2)) .upGrid .upAmount small{display:none}
+}
+@container(max-width:350px){
+ .upCodes[data-size="7"]{display:grid;grid-template-columns:46px repeat(6,minmax(0,1fr));gap:4px}
+}
+@container (min-width:351px) and (max-width:639px){
+ .upCodes[data-size="8"]{grid-template-columns:47px repeat(7,minmax(0,1fr));gap:4px}
+}
+
+#sheetBody .upMatch>*{background:#eaf3ff}
+#sheetBody .upMatch>th{box-shadow:inset 3px 0 #3077d6}
+#sheetBody .upLegend{font-size:.89rem;color:#1654a7}
+#sheetBody .upLegend:before{content:"";display:inline-block;vertical-align:middle;width:12px;height:12px;background:#eaf3ff;border:1px solid #84afe6;border-radius:3px;margin-right:6px}

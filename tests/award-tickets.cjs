@@ -15,7 +15,7 @@ function app(search = "", now = '2026-12-19T02:00:00Z') {
       id: key.replace(/^#/, ''), value: '', innerHTML: '', textContent: '', dataset: {},
       replaceChildren(...options) { this.value = options[0].value; },
       addEventListener(type, fn) { this['on' + type] = fn; },
-      classList: { add() {}, remove() {} },
+      classList: { add() {}, remove() {}, toggle() {} },
       querySelectorAll() { return []; },
       querySelector(selector) { return lookup(key + ' ' + selector); },
       getBoundingClientRect() {return {top:0}}, contains(){return false}, setAttribute(){}, focus() {}, showModal() { this.open = true; }, close() { this.open = false; }
@@ -32,6 +32,7 @@ function app(search = "", now = '2026-12-19T02:00:00Z') {
     vm.runInContext(read(file), env, { filename: file });
   }
   const run = code => vm.runInContext(code, env);
+  run.use = values => Object.assign(env, values);
   return run;
 }
 const run = app('?airline=BR&view=ticket');
@@ -99,7 +100,7 @@ for (const a of run('ordered')) {
     for (let i = 0; i < chart.options.length; i++) {
       for (let l = 0; l < (chart.levels?.length || 1); l++) {
         const matrix = run("route=" + i + ";level=" + l +
-          ";booking='';direction='';refreshFilters();fillMatrix();$('#matrix').innerHTML");
+          ";booking='';direction='';fillMatrix();$('#matrix').innerHTML");
         html(matrix, id + '/' + i + '/' + l);
         assert(matrix.includes('<tbody><tr>'), id);
         stats.chartViews++;
@@ -210,25 +211,106 @@ for (const id of ['BR','JX','DL']) {
 function upgrade(query, expected) {
   const enter = app('?view=upgrade&airline=' + query);
   assert.equal(enter('content().chart.options[route][0]'),expected);
-  const view = enter("$('#matrix').innerHTML");
+  const view = enter("$('#panel').innerHTML");
   html(view,query);
   return view;
 }
 for (const i of [7,8]) {
   const view = upgrade('BR&route='+i+'&direction=business&rbd=Q','歐洲');
-  assert.match(view,/無豪經艙<\/span>45,000.*有豪經艙<\/span>60,000/);
-  assert.equal(view.match(/<tr>/g).length,2);
+  assert.match(view,/無豪經艙.*45,000.*有豪經艙.*60,000/);
+  assert.equal(view.match(/<article/g).length,2);
+  assert.match(view,/豪經艙.*25,000/);
   assert.doesNotMatch(view,/35,000|50,000/);
 }
 const west = upgrade('BR&route=10&direction=business&rbd=M','美西等');
 assert.equal(west.match(/60,000/g).length,1);
-assert.doesNotMatch(west,/cabinRate/);
+assert.doesNotMatch(west,/upLine.*無豪經艙/);
 assert.match(upgrade('BR&route=4&direction=business&rbd=Q','東南亞'),/15,000.*25,000/);
 assert.doesNotMatch(upgrade('BR&route=12','德里'),/25,000|豪經艙 U/);
 assert.match(upgrade('BR&route=3&direction=business&rbd=Q','中國大陸'),/15,000.*18,000/);
-assert.match(upgrade('JX&route=1&rbd=L','亞洲區內'),/兩艙等<\/span>18,000.*四艙等<\/span>10,000/);
+assert.match(upgrade('JX&route=1&rbd=L','亞洲區內'),/四艙等.*10,000.*兩艙等.*18,000/);
 assert.match(upgrade('DL&route=2&direction=business','升等券 · Delta One 航班'),/無豪經艙/);
 assert.match(upgrade('DL&route=1&direction=into','升等券 · Delta One 航班'),/全球升等券/);
 for(const id of ['AF','KL']) assert.match(upgrade(id+'&route=0','洲際線'),/設有豪經艙/);
 assert.match(records.B7.u.chart.options[0][2],/未設豪經艙/);
 console.log('PASS grouped routes, original rates and previous links');
+
+// Exercise the actual selectors for every market, season, cabin and code.
+// Reference fares and exclusions may narrow a result but never create a price.
+const ups={carriers:0,own:0,structured:0,partners:0,markets:0,origins:0,codes:0,checks:0};
+function verifyUpgrade(p,partner){
+ const id=selected.id+(partner?'/'+operator:'');
+ const structured=partner?partnerHasFares(p):!!(p.chart||p.rbd);
+ if(!partner&&structured)ups.structured++;
+ const regions=(partner?p.bands:p.chart?.options)?.length||1;
+ for(route=0;route<regions;route++)for(level=0;level<(p.chart?.levels?.length||1);level++){
+  originCabin=direction=booking='';
+  const scope=id+'/'+route+'/'+level;
+  const out=upgradePanel(p,partner);
+  html(out,scope);
+  ups.markets++;
+  assert(out.includes('data-up-table'),scope);
+  assert(!out.includes('data-dir='),scope);
+  if(!structured){assert(out.includes('upInfo'),scope); continue}
+  const full=partner?partnerMatrix(p):redemptionTable(p);
+  html(full,scope+' full');
+  const all=upgradeRows(p,partner);
+  assert(all.length,scope+' missing rows');
+  assert.equal((full.match(/<tr[^>]*>/g)||[]).length,all.length+1,scope+' whole table');
+  const included=new Set();
+  const allCodes=new Set();
+  for(const key of upgradeModel(p,partner).keys){
+   originCabin=key;booking='';
+   const base=upgradeModel(p,partner);
+   const rendered=upgradeResults(p,partner,base);
+   html(rendered,scope+' '+key);
+   assert(rendered.includes('upCard'),scope+' '+key);
+   base.visible.forEach(r=>included.add(r));
+   ups.origins++;
+   for(const code of base.fares.codes){
+    allCodes.add(code);
+    booking=code;
+    const model=upgradeModel(p,partner);
+    assert.equal(booking,code,scope);
+    assert.equal(originCabin,key,scope);
+    const cards=upgradeResults(p,partner,model);
+    html(cards,scope+' '+key+' '+code);
+    ups.codes++;
+    if(model.check){
+     ups.checks++;
+     assert(!cards.includes('upCard'),scope+' '+code);
+     assert(cards.includes(esc(model.check.status)),scope);
+    }else{
+     assert(model.visible.length&&cards.includes('upCard'),scope+' '+code);
+     for(const row of model.visible){
+      assert.equal(cabinKey(row[0]),key,scope);
+      assert(cards.includes(esc(upgradeOffer(row,partner).title)),scope);
+      for(const v of row.slice(2).map(band))if(typeof v==='number')assert(cards.includes(v.toLocaleString('en-US')),scope+' '+v);
+     }
+    }
+   }
+  }
+  assert.equal(included.size,all.length,scope+' missing option');
+  if(!partner)for(const code of fareChecks(p).keys())assert(allCodes.has(code),scope+' missing restriction '+code);
+ }
+}
+run.use({ups,html,assert});
+run('globalThis.verify='+verifyUpgrade.toString());
+run(`
+for(const a of ordered){
+ selected=a;network='own';preference='u';operator='';positions();
+ ups.carriers++;
+ if(mode==='u'){ups.own++;verify(content(),false)}
+ for(const [net,options] of Object.entries(optionsFor(a.id))){
+  if(net==='own')continue;
+  for(const op of options.u){
+   network=net;operator=op;preference='u';positions();
+   assert.equal(mode,'u');
+   ups.partners++;
+   verify(partnerRule(),true);
+  }
+ }
+}
+`);
+assert(ups.structured>=60&&ups.partners>300&&ups.checks>0);
+console.log('PASS original cabins and upgrade conditions',ups);
