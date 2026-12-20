@@ -107,6 +107,7 @@ kuwaitairways.com
 latampass.latam.com
 latestnews.starlux-airlines.com
 lounge.monster
+loungekey.com
 loungereview.com
 m.airchina.com.cn
 m.trinityairways.com
@@ -138,6 +139,7 @@ newsroom.lufthansagroup.com
 newsroom.southwest.com
 newsroom.swiss.com
 newweb.vietjetair.com
+noibaiairport.vn
 nzhistory.govt.nz
 oauth.lifemiles.com
 onboard.srilankan.com
@@ -146,6 +148,7 @@ oneskypass.koreanair.com
 pages.c-ctrip.com
 philippineairlines.statusmatch.com
 plus.trinityairways.com
+premium.unionpayintl.com
 press.brusselsairlines.com
 press.jal.co.jp
 pro.delta.com
@@ -194,6 +197,7 @@ upgrade.plusgrade.com
 upgradedpoints.com
 us.aircalin.com
 us.airtahitinui.com
+visaairportcompanion.ca
 visitusa.org.au
 voyager.flysaa.com
 web.garuda-indonesia.com
@@ -264,6 +268,8 @@ www.csair.com
 www.csf.com.tw
 www.daikido.com.tw
 www.delta.com
+www.diners.co.jp
+www.dinersclub.com
 www.doctorofcredit.com
 www.dragonpass.com
 www.dublinairport.com
@@ -325,6 +331,7 @@ www.jal.com
 www.jejuair.net
 www.jetblue.com
 www.jetstar.com
+www.jewelchangiairport.com
 www.jfkairport.com
 www.juneyaoair.com
 www.kairport.co.jp
@@ -426,6 +433,7 @@ www.ttrweekly.com
 www.turkishairlines.com
 www.tw.jcb
 www.uniair.com.tw
+www.unionpayintl.com
 www.united.com
 www.velocityfrequentflyer.com
 www.vietjetair.com
@@ -433,16 +441,21 @@ www.vietnamairlines.com
 www.viracopos.com
 www.virginatlantic.com
 www.virginaustralia.com
+www.visa.com.ar
+www.visa.com.br
 www.visa.com.tw
+www.visaairportcompanion.ca
 www.voeazul.com.br
 www.voegol.com.br
 www.vuela.aeromexico.com
 www.vueling.com
+www.walkerhill.com
 www.westjet.com
 www.wsiairport.com.au
 www.xiamenair.com
 www.yamaguchiube-airport.jp
 www.yonago-air.com
+www.youfirst.com.tw
 www.yvr.ca
 www.zagreb-airport.hr
 www1.vietjetair.com

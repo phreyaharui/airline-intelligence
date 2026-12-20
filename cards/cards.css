@@ -132,6 +132,9 @@ footer .wrap{gap:6px;padding:23px 0;flex-wrap:wrap}
  .tags{margin-top:auto;padding-top:12px}
 }
 
+.visa,.vac,.vca{color:#173d91;background:#e6edff}
+.dc,.dcjp{color:#075775;background:#ddf3fe}
+.uhk,.uprestige,.ukr{color:#813042;background:#fdeaf0}
 .mc{color:#8c4216;background:#fff0e4}
 :host{display:block;background:none}
 :host .fields{grid-template-columns:1fr 1fr}

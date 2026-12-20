@@ -31,8 +31,12 @@ for(const r of [...guide.rooms,...guide.pending]){
   for(const [id,method] of Object.entries(r.methods)){
     assert.ok(plans[id],key);
     checkSource(method.source);
+    if(method.terms) checkSource(method.terms);
     const host=new URL(guide.links[method.source]).hostname;
-    assert.equal(host,{pp:'www.prioritypass.com',mc:'airport.mastercard.com',lk:'www.tw.jcb',jp:'www.tw.jcb',amex:'www.americanexpress.com',dp:'en.dragonpass.com.cn'}[id]);
+    assert.equal(host,{pp:'www.prioritypass.com',mc:'airport.mastercard.com',lk:'www.tw.jcb',jp:'www.tw.jcb',amex:'www.americanexpress.com',dp:'en.dragonpass.com.cn',
+      visa:'www.youfirst.com.tw',vca:'www.visaairportcompanion.ca',vac:r.code==='GRU'?'www.visa.com.br':'www.visa.com.ar',
+      dc:'www.dinersclub.com',dcjp:'www.diners.co.jp',ukr:'www.unionpayintl.com',
+      uhk:'loungekey.com',uprestige:'loungekey.com'}[id]);
   }
 }
 const find=(airport='',program='',terminal='',query='',day='2026-12-20')=>
@@ -60,7 +64,7 @@ assert.equal(find('TSA','mc').length,1);
 assert.equal(find('TPE','mc').length,5);
 assert.equal(find('TPE','lk').length,0);
 assert.equal(find('TPE','','','LoungeKey').length,5);
-assert.equal(find('TPE','','','Visa').length,0);
+assert.equal(find('TPE','','','Visa').length,5);
 assert.equal(find('TPE','','','JCB').length,0);
 assert.equal(find('FUK','jp','國際線')[0].room.name,'LOUNGE TIME INTERNATIONAL');
 assert.equal(find('FUK','pp','國際線')[0].room.name,'Lounge Fukuoka');
@@ -69,7 +73,8 @@ assert.equal(find('HNL','jp').length,1);
 assert.equal(find('HNL','','','日本').length,0);
 assert.equal(find('','jp').length,48);
 assert.equal(find('','lk').length,18);
-assert.equal(find('','','','LoungeKey','2027-01-01').length,find('','mc').length);
+const lk2027=guide.rooms.filter(r=>r.methods.mc||r.methods.uhk);
+assert.equal(find('','','','LoungeKey','2027-01-01').length,lk2027.length);
 assert.equal(find('ICN','mc','T1').length,4);
 assert.equal(find('ICN','mc','T2').length,3);
 assert.equal(find('HKG','mc','','60')[0].room.methods.mc.window,'08:00–翌日 01:00');
@@ -139,3 +144,95 @@ assert.equal(find('TPE','','','A1 區').length,1);
 assert.equal(find('SIN','','','JCB白金卡').length,find('SIN','lk').length);
 assert.equal(find('HND','','','JCB晶緻卡').length,find('HND','jp').length);
 assert.equal(find('','','','JCB極緻卡','2027-04-01').length,0);
+
+// Never infer a card programme from a partner network, airport or lounge brand.
+assert.equal(find('','','','ＶＩＳＡ').length,81);
+assert.equal(find('TPE','visa','T2').length,2);
+assert.equal(find('TPE','visa','','Zone A').length,0);
+assert.equal(find('TPE','visa','','Zone A1').length,1);
+assert.equal(find('TSA','','','U.First').length,1);
+assert.equal(find('KHH','','','威士').length,1);
+assert.equal(find('TPE','vac').length,0);
+assert.equal(find('TPE','visa','','','2027-01-01').length,4);
+assert.equal(find('TPE','visa','','','2027-04-01').length,0);
+assert.ok(plans.visa.applyUntil<plans.visa.until);
+assert.match(plans.visa.entry,/不能攜伴.*399.*4 次.*300/);
+assert.equal(find('GRU','','','VAC')[0].room.name,'Visa Infinite Lounge');
+assert.equal(find('EZE','','','Visa Signature').length,1);
+assert.equal(find('SIN','dc').length,5);
+assert.equal(find('HND','','','大來').length,6);
+assert.equal(find('HND','dcjp','T2','南').length,0);
+assert.equal(find('NRT','dcjp').length,4);
+assert.match(find('NRT','dcjp','','NOA')[0].room.methods.dcjp.rule,/Gold.*34/);
+assert.equal(find('FUK','dcjp','','KAL')[0].room.methods.dcjp.window,'08:00–15:00、18:30–21:00');
+assert.equal(find('ICN','ukr').length,9);
+assert.equal(find('ICN','ukr','','','2027-01-01').length,0);
+assert.equal(find('ICN','uhk','','Gold').length,0);
+assert.equal(find('KHH','','','UnionPay').length,0);
+assert.equal(find('HKG','','','銀聯').length,3);
+for(const id of ['uhk','uprestige']){
+  for(const [code,count] of Object.entries({TPE:5,TSA:1,NRT:4,KIX:1,ICN:8,SIN:10,HKG:3})){
+    const rows=find(code,id);
+    assert.equal(rows.length,count,id+code);
+    for(const {room} of rows){
+      const url=new URL(guide.links[room.methods[id].source]);
+      assert.equal(url.searchParams.get('airportcode'),code);
+      assert.ok(url.pathname.includes(id==='uhk'?'/unionpay2024/':'/unionpaydiamondprestige2026/'));
+    }
+  }
+}
+assert.equal(find('TPE','uprestige','','','2027-01-01').length,0);
+assert.equal(find('TPE','uhk','','','2027-10-19').length,5);
+assert.equal(find('TPE','uhk','','','2027-10-20').length,0);
+assert.equal(find('SIN','','','Jewel 銀聯')[0].room.name,'Changi Lounge');
+assert.equal(find('','','','大來卡').length,117);
+assert.equal(find('','','','Diners Club').length,117);
+
+assert.equal(find('HKG','uprestige','','60')[0].room.methods.uprestige.window,'06:00–翌日 01:00');
+assert.match(find('HKG','uhk','','35')[0].room.methods.uhk.window,/重疊/);
+assert.equal(find('','vac','','Infinite').length,1);
+assert.equal(find('','vac','','Signature').length,1);
+assert.equal(find('','','','Visa 商務御璽卡').length,6);
+
+// The Canadian directory and Taiwan U.First card offer have separate eligibility.
+assert.equal(find('TPE','vca').length,5);
+assert.equal(find('TPE','vca','T2').length,3);
+assert.equal(find('TPE','vca','','Zone A').length,1);
+assert.equal(find('TPE','','','Visa 台灣發卡').length,4);
+assert.equal(find('TPE','','','Visa 加拿大發卡').length,5);
+assert.equal(find('TPE','','','VISA Airport Companion').length,5);
+assert.equal(find('TPE','','','VISA','2027-04-01').length,5);
+assert.equal(find('TPE','visa','','A1 區','2027-04-01').length,0);
+assert.equal(find('KIX','vca').length,1);
+assert.equal(find('KIX','vca')[0].room.name,'SOUTH LOUNGE');
+assert.equal(find('HND','jp','','PREMIUM').length,0);
+assert.equal(find('HND','vca','T3').length,1);
+assert.equal(find('ICN','vca').length,8);
+assert.equal(find('ICN','vca','','Matina Gold').length,0);
+assert.equal(find('SIN','vca').length,10);
+assert.equal(find('HAN','vca','','Lac Viet')[0].room.methods.vca.window,'06:00 至末班機');
+assert.equal(find('HKG','vca','T2')[0].room.place.includes('安檢前'),true);
+assert.equal(find('CDG','vca','T2C').length,1);
+assert.equal(find('FRA','vca').length,1);
+assert.equal(find('SYD','vca').length,2);
+assert.equal(find('LHR','vca').length,3);
+assert.equal(find('YVR','vca').length,1);
+assert.equal(find('EZE','vac')[0].room.methods.vac.terms,'vipEze');
+assert.equal(find('','dcjp').filter(({room:r})=>r.methods.dcjp.excludesPremierGuest).length,6);
+assert.match(plans.vca.entry,/加拿大.*會員年度.*32/);
+assert.equal(find('','vca').length,79);
+const canadianSources=new Map();
+for(const {room} of find('','vca')){
+  const method=room.methods.vca;
+  const url=new URL(guide.links[method.source]);
+  if(url.pathname==='/lounges'){
+    const key=url.searchParams.get('airport');
+    assert.ok(key);
+    assert.equal(url.searchParams.get('type'),'1');
+    if(canadianSources.has(key)) assert.equal(canadianSources.get(key),room.code);
+    canadianSources.set(key,room.code);
+  }else{
+    assert.equal(url.pathname,'/lounge/details');
+    assert.match(url.searchParams.get('loungeCode'),/^N[0-9]+$/);
+  }
+}

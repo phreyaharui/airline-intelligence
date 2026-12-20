@@ -158,7 +158,8 @@ const cardLoungeGuide = {
     ],
     "拉丁美洲": [
       "MEX",
-      "GRU"
+      "GRU",
+      "EZE"
     ],
     "非洲": [
       "CAI",
@@ -691,6 +692,10 @@ const cardLoungeGuide = {
       "聖保羅瓜魯尤斯",
       "巴西 Brazil Sao Paulo São Paulo Guarulhos"
     ],
+    "EZE": [
+      "布宜諾斯艾利斯埃塞薩",
+      "阿根廷 Argentina Buenos Aires Ezeiza Ministro Pistarini"
+    ],
     "CAI": [
       "開羅",
       "埃及 Egypt Cairo"
@@ -1118,7 +1123,188 @@ const cardLoungeGuide = {
     "mc.DAD1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAD1",
     "yul.op": "https://wwws.airfrance.ca/en/information/prepare/salons/yul",
     "pp.CNXdom": "https://www.prioritypass.com/en-GB/lounges/thailand/chiang-mai-intl/cnx1-the-coral-executive-lounge",
-    "mc.CNXdom": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CNX1"
+    "mc.CNXdom": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CNX1",
+    "visa.tw": "https://www.youfirst.com.tw/lounge/VISA/index.aspx",
+    "visa.list": "https://www.youfirst.com.tw/lounge/visa/service.aspx",
+    "vac.br": "https://www.visa.com.br/about-visa/visa-airport-companion.html",
+    "vipVisa": "https://www.visa.com.br/dam/VCOM/regional/lac/brazil/about-visa/Visa-airport-companion/Documents/Visa-Infinite-Lounge-TC.pdf#page=2",
+    "vipEze": "https://www.visa.com.ar/es_ar/promociones/sala-vip-exclusiva-en-el-aeropuerto-de-ezeiza/154872?locale=es_ar",
+    "diners.global": "https://www.dinersclub.com/cardmembers/airport-lounges-details/",
+    "diners.jp": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic.html",
+    "kal.ngo": "https://www.centrair.jp/tzh/service/lounge/kal.html",
+    "kal.fuk": "https://www.fukuoka-airport.jp/tw/service/airline-lounge04.html",
+    "up.kr": "https://www.unionpayintl.com/kr/premium/service/doc/service_info_260317.pdf#page=22",
+    "up.kr.list": "https://www.unionpayintl.com/kr/premium/service/doc/service_info_260317.pdf#page=21",
+    "up.hk": "https://premium.unionpayintl.com/hk/diamond/zh/loungekey-airport-lounge.html",
+    "up.prestige": "https://premium.unionpayintl.com/hk/diamond/zh/prestige/airport-lounge-access.html",
+    "sk.icn": "https://www.plazapremiumlounge.com/en-uk/find/asia/south-korea/seoul/incheon-international-airport/skyhub-lounge-east-concourse",
+    "mat.gold": "https://www.walkerhill.com/transithotel/en/lounge/MatinaGold.jsp",
+    "jewelSG": "https://www.jewelchangiairport.com/en/changi-lounge.html",
+    "marhabaSG": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/marhaba-lounge.html",
+    "atlSG": "https://www.changiairport.com/in/en/at-changi/facilities-and-services-directory/ambassador-transit-lounge.html",
+    "diners.HKG5": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Hong%20Kong.Hong%20Kong.plaza-premium-lounge-33.HKG5/",
+    "diners.ICN9": "https://www.dinersclub.com/cardmembers/airport-lounges-details.South%20Korea.Seoul.sky-hub-lounge.ICN9/",
+    "diners.ICN2": "https://www.dinersclub.com/cardmembers/airport-lounges-details.South%20Korea.Seoul.matina-1.ICN2/",
+    "diners.GMP4": "https://www.dinersclub.com/cardmembers/airport-lounges-details.South%20Korea.Seoul.sky-hub-lounge-4.GMP4/",
+    "diners.PUS4": "https://www.dinersclub.com/cardmembers/airport-lounges-details.South%20Korea.Busan.sky-hub-lounge-2.PUS4/",
+    "diners.PUS6": "https://www.dinersclub.com/cardmembers/airport-lounges-details.South%20Korea.Busan.n-sky-hub-lounge.PUS6/",
+    "diners.CJU": "https://www.dinersclub.com/cardmembers/airport-lounges-details.South%20Korea.Jeju.kal-lounge-7.CJU/",
+    "diners.PEK5": "https://www.dinersclub.com/cardmembers/airport-lounges-details.China.Beijing.bgs-premier-lounge-1.PEK5/",
+    "diners.PEK4": "https://www.dinersclub.com/cardmembers/airport-lounges-details.China.Beijing.bgs-premier-lounge.PEK4/",
+    "diners.PKX": "https://www.dinersclub.com/cardmembers/airport-lounges-details.China.Beijing.east-pacific-passenger-lounge.PKX/",
+    "diners.SHA4": "https://www.dinersclub.com/cardmembers/airport-lounges-details.China.Shanghai.business-class-lounge-b11.SHA4/",
+    "diners.CAN8": "https://www.dinersclub.com/cardmembers/airport-lounges-details.China.Guangzhou.premium-lounge-5.CAN8/",
+    "diners.HGH10": "https://www.dinersclub.com/cardmembers/airport-lounges-details.China.Hangzhou.vip-lounge-34.HGH10/",
+    "diners.HGH11": "https://www.dinersclub.com/cardmembers/airport-lounges-details.China.Hangzhou.vip-lounge-26-1.HGH11/",
+    "diners.TFU2": "https://www.dinersclub.com/cardmembers/airport-lounges-details.China.Chengdu.china-eastern-airlines-v2-lounge-1.TFU2/",
+    "diners.SIN12": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Singapore.Singapore.sats-premier-lounge-1.SIN12/",
+    "diners.SIN16": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Singapore.Singapore.plaza-premium-lounge-19.SIN16/",
+    "diners.SIN13": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Singapore.Singapore.sats-premier-lounge-2.SIN13/",
+    "diners.SIN14": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Singapore.Singapore.sats-premier-lounge.SIN14/",
+    "diners.SIN20": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Singapore.Singapore.blossom-lounge.SIN20/",
+    "diners.BKK3": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Thailand.Bangkok.louis-tavern-cip-first-class-conc-c-lounge.BKK3/",
+    "diners.BKK6": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Thailand.Bangkok.louis-tavern-cip-first-class-conc-f-lounge.BKK6/",
+    "diners.BKK2": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Thailand.Bangkok.louis-tavern-cip-first-class-conc-g-lounge-1.BKK2/",
+    "diners.DMK3": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Thailand.Bangkok.miracle-lounge-1.DMK3/",
+    "diners.CNX": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Thailand.Chiang%20Mai.the-coral-executive-lounge.CNX/",
+    "diners.HKT2": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Thailand.Phuket.the-coral-executive-lounge-3.HKT2/",
+    "diners.KUL11": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Malaysia.Kuala%20Lumpur.sphere-lounge.KUL11/",
+    "diners.PEN": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Malaysia.Penang.plaza-premium-lounge-8.PEN/",
+    "diners.BKI2": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Malaysia.Kota%20Kinabalu.travel-club-lounge-7.BKI2/",
+    "diners.HAN3": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Vietnam.Hanoi.song-hong-business-lounge.HAN3/",
+    "diners.DAD3": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Vietnam.Danang.song-han-business-lounge.DAD3/",
+    "diners.DAD": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Vietnam.Danang.le-saigonnais-business-lounge-1.DAD/",
+    "diners.MNL1": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Philippines.Manila.pagstop-lounge.MNL1/",
+    "diners.CEB1": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Philippines.Cebu.plaza-premium-lounge-53.CEB1/",
+    "diners.CRK2": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Philippines.Clark.plaza-premium-lounge-66.CRK2/",
+    "diners.CGK16": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Indonesia.Jakarta.saphire-plaza-premium-lounge.CGK16/",
+    "diners.DPS9": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Indonesia.Bali.concordia-lounge-10.DPS9/",
+    "diners.DXB4": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20Arab%20Emirates.Dubai.marhaba-lounge-11.DXB4/",
+    "diners.AUH12": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20Arab%20Emirates.Abu%20Dhabi.pearl-lounge-13.AUH12/",
+    "diners.SYD18": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Australia.Sydney.plaza-premium-lounge-international-departures-7.SYD18/",
+    "diners.MEL8": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Australia.Melbourne.marhaba-lounge-3.MEL8/",
+    "diners.LHR31": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20Kingdom.London.blush-lounge-by-plaza-premium-group.LHR31/",
+    "diners.LHR25": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20Kingdom.London.no1-lounge-heathrow.LHR25/",
+    "diners.LHR35": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20Kingdom.London.plaza-premium-lounge-75.LHR35/",
+    "diners.FRA3": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Germany.Frankfurt.luxxlounge.FRA3/",
+    "diners.ZRH1": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Switzerland.Zurich.panorama-lounge.ZRH1/",
+    "diners.VIE7": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Austria.Vienna.vienna-lounge.VIE7/",
+    "diners.MILP": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Italy.Milan.club-sea-sala-pergolesi.MILP/",
+    "diners.BCN8": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Spain.Barcelona.sala-vip-pau-casals.BCN8/",
+    "diners.LIS6": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Portugal.Lisbon.ana-lounge.LIS6/",
+    "diners.ATH6": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Greece.Athens.aristotle-onassis-lounge.ATH6/",
+    "diners.BUD8": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Hungary.Budapest.skycourt-lounge-1.BUD8/",
+    "diners.HEL7": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Finland.Helsinki.plaza-premium-lounge-43.HEL7/",
+    "diners.HNL5": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20States.Honolulu.iass-hawaii-lounge.HNL5/",
+    "diners.SFO20": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%2520States.San%2520Francisco.the-club-sfo.SFO20/",
+    "diners.ONT1": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20States.Ontario.aspire-lounge-20.ONT1/",
+    "diners.SEA6": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20States.Seattle.the-club-at-sea-1.SEA6/",
+    "diners.BOS10": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20States.Boston.the-lounge-3.BOS10/",
+    "diners.MIA14": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20States.Miami.turkish-airlines-lounge-1.MIA14/",
+    "diners.DFW7": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20States.Dallas.the-club-at-dfw.DFW7/",
+    "diners.IAH6": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20States.Houston.klm-crown-lounge-1.IAH6/",
+    "diners.PHX6": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20States.Phoenix.escape-lounge-9.PHX6/",
+    "diners.LAS3": "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20States.Las%20Vegas.the-club-at-las-1.LAS3/",
+    "diners.YYZ5": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Canada.Toronto.plaza-premium-lounge-intl-departures-1.YYZ5/",
+    "diners.YUL8": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Canada.Montreal.air-france-lounge-operated-by-plaza-premium-group.YUL8/",
+    "diners.MEX14": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Mexico.Mexico%20City.avianca-operated-by-global-lounge-1.MEX14/",
+    "diners.GRU28": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Brazil.Sao%20Paulo.w-lounge-guarulhos-2.GRU28/",
+    "diners.JOH": "https://www.dinersclub.com/cardmembers/airport-lounges-details.South%20Africa.Johannesburg.bidvest-premier-lounge-8.JOH/",
+    "dcjp.CTS": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/shinchitose.html",
+    "dcjp.AKJ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/asahikawa.html",
+    "dcjp.HKD": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/hakodate.html",
+    "dcjp.AOJ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/aomori.html",
+    "dcjp.AXT": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/akita.html",
+    "dcjp.SDJ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/sendai.html",
+    "dcjp.KIJ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/niigata.html",
+    "dcjp.TOY": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/toyama.html",
+    "dcjp.KMQ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/komatsu.html",
+    "dcjp.NRT": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/narita.html",
+    "dcjp.HND": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/haneda.html",
+    "dcjp.NGO": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/chubukokusai.html",
+    "dcjp.FSZ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/fujisanshizuoka.html",
+    "dcjp.ITM": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/itami.html",
+    "dcjp.UKB": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/kobe.html",
+    "dcjp.KIX": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/kansaikokusai.html",
+    "dcjp.YGJ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/yonago.html",
+    "dcjp.HIJ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/hiroshima.html",
+    "dcjp.UBJ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/yamaguchiube.html",
+    "dcjp.IZO": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/izumo.html",
+    "dcjp.OKJ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/okayama.html",
+    "dcjp.TKS": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/tokushima.html",
+    "dcjp.TAK": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/takamatsu.html",
+    "dcjp.MYJ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/matsuyama.html",
+    "dcjp.KCZ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/kouchi.html",
+    "dcjp.KKJ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/kitakyushu.html",
+    "dcjp.FUK": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/fukuoka.html",
+    "dcjp.OIT": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/ooita.html",
+    "dcjp.HSG": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/saga.html",
+    "dcjp.NGS": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/nagasaki.html",
+    "dcjp.KMJ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/kumamoto.html",
+    "dcjp.KMI": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/miyazaki.html",
+    "dcjp.KOJ": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/kagoshima.html",
+    "dcjp.OKA": "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/naha.html",
+    "uhk.TPE": "https://loungekey.com/zh-HK/unionpay2024/lounge-finder/airport?airportcode=TPE",
+    "uhk.TSA": "https://loungekey.com/zh-HK/unionpay2024/lounge-finder/airport?airportcode=TSA",
+    "uhk.NRT": "https://loungekey.com/zh-HK/unionpay2024/lounge-finder/airport?airportcode=NRT",
+    "uhk.KIX": "https://loungekey.com/zh-HK/unionpay2024/lounge-finder/airport?airportcode=KIX",
+    "uhk.ICN": "https://loungekey.com/zh-HK/unionpay2024/lounge-finder/airport?airportcode=ICN",
+    "uhk.SIN": "https://loungekey.com/zh-HK/unionpay2024/lounge-finder/airport?airportcode=SIN",
+    "uprestige.TPE": "https://loungekey.com/zh-HK/unionpaydiamondprestige2026/lounge-finder/airport?airportcode=TPE",
+    "uprestige.TSA": "https://loungekey.com/zh-HK/unionpaydiamondprestige2026/lounge-finder/airport?airportcode=TSA",
+    "uprestige.NRT": "https://loungekey.com/zh-HK/unionpaydiamondprestige2026/lounge-finder/airport?airportcode=NRT",
+    "uprestige.KIX": "https://loungekey.com/zh-HK/unionpaydiamondprestige2026/lounge-finder/airport?airportcode=KIX",
+    "uprestige.ICN": "https://loungekey.com/zh-HK/unionpaydiamondprestige2026/lounge-finder/airport?airportcode=ICN",
+    "uprestige.SIN": "https://loungekey.com/zh-HK/unionpaydiamondprestige2026/lounge-finder/airport?airportcode=SIN",
+    "uhk.HKG5": "https://loungekey.com/zh-HK/unionpay2024/lounge-finder/airport?airportcode=HKG&loungecode=HKG5",
+    "uhk.HKG4": "https://loungekey.com/zh-HK/unionpay2024/lounge-finder/airport?airportcode=HKG&loungecode=HKG4",
+    "uhk.HKG10": "https://loungekey.com/zh-HK/unionpay2024/lounge-finder/airport?airportcode=HKG&loungecode=HKG10",
+    "uprestige.HKG5": "https://loungekey.com/zh-HK/unionpaydiamondprestige2026/lounge-finder/airport?airportcode=HKG&loungecode=HKG5",
+    "uprestige.HKG4": "https://loungekey.com/zh-HK/unionpaydiamondprestige2026/lounge-finder/airport?airportcode=HKG&loungecode=HKG4",
+    "uprestige.HKG10": "https://loungekey.com/zh-HK/unionpaydiamondprestige2026/lounge-finder/airport?airportcode=HKG&loungecode=HKG10",
+    "ca.TSA": "https://www.visaairportcompanion.ca/lounges?airport=Songshan+Airport&type=1&lang=en",
+    "ca.KHH": "https://www.visaairportcompanion.ca/lounges?airport=Kaohsiung+International+Airport&type=1&lang=en",
+    "ca.HKG": "https://www.visaairportcompanion.ca/lounges?airport=Hong+Kong+International+Airport&type=1&lang=en",
+    "ca.HND": "https://www.visaairportcompanion.ca/lounges?airport=Tokyo+Haneda+International+Airport&type=1&lang=en",
+    "ca.NRT": "https://www.visaairportcompanion.ca/lounges?airport=Narita+International+Airport&type=1&lang=en",
+    "ca.FUK": "https://www.visaairportcompanion.ca/lounges?airport=Fukuoka+Airport&type=1&lang=en",
+    "ca.ICN": "https://www.visaairportcompanion.ca/lounges?airport=Incheon+International+Airport&type=1&lang=en",
+    "ca.GMP": "https://www.visaairportcompanion.ca/lounges?airport=Gimpo+International+Airport&type=1&lang=en",
+    "ca.PUS": "https://www.visaairportcompanion.ca/lounges?airport=Gimhae+International+Airport&type=1&lang=en",
+    "ca.SIN": "https://www.visaairportcompanion.ca/lounges?airport=Singapore+Changi+Airport&type=1&lang=en",
+    "ca.CNX": "https://www.visaairportcompanion.ca/lounges?airport=Chiang+Mai+International+Airport&type=1&lang=en",
+    "ca.HKT": "https://www.visaairportcompanion.ca/lounges?airport=Phuket+International+Airport&type=1&lang=en",
+    "ca.KUL": "https://www.visaairportcompanion.ca/lounges?airport=Kuala+Lumpur+International+Airport&type=1&lang=en",
+    "ca.SGN": "https://www.visaairportcompanion.ca/lounges?airport=Tan+Son+Nhat+International+Airport&type=1&lang=en",
+    "ca.HAN": "https://www.visaairportcompanion.ca/lounges?airport=Noi+Bai+International+Airport&type=1&lang=en",
+    "ca.DAD": "https://www.visaairportcompanion.ca/lounges?airport=Da+Nang+International+Airport&type=1&lang=en",
+    "ca.MNL": "https://www.visaairportcompanion.ca/lounges?airport=Ninoy+Aquino+International+Airport&type=1&lang=en",
+    "ca.DPS": "https://www.visaairportcompanion.ca/lounges?airport=Ngurah+Rai+International+Airport&type=1&lang=en",
+    "ca.YVR": "https://www.visaairportcompanion.ca/lounges?airport=Vancouver+International+Airport&type=1&lang=en",
+    "ca.YYZ": "https://www.visaairportcompanion.ca/lounges?airport=Toronto+Pearson+International+Airport&type=1&lang=en",
+    "ca.YUL": "https://www.visaairportcompanion.ca/lounges?airport=Montreal+International+Airport&type=1&lang=en",
+    "ca.N01154": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N01154&lang=en",
+    "ca.N01155": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N01155&lang=en",
+    "ca.N01242": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N01242&lang=en",
+    "ca.N01156": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N01156&lang=en",
+    "ca.N02372": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N02372&lang=en",
+    "vac.ca": "https://visaairportcompanion.ca/terms",
+    "vac.ca.list": "https://www.visaairportcompanion.ca/lounges?lang=en",
+    "hkg.rhythms": "https://www.plazapremiumlounge.com/en-uk/find/china-regions/hong-kong/hong-kong/hong-kong-international-airport/plaza-premium-lounge-rhythms-landside-terminal-2",
+    "hkg.autus": "https://content.hongkongairlines.com/en_HK/airport-information/hong-kong/lounge",
+    "kix.south": "https://www.kansai-airport.or.jp/en/node/17241",
+    "han.lac": "https://noibaiairport.vn/de/dine-shop/phong-khach-hang-thuong-gia-cao-cap-lac-viet-cang-hang-khong-quoc-te-noi-bai",
+    "ca.han.lac": "https://www.visaairportcompanion.ca/lounge/details?lang=en&loungeCode=N04553",
+    "ca.KIX": "https://www.visaairportcompanion.ca/lounges?airport=Kansai+International+Airport&type=1&lang=en",
+    "ca.DXB": "https://www.visaairportcompanion.ca/lounges?airport=Dubai+International+Airport&type=1&lang=en",
+    "ca.SYD": "https://www.visaairportcompanion.ca/lounges?airport=Sydney+Kingsford+Smith+Airport&type=1&lang=en",
+    "ca.MEL": "https://www.visaairportcompanion.ca/lounges?airport=Melbourne+Airport&type=1&lang=en",
+    "ca.AKL": "https://www.visaairportcompanion.ca/lounges?airport=Auckland+Airport&type=1&lang=en",
+    "ca.LHR": "https://www.visaairportcompanion.ca/lounges?airport=London+Heathrow+Airport&type=1&lang=en",
+    "ca.CDG": "https://www.visaairportcompanion.ca/lounges?airport=Paris+Charles+de+Gaulle+Airport&type=1&lang=en",
+    "ca.AMS": "https://www.visaairportcompanion.ca/lounges?airport=Amsterdam+Airport+Schiphol&type=1&lang=en",
+    "ca.FRA": "https://www.visaairportcompanion.ca/lounges?airport=Frankfurt+Airport&type=1&lang=en",
+    "ca.FCO": "https://www.visaairportcompanion.ca/lounges?airport=Rome+Fiumicino+Airport&type=1&lang=en"
   },
   pending: [
     {
@@ -1156,10 +1342,23 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mvpp.2",
           "rule": "最多停留 2 小時。方案名錄列 05:00–23:00，請先確認館方時間。未滿 2 歲免費。"
+        },
+        "visa": {
+          "source": "visa.list"
+        },
+        "uhk": {
+          "source": "uhk.TPE"
+        },
+        "uprestige": {
+          "source": "uprestige.TPE"
+        },
+        "vca": {
+          "source": "ca.N01154",
+          "rule": "最多停留 2 小時，未滿 2 歲免費。Visa 名錄列 05:00–21:00，請依館方較短的營業時間安排。"
         }
       },
       "features": "餐飲、Wi-Fi",
-      "note": "環亞稱 C 區為 The Jade。美國運通名錄的英文名稱與館方不同，請依航廈和分區找館。",
+      "note": "環亞稱 C 區為 The Jade。部分信用卡名錄的英文館名與館方不同，請依航廈和分區找館。",
       "warning": "時間依環亞公告。各方案所列時段不同，請先向館方確認。",
       "sources": [
         "ops.0"
@@ -1191,10 +1390,23 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mvpp.3",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "visa": {
+          "source": "visa.list"
+        },
+        "uhk": {
+          "source": "uhk.TPE"
+        },
+        "uprestige": {
+          "source": "uprestige.TPE"
+        },
+        "vca": {
+          "source": "ca.N01155",
+          "rule": "最多停留 2 小時，未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi",
-      "note": "環亞稱 D 區為 The Blossom。請依航廈和分區找館，附近有機場公共淋浴間。",
+      "note": "環亞稱 D 區為 The Blossom，附近有機場公共淋浴間。請依航廈和分區找館。",
       "sources": [
         "ops.0"
       ],
@@ -1228,6 +1440,17 @@ const cardLoungeGuide = {
           "source": "mcAnew",
           "window": "05:00–23:00",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "uhk": {
+          "source": "uhk.TPE"
+        },
+        "uprestige": {
+          "source": "uprestige.TPE"
+        },
+        "vca": {
+          "source": "ca.N01242",
+          "rule": "最多停留 2 小時，未滿 2 歲免費。",
+          "window": "05:00–23:59"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴",
@@ -1262,6 +1485,19 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mvpp.1",
           "rule": "最多停留 2 小時。方案名錄列 05:00–21:00，請先確認館方時間。未滿 2 歲免費。"
+        },
+        "visa": {
+          "source": "visa.list"
+        },
+        "uhk": {
+          "source": "uhk.TPE"
+        },
+        "uprestige": {
+          "source": "uprestige.TPE"
+        },
+        "vca": {
+          "source": "ca.N01156",
+          "rule": "最多停留 2 小時，未滿 2 歲免費。Visa 名錄列 05:00–21:00，請依館方較短的營業時間安排。"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -1293,6 +1529,19 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmtpe.0",
           "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "visa": {
+          "source": "visa.list"
+        },
+        "uhk": {
+          "source": "uhk.TPE"
+        },
+        "uprestige": {
+          "source": "uprestige.TPE"
+        },
+        "vca": {
+          "source": "ca.N02372",
+          "rule": "最多停留 3 小時，未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi、淋浴",
@@ -1320,6 +1569,18 @@ const cardLoungeGuide = {
           "source": "cmtsa.0",
           "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "05:30–20:00"
+        },
+        "visa": {
+          "source": "visa.list"
+        },
+        "uhk": {
+          "source": "uhk.TSA"
+        },
+        "uprestige": {
+          "source": "uprestige.TSA"
+        },
+        "vca": {
+          "source": "ca.TSA"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -1339,6 +1600,12 @@ const cardLoungeGuide = {
         "dp": {
           "source": "dp.KHH",
           "rule": "最多停留 2 小時。未滿 2 歲可免費入場。"
+        },
+        "visa": {
+          "source": "visa.list"
+        },
+        "vca": {
+          "source": "ca.KHH"
         }
       },
       "features": "餐飲、Wi-Fi、行李寄放",
@@ -1382,6 +1649,20 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmhkg.1",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.HKG5"
+        },
+        "uhk": {
+          "source": "uhk.HKG5",
+          "rule": "最多停留 2 小時，未滿 2 歲免費。淋浴另收費。"
+        },
+        "uprestige": {
+          "source": "uprestige.HKG5",
+          "rule": "最多停留 2 小時，未滿 2 歲免費。淋浴另收費。"
+        },
+        "vca": {
+          "source": "ca.HKG"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴"
@@ -1408,6 +1689,19 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmhkg.0",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "uhk": {
+          "source": "uhk.HKG4",
+          "rule": "最多停留 2 小時，未滿 2 歲免費。淋浴另收費。銀聯名錄列 23:00–翌日 15:00，部分時段館方未營業。請先確認當日可用時間。",
+          "window": "23:00–翌日 01:00、06:00–15:00（與營業時間重疊的時段）"
+        },
+        "uprestige": {
+          "source": "uprestige.HKG4",
+          "rule": "最多停留 2 小時，未滿 2 歲免費。淋浴另收費。銀聯名錄列 23:00–翌日 15:00，部分時段館方未營業。請先確認當日可用時間。",
+          "window": "23:00–翌日 01:00、06:00–15:00（與營業時間重疊的時段）"
+        },
+        "vca": {
+          "source": "ca.HKG"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴",
@@ -1438,6 +1732,19 @@ const cardLoungeGuide = {
           "source": "cmhkg.2",
           "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "08:00–翌日 01:00"
+        },
+        "uhk": {
+          "source": "uhk.HKG10",
+          "rule": "最多停留 2 小時，未滿 2 歲免費。淋浴另收費。",
+          "window": "06:00–翌日 01:00"
+        },
+        "uprestige": {
+          "source": "uprestige.HKG10",
+          "rule": "最多停留 2 小時，未滿 2 歲免費。淋浴另收費。",
+          "window": "06:00–翌日 01:00"
+        },
+        "vca": {
+          "source": "ca.HKG"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴"
@@ -1460,6 +1767,45 @@ const cardLoungeGuide = {
       },
       "features": "點心飲料、Wi-Fi",
       "note": "23:30 截止入場及點餐。"
+    },
+    {
+      "code": "HKG",
+      "terminal": "T2",
+      "name": "Plaza Premium Lounge · Rhythms Landside",
+      "place": "航廈抵達大廳公共區，安檢前",
+      "hours": "06:00–24:00",
+      "features": "休息區、餐飲",
+      "aliases": [
+        "環亞",
+        "Rythms"
+      ],
+      "sources": [
+        "hkg.rhythms"
+      ],
+      "methods": {
+        "vca": {
+          "source": "ca.HKG"
+        }
+      }
+    },
+    {
+      "code": "HKG",
+      "terminal": "T1",
+      "name": "香港航空遨堂 · Club Autus",
+      "place": "中場客運廊 7 樓，國際線出境管制區",
+      "hours": "06:30–翌日 02:30",
+      "features": "餐飲、淋浴",
+      "aliases": [
+        "Hong Kong Airlines"
+      ],
+      "sources": [
+        "hkg.autus"
+      ],
+      "methods": {
+        "vca": {
+          "source": "ca.HKG"
+        }
+      }
     },
     {
       "code": "MFM",
@@ -1500,6 +1846,13 @@ const cardLoungeGuide = {
           "source": "hnd12",
           "window": "09:00–16:00",
           "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。本人及同行者須出示當日登機證。未滿 4 歲免費。"
+        },
+        "dcjp": {
+          "source": "dcjp.HND",
+          "rule": "同行者每人 ¥1,320，4–12 歲 ¥600，未滿 4 歲免費。"
+        },
+        "vca": {
+          "source": "ca.HND"
         }
       },
       "features": "無酒精飲料",
@@ -1521,6 +1874,13 @@ const cardLoungeGuide = {
           "source": "hhpp.1",
           "window": "09:00–16:00",
           "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。未滿 4 歲免費。"
+        },
+        "dcjp": {
+          "source": "dcjp.HND",
+          "rule": "同行者每人 ¥1,320，4–12 歲 ¥600，未滿 4 歲免費。"
+        },
+        "vca": {
+          "source": "ca.HND"
         }
       },
       "features": "無酒精飲料",
@@ -1542,6 +1902,13 @@ const cardLoungeGuide = {
           "source": "h1pps.0",
           "window": "09:00–16:00",
           "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。未滿 4 歲免費。"
+        },
+        "dcjp": {
+          "source": "dcjp.HND",
+          "rule": "同行者每人 ¥1,320，4–12 歲 ¥600，未滿 4 歲免費。"
+        },
+        "vca": {
+          "source": "ca.HND"
         }
       },
       "features": "無酒精飲料",
@@ -1562,6 +1929,9 @@ const cardLoungeGuide = {
         "pp": {
           "source": "hhpp.2",
           "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。未滿 4 歲免費。"
+        },
+        "vca": {
+          "source": "ca.HND"
         }
       },
       "features": "無酒精飲料一杯",
@@ -1582,6 +1952,9 @@ const cardLoungeGuide = {
         "pp": {
           "source": "h2pp.0",
           "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。Priority Pass 不同頁面的開放時段有出入，請先確認。未滿 4 歲免費。"
+        },
+        "vca": {
+          "source": "ca.HND"
         }
       },
       "features": "無酒精飲料、兒童區",
@@ -1604,6 +1977,13 @@ const cardLoungeGuide = {
           "source": "h2pp.1",
           "window": "09:00–16:00",
           "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。未滿 4 歲免費。"
+        },
+        "dcjp": {
+          "source": "dcjp.HND",
+          "rule": "同行者每人 ¥1,320，4–12 歲 ¥600，未滿 4 歲免費。"
+        },
+        "vca": {
+          "source": "ca.HND"
         }
       },
       "features": "無酒精飲料、付費淋浴",
@@ -1625,6 +2005,13 @@ const cardLoungeGuide = {
           "source": "h2pp.3",
           "window": "09:00–16:00",
           "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。未滿 4 歲免費。"
+        },
+        "dcjp": {
+          "source": "dcjp.HND",
+          "rule": "抵達後不可使用。同行者每人 ¥1,320，4–12 歲 ¥600，未滿 4 歲免費。"
+        },
+        "vca": {
+          "source": "ca.HND"
         }
       },
       "features": "無酒精飲料",
@@ -1642,6 +2029,10 @@ const cardLoungeGuide = {
         "jp": {
           "source": "jcb.0",
           "rule": "最多停留 3 小時。"
+        },
+        "dcjp": {
+          "source": "dcjp.HND",
+          "rule": "抵達後不可使用。同行者每人 ¥1,500，4–12 歲 ¥750，未滿 4 歲免費。"
         }
       },
       "features": "無酒精飲料",
@@ -1661,6 +2052,10 @@ const cardLoungeGuide = {
           "source": "tiat.0",
           "rule": "最多停留 3 小時，最多攜伴 2 人。未滿 4 歲免費。",
           "window": "01:00–05:00"
+        },
+        "vca": {
+          "source": "ca.HND",
+          "rule": "請在加拿大方案名錄核對可用時段，館方全天營業不代表會籍可全天入場。"
         }
       },
       "features": "餐飲、淋浴",
@@ -1703,6 +2098,23 @@ const cardLoungeGuide = {
       ]
     },
     {
+      "code": "HND",
+      "terminal": "T2",
+      "name": "POWER LOUNGE PREMIUM",
+      "place": "國際線出境管制區",
+      "hours": "06:30–翌日 01:30",
+      "features": "餐飲、淋浴",
+      "sources": [
+        "hnh.2"
+      ],
+      "methods": {
+        "vca": {
+          "source": "ca.HND",
+          "rule": "最多停留 3 小時。"
+        }
+      }
+    },
+    {
       "code": "NRT",
       "terminal": "T1",
       "name": "IASS EXECUTIVE LOUNGE 1",
@@ -1719,6 +2131,20 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmnrt.1",
           "rule": "限抵達、出發或國內線轉機旅客。未滿 12 歲免費。"
+        },
+        "dcjp": {
+          "source": "dcjp.NRT",
+          "excludesPremierGuest": true,
+          "rule": "Gold 卡不適用。Premier 免費攜伴及同行券均不適用。每位同行者 US$32，未滿 12 歲免費。"
+        },
+        "uhk": {
+          "source": "uhk.NRT"
+        },
+        "uprestige": {
+          "source": "uprestige.NRT"
+        },
+        "vca": {
+          "source": "ca.NRT"
         }
       },
       "features": "飲料、Wi-Fi",
@@ -1740,6 +2166,20 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmnrt.0",
           "rule": "最多停留 2 小時。未滿 6 歲免費。"
+        },
+        "dcjp": {
+          "source": "dcjp.NRT",
+          "excludesPremierGuest": true,
+          "rule": "Gold 卡不適用。Premier 免費攜伴及同行券均不適用。每位同行者 US$34，未滿 5 歲免費。"
+        },
+        "uhk": {
+          "source": "uhk.NRT"
+        },
+        "uprestige": {
+          "source": "uprestige.NRT"
+        },
+        "vca": {
+          "source": "ca.NRT"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -1761,6 +2201,20 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmtyo.0",
           "rule": "限抵達、出發或國內線轉機旅客。未滿 12 歲免費。"
+        },
+        "dcjp": {
+          "source": "dcjp.NRT",
+          "excludesPremierGuest": true,
+          "rule": "Gold 卡不適用。Premier 免費攜伴及同行券均不適用。每位同行者 US$32，未滿 12 歲免費。"
+        },
+        "uhk": {
+          "source": "uhk.NRT"
+        },
+        "uprestige": {
+          "source": "uprestige.NRT"
+        },
+        "vca": {
+          "source": "ca.NRT"
         }
       },
       "features": "飲料、Wi-Fi",
@@ -1782,6 +2236,20 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmnrt.2",
           "rule": "最多停留 2 小時。未滿 6 歲免費。"
+        },
+        "dcjp": {
+          "source": "dcjp.NRT",
+          "excludesPremierGuest": true,
+          "rule": "Gold 卡不適用。Premier 免費攜伴及同行券均不適用。每位同行者 US$34，未滿 5 歲免費。"
+        },
+        "uhk": {
+          "source": "uhk.NRT"
+        },
+        "uprestige": {
+          "source": "uprestige.NRT"
+        },
+        "vca": {
+          "source": "ca.NRT"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -1803,6 +2271,16 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmkix.0",
           "rule": "最多停留 3 小時。本人及同行者均須持 12 小時內出發的登機證，餐飲及淋浴依所選組合提供。未滿 6 歲免費。"
+        },
+        "dcjp": {
+          "source": "dcjp.KIX",
+          "rule": "限出發旅客，最多 2 小時。同行者前 30 分鐘開放席 ¥600、隔間席 ¥700，之後每 10 分鐘分別加收 ¥180、¥200。3–11 歲半價，未滿 3 歲免費。"
+        },
+        "uhk": {
+          "source": "uhk.KIX"
+        },
+        "uprestige": {
+          "source": "uprestige.KIX"
         }
       },
       "features": "飲料、淋浴"
@@ -1816,12 +2294,35 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.KIX",
+          "rule": "限國際線出境旅客。同行者每人 ¥2,200，4–12 歲 ¥1,100，未滿 4 歲免費。"
         }
       },
       "features": "",
       "sources": [
         "kixno.0"
       ]
+    },
+    {
+      "code": "KIX",
+      "terminal": "T1",
+      "name": "SOUTH LOUNGE",
+      "place": "國際線安檢後 3 樓，出境區南側",
+      "hours": "08:00–22:00",
+      "features": "休息區",
+      "aliases": [
+        "Airside Lounge"
+      ],
+      "sources": [
+        "kix.south"
+      ],
+      "methods": {
+        "vca": {
+          "source": "ca.KIX"
+        }
+      }
     },
     {
       "code": "NGO",
@@ -1832,6 +2333,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.NGO",
+          "rule": "同行者每人 ¥1,485，3–11 歲 ¥742，未滿 3 歲免費。"
         }
       },
       "features": "",
@@ -1839,6 +2344,28 @@ const cardLoungeGuide = {
       "sources": [
         "jp41"
       ]
+    },
+    {
+      "code": "NGO",
+      "terminal": "T1",
+      "name": "Korean Air Lounge",
+      "aliases": [
+        "大韓航空貴賓室",
+        "KAL Lounge"
+      ],
+      "place": "國際線出境護照查驗後，近 19 號登機門搭電梯下至 2 樓",
+      "hours": "07:10–13:40、17:45–19:45",
+      "features": "休息區",
+      "sources": [
+        "kal.ngo"
+      ],
+      "methods": {
+        "dcjp": {
+          "source": "dcjp.NGO",
+          "excludesPremierGuest": true,
+          "rule": "Gold 卡不適用。Premier 免費攜伴及同行券均不適用。最多攜伴 2 人，每人 US$37，未滿 2 歲免費。兒童須由成人陪同。"
+        }
+      }
     },
     {
       "code": "CTS",
@@ -1849,6 +2376,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.CTS",
+          "rule": "同行者每人 ¥1,500。"
         }
       },
       "features": "",
@@ -1865,6 +2396,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.CTS",
+          "rule": "同行者每人 ¥1,500。"
         }
       },
       "features": "",
@@ -1881,6 +2416,13 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.FUK",
+          "rule": "同行者每人 ¥1,100，3–11 歲 ¥550。"
+        },
+        "vca": {
+          "source": "ca.FUK"
         }
       },
       "features": "",
@@ -1897,6 +2439,13 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.FUK",
+          "rule": "同行者每人 ¥1,100，3–11 歲 ¥550。"
+        },
+        "vca": {
+          "source": "ca.FUK"
         }
       },
       "features": "",
@@ -1913,6 +2462,13 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.FUK",
+          "rule": "抵達後不可使用。同行者每人 ¥1,100，3–11 歲 ¥550。"
+        },
+        "vca": {
+          "source": "ca.FUK"
         }
       },
       "features": "",
@@ -1940,6 +2496,29 @@ const cardLoungeGuide = {
       "note": "同航廈的 LOUNGE TIME INTERNATIONAL 位於 3 樓，請依權益選館。"
     },
     {
+      "code": "FUK",
+      "terminal": "國際線",
+      "name": "Korean Air Lounge",
+      "aliases": [
+        "大韓航空貴賓室",
+        "KAL Lounge"
+      ],
+      "place": "國際線出境後 3 樓，56 號登機門對面",
+      "hours": "依大韓航空航班，機場列起飛前 2 小時開放",
+      "features": "休息區",
+      "sources": [
+        "kal.fuk"
+      ],
+      "methods": {
+        "dcjp": {
+          "source": "dcjp.FUK",
+          "excludesPremierGuest": true,
+          "rule": "Gold 卡不適用。Premier 免費攜伴及同行券均不適用。最多攜伴 2 人，每人 US$37，未滿 2 歲免費。兒童須由成人陪同。限出境，須同時符合大來入場時段及館方開放時間。",
+          "window": "08:00–15:00、18:30–21:00"
+        }
+      }
+    },
+    {
       "code": "OKA",
       "terminal": "國內線",
       "name": "Lounge Hana",
@@ -1948,6 +2527,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.OKA",
+          "rule": "同行者每人 ¥1,100，3–11 歲 ¥550。"
         }
       },
       "features": "飲料",
@@ -1964,6 +2547,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.AKJ",
+          "rule": "同行者每人 ¥1,100。大來名錄時段與機場公告不同，請先向館方確認。"
         }
       },
       "features": "",
@@ -1980,6 +2567,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.AOJ",
+          "rule": "同行者每人 ¥845，6–14 歲 ¥418。"
         }
       },
       "features": "",
@@ -1996,6 +2587,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.AXT",
+          "rule": "同行者每人 ¥1,100。大來名錄時段與機場公告不同，請先向館方確認。"
         }
       },
       "features": "",
@@ -2012,6 +2607,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.FSZ",
+          "rule": "同行者每人 ¥1,100，4–12 歲 ¥550。大來名錄時段與機場公告不同，請先向館方確認。"
         }
       },
       "features": "",
@@ -2028,6 +2627,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.HIJ",
+          "rule": "同行者每人 ¥1,100。"
         }
       },
       "features": "",
@@ -2044,6 +2647,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.HKD",
+          "rule": "最多停留 1 小時。同行者每人 ¥1,050。大來名錄時段與機場公告不同，請先向館方確認。"
         }
       },
       "features": "",
@@ -2060,6 +2667,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.HSG",
+          "rule": "同行者每人 ¥1,100，3–11 歲 ¥550。"
         }
       },
       "features": "",
@@ -2076,6 +2687,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.ITM",
+          "rule": "同行者每人 ¥1,253，3–17 歲 ¥622。"
         }
       },
       "features": "",
@@ -2092,6 +2707,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.IZO",
+          "rule": "同行者每人 ¥880，3–11 歲 ¥440。大來名錄時段與機場公告不同，請先向館方確認。"
         }
       },
       "features": "電話亭",
@@ -2109,6 +2728,10 @@ const cardLoungeGuide = {
         "jp": {
           "source": "jcb.0",
           "rule": "最多停留 2 小時。"
+        },
+        "dcjp": {
+          "source": "dcjp.KCZ",
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100，3–11 歲 ¥550。"
         }
       },
       "features": "",
@@ -2125,6 +2748,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.KIJ",
+          "rule": "最多停留 2 小時。同行者每人 ¥1,210。大來名錄時段與機場公告不同，請先向館方確認。"
         }
       },
       "features": "",
@@ -2141,6 +2768,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.KKJ",
+          "rule": "最多停留 2 小時。抵達後不可使用。同行者每人 ¥880，3–11 歲 ¥440。"
         }
       },
       "features": "",
@@ -2158,6 +2789,10 @@ const cardLoungeGuide = {
         "jp": {
           "source": "jcb.0",
           "rule": "最多停留 2 小時。"
+        },
+        "dcjp": {
+          "source": "dcjp.KMI",
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100，4–12 歲 ¥550。大來名錄時段與機場公告不同，請先向館方確認。"
         }
       },
       "features": "",
@@ -2174,6 +2809,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.KMJ",
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100，3–11 歲 ¥660。"
         }
       },
       "features": "",
@@ -2191,6 +2830,10 @@ const cardLoungeGuide = {
         "jp": {
           "source": "jcb.0",
           "rule": "最多停留 2 小時。"
+        },
+        "dcjp": {
+          "source": "dcjp.KMQ",
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100，3–11 歲 ¥550。大來名錄時段與機場公告不同，請先向館方確認。"
         }
       },
       "features": "",
@@ -2207,6 +2850,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.KOJ",
+          "rule": "同行首位 ¥880，第 2 位起每人 ¥1,100。3–11 歲首位免費，第 2 位起每人 ¥550。"
         }
       },
       "features": "自助飲料、報刊",
@@ -2223,6 +2870,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.MYJ",
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100。大來名錄時段與機場公告不同，請先向館方確認。"
         }
       },
       "features": "",
@@ -2239,6 +2890,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.MYJ",
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100。"
         }
       },
       "features": "",
@@ -2255,6 +2910,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.NGS",
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100，4–12 歲 ¥550。大來名錄時段與機場公告不同，請先向館方確認。"
         }
       },
       "features": "",
@@ -2272,6 +2931,10 @@ const cardLoungeGuide = {
         "jp": {
           "source": "jcb.0",
           "rule": "最多停留 2 小時。"
+        },
+        "dcjp": {
+          "source": "dcjp.OIT",
+          "rule": "抵達後不可使用。同行者每人 ¥1,100，3–11 歲 ¥550。"
         }
       },
       "features": "",
@@ -2289,6 +2952,10 @@ const cardLoungeGuide = {
         "jp": {
           "source": "jcb.0",
           "rule": "最多停留 2 小時。"
+        },
+        "dcjp": {
+          "source": "dcjp.OKJ",
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100，4–12 歲 ¥550。"
         }
       },
       "features": "",
@@ -2305,6 +2972,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.SDJ",
+          "rule": "最多停留 1 小時。同行者每人 ¥1,100。"
         }
       },
       "features": "",
@@ -2322,6 +2993,10 @@ const cardLoungeGuide = {
         "jp": {
           "source": "jcb.0",
           "rule": "最多停留 2 小時。"
+        },
+        "dcjp": {
+          "source": "dcjp.TAK",
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100，3–11 歲 ¥550。大來名錄時段與機場公告不同，請先向館方確認。"
         }
       },
       "features": "插座、USB 充電",
@@ -2338,6 +3013,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.TKS",
+          "rule": "最多停留 1 小時。同行者每人 ¥1,018，兒童 ¥509。大來名錄時段與機場公告不同，請先向館方確認。"
         }
       },
       "features": "",
@@ -2354,6 +3033,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.TOY",
+          "rule": "最多停留 2 小時。同行者每人 ¥1,050，3–11 歲 ¥520。大來名錄時段與機場公告不同，請先向館方確認。"
         }
       },
       "features": "Wi-Fi",
@@ -2371,6 +3054,10 @@ const cardLoungeGuide = {
         "jp": {
           "source": "jcb.0",
           "rule": "最多停留 2 小時。"
+        },
+        "dcjp": {
+          "source": "dcjp.UBJ",
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100，3–11 歲 ¥550。"
         }
       },
       "features": "",
@@ -2387,6 +3074,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.UKB",
+          "rule": "抵達後不可使用。同行者每人 ¥1,050。大來名錄時段與機場公告不同，請先向館方確認。"
         }
       },
       "features": "飲料、報刊、網路",
@@ -2403,6 +3094,10 @@ const cardLoungeGuide = {
       "methods": {
         "jp": {
           "source": "jcb.0"
+        },
+        "dcjp": {
+          "source": "dcjp.YGJ",
+          "rule": "同行者每人 ¥720，兒童 ¥360。"
         }
       },
       "features": "",
@@ -2432,6 +3127,19 @@ const cardLoungeGuide = {
         "dp": {
           "source": "ckorea4.0",
           "rule": "最多停留 3 小時。未滿 3 歲免費。"
+        },
+        "ukr": {
+          "source": "up.kr.list",
+          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 ₩22,000，入場年齡依館方規定。"
+        },
+        "uhk": {
+          "source": "uhk.ICN"
+        },
+        "uprestige": {
+          "source": "uprestige.ICN"
+        },
+        "vca": {
+          "source": "ca.ICN"
         }
       },
       "features": "餐飲",
@@ -2453,6 +3161,22 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmicn.4",
           "rule": "最多停留 5 小時。未滿 3 歲免費。"
+        },
+        "dc": {
+          "source": "diners.ICN9"
+        },
+        "ukr": {
+          "source": "up.kr.list",
+          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 ₩22,000，入場年齡依館方規定。"
+        },
+        "uhk": {
+          "source": "uhk.ICN"
+        },
+        "uprestige": {
+          "source": "uprestige.ICN"
+        },
+        "vca": {
+          "source": "ca.ICN"
         }
       },
       "features": "餐飲",
@@ -2474,6 +3198,22 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmicn.2",
           "rule": "最多停留 3 小時。本人及同行者均須出示已確認的當日登機證。未滿 3 歲免費。"
+        },
+        "dc": {
+          "source": "diners.ICN2"
+        },
+        "ukr": {
+          "source": "up.kr.list",
+          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 US$19，入場年齡依館方規定。"
+        },
+        "uhk": {
+          "source": "uhk.ICN"
+        },
+        "uprestige": {
+          "source": "uprestige.ICN"
+        },
+        "vca": {
+          "source": "ca.ICN"
         }
       },
       "features": "餐飲",
@@ -2498,6 +3238,19 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmicn.3",
           "rule": "最多停留 3 小時。本人及同行者均須出示已確認的當日登機證。未滿 3 歲免費。"
+        },
+        "ukr": {
+          "source": "up.kr.list",
+          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 US$19，入場年齡依館方規定。"
+        },
+        "uhk": {
+          "source": "uhk.ICN"
+        },
+        "uprestige": {
+          "source": "uprestige.ICN"
+        },
+        "vca": {
+          "source": "ca.ICN"
         }
       },
       "features": "餐飲",
@@ -2523,6 +3276,20 @@ const cardLoungeGuide = {
         "dp": {
           "source": "dp.ICN2",
           "rule": "最多停留 3 小時。龍騰列大韓、法航、達美、荷航旅客及往返大邱、金海的國際線旅客。請先核對航班資格。未滿 3 歲免費。"
+        },
+        "ukr": {
+          "source": "up.kr.list",
+          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 US$19，入場年齡依館方規定。"
+        },
+        "uhk": {
+          "source": "uhk.ICN"
+        },
+        "uprestige": {
+          "source": "uprestige.ICN"
+        },
+        "vca": {
+          "source": "ca.ICN",
+          "rule": "請以加拿大方案名錄確認航班及航空公司限制。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -2549,6 +3316,20 @@ const cardLoungeGuide = {
           "source": "dp.ICN3",
           "rule": "最多停留 3 小時。未滿 3 歲免費。",
           "window": "24 小時"
+        },
+        "ukr": {
+          "source": "up.kr.list",
+          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 ₩22,000，入場年齡依館方規定。請先向館方確認每日暫停入場時段。"
+        },
+        "uhk": {
+          "source": "uhk.ICN"
+        },
+        "uprestige": {
+          "source": "uprestige.ICN"
+        },
+        "vca": {
+          "source": "ca.ICN",
+          "rule": "請於 Visa Airport Companion 確認可用時段。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -2568,10 +3349,67 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.ICN14",
           "rule": "最多停留 5 小時。未滿 3 歲免費。"
+        },
+        "ukr": {
+          "source": "up.kr.list",
+          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 ₩22,000，入場年齡依館方規定。"
+        },
+        "uhk": {
+          "source": "uhk.ICN"
+        },
+        "uprestige": {
+          "source": "uprestige.ICN"
+        },
+        "vca": {
+          "source": "ca.ICN"
         }
       },
       "features": "點心飲料、Wi-Fi",
       "warning": "每日 21:30–22:00 暫停入場。"
+    },
+    {
+      "code": "ICN",
+      "terminal": "T1 登機棟",
+      "name": "SKY HUB Lounge · 115 號登機門",
+      "place": "國際線出境管制區，登機棟 4 樓，近 115 號登機門",
+      "hours": "06:00–22:00，21:30 停止供餐",
+      "features": "餐飲",
+      "sources": [
+        "sk.icn"
+      ],
+      "methods": {
+        "ukr": {
+          "source": "up.kr.list",
+          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 ₩22,000，入場年齡依館方規定。"
+        },
+        "uhk": {
+          "source": "uhk.ICN"
+        },
+        "uprestige": {
+          "source": "uprestige.ICN"
+        },
+        "vca": {
+          "source": "ca.ICN"
+        }
+      }
+    },
+    {
+      "code": "ICN",
+      "terminal": "T2",
+      "name": "Matina Gold Lounge",
+      "place": "出境後 4 樓，249 號登機門對面",
+      "hours": "06:00–22:00，21:30 停止供餐",
+      "features": "餐飲、淋浴（至 20:00）",
+      "note": "最多停留 3 小時。請留意 Matina Gold 與一般 Matina 的位置及費率不同。",
+      "sources": [
+        "mat.gold"
+      ],
+      "methods": {
+        "ukr": {
+          "source": "up.kr.list",
+          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩44,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 US$22，入場年齡依館方規定。"
+        }
+      }
     },
     {
       "code": "GMP",
@@ -2592,6 +3430,16 @@ const cardLoungeGuide = {
           "source": "dp.GMP0",
           "rule": "最多停留 3 小時。未滿 3 歲免費。19:30 截止入場及供餐。",
           "window": "06:30–19:30"
+        },
+        "dc": {
+          "source": "diners.GMP4"
+        },
+        "ukr": {
+          "source": "up.kr.list",
+          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 ₩22,000，入場年齡依館方規定。銀聯名錄列 3 樓，其他名錄列 2 樓，請依現場指標。"
+        },
+        "vca": {
+          "source": "ca.GMP"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2610,6 +3458,16 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.PUS0",
           "rule": "最多停留 5 小時。未滿 3 歲免費。"
+        },
+        "dc": {
+          "source": "diners.PUS4"
+        },
+        "ukr": {
+          "source": "up.kr.list",
+          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 ₩22,000，入場年齡依館方規定。"
+        },
+        "vca": {
+          "source": "ca.PUS"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -2629,6 +3487,16 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.PUS1",
           "rule": "最多停留 5 小時。未滿 3 歲免費。"
+        },
+        "dc": {
+          "source": "diners.PUS6"
+        },
+        "ukr": {
+          "source": "up.kr.list",
+          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 ₩22,000，入場年齡依館方規定。"
+        },
+        "vca": {
+          "source": "ca.PUS"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2643,6 +3511,9 @@ const cardLoungeGuide = {
         "pp": {
           "source": "pp.CJU0",
           "rule": "兒童須由成人陪同。座位有限，可能管制入場。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.CJU"
         }
       },
       "features": ""
@@ -2661,6 +3532,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.PEK1",
           "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.PEK5"
         }
       },
       "features": "按摩椅、休息區"
@@ -2679,6 +3553,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.PEK0",
           "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.PEK4"
         }
       },
       "features": "按摩椅"
@@ -2697,6 +3574,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.PKX2",
           "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.PKX"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2755,6 +3635,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.SHA2",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.SHA4"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2773,6 +3656,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.CAN0",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.CAN8"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2846,6 +3732,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.HGH1",
           "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.HGH10"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2864,6 +3753,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.HGH2",
           "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.HGH11"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2882,6 +3774,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.TFU3",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.TFU2"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -2908,6 +3803,18 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmsin.1",
           "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.SIN12"
+        },
+        "uhk": {
+          "source": "uhk.SIN"
+        },
+        "uprestige": {
+          "source": "uprestige.SIN"
+        },
+        "vca": {
+          "source": "ca.SIN"
         }
       },
       "features": "餐飲、Wi-Fi、淋浴"
@@ -2934,6 +3841,18 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmsinpp.0",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.SIN16"
+        },
+        "uhk": {
+          "source": "uhk.SIN"
+        },
+        "uprestige": {
+          "source": "uprestige.SIN"
+        },
+        "vca": {
+          "source": "ca.SIN"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴"
@@ -2956,6 +3875,18 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmsin.2",
           "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.SIN13"
+        },
+        "uhk": {
+          "source": "uhk.SIN"
+        },
+        "uprestige": {
+          "source": "uprestige.SIN"
+        },
+        "vca": {
+          "source": "ca.SIN"
         }
       },
       "features": "餐飲、Wi-Fi、淋浴"
@@ -2981,6 +3912,18 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmsin.0",
           "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.SIN14"
+        },
+        "uhk": {
+          "source": "uhk.SIN"
+        },
+        "uprestige": {
+          "source": "uprestige.SIN"
+        },
+        "vca": {
+          "source": "ca.SIN"
         }
       },
       "features": "餐飲、Wi-Fi、淋浴"
@@ -3002,12 +3945,138 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmsin4.0",
           "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.SIN20"
+        },
+        "uhk": {
+          "source": "uhk.SIN"
+        },
+        "uprestige": {
+          "source": "uprestige.SIN"
+        },
+        "vca": {
+          "source": "ca.SIN"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴",
       "sources": [
         "sg4.1"
       ]
+    },
+    {
+      "code": "SIN",
+      "terminal": "星耀樟宜",
+      "name": "Changi Lounge",
+      "aliases": [
+        "Jewel"
+      ],
+      "place": "Jewel 1 樓公共區，轉機旅客須先入境新加坡",
+      "hours": "06:00–22:00，21:00 停止供餐",
+      "features": "餐飲、Wi-Fi",
+      "note": "館方公告淋浴設施暫停開放。",
+      "methods": {
+        "uhk": {
+          "source": "uhk.SIN"
+        },
+        "uprestige": {
+          "source": "uprestige.SIN"
+        },
+        "vca": {
+          "source": "ca.SIN"
+        }
+      },
+      "sources": [
+        "jewelSG"
+      ]
+    },
+    {
+      "code": "SIN",
+      "terminal": "T1",
+      "name": "Marhaba Lounge",
+      "place": "出境轉機區 3 樓",
+      "hours": "24 小時",
+      "features": "餐飲、Wi-Fi",
+      "sources": [
+        "marhabaSG"
+      ],
+      "methods": {
+        "uhk": {
+          "source": "uhk.SIN"
+        },
+        "uprestige": {
+          "source": "uprestige.SIN"
+        },
+        "vca": {
+          "source": "ca.SIN"
+        }
+      }
+    },
+    {
+      "code": "SIN",
+      "terminal": "T3",
+      "name": "Marhaba Lounge",
+      "place": "出境轉機區 3 樓",
+      "hours": "24 小時",
+      "features": "餐飲、Wi-Fi",
+      "sources": [
+        "marhabaSG"
+      ],
+      "methods": {
+        "uhk": {
+          "source": "uhk.SIN"
+        },
+        "uprestige": {
+          "source": "uprestige.SIN"
+        },
+        "vca": {
+          "source": "ca.SIN"
+        }
+      }
+    },
+    {
+      "code": "SIN",
+      "terminal": "T2",
+      "name": "Ambassador Transit Lounge",
+      "place": "出境轉機區 3 樓",
+      "hours": "24 小時",
+      "features": "餐飲、Wi-Fi",
+      "sources": [
+        "atlSG"
+      ],
+      "methods": {
+        "uhk": {
+          "source": "uhk.SIN"
+        },
+        "uprestige": {
+          "source": "uprestige.SIN"
+        },
+        "vca": {
+          "source": "ca.SIN"
+        }
+      }
+    },
+    {
+      "code": "SIN",
+      "terminal": "T3",
+      "name": "Ambassador Transit Lounge",
+      "place": "出境轉機區 3 樓",
+      "hours": "24 小時",
+      "features": "餐飲、Wi-Fi",
+      "sources": [
+        "atlSG"
+      ],
+      "methods": {
+        "uhk": {
+          "source": "uhk.SIN"
+        },
+        "uprestige": {
+          "source": "uprestige.SIN"
+        },
+        "vca": {
+          "source": "ca.SIN"
+        }
+      }
     },
     {
       "code": "BKK",
@@ -3047,6 +4116,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmbk3.0",
           "rule": "最多停留 2 小時。未滿 3 歲免費。"
+        },
+        "dc": {
+          "source": "diners.BKK3"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -3068,6 +4140,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmbk6.0",
           "rule": "最多停留 2 小時。未滿 3 歲免費。"
+        },
+        "dc": {
+          "source": "diners.BKK6"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -3089,6 +4164,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmbkk.0",
           "rule": "最多停留 2 小時。未滿 3 歲免費。"
+        },
+        "dc": {
+          "source": "diners.BKK2"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -3107,6 +4185,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.DMK0",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.DMK3"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3125,6 +4206,12 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.CNX1",
           "rule": "最多停留 3 小時。免費酒精飲品限啤酒。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.CNX"
+        },
+        "vca": {
+          "source": "ca.CNX"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3143,6 +4230,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.CNXdom",
           "rule": "最多停留 3 小時。未滿 2 歲免費。請穿著整齊休閒服裝。"
+        },
+        "vca": {
+          "source": "ca.CNX"
         }
       },
       "features": "飲料、休息座位",
@@ -3169,6 +4259,14 @@ const cardLoungeGuide = {
           "source": "dp.HKT0",
           "rule": "最多停留 3 小時。免費酒精飲品限啤酒。未滿 2 歲免費。",
           "window": "06:00–23:59"
+        },
+        "dc": {
+          "source": "diners.HKT2",
+          "rule": "入場時段請查 Diners Club Travel Tools。"
+        },
+        "vca": {
+          "source": "ca.HKT",
+          "rule": "請於 Visa Airport Companion 確認可用時段。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3187,6 +4285,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.HKT3",
           "rule": "最多停留 3 小時。兒童須由成人陪同。未滿 2 歲免費。"
+        },
+        "vca": {
+          "source": "ca.HKT"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3226,6 +4327,12 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmkl.0",
           "rule": "最多停留 3 小時。方案名錄列 07:00–23:00，請先確認館方時間。未滿 6 歲免費。"
+        },
+        "dc": {
+          "source": "diners.KUL11"
+        },
+        "vca": {
+          "source": "ca.KUL"
         }
       },
       "features": "餐飲",
@@ -3269,6 +4376,10 @@ const cardLoungeGuide = {
           "source": "mc.PEN6",
           "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "05:00–23:00"
+        },
+        "dc": {
+          "source": "diners.PEN",
+          "rule": "入場時段請查 Diners Club Travel Tools。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3305,6 +4416,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.BKI3",
           "rule": "最多停留 3 小時。未滿 6 歲免費。"
+        },
+        "dc": {
+          "source": "diners.BKI2"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3326,6 +4440,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmsg.0",
           "rule": "最多停留 3 小時。每位成人可免費攜帶 2 名未滿 5 歲兒童。"
+        },
+        "vca": {
+          "source": "ca.SGN"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -3344,6 +4461,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.SGN0",
           "rule": "最多停留 3 小時。每位成人可免費攜帶 2 名未滿 5 歲兒童。"
+        },
+        "vca": {
+          "source": "ca.SGN"
         }
       },
       "features": "祈禱室、按摩椅、電腦"
@@ -3365,9 +4485,37 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmhanoi.0",
           "rule": "最多停留 3 小時。未滿 5 歲免費。"
+        },
+        "dc": {
+          "source": "diners.HAN3"
+        },
+        "vca": {
+          "source": "ca.HAN"
         }
       },
       "features": "餐飲、Wi-Fi"
+    },
+    {
+      "code": "HAN",
+      "terminal": "T2",
+      "name": "Lac Viet Premium Lounge",
+      "place": "國際線出境後西側 4 樓，近 36、37 號登機門",
+      "hours": "24 小時",
+      "features": "淋浴、休息區",
+      "aliases": [
+        "Lạc Việt"
+      ],
+      "sources": [
+        "han.lac"
+      ],
+      "methods": {
+        "vca": {
+          "source": "ca.han.lac",
+          "window": "06:00 至末班機",
+          "rule": "最多停留 3 小時，未滿 2 歲免費。"
+        }
+      },
+      "note": "內排機場列全天營業，Visa 加拿大名錄另有入場時段。"
     },
     {
       "code": "DAD",
@@ -3383,6 +4531,12 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.DAD3",
           "rule": "最多停留 2 小時。每位持卡人可免費攜帶 1 名未滿 2 歲兒童。"
+        },
+        "dc": {
+          "source": "diners.DAD3"
+        },
+        "vca": {
+          "source": "ca.DAD"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3401,6 +4555,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.DAD4",
           "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.DAD"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -3429,6 +4586,10 @@ const cardLoungeGuide = {
           "source": "dp.DAD",
           "rule": "最多停留 3 小時。未滿 2 歲免費。",
           "window": "06:00–23:59"
+        },
+        "vca": {
+          "source": "ca.DAD",
+          "rule": "請於 Visa Airport Companion 確認可用時段。"
         }
       },
       "features": "飲料、Wi-Fi",
@@ -3522,6 +4683,12 @@ const cardLoungeGuide = {
         "dp": {
           "source": "dp.MNL0",
           "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.MNL1"
+        },
+        "vca": {
+          "source": "ca.MNL"
         }
       },
       "features": ""
@@ -3558,6 +4725,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.CEB1",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.CEB1"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -3600,6 +4770,10 @@ const cardLoungeGuide = {
           "source": "mc.CRK0",
           "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "週二、五、六 07:00–12:00，其餘日 09:00–12:00；每日另有 15:00–翌日 02:00"
+        },
+        "dc": {
+          "source": "diners.CRK2",
+          "rule": "入場時段請查 Diners Club Travel Tools。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -3644,6 +4818,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.CGK1",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.CGK16"
         }
       },
       "features": "兒童遊戲區、祈禱室、付費淋浴"
@@ -3662,6 +4839,12 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.DPS2",
           "rule": "未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.DPS9"
+        },
+        "vca": {
+          "source": "ca.DPS"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -3863,6 +5046,12 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.DXB0",
           "rule": "最多停留 3 小時。限阿聯酋航空及澳洲航空共掛班號航班。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.DXB4"
+        },
+        "vca": {
+          "source": "ca.DXB"
         }
       },
       "features": "付費淋浴，每次限 30 分鐘"
@@ -3881,6 +5070,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.AUH0",
           "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.AUH12"
         }
       },
       "features": "祈禱室",
@@ -3973,6 +5165,12 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.SYD0",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.SYD18"
+        },
+        "vca": {
+          "source": "ca.SYD"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -3989,6 +5187,9 @@ const cardLoungeGuide = {
         "dp": {
           "source": "dp.SYD",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "vca": {
+          "source": "ca.SYD"
         }
       },
       "features": ""
@@ -4014,6 +5215,14 @@ const cardLoungeGuide = {
           "source": "dp.MEL1",
           "rule": "最多停留 3 小時。未滿 18 歲須由成人陪同。淋浴可能另收費。未滿 6 歲免費。",
           "window": "05:00–00:00"
+        },
+        "dc": {
+          "source": "diners.MEL8",
+          "rule": "入場時段請查 Diners Club Travel Tools。"
+        },
+        "vca": {
+          "source": "ca.MEL",
+          "rule": "請於 Visa Airport Companion 確認可用時段。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4090,6 +5299,10 @@ const cardLoungeGuide = {
           "source": "dp.AKL0",
           "rule": "最多停留 3 小時。未滿 18 歲須由成人陪同。未滿 2 歲免費。",
           "window": "04:30–00:00"
+        },
+        "vca": {
+          "source": "ca.AKL",
+          "rule": "請於 Visa Airport Companion 確認可用時段。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4159,6 +5372,12 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmlhr.0",
           "rule": "最多停留 2 小時。限國際線及轉機旅客。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.LHR31"
+        },
+        "vca": {
+          "source": "ca.LHR"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -4181,6 +5400,12 @@ const cardLoungeGuide = {
         "dp": {
           "source": "dp.LHR0",
           "rule": "最多停留 3 小時。香檳、調酒另計費。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.LHR25"
+        },
+        "vca": {
+          "source": "ca.LHR"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4200,6 +5425,12 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.LHR12",
           "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.LHR35"
+        },
+        "vca": {
+          "source": "ca.LHR"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4251,6 +5482,9 @@ const cardLoungeGuide = {
         "dp": {
           "source": "dp.SalonParis",
           "rule": "最多停留 3 小時。未滿 2 歲免費。法航旅客優先，餐飲不得外帶。"
+        },
+        "vca": {
+          "source": "ca.CDG"
         }
       },
       "features": "素食、飲料、Wi-Fi"
@@ -4273,6 +5507,9 @@ const cardLoungeGuide = {
         "dp": {
           "source": "dp.AMS0",
           "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。最多攜伴 3 人。未滿 2 歲免費。"
+        },
+        "vca": {
+          "source": "ca.AMS"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4299,6 +5536,10 @@ const cardLoungeGuide = {
           "source": "dp.AMS1",
           "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。未滿 2 歲免費。",
           "window": "06:00–22:00"
+        },
+        "vca": {
+          "source": "ca.AMS",
+          "rule": "請於 Visa Airport Companion 確認可用時段。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4321,6 +5562,12 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmfra.1",
           "rule": "最多停留 3 小時。須出示當日出發登機證。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.FRA3"
+        },
+        "vca": {
+          "source": "ca.FRA"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -4379,6 +5626,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.ZRH0",
           "rule": "限非申根航班，有服裝規定，未滿 6 歲免費。"
+        },
+        "dc": {
+          "source": "diners.ZRH1"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4397,6 +5647,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.VIE0",
           "rule": "最多停留 3 小時。未滿 4 歲免費。"
+        },
+        "dc": {
+          "source": "diners.VIE7"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4415,7 +5668,11 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.FCO0",
-          "rule": "最多停留 2 小時。限非申根航班。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
+          "rule": "最多停留 2 小時。限非申根航班。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。Mastercard 名錄另列週六至 23:00，晚間請先確認館方是否延長營業。"
+        },
+        "vca": {
+          "source": "ca.FCO",
+          "rule": "限非申根航班。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4434,6 +5691,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.MXP1",
           "rule": "最多停留 2 小時。限非申根航班。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.MILP"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4472,6 +5732,10 @@ const cardLoungeGuide = {
           "source": "mc.BCN0",
           "rule": "限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。",
           "window": "04:30 至末班機"
+        },
+        "dc": {
+          "source": "diners.BCN8",
+          "rule": "入場時段請查 Diners Club Travel Tools。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4510,6 +5774,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.LIS0",
           "rule": "最多停留 3 小時。請穿著整齊休閒服裝。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.LIS6"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4529,6 +5796,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.ATH0",
           "rule": "最多停留 4 小時。有服裝規定。兒童須由成人陪同。未滿 3 歲免費。"
+        },
+        "dc": {
+          "source": "diners.ATH6"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4548,6 +5818,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.BUD0",
           "rule": "最多停留 2 小時。兒童須由成人陪同。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.BUD8"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4585,6 +5858,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.HEL0",
           "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.HEL7"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4606,6 +5882,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "cmhn.0",
           "rule": "未滿 3 歲免費。"
+        },
+        "dc": {
+          "source": "diners.HNL5"
         }
       },
       "features": "無酒精飲料、Wi-Fi，不供餐",
@@ -4679,6 +5958,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.SFO0",
           "rule": "限預定起飛前 2.5 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.SFO20"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4716,6 +5998,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.ONT0",
           "rule": "最多停留 3 小時。未滿 2 歲免費。營業至 23:00 的日子，20:00 後可能因客滿限制入場。"
+        },
+        "dc": {
+          "source": "diners.ONT1"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4752,6 +6037,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.SEA0",
           "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.SEA6"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4814,6 +6102,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.BOS0",
           "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.BOS10"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4917,6 +6208,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.MIA0",
           "rule": "最多停留 3 小時。入場須穿著上衣及鞋子。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.MIA14"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4949,6 +6243,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.DFW0",
           "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.DFW7"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4982,6 +6279,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.IAH1",
           "rule": "最多停留 3 小時。兒童須由成人陪同。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.IAH6"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -5030,6 +6330,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.PHX0",
           "rule": "限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊休閒服裝。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.PHX6"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -5062,6 +6365,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.LAS0",
           "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.LAS3"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -5102,6 +6408,10 @@ const cardLoungeGuide = {
           "source": "dp.YVR0",
           "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "06:30–翌日 01:30"
+        },
+        "vca": {
+          "source": "ca.YVR",
+          "rule": "請於 Visa Airport Companion 確認可用時段。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -5122,6 +6432,14 @@ const cardLoungeGuide = {
           "source": "mc.YYZ0",
           "rule": "最多停留 2 小時。加拿大國內線及赴美旅客無法使用。未滿 2 歲免費。",
           "window": "05:30–翌日 01:00"
+        },
+        "dc": {
+          "source": "diners.YYZ5",
+          "rule": "入場時段請查 Diners Club Travel Tools。"
+        },
+        "vca": {
+          "source": "ca.YYZ",
+          "rule": "請於 Visa Airport Companion 確認可用時段。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -5140,10 +6458,16 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.YUL1",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.YUL8"
+        },
+        "vca": {
+          "source": "ca.YUL"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "法航公告 05:00 開門，兩項會籍名錄均列 04:00，早班旅客請先向館方確認。15:30–18:30 限符合資格的法航、荷航旅客，其他時段兩航旅客優先。",
+      "warning": "法航公告 05:00 開門，Priority Pass、Mastercard 名錄均列 04:00，早班旅客請先向館方確認。15:30–18:30 限符合資格的法航、荷航旅客，其他時段兩航旅客優先。",
       "sources": [
         "yul.op"
       ]
@@ -5162,6 +6486,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.MEX0",
           "rule": "最多停留 4 小時。限 T1 出發旅客，每位持卡人可免費攜帶 1 名未滿 12 歲兒童。"
+        },
+        "dc": {
+          "source": "diners.MEX14"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -5180,9 +6507,42 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.GRU1",
           "rule": "最多停留 3 小時。限國際線，可能因客滿限制入場。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.GRU28"
         }
       },
       "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "GRU",
+      "terminal": "T3",
+      "name": "Visa Infinite Lounge",
+      "place": "國際線出境安檢及護照查驗後，往登機門方向左側",
+      "hours": "24 小時",
+      "features": "餐飲、Wi-Fi、淋浴",
+      "methods": {
+        "vac": {
+          "source": "vipVisa",
+          "rule": "限已開通國際交易的 Visa Infinite 正、附卡。限國際線起飛前 4 小時內入場，最多停留 3 小時。一般最多攜伴 3 人，未滿 6 歲由家長或監護人陪同免費。"
+        }
+      },
+      "note": "拉丁美洲及加勒比海地區發行的卡片（委內瑞拉除外）請在 Visa Airport Companion 取碼。其他地區發卡請洽現場櫃檯核卡、確認費用。T2 國際線旅客請預留往返時間。"
+    },
+    {
+      "code": "EZE",
+      "terminal": "A 航廈",
+      "name": "Sala VIP Visa Signature",
+      "place": "國際線出境護照查驗後，近 1 號登機門",
+      "hours": "依 Visa Airport Companion 顯示的預約時段",
+      "features": "休息區",
+      "methods": {
+        "vac": {
+          "source": "vipEze",
+          "terms": "vipEze",
+          "rule": "依阿根廷 Visa 公告，限合資格 Visa Signature 於起飛前 24 小時內使用。請提前 24 小時透過 App 預約，未預約者視現場名額入場。"
+        }
+      }
     },
     {
       "code": "CAI",
@@ -5216,6 +6576,9 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.JNB0",
           "rule": "限預定起飛前 4 小時內入場，提早入場須另付費。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.JOH"
         }
       },
       "features": "點心飲料、Wi-Fi",
