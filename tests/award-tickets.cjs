@@ -175,3 +175,60 @@ for (const [a,b] of [[7,12],[12,7]]) {
 }
 assert(stats.records >= 87 && stats.own >= 78 && stats.groups >= 340 && stats.visiblePairs >= 1490);
 console.log('PASS award ticket data and rendered selections', stats);
+
+// Configuration belongs with the fare, never in a separate route selector.
+const configLabel = /豪(?:華)?經濟?艙|[兩三四]艙等/;
+for (const [id, rec] of Object.entries(records)) {
+  for (const type of ['u','t']) {
+    for (const [label] of rec[type].chart?.options || []) assert.doesNotMatch(label, configLabel, id);
+    for (const rule of plans[id]?.[type] || []) {
+      for (const label of rule.bands || []) assert.doesNotMatch(label, configLabel, id);
+    }
+  }
+}
+// Each previously published fare must be present under its old URL, with
+// its original cabin condition. Also catch order changes in the source data.
+const raw = vm.runInNewContext(read('data.js') + ';awards');
+for (const id of ['BR','JX','DL']) {
+  const chart = records[id].u.chart;
+  const originals = raw[id].u.chart.options;
+  for (const [index,[label,rows]] of originals.entries()) {
+    const route = chart.routeIds.findIndex(ids => ids.includes(index));
+    assert.ok(route>=0,label);
+    for (const [source,target,amount] of rows) {
+      const row = chart.options[route][1].find(r=>r[0]===source && r[1]===target);
+      assert.ok(row,label);
+      const rates = run('cabinRates').get(row);
+      if (rates) {
+        const condition = label.includes('未設豪經艙') || label.includes('無豪經艙') ? '無豪經艙' :
+          label.match(/[兩四]艙等/)?.[0] || '有豪經艙';
+        assert.ok(rates.some(([c,v])=>c===condition && v===amount),label);
+      } else assert.equal(row[2],amount,label);
+    }
+  }
+}
+function upgrade(query, expected) {
+  const enter = app('?view=upgrade&airline=' + query);
+  assert.equal(enter('content().chart.options[route][0]'),expected);
+  const view = enter("$('#matrix').innerHTML");
+  html(view,query);
+  return view;
+}
+for (const i of [7,8]) {
+  const view = upgrade('BR&route='+i+'&direction=business&rbd=Q','歐洲');
+  assert.match(view,/無豪經艙<\/span>45,000.*有豪經艙<\/span>60,000/);
+  assert.equal(view.match(/<tr>/g).length,2);
+  assert.doesNotMatch(view,/35,000|50,000/);
+}
+const west = upgrade('BR&route=10&direction=business&rbd=M','美西等');
+assert.equal(west.match(/60,000/g).length,1);
+assert.doesNotMatch(west,/cabinRate/);
+assert.match(upgrade('BR&route=4&direction=business&rbd=Q','東南亞'),/15,000.*25,000/);
+assert.doesNotMatch(upgrade('BR&route=12','德里'),/25,000|豪經艙 U/);
+assert.match(upgrade('BR&route=3&direction=business&rbd=Q','中國大陸'),/15,000.*18,000/);
+assert.match(upgrade('JX&route=1&rbd=L','亞洲區內'),/兩艙等<\/span>18,000.*四艙等<\/span>10,000/);
+assert.match(upgrade('DL&route=2&direction=business','升等券 · Delta One 航班'),/無豪經艙/);
+assert.match(upgrade('DL&route=1&direction=into','升等券 · Delta One 航班'),/全球升等券/);
+for(const id of ['AF','KL']) assert.match(upgrade(id+'&route=0','洲際線'),/設有豪經艙/);
+assert.match(records.B7.u.chart.options[0][2],/未設豪經艙/);
+console.log('PASS grouped routes, original rates and previous links');

@@ -71,6 +71,30 @@ async function test() {
       await tap('#airList [data-id="SQ"]');
       assert.match(await page.innerText('#chosen'),/KrisFlyer/);
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth<=innerWidth));
+      // Pick a single region, compare rates, then return from ticket mode.
+      await page.goto(base+'awards/?airline=BR');
+      await page.selectOption('#routes',{label:'歐洲'});
+      assert.equal(await page.locator('#routes option').count(),9);
+      await tap('[data-dir="business"]');
+      await page.selectOption('#rbd','Q');
+      assert.equal(await page.locator('#matrix tbody tr').count(),1);
+      assert.equal(await page.locator('.cabinRate').count(),2);
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth<=innerWidth));
+      assert.equal(new URL(page.url()).searchParams.get('route'),'7');
+      await page.reload();
+      assert.equal(await page.inputValue('#rbd'),'Q');
+      await tap('[data-mode=t]');
+      await page.selectOption('#routes',{label:'亞洲與歐洲'});
+      assert.equal(await page.locator('.cabinRate').count(),0);
+      assert.match(await page.innerText('#matrix'),/豪(華經濟|經)艙/);
+      await tap('[data-mode=u]');
+      assert.equal(await page.inputValue('#rbd'),'Q');
+      assert.equal(await page.locator('.cabinRate').count(),2);
+      await page.selectOption('#routes',{label:'德里'});
+      assert.equal(await page.locator('[data-dir="into"]').count(),0);
+      assert.equal(new URL(page.url()).searchParams.get('route'),'12');
+      await page.reload();
+      assert.equal(await page.innerText('#routes option:checked'),'德里');
       console.log('PASS',width,height);
     }
     await page.setViewportSize({width:1366,height:850});

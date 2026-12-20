@@ -434,3 +434,12 @@ footer{border-top:1px solid var(--line)}
  .awardDock{position:static}
  html{scroll-padding-top:12px}
 }
+
+/* Keep each aircraft condition with its own rate even on narrow screens. */
+.upgradeGrid .cabinRate{display:block;line-height:1.45}
+.upgradeGrid .cabinRate+.cabinRate{border-top:1px solid #d9e4f1;margin-top:7px;padding-top:7px}
+.upgradeGrid .rateLabel{display:block;font-size:.8rem;font-weight:550;color:#4b6585;line-height:1.5}
+@container(min-width:585px){
+ .upgradeGrid .cabinRate{display:flex;align-items:center;justify-content:flex-end;gap:2px}
+ .upgradeGrid .rateLabel{margin-right:auto}
+}

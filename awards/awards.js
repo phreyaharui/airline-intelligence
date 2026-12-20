@@ -15,6 +15,71 @@ if(awards.GA?.routes){
  if(u.chart.firstGuide)u.guides={[upgrades.length]:u.chart.firstGuide};
  u.chart.options.unshift(...upgrades);
 }
+// Combine equivalent fares for display only. Keep the old route IDs as
+// aliases so saved links open the same market after the menus are merged.
+const cabinRates=new WeakMap();
+function groupCabinRoutes(id,label,filterBy,groups){
+ const p=awards[id].u,chart=p.chart,original=chart.options;
+ chart.label=label;
+ chart.filterBy=filterBy;
+ chart.routeIds=groups.map(([,ids])=>ids);
+ chart.options=groups.map(([name,ids,conditions,context,sourceIds=ids])=>{
+  const combined=new Map();
+  for(const [i,index] of sourceIds.entries()){
+   for(const [source,target,amount] of original[index][1]){
+    const key=JSON.stringify([source,target]);
+    if(!combined.has(key))combined.set(key,[source,target,amount]);
+    const row=combined.get(key);
+    if(conditions){
+     if(!cabinRates.has(row))cabinRates.set(row,[]);
+     cabinRates.get(row).push([conditions[i],amount]);
+    }
+   }
+  }
+  return [name,[...combined.values()],context??original[sourceIds[0]][2]];
+ });
+}
+const withoutPE='無豪經艙',withPE='有豪經艙';
+const noPEOnly='限未設豪經艙的航班。';
+const withPEOnly='限設有豪經艙的航班。';
+const brOptions=awards.BR.u.chart.options;
+groupCabinRoutes('BR','航線區間','region',[
+ ['東北亞（日本、韓國）',[0],null,noPEOnly],
+ ['港澳',[1],null,noPEOnly],
+ ['中國大陸',[2,3],[withoutPE,withPE]],
+ ['東南亞',[4,5],[withoutPE,withPE]],
+ // Delhi shares only the two-cabin rate. Keep the old link for the combined market.
+ ['德里',[12],null,noPEOnly,[4]],
+ ['大洋洲',[6],null,noPEOnly],
+ ['歐洲',[7,8],[withoutPE,withPE],'',[8,7]],
+ ['美西等',[9,10],[withoutPE,withPE],brOptions[10][2],[10,9]],
+ ['美東等',[11],null,withPEOnly+brOptions[11][2].replace(brOptions[7][2],'')]
+]);
+awards.BR.u.scope='每人每段，依當班實際銷售的艙等計算。';
+awards.BR.u.rows.push(['哩程直升商務艙',brOptions[7][2]]);
+groupCabinRoutes('JX','航線區間','region',[
+ ['亞洲區內',[0,1],['兩艙等','四艙等'],''],
+ ['亞洲與美洲、歐洲',[2],null,'適用於四艙等航班。']
+]);
+awards.JX.u.scope='每人每段限升一級，依當班座艙配置為準。';
+const dlOptions=awards.DL.u.chart.options;
+groupCabinRoutes('DL','升等方式','method',[
+ ['訂位中心 · 哩程升等',[0]],
+ ['升等券 · Delta One 航班',[1,2],[withPE,withoutPE],''],
+ ['升等券 · 美國國內線 Delta First',[3]]
+]);
+awards.DL.u.scope='限達美自營航班。';
+awards.DL.u.eligibility=['原票子艙等','升等券僅列公開運價，哩程升等另有航線限制。'];
+awards.DL.u.rows.push(['設有豪經艙的 Delta One 航班',dlOptions[1][2]],['未設豪經艙的 Delta One 航班',dlOptions[2][2]]);
+// Keep distinct geographic scopes and their original-ticket lookup indexes.
+for(const id of ['AF','KL','B7']){
+ for(const option of awards[id].u.chart.options){
+  const [area,config]=option[0].split(' · ');
+  if(!['設有豪經艙','未設豪經艙','兩艙等'].includes(config))continue;
+  option[0]=area;
+  option[2]=(config==='設有豪經艙'?withPEOnly:noPEOnly)+option[2];
+ }
+}
 const $=selector=>document.querySelector(selector);
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ic=name=>'<svg class="icon" aria-hidden="true"><use href="#'+name+'"/></svg>';
@@ -116,7 +181,9 @@ function positions(fromURL=false){
  mode=selected.awardMode? 't':preference;
  const c=content().chart,previous=saved.get(key());
  const requestedRoute=fromURL?params.get('route'):previous?.route;
- route=bounded(requestedRoute??c?.defaultRoute,c?.options.length);
+ const routeIndex=fromURL&&c?.routeIds&&requestedRoute!=null?
+  c.routeIds.findIndex(ids=>ids.includes(Number(requestedRoute))):requestedRoute;
+ route=bounded(routeIndex??c?.defaultRoute,c?.options.length);
  level=bounded(fromURL?params.get('level'):previous?.level,c?.levels?.length);
  booking=(fromURL?params.get('rbd'):previous?.booking)?.toUpperCase()||'';
  const wanted=fromURL?params.get('direction'):previous?.direction;
@@ -125,10 +192,11 @@ function positions(fromURL=false){
 function remember(){
  if(network==='own')saved.set(key(),{route,level,booking,direction});
  else saved.set(partnerKey(),{route,operator,direction,booking});
+ const publicRoute=network==='own'?content().chart?.routeIds?.[route]?.[0]??route:route;
  const url=new URL(location.href);
  url.searchParams.set('airline',selected.id);
  url.searchParams.set('view',mode==='u'?'upgrade':'ticket');
- for(const [k,v] of [['network',network==='own'?'':network],['partner',network==='own'?'':operator],['route',route],['level',level],['rbd',booking],['direction',direction]]){
+ for(const [k,v] of [['network',network==='own'?'':network],['partner',network==='own'?'':operator],['route',publicRoute],['level',level],['rbd',booking],['direction',direction]]){
   if(v||(k==='route'&&network==='own'&&content().chart?.zones))url.searchParams.set(k,String(v));else url.searchParams.delete(k);
  }
  history.replaceState(null,'',url);
@@ -501,7 +569,8 @@ function redemptionTable(p){
   refs.some(ref=>ref.appliesTo.includes(name)&&ref.codes.includes(booking))||
   (name.includes('各艙碼')&&rows.some(([other])=>other.startsWith(name.split(' ')[0]+' ')&&cabinInfo(other).codes.includes(booking)));
  const matrix=rows.filter(r=>!upgrade||((!direction||upgradeLeg(r)===direction)&&matchBooking(r)));
- const body=matrix.map(([name,...values])=>{
+ const body=matrix.map(row=>{
+  const [name,...values]=row;
   if(c?.compare){
    const dest=upgrade?values.shift():null;
    const origin=upgrade?cabin(name,booking).replace(/ (Standard|Flexi)<\/span>/,'<span class="plan">$1</span></span>'):esc(name);
@@ -516,7 +585,18 @@ function redemptionTable(p){
    });
    return '<tr><th scope="row">'+origin+target+'</th>'+cells.join('')+'</tr>';
   }
-  if(upgrade)return '<tr><th scope="row">'+cabin(name,booking)+'</th><td>'+cabin(values[0])+'</td><td class="'+(typeof band(values[1])==='number'?'miles':'price')+'">'+value(values[1])+'</td></tr>';
+  if(upgrade){
+   const rates=cabinRates.get(row);
+   const priceClass=typeof band(values[1])==='number'?'miles':'price';
+   // A premium cabin in the upgrade itself already identifies the configuration.
+   const showRates=rates&&(rates.length===1?
+    rates[0][0]!==withPE||!['into','from'].includes(upgradeLeg(row)):
+    rates.some(([,amount])=>amount!==values[1]));
+   const price=showRates?rates.map(([condition,amount])=>
+    '<span class="cabinRate"><span class="rateLabel">'+esc(condition)+'</span>'+value(amount)+'</span>'
+   ).join(''):value(values[1]);
+   return '<tr><th scope="row">'+cabin(name,booking)+'</th><td>'+cabin(values[0])+'</td><td class="'+priceClass+'">'+price+'</td></tr>';
+  }
   const code=c?p.rbd?.find(([s])=>s===name)?.[1]:null;
   const seat=!c?esc(name).replace(/ (Saver|Advantage|Classic|Upper Class)$/, '<span class="plan">$1</span>'):esc(name);
   return '<tr><th scope="row">'+seat+(code?'<span class="booking ticketCode">'+esc(code)+'</span>':'')+'</th>'+
