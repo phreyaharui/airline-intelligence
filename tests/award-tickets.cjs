@@ -129,6 +129,64 @@ const panel = query => {
   assert.equal(enter('mode'), 't');
   return enter("$('#panel').innerHTML + $('#matrix').innerHTML");
 };
+// The two legs can differ both in season and in the underlying price.
+{
+ const dated=app('?view=ticket&airline=KE');
+ const pick=(id,start,end)=>dated("route=awards["+JSON.stringify(id)+"].t.chart.options.findIndex(o=>o[3]?.from==="+JSON.stringify(start)+"&&o[3].to==="+JSON.stringify(end)+");route");
+ const use=id=>dated("preference='t';network='own';choose('"+id+"');route=0;level=0;tripFor(content().chart).byDate=true;draw()");
+ const day=(out,back='')=>{
+  for(const [id,value] of [['tripOut',out],['tripBack',back]])dated("$('#panel').onchange({target:"+JSON.stringify({id,value})+"})");
+  return dated("$('#matrix').innerHTML");
+ };
+ for(const [id,n] of [['KE',55],['6J',28],['HD',22],['VN',16]]){
+  use(id);
+  const c=records[id].t.chart;
+  assert.equal(c.options.length,n);
+  assert.equal(new Set(c.options.map(o=>o[0])).size,n);
+  for(const [i,[name,rows,,meta]] of c.options.entries()){
+   if(!meta)continue;
+   const other=c.options[meta.reverse];
+   assert.equal(other[3].reverse,i,name);
+   assert(c.season.calendars[meta.calendar],name);
+   assert.deepEqual(rows.map(r=>r[0]),other[1].map(r=>r[0]),name);
+   dated("route="+i+";draw()");
+   for(const x of [c.season.start,c.season.end]){
+    const result=day(x,x);
+    assert.match(result,/來回合計/);
+    assert.doesNotMatch(result,/undefined|NaN|—/);
+   }
+  }
+  dated("route=0");
+  assert.doesNotMatch(day('2026-12-25','2026-12-24'),/<table/);
+  assert.doesNotMatch(day('2026-12-24','2028-01-01'),/<table/);
+  assert.doesNotMatch(day('2026-11-31'),/<table/);
+ }
+ use('KE');
+ assert(pick('KE','東北亞（含台灣）','北美')>=0);
+ assert.match(day('2026-12-24','2026-12-26'),/去程 淡季 · 回程 旺季.*35,000.*52,500.*87,500.*62,500.*92,500.*155,000/);
+ assert.match(day('2027-12-25','2027-12-26'),/去程 淡季 · 回程 淡季/);
+ assert(pick('KE','東南亞／關島','西南亞')>=0);
+ assert.match(day('2027-01-15','2027-01-18'),/62,500.*60,000.*122,500/);
+ assert(pick('KE','韓國','韓國')>=0);
+ assert.match(day('2027-01-04'),/旺季.*7,500.*9,000/);
+ assert(pick('KE','北美','歐洲／中東')<0);
+ assert.equal(records.KE.t.chart.options.filter(o=>o[1].some(r=>r[0]==='豪華經濟艙')).length,2);
+ use('6J');
+ assert.match(day('2026-12-24','2026-12-25'),/旺季.*一般.*8,000.*6,000.*14,000/);
+ assert.match(day('2027-01-05','2027-01-06'),/淡季.*旺季.*5,000.*8,000.*13,000/);
+ assert(pick('6J','沖繩那霸','石垣')>=0);
+ assert.match(day('2027-02-05'),/4,500/);
+ use('HD');
+ assert.match(day('2026-12-17','2026-12-18'),/淡季.*旺季.*6,000.*9,000.*15,000/);
+ assert.doesNotMatch(day('2027-03-28'),/<table/);
+ use('VN');
+ assert.match(day('2026-12-24','2026-12-26'),/旺季.*一般.*24,000.*18,000.*42,000.*60,000.*50,000.*110,000/);
+ assert.doesNotMatch(day('2027-01-01'),/<table/);
+ assert.doesNotMatch(panel('VN&route=2'),/data-trip-date/);
+ assert.match(panel('VN&route=15&level=1'),/70,000.*150,000.*300,000/);
+ assert.match(panel('VN&route=10&level=0'),/35,000.*65,000.*90,000/);
+ console.log('PASS seasonal tickets, asymmetric fares, directional calendars, range limits');
+}
 // Live chart values are checked against airline publications separately.
 // These representative cases catch misrouted programmes and units.
 assert.match(panel('NH&partner=BR'), /11,500／21,500/);
@@ -209,6 +267,39 @@ for (const id of ['EK', 'EY']) {
 }
 assert.match(panel('JL&route=1'), /121,000/);
 assert.match(panel('JL&route=3'), /158,000/);
+// Published single-direction networks must never invent a reverse trip.
+{
+ for(const [id,n] of Object.entries({JL:42,MH:55,TG:73,TR:233,KQ:979,VJ:107,CZ:45,MF:15,MU:10,QF:10,JQ:10,AY:8,UX:7})){
+  const c=records[id].t.chart;
+  assert.equal(c.options.length,n,id);
+  assert.equal(new Set(c.options.map(([name,,,group])=>JSON.stringify([group,name]))).size,n,id);
+  if(c.groupLabel)assert(c.options.every(o=>o[3]?.trim()),id);
+  if(c.routes)assert(c.routes.legs.every(([a,b,...rates])=>c.routes.places[a]&&c.routes.places[b]&&rates.length===c.routes.classes.length&&rates.every(n=>n>0)),id);
+ }
+ const tr=app('?view=ticket&airline=TR');
+ const change=(r,id,value)=>r("$('#panel').onchange({target:"+JSON.stringify({id,value})+"})");
+ assert.match(tr("$('#matrix').innerHTML"),/6,500.*12,500/);
+ tr('history.replaceState=(_s,_t,url)=>{location.href=url.href}');
+ change(tr,'routeGroup','0');
+ assert.match(tr("$('#matrix').innerHTML"),/9,500.*15,000/);
+ assert.equal(new URL(tr('location.href')).searchParams.get('route'),'0');
+ assert.match(panel('JL&route=33'),/502,000.*淡季.*110,000.*平季.*125,000.*旺季.*140,000/);
+ assert.match(panel('MH'),/13,200.*36,000/);
+ assert.equal(records.PR.t.chart.options.length,32);
+ assert.match(panel('PR'),/9,500.*17,500/);
+ assert.match(panel('PR&route=2'),/9,500.*16,500.*17,500/);
+ assert.match(panel('PR&route=24'),/3,500.*5,500/);
+ assert.match(panel('VJ'),/台北桃園 TPE.*7,000/);
+ assert.match(panel('QF'),/9,200.*19,300/);
+ assert.match(panel('JQ'),/5,700.*14,500/);
+ const tg=app('?view=ticket&airline=TG&partner=NH');
+ assert.equal(tg('partnerRule().grid.length'),144);
+ assert.equal(tg("partnerRule().grid.flat().filter(r=>String(r[1]).includes('PDF')).length"),12);
+ change(tg,'routeGroup','120');
+ change(tg,'band','128');
+ assert.match(tg("$('#panel').innerHTML"),/PDF 42,500.*網頁 55,000/);
+ console.log('PASS grouped award routes, flight exceptions, zero route links and conflicting THAI charts');
+}
 assert.match(panel('JX&route=2'), /130,000/);
 assert.match(panel('JX&route=3'), /奧克蘭/);
 assert.match(panel('AF'), /Light、Standard 和 Flex/);
@@ -324,6 +415,45 @@ console.log('PASS grouped routes, original rates and previous links');
  assert.match(desktop('CX'),/依航班報價/);
 }
 
+// Do not apply the ticket chart's directional fares to cabin upgrades.
+{
+ const ke=app('?airline=KE&view=upgrade');
+ const change=(id,value)=>ke("$('#panel').onchange({target:"+JSON.stringify({id,value})+"});$('#panel').innerHTML");
+ assert.equal(ke('content().chart.options.length'),55);
+ const north=ke("content().chart.options.findIndex(o=>o[3].from==='北美'&&o[3].to==='韓國')");
+ assert(north>=0);
+ change('marketFrom',String(north));
+ assert.match(change('upgradeDate','2026-12-18'),/旺季.*60,000/);
+ assert.match(change('marketTo',String(ke('content().chart.options[route][3].reverse'))),/淡季.*40,000/);
+ assert.doesNotMatch(change('upgradeDate','2028-01-01'),/40,000|60,000/);
+ assert.match(change('upgradeDate',''),/data-level/);
+ for(const [id,n] of Object.entries({MH:9,QR:14,UL:193,PG:4,SA:4,MF:14}))assert.equal(records[id].u.chart.options.length,n,id);
+ const jal=records.JL.u.chart.options;
+ assert.equal(jal.length,14);
+ for(const [city,rates] of [['首爾',[9000,12000,12000]],['馬尼拉',[9000,12000,12000,25000]],['莫斯科',[15000,25000,25000]],['海參崴',[9000,12000,12000]]]){
+  const rows=jal.find(([name])=>name.endsWith(city))[1];
+  assert.deepEqual(Array.from(rows,r=>r[2]),rates,city);
+ }
+ for(const small of [false,true]){
+  const view=q=>app('?view=upgrade&airline='+q)('mobile.matches='+small+';draw();$("#panel").innerHTML');
+  assert.match(view('MH&rbd=Y'),/38,000.*30,000.*20,000/);
+  assert.match(view('MH&route=5&rbd=O'),/Promo.*50,000/);
+  assert.match(view('MH&route=8&cabin=business&rbd=Z'),/115,000/);
+  assert.match(view('QR&rbd=O'),/68,250.*136,500/);
+  assert.doesNotMatch(view('QR&rbd=W'),/68,250|136,500/);
+  assert.match(view('UL&rbd=N'),/38,500/);
+  assert.match(view('UL&route=1&rbd=O'),/19,800/);
+  assert.match(view('MF&route=13'),/14,000.*18,000/);
+  assert.match(view('PR'),/12,000/);
+  assert.doesNotMatch(view('PR'),/H\/M\/L|17,500|9,500/);
+  assert.match(view('PR&route=11'),/25,500.*30,000/);
+  assert.match(view('PR&route=31&cabin=premium&rbd=N'),/非 N9/);
+  assert.doesNotMatch(view('PR&route=31'),/12,000/);
+  assert.match(view('A3&rbd=U'),/不適用/);
+  assert.doesNotMatch(view('UX'),/單程 32,000/);
+ }
+ console.log('PASS upgrade seasons by origin, fare families, caps, exclusions and fare differences');
+}
 // United publishes a points table, not a conversion to MileagePlus miles.
 {
  const ua=app('?view=upgrade&airline=UA&rbd=W');

@@ -99,10 +99,25 @@ function marketControls(p){
  const c=p.chart;
  if(!c)return '';
  if(c.zones)return zonePickers(c);
- const regions=c.options.length>1?pickerHTML('routes',c.label,routesFor(p,''),route):
+ if(c.groupLabel)return groupedPickers(c);
+ const regions=c.useTicketMarkets?marketSelectors(c):c.options.length>1?pickerHTML('routes',c.label,routesFor(p,''),route):
   '<p class="singleRoute">'+esc(c.options[0][0])+'</p>';
  if(!c.levels)return regions;
- return regions+'<div class="leveled" role="group" aria-label="'+esc(c.levelLabel||'票種')+'">'+c.levels.map((label,i)=>
+ if(c.useTicketMarkets){
+  const {out}=tripFor(c),{start,end}=c.season;
+  const field='<div class="nhDates upgradeDate"><label>搭乘日期（選填）<input id="upgradeDate" type="date" min="'+start+'" max="'+end+'" value="'+esc(out)+'"></label>';
+  if(out){
+   const season=travelSeason(c.season,c.options[route][3].calendar,out);
+   if(season<0)return regions+field+'<span>請選 '+start+' 至 '+end+' 的日期，或清除日期後自行選季節。</span></div>';
+   level=season;
+   return regions+field+'<strong>'+esc(c.levels[level])+' · 依出發地及日期判定</strong></div>';
+  }
+  return regions+field+levelButtons(c)+'</div>';
+ }
+ return regions+levelButtons(c);
+}
+function levelButtons(c){
+ return '<div class="leveled" role="group" aria-label="'+esc(c.levelLabel||'票種')+'">'+c.levels.map((label,i)=>
   '<button type="button" data-level="'+i+'" aria-pressed="'+(i===level)+'">'+esc(label)+'</button>').join('')+'</div>';
 }
 function upgradeRates(row){
@@ -210,6 +225,11 @@ function upgradePanel(p,partner=false,prefix=''){
  const type=partner?'':'<div class="meta"><h3>'+esc(p.chart?.label&&!p.chart?.zones?p.chart.label:tableTitle(p,true,structured))+'</h3><span'+
   (p.pending?' class="pending"':'')+'>'+esc(p.type)+(p.pending?' · 待確認':'')+'</span></div>';
  const market=partner?(p.bands?pickerHTML('band',p.routeLabel,p.bands.map((v,i)=>[i,v]),route):''):marketControls(p);
+ if(!partner&&p.chart?.useTicketMarkets){
+  const c=p.chart,{out}=tripFor(c);
+  if(out&&travelSeason(c.season,c.options[route][3].calendar,out)<0)
+   return '<div class="upSearch">'+type+scope+market+'</div>'+sources(p.links);
+ }
  const note=p.chart?.options[route][2];
  const context=note?'<p class="upContext">'+line(note)+'</p>':'';
  const info=p.note?'<p class="upNote">'+ic('info')+'<span>'+line(p.note)+'</span></p>':'';
@@ -244,7 +264,7 @@ function renderUpgradeDialog(help){
   const structured=partner?partnerHasFares(p):!!(p.chart||p.rbd);
   const matched=structured&&selectedUpgradeRows(p,partner).size;
   const highlight=matched?'<p class="upLegend">藍底為目前查詢的原票'+(booking?'（'+esc(booking)+' 艙）':'')+'</p>':'';
-  const subtitle=[partner?p.bands?.[route]:p.chart?.options[route][0],p.chart?.levels?.[level],p.scope].filter(Boolean).join(' · ');
+  const subtitle=[p.chart?.groupLabel&&p.chart.options[route][3],partner?p.bands?.[route]:p.chart?.options[route][0],p.chart?.levels?.[level],p.scope].filter(Boolean).join(' · ');
   const checks=partner?[]:onlyUnique([...fareChecks(p).values()]);
   const limitations=checks.map(r=>'<p><b>'+esc(r.codes)+' · '+esc(r.status)+'</b>　'+line(r.note)+'</p>').join('');
   body=(subtitle?'<p>'+line(subtitle)+'</p>':'')+highlight+(partner?partnerMatrix(p):p.chart||p.rbd?redemptionTable(p):rules(p))+

@@ -1,4 +1,17 @@
 'use strict';
+// Expand only published pairs. Some awards have different prices or no
+// published fare in the other direction. Keep their original route indices.
+function expandRoutes({places,legs,classes}){
+ return legs.map(([from,to,...rates])=>{
+  const rows=rates.map((n,i)=>[].concat(classes[i],n));
+  return [places[to],rows,'',places[from]];
+ });
+}
+for(const {t,u} of Object.values(awards)){
+ for(const c of [t.chart,u?.chart]){
+  if(c?.routes)c.options.push(...expandRoutes(c.routes));
+ }
+}
 // Garuda publishes ticket and upgrade rates for the same one-way routes.
 // Keep the two views in sync, including routes in only one of the two PDFs.
 if(awards.GA?.routes){
@@ -103,6 +116,14 @@ const saved=new Map();
 // Values always run from the mileage account to the operating partner.
 // Programme aliases share rules, but never create missing reciprocal rights.
 const {programs,aliases,extra}=partnerData;
+for(const program of Object.values(programs)){
+ for(const rule of program.t){
+  if(!rule.routes?.legs)continue;
+  rule.options=expandRoutes(rule.routes);
+  rule.bands=rule.options.map(([to,,,from])=>from+' → '+to);
+  rule.grid=rule.options.map(option=>option[1]);
+ }
+}
 const sponsor=(id=selected.id)=>aliases[id]||id;
 const titles={own:'自家航班',same:'同聯盟',cross:'跨聯盟',other:'其他夥伴'};
 const allianceNames={star:'星空聯盟',sky:'天合聯盟',one:'寰宇一家'};
@@ -203,7 +224,7 @@ function remember(){
  url.searchParams.set('airline',selected.id);
  url.searchParams.set('view',mode==='u'?'upgrade':'ticket');
  for(const [k,v] of [['network',network==='own'?'':network],['partner',network==='own'?'':operator],['route',publicRoute],['level',level],['rbd',booking],['cabin',originCabin],['direction',direction]]){
-  if(v||(k==='route'&&network==='own'&&content().chart?.zones))url.searchParams.set(k,String(v));else url.searchParams.delete(k);
+  if(v||(k==='route'&&network==='own'&&(content().chart?.zones||content().chart?.defaultRoute)))url.searchParams.set(k,String(v));else url.searchParams.delete(k);
  }
  if(network==='own'&&content().chart?.ana&&nhSelection()[0]!==nhPair(route)[0])url.searchParams.set('nhFrom',String(nh.from));
  else url.searchParams.delete('nhFrom');
@@ -435,6 +456,92 @@ function changeSQRoute(index,focus){
  route=index;
  draw();remember();$(focus)?.focus({preventScroll:true});
 }
+// A market can use a different calendar or even a different fare on the return.
+// Keep each direction addressable by the existing route parameter.
+function expandMarkets(c,markets){
+ for(const [from,to,fare,out,back,returnFare=fare] of markets){
+  const i=c.options.length;
+  function add(a,b,key,calendar,reverse){
+   c.options.push([a===b?a+'國內線':a+' → '+b,c.fares[key],c.notes?.[key]||'',{from:a,to:b,calendar,reverse}]);
+  }
+  add(from,to,fare,out,from===to?i:i+1);
+  if(from!==to)add(to,from,c.useTicketMarkets?fare:returnFare,back,i);
+ }
+}
+for(const {t,u} of Object.values(awards)){
+ if(t.chart?.markets)expandMarkets(t.chart,t.chart.markets);
+ // Korean Air uses the same calendar and regions, but its upgrade rates
+ // are independent of the award-ticket chart in both directions.
+ if(u?.chart?.useTicketMarkets){
+  expandMarkets(u.chart,t.chart.markets);
+  u.chart.season=t.chart.season;
+ }
+}
+const seasonState=new WeakMap();
+function tripFor(c){
+ if(!seasonState.has(c))seasonState.set(c,{byDate:false,out:'',back:''});
+ return seasonState.get(c);
+}
+function marketSelectors(c){
+ const {from,to}=c.options[route][3];
+ const origins=[...new Set(c.options.map(o=>o[3].from))];
+ const choices=c.options.flatMap((o,i)=>o[3].from===from?[[i,o[3].to===from?from+'國內線':o[3].to]]:[]);
+ const select=(id,label,values,current)=>'<div><span class="zoneLabel">'+label+'</span>'+pickerHTML(id,label,values,current)+'</div>';
+ const fromList=origins.map(a=>{
+  // Preserve the destination if possible, otherwise reverse or use a valid pair.
+  const find=b=>c.options.findIndex(o=>o[3].from===a&&o[3].to===b);
+  const next=a===from?route:a!==to&&find(to)>=0?find(to):find(from)>=0?find(from):c.options.findIndex(o=>o[3].from===a);
+  return [next,a];
+ });
+ return '<div class="zonePickers nhZones">'+select('marketFrom','出發地',fromList,route)+
+  '<button type="button" id="marketSwap" aria-label="對調出發地與目的地"><span aria-hidden="true">⇄</span></button>'+
+  select('marketTo','目的地',choices,route)+'</div>';
+}
+function seasonControls(c){
+ const trip=tripFor(c),dates=!!c.options[route][3]?.calendar,active=dates&&trip.byDate;
+ const places=c.markets?marketSelectors(c):pickerHTML('routes',c.label,c.options.map(([name],i)=>[i,name]),route);
+ const tabs='<div class="leveled nhModes" role="group" aria-label="搭乘季節">'+
+  c.levels.map((s,i)=>'<button type="button" data-level="'+i+'" aria-pressed="'+(!active&&i===level)+'">'+esc(s)+'</button>').join('')+
+  (dates?'<button type="button" data-trip-date aria-pressed="'+active+'">依日期</button>':'')+'</div>';
+ const {start,end}=c.season;
+ const input=(id,label,value)=>'<label>'+label+'<input id="'+id+'" type="date" min="'+start+'" max="'+end+'" value="'+esc(value)+'"></label>';
+ const fields=active?'<div class="nhDates">'+input('tripOut','去程日期',trip.out)+input('tripBack','回程日期（選填）',trip.back)+'</div>':'';
+ return places+tabs+fields+'<div id="matrix" aria-live="polite"></div>';
+}
+// The default season only applies inside the published period.
+function travelSeason({start,end,normal,calendars},key,date){
+ const years=calendars[key];
+ if(!date||date<start||date>end||!years?.[date.slice(0,4)]||!/^\d{4}-\d{2}-\d{2}$/.test(date))return -1;
+ const day=new Date(date+'T00:00:00Z');
+ if(!Number.isFinite(day.getTime())||day.toISOString().slice(0,10)!==date)return -1;
+ const index=nhSeason({years},date);
+ return index<0?normal:index;
+}
+function travelTable(p){
+ const c=p.chart,trip=tripFor(c),{start,end}=c.season;
+ const [title,rows,note,leg]=c.options[route];
+ const [,returns,,reverse]=c.options[leg.reverse];
+ const {out,back}=trip;
+ const message=s=>'<p class="nhMessage">'+esc(s)+'</p>';
+ const limit=start+' 至 '+end;
+ if(!out)return message('請選去程日期，可加選回程試算同艙等總額。適用期間為 '+limit+'。');
+ const a=travelSeason(c.season,leg.calendar,out),b=travelSeason(c.season,reverse.calendar,back);
+ if(a<0||back&&b<0)return message('此航線僅能試算 '+limit+' 的搭乘日期，其他日期請查官網。');
+ if(back&&back<out)return message('回程日期不可早於去程日期。');
+ const prefix=note?'<p class="context">'+line(note)+'</p>':'';
+ const label='去程 '+c.levels[a]+(back?' · 回程 '+c.levels[b]:'')+'（哩）';
+ const columns=back?['艙等','去程','回程','來回合計']:['艙等','單程哩程'];
+ const body=rows.map(([name,prices])=>{
+  const one=prices[a],two=returns.find(r=>r[0]===name)?.[1][b];
+  const values=back?[one,two,two==null?null:one+two]:[one];
+  const code=p.rbd?.find(r=>r[0]===name)?.[1];
+  const tag=code?'<span class="booking ticketCode">'+esc(code)+'</span>':'';
+  return '<tr><th scope="row">'+esc(name)+tag+'</th>'+values.map(n=>'<td>'+(n==null?'—':n.toLocaleString('en-US'))+'</td>').join('')+'</tr>';
+ }).join('');
+ return prefix+'<p class="nhSummary">'+esc(label)+'</p><table class="amounts nhTotal w'+columns.length+'" aria-label="'+esc(title+' '+label)+'"><thead><tr>'+
+  columns.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+body+'</tbody></table>';
+}
+
 // ANA publishes one row per unordered zone pair. Preserve the two existing
 // route IDs and use the same price in either direction, including on reload.
 const nhChart=awards.NH.t.chart;
@@ -528,12 +635,25 @@ function distanceGuide(guide){
   '<details class="sample"><summary>查看計算範例'+ic('chevron')+'</summary>'+illustration+'</details>':illustration;
  return '<div class="fareGuide"><b>'+esc(title)+'</b>'+esc(description)+detail+'</div>';
 }
+// Selecting a new group always lands on a published route. Both controls
+// share the flat route index used by deep links, history and saved choices.
+function groupedPickers(c,partner=false){
+ const group=c.options[route][3],first=new Map(),choices=[];
+ c.options.forEach(([name,,,key],i)=>{
+  if(!first.has(key))first.set(key,i);
+  if(key===group)choices.push([i,name]);
+ });
+ const pick=(id,title,items,value)=>'<div><span class="zoneLabel">'+esc(title)+'</span>'+pickerHTML(id,title,items,value)+'</div>';
+ return '<div class="zonePickers routeGroups">'+pick('routeGroup',c.groupLabel,[...first].map(([key,i])=>[i,key]),first.get(group))+
+  pick(partner?'band':'routes',partner?c.routeLabel:c.label,choices,route)+'</div>';
+}
 // Whole tickets retain the published route and season selectors.
 function controls(p){
  if(p.chart?.ana)return nhControls();
+ if(p.chart?.season)return seasonControls(p.chart);
  const c=p.chart;
- const opts=routesFor(p,'');
- const destinations=c?.zones?zonePickers(c):opts.length>1?pickerHTML('routes',c.label,opts,route):'';
+ const destinations=c?.zones?zonePickers(c):c?.groupLabel?groupedPickers(c):
+  c?.options.length>1?pickerHTML('routes',c.label,routesFor(p,''),route):'';
  const group=c?.levelLabel||(selected.id==='CI'?'兌換級別':'搭乘季節');
  const levels=c?.levels?'<div class="leveled" role="group" aria-label="'+esc(group)+'">'+c.levels.map((label,i)=>'<button data-level="'+i+'" type="button" aria-pressed="'+(i===level)+'">'+esc(label)+'</button>').join('')+'</div>':'';
  const scope=c?.options.length===1?[p.scope,c.options[0][0]].filter(Boolean).join(' · '):p.scope;
@@ -628,7 +748,7 @@ function redemptionTable(p,subset=null){
   return '<tr><th scope="row">'+seat+(code?'<span class="booking ticketCode">'+esc(code)+'</span>':'')+'</th>'+
    values.map(v=>'<td>'+value(v)+'</td>').join('')+'</tr>';
  }).join('');
- const desc=[selected.zh,label,c?.levels?.[level],names[mode],c&&rows.some(r=>typeof band(r.at(-1))==='number')?'單位為'+(c.unit||'哩'):''].filter(Boolean).join(' ');
+ const desc=[selected.zh,c?.groupLabel&&c.options[route][3],label,c?.levels?.[level],names[mode],c&&rows.some(r=>typeof band(r.at(-1))==='number')?'單位為'+(c.unit||'哩'):''].filter(Boolean).join(' ');
  const style=split?'amounts compareGrid splitUpgrade':c?.compare?'amounts w3 compareGrid':upgrade?'upgradeGrid'+(c?'':' flexPrice'):'amounts w'+columns.length+(!c&&columns.length===3?' codePrice':'');
  const table='<table class="'+style+'" aria-label="'+esc(desc)+'"><thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody></table>';
  if(subset)return table;
@@ -637,6 +757,9 @@ function redemptionTable(p,subset=null){
 }
 function fillMatrix(){
  const p=content();
+ if(p.chart?.season&&p.chart.options[route][3]?.calendar&&tripFor(p.chart).byDate){
+  $('#matrix').innerHTML=travelTable(p);return;
+ }
  const dated=p.chart?.ana&&nh.byDate&&nhPair(route).includes(1);
  const note=p.chart?.ana&&!dated?'<p class="sourceNote">來回欄限同季節、同艙等。跨季請將去、回程單程哩程相加。</p>':'';
  $('#matrix').innerHTML=dated?nhDatedTable():redemptionTable(p)+note;
@@ -721,7 +844,7 @@ function drawPartner(){
   $('#panel').innerHTML=upgradePanel(p,true,top+aliased+who);
   return;
  }
- const filters=p.bands?pickerHTML('band',p.routeLabel,p.bands.map((v,i)=>[i,v]),route):'';
+ const filters=p.groupLabel?groupedPickers(p,true):p.bands?pickerHTML('band',p.routeLabel,p.bands.map((v,i)=>[i,v]),route):'';
  const note=p.note?'<p class="sourceNote">'+line(p.note)+'</p>':'';
  const tip='<p class="tip">'+ic('info')+'<span>須有開放給此計畫的獎勵機位，稅金及附加費另計。</span></p>';
  const hint=network==='cross'?'<details class="crossHelp"><summary>跨聯盟升等如何確認？'+ic('chevron')+'</summary><p>目前僅確認這組夥伴可兌換機票。購票前請向哩程計畫客服提供執飛航空、班號與原票訂位代碼，確認有無升等合作、所需哩程及可用機位。</p></details>':'';
@@ -796,15 +919,19 @@ $('#panel').onchange=e=>{
    if(!partnerDirections(partnerRule(),route).includes(direction))direction='';
    draw();remember();
    $('#operating')?.focus({preventScroll:true});
-  }else if(e.target.id==='band'){
+  }else if(e.target.id==='band'||e.target.id==='routeGroup'){
    route=Number(e.target.value);
    if(!partnerDirections(partnerRule(),route).includes(direction))direction='';
-   drawPartner();remember();$('#band')?.focus({preventScroll:true});
+   drawPartner();remember();$('#'+e.target.id)?.focus({preventScroll:true});
   }else if(e.target.id==='partnerCode'){
    booking=e.target.value;
    drawPartner();remember();$('#partnerCode')?.focus({preventScroll:true});
   }
   return;
+ }
+ if(e.target.id==='tripOut'||e.target.id==='tripBack'){
+  tripFor(content().chart)[e.target.id==='tripOut'?'out':'back']=e.target.value;
+  fillMatrix();return;
  }
  if(e.target.id==='nhFrom'||e.target.id==='nhTo'){
   changeNH(e.target.id,e.target.value);return;
@@ -818,7 +945,12 @@ $('#panel').onchange=e=>{
   changeSQRoute(e.target.id==='sqOrigin'?sqZoneIndex(v,to):sqZoneIndex(from,v),'#'+e.target.id);
   return;
  }
- if(e.target.id==='routes'){
+ if(e.target.id==='upgradeDate'){
+  const c=content().chart;
+  tripFor(c).out=e.target.value;
+  draw();remember();$('#upgradeDate')?.focus({preventScroll:true});return;
+ }
+ if(['routes','routeGroup','marketFrom','marketTo'].includes(e.target.id)){
   route=Number(e.target.value);
   if(mode==='u'&&content().chart.filterBy==='method')booking='';
  }else if(e.target.id==='rbd')booking=e.target.value;
@@ -833,6 +965,10 @@ $('#upgradeSheet').onclick=e=>{
  if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)e.target.close();
 };
 $('#panel').onclick=e=>{
+ if(e.target.closest('#marketSwap')){
+  route=content().chart.options[route][3].reverse;
+  draw();remember();$('#marketSwap').focus({preventScroll:true});return;
+ }
  if(e.target.closest('#nhSwap')){changeNH('nhSwap');return}
  const sq=e.target.closest('[data-sq],#sqSwap');
  if(sq){
@@ -844,11 +980,15 @@ $('#panel').onclick=e=>{
   }
   return;
  }
- const action=e.target.closest('[data-origin],[data-code],[data-level],[data-up-help],[data-up-table],[data-nh-date]');
+ const action=e.target.closest('[data-origin],[data-code],[data-level],[data-up-help],[data-up-table],[data-nh-date],[data-trip-date]');
  if(!action)return;
  const data=action.dataset;
  if('upHelp' in data||'upTable' in data){openUpgradeDialog('upHelp' in data);return}
  if(action.getAttribute('aria-pressed')==='true')return;
+ if('tripDate' in data){
+  tripFor(content().chart).byDate=true;draw();
+  $('#tripOut').focus({preventScroll:true});return;
+ }
  if('nhDate' in data){
   nh.byDate=true;draw();
   $('#nhOut').focus({preventScroll:true});
@@ -859,6 +999,11 @@ $('#panel').onclick=e=>{
  else if('code' in data){booking=data.code;focus='[data-code]'}
  else{
   if(network==='own'&&content().chart?.ana)nh.byDate=false;
+  if(network==='own'&&content().chart?.season){
+   const trip=tripFor(content().chart);
+   trip.byDate=false;
+   if(mode==='u')trip.out='';
+  }
   level=Number(data.level);focus='[data-level]';
  }
  draw();remember();
