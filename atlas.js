@@ -51,6 +51,13 @@ let memberView=requested==='cross'||params.get('view')==='cross'?'cross':
 let creditTarget='';
 const expandedGroups=new Set();
 let showMemberBags=params.get('view')==='member';
+const bagCabins={all:'代表票價',premium:'豪華經濟艙',business:'商務艙',first:'頭等艙',special:'特色票種'};
+// Preserve the chosen tab when a temporary search for a different cabin is cleared.
+const cabinNames={premium:/豪華經濟艙|豪經艙?|優選經濟艙|特選經濟艙|premium economy/i,business:/商務艙|公務艙|business class/i,first:/頭等艙|first class/i,special:/特色票種/i};
+const requestedCabin=text=>Object.keys(cabinNames).find(key=>cabinNames[key].test(text));
+let selectedCabin=Object.hasOwn(bagCabins,params.get('cabin'))?params.get('cabin'):'all';
+let bagCabin=selectedCabin;
+const comparingCabin=()=>topic===1&&!showMemberBags&&bagCabin!=='all';
 const closed=new Set();
 const terms=s=>s.normalize('NFKC').replaceAll('臺','台').replaceAll('托運','託運').replaceAll('公斤','kg').replaceAll('星盟金卡','星空聯盟金卡').replace(/star alliance gold/gi,'星空聯盟金卡').toLowerCase().replace(/(\d)\s*kg/g,'$1kg').trim();
 const collator=new Intl.Collator('zh-Hant-TW');
@@ -62,7 +69,7 @@ function menuItem(g){
 $('#menu').innerHTML=menuItem(groups[0])+'<h3>三大航空聯盟</h3>'+groups.slice(1,4).map(menuItem).join('')+'<h3>其他分類</h3>'+groups.slice(4).map(menuItem).join('');
 let optionKey='';
 function options(){
- const available=brandScope()?archivedBrands:activeList();
+ const available=brandScope()?archivedBrands:topic===1&&!showMemberBags?bagCarriers:activeList();
  const key=[section,topic,brandView,available.length,compact?.matches].join('/');
  if(optionKey===key)return;
  optionKey=key;
@@ -643,7 +650,7 @@ function brandIntro(content){
 }
 // Filters reveal matching rows immediately. Each topic keeps its own manual expansions.
 function revealMatches(){
- return !!(input.value.trim()||sel.value||airport||(creditMode()&&creditTarget)||(compact?.matches&&brandScope()));
+ return !!(comparingCabin()||input.value.trim()||sel.value||airport||(creditMode()&&creditTarget)||(compact?.matches&&brandScope()));
 }
 function familyKey(id){
  return [topic,topic===0?memberView:'',id].join('/');
@@ -655,7 +662,7 @@ function familyOpen(id){
 
 const brandScope=()=>topic===3&&brandView==='past';
 const activeList=()=>topic===3?directoryBrands:
-  topic===1?(showMemberBags?memberBagCarriers:bagCarriers):topic===2?loungeCarriers:
+  topic===1?(showMemberBags?memberBagCarriers:comparingCabin()?bagCarriers.filter(a=>cabinBags[a.id]?.[bagCabin]):bagCarriers):topic===2?loungeCarriers:
   creditMode()?creditCarriers:
   topic===0&&memberView==='program'&&!queryInfo().award?programCarriers:serviceCarriers;
 const mainPort=a=>a.category?a.port:[a.port,a.airport].filter(Boolean).join(' · ');
@@ -669,6 +676,14 @@ for(const a of directoryBrands){
   terms([...note.summary,note.memberBags?.scope,...(note.memberBags?.rows.flat()||[]),note.memberBags?.note,'行李額度 手提行李 託運行李 baggage carry-on'].join(' ')),
   terms([note.label,note.access,note.guest,...roomList(a.id).map(roomTerms),'貴賓室 攜伴 lounge'].join(' '))
  ]);
+}
+// Only ticket data belong in the cabin filter. Lounge eligibility and upgrades
+// often mention cabins for which the carrier has no published baggage entry.
+
+for(const [id,byCabin] of Object.entries(cabinBags)){
+ const names=Object.entries(byCabin).map(([key,row])=>[bagCabins[key],...row].join(' '));
+ const words=terms(names.join(' '));
+ travelTerms.get(id)[1]+=' '+words;
 }
 const stationCarriers=new Set(loungeCarriers.flatMap(identityFields));
 // Prefer an airline's own abbreviation over the same text in a partner's aliases.
@@ -863,7 +878,7 @@ function directBrand(q){
 function serviceRows(){
  const raw=queryInfo().q,geo=sel.value;
  const station=topic===2?matchAirport(raw):null;
- const q=station?.rest??raw;
+ const q=comparingCabin()?raw.replace(cabinNames[bagCabin],' ').replace(/\bbaggage\b/gi,' ').trim():(station?.rest??raw);
  const pool=topic===1||topic===2?activeList():serviceCarriers;
  const base=pool.filter(a=>matchGroup(a,section)&&(!geo||a.country.split('／').includes(geo))&&
   (topic!==2||!airport||stationCodes(a.id).includes(airport)));
@@ -881,6 +896,16 @@ function serviceRows(){
  }
  if(q.startsWith('the ')&&pool.some(a=>travelTerms.get(a.id)[2].includes(q)))return base.filter(a=>travelTerms.get(a.id)[2].includes(q));
  const byIdentity=a=>identityFields(a).includes(q)||terms(a.airport||'')===q||a.country.split('／').some(country=>terms(country)===q);
+ if(comparingCabin()){
+  // A carrier outside this cabin must not become a substring match, e.g. IT in United.
+  const exact=bagCarriers.find(a=>terms(a.code)===q||terms(a.icao||'')===q);
+  if(exact)return base.filter(a=>a===exact);
+  if(bagCarriers.some(byIdentity))return base.filter(byIdentity);
+  return base.filter(a=>{
+   const searchable=travelTerms.get(a.id)[0]+' '+terms(cabinBags[a.id][bagCabin].join(' '));
+   return q.split(/\s+/).every(word=>searchable.includes(word));
+  });
+ }
  if(pool.some(byIdentity))return base.filter(byIdentity);
  const exactProgram=base.filter(a=>terms(a.program?.name||'')===q);
  if(exactProgram.length)return exactProgram;
@@ -917,9 +942,16 @@ function bagText(value){
 const memberBagGuide='「+」是額外額度，「共」已含機票原有額度。計重與計件依航線擇一，兩者不可相加。';
 function bagViews(){
  const tab=(key,label,on)=>'<button type="button" data-bagview="'+key+'" aria-pressed="'+on+'">'+label+'</button>';
- return topicControls('<div class="bagSwitch" role="group" aria-label="行李比較方式">'+
+ const controls=topicControls('<div class="bagSwitch" role="group" aria-label="行李比較方式">'+
   tab('ticket','機票行李',!showMemberBags)+tab('member','會員行李',showMemberBags)+'</div>',
-  showMemberBags?memberBagGuide:'各列採代表票價或航線。點航空公司查看適用條件與來源。');
+  showMemberBags?memberBagGuide:'');
+ if(showMemberBags)return controls;
+ const choices=Object.entries(bagCabins).map(([key,name])=>
+  '<button type="button" data-cabin="'+key+'" aria-label="'+name+'" aria-pressed="'+(bagCabin===key)+'">'+
+  (key==='premium'?'豪經艙':name)+'</button>').join('');
+ const hint=bagCabin==='all'?'先顯示各家經濟艙或基本票價。切換艙等比較額度，點航空公司查看細節。':
+  '只列已收錄的'+bagCabins[bagCabin]+'範例。件數 × 每件限重，會員加額另計。';
+ return controls+'<div class="cabinFilter" role="group" aria-label="選擇機票艙等">'+choices+'</div><p class="topicHint">'+hint+'</p>';
 }
 function gradeIndex(a,label){
  const names=tierScheme(a).cards.map(c=>c.name);
@@ -973,12 +1005,16 @@ function baggageList(list,group){
  const cell=(heading,amount,detail)=>'<td><span class="narrowLabel" aria-hidden="true">'+heading+'</span>'+
   '<b>'+bagText(amount)+'</b><small>'+bagText(detail)+'</small></td>';
  const body=list.map(a=>{
-  const v=travel[a.id]||serviceNotes[a.id], [scope,hand,handInfo,hold,holdInfo]=v.summary;
-  const warning=v.warning?'<span class="bagAlert">'+esc(v.warning)+'</span>':'';
+  const v=travel[a.id]||serviceNotes[a.id];
+  const selected=cabinBags[a.id]?.[bagCabin];
+  const [scope,hand,handInfo,hold,holdInfo]=selected?
+   [bagCabins[bagCabin]+'・'+selected[0],selected[1],'',selected[2],'']:v.summary;
+  const warning=!selected&&v.warning?'<span class="bagAlert">'+esc(v.warning)+'</span>':'';
   return '<tr data-code="'+a.id+'"><th scope="row">'+
    '<button type="button" class="bagAirline" aria-describedby="route-'+a.id+'" aria-haspopup="dialog" aria-label="查看'+esc(a.zh)+'行李額度">'+
    indexMark(a)+'<span class="bagIdentity"><span class="bagTitle">'+esc(a.zh)+' <span class="bagCode">'+esc(a.code)+'</span></span>'+
    '<span class="bagRoute" id="route-'+a.id+'">'+esc(scope)+'</span></span><span class="open">'+icon('add')+'</span></button>'+warning+
+   (selected?.[3]?'<small class="fareCondition">'+esc(selected[3])+'</small>':'')+
    '</th>'+cell(carry,hand,handInfo)+cell(checked,hold,holdInfo)+'</tr>';
  }).join('');
  return '<table class="bagCompare" aria-label="'+esc(group.name)+'行李額度比較"><thead><tr>'+
@@ -1096,6 +1132,7 @@ function groupIntro(group){
  return compact?.matches?'<details class="groupNote"><summary>關於'+group.name+icon('down')+'</summary>'+intro+'</details>':intro;
 }
 function render(){
+ bagCabin=topic===1&&!showMemberBags?(requestedCabin(input.value)||selectedCabin):'all';
  options();
  const menuSource=topic===3?directoryBrands:activeList();
  document.querySelectorAll('[data-group]').forEach(b=>{
@@ -1132,7 +1169,9 @@ function render(){
  if(topic===0)content=(award&&rows.length?'<div class="awardIntro">選擇航空公司查看'+(award==='ticket'?'免費票兌換':'座艙升等')+'規則</div>':membershipViews())+content;
  if(topic===3)content=brandViews()+(content||'<div class="empty"><b>這個範圍內沒有符合的品牌</b><p>圖鑑選列主要區域與國際客運航空，可改用航空公司名稱或代碼查詢。</p><button type="button" id="showAll">顯示全部航空公司</button></div>');
  if(topic===0&&!creditMode()&&!rows.length)content+='<div class="empty"><b>沒有符合條件的會員資料</b><button type="button" data-browse>查詢品牌介紹</button></div>';
- if(topic===1&&!rows.length)content+='<div class="empty"><b>沒有符合條件的行李資料</b><button type="button" data-browse>查詢品牌介紹</button></div>';
+ if(topic===1&&!rows.length)content+=comparingCabin()?
+  '<div class="empty"><b>目前範圍尚未收錄這個艙等的行李資料</b><p>未列出不代表航空公司沒有提供此艙等。</p><button type="button" data-cabin="all">查看代表票價</button></div>':
+  '<div class="empty"><b>沒有符合條件的行李資料</b><button type="button" data-browse>查詢品牌介紹</button></div>';
  $('#groups').dataset.glance=String(showRoster);
  $('#groups').innerHTML=content||'<div class="empty"><b>這個範圍內沒有符合的航空公司</b><p>可改用會員計畫、航空公司名稱或代碼，也可以清除分類限制。</p><button type="button" id="showAll">顯示全部航空公司</button></div>';
 }
@@ -1212,6 +1251,15 @@ $('#groups').addEventListener('click',e=>{
   $('#groups [data-memberview][aria-pressed=true]')?.focus({preventScroll:true});
   return;
  }
+ const cabin=e.target.closest('[data-cabin]');
+ if(cabin){
+  const typed=requestedCabin(input.value);
+  if(typed)input.value=input.value.replace(cabinNames[typed],' ').replace(/\s+/g,' ').trim();
+  selectedCabin=cabin.dataset.cabin;
+  render();
+  $('#groups [data-cabin][aria-pressed=true]')?.focus({preventScroll:true});
+  return;
+ }
  const view=e.target.closest('[data-bagview]');
  if(view){
   showMemberBags=view.dataset.bagview==='member';
@@ -1226,7 +1274,7 @@ $('#groups').addEventListener('click',e=>{
   else el.open?closed.add(id):closed.delete(id);
  }else if(e.target.closest('#showAll'))choose('all')
 });
-$('#active').addEventListener('click',e=>{if(e.target.closest('#clearConditions'))setConditions('all',true);else if(e.target.closest('#reset')){choose('all');input.focus({preventScroll:true})}});
+$('#active').addEventListener('click',e=>{if(e.target.closest('#clearConditions'))setConditions('all',true);else if(e.target.closest('#reset')){if(comparingCabin())selectedCabin='all';choose('all');input.focus({preventScroll:true})}});
 $('#clear').onclick=()=>{input.value='';selectedAirport='';render();input.focus()};
 input.oninput=()=>{
  const {q,intent,member,upgrades,cross}=queryInfo();
@@ -1279,6 +1327,7 @@ input.oninput=()=>{
   else if(serviceCarriers.some(a=>travelTerms.get(a.id)[0].includes(q)))topic=0;
  }
  if(member)showMemberBags=true;
+ else if(topic===1&&requestedCabin(q))showMemberBags=false;
  else if(intent===1&&/(手提|託運|機票)行李/.test(terms(input.value)))showMemberBags=false;
  render();
 };
@@ -1457,17 +1506,36 @@ function bagSection(symbol,title,matrix,note,exception){
   benefitsTable(matrix,title,bagText)+(note?'<p class="tip">'+bagText(note)+'</p>':'')+
   benefitsTable(exception,'特定航段託運額度',bagText)+'</section>';
 }
+function cabinComparison(id){
+ const rows=Object.entries(cabinBags[id]||{});
+ if(!rows.length)return '';
+ const [market,hand,,hold,holdDetail]=(travel[id]||serviceNotes[id]).summary;
+ const shortHold=/^[0-9]+(?: 或 [0-9]+|–[0-9]+)? 件$/.test(hold)&&holdDetail.match(/每件(?:限)? ?(\d+) kg/);
+ const base=['all',[market,hand,shortHold?hold+'，每件 '+shortHold[1]+' kg':hold]];
+ const content=[...rows,base].map(([key,[scope,hand,checked,note]])=>{
+  const active=comparingCabin()&&key===bagCabin;
+  return '<tr'+(active?' class="chosenFare"':'')+'><th scope="row">'+bagCabins[key]+'<small>'+esc(scope)+'</small></th>'+
+   '<td>'+bagText(hand)+'</td><td>'+bagText(checked)+'</td></tr>'+
+   (note?'<tr class="fareNote"><td colspan="3">'+esc(note)+'</td></tr>':'');
+ }).join('');
+ return '<section class="bagSection cabinComparison"><h3>'+icon('case')+'各艙等機票行李</h3>'+
+  '<div class="criteria"><table aria-label="各艙等機票行李"><thead><tr><th scope="col">艙等與航線</th><th scope="col">手提行李</th><th scope="col">免費託運</th></tr></thead><tbody>'+
+  content+'</tbody></table></div><p class="tip">「2 × 23 kg」指 2 件、每件限 23 kg。表內未含會員加額，請依航線與實際票種核對。</p></section>';
+}
 function bags(a,memberFirst=false){
  const note=serviceNotes[a.id];
  const member=memberBagsFor(a.id)?'<section class="bagSection statusBlock"><h3>'+icon('card')+'會員行李額度</h3>'+memberBagTable(a)+'</section>':'';
- const details=general=>'<article class="travelInfo baggage">'+(memberFirst?member+general:general+member);
+ const comparison=cabinComparison(a.id);
+ const details=general=>'<article class="travelInfo baggage">'+(memberFirst?member:'')+comparison+
+  (comparison?'<h3 class="fareSubhead">代表票價與適用條件</h3>':'')+general+(memberFirst?'':member);
+ const cabinLinks=cabinBagSources[a.id]||[];
  if(note){
   const [scope,hand,handInfo,hold,holdInfo]=note.summary;
   const general='<div class="scope">'+esc(scope)+'</div>'+
    (note.warning?'<p class="review">'+esc(note.warning)+'</p>':'')+
    bagSection('carry','手提行李',[['額度','適用條件'],[hand,handInfo]])+
    bagSection('case','託運行李',[['額度','適用條件'],[hold,holdInfo]]);
-  const sources=[...new Map([...note.bagSources,...(note.memberBags?.sources||[])].map(x=>[x[1],x])).values()];
+  const sources=[...new Map([...note.bagSources,...cabinLinks,...(note.memberBags?.sources||[])].map(x=>[x[1],x])).values()];
   return details(general)+'<p class="travelNote">以票面航段和票價為準。共掛航班另查實際承運航空公司的手提規定。</p></article>'+travelLinks(sources);
  }
  const v=travel[a.id];
@@ -1475,7 +1543,7 @@ function bags(a,memberFirst=false){
  const general='<div class="scope">'+esc(v.scope)+'</div>'+
   (v.warning?'<p class="review">'+esc(v.warning)+'</p>':'')+
   bagSection('carry','手提行李',carry,v.cabinNote)+bagSection('case','託運行李',v.table,v.checked,v.exception);
- const links=[...new Map([...v.bagSources,...v.memberBags.sources].map(x=>[x[1],x])).values()];
+ const links=[...new Map([...v.bagSources,...cabinLinks,...v.memberBags.sources].map(x=>[x[1],x])).values()];
  return details(general)+
   '<p class="travelNote">'+(v.table.flat().some(value=>value.includes(' × '))?'計件制以「件數 × 每件限重」表示。':'')+
   '聯程或共掛班號請核對電子機票的託運額度，手提行李另查實際承運航空公司的規定。</p></article>'+travelLinks(links);

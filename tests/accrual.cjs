@@ -358,3 +358,50 @@ for (const id of run('profileById.keys()')) {
 }
 console.log('PASS', rules.length, 'directions,', operators.size, 'operators,',
   programs.size, 'programmes,', run('profileById.size'), 'profiles');
+
+// Cabin comparison should use the ticket, not lounge text, upgrades or elite bonuses.
+{
+  const {run, html} = app();
+  const ids = Array.from(run('bagCarriers.map(a=>a.id)'));
+  const entries = run('cabinBags');
+  const totals = {};
+  run("topic=1;showMemberBags=false;choose('all')");
+  assert.equal(run('findRows().length'), ids.length);
+  for (const [id, cabins] of Object.entries(entries)) {
+    assert.ok(ids.includes(id), id);
+    const detail = run('bags(profileById.get(' + JSON.stringify(id) + '))');
+    assert.match(detail, /class="bagSection cabinComparison"/);
+    assert.doesNotMatch(detail, /undefined|NaN|\[object Object\]/);
+    assert.ok(run('cabinBagSources['+JSON.stringify(id)+']?.every(([name,url])=>name && sourceAddress(url)) ?? true'));
+    for (const [key, row] of Object.entries(cabins)) {
+      assert.ok(['premium','business','first','special'].includes(key), id);
+      assert.ok(row.length >= 3 && row.length <= 4 && row.every(v=>typeof v==='string' && v.trim()), id);
+      totals[key] = (totals[key] || 0) + 1;
+      for (const value of row.slice(1,3)) assert.ok(detail.includes(run('bagText('+JSON.stringify(value)+')')), id);
+    }
+  }
+  for (const [cabin, count] of Object.entries(totals)) {
+    run('selectedCabin='+JSON.stringify(cabin)+';render()');
+    const selected = Array.from(run('findRows().map(a=>a.id)'));
+    assert.equal(selected.length, count, cabin);
+    assert.equal((html().match(/<tr data-code=/g)||[]).length, count, cabin);
+    for (const id of selected) {
+      const row = html().split('<tr data-code="'+id+'">')[1].split('</tr>')[0];
+      for (const value of entries[id][cabin].slice(1,3)) assert.ok(row.includes(run('bagText('+JSON.stringify(value)+')')), id);
+    }
+  }
+  for (const [q, id, expected] of [['國泰商務艙行李','CX','2 × 32 kg'],['全日空豪經艙','NH','2 × 23 kg'],
+      ['CI 豪經','CI','2 × 28 kg'],['SQ business class','SQ','40 kg'],['JX 頭等艙','JX','3 × 32 kg'],
+      ['HX 商務艙','HX','15 kg'],['南航豪經艙','CZ','1 × 32 kg'],['9G 商務艙','9G','2 × 23 kg']]) {
+    run('input.value='+JSON.stringify(q)+';input.oninput()');
+    assert.deepEqual(Array.from(run('findRows().map(a=>a.id)')), [id], q);
+    assert.ok(html().replaceAll('&nbsp;',' ').includes(expected), q);
+  }
+  run("input.value='IT 豪經艙';input.oninput()");
+  assert.equal(run('findRows().length'), 0);
+  assert.match(html(), /查看代表票價/);
+  run("input.value='';showMemberBags=true;render()");
+  assert.equal(run('findRows().length'), run('memberBagCarriers.length'));
+  assert.doesNotMatch(html(), /class="cabinFilter"/);
+  console.log('PASS', ids.length, 'ticket profiles,', Object.keys(entries).length, 'with cabin comparisons', totals);
+}

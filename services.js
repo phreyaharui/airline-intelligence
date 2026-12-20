@@ -1677,3 +1677,585 @@ const serviceNotes = {
   ]
  }
 };
+
+// Published fare examples, reviewed 2026-12-20. Only sold cabin products belong here,
+// not extra-legroom seats or elite allowances. Each entry is scoped independently:
+// [market or fare, carry-on, free checked allowance, optional qualifications].
+const cabinBags = {
+  "BR": {
+    premium: ["自營國際線・一般個人票","1 × 7 kg","2 × 23 kg","另可帶 1 件個人物品。"],
+    business: ["皇璽桂冠艙、桂冠艙、商務艙・自營國際線","2 × 7 kg","2 × 32 kg","一般個人票。另可帶 1 件個人物品。"]
+  },
+  "CI": {
+    premium: ["自營國際線・一般個人票","1 × 7 kg","2 × 28 kg","另可帶 1 件個人物品。"],
+    business: ["自營國際線・一般個人票","2 × 7 kg","2 × 32 kg","另可帶 1 件個人物品。"]
+  },
+  "JX": {
+    premium: ["自營國際線・一般個人票","1 × 7 kg","2 × 23 kg","另可帶 1 件個人物品。"],
+    business: ["自營國際線・一般個人票","2 件共 14 kg","2 × 32 kg","手提單件限 10 kg，另可帶 1 件個人物品。"],
+    first: ["自營國際線・一般個人票","2 件共 14 kg","3 × 32 kg","手提單件限 10 kg，另可帶 1 件個人物品。"]
+  },
+  "NH": {
+    premium: ["台灣出發往美國、加拿大或拉丁美洲","合計 10 kg","2 × 23 kg","手提 1 件及個人物品 1 件。台日線票價表未列豪經艙。"],
+    business: ["台灣出發往日本、美國、加拿大或拉丁美洲","合計 10 kg","2 × 32 kg","手提 1 件及個人物品 1 件。其他市場請另查票價。"],
+    first: ["台灣出發往美國、加拿大或拉丁美洲","合計 10 kg","3 × 32 kg","手提 1 件及個人物品 1 件。限有提供頭等艙的航段。"]
+  },
+  "JL": {
+    premium: ["日航自營國際線","合計 10 kg","2 × 23 kg","手提 1 件及個人物品 1 件。"],
+    business: ["日航自營國際線","合計 10 kg","3 × 32 kg","手提 1 件及個人物品 1 件。"],
+    first: ["日航自營國際線","合計 10 kg","3 × 32 kg","手提 1 件及個人物品 1 件。"]
+  },
+  "NU": {
+    premium: ["桃園往返沖繩那霸","合計 10 kg","2 × 23 kg","含個人物品。限此國際航線。"]
+  },
+  "CX": {
+    premium: ["特選經濟艙・台灣往返香港","合計 7 kg","2 × 23 kg","手提 1 件及小型物品 1 件。限有銷售此艙等的班次。"],
+    business: ["台灣往返香港","合計 10 kg","2 × 32 kg","手提 1 件及小型物品 1 件。"],
+    first: ["台北經香港往倫敦・頭等艙票","合計 15 kg","3 × 32 kg","手提 1 件及小型物品 1 件。混艙行程請逐段確認。"]
+  },
+  "SQ": {
+    premium: ["優選經濟艙・計重制航線","1 × 7 kg","總重 35 kg","美加線改採計件制，2 × 23 kg。"],
+    business: ["計重制航線","2 × 7 kg","總重 40 kg","美加線改採計件制，2 × 32 kg。"],
+    first: ["套房及頭等艙・計重制航線","2 × 7 kg","總重 50 kg","美加線改採計件制，2 × 32 kg。"]
+  },
+  "KE": {
+    premium: ["國際線・美洲航線除外","合計 10 kg","1 × 23 kg","手提 1 件及個人物品 1 件。"],
+    business: ["Prestige・國際線（美洲除外）","2 件共 18 kg","2 × 32 kg"],
+    first: ["國際線・美洲航線除外","2 件共 18 kg","3 × 32 kg"]
+  },
+  "TG": {
+    premium: ["國際線計件制・Premium Economy","1 × 7 kg","2 × 23 kg","Premium Economy Plus 的託運為 2 × 32 kg。手提採一般旅客規則。"],
+    business: ["Royal Silk・國際線計件制","1 × 7 kg","2 × 32 kg","含哩程兌換票。泰國國內線為 1 × 32 kg。"],
+    first: ["Royal First・國際線計件制","1 × 7 kg","3 × 32 kg","哩程兌換票為 2 × 32 kg。"]
+  },
+  "VN": {
+    premium: ["台灣往返越南・提供豪經艙的航班","合計 10 kg","2 × 23 kg","手提 1 件及配件 1 件。2025/5/5 起開票或換票，歐美及大洋洲線另計。"],
+    business: ["台灣出發往越南","合計 18 kg","2 × 32 kg","手提 2 件各限 10 kg，另含配件 1 件限 2 kg，合計仍限 18 kg。"]
+  },
+  "PG": {
+    business: ["曼谷航空自營航班","1 × 7 kg","總重 40 kg"]
+  },
+  "PR": {
+    premium: ["菲律賓國內線・Comfort","1 × 7 kg","總重 25 kg","桃園航線請依電子機票確認。"],
+    business: ["桃園往返菲律賓","1 × 7 kg","總重 40 kg","另可帶 1 件指定個人物品。"]
+  },
+  "MH": {
+    business: ["計重制・Business Flex","2 × 7 kg","總重 50 kg","Business Suite 為 55 kg。Basic 依航線與票面額度，手提合計 14 kg 含個人物品。"]
+  },
+  "AI": {
+    premium: ["新加坡或香港飛往印度","1 × 7 kg","總重 25 或 35 kg","Value 為 25 kg，Flex 為 35 kg。"],
+    business: ["新加坡或香港飛往印度","1 × 10 kg","總重 40 或 45 kg","Value 為 40 kg，Flex 為 45 kg。"],
+    first: ["新加坡或香港飛往印度・適用航班","1 × 10 kg","總重 45 kg"]
+  },
+  "NZ": {
+    premium: ["國際線・Premium Economy","2 件共 14 kg","2 × 23 kg","手提單件限 10 kg，另可帶 1 件小型物品。"],
+    business: ["國際線・Business Premier","2 件共 14 kg","3 × 23 kg","手提單件限 10 kg，另可帶 1 件小型物品。"]
+  },
+  "QF": {
+    premium: ["澳洲往返亞洲・澳航自營","合計 14 kg","總重 40 kg","登機箱與座椅下小包各 1 件，單件限 10 kg，另可帶個人物品。印度出發另計。"],
+    business: ["澳洲往返亞洲・澳航自營","合計 14 kg","總重 40 kg","登機箱與座椅下小包各 1 件，單件限 10 kg。印度出發限 1 件 10 kg，不另加小包。"],
+    first: ["澳洲往返亞洲・澳航自營","合計 14 kg","總重 50 kg","登機箱與座椅下小包各 1 件，單件限 10 kg，另可帶個人物品。印度出發另計。"]
+  },
+  "CA": {
+    premium: ["超級經濟艙・台灣往返中國大陸","1 × 5 kg","1 或 2 × 23 kg","標準超經 1 件，悅選、甄選、無憂超經 2 件。"],
+    business: ["公務艙・台灣往返中國大陸","2 × 8 kg","2 × 32 kg"],
+    first: ["國際及地區線・適用計件制航段","2 × 8 kg","2 × 32 kg"]
+  },
+  "ZH": {
+    premium: ["超級經濟艙・台灣往返中國大陸","1 × 5 kg","1 或 2 × 23 kg","標準、悅選 1 件，甄選、無憂 2 件。手提表以舒適經濟艙列示。"],
+    business: ["公務艙・台灣往返中國大陸","2 × 8 kg","2 × 32 kg"]
+  },
+  "MU": {
+    premium: ["超級經濟艙・台灣往返中國大陸","1 × 8 kg","2 × 23 kg"],
+    business: ["公務艙・台灣往返中國大陸","2 × 8 kg","2 × 32 kg"],
+    first: ["國際及地區線・往返台港澳的適用航班","2 × 10 kg","2 × 32 kg"]
+  },
+  "CZ": {
+    premium: ["明珠經濟艙・台灣往返中國大陸","1 件，限 8 kg","1 × 32 kg","優享、靈活及優惠票價均適用。"],
+    business: ["公務艙・國際及地區線","2 × 8 kg","2 × 32 kg"],
+    first: ["國際及地區線・適用航班","2 × 8 kg","3 × 32 kg"]
+  },
+  "HU": {
+    business: ["公務艙・亞洲區域內一般計件制","2 × 10 kg","2 × 32 kg","不含國際品牌票價。美國出發的手提額度另計。"]
+  },
+  "MF": {
+    business: ["廈航自營國際及兩岸航線","2 × 8 kg","2 × 32 kg"],
+    first: ["廈航自營國際及兩岸航線・適用航班","2 × 8 kg","3 × 32 kg"]
+  },
+  "HX": {
+    business: ["香港往返第 1、2 區・Standard Business","合計 15 kg","2 × 32 kg","手提 1 件及小型物品 1 件。"]
+  },
+  "NX": {
+    business: ["澳門航空・適用計件制的商務票","1 × 7 kg","2 × 32 kg","手提依山富旅遊資料，另可帶公事包或筆電包。託運兩件合計限 64 kg。"]
+  },
+  "TW": {
+    business: ["韓國國內線・Business Saver","2 × 10 kg","總重 30 kg"]
+  },
+  "LJ": {
+    business: ["韓國國內線・JINI BIZ","1 × 10 kg","總重 30 kg"]
+  },
+  "YP": {
+    premium: ["Wide Premium・非美洲線","2 件，限重 10 kg","1 × 32 kg","美洲線改為 2 × 32 kg。個人物品計入手提重量。"]
+  },
+  "BI": {
+    business: ["Business Saver、Business","2 件共 12 kg","總重 40 kg","手提單件限 7 kg。"]
+  },
+  "QH": {
+    business: ["越南國內線・Business Smart、Flex","2 × 7 kg","總重 40 kg"]
+  },
+  "9G": {
+    premium: ["Premium Economy・適用航班","1 × 7 kg","1 × 23 kg","手提重量含個人物品。請先確認班次有銷售此艙等。"],
+    business: ["Business・適用航班","2 件共 14 kg","2 × 23 kg","手提每件限 7 kg，另帶的個人物品也計入合計重量。"]
+  },
+  "SC": {
+    business: ["公務艙・中國境內一般票","2 × 8 kg","總重 30 kg"],
+    first: ["中國境內一般票・適用航班","2 × 8 kg","總重 40 kg"]
+  },
+  "FM": {
+    premium: ["超級經濟艙・中國境內一般票","1 × 8 kg","總重 20 kg"],
+    business: ["公務艙、豪華公務艙・中國境內一般票","1 × 8 kg","總重 30 kg"]
+  },
+  "3U": {
+    business: ["公務艙・公告適用的國際及地區線","2 × 8 kg","2 × 32 kg"]
+  },
+  "HO": {
+    business: ["公務艙・中國境內一般票","2 × 8 kg","總重 30 kg"]
+  },
+  "6E": {
+    business: ["IndiGo Stretch・印度國內線","1 × 12 kg","2 件共 30 kg","限購買 Stretch 票種的適用航班。"]
+  },
+  "VJ": {
+    business: ["Business・台灣往返越南直飛","合計 18 kg","總重 40 kg","限第一組航線，SkyBoss 另計。"]
+  },
+  "JQ": {
+    business: ["JQ 自營商務艙・2027/2/2 前出發","2 件共 14 kg","總重 30 kg","大、小包各 1 件，單件限 10 kg。後續出發日請核對新制。"]
+  },
+  "TR": {
+    special: ["ScootPlus・酷航自營航班","2 件共 15 kg","總重 30 kg"]
+  },
+  "7C": {
+    special: ["BIZ LITE・台灣往返韓國","合計 10 kg","總重 30 kg","手提 1 件及個人物品 1 件，含免稅品。"]
+  },
+  "D7": {
+    special: ["Premium Flatbed・直接購票","2 件共 7 kg","總重 40 kg","Zone Up 升等不適用這項託運額度。"]
+  },
+  "GJ": {
+    premium: ["超級經濟艙・中國境內一般票","1 × 5 kg","總重 20 kg","手提依攜程轉載條款。託運按 2025/3/30 生效的修訂表，特殊票種另查。"],
+    business: ["公務艙・中國境內一般票","1 × 5 kg","總重 40 kg","手提依攜程轉載條款。託運按 2025/3/30 生效的修訂表，特殊票種另查。"]
+  },
+  "GA": {
+    business: ["國際線・2026/9/1 起開票","1 × 7 kg","2 × 32 kg","舊票及特殊票價另查。"],
+    first: ["國際線・2026/9/1 起開票","1 × 7 kg","2 × 32 kg","限有提供頭等艙的航班。"]
+  },
+  "OD": {
+    business: ["Business Promo、Flexi・通路參考","2 件，主件 10 kg","總重 30 或 40 kg","通路列 Promo 30 kg、Flexi 40 kg，不含孟加拉、墨爾本。請以 OD 訂位確認信為準。"]
+  },
+  "KC": {
+    business: ["MyCHOICE・一般商務艙","每件 8 kg","2 × 32 kg","手提件數及特殊票價請核對訂位。"]
+  },
+  "UL": {
+    business: ["國際線・非美洲航線","2 × 7 kg","總重 40 kg","往返美洲改採 2 × 32 kg。"]
+  },
+  "EK": {
+    premium: ["台北往返杜拜・計重制","1 × 10 kg","總重 35 kg","託運單件限 32 kg。"],
+    business: ["台北往返杜拜・計重制","2 × 7 kg","總重 40 kg","公事包 1 件，加手提包或衣物袋 1 件。託運單件限 32 kg。"],
+    first: ["台北往返杜拜・計重制","2 × 7 kg","總重 50 kg","公事包 1 件，加手提包或衣物袋 1 件。託運單件限 32 kg。"]
+  },
+  "QR": {
+    business: ["亞洲往返杜哈・Lite 至 Elite","2 件共 15 kg","總重 40 kg","非洲或美洲線一般為 2 × 32 kg，手提另查出發地限制。"],
+    first: ["First Elite・適用計重制航線","2 件共 15 kg","總重 50 kg","非洲或美洲線一般為 2 × 32 kg。"]
+  },
+  "EY": {
+    business: ["計重制・Value、Comfort、Deluxe","2 件共 12 kg","35、40 或 50 kg","依序為 35、40、50 kg。美加線託運 2 × 32 kg，美國線手提限 1 件 12 kg。另可帶小包 1 件 5 kg。"],
+    first: ["計重制・Comfort、Deluxe","2 件共 12 kg","總重 50 或 60 kg","Comfort 50 kg，Deluxe 60 kg。美加線託運 2 × 32 kg，美國線手提限 1 件 12 kg。"]
+  },
+  "WY": {
+    business: ["Business Lite、Business、Business Prime","2 × 7 kg","總重 50 kg","限官網標示 50 kg 的票價，指定航線另查。"]
+  },
+  "RJ": {
+    business: ["Crown Class・北美線","2 × 7 kg","2 × 32 kg","Embraer 機型手提限 1 件。開羅線託運 2 × 30 kg。"]
+  },
+  "GF": {
+    business: ["Falcon Gold・紐約 JFK 往返第 1 至 3 區","1 × 9 kg","2 × 32 kg","其他航線請用官網試算。"]
+  },
+  "KU": {
+    business: ["一般商務艙・適用計件制航線","1 × 11 kg","2 × 32 kg","特殊航線及票價以機票為準。"],
+    first: ["First、Royal・適用計件制航線","1 × 11 kg","3 × 32 kg"]
+  },
+  "FZ": {
+    business: ["flydubai 自營商務艙","2 件共 14 kg","總重 40 kg","託運單件限 32 kg。"]
+  },
+  "SV": {
+    business: ["印尼市場國際線・總代理資料","公事包 9 kg","2 × 32 kg","印尼總代理另列手提包及背包 12 kg，請依當班規定確認可帶組合。"]
+  },
+  "TK": {
+    business: ["土耳其國內線・Business","2 × 8 kg","總重 30 kg","國際線計件制每件限 32 kg，免費件數及計重制總額須按航段試算。"]
+  },
+  "MS": {
+    business: ["一般國際線・計件制","2 × 8 kg","2 × 32 kg","特殊航線和票種請查票面。"]
+  },
+  "ET": {
+    business: ["Cloud Nine・一般計件制航線","2 × 7 kg","2 × 32 kg 或 3 × 23 kg","依航線適用其中一種，計重制請另行試算。"]
+  },
+  "KQ": {
+    business: ["非洲往返亞洲・一般航段","2 件共 18 kg","2 × 32 kg","手提合計含配件 1 件。曼谷往返廣州單段託運為 1 × 32 kg。"]
+  },
+  "SA": {
+    business: ["南非航空一般計件制航線","2 × 8 kg","2 × 32 kg","另可帶小手提包或薄型筆電包。"]
+  },
+  "AT": {
+    business: ["摩洛哥國內或歐洲往返摩洛哥","1 × 12 kg","2 × 32 kg","特殊票價請查電子機票。"]
+  },
+  "MK": {
+    business: ["模里西斯往返澳洲、南非或印度","2 × 7 kg","2 × 32 kg"]
+  },
+  "4Z": {
+    business: ["Airlink 自營一般航線","2 × 8 kg","總重 30 kg","另可帶薄型筆電包，聯程及特殊航線另查。"]
+  },
+  "WB": {
+    premium: ["一般計件制・提供豪經艙的航班","1 × 10 kg","2 × 23 kg","約翰尼斯堡手提限 7 kg。"],
+    business: ["計件制・Business Lite、Saver、Flexi","1 × 10 kg","1 或 3 × 23 kg","Lite 1 件，Saver 與 Flexi 3 件。約翰尼斯堡手提限 7 kg。"]
+  },
+  "UA": {
+    premium: ["United Premium Plus・國際長程線參考","登機箱及小包各 1 件","通常 2 × 23 kg","旅遊媒體列每件 50 磅。請以聯航試算器為準。高雄往返成田的 Economy Plus 為經濟艙座位。"],
+    business: ["高雄往返東京成田","登機箱及小包各 1 件","2 × 32 kg","適用聯合航空自營高雄線。"]
+  },
+  "AA": {
+    premium: ["美國往返日本・Premium Economy","登機箱及小包各 1 件","2 × 23 kg"],
+    business: ["美航自營・一般 Business","登機箱及小包各 1 件","2 × 32 kg","Flagship Business Plus 為 3 × 32 kg。"],
+    first: ["Flagship First","登機箱及小包各 1 件","3 × 32 kg","美國國內線一般 First 為 2 × 32 kg。"]
+  },
+  "DL": {
+    premium: ["國際線・Delta Premium Select","登機箱及小包各 1 件","2 × 23 kg","每件上限 50 磅。Delta Comfort 另查。"],
+    business: ["國際線・Delta One","登機箱及小包各 1 件","2 × 32 kg","每件上限 70 磅。"]
+  },
+  "AC": {
+    premium: ["加拿大航空自營國際線","登機箱及小包各 1 件","2 × 23 kg"],
+    business: ["Business、Signature・自營國際線","登機箱及小包各 1 件","2 × 32 kg"]
+  },
+  "AS": {
+    first: ["美國國內線・First Class","登機箱及小包各 1 件","2 件","Premium Class 屬經濟艙座位。超重標準請核對行程。"]
+  },
+  "HA": {
+    first: ["AS 班號美國國內線・First Class","登機箱及小包各 1 件","2 件","以阿拉斯加航空票價規定為準。"]
+  },
+  "B6": {
+    business: ["Mint、Mint Flex","登機箱及小包各 1 件","2 × 32 kg","Mint Base 為 1 × 32 kg。"],
+    first: ["BlueFirst、BlueFirst Flex","登機箱及小包各 1 件","2 件","BlueFirst Base 含 1 件，請核對各航線重量限制。"]
+  },
+  "WS": {
+    premium: ["WestJet 自營・Premium","登機箱及小包各 1 件","2 × 23 kg","超重或超尺寸另收費。"],
+    business: ["WestJet 自營・Business","登機箱及小包各 1 件","2 × 23 kg","超重或超尺寸另收費。"]
+  },
+  "PD": {
+    special: ["PorterReserve","登機箱及小包各 1 件","2 × 23 kg","屬含多項服務的經濟艙票價。"]
+  },
+  "CM": {
+    business: ["Business Promo","1 × 10 kg","2 × 32 kg"]
+  },
+  "AV": {
+    business: ["Business Classic、Business Flex","1 × 10 kg","2 × 32 kg","另可帶個人物品。"]
+  },
+  "AM": {
+    business: ["墨西哥國內線・Premier","合計 10 或 15 kg","1 或 2 × 32 kg","Básica 手提 10 kg、託運 1 件。Clásica 及 Flex 手提 15 kg、託運 2 件。手提含個人物品。"]
+  },
+  "AR": {
+    premium: ["阿根廷國內線・PP、PE","1 × 8 kg","1 × 15 kg","另可帶個人物品 1 件 3 kg。依 2026/5/19 票價表。"],
+    business: ["國際線・Business","1 × 10 kg","2 × 23 kg","另可帶個人物品 1 件 3 kg。依 2026/5/19 票價表。"]
+  },
+  "LA": {
+    premium: ["Premium Economy Standard、Full","1 × 16 kg","1 × 23 kg"],
+    business: ["Premium Business Standard、Full","1 × 16 kg","1 或 2 × 23 kg","Standard 1 件，Full 2 件。"]
+  },
+  "AD": {
+    business: ["Azul 往返美國或歐洲・Business","1 × 10 kg","3 × 23 kg","託運依售票通路資料，請以電子機票核對。"]
+  },
+  "VA": {
+    business: ["澳洲國內線・一般及 Red 會員","合計 14 kg","2 × 32 kg","手提單件限 8 kg，另可帶 1 件個人物品。"]
+  },
+  "TN": {
+    premium: ["Mānava Premium","1 × 10 kg","2 × 23 kg","另可帶個人物品 1 件 3 kg。"],
+    business: ["Poerava Business","1 × 12 kg","2 × 32 kg","另可帶個人物品 1 件 3 kg。"]
+  },
+  "SB": {
+    premium: ["努美阿往返雪梨、布里斯本或奧克蘭","1 件加配件，限 7 kg","2 × 23 kg"],
+    business: ["Business Hibiscus・努美阿往返雪梨","1 件加配件，限 12 kg","2 × 23 kg","努美阿往返新加坡、曼谷或大溪地的手提為 2 件加配件，限 18 kg。"]
+  },
+  "AF": {
+    premium: ["Premium・含託運行李的票價","合計 12 kg","至多 2 × 23 kg","手提 2 件加小包 1 件。實際免費件數依票價與航線。"],
+    business: ["法航自營短中程・含兩件託運的商務票","合計 18 kg","2 × 32 kg","手提 2 件加小包 1 件。其他票價請查訂位。"],
+    first: ["La Première・自營航班","合計 18 kg","單件限 32 kg","手提 2 件加小包 1 件。免費託運件數請依航線查詢。"]
+  },
+  "KL": {
+    premium: ["Premium Comfort・Standard、Flex","合計 12 kg","2 × 23 kg","手提 2 件加小包 1 件。Light 不含免費託運。"],
+    business: ["Standard、Flex","合計 18 kg","2 × 32 kg","手提 2 件加小包 1 件。Light 託運為 1 × 32 kg。"]
+  },
+  "BA": {
+    premium: ["World Traveller Plus・一般個人票","登機箱及小包各 1 件","通常 2 × 23 kg","少數航線僅 1 × 23 kg，請查管理訂位。"],
+    business: ["Club Europe、Club World・一般個人票","登機箱及小包各 1 件","2 × 32 kg","不含團體及不佔位嬰兒票。"],
+    first: ["First・一般個人票","登機箱及小包各 1 件","3 × 32 kg","不含團體及不佔位嬰兒票。"]
+  },
+  "VS": {
+    premium: ["Premium・維珍自營航班","1 × 10 kg","2 × 23 kg"],
+    business: ["Upper Class・維珍自營航班","2 件共 16 kg","2 × 32 kg","只帶 1 件手提時限 12 kg。"]
+  },
+  "AY": {
+    premium: ["日本往返歐洲・Classic、Flex","合計 8 kg","2 × 23 kg","手提 1 件加小包 1 件。Light 不含託運，其他航線另查。"],
+    business: ["日本往返歐洲・Classic、Flex","合計 12 kg","3 × 32 kg","手提 1 件加小包 1 件。其他亞洲往返歐洲多為 2 × 32 kg，Light 不含託運。"]
+  },
+  "SK": {
+    premium: ["Premium・歐洲以外航線","2 × 8 kg","2 × 23 kg","歐洲區內手提 1 件 8 kg。另可帶座椅下小包。"],
+    business: ["歐洲區內・Business","1 × 8 kg","2 × 32 kg","另可帶座椅下小包。歐洲以外航線可帶 2 件手提。"]
+  },
+  "LO": {
+    premium: ["LOT Premium Economy・歐洲飛往美國","1 × 10 kg","2 × 23 kg","飛往加拿大手提為 2 件合計 12 kg，單件限 8 kg。"],
+    business: ["歐洲飛往美國・長程線","1 × 12 kg","3 × 32 kg","飛往加拿大手提為 2 × 9 kg。短程票種另查。"]
+  },
+  "AZ": {
+    premium: ["Premium Economy・洲際線","1 × 8 kg","2 × 23 kg"],
+    business: ["歐洲區內國際線・Business","2 × 8 kg","2 × 32 kg","Business Comfort 託運 1 × 32 kg。義大利國內線另計。"]
+  },
+  "A3": {
+    business: ["歐洲線・Business","1 × 13 kg","2 × 32 kg","另可帶個人物品。"]
+  },
+  "OU": {
+    business: ["歐洲線・FlyBizz","2 × 8 kg","2 × 32 kg"]
+  },
+  "EN": {
+    business: ["歐洲線・自售商務票","2 × 8 kg","1 或 2 × 32 kg","Business Comfort 1 件，Business Flex 2 件。"]
+  },
+  "RO": {
+    business: ["TAROM 自營國際線・一般商務票","合計 8 kg","2 × 32 kg","含個人物品，登機箱尺寸依 Boeing、ATR 機型而異。"]
+  },
+  "TP": {
+    business: ["歐洲線・Executive、Top Executive","2 × 10 kg","2 × 32 kg","北美線手提限 1 件 10 kg。"]
+  },
+  "UX": {
+    business: ["Business・含兩件託運的票價","2 件共 14 kg","2 × 32 kg","另可帶 1 件個人物品。"]
+  },
+  "IB": {
+    premium: ["長程線・Premium Economy","1 × 10 kg","一般 1 × 23 kg","Optimal、Executive、Comfort、Flexible 各 1 件，Basic 另購。部分市場另有加額。"],
+    business: ["自營短中程・Optimal、Comfort、Flexible","1 × 14 kg","1 或 2 件","Optimal 託運 1 件，Comfort、Flexible 2 件。Executive 可帶 2 件手提、託運 1 件。重量請依票面。"]
+  },
+  "EI": {
+    premium: ["跨大西洋線・Premium Economy","1 × 10 kg","2 件共 46 kg","另可帶小型個人物品。"],
+    business: ["跨大西洋線・Business、Business Flex","1 × 10 kg","3 件共 69 kg","託運單件限 32 kg，另可帶小型個人物品上機。"]
+  },
+  "FI": {
+    business: ["Saga Premium、Saga Premium Flex","1 或 2 × 10 kg","1 或 2 × 32 kg","Saga Premium 手提、託運各 1 件，Flex 各 2 件，另可帶小包。"]
+  },
+  "BT": {
+    business: ["Business、Business EXPERIENCE","合計 24 kg","2 件共 46 kg","手提 2 件及個人物品 1 件。託運單件不得超過 32 kg。"]
+  },
+  "DE": {
+    premium: ["長程線・Premium Economy","1 × 10 kg","1 × 25 kg","另可帶小包 1 件 6 kg。美加線託運 1 × 32 kg。2027/5/1 起另查新制。"],
+    business: ["長程線・Business","2 件共 16 kg","2 × 30 kg","美加線為 2 × 32 kg。2027/5/1 起另查新制。"]
+  },
+  "FJ": {
+    business: ["澳洲往返斐濟・BIZ VALUE、BIZ PLUS","2 × 7 kg","2 × 30 kg","依航空公司通路簡報，請以最新票面核對，北美線另計。"]
+  },
+  "ME": {
+    business: ["Cedar Class・貝魯特往返法蘭克福的適用聯程票","按承運航段確認","總重 60 kg","限加拿大運價表採計重制的航段。單獨開票及其他行程請查電子機票。"]
+  },
+  "G3": {
+    premium: ["Premium Economy・無 Smiles 會員加額","登機箱 12 kg","1 或 2 × 23 kg","Premium Economy 票價專頁列 1 件，Max、Plus 票價表列 2 件。請按出票時的票價表確認。"],
+    business: ["INSIGNIA Business・適用航線","登機箱 12 kg","2 × 23 kg","另有 1 件隨身物品 10 kg。符合票價條件的免費額度不含會員加額。"]
+  },
+  "LH": {
+    premium: ["洲際線・Premium Economy","1 × 8 kg","2 × 23 kg","Premium Economy Light 為 1 × 23 kg。"],
+    business: ["洲際線・Business","2 × 8 kg","2 × 32 kg","洲際線 Business Light 為 1 × 32 kg。歐洲線 Business Comfort 為 1 × 32 kg，Flex 為 2 × 32 kg。"],
+    first: ["洲際線・First","2 × 8 kg","3 × 32 kg"]
+  },
+  "LX": {
+    premium: ["洲際線・Premium Economy","1 × 8 kg","2 × 23 kg","Premium Economy Light 為 1 × 23 kg。"],
+    business: ["洲際線・Business","2 × 8 kg","2 × 32 kg","洲際線 Business Light 為 1 × 32 kg。歐洲線 Business Comfort 為 1 × 32 kg，Flex 為 2 × 32 kg。"],
+    first: ["洲際線・First","2 × 8 kg","3 × 32 kg"]
+  },
+  "OS": {
+    premium: ["洲際線・Premium Economy","1 × 8 kg","2 × 23 kg","Premium Economy Light 為 1 × 23 kg。"],
+    business: ["洲際線・Business","2 × 8 kg","2 × 32 kg","洲際線 Business Light 為 1 × 32 kg。歐洲線 Business Comfort 為 1 × 32 kg，Flex 為 2 × 32 kg。"]
+  },
+  "SN": {
+    premium: ["洲際線・Premium Economy","1 × 8 kg","2 × 23 kg","Premium Economy Light 為 1 × 23 kg。"],
+    business: ["洲際線・Business","2 × 8 kg","2 × 32 kg","洲際線 Business Light 為 1 × 32 kg。歐洲線 Business Comfort 為 1 × 32 kg，Flex 為 2 × 32 kg。"]
+  },
+  "F9": {
+    special: ["Business Bundle・美國境內適用航班","登機箱及小包各 1 件","2 × 50 磅","2027/3/5 起出發的 First Bundle 同樣含 2 件各 50 磅。"]
+  },
+  "9C": {
+    special: ["尊享飛・前排座位套票","1 × 10 kg","總重 20 kg","手提尺寸限 55 × 40 × 20 cm。"]
+  },
+  "DD": {
+    special: ["Nok MAX・票價含座位與行李","1 × 7 kg","總重 25 或 30 kg","泰國國內線 25 kg，國際線 30 kg。不含另購手提額度。"]
+  },
+  "VZ": {
+    special: ["泰越捷 SkyBoss・VZ 自營航班","總重 10 kg","總重 30 kg","可另託運高爾夫球袋 1 件，限 15 kg。越南越捷 VJ 另查。"]
+  }
+};
+
+// Additional references, combined with the existing carrier baggage sources.
+const cabinBagSources = {
+  "CX": [
+    ["國泰・台北往香港","https://flights.cathaypacific.com/destinations/en_HK/flights-from-taipei-to-hong-kong"],
+    ["國泰・台北往倫敦","https://flights.cathaypacific.com/destinations/en_HK/flights-from-taipei-to-london"]
+  ],
+  "TG": [
+    ["一般手提額度","https://www.thaiairways.com/en-th/content/baggage/carry-on-baggage/"]
+  ],
+  "VN": [
+    ["台灣出發商務票","https://www.vietnamairlines.com/sa/en/buy-tickets-other-products/fare-conditions/fare-types/fare-TW-buz"],
+    ["各艙等託運","https://www.vietnamairlines.com/tw/en/travel-information/baggage/baggage-allowance-checked-baggage"],
+    ["手提與配件","https://www.vietnamairlines.com/go/en/help-desk/common-topics/Baggage/hand-baggage-regulations"]
+  ],
+  "MF": [
+    ["各艙等手提規則","https://www.xiamenair.com/zh-eu/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-eu%2Fchannels%2F2424.json"]
+  ],
+  "CZ": [
+    ["手提每件限重","https://csair.com/tw/en/tourguide/luggage_service/carryon_luggage/"]
+  ],
+  "HX": [
+    ["各區託運表","https://content.hongkongairlines.com/en_US/fly-with-us/baggage/checkedbaggage"],
+    ["手提與小型物品","https://content.hongkongairlines.com/en_CA/fly-with-us/baggage/handcarry"]
+  ],
+  "YP": [
+    ["Wide Premium","https://www.airpremia.com/a/en/inflight/class-service/pe"]
+  ],
+  "QH": [
+    ["越南國內線票種","https://www.bambooairways.com/book/booking-information/fare-rules/domestic-routes"]
+  ],
+  "9G": [
+    ["分艙託運額度","https://www.sunphuquocairways.com/gl/en/travel-info/baggage/baggage-allowance"],
+    ["台北線商務艙說明","https://www.sunphuquocairways.com/tw/tw/explore/offers/30-percent-off-business-class-tickets-sun-phuquoc-airways"]
+  ],
+  "3U": [
+    ["手提規定","https://flights.sichuanair.com/baggage-service/carry-on-baggage.html"]
+  ],
+  "6E": [
+    ["Stretch 票種","https://www.goindigo.in/indigo-stretch/terms-and-conditions.html"]
+  ],
+  "VJ": [
+    ["航線組別與手提規定","https://www.vietjetair.com/zh-TW/pages/%E8%A6%8F%E5%AE%9A%E8%88%87%E6%94%BF%E7%AD%96-1791345404682/%E6%A9%9F%E7%A5%A8%E6%A2%9D%E4%BB%B6-1607054422509"]
+  ],
+  "D7": [
+    ["Premium Flatbed 票價","https://support.airasia.com/s/article/Complimentary-Baggage-Allowance?language=en_GB"]
+  ],
+  "GA": [
+    ["商務與頭等託運","https://www.garuda-indonesia.com/sg/en/special-offers/sales-promotion/flights-from-singapore"],
+    ["手提規定","https://www.garuda-indonesia.com/static/en/garuda-indonesia-experience/baggage-info.html"]
+  ],
+  "KC": [
+    ["機上雜誌・商務行李","https://tengri.airastana.com/media/sfkhsgit/1-107-jan-feb-2024.pdf#page=68"]
+  ],
+  "MH": [
+    ["商務艙票價","https://www.malaysiaairlines.com/my/en/plan-trip/cabin-classes/business-class.html?id=35"]
+  ],
+  "JQ": [
+    ["商務艙手提","https://www.jetstar.com/au/en/help/business-fare-product-guide"]
+  ],
+  "UA": [
+    ["The Points Guy・豪經艙參考","https://thepointsguy.com/airline/united-airlines-baggage-fees"]
+  ],
+  "DL": [
+    ["國際運送條款・艙等","https://www.delta.com/content/dam/delta-www/pdfs/legal/contract_of_carriage_intl.pdf#page=54"]
+  ],
+  "AC": [
+    ["國際線託運件數","https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/general-conditions-of-carriage/tarif-international/int_rule_55-60.pdf#page=67"],
+    ["國際線單件限重","https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/International_Tariff_en.pdf#page=61"]
+  ],
+  "AS": [
+    ["國內線艙等比較","https://www.alaskaair.com/content/travel-info/flight-experience"]
+  ],
+  "HA": [
+    ["阿拉斯加航空國內線比較","https://www.alaskaair.com/content/travel-info/flight-experience"]
+  ],
+  "WS": [
+    ["一般託運限重","https://www.westjet.com/en-pr/baggage/checked"]
+  ],
+  "PD": [
+    ["PorterReserve 權益","https://www.flyporter.com/en_ca/llm-information"]
+  ],
+  "AV": [
+    ["商務艙票種","https://ayuda.avianca.com/hc/en-us/articles/42940588196763-What-are-the-changes-to-the-Business-fare-starting-November-11-2025"]
+  ],
+  "AM": [
+    ["墨西哥境內託運","https://beta.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-documentado"],
+    ["手提與個人物品","https://www.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-de-mano"]
+  ],
+  "LA": [
+    ["託運與票價","https://www.latamairlines.com/au/en/experience/prepare-your-trip/baggage/checked-baggage"]
+  ],
+  "AD": [
+    ["eDestinos・國際線參考","https://www.edestinos.com.br/dicas-de-viagem/passagens-aereas/bagagem/azul-linhas-aereas-brasileiras"]
+  ],
+  "VA": [
+    ["商務艙託運","https://www.virginaustralia.com/au/en/travel-info/baggage/checked-baggage/"]
+  ],
+  "G3": [
+    ["票價與託運","https://www.voegol.com.br/informacoes/bagagem-2"],
+    ["Premium Economy 票價","https://www.voegol.com.br/pt-PT/informacoes/tarifas-premium-economy-antes-dezembro-2026"],
+    ["INSIGNIA 商務艙","https://www.voegol.com.br/pt/servicos-gol/insignia"],
+    ["各票價手提規定","https://www.voegol.com.br/pt/informacoes/tarifas"]
+  ],
+  "GF": [
+    ["Falcon Gold 手提","https://www.gulfair.com/help/baggage/personal-items"]
+  ],
+  "TK": [
+    ["國內線票種","https://www.turkishairlines.com/en-us/any-questions/fare-rules/"],
+    ["商務艙手提","https://www.turkishairlines.com/en-fi/any-questions/carry-on-baggage/"]
+  ],
+  "WB": [
+    ["手提與豪經艙","https://www.rwandair.com/blog/category/baggage/"]
+  ],
+  "AF": [
+    ["Premium 票種","https://armenia.airfrance.com/information/cabines/premium"],
+    ["短中程商務艙","https://wwws.airfrance.fr/en/information/cabines/business/court-et-moyen-courrier"]
+  ],
+  "KL": [
+    ["各艙等託運","https://www.klm.com/information/baggage/checked-baggage-allowance"],
+    ["各艙等手提","https://www.klm.com/information/baggage/hand-baggage-allowance"]
+  ],
+  "VS": [
+    ["各艙等比較","https://flywith.virginatlantic.com/gb/en/seating.html"]
+  ],
+  "LO": [
+    ["長程線手提與託運","https://www.lot.com/nl/en/journey/baggage/long-haul-baggage"]
+  ],
+  "LX": [
+    ["洲際線票價","https://www.swiss.com/hk/en/customer-support/faq/baggage.html"]
+  ],
+  "SN": [
+    ["商務艙規定","https://www.brusselsairlines.com/ca/en/travel-classes/business"],
+    ["洲際線限額","https://www.brusselsairlines.com/ie/en/extra-services/baggage/checked-baggage"]
+  ],
+  "AZ": [
+    ["短中程商務艙","https://www.ita-airways.com/sn/en/world-of-ita-airways/travel-classes/business-class-medium-haul"]
+  ],
+  "OU": [
+    ["FlyBizz 託運","https://www.croatiaairlines.com/resources/documents/excess_baggage_charges.pdf#page=2"]
+  ],
+  "TP": [
+    ["Executive 票價","https://www.flytap.com/en-fr/information/baggage/hold-baggage"]
+  ],
+  "IB": [
+    ["商務艙各票價","https://www.iberia.com/gb/fare-classes/business/"]
+  ],
+  "DE": [
+    ["長程商務票","https://www.condor.com/en-us/information-services/travel-classes-fares/business-class/"],
+    ["長程豪經票","https://www.condor.com/en-us/information-services/travel-classes-fares/premium-economy-class/"]
+  ],
+  "FJ": [
+    ["斐濟航空通路簡報","https://visitusa.org.au/wp-content/uploads/2025/02/2025-Fiji-Airways-TRADE-Product-update-PRESENTATION-no-video.pdf#page=40"]
+  ],
+  "ME": [
+    ["加拿大運價表・計重制","https://meablob.blob.core.windows.net/files/Library/Assets/Gallery/Documents/General%20Terms%20%26%20Conditions%20of%20Carriage%20to%20%26%20from%20Canada%20.pdf#page=117"]
+  ],
+  "F9": [
+    ["Frontier 套票差異","https://www.flyfrontier.com/travel/travel-info/bundle-save"]
+  ],
+  "9C": [
+    ["尊享飛權益","https://help.ch.com/List/0a79b467028c46cca8c5ece7e8d81f10.html"]
+  ],
+  "VZ": [
+    ["泰越捷票種條款","https://newweb.vietjetair.com/en/pages/term-and-conditions-vietjet-thailand-1714099147264"]
+  ]
+};

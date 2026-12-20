@@ -63,7 +63,9 @@ ffp.xiamenair.com
 files.jetstar.com
 files.jinair.com
 finance.sina.com.cn
+flights.cathaypacific.com
 flights.ch.com
+flights.sichuanair.com
 flyerbonus-official-store.bangkokair.com
 flyerbonus.bangkokair.com
 flyerfolio.com
@@ -171,6 +173,7 @@ support.airasia.com
 support.southwest.com
 suvarnabhumi.airportthai.co.th
 taketravelinfo.com
+tengri.airastana.com
 th.vietjetair.com
 thepaliner.philippineairlines.com
 thepointsguy.com
@@ -185,6 +188,7 @@ upgrade.plusgrade.com
 upgradedpoints.com
 us.aircalin.com
 us.airtahitinui.com
+visitusa.org.au
 voyager.flysaa.com
 web.garuda-indonesia.com
 web.taoyuan-airport.com
@@ -255,6 +259,7 @@ www.doctorofcredit.com
 www.dublinairport.com
 www.easemytrip.com
 www.easyjet.com
+www.edestinos.com.br
 www.egyptair.com
 www.egyptairplus.com
 www.emirates.com
