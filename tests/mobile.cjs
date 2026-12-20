@@ -24,9 +24,38 @@ async function test() {
     const el = selector => page.locator(selector).first();
     const tap = selector => el(selector).tap();
     const top = async selector => (await el(selector).boundingBox()).y;
+    async function checkRoster() {
+      const groups = page.locator('.family');
+      assert.equal(await page.locator('.glance:visible').count(),await groups.count());
+      assert.equal(await page.locator('.family[open]').count(),0);
+      const mismatched = await groups.evaluateAll(items => items.filter(group => {
+        const codes = [...group.querySelectorAll('.entry')].map(el => el.dataset.code);
+        const preview = [...group.nextElementSibling.querySelectorAll('.glanceItem')].map(el => el.dataset.previewAir);
+        return !codes.length || codes.join() !== preview.join();
+      }).map(group => group.dataset.id));
+      assert.deepEqual(mismatched,[]);
+      await tap('.glanceItem[data-preview-air="BR"]');
+      assert.equal(await page.innerText('#modalTitle'),'長榮航空');
+      await tap('#close');
+      await tap('[data-roster="star"]');
+      assert.equal(await page.locator('#rosterGrid button').count(),await page.locator('.family[data-id="star"] .entry').count());
+      await tap('#rosterGrid [data-preview-air="NH"]');
+      assert.equal(await page.innerText('#modalTitle'),'全日空');
+      await tap('#close');
+      assert.ok(await el('#roster').isVisible());
+      await tap('#rosterClose');
+      assert.equal(await page.locator('.family[open]').count(),0);
+      await tap('.rosterSwitch');
+      assert.equal(await page.locator('.glance:visible').count(),0);
+      await tap('.rosterSwitch');
+      assert.ok(await el('.glance').isVisible());
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      console.log('PASS directory preview',page.viewportSize().width);
+    }
     for (const [width,height] of [[320,640],[360,800],[375,667],[390,844],[430,932]]) {
       await page.setViewportSize({width,height});
       await page.goto(base);
+      if (width === 320 || width === 390) await checkRoster();
       assert.equal(await page.locator('.family[open]').count(),0);
       await page.fill('#search','BR');
       assert.ok(await top('[data-code="BR"]') < height-100);
@@ -106,6 +135,7 @@ async function test() {
     assert.ok(await el('#menu').isVisible());
     assert.ok(await el('#country').isVisible());
     assert.ok(!await el('#filterButton').isVisible());
+    await checkRoster();
     // Partner previews start closed on desktop too. Opening one must not
     // trigger the carrier dialog or hide an explicit partner search.
     assert.ok(await page.locator('.list>.partnerFold').count()>0);
