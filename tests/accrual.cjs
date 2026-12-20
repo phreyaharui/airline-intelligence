@@ -161,7 +161,20 @@ for(const topic of [1,2]){
   }
 }
 run('topic=1; showMemberBags=true; choose("all")');
-assert.ok(run('findRows().every(a=>travel[a.id]?.memberBags)'));
+assert.ok(run('findRows().every(a=>memberBagsFor(a.id))'));
+assert.ok(run('listedAirlines.every(a=>findRows().includes(a))'));
+for(const [id,pattern] of [['QH',/\+20\s*kg/],['3U',/\+25\s*kg/],['BT',/24\s*kg/]]){
+ assert.ok(run('findRows().some(a=>a.id==="'+id+'")'));
+ const detail=run('bags(profileById.get("'+id+'"),true)').replaceAll('&nbsp;',' ');
+ assert.match(detail,pattern);
+ assert.ok(detail.indexOf('會員行李額度')<detail.indexOf('託運行李'));
+ assert.doesNotMatch(detail,/undefined|NaN/);
+}
+for (const [q,id] of [['川航白金卡行李','3U'],['越竹Diamond行李','QH'],['BT VIP行李','BT']]){
+ run('topic=1;section="all";sel.value=""');typeQuery(q);
+ assert.ok(run('showMemberBags'));
+ assert.deepEqual(Array.from(run('findRows().map(a=>a.id)')),[id],q);
+}
 run('showMemberBags=false');
 assert.ok(run('Object.values(serviceNotes).every(n=>n.summary.length===5&&n.access&&n.bagSources.length&&n.loungeSources.length&&[...n.bagSources,...n.loungeSources].every(([,url])=>new URL(url).protocol==="https:"))'));
 assert.ok(run('Object.keys(serviceNotes).every(id=>!["機場另購","航廈限制","尚待確認"].includes(serviceNotes[id].label)||!stationCodes(id).length)'));
@@ -180,6 +193,8 @@ for (const code of airports) {
   }
 }
 for (const [q, station, carrier] of [
+  ['國航桃園','TPE','CA'],['全日空金浦','GMP','NH'],['名古屋星宇','NGO','JX'],
+  ['越捷胡志明市','SGN','VJ'],['新航桃園環亞','TPE','SQ'],['NH JFK','JFK','NH'],
   ['日本航空台灣松山機場', 'TSA', 'JL'], ['日航松山', 'TSA', 'JL'], ['TSA JL', 'TSA', 'JL'],
   ['日航松山聯合貴賓室','TSA','JL'], ['日航日本松山','MYJ','JL'],
   ['JAL TSA', 'TSA', 'JL'], ['日本航空台北松山機場', 'TSA', 'JL'], ['桃園 NU','TPE','NU'],
@@ -189,6 +204,7 @@ for (const [q, station, carrier] of [
   ['EVA Air TPE', 'TPE', 'BR'], ['TPE China Airlines', 'TPE', 'CI'],
   ['China Airlines TPE', 'TPE', 'CI'], ['JAL HND lounge', 'HND', 'JL'],
   ['BRSHA', 'SHA', 'BR'], ['臺灣桃園國際機場長榮', 'TPE', 'BR'],
+  ['東航浦東','PVG','MU'],['上航浦東','PVG','FM'],['越竹河內','HAN','QH'],['川航昆明','KMG','3U'],
   ['CI TPE', 'TPE', 'CI'], ['HND ANA', 'HND', 'NH'], ['ANA HND', 'HND', 'NH']
 ]) {
   run('topic=2; section="all"; brandView="live"; sel.value=""; selectedAirport=""');
@@ -240,6 +256,7 @@ for(const id of ['JL','NH']){
 }
 // A notice alone must never be counted as an invitation to a named lounge.
 for(const [id,code,title] of [
+ ['6E','LHR','Stretch+ 票價含入場'],['BT','AMS','暫停提供貴賓室'],['VJ','HIJ','整修暫停開放'],['VJ','DEL','航廈與指定館別待確認'],['VJ','KIX','國際線館別與樓層待確認'],
  ['5J','TPE','機場另購'],['VJ','TPE','指定館別待確認'],['VJ','TNN','未提供貴賓室'],
  ['NZ','HBA','整修暫停開放'],['SQ','DRW','暫停提供貴賓室'],['TR','SIN','機場另購'],
  ['FR','DUB','機場另購'],['RF','CJJ','入場資格待確認'],['GJ','HGH','現行資格待確認']
@@ -251,6 +268,35 @@ for(const [id,code,title] of [
  assert.ok(run('stationView("'+id+'","'+code+'")').includes(title));
 }
 assert.ok(run('Object.entries(stationAdvisories).every(([id,notices])=>loungeCarriers.some(a=>a.id===id)&&Object.entries(notices).every(([c,n])=>airportCodes.includes(c)&&n.links.length&&n.links.every(i=>new URL(loungeRefs[i][1]).protocol==="https:")))'));
+for(const query of ['新航桃園銀刃貴賓室','SQ TPE SilverKris Lounge','桃園銀刃']){
+ run('topic=2; section="all"; sel.value=""; selectedAirport=""');
+ typeQuery(query);
+ assert.equal(run('airport'),'TPE',query);
+ assert.equal(run('findRows().length'),0,query);
+ assert.match(html(),/銀刃貴賓室已於 2026 年 11 月 1 日結束營運/);
+}
+assert.match(run('airportBody("SQ","TPE")'),/銀刃貴賓室已於.*環亞機場貴賓室 A 區.*環亞機場貴賓室 A1 區/);
+assert.doesNotMatch(roomHTML('SQ','TPE'),/SilverKris Lounge 頭等艙區/);
+assert.match(roomHTML('SQ','SIN'),/T2、T3 各有一館/);
+assert.match(roomHTML('NH','GMP'),/Korean Air Lounge B.*34 號登機門.*4 樓/);
+assert.match(roomHTML('NH','JFK'),/Aer Lingus Lounge.*HORIZONS T6 LOUNGE/);
+assert.doesNotMatch(roomHTML('NH','DEL'),/Air India Lounge/);
+assert.match(roomHTML('NH','SFO'),/Basic.*NH107/);
+assert.match(roomHTML('VJ','SGN'),/Le Saigonnais.*國內線.*Apricot.*國際線/);
+assert.match(roomHTML('VJ','HAN'),/T1 · 國內線.*T2 · 國際線/);
+assert.match(roomHTML('QH','HAN'),/First Lounge.*Diamond.*同入場/);
+assert.match(roomHTML('QH','SGN','付費'),/The SENS.*1 位未滿 5 歲.*SH Premium.*2 位未滿 5 歲/);
+assert.match(roomHTML('3U','KMG'),/V7.*停止哩程兌換.*同班旅客/);
+assert.match(roomHTML('BT','RIX'),/Primeclass.*VIP 卡/);
+assert.match(roomHTML('FM','SHA'),/21 公尺層.*僅本人/);
+for(const id of ['MU','FM'])assert.match(roomHTML(id,'PVG'),/35 號.*36 號.*101 號.*137 號.*119 號/);
+assert.match(roomHTML('CA','TPE'),/D4 登機門對面/);
+assert.ok(run('stationCodes("SC").includes("HND")&&stationCodes("HO").includes("HND")'));
+for(const id of ['CA','MU','CI','VJ']){
+ assert.equal(roomHTML(id,'HIJ'),'');
+ assert.match(run('stationInfo("'+id+'","HIJ","2027-02-28").title'),/暫停開放/);
+ assert.match(run('stationInfo("'+id+'","HIJ","2027-03-01").title'),/待確認/);
+}
 assert.match(run('airportBody("CX","HKG")'),/寰宇堂商務館暫停開放/);
 assert.match(roomHTML('JL','TPE'),/第二航廈.*4 樓/);
 assert.match(roomHTML('SQ','NRT'),/SQ637 僅限第 5 衛星廊/);
@@ -258,9 +304,13 @@ assert.match(roomHTML('SQ','KIX'),/KIX Lounge Premium.*Solitaire PPS Club.*KIX L
 assert.match(roomHTML('NZ','TPE'),/兒童計入攜伴名額/);
 for(const [date,temporary] of [['2026-10-11T15:59:59Z',false],['2026-10-11T16:00:00Z',true],
  ['2026-12-21T15:59:59Z',true],['2026-12-21T16:00:00Z',false]]){
- const view=app(date).run('airportBody("SQ","CEB")');
- assert.equal(view.includes('15 號登機門'),temporary,date);
- assert.equal(view.includes('安檢後、證照查驗前'),!temporary,date);
+ const test=app(date);
+ for(const id of ['BR','SQ','VJ']){
+  const view=test.run('airportBody("'+id+'","CEB")');
+  assert.equal(view.includes('14、15 號登機門'),temporary,date);
+  assert.equal(view.includes('20 號登機門'),!temporary,date);
+  if(id==='SQ')assert.equal(view.includes('安檢後、證照查驗前'),!temporary,date);
+ }
 }
 assert.match(roomHTML('JL','TSA'),/經濟艙 Flex Y/);
 assert.match(roomHTML('JL','TSA'),/JMB Crystal.*單憑此會籍無法入場/);

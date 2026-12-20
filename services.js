@@ -275,7 +275,7 @@ const serviceNotes = {
    "Ultra Lite 不含，Basic Lite 為 15 kg。此為通路資料，請核對訂位確認書。"
   ],
   "label": "尚待確認",
-  "access": "尚未查到可依航空在清州或桃園提供指定貴賓室的公開規定。請向台灣總代理確認當班服務。",
+  "access": "尚未查到可依航空指定館別或免費入場的公開規定。桃園第一航廈服務電話 03-383-3519，清州站 +82 43-210-6521。",
   "warning": "通路參考，請核對訂位",
   "bagSources": [
    [
@@ -291,6 +291,14 @@ const serviceNotes = {
    [
     "可依航空台灣總代理",
     "https://www.toe.com.tw/products_detail/59"
+   ],
+   [
+    "桃園機場 · 航空公司與服務電話",
+    "https://web.taoyuan-airport.com/airlines"
+   ],
+   [
+    "韓國機場公社 · 清州機場航空公司電話",
+    "https://www.airport.co.kr/cheongju/cms/frCon/index.do?CONTENTS_NO=1&MENU_ID=270"
    ]
   ]
  },
@@ -483,8 +491,8 @@ const serviceNotes = {
    "依票種",
    "2026 年 4 月 16 日起開立或重開的票，Saver Max、Smart 另購，Hot Deal、Flex 含 20 kg。"
   ],
-  "access": "可購買 C-lounge 貴賓室使用券。請確認券面機場、日期與可用時段。",
-  "label": "付費入場",
+  "access": "河內國內線 First Lounge 開放商務艙、Bamboo Club Diamond、First 及持券旅客。國際線的會員禮遇僅限 First，須有指定館。",
+  "label": "商務艙、會員與使用券",
   "bagSources": [
    [
     "行李 1 · bambooairways.com",
@@ -503,8 +511,52 @@ const serviceNotes = {
    [
     "貴賓室 2 · bambooairways.com",
     "https://www.bambooairways.com/vn/en/book/additional-services/business-lounge"
+   ],
+   [
+    "越竹 · 河內 First Lounge",
+    "https://www.bambooairways.com/vn/vi/travel-info/airports-and-network/business-lounge"
+   ],
+   [
+    "越竹 · Bamboo Club 會員與攜伴條款",
+    "https://www.bambooairways.com/vn/vi/bamboo-club/discover-bamboo-club/introduction/terms-and-conditions"
+   ],
+   [
+    "越竹 · 越南國內線貴賓室使用券",
+    "https://www.bambooairways.com/vn/vi/book/additional-services/business-lounge"
    ]
-  ]
+  ],
+  "guest": "First 可帶 1 位當日搭乘越竹的旅客一同入場。每次最長 3 小時。",
+  "memberBags": {
+   "scope": "Bamboo Club · 計重制",
+   "columns": [
+    "額外託運"
+   ],
+   "rows": [
+    [
+     "Emerald",
+     "未列加額"
+    ],
+    [
+     "Gold",
+     "+5 kg"
+    ],
+    [
+     "Diamond",
+     "+10 kg"
+    ],
+    [
+     "First",
+     "+20 kg"
+    ]
+   ],
+   "note": "限 QH 班號、越竹自營的定期航班，不含包機。加額以電子機票及報到時的會員認定為準。",
+   "sources": [
+    [
+     "越竹 · Bamboo Club 會員與攜伴條款",
+     "https://www.bambooairways.com/vn/vi/bamboo-club/discover-bamboo-club/introduction/terms-and-conditions"
+    ]
+   ]
+  }
  },
  "9G": {
   "summary": [
@@ -572,9 +624,9 @@ const serviceNotes = {
    "20 kg",
    "中國境內成人、兒童一般經濟艙。特殊票價與國際線另查。"
   ],
-  "access": "東航及上航實際承運航班有指定館付費預訂服務，憑預訂碼核銷。此服務不代表所有機場或票種都含入場。",
-  "guest": "一人一碼，原則限 3 小時。",
-  "label": "付費入場",
+  "access": "當日搭乘上航出發，東方萬里行銀卡、金卡、白金卡可按卡級使用指定館。虹橋 T2 的 21 公尺層僅限頭等、商務艙旅客本人。浦東另有預訂服務。",
+  "guest": "付費服務一人一碼，原則限 3 小時。會員及艙等禮遇另按各館規定。",
+  "label": "東方萬里行、艙等與付費預訂",
   "bagSources": [
    [
     "行李 · global.ceair.com",
@@ -585,6 +637,18 @@ const serviceNotes = {
    [
     "貴賓室 · activity.ceair.com",
     "https://activity.ceair.com/UI/33673/app/index.html"
+   ],
+   [
+    "會員貴賓室權益",
+    "https://easternmiles.ceair.com/member/huiyuanshouce/app/zlxz/vipRight2.html"
+   ],
+   [
+    "東航 · 東航與上航預約館別",
+    "https://selfservice.ceair.com/Static/VipRoom/pc/dest/vipReserve.html"
+   ],
+   [
+    "東航 · 上海浦東航站指引",
+    "https://global.ceair.com/global/static/Announcement/TravelTips/AirportInformation/airportinfo/S_Ariport/"
    ]
   ]
  },
@@ -596,9 +660,9 @@ const serviceNotes = {
    "2 件各 23 kg",
    "每件三邊合計最多 158 cm。限公告適用航線及增值票種。"
   ],
-  "access": "搭乘川航國際及地區航線的金熊貓終身白金、白金及金卡會員，可依規定使用指定公務艙休息室。昆明自 2025 年 1 月起暫停以里程兌換入場。",
+  "access": "金熊貓金卡、白金卡及終身白金卡搭乘川航自營航班，可使用指定站點的公務艙貴賓室。境內線另須為川航班號。哩程兌換須於當日至指定櫃檯辦理，昆明暫停兌換。",
   "label": "金熊貓俱樂部",
-  "guest": "終身白金及白金卡可帶 1 位，金卡限本人。",
+  "guest": "白金、終身白金可帶 1 位同班旅客，金卡限本人。成都雙流、成都天府、重慶、北京的境內線可另帶 1 位未滿 12 歲兒童。",
   "bagSources": [
    [
     "行李 1 · serviceapp.sichuanair.com",
@@ -617,8 +681,55 @@ const serviceNotes = {
    [
     "貴賓室 2 · sichuanair.com",
     "https://www.sichuanair.com/affiche/affiche.html?afficheId=752"
+   ],
+   [
+    "川航 · 昆明指定南航 V7 與兒童限制",
+    "https://www.sichuanair.com/affiche/749.html"
+   ],
+   [
+    "金熊貓俱樂部 · 境內航班會員權益",
+    "https://www.sichuanair.com/goldenpandaclub/member-advancedMembers.html"
+   ],
+   [
+    "川航 · 指定櫃檯辦理哩程兌換",
+    "https://www.sichuanair.com/3utcms/webfile/page/affiche/44f719ad-fe6c-48c2-bb95-7c1eea2cf265-1.html"
    ]
-  ]
+  ],
+  "memberBags": {
+   "scope": "金熊貓俱樂部 · 川航自營航班",
+   "columns": [
+    "境內線",
+    "國際及地區線"
+   ],
+   "rows": [
+    [
+     "銀卡",
+     "+5 kg",
+     "未列加額"
+    ],
+    [
+     "金卡",
+     "+15 kg",
+     "+1 件"
+    ],
+    [
+     "白金、終身白金",
+     "+25 kg",
+     "+1 件"
+    ]
+   ],
+   "note": "境內線須同時為川航班號及川航執飛。國際及地區線限自營航線，單件重量按適用航線規則。",
+   "sources": [
+    [
+     "金熊貓俱樂部 · 境內航班會員權益",
+     "https://www.sichuanair.com/goldenpandaclub/member-advancedMembers.html"
+    ],
+    [
+     "金熊貓俱樂部 · 國際及地區航線",
+     "https://serviceapp.sichuanair.com/views/staticinfo/static6368297f87ec4c25ac1a96fbc8168256.html"
+    ]
+   ]
+  }
  },
  "9C": {
   "summary": [
@@ -682,8 +793,8 @@ const serviceNotes = {
    "20 kg",
    "中國境內線經濟艙與超級經濟艙各 20 kg，公務艙 40 kg。依 2025 年 3 月 30 日生效的修訂表，特殊票種另查票面。"
   ],
-  "access": "航司訪談及浙江媒體都提到長龍航空貴賓室。杭州蕭山的現行適用票種、卡級與攜伴名額請向航空公司確認。",
-  "label": "杭州館別與資格待核",
+  "access": "長龍航空在杭州蕭山 T3 設有自營貴賓室。中國境內線公務艙及乘雲金卡有旅客使用紀錄，適用票種與攜伴名額尚待確認，請在報到時詢問能否領取入場券。",
+  "label": "杭州 T3 自營館 · 資格待核",
   "warning": "運送條款轉載，請核對票面",
   "bagSources": [
    [
@@ -711,6 +822,18 @@ const serviceNotes = {
    [
     "浙江在線 · 長龍航空貴賓室",
     "https://zjnews.zjol.com.cn/ymkzj/202503/t20250307_30866733.shtml"
+   ],
+   [
+    "飛客 · 杭州 T3 金卡使用紀錄（2026 年 11 月）",
+    "https://www.flyert.com.cn/portal.php?aid=532302&mod=view"
+   ],
+   [
+    "飛客 · 杭州 T3 公務艙使用紀錄",
+    "https://www.flyert.com.cn/a-507328-1.html"
+   ],
+   [
+    "杭州蕭山機場 · 航廈與航空公司聯絡方式",
+    "https://www.hzairport.cn/ride/transfer.html"
    ]
   ]
  },
@@ -913,13 +1036,13 @@ const serviceNotes = {
  },
  "BT": {
   "summary": [
-   "波羅的海航空經濟艙",
+   "airBaltic 自營經濟艙",
    "合計 8 kg",
-   "MINI 僅 1 件座椅下小包，40 × 30 × 15 cm 內",
-   "Classic 1 件 23 kg",
-   "Flex 通常 2 件，依票面免費件數確認。"
+   "MINI 僅含 1 件 40 × 30 × 15 cm 小包。BASIC、CLASSIC、FLEX 可另帶 1 件 55 × 40 × 23 cm 登機箱。",
+   "CLASSIC 1 件 23 kg",
+   "MINI、BASIC 不含託運。FLEX 含 2 件合計 46 kg，每件最多 32 kg。"
   ],
-  "access": "商務艙及 airBaltic Club VIP 會員搭乘 airBaltic 實際承運航班，可使用官網所列機場的指定貴賓室。",
+  "access": "持當日 airBaltic 機票並搭乘該公司自營航班的商務艙旅客、airBaltic Club VIP 會員可使用指定貴賓室，每次最多 3 小時。在里加憑會籍入場須同時出示 VIP 卡及登機證。",
   "bagSources": [
    [
     "行李 1 · airbaltic.com",
@@ -934,8 +1057,50 @@ const serviceNotes = {
    [
     "貴賓室 · airbaltic.com",
     "https://www.airbaltic.com/en/extra-services/business-lounge"
+   ],
+   [
+    "airBaltic Club · VIP 入場文件",
+    "https://www.airbaltic.com/en/airbaltic-club/airbaltic-club-levels-benefits"
+   ],
+   [
+    "airBaltic · 里加轉機",
+    "https://www.airbaltic.com/en/check-in-information/transferring-at-riga-airport"
+   ],
+   [
+    "里加機場 · Primeclass Business Lounge",
+    "https://www.riga-airport.com/en/business-lounge"
    ]
-  ]
+  ],
+  "memberBags": {
+   "scope": "airBaltic Club · 經濟艙手提行李",
+   "columns": [
+    "件數",
+    "合計限重"
+   ],
+   "rows": [
+    [
+     "Executive",
+     "小包及登機箱各 1 件",
+     "共 12 kg"
+    ],
+    [
+     "VIP",
+     "小包 1 件及登機箱 2 件",
+     "共 24 kg"
+    ]
+   ],
+   "note": "適用 airBaltic 自營經濟艙，含 MINI。小包上限 40 × 30 × 15 cm，登機箱每件 55 × 40 × 23 cm。託運禮遇另查會員規則。",
+   "sources": [
+    [
+     "airBaltic Club · VIP 入場文件",
+     "https://www.airbaltic.com/en/airbaltic-club/airbaltic-club-levels-benefits"
+    ],
+    [
+     "airBaltic · 會員手提額度",
+     "https://www.airbaltic.com/en/baggage/cabin-baggage"
+    ]
+   ]
+  }
  },
  "DE": {
   "summary": [

@@ -218,7 +218,7 @@ const travel = {
         "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/lounges/partner-lounges/europe/"
       ]
     ],
-    "loungeReviewed": "2026-12-19"
+    "loungeReviewed": "2026-12-20"
   },
   "NH": {
     "scope": "台灣出發前往日本",
@@ -355,7 +355,7 @@ const travel = {
       ]
     ],
     "loungeNote": "以 ANA 集團或星盟成員自營航班為例。白金、鑽石會員可依規定用哩程或升等點數兌換第 2 至 4 位同行者的入場資格。經濟艙付費入場依購買管道及訂位艙等限制，兒童同成人價，ANA SUITE LOUNGE 不適用。",
-    "loungeReviewed": "2026-12-19"
+    "loungeReviewed": "2026-12-20"
   },
   "SQ": {
     "scope": "新航自營航班 · 台灣往返新加坡及美加線",
@@ -518,7 +518,8 @@ const travel = {
         "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/flying-withus/lounge/SilverKris-Lounge-and-KrisFlyer-Gold-Lounge-Access.pdf"
       ]
     ],
-    "loungeNote": "以樟宜出發航班為例。商務艙旅客如另有適用會籍，可依會籍規定攜伴。由酷航執飛的聯營航班另有規定。"
+    "loungeNote": "以樟宜出發航班為例。商務艙旅客如另有適用會籍，可依會籍規定攜伴。由酷航執飛的聯營航班另有規定。",
+    "loungeReviewed": "2026-12-20"
   },
   "TG": {
     "scope": "亞洲區內國際線 · 計件制",
@@ -622,7 +623,8 @@ const travel = {
         "泰航各站與入場資格",
         "https://www.thaiairways.com/en-hk/content/ground-services/lounges/"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-20"
   },
   "UA": {
     "scope": "高雄往返東京成田",
@@ -993,7 +995,7 @@ const travel = {
         "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
       ]
     ],
-    "loungeReviewed": "2026-12-19"
+    "loungeReviewed": "2026-12-20"
   },
   "AF": {
     "scope": "法航自營經濟艙",
@@ -1311,7 +1313,8 @@ const travel = {
         "https://www.delta.com/us/en/delta-sky-club/locations"
       ]
     ],
-    "loungeNote": "以上為 Delta Sky Club 規則。Delta One Lounge 另核對當日票種，國際夥伴貴賓室依各站規定。"
+    "loungeNote": "以上為 Delta Sky Club 規則。Delta One Lounge 另核對當日票種，國際夥伴貴賓室依各站規定。",
+    "loungeReviewed": "2026-12-20"
   },
   "VN": {
     "scope": "台灣出發前往越南",
@@ -1418,7 +1421,7 @@ const travel = {
       ]
     ],
     "loungeNote": "扣哩攜伴與免費名額分開計算。受讓人名單內每人國內線 2,500 哩、國際線 4,500 哩，名單外加收 20%。",
-    "loungeReviewed": "2026-12-19"
+    "loungeReviewed": "2026-12-20"
   },
   "CX": {
     "scope": "台灣往返香港",
@@ -1522,7 +1525,8 @@ const travel = {
         "會員與攜伴條款",
         "https://www.cathaypacific.com/content/dam/cx/membership/tncs/cathay-membership-programme-tncs-20260817_en.pdf#page=9"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-20"
   },
   "JL": {
     "scope": "日航自營國際線",
@@ -1663,7 +1667,7 @@ const travel = {
       ]
     ],
     "loungeNote": "以上以日航自營航班為例。符合資格的會員可另用貴賓室使用券邀請第 2、3 位同行者進入 Sakura Lounge，頭等艙貴賓室不適用此券。",
-    "loungeReviewed": "2026-12-19"
+    "loungeReviewed": "2026-12-20"
   },
   "BA": {
     "scope": "英航自營經濟艙",
@@ -1992,7 +1996,8 @@ const travel = {
         "Platinum One 攜伴",
         "https://www.qantas.com/en-au/frequent-flyer/status-tiers/platinum-one/lounge-access"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-20"
   },
   "JX": {
     "scope": "星宇自營國際線 · 一般個人機票",
@@ -2175,7 +2180,8 @@ const travel = {
         "COSMILE 會員規則",
         "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Manual%28zh-TW%29_651%29_tcm5-15727.pdf#page=15"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-20"
   },
   "EK": {
     "scope": "台北往返杜拜經濟艙",
@@ -2548,7 +2554,7 @@ const travel = {
       ]
     ],
     "loungeNote": "共掛航班另依夥伴規定。百萬哩會員使用廈航指定合作館時，僅可帶 1 人。",
-    "loungeReviewed": "2026-12-19"
+    "loungeReviewed": "2026-12-20"
   },
   "PG": {
     "scope": "曼谷航空自營航班",
@@ -3439,7 +3445,8 @@ const travel = {
         "貴賓室資格",
         "https://m.airchina.com.cn/c/invoke/zyxxsRules%40pg"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-20"
   },
   "AI": {
     "scope": "新加坡或香港飛往印度的經濟艙",
@@ -4469,7 +4476,8 @@ const travel = {
         "各館入場條件",
         "https://www.ita-airways.com/gb/en/book-and-prepare/travel-information/at-the-airport/lounges/lounges-admission"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-20"
   },
   "LO": {
     "scope": "歐洲線經濟艙",
@@ -4760,7 +4768,8 @@ const travel = {
         "尊鵬閣",
         "https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/BoadingServices/KingLoungeIntroduction/KingLoungeIntroduction_en?language_id=102"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-20"
   },
   "SA": {
     "scope": "非洲境內國際線經濟艙",
@@ -5586,7 +5595,8 @@ const travel = {
         "會員貴賓室權益",
         "https://easternmiles.ceair.com/member/huiyuanshouce/app/zlxz/vipRight2.html"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-20"
   },
   "GA": {
     "scope": "國際線經濟艙，2026 年 9 月 1 日起開票",
@@ -5704,7 +5714,7 @@ const travel = {
         "https://www.garuda-indonesia.com/static/en/garudamiles/tentang-garudamiles/garudamiles-regular.html?lang=en&loc=id"
       ]
     ],
-    "loungeReviewed": "2026-12-19",
+    "loungeReviewed": "2026-12-20",
     "loungeNote": "雅加達、峇里島兩站，白金卡持印尼鷹航機票可於起飛前 4 小時入場。搭其他天合聯盟成員航班則依 Elite Plus 資格，起飛前 3 小時入場。"
   },
   "KQ": {
@@ -6485,7 +6495,8 @@ const travel = {
         "白鷺會員權益",
         "https://cdn-mfemas.xiamenair.com/cms_mobile/newMemberHandbook/fourth/two.html"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-20"
   },
   "AS": {
     "scope": "美國本土國內線 · Main 與 Saver",
@@ -6594,7 +6605,8 @@ const travel = {
         "https://www.alaskaair.com/en-gb/content/airport-lounge/location-and-hours"
       ]
     ],
-    "loungeNote": "報到前須將適用會員號碼加入訂位紀錄。"
+    "loungeNote": "報到前須將適用會員號碼加入訂位紀錄。",
+    "loungeReviewed": "2026-12-20"
   },
   "AA": {
     "scope": "美國往返日本 · 經濟艙",
@@ -6907,7 +6919,8 @@ const travel = {
         "赫爾辛基貴賓室",
         "https://www.finnair.com/en/smooth-travelling-at-helsinki-airport/finnair-lounges-at-helsinki-airport"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-20"
   },
   "HA": {
     "scope": "夏威夷島際線 · AS 班號",
@@ -8686,7 +8699,8 @@ const travel = {
         "會員貴賓室權益",
         "https://www.csair.com/newh5/en/membermanual/level/benefits/"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-20"
   },
   "HU": {
     "scope": "台灣往返中國大陸經濟艙（品牌票價）",
@@ -8780,7 +8794,8 @@ const travel = {
         "合作貴賓室",
         "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=TW&LANGUAGE=TW&PAGE=AIST&SITE=CBHZCBHZ"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-20"
   },
   "AK": {
     "scope": "馬來西亞亞航 AK 國際線",
