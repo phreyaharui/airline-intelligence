@@ -419,7 +419,7 @@ footer{border-top:1px solid var(--line)}
 }
 
 /* Choose the original ticket, then compare destination cabins. */
-#panel.upgradePanel{background:transparent;border:0;padding:0;box-shadow:none}
+@media(max-width:760px){#panel.upgradePanel{background:transparent;border:0;padding:0;box-shadow:none}}
 .upSearch,.upCard,.upInfo,.upRestriction{background:white;border:1px solid #d9e4f1;border-radius:16px;box-shadow:0 3px 10px #28446706}
 .upSearch{padding:18px 20px}
 .upSearch .meta{margin-bottom:9px}
@@ -560,3 +560,36 @@ body:has(#upgradeSheet[open]){overflow:hidden}
 #sheetBody .upMatch>th{box-shadow:inset 3px 0 #3077d6}
 #sheetBody .upLegend{font-size:.89rem;color:#1654a7}
 #sheetBody .upLegend:before{content:"";display:inline-block;vertical-align:middle;width:12px;height:12px;background:#eaf3ff;border:1px solid #84afe6;border-radius:3px;margin-right:6px}
+
+/* Desktop upgrades use the same panel, table and fare-code badges as tickets. */
+@media(min-width:761px){
+ .upgradePanel .upSearch{padding:0;background:transparent;border:0;box-shadow:none}
+ .upSearch .meta h3{font-size:1.16rem}
+ .upSearch .upScope{margin-bottom:10px}
+ .upSearch .route{margin-bottom:12px}
+ .upSearch .zonePickers .route,.upSearch .upCode .route{margin-bottom:0}
+ .upSearch .upContext{border:0;margin-top:10px;padding:0}
+ .upgradePanel .upToolbar{margin:9px 0 5px}
+ .upToolbar h3{font-size:1.03rem}
+ .upSearch .upTabs button{min-height:36px}
+ .upSearch .upCodes button,.upSearch .upSingle,.upSearch .upFixed{min-height:44px}
+ .upSearch .upCode .routeValue{min-height:44px;padding-block:9px}
+ .upgradeGrid.cabinOnly thead th{width:50%}
+ .splitUpgrade thead th:first-child{width:32%}
+ .splitUpgrade thead th:nth-child(2){width:22%}
+ .splitUpgrade td:nth-child(2){white-space:normal;text-wrap:balance;font-size:.98rem;font-weight:550}
+ .splitUpgrade .plan{display:block;margin:0}
+ :is(.upgradeGrid,.splitUpgrade) .booking{
+  display:inline-block;vertical-align:middle;padding:2px 6px;border-radius:5px;
+  max-width:100%;background:#e5efff;margin:2px 0 2px 6px;font-size:.89rem;overflow-wrap:anywhere
+ }
+ .splitUpgrade .booking{margin-left:0}
+}
+@container(max-width:575px){
+ .splitUpgrade thead th:first-child{width:28%}
+ .splitUpgrade thead th:nth-child(2){width:25%}
+ .splitUpgrade :is(th,td){padding:10px 4px}
+ .splitUpgrade :is(td,thead th){font-size:.9rem}
+ .splitUpgrade td small{display:block;margin-left:0}
+ .splitUpgrade th:first-child{padding-left:9px}
+}

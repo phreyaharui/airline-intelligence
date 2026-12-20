@@ -24,7 +24,7 @@ function app(search = "", now = '2026-12-19T02:00:00Z') {
   }
   const env = vm.createContext({
     document: { querySelector: lookup, querySelectorAll: () => [], body: lookup('body'), addEventListener() {} },
-    location: { search, href:'https://example.com/awards/'+search },history:{replaceState(){}},matchMedia:()=>({matches:false,addEventListener(){}}), URL, URLSearchParams,
+    location: { search, href:'https://example.com/awards/'+search },history:{replaceState(){}},matchMedia:()=>({matches:false,addEventListener(type,fn){this['on'+type]=fn}}), URL, URLSearchParams,
     Option: function (text, value) { this.text = text; this.value = value; },
     Date: class extends Date { constructor(...args) { super(...(args.length ? args : [now])); } }
   });
@@ -210,6 +210,7 @@ for (const id of ['BR','JX','DL']) {
 }
 function upgrade(query, expected) {
   const enter = app('?view=upgrade&airline=' + query);
+  enter('mobile.matches=true; mobile.onchange()');
   assert.equal(enter('content().chart.options[route][0]'),expected);
   const view = enter("$('#panel').innerHTML");
   html(view,query);
@@ -235,6 +236,41 @@ for(const id of ['AF','KL']) assert.match(upgrade(id+'&route=0','洲際線'),/�
 assert.match(records.B7.u.chart.options[0][2],/未設豪經艙/);
 console.log('PASS grouped routes, original rates and previous links');
 
+// Changing the viewport must keep the selection, while desktop filters the
+// actual table rows and the dialog still compares the whole route.
+{
+ const br=app('?view=upgrade&airline=BR&route=7&rbd=Q');
+ const panel=()=>br("$('#panel').innerHTML");
+ const dataRows=v=>(v.match(/<th scope="row">/g)||[]).length;
+ assert.equal(dataRows(panel()),2);
+ assert.match(panel(),/原票艙等<\/th>.*升等後<\/th>.*每段哩程<\/th>/);
+ assert.match(panel(),/<mark>Q<\/mark>.*無豪經艙.*45,000.*有豪經艙.*60,000/);
+ assert.match(panel(),/豪經艙.*25,000/);
+ assert.doesNotMatch(panel(),/upCards|35,000|50,000/);
+ const before=br('[route,originCabin,booking].join()');
+ br('openUpgradeDialog(false)');
+ const full=br("$('#sheetBody').innerHTML");
+ assert(dataRows(full)>2);
+ assert.equal((full.match(/class="upMatch"/g)||[]).length,2);
+ br('mobile.matches=true;mobile.onchange()');
+ assert.match(panel(),/upCards/);
+ assert.doesNotMatch(panel(),/class="upgradeGrid/);
+ br('mobile.matches=false;mobile.onchange()');
+ assert.equal(dataRows(panel()),2);
+ assert.equal(br('[route,originCabin,booking].join()'),before);
+ const desktop=id=>app('?view=upgrade&airline='+id)("$('#panel').innerHTML");
+ assert.match(desktop('SQ'),/原票艙等<\/th>.*升等後<\/th>.*Saver<\/th>.*Advantage<\/th>/);
+ const sq=app('?view=upgrade&airline=SQ');
+ sq('openUpgradeDialog(false)');
+ assert.match(sq("$('#sheetBody').innerHTML"),/splitUpgrade/);
+ sq('mobile.matches=true;mobile.onchange()');
+ assert.match(sq("$('#sheetBody').innerHTML"),/nextCabin/);
+ assert.doesNotMatch(sq("$('#sheetBody').innerHTML"),/splitUpgrade/);
+ assert.match(desktop('OS&partner=BR'),/升等後<\/th>.*每段哩程<\/th>.*商務艙.*30,000/);
+ assert.match(desktop('BR&partner=NH'),/升等後艙別<\/th>/);
+ assert.match(desktop('CX'),/依航班報價/);
+}
+
 // Exercise the actual selectors for every market, season, cabin and code.
 // Reference fares and exclusions may narrow a result but never create a price.
 const ups={carriers:0,own:0,structured:0,partners:0,markets:0,origins:0,codes:0,checks:0};
@@ -251,7 +287,33 @@ function verifyUpgrade(p,partner){
   ups.markets++;
   assert(out.includes('data-up-table'),scope);
   assert(!out.includes('data-dir='),scope);
-  if(!structured){assert(out.includes('upInfo'),scope); continue}
+  if(!structured){
+   assert(out.includes('<table'),scope);
+   mobile.matches=true;
+   assert(upgradePanel(p,partner).includes('upInfo'),scope);
+   mobile.matches=false;
+   continue;
+  }
+  function bothViews(model){
+   const desktop=upgradeResults(p,partner,model);
+   html(desktop,scope);
+   assert(!desktop.includes('upCard'),scope);
+   if(model.check){
+    assert(!desktop.includes('<table')&&desktop.includes(esc(model.check.status)),scope);
+   }else{
+    assert.equal((desktop.match(/<th scope="row">/g)||[]).length,model.visible.length,scope);
+    const cols=(desktop.match(/<th scope="col">/g)||[]).length;
+    assert(cols>=2,scope);
+    assert.equal((desktop.match(/<td[ >]/g)||[]).length,model.visible.length*(cols-1),scope);
+    for(const row of model.visible){
+     for(const v of row.slice(2).map(band))if(typeof v==='number')assert(desktop.includes(v.toLocaleString('en-US')),scope);
+    }
+   }
+   mobile.matches=true;
+   const cards=upgradeResults(p,partner,model);
+   mobile.matches=false;
+   return cards;
+  }
   const full=partner?partnerMatrix(p):redemptionTable(p);
   html(full,scope+' full');
   const all=upgradeRows(p,partner);
@@ -262,7 +324,7 @@ function verifyUpgrade(p,partner){
   for(const key of upgradeModel(p,partner).keys){
    originCabin=key;booking='';
    const base=upgradeModel(p,partner);
-   const rendered=upgradeResults(p,partner,base);
+   const rendered=bothViews(base);
    html(rendered,scope+' '+key);
    assert(rendered.includes('upCard'),scope+' '+key);
    base.visible.forEach(r=>included.add(r));
@@ -273,7 +335,7 @@ function verifyUpgrade(p,partner){
     const model=upgradeModel(p,partner);
     assert.equal(booking,code,scope);
     assert.equal(originCabin,key,scope);
-    const cards=upgradeResults(p,partner,model);
+    const cards=bothViews(model);
     html(cards,scope+' '+key+' '+code);
     ups.codes++;
     if(model.check){

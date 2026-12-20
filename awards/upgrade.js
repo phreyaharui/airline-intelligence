@@ -129,7 +129,7 @@ function upgradeOffer(row,partner){
   if(match){label=match[1].replace(/^升/,'');inline=match[2]||match[3]}
  }
  const title=cabinInfo(label).title||label;
- return {row,source,title,inline,values:values.map(band),rates:upgradeRates(row)};
+ return {row,source,title,target:label,inline,values:values.map(band),rates:upgradeRates(row)};
 }
 function sourceText(source){
  const {title,codes}=cabinInfo(source);
@@ -177,6 +177,10 @@ function upgradeResults(p,partner,model){
  const {rows,visible,fares,check}=model;
  const guide=partner?'':fareGuide(p,rows,fares.refs);
  if(check)return '<div class="upRestriction"><b>'+esc(booking)+' 艙 · '+esc(check.status)+'</b><p>'+line(check.note)+'</p>'+eligibilityLink(p)+'</div>';
+ const zones=p.chart?.zones&&route>=sqZoneOffset?zoneMessage(visible,true):'';
+ const extra=partner&&visible.some(r=>upgradeLeg(r)==='first')?'<p class="context">限當班設有頭等艙並開放夥伴升等的航段，請確認機型及機位。</p>':'';
+ const intro=guide+zones+extra;
+ if(!mobile.matches)return intro+(partner?partnerMatrix(p,visible):redemptionTable(p,visible));
  const groups=new Map();
  for(const row of visible){
   const item=upgradeOffer(row,partner);
@@ -185,9 +189,7 @@ function upgradeResults(p,partner,model){
  }
  const order=Object.keys(originNames);
  const cards=[...groups.values()].sort((a,b)=>order.indexOf(cabinKey(a[0].title))-order.indexOf(cabinKey(b[0].title)));
- const zones=p.chart?.zones&&route>=sqZoneOffset?zoneMessage(visible,true):'';
- const extra=partner&&visible.some(r=>upgradeLeg(r)==='first')?'<p class="context">限當班設有頭等艙並開放夥伴升等的航段，請確認機型及機位。</p>':'';
- return guide+zones+extra+'<div class="upCards">'+cards.map(g=>fareCard(g,p,partner,model)).join('')+'</div>';
+ return intro+'<div class="upCards">'+cards.map(g=>fareCard(g,p,partner,model)).join('')+'</div>';
 }
 function upToolbar(title){
  return '<div class="upToolbar"><h3>'+esc(title)+'</h3><button type="button" data-up-table aria-haspopup="dialog">'+ic('table')+'查看全表</button></div>';
@@ -217,14 +219,14 @@ function upgradePanel(p,partner=false,prefix=''){
   originCabin=direction=booking='';
   const head=p.headers||p.head;
   const items=p.grid?.[route]||p.rows;
-  content='<div class="upSearch">'+intro+'</div>'+upToolbar(head?.join(' · ')||'升等說明')+
-   '<dl class="upInfo">'+items.map(([name,...vals])=>'<div><dt>'+line(name)+'</dt><dd>'+vals.map(v=>typeof v==='number'?upValue(v,p.unit||'哩'):line(v)).join(' ')+'</dd></div>').join('')+'</dl>';
+  const summary=mobile.matches?'<dl class="upInfo">'+items.map(([name,...vals])=>'<div><dt>'+line(name)+'</dt><dd>'+vals.map(v=>typeof v==='number'?upValue(v,p.unit||'哩'):line(v)).join(' ')+'</dd></div>').join('')+'</dl>':
+   partner?partnerMatrix(p):rules(p);
+  content='<div class="upSearch">'+intro+'</div>'+upToolbar(mobile.matches&&head?head.join(' · '):'升等說明')+summary;
  }
  return content+'<div class="upFoot">'+(guide?scope:'')+info+details+sources(p.links)+'</div>';
 }
-function openUpgradeDialog(help){
+function renderUpgradeDialog(help){
  const partner=network!=='own',p=partner?partnerRule():content();
- const dialog=$('#upgradeSheet');
  $('#sheetTitle').textContent=help?'在哪裡看訂位艙等？':selected.zh+(partner?' · '+carrierName(operator):'')+'升等全表';
  let body;
  if(help){
@@ -241,5 +243,9 @@ function openUpgradeDialog(help){
    limitations+(p.note?'<p>'+line(p.note)+'</p>':'');
  }
  $('#sheetBody').innerHTML=body;
+}
+function openUpgradeDialog(help){
+ const dialog=$('#upgradeSheet');
+ renderUpgradeDialog(help);
  dialog.showModal();dialog.scrollTop=0;$('#closeSheet').focus({preventScroll:true});
 }

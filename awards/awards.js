@@ -286,6 +286,7 @@ picker.onclose=()=>{$('#picker').append($('#chooser'));query.value='';planFilter
 mobile.addEventListener('change',()=>{
  if(picker.open)picker.close();else renderList(true);
  draw();
+ if($('#upgradeSheet').open&&$('#sheetBody').querySelector('table'))renderUpgradeDialog(false);
 });
 $('#tabs').onclick=e=>{
  const b=e.target.closest('[data-mode]');
@@ -490,28 +491,29 @@ function zoneMessage(rows,upgrade){
  if(rows.some(r=>r.at(-1)===null))parts.push('「—」僅有 Saver。');
  return '<p class="context zoneNote">'+esc(parts.join(' '))+'</p>';
 }
-function redemptionTable(p){
+// Omit the subset for the full comparison dialog. Inline results share the
+// same price formatting, using only rows matched by the cabin and code.
+function redemptionTable(p,subset=null){
  const c=p.chart;
  const [label,allRows,note]=c?c.options[route]:[p.scope,p.rbd,''];
  const upgrade=mode==='u';
- const rows=upgrade?fareRows(p):allRows;
+ const rows=subset??(upgrade?fareRows(p):allRows);
  const columns=c?.columns||(upgrade?['原票艙等','升等後','兌換條件']:rows[0].length===3?['座艙','代碼','單程'+(p.unit||'點數')]:['座艙','酬賓票代碼']);
  const value=v=>{
   const n=band(v);
   return typeof n==='number'?n.toLocaleString('en-US')+'<small>'+esc(c?.unit||'哩')+'</small>':line(n);
  };
- const head=columns.map(s=>'<th scope="col">'+esc(s)+'</th>').join('');
- const refs=referenceFares(p,rows);
- // The full table compares every fare in the active market, irrespective of filters.
- const matrix=rows;
- const highlighted=upgrade?selectedUpgradeRows(p,false):null;
- const body=matrix.map(row=>{
+ const split=upgrade&&c?.compare&&!mobile.matches;
+ const headings=split?['原票艙等','升等後',...columns.slice(1)]:columns;
+ const head=headings.map(s=>'<th scope="col">'+esc(s)+'</th>').join('');
+ const highlighted=upgrade&&!subset?selectedUpgradeRows(p,false):null;
+ const active=subset?booking:'';
+ const body=rows.map(row=>{
   const [name,...values]=row;
   const tr=highlighted?.has(row)?'<tr class="upMatch">':'<tr>';
   if(c?.compare){
    const dest=upgrade?values.shift():null;
-   const origin=upgrade?cabin(name).replace(/ (Standard|Flexi)<\/span>/,'<span class="plan">$1</span></span>'):esc(name);
-   const target=dest?'<span class="nextCabin">→ '+esc(dest)+'</span>':'';
+   const origin=upgrade?cabin(name,active).replace(/ (Standard|Flexi)<\/span>/,'<span class="plan">$1</span></span>'):esc(name);
    const cells=values.map((n,i)=>{
     if(n===null)return '<td class="saverOnly" aria-label="僅提供 Saver">—</td>';
     const code=!upgrade&&p.rbd?.find(([s])=>s===name+' '+columns[i+1])?.[1];
@@ -520,7 +522,9 @@ function redemptionTable(p){
     const rate=special?value(Number(special[1]))+'<sup>'+special[2]+'</sup>':value(n);
     return '<td>'+rate+(code?'<span class="booking ticketCode">'+esc(code)+'</span>':'')+'</td>';
    });
-   return tr+'<th scope="row">'+origin+target+'</th>'+cells.join('')+'</tr>';
+   const next=dest&&!split?'<span class="nextCabin">→ '+esc(dest)+'</span>':'';
+   const target=split?'<td>'+cabin(dest)+'</td>':'';
+   return tr+'<th scope="row">'+origin+next+'</th>'+target+cells.join('')+'</tr>';
   }
   if(upgrade){
    const rates=upgradeRates(row);
@@ -529,7 +533,7 @@ function redemptionTable(p){
    const price=showRates?rates.map(([condition,amount])=>
     '<span class="cabinRate"><span class="rateLabel">'+esc(condition)+'</span>'+value(amount)+'</span>'
    ).join(''):value(values[1]);
-   return tr+'<th scope="row">'+cabin(name)+'</th><td>'+cabin(values[0])+'</td><td class="'+priceClass+'">'+price+'</td></tr>';
+   return tr+'<th scope="row">'+cabin(name,active)+'</th><td>'+cabin(values[0])+'</td><td class="'+priceClass+'">'+price+'</td></tr>';
   }
   const code=c?p.rbd?.find(([s])=>s===name)?.[1]:null;
   const seat=!c?esc(name).replace(/ (Saver|Advantage|Classic|Upper Class)$/, '<span class="plan">$1</span>'):esc(name);
@@ -537,9 +541,11 @@ function redemptionTable(p){
    values.map(v=>'<td>'+value(v)+'</td>').join('')+'</tr>';
  }).join('');
  const desc=[selected.zh,label,c?.levels?.[level],names[mode],c&&rows.some(r=>typeof band(r.at(-1))==='number')?'單位為'+(c.unit||'哩'):''].filter(Boolean).join(' ');
- const style=c?.compare?'amounts w3 compareGrid':upgrade?'upgradeGrid'+(c?'':' flexPrice'):'amounts w'+columns.length+(!c&&columns.length===3?' codePrice':'');
- const overview=c?.zones&&route>=sqZoneOffset?zoneMessage(matrix,upgrade):'';
- return fareGuide(p,rows,refs,'')+(note?'<p class="context">'+line(note)+'</p>':'')+overview+'<table class="'+style+'" aria-label="'+esc(desc)+'"><thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody></table>';
+ const style=split?'amounts compareGrid splitUpgrade':c?.compare?'amounts w3 compareGrid':upgrade?'upgradeGrid'+(c?'':' flexPrice'):'amounts w'+columns.length+(!c&&columns.length===3?' codePrice':'');
+ const table='<table class="'+style+'" aria-label="'+esc(desc)+'"><thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody></table>';
+ if(subset)return table;
+ const overview=c?.zones&&route>=sqZoneOffset?zoneMessage(rows,upgrade):'';
+ return fareGuide(p,rows,referenceFares(p,rows),'')+(note?'<p class="context">'+line(note)+'</p>':'')+overview+table;
 }
 function fillMatrix(){
  $('#matrix').innerHTML=redemptionTable(content());
@@ -578,22 +584,38 @@ function carrierPicker(ids,id,active,label){
  const symbol=byId.has(active)?tail(byId.get(active)):'';
  return '<label class="operating">'+symbol+'<span class="opName"><span>'+esc(label)+'</span><b>'+esc(carrierTag(active))+'</b></span><select id="'+id+'" aria-label="'+esc(label)+'">'+opts+'</select>'+ic('chevron')+'</label>';
 }
-function partnerMatrix(p){
- const head=p.headers||p.head;
- const rows=p.grid?p.grid[route]:p.rows;
+function partnerMatrix(p,subset=null){
+ const original=p.headers||p.head;
+ const rows=subset??(p.grid?p.grid[route]:p.rows);
+ const upgrade=mode==='u'&&partnerHasFares(p);
+ const desktop=upgrade&&!mobile.matches;
+ // Some partners put the cabin and charge together. Split only when every
+ // row has an explicit charge or condition, leaving cabin-only rules intact.
+ const separate=desktop&&original.length===2&&rows.every(row=>upgradeOffer(row,true).inline);
+ const head=separate?[original[0],'升等後',original[1].replace(/^(升等後|目標艙等)[與及]/,'')]:original;
  const hdr=head?'<thead><tr>'+head.map(k=>'<th scope="col">'+esc(k)+'</th>').join('')+'</tr></thead>':'';
  const rowLabel=k=>{
-  if(mode==='u'&&head&&cabinInfo(k).codes.length)return cabin(k);
+  if(mode==='u'&&head&&cabinInfo(k).codes.length)return cabin(k,subset?booking:'');
   if(p.grid&&mode==='t'&&/ [A-Z]$/.test(k))return esc(k.slice(0,-2))+'<span class="booking ticketCode">'+esc(k.slice(-1))+'</span>';
   return line(k);
  };
- const highlighted=mode==='u'&&partnerHasFares(p)?selectedUpgradeRows(p,true):null;
+ const highlighted=upgrade&&!subset?selectedUpgradeRows(p,true):null;
  const body=rows.map(row=>{
   const [k,...vals]=row;
-  return (highlighted?.has(row)?'<tr class="upMatch">':'<tr>')+'<th scope="row">'+rowLabel(k)+'</th>'+vals.map(v=>'<td>'+(typeof v==='number'?v.toLocaleString('en-US')+'<small>'+esc(p.unit||'哩')+'</small>':line(v))+'</td>').join('')+'</tr>';
+  const first=(highlighted?.has(row)?'<tr class="upMatch">':'<tr>')+'<th scope="row">'+rowLabel(k)+'</th>';
+  if(desktop){
+   const {target,inline}=upgradeOffer(row,true);
+   const rest=separate?[inline]:vals.slice(1);
+   return first+'<td>'+cabin(separate?target:vals[0])+'</td>'+rest.map(v=>
+    '<td class="'+(typeof v==='number'||/^[0-9,]+ (哩|點|公里)$/.test(v)?'miles':'price')+'">'+
+    (typeof v==='number'?v.toLocaleString('en-US')+'<small>'+esc(p.unit||'哩')+'</small>':line(v))+'</td>').join('')+'</tr>';
+  }
+  return first+vals.map(v=>'<td>'+(typeof v==='number'?v.toLocaleString('en-US')+'<small>'+esc(p.unit||'哩')+'</small>':line(v))+'</td>').join('')+'</tr>';
  }).join('');
  const caption=[selected.zh,carrierName(operator),names[mode],p.bands?.[route],p.grid?'單位為'+(p.unit||'哩'):''].filter(Boolean).join(' ');
- return '<table class="'+(p.grid?'amounts w'+head.length+(mode==='u'?' awardUp':''):'partnerRows')+'" aria-label="'+esc(caption)+'">'+hdr+'<tbody>'+body+'</tbody></table>';
+ const style=desktop?'upgradeGrid'+(head.length===2?' cabinOnly':''):
+  p.grid?'amounts w'+head.length+(mode==='u'?' awardUp':''):'partnerRows';
+ return '<table class="'+style+'" aria-label="'+esc(caption)+'">'+hdr+'<tbody>'+body+'</tbody></table>';
 }
 function drawPartner(){
  const p=partnerRule(),ids=optionsFor(selected.id)[network][mode],from=sponsor();
