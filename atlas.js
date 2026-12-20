@@ -33,6 +33,8 @@ const findGroup=id=>groups.find(g=>g.id===id);
 const primary=a=>a.category||a.alliance||(a.lcc?'low':a.regional?'regional':'indie');
 const matchGroup=(a,id)=>id==='all'||primary(a)===id;
 const input=$('#search'),sel=$('#country'),dlg=$('#detail');
+const compact=globalThis.matchMedia?.('(max-width: 660px)');
+const filterSheet=$('#filterSheet');
 const params=new URLSearchParams(location.search);
 const linkKey=params.get('airline')?.trim().toUpperCase();
 const deepLink=profileById.get(linkedBrandId(linkKey));
@@ -61,10 +63,10 @@ $('#menu').innerHTML=menuItem(groups[0])+'<h3>三大航空聯盟</h3>'+groups.sl
 let optionKey='';
 function options(){
  const available=brandScope()?archivedBrands:activeList();
- const key=[section,topic,brandView,available.length].join('/');
+ const key=[section,topic,brandView,available.length,compact?.matches].join('/');
  if(optionKey===key)return;
  optionKey=key;
- const previous=sel.value;const values=[...new Set(available.filter(a=>matchGroup(a,section)).flatMap(a=>a.country.split('／')))].sort((a,b)=>a==='台灣'?-1:b==='台灣'?1:collator.compare(a,b));sel.replaceChildren(new Option('所有國家／地區',''),...values.map(v=>new Option(v,v)));if(values.includes(previous))sel.value=previous}
+ const previous=sel.value;const values=[...new Set(available.filter(a=>compact?.matches||matchGroup(a,section)).flatMap(a=>a.country.split('／')))].sort((a,b)=>a==='台灣'?-1:b==='台灣'?1:collator.compare(a,b));sel.replaceChildren(new Option('所有國家／地區',''),...values.map(v=>new Option(v,v)));if(values.includes(previous))sel.value=previous}
 // Artwork and reference notes are keyed by editorial brand ID, never by the booking code.
 const markings = {
  "BR":{"tail":"BR","note":"綠色尾翼上，八角羅盤星外圍有橘色的地球經緯線。立榮則以白色羅盤星為主。","links":[["品牌標誌","https://github.com/soaring-symbols/soaring-symbols/tree/main/airlines/eva-air"]]},
@@ -574,15 +576,22 @@ function incomingCredit(a,show=false){
   '<span>哪些航班能累積到 '+esc(account)+'？</span>'+icon('down')+'</summary>'+
   incoming.map(r=>creditLine(r,true)).join('')+'<p class="creditHint">'+creditTerms+'</p></details>';
 }
-function creditDetails(a,show=false){
- return creditPreview(a,show)+incomingCredit(a,show);
+function creditDetails(a,show=false,includeIncoming=true){
+ const content=creditPreview(a,show)+(includeIncoming?incomingCredit(a,show):'');
+ const choices=creditByFlight.get(a.id);
+ if(!compact?.matches||show||!choices?.length)return content;
+ const count=new Set(choices.map(r=>creditPrograms[r.to])).size;
+ const cross=choices.some(r=>creditKind(r)==='跨聯盟');
+ const label=cross?'含跨聯盟':'夥伴累積';
+ return '<details class="partnerFold"><summary><span class="creditBadge">'+label+'</span>'+
+  '<span>'+count+' 個計畫與適用條件</span>'+icon('down')+'</summary>'+content+'</details>';
 }
 function brandIntro(content){
  return content?'<details class="brandIntro"><summary>品牌介紹'+icon('down')+'</summary>'+content+'</details>':'';
 }
 function familyOpen(id,filtered){
- if(filtered||creditMode())return true;
- if(topic===3&&section==='all')return expandedBrands.has(id);
+ if(filtered||creditMode()||(compact?.matches&&(brandScope()||airport)))return true;
+ if(section==='all'&&(topic===3||compact?.matches))return expandedBrands.has(id);
  return !closed.has(id);
 }
 
@@ -666,8 +675,7 @@ function directoryRow(a){
   '<span class="names"><b>'+esc(a.zh)+'</b><small lang="en">'+esc(a.en)+'</small></span>'+
   '<span class="planName">'+esc(note)+brief+'</span><span class="place">'+icon('pin')+esc(a.country)+'</span>'+
   '<span class="codes">'+(a.code?'<b>'+esc(a.code)+'</b>':'')+
-  (a.icao&&a.id!=='QL'?'<small>'+esc(a.icao)+'</small>':'')+'</span><span class="open">'+icon('add')+'</span></button>'+creditPreview(a)+
-  (topic===0||primary(a)==='indie'?incomingCredit(a):'');
+  (a.icao&&a.id!=='QL'?'<small>'+esc(a.icao)+'</small>':'')+'</span><span class="open">'+icon('add')+'</span></button>'+creditDetails(a,false,topic===0||primary(a)==='indie');
 }
 function profileUpdated(id){
  const a=profileById.get(id);
@@ -690,11 +698,13 @@ function directoryProfile(a){
  const service=a.service&&!simple?'<section class="programIntro"><h3>'+esc(a.service[0])+'</h3><p>'+esc(a.service[1])+'</p></section>':'';
  const history=a.history?'<ol class="timeline">'+a.history.map(([year,line])=>'<li><time>'+esc(year)+'</time><p>'+esc(line)+'</p></li>').join('')+'</ol>':'';
  const follow=a.id==='OZ'?'<a class="nextBrand" href="?topic=brand&amp;airline=KE">查看大韓航空 →</a>':'';
- popup(title+'<div class="pane directoryPane">'+info+(topic===0?plan+intro:intro+plan)+creditDetails(a,creditMode())+service+follow+history+
+ popup('<div class="profileDock">'+title+'</div><div class="pane directoryPane">'+info+(topic===0?plan+intro:intro+plan)+creditDetails(a,creditMode())+service+follow+history+
   refs([...(b?.sources||[]),...a.sources],'資料來源')+'</div><p class="asof">資料更新　'+profileUpdated(a.id)+'</p>');
 }
 function chooseBrandView(key){
- brandView=key;expandedBrands.clear();closed.clear();sel.value='';input.value='';render();
+ brandView=key;expandedBrands.clear();closed.clear();
+ if(!compact?.matches){sel.value='';input.value=''}
+ render();
  $('#groups [data-catalog][aria-pressed=true]')?.focus({preventScroll:true});
 }
 function directBrand(q){
@@ -900,6 +910,34 @@ $('#topics').addEventListener('click',e=>{
  if(topic===3&&directBrand(queryInfo().q)?.category==='past')brandView='past';
  render();
 });
+function syncMobileSearch(rows,query,current,award){
+ const single=query&&rows.length===1?rows[0]:null;
+ const primaryMatch=compact?.matches&&single&&serviceCarriers.includes(single)&&!creditMode();
+ const nav=$('.awardNav');
+ nav.href=primaryMatch?'awards/?airline='+encodeURIComponent(single.id)+(award?'&view='+award:''):'awards/';
+ nav.ariaLabel=primaryMatch?single.zh+'哩程兌換':'哩程兌換';
+ const quick=topic===3&&!brandScope()&&rows.length>0&&(!!single||section!=='all');
+ $('.directory').dataset.quick=String(quick);
+ if(compact?.matches){
+  if(section!=='all'||sel.value)$('#heading').textContent='篩選結果';
+  else if(quick&&single)$('#heading').textContent=findGroup(primary(single))?.name||'搜尋結果';
+ }
+ const count=Number(section!=='all')+Number(!!sel.value);
+ $('#filterCount').hidden=!count;
+ $('#filterCount').textContent=count;
+ $('#showResults').textContent='查看 '+rows.length+' 筆結果';
+ if(compact?.matches){
+  const filters=[section!=='all'?current.name:'',sel.value].filter(Boolean);
+  $('#active').hidden=!filters.length;
+  $('#active').innerHTML='<span>'+filters.map(esc).join(' · ')+'</span><button type="button" id="clearConditions">清除篩選</button>';
+ }
+}
+function groupIntro(group){
+ if(section==='all')return '';
+ const link=group.link?' <a href="'+group.link+'" target="_blank" rel="noopener noreferrer">參考來源</a>':'';
+ const intro='<p class="intro">'+group.about+link+'</p>';
+ return compact?.matches?'<details class="groupNote"><summary>關於'+group.name+icon('down')+'</summary>'+intro+'</details>':intro;
+}
 function render(){
  options();
  const menuSource=topic===3?directoryBrands:activeList();
@@ -917,11 +955,12 @@ function render(){
  $('#size').textContent=rows.length+(creditMode()?' 家':' 筆');
  $('#active').hidden=!(query||sel.value);
  $('#active').innerHTML='<span>'+[section==='all'?'全部分類':current.name,sel.value,query?'「'+esc(input.value.trim())+'」':''].filter(Boolean).join(' · ')+'</span><button type="button" id="reset">清除篩選</button>';
+ syncMobileSearch(rows,query,current,award);
  const show=brandScope()?[archiveGroup]:section==='all'?groups.slice(1):[current];
  let content=show.map(g=>{
   const list=rows.filter(a=>section==='all'?primary(a)===g.id:matchGroup(a,g.id));
   if(!list.length)return '';
-  return '<details class="family" data-id="'+g.id+'" '+(familyOpen(g.id,query||sel.value)?'open':'')+'><summary>'+icon(g.id)+'<span class="famtitle">'+g.name+'</span><span class="fameng" lang="en">'+g.en+'</span><span class="famcount">'+(g.id==='one'&&list.length===16?'15 成員 · ':'')+list.length+' 筆</span>'+icon('down')+'</summary>'+(section!=='all'?'<p class="intro">'+g.about+(g.link?' <a href="'+g.link+'" target="_blank" rel="noopener noreferrer">參考來源</a>':'')+'</p>':'')+(topic===1?baggageList(list,g):'<div class="list">'+list.map(a=>row(a,award)).join('')+'</div>')+'</details>';
+  return '<details class="family" data-id="'+g.id+'" '+(familyOpen(g.id,query||sel.value)?'open':'')+'><summary>'+icon(g.id)+'<span class="famtitle">'+g.name+'</span><span class="fameng" lang="en">'+g.en+'</span><span class="famcount">'+(g.id==='one'&&list.length===16?'15 成員 · ':'')+list.length+' 筆</span>'+icon('down')+'</summary>'+groupIntro(g)+(topic===1?baggageList(list,g):'<div class="list">'+list.map(a=>row(a,award)).join('')+'</div>')+'</details>';
  }).join('');
  if(topic===2)content=loungeSearchHeader()+(content||'<div class="empty"><b>這個範圍未收錄相符的館別</b><p>可換一座機場，或取消機場篩選查看航空公司的官方查詢入口。</p><button type="button" id="showAll">顯示全部航空公司</button></div>');
  if(topic===1)content=bagViews()+content;
@@ -946,7 +985,44 @@ $('#groups').addEventListener('change',e=>{
  render();$('#airportFilter').focus({preventScroll:true});
 });
 function choose(id){section=id;brandView='live';selectedAirport='';closed.clear();expandedBrands.clear();if(id==='all')creditTarget='';input.value='';sel.value='';options();render()}
-$('#menu').addEventListener('click',e=>{let b=e.target.closest('[data-group]');if(b){choose(b.dataset.group);if($('.controls').getBoundingClientRect().top<0) $('main').scrollIntoView({block:'start'})}});
+// Reuse the live controls in the mobile sheet so that counts and selections cannot diverge.
+function setConditions(group,resetCountry=false){
+ section=group;
+ if(group!=='all')brandView='live';
+ if(resetCountry)sel.value='';
+ closed.clear();expandedBrands.clear();
+ render();
+}
+$('#menu').addEventListener('click',e=>{
+ const b=e.target.closest('[data-group]');
+ if(!b)return;
+ if(filterSheet.open){setConditions(b.dataset.group);return}
+ choose(b.dataset.group);
+ if($('.controls').getBoundingClientRect().top<0)$('main').scrollIntoView({block:'start'});
+});
+$('#filterButton').onclick=()=>{
+ $('#filterFields').append($('#menu'),sel.closest('label'));
+ filterSheet.showModal();
+};
+$('#resetFilter').onclick=()=>setConditions('all',true);
+$('#showResults').onclick=$('#dismissFilter').onclick=()=>filterSheet.close();
+filterSheet.onclick=e=>{
+ if(e.target===filterSheet&&e.clientY<filterSheet.getBoundingClientRect().top)filterSheet.close();
+};
+filterSheet.onclose=()=>{
+ $('.directory').before($('#menu'));
+ $('#filterButton').before(sel.closest('label'));
+};
+compact?.addEventListener('change',()=>{
+ if(filterSheet.open)filterSheet.close();
+ render();
+});
+input.addEventListener('keydown',e=>{
+ if(e.key!=='Enter'||e.isComposing||!compact?.matches)return;
+ e.preventDefault();
+ input.blur();
+ $('.directory').scrollIntoView({block:'start'});
+});
 $('#groups').addEventListener('click',e=>{
  if(togglePolicy(e))return;
  const viewKey=e.target.closest('[data-catalog]');
@@ -970,12 +1046,12 @@ $('#groups').addEventListener('click',e=>{
  }
  let b=e.target.closest('[data-code]'),sum=e.target.closest('summary');if(b)openAirline(b.dataset.code,topic===2?(e.target.closest('[data-station]')?.dataset.station||airport||queryRooms(b.dataset.code)[0]?.code):'');else if(sum?.parentElement.matches('.family')){
   const el=sum.parentElement,id=el.dataset.id;
-  if(input.value.trim()||sel.value||creditMode())return;
-  if(topic===3&&section==='all')el.open?expandedBrands.delete(id):expandedBrands.add(id);
+  if(input.value.trim()||sel.value||creditMode()||(compact?.matches&&(brandScope()||airport)))return;
+  if(section==='all'&&(topic===3||compact?.matches))el.open?expandedBrands.delete(id):expandedBrands.add(id);
   else el.open?closed.add(id):closed.delete(id);
  }else if(e.target.closest('#showAll'))choose('all')
 });
-$('#active').addEventListener('click',e=>{if(e.target.closest('#reset')){choose('all');input.focus({preventScroll:true})}});
+$('#active').addEventListener('click',e=>{if(e.target.closest('#clearConditions'))setConditions('all',true);else if(e.target.closest('#reset')){choose('all');input.focus({preventScroll:true})}});
 $('#clear').onclick=()=>{input.value='';selectedAirport='';render();input.focus()};
 input.oninput=()=>{
  const {q,intent,member,upgrades,cross}=queryInfo();
@@ -1032,8 +1108,25 @@ input.oninput=()=>{
  render();
 };
 sel.onchange=render;
-document.addEventListener('keydown',e=>{if(e.key==='/'&&!dlg.open&&e.target!==input&&!e.metaKey&&!e.ctrlKey&&!e.altKey){e.preventDefault();input.focus()}});
-function popup(s){$('#detailContent').innerHTML=s;dlg.showModal();dlg.scrollTop=0;document.body.classList.add('locked')}
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!dlg.open&&!filterSheet.open&&e.target!==input&&!e.metaKey&&!e.ctrlKey&&!e.altKey){e.preventDefault();input.focus()}});
+function popup(s){
+ const content=$('#detailContent');
+ content.innerHTML=s;
+ if(compact?.matches){
+  for(const links of content.querySelectorAll('.sources')){
+   const count=links.querySelectorAll('a').length;
+   if(count<2)continue;
+   const fold=document.createElement('details');
+   fold.className='sourceFold';
+   const label=links.querySelector('b');
+   fold.innerHTML='<summary>'+esc(label?.textContent||'資料來源')+'（'+count+'）'+icon('down')+'</summary>';
+   label?.remove();
+   links.before(fold);
+   fold.append(links);
+  }
+ }
+ dlg.showModal();dlg.scrollTop=0;document.body.classList.add('locked');
+}
 // Ordered tiers keep the programme's own spelling. Other products are described separately.
 function tierScheme(a){
  const [main,extra]=a.program.tiers.split(/，(?=另設|另有)/);
@@ -1227,7 +1320,7 @@ function openAirline(id,place=''){
  const labels=['會員制度','行李額度','貴賓室','重大沿革','基本資料'];
  const shortLabels=['會員','行李','貴賓室','沿革','資料'];
  const pages=[members,bags(a,initial===1&&showMemberBags),stationView(id,place),milestones,basic];
- popup(title+'<div class="tabs" role="group" aria-label="航空公司資訊">'+labels.map((name,i)=>'<button type="button" aria-controls="panel'+i+'" aria-pressed="'+(i===initial)+'" data-index="'+i+'" aria-label="'+name+'"><span class="fullLabel">'+name+'</span><span class="shortLabel">'+shortLabels[i]+'</span></button>').join('')+'</div>'+pages.map((panel,i)=>'<div class="pane" id="panel'+i+'" '+(i===initial?'':'hidden')+'>'+panel+'</div>').join('')+'<p class="asof">資料更新　'+profileUpdated(a.id)+'</p>');
+ popup('<div class="profileDock">'+title+'<div class="tabs" role="group" aria-label="航空公司資訊">'+labels.map((name,i)=>'<button type="button" aria-controls="panel'+i+'" aria-pressed="'+(i===initial)+'" data-index="'+i+'" aria-label="'+name+'"><span class="fullLabel">'+name+'</span><span class="shortLabel">'+shortLabels[i]+'</span></button>').join('')+'</div></div>'+pages.map((panel,i)=>'<div class="pane" id="panel'+i+'" '+(i===initial?'':'hidden')+'>'+panel+'</div>').join('')+'<p class="asof">資料更新　'+profileUpdated(a.id)+'</p>');
  attachStations(id);
  const levelButtons=[...dlg.querySelectorAll('[data-grade]')];
  function selectGrade(button){

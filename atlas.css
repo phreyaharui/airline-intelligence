@@ -863,3 +863,100 @@ a.awardRow{color:var(--navy);text-decoration:none;grid-template-columns:50px min
 .earnCaption .creditBadge{flex:none}
 .earnWhen{overflow-wrap:anywhere}
 @media(max-width:660px){.list>.earnPending{margin-inline:14px}.earnCaption{flex-wrap:wrap}}
+
+/* Mobile directory: keep topics in view, collect secondary filters in one sheet. */
+#filterButton{display:none}
+#filterSheet{padding:18px 4.25vw max(18px,env(safe-area-inset-bottom));width:100%;max-width:100%;max-height:92dvh;border-radius:22px 22px 0 0;margin:auto auto 0}
+body:has(#filterSheet[open]){overflow:hidden}
+#filterSheet :is(.sheetTitle,.sheetActions){display:flex;align-items:center;justify-content:space-between;gap:12px}
+#dismissFilter{width:44px;height:44px;font-size:1.55rem;justify-content:center;color:#465f7e}
+#filterSheet nav{margin:10px 0 14px}
+#filterSheet nav button{min-height:46px}
+#filterSheet .filter{display:flex;width:100%}
+#filterSheet #country{width:100%;height:48px;max-width:none;font-size:1rem;padding-inline:39px}
+#filterSheet .filter .ic:first-child{display:block}
+#filterSheet .filter .down{right:13px}
+.sheetActions{padding-top:16px;margin-top:18px;border-top:1px solid var(--line)}
+.sheetActions button{min-height:48px;justify-content:center;padding-inline:12px;font-size:.95rem;font-weight:650}
+#showResults{flex:1;background:var(--blue);color:white;border-radius:12px}
+#resetFilter{color:#3b577a}
+.partnerFold{border-radius:10px;background:#eff8f7;color:#125b55;overflow:hidden;margin:8px 0 12px}
+.list>.partnerFold{margin:0 12px 10px}
+.partnerFold+.entry{border-top:1px solid var(--line)}
+.partnerFold>summary,.sourceFold>summary{min-height:44px;display:flex;align-items:center;gap:9px;padding:8px 12px;line-height:1.45;font-size:.9rem;font-weight:600}
+.partnerFold>summary .down,.sourceFold>summary .down{width:16px;margin-left:auto}
+.partnerFold>summary:focus-visible{outline-offset:-3px}
+.partnerFold .earnInline,.partnerFold .creditDetails{margin:0 0 6px;grid-template-columns:1fr}
+.partnerFold .earnCaption{padding:4px 12px;font-weight:500;min-height:36px}
+.partnerFold .creditDetails>summary{font-size:.91rem;line-height:1.55;min-height:44px;justify-content:space-between}
+.sourceFold{border-top:1px solid var(--line);margin-top:16px}
+.sourceFold>summary{color:#31587f;padding-inline:0;min-height:48px}
+#detail .sourceFold .sources{margin:0;padding:0 0 10px;border:0;gap:4px 14px}
+#detail .sourceFold a{display:inline-flex;align-items:center;min-height:38px;font-size:.9rem}
+@media(max-width:660px){
+ .sky .banner{height:auto;min-height:140px;padding:22px 0 15px}
+ .sky .hero p{display:none}
+ .sky .hero h1{margin-bottom:20px;line-height:1.25}
+ .sky .scene{height:101px;left:44%;width:69%;top:-9px;background-position:64% 50%;background-size:100% auto}
+ .hero .search{height:48px;border-radius:13px;padding-right:3px}
+ #clear{height:42px;width:42px;background:transparent}
+ .site-notice+main.wrap{padding-top:12px;min-height:0}
+ main>#menu,.controls>.filter{display:none}
+ .directory{scroll-margin-block-start:10px}
+ .controls{grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-bottom:8px;align-items:center}
+ #topics{grid-area:1 / 1 / auto / -1;padding:3px;gap:2px;border-radius:13px}
+ #topics button{min-height:42px;border-radius:9px}
+ #topics button[aria-pressed=true]{color:white;background:#174d9b;box-shadow:0 1px 3px #103c7921}
+ .controls .heading{grid-row:2}
+ .heading h2{font-size:1.08rem}
+ #filterButton{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;min-width:72px;font-size:.94rem;font-weight:600;color:var(--blue)}
+ #filterButton .ic{width:19px;height:19px}
+ #filterCount{background:#1751a9;color:white;font-size:.8rem;border-radius:50%;min-width:20px;line-height:20px}
+ #active{min-height:44px;padding:0 12px;gap:8px;margin:0 0 10px;border-radius:10px}
+ #active button{min-height:44px;font-size:.87rem}
+ .directory[data-quick="true"] :is(.catalogSwitch,.family[open]>summary){display:none}
+ .directory[data-quick="true"] .entry:first-child{border-radius:12px}
+ .groupNote{border-bottom:1px solid var(--line)}
+ .groupNote>summary{justify-content:space-between;font-size:.9rem;color:#345880;font-weight:550;min-height:44px;padding:8px 13px}
+ .groupNote .intro{padding:9px 13px 12px;font-size:.9rem;line-height:1.65;border-bottom:none}
+ #filterSheet .count{display:none}
+ .family{margin-bottom:10px}
+ .family>summary{min-height:56px}
+ .catalogSwitch,.bagSwitcher{margin:0 0 10px}
+ .bagSwitch button{min-height:42px}
+ .catalogSwitch .bagSwitch button{border:0;color:#516887;background:transparent;border-radius:0;min-height:40px;padding:4px 10px;border-bottom:2px solid transparent}
+ .catalogSwitch .bagSwitch button[aria-pressed=true]{border-color:#1a5cbe;color:#174d9b}
+ .catalogSwitch .bagSwitch{border-bottom:1px solid var(--line);width:100%}
+ /* The close control shares the header row even when the carrier name wraps. */
+ #detail{inset:auto 0 0;margin:0 auto;width:100%;max-width:100%;max-height:95dvh;border-radius:21px 21px 0 0;scroll-padding-top:125px}
+ #detail .inside{display:grid;grid-template-columns:minmax(0,1fr);padding:0 4.25vw max(22px,env(safe-area-inset-bottom))}
+ #detailContent,#close{grid-area:1 / 1}
+ #close{position:sticky;top:10px;right:auto;justify-self:end;align-self:start;margin:10px -5px 0 0;z-index:6;width:44px;height:44px;background:#eff4fa}
+ #detailContent{min-width:0}
+ #detailContent>h2{margin:18px 45px 10px 0}
+ .profileDock{position:sticky;top:0;background:#fff;z-index:5;margin:0 -4.25vw 12px;padding:12px 4.25vw 0;box-shadow:0 3px 9px #1d477609}
+ .profileDock .profile{margin:0 46px 0 0;min-height:44px;gap:9px}
+ .profileDock .brandName p{font-size:.86rem}
+ .profileDock .tabs{margin-top:6px;flex-wrap:nowrap}
+ .profileDock .tabs button{min-height:45px}
+ .profileDock:not(:has(.tabs)){padding-bottom:12px}
+ .profileDock+.pane>dl:first-child{margin-top:0}
+ #detail .memberNote p{line-height:1.65}
+ .partnerFold .earnInline{margin:0}
+}
+@media(max-width:375px){
+ .sky .hero h1{font-size:1.36rem}
+ .sky .scene{width:70%;left:44%}
+ .tabs .shortLabel{display:inline}
+ .tabs .fullLabel{display:none}
+}
+@media(max-height:480px) and (max-width:660px){
+ .profileDock{position:static}
+ #detail .tabs{padding-right:44px}
+}
+@media(max-width:660px){
+ #detail:has(.profileDock .tabs){height:95dvh}
+ .loyalty .partnerFold{margin:12px 0 16px;border-bottom:0}
+ .loyalty .partnerFold>summary,.loyalty .partnerFold[open]>summary{padding:8px 12px;min-height:44px;font-size:.9rem;color:#125b55}
+ .loyalty .program{margin:8px 0 12px}
+}

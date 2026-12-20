@@ -392,3 +392,45 @@ footer{border-top:1px solid var(--line)}
  .compareGrid sup{font-size:.66em}
  .compareGrid .referSQ{font-size:.85rem}
 }
+
+/* Keep the active account, partner network and award type together. */
+.planRole{display:none}
+@media(max-width:760px){
+ html{scroll-padding-top:182px}
+ .sky .banner{height:84px}
+ .sky .banner p{display:none}
+ .sky .banner h1{font-size:1.5rem}
+ .sky .scene{width:69%;right:-12%;background-size:100% auto;background-position:50% 50%}
+ .site-notice+main.wide{padding-top:4px}
+ .awardDock{position:sticky;top:0;z-index:8;margin:0 -4.25vw 12px;padding:8px 4.25vw 9px;background:var(--paper);border-bottom:1px solid #dde6f0;box-shadow:0 5px 8px -8px #112d5140}
+ .awardDock .carrier{margin:0;min-height:48px;gap:8px}
+ .awardDock .airName{gap:5px}
+ .awardDock .airName h2{font-size:1.09rem;overflow-wrap:anywhere}
+ .awardDock .airName img{width:27px;height:24px}
+ #open{min-height:44px;padding-inline:11px}
+ #chosen p{font-size:.85rem;margin-top:3px;line-height:1.42}
+ .planRole{display:inline-block;vertical-align:middle;padding:1px 6px;margin-right:6px;color:#17539e;background:#e4effd;border-radius:5px;font-size:.78rem;font-weight:600}
+ .awardDock #network{margin:2px 0 0}
+ .awardDock #network button{padding:6px 0;min-height:44px}
+ .awardDock #tabs{margin:10px 0 0;padding:3px;background:#fff;border:1px solid #d4e0ee}
+ .awardDock #tabs button{border-radius:9px;min-height:42px;font-size:.95rem}
+ .awardDock #tabs button[aria-pressed=true]{background:#174d9b;color:white;box-shadow:none}
+ #panel{padding:14px}
+ .meta{margin-bottom:10px}
+ #panel .sample{margin:5px 0 -5px}
+ #panel .sample summary{min-height:40px;justify-content:flex-start;gap:6px;color:#1456b4;font-size:.9rem}
+ #panel .sample small{padding-bottom:9px;line-height:1.6}
+ #panel .referenceLinks{border-top:1px solid var(--line);margin-top:10px}
+ #panel details+.referenceLinks{margin-top:0}
+ #panel .referenceLinks .sources{border:none;margin:0;padding-top:0}
+ .referenceLinks .sources a{min-height:38px}
+ .amounts td,.upgradeGrid .miles{font-weight:720;font-variant-numeric:tabular-nums;color:#114f9d}
+ .amounts td small,.upgradeGrid .miles small{font-size:.82rem}
+ #panel .operating{min-height:50px}
+ #panel .opName>span{color:#315d87;font-weight:560}
+ .profile{margin-top:6px}
+}
+@media(max-width:760px) and (max-height:510px){
+ .awardDock{position:static}
+ html{scroll-padding-top:12px}
+}

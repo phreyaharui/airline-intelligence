@@ -161,6 +161,11 @@ function renderList(reveal=false){
  }
 }
 function resetSearch(){query.value='';planFilter.value='';renderList(true);query.focus({preventScroll:true})}
+// Reset the reading position only when the overall context changes.
+function revealSelection(){
+ const top=$('.detail').getBoundingClientRect().top;
+ if(mobile.matches&&top<0)window.scrollBy(0,top);
+}
 function choose(id){
  if(planFilter.value){
   const [group,kind]=planFilter.value.split('-');
@@ -178,6 +183,7 @@ function choose(id){
  if(picker.open)picker.close();
  for(const b of list.querySelectorAll('.air'))b.setAttribute('aria-pressed',String(b.dataset.id===selected.id));
  draw();remember();
+ revealSelection();
  if(!mobile.matches&&$('.carrier').getBoundingClientRect().top<0)$('.carrier').scrollIntoView({block:'start'});
 }
 query.addEventListener('input',()=>renderList());
@@ -203,7 +209,10 @@ $('#open').onclick=()=>{
 $('#dismiss').onclick=()=>picker.close();
 picker.onclick=e=>{if(e.target===picker&&e.clientY<picker.getBoundingClientRect().top)picker.close()};
 picker.onclose=()=>{$('#picker').append($('#chooser'));query.value='';planFilter.value='';renderList(true)};
-mobile.addEventListener('change',()=>{if(picker.open)picker.close();else renderList(true)});
+mobile.addEventListener('change',()=>{
+ if(picker.open)picker.close();else renderList(true);
+ draw();
+});
 $('#tabs').onclick=e=>{
  const b=e.target.closest('[data-mode]');
  if(!b||b.dataset.mode===mode)return;
@@ -218,7 +227,7 @@ $('#tabs').onclick=e=>{
    if(!eligible().includes(booking))booking='';
   }
  }
- draw();remember();
+ draw();remember();revealSelection();
 };
 const line=text=>esc(text).replace(/(\d[\d,]*) (哩|點|公里|元|英鎊|美元|小時|分鐘|Avios)/g,'$1&nbsp;$2');
 const rules=p=>'<table aria-label="'+esc(selected.zh+names[mode])+'"><tbody>'+p.rows.map(([k,v])=>'<tr><th scope="row">'+esc(k)+'</th><td>'+line(v)+'</td></tr>').join('')+'</tbody></table>';
@@ -395,8 +404,10 @@ function changeSQRoute(index,focus){
 function distanceGuide(guide){
  if(!guide)return '';
  const [title,description,example]=guide;
- return '<div class="fareGuide"><b>'+esc(title)+'</b>'+esc(description)+
-  (example?'<small>'+esc(example)+'</small>':'')+'</div>';
+ const illustration=example?'<small>'+esc(example)+'</small>':'';
+ const detail=mobile.matches&&example?
+  '<details class="sample"><summary>查看計算範例'+ic('chevron')+'</summary>'+illustration+'</details>':illustration;
+ return '<div class="fareGuide"><b>'+esc(title)+'</b>'+esc(description)+detail+'</div>';
 }
 function controls(p){
  const c=p.chart;
@@ -544,7 +555,9 @@ function detailsForScope(details,text,tip,hasChart){
  return hasChart?text+tip+details:details+text+tip;
 }
 function sources(links){
- return '<div class="sources">'+links.map(([label,url])=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+'</a>').join('')+'</div>';
+ const content='<div class="sources">'+links.map(([label,url])=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+'</a>').join('')+'</div>';
+ if(!mobile.matches||links.length<2)return content;
+ return '<details class="referenceLinks"><summary>兌換資料來源（'+links.length+'）'+ic('chevron')+'</summary>'+content+'</details>';
 }
 function carrierPicker(ids,id,active,label){
  const opts=ids.map(i=>'<option value="'+i+'" '+(i===active?'selected':'')+'>'+esc(carrierTag(i))+'</option>').join('');
@@ -589,7 +602,7 @@ function drawPartner(){
 $('#network').onclick=e=>{
  const b=e.target.closest('[data-network]');
  if(!b||b.dataset.network===network)return;
- network=b.dataset.network;operator='';positions();draw();remember();
+ network=b.dataset.network;operator='';positions();draw();remember();revealSelection();
 };
 function reverseFor(to){
  const plans=reverseIndex.get(to);
@@ -620,7 +633,7 @@ function draw(){
  const a=selected,p=content();
 
  document.title=a.zh+'・'+(a.awardMode==='info'?'會員服務說明':a.awardMode==='ticket'?'機票兌換方式':names[mode])+'｜航空公司圖鑑';
- $('#chosen').innerHTML='<div class="airName">'+tail(a)+'<h2>'+esc(a.zh)+'</h2><small>'+esc(a.code)+'</small></div><p>'+esc(a.program.name)+'</p>';
+ $('#chosen').innerHTML='<div class="airName">'+tail(a)+'<h2>'+esc(a.zh)+'</h2><small>'+esc(a.code)+'</small></div><p>'+(network==='own'?'':'<span class="planRole">哩程計畫</span>')+esc(a.program.name)+'</p>';
  $('#brand').src='../marks/logo/'+a.id+'.png';
  $('#profile').href='../?airline='+a.id;
  $('#profile').innerHTML=ic('book')+esc(a.zh)+'的會員制度與旅行資訊';

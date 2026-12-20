@@ -7,14 +7,14 @@
 <title>哩程兌換 · 航空公司圖鑑</title>
 <meta name="description" content="查詢各航空公司哩程升艙與酬賓機票的適用艙等、所需哩程及申請方式。">
 <link rel="icon" href="../mark.svg">
-<link rel="stylesheet" href="awards.css?v=3a7d28d08c">
+<link rel="stylesheet" href="awards.css?v=mobile1">
 <link rel="stylesheet" href="../site-credit.css?v=4564edd189">
 <script src="../airlines.js" defer></script>
 <script src="../catalog.js" defer></script>
 <script src="data.js?v=73f90366ec" defer></script>
 <script src="krisflyer.js?v=6e82217cf2" defer></script>
 <script src="partners.js?v=76e7512ecf" defer></script>
-<script src="awards.js?v=d9242767e3" defer></script>
+<script src="awards.js?v=mobile1" defer></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -73,6 +73,7 @@
   </section>
  </aside>
  <div class="detail">
+  <div class="awardDock">
   <div class="carrier">
    <div id="chosen"></div>
    <button id="open" type="button" aria-haspopup="dialog" aria-label="切換航空公司">切換<svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
@@ -82,6 +83,7 @@
   <div id="tabs" role="group" aria-label="兌換方式">
    <button type="button" data-mode="u" aria-pressed="true" aria-controls="panel"><svg class="icon" aria-hidden="true"><use href="#seat"/></svg>座艙升等</button>
    <button type="button" data-mode="t" aria-pressed="false" aria-controls="panel"><svg class="icon" aria-hidden="true"><use href="#ticket"/></svg>免費票兌換</button>
+  </div>
   </div>
   <section id="panel" aria-label="兌換標準"></section>
   <div id="alert" class="sr" role="status"></div>
