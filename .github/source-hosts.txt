@@ -1,6 +1,7 @@
 activity.ceair.com
 aerolineas.com.ar
 agencias.iberia.com
+airport.mastercard.com
 airports.hawaii.gov
 annualreport.cma.or.ke
 applications.skyteam.com
@@ -50,6 +51,7 @@ easternmiles.ceair.com
 eb.ceair.com
 en.about.aegeanair.com
 en.aegeanair.com
+en.dragonpass.com.cn
 enews.vietnamairlines.com
 enrich.malaysiaairlines.com
 eservice.evaair.com
@@ -112,6 +114,7 @@ meablob.blob.core.windows.net
 mediacentre.aerlingus.com
 mediacentre.britishairways.com
 meiyacommonfile.oss-cn-shenzhen.aliyuncs.com
+memberhelp.prioritypass.com
 milelion.com
 milescalculator.org
 mmb.lionairthai.com
@@ -226,6 +229,7 @@ www.airportia.com
 www.airpremia.com
 www.airtahitinui.com
 www.alaskaair.com
+www.americanexpress.com
 www.ana.co.jp
 www.arabnews.com
 www.australianfrequentflyer.com.au
@@ -256,6 +260,7 @@ www.csf.com.tw
 www.daikido.com.tw
 www.delta.com
 www.doctorofcredit.com
+www.dragonpass.com
 www.dublinairport.com
 www.easemytrip.com
 www.easyjet.com
@@ -301,6 +306,7 @@ www.hnair.com
 www.hongkongairport.com
 www.hzairport.cn
 www.iairgroup.com
+www.iass.co.jp
 www.iata.org
 www.iberia.com
 www.icelandair.com
@@ -354,6 +360,7 @@ www.philstar.com
 www.planespotters.net
 www.plazapremiumlounge.com
 www.pointsjourney.com
+www.prioritypass.com
 www.prod.aucklandairport.co.nz
 www.qantas.com
 www.qantasnewsroom.com.au
@@ -363,6 +370,7 @@ www.rj.com
 www.routesonline.com
 www.royalairmaroc.com
 www.rwandair.com
+www.samasamahotels.com
 www.sasgroup.net
 www.saudia.com
 www.saudiairlines.co.id
@@ -392,6 +400,7 @@ www.trinityairways.com
 www.tsa.gov.tw
 www.ttrweekly.com
 www.turkishairlines.com
+www.tw.jcb
 www.uniair.com.tw
 www.united.com
 www.velocityfrequentflyer.com

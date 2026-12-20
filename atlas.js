@@ -297,7 +297,9 @@ function airportPicker(id,codes,chosen,global=false,notices=[]){
  (notices.length?'<optgroup label="服務說明（未列入館別）">'+airportOptions(notices,chosen)+'</optgroup>':'')+'</select>'+icon('down')+'</label>';
 }
 function loungeSearchHeader(onlyNotices){
- return topicControls(airportPicker('airportFilter',airportCodes,airport,true),
+ const cardUrl='cards/'+(airport?'?airport='+encodeURIComponent(airport):'');
+ const link='<a class="cardGate" href="'+cardUrl+'"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg><b>信用卡貴賓室</b><span>依卡別或會籍查詢</span><strong aria-hidden="true">→</strong></a>';
+ return link+topicControls(airportPicker('airportFilter',airportCodes,airport,true),
   onlyNotices?'此查詢僅列服務說明，未列入指定館別。':airport?'顯示已核對的航空公司及館別。按航空公司查看資格和攜伴限制。':'選機場查指定館別。「機場另購」須自行付費，不代表機票含入場。','stationBar');
 }
 function queryRooms(id){

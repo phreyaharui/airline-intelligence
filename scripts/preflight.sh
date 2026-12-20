@@ -6,6 +6,9 @@ python3 -B scripts/test_guard.py
 node --check source-links.js
 node scripts/test-sources.cjs
 node --check atlas.js
+node --check cards/data.js
+node --check cards/cards.js
+node tests/card-lounges.cjs
 node --check awards/awards.js
 node tests/accrual.cjs
 node tests/award-tickets.cjs
