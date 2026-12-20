@@ -940,7 +940,7 @@ function bagText(value){
  return esc(value).replace(/(\d+(?:\.\d+)?)(?: × (\d+))? (kg|磅|件|cm|英吋)/g,
   (_,count,weight,unit)=>count+(weight?'&nbsp;×&nbsp;'+weight:'')+'&nbsp;'+unit);
 }
-const memberBagGuide='「+」表示加贈，「共」已含原票。加贈行李的每件限重列在表格下方。計重與計件擇一，不可相加。';
+const memberBagGuide='「+」表示加贈，「共」已含原票。計件制的每件限重見表格下方。計重與計件擇一，不可相加。';
 function bagViews(){
  const tab=(key,label,on)=>'<button type="button" data-bagview="'+key+'" aria-pressed="'+on+'">'+label+'</button>';
  const controls=topicControls('<div class="bagSwitch" role="group" aria-label="行李比較方式">'+
@@ -964,15 +964,11 @@ function memberAmount(value,baseKg,pieceNote){
   const total=baseKg+parseInt(value,10);
   return '<span class="amount added">'+bagText(value)+'<small class="inclTotal">共 '+total+'&nbsp;kg</small></span>';
  }
- // The note covers all applicable cabins and tier exceptions, even when a row uses one fare as an example.
- const extra=value.match(/^(\+\d+ 件)(?: × \d+ (?:kg|磅))?$/);
- if(extra){
-  if(pieceNote)return '<span class="amount added">'+bagText(extra[1])+'</span>';
-  if(value===extra[1])return '<span class="amount added">'+bagText(value)+' <small>限重待確認</small></span>';
- }
- const match=value.match(/^(共 |\+)(\d+) 件 × (\d+) (kg|磅)$/);
  const cls=value.startsWith('+')?'added':value.startsWith('共')?'total':'other';
- const amount=match?'<span>'+match[1]+match[2]+'&nbsp;件</span> <small>每件 '+match[3]+'&nbsp;'+match[4]+'</small>':bagText(value);
+ // An older cached data file may still include an inline weight. Preserve it only if there is no note.
+ const pieces=value.match(/^((?:\+|共 )\d+ 件)(?: × (\d+ (?:kg|磅)))?$/);
+ let amount=bagText(pieces?pieces[1]:value);
+ if(pieces&&!pieceNote)amount+=' <small>'+(pieces[2]?'每件 '+bagText(pieces[2]):'限重待確認')+'</small>';
  return '<span class="amount '+cls+'">'+amount+'</span>';
 }
 function memberBagTable(a,options={}){
@@ -992,7 +988,9 @@ function memberBagTable(a,options={}){
    vals.map((value,i)=>'<td'+(rowHeading?gradeAttr(columns[i]):'')+'>'+memberAmount(value,baseKg?.[rowIndex],pieceNote)+'</td>').join('')+'</tr>';
  }).join('');
  const table=body?'<table class="statusMatrix c'+columns.length+'" aria-label="'+label+'"><thead><tr>'+header+'</tr></thead><tbody>'+body+'</tbody></table>':'';
- const limit=pieceNote?'<p class="bagFine pieceLimit"><b>加贈行李限重</b> '+bagText(pieceNote)+'</p>':'';
+ const includesTotalOrWeightChange=rows.some(row=>row.slice(1,1+columns.length).some(v=>/^共 \d+ 件/.test(v)||v==='加重不加件'));
+ const limitTitle=includesTotalOrWeightChange?'託運行李限重':'加贈行李限重';
+ const limit=pieceNote?'<p class="bagFine pieceLimit"><b>'+limitTitle+'</b> '+bagText(pieceNote)+'</p>':'';
  const notes=(note?'<p class="bagFine">'+bagText(note)+'</p>':'')+(carry?'<p class="bagFine"><b>手提行李</b> '+bagText(carry)+'</p>':'');
  return '<div class="statusCompare">'+heading+table+limit+notes+'</div>';
 }
@@ -1553,7 +1551,7 @@ function bags(a,memberFirst=false){
   bagSection('carry','手提行李',carry,v.cabinNote)+bagSection('case','託運行李',v.table,v.checked,v.exception);
  const links=[...new Map([...v.bagSources,...cabinLinks,...v.memberBags.sources].map(x=>[x[1],x])).values()];
  return details(general)+
-  '<p class="travelNote">'+(v.table.flat().some(value=>value.includes(' × '))?'計件制以「件數 × 每件限重」表示。':'')+
+  '<p class="travelNote">'+(v.table.flat().some(value=>value.includes(' × '))?'機票的託運額度以「件數 × 每件限重」表示。':'')+
   '聯程或共掛班號請核對電子機票的託運額度，手提行李另查實際承運航空公司的規定。</p></article>'+travelLinks(links);
 }
 function lounges(id){

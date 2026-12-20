@@ -2,7 +2,7 @@
 // Each summary lists the route or fare, carry-on amount and qualification, then checked amount and qualification.
 // Lounge rows list the qualifying status or fare, access conditions and guest policy. Unspecified guest limits are not zero.
 // memberBags rows hold the status, one value per column, then an optional qualifier. + means additional, 共 includes the ticket.
-// Store additional pieces as +N 件 only. Keep all per-piece limits and exceptions in pieceNote, including cabin-specific rules.
+// Checked pieces use +N 件 or 共 N 件. Keep per-piece weights and tier exceptions in pieceNote, separate from weight-based allowances.
 const travel = {
   "BR": {
     "scope": "長榮自營國際線 · 一般個人機票",
@@ -673,22 +673,23 @@ const travel = {
       "rows": [
         [
           "Premier Silver",
-          "共 1 件 × 32 kg"
+          "共 1 件"
         ],
         [
           "Premier Gold",
-          "共 2 件 × 32 kg"
+          "共 2 件"
         ],
         [
           "Premier Platinum",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ],
         [
           "Premier 1K",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ]
       ],
-      "note": "美國國內線範例。部分國際線 Premier Gold 可託運 3 件，另有航點限制。分級件數參考 The Points Guy，跨國航線請使用聯航行李計算器。",
+      "pieceNote": "表列美國國內線各卡級每件限 32 kg。",
+      "note": "部分國際線 Premier Gold 可託運 3 件，另有航點限制。分級件數參考 The Points Guy，跨國航線請使用聯航行李計算器。",
       "sources": [
         [
           "聯航行李計算器",
@@ -1256,21 +1257,22 @@ const travel = {
       "rows": [
         [
           "Silver",
-          "共 1 件 × 32 kg"
+          "共 1 件"
         ],
         [
           "Gold",
-          "共 2 件 × 32 kg"
+          "共 2 件"
         ],
         [
           "Platinum",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ],
         [
           "Diamond",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ]
       ],
+      "pieceNote": "表列美國、加拿大境內及兩地之間的航班，每件限 32 kg。",
       "note": "同艙等從美國、加拿大往返其他國際目的地，各級 Medallion 會員可在原票額度外加 1 件 23 kg。Delta First、Delta One 則共 3 件，每件 32 kg，部分航線有限制。",
       "sources": [
         [
@@ -1473,18 +1475,15 @@ const travel = {
       "rows": [
         [
           "銀卡",
-          "依票面",
-          "手提共 10 kg"
+          "依票面"
         ],
         [
           "金卡",
-          "+1 件",
-          "手提共 10 kg"
+          "+1 件"
         ],
         [
           "鑽石卡",
-          "+1 件",
-          "手提共 15 kg"
+          "+1 件"
         ],
         [
           "寰宇一家 Sapphire",
@@ -1497,7 +1496,8 @@ const travel = {
         ]
       ],
       "pieceNote": "台港線金卡、鑽石卡及寰宇一家 Emerald 依艙等與票種。經濟艙、豪經艙每件 23 kg，商務艙、頭等艙每件 32 kg。Sapphire 適用票種限 23 kg。",
-      "note": "金卡、鑽石卡搭經濟艙輕便票共 2 件，標準或彈性票共 3 件。其他航空的 Sapphire 限輕便票、哩程兌換票或原含 1 件的團體旅遊票。手提重量含小型隨身物品。",
+      "note": "金卡、鑽石卡搭經濟艙輕便票共 2 件，標準或彈性票共 3 件。其他航空的 Sapphire 限輕便票、哩程兌換票或原含 1 件的團體旅遊票。",
+      "carry": "銀卡及金卡每人共 10 kg，鑽石卡每人共 15 kg，均含小型隨身物品。",
       "sources": [
         [
           "國泰託運條款 B · 第 8 頁",
@@ -1582,31 +1582,32 @@ const travel = {
         [
           "Crystal",
           "+10 kg",
-          "共 3 件 × 23 kg",
+          "共 3 件",
           "未持 JGC"
         ],
         [
           "Sapphire",
           "+20 kg",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ],
         [
           "JGC Premier",
           "+20 kg",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ],
         [
           "Diamond",
           "+20 kg",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ],
         [
           "JAL Global Club",
           "+20 kg",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ]
       ],
-      "note": "國際線件數已含原票額度。以上卡級搭乘國際線商務艙、頭等艙共 4 件，每件 32 kg。限會員本人，行李直掛其他航空公司的航段時不適用。",
+      "pieceNote": "搭乘國際線經濟艙或豪華經濟艙時，未持 JGC 的 Crystal 會員每件限 23 kg，其他表列會員每件限 32 kg。",
+      "note": "表列卡級搭乘國際線商務艙或頭等艙共 4 件，每件限 32 kg。限會員本人，行李直掛其他航空公司的航段時不適用。",
       "sources": [
         [
           "日航各級託運額度",
@@ -1729,13 +1730,14 @@ const travel = {
         ],
         [
           "Silver",
-          "共 2 件 × 32 kg"
+          "共 2 件"
         ],
         [
           "Gold",
-          "共 2 件 × 32 kg"
+          "共 2 件"
         ]
       ],
+      "pieceNote": "表列含託運行李的經濟艙票價，Silver、Gold 每件限 32 kg。Bronze 依票面額度。",
       "note": "同筆訂位的同行旅客也適用，Basic、團體訂位與未佔位嬰兒除外。豪華經濟艙與商務艙的 Silver 可託運 2 件，Gold 通常為 3 件，每件 32 kg。部分航線豪華經濟艙限 2 件。",
       "sources": [
         [
@@ -1936,25 +1938,26 @@ const travel = {
         [
           "Silver",
           "共 42 kg",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ],
         [
           "Gold",
           "共 46 kg",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ],
         [
           "Platinum",
           "共 50 kg",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ],
         [
           "Platinum One",
           "共 50 kg",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ]
       ],
-      "note": "表列已含原票額度，每件上限 32 kg。非美洲航線的豪華經濟艙、商務艙總額比表列多 10 kg，頭等艙多 20 kg。南北美洲航線的白金及 Platinum One 會員搭乘商務艙或頭等艙共 4 件，每件 32 kg。",
+      "pieceNote": "南北美洲航線每件限 32 kg。其他航線按總重計算，單件仍不得超過 32 kg。",
+      "note": "非美洲航線的豪華經濟艙、商務艙總額比表列多 10 kg，頭等艙多 20 kg。南北美洲航線的白金及 Platinum One 會員搭乘商務艙或頭等艙共 4 件。",
       "sources": [
         [
           "澳航國際線會員託運總額",
@@ -3308,22 +3311,22 @@ const travel = {
         ],
         [
           "35K",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ],
         [
           "50K",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ],
         [
           "75K",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ],
         [
           "Super Elite",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ]
       ],
-      "pieceNote": "經濟艙 25K 加贈 1 件 23 kg，合計最多 2 件。35K 以上表列為總額，每件 32 kg。",
+      "pieceNote": "經濟艙 25K 加贈的 1 件限 23 kg，含原票最多 2 件。35K 以上共 3 件，每件限 32 kg。",
       "note": "部分航點另有季節性件數限制。",
       "sources": [
         [
@@ -3725,18 +3728,19 @@ const travel = {
       "rows": [
         [
           "Frequent Traveller",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "Senator",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "HON Circle",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ]
       ],
-      "note": "經濟艙 Basic、Light 不含免費託運。商務艙一般票價的 Frequent Traveller 可託運 2 件，Senator 及 HON Circle 可託運 3 件，每件 32 kg。",
+      "pieceNote": "表列歐洲線經濟艙每件限 23 kg。商務艙一般票價每件限 32 kg。",
+      "note": "經濟艙 Basic、Light 不含免費託運。商務艙一般票價的 Frequent Traveller 可託運 2 件，Senator 及 HON Circle 可託運 3 件。",
       "carry": "星空聯盟金卡、Senator、HON Circle，Basic 可多帶 1 件 8 kg 登機行李。",
       "sources": [
         [
@@ -3946,18 +3950,19 @@ const travel = {
       "rows": [
         [
           "Frequent Traveller",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "Senator",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "HON Circle",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ]
       ],
-      "note": "Economy Light 各卡級均不含免費託運。搭乘商務艙一般票價，Frequent Traveller 可託運 2 件，Senator 及 HON Circle 可託運 3 件，每件 32 kg。",
+      "pieceNote": "表列短程經濟艙每件限 23 kg。商務艙一般票價每件限 32 kg。",
+      "note": "Economy Light 各卡級均不含免費託運。搭乘商務艙一般票價，Frequent Traveller 可託運 2 件，Senator 及 HON Circle 可託運 3 件。",
       "carry": "星空聯盟金卡、Senator、HON Circle，Basic 可多帶 1 件 8 kg 登機行李。",
       "sources": [
         [
@@ -4037,25 +4042,26 @@ const travel = {
       "rows": [
         [
           "PreferMember Silver",
-          "共 1 件 × 23 kg"
+          "共 1 件"
         ],
         [
           "Gold",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "Platinum",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "Presidential",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "星空聯盟金卡",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ]
       ],
+      "pieceNote": "國際線 Economy Basic 付費機票每件限 23 kg。",
       "note": "僅列 Basic 付費機票。Classic、Full 及哩程票的重量或件數另計，部分航點有季節性限制。",
       "sources": [
         [
@@ -4141,7 +4147,7 @@ const travel = {
       "rows": [
         [
           "Frequent Traveller",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "Senator",
@@ -4152,7 +4158,7 @@ const travel = {
           "+1 件"
         ]
       ],
-      "pieceNote": "此表僅列經濟艙，每件 23 kg。商務艙請另查會員及票價條件。",
+      "pieceNote": "表列經濟艙的原票行李及加贈行李每件均限 23 kg。商務艙須另查票價條件。",
       "note": "FlyEasy 票價不適用會員額外免費託運禮遇。",
       "sources": [
         [
@@ -4648,17 +4654,18 @@ const travel = {
       "rows": [
         [
           "Frequent Traveller",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "Senator",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "HON Circle",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ]
       ],
+      "pieceNote": "表列歐洲線經濟艙每件限 23 kg。",
       "note": "歐洲線經濟艙 Basic、Light 不含免費託運。符合規定的洲際線 Economy Light，Senator、HON Circle 及星盟金卡可在機場報到櫃檯免費登記 1 件。預先加購須付費，部分中東及北非航點除外。",
       "carry": "星空聯盟金卡、Senator、HON Circle，Basic 可多帶 1 件 8 kg 登機行李。",
       "sources": [
@@ -4955,15 +4962,15 @@ const travel = {
       "rows": [
         [
           "Frequent Traveller",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "Senator",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "HON Circle",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "星空聯盟金卡",
@@ -4971,7 +4978,7 @@ const travel = {
           "Comfort、Flex"
         ]
       ],
-      "pieceNote": "Comfort、Flex 經濟艙加贈件限 23 kg。商務艙一般票價每件 32 kg。",
+      "pieceNote": "表列歐洲線經濟艙每件限 23 kg，含星空聯盟金卡在 Comfort、Flex 的加贈件。商務艙一般票價每件限 32 kg。",
       "note": "經濟艙 Basic、Light 不含免費託運。商務艙一般票價的 Frequent Traveller 共 2 件，Senator 及 HON Circle 共 3 件。",
       "carry": "星空聯盟金卡、Senator、HON Circle，Basic 可多帶 1 件 8 kg 登機行李。",
       "sources": [
@@ -5053,17 +5060,17 @@ const travel = {
         ],
         [
           "Gold",
-          "+20 kg（聯程）",
+          "+20 kg",
           "+1 件"
         ],
         [
           "Navigator",
-          "+20 kg（聯程）",
+          "+20 kg",
           "+1 件"
         ],
         [
           "星空聯盟金卡",
-          "+20 kg（聯程）",
+          "+20 kg",
           "+1 件"
         ]
       ],
@@ -6589,22 +6596,23 @@ const travel = {
       "rows": [
         [
           "Silver",
-          "共 1 件 × 23 kg"
+          "共 1 件"
         ],
         [
           "Gold",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "Platinum",
-          "共 3 件 × 23 kg"
+          "共 3 件"
         ],
         [
           "Titanium",
-          "共 3 件 × 23 kg"
+          "共 3 件"
         ]
       ],
-      "note": "每件限 50 磅（約 23 kg）。含阿拉斯加及夏威夷航空自營航班。分級件數參考 The Points Guy，請依訂位明細確認。",
+      "pieceNote": "每件限 50 磅（約 23 kg）。",
+      "note": "含阿拉斯加及夏威夷航空自營航班。分級件數參考 The Points Guy，請依訂位明細確認。",
       "sources": [
         [
           "Atmos 會員權益",
@@ -6711,21 +6719,22 @@ const travel = {
       "rows": [
         [
           "Gold",
-          "共 1 件 × 23 kg"
+          "共 1 件"
         ],
         [
           "Platinum",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "Platinum Pro",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ],
         [
           "Executive Platinum",
-          "共 3 件 × 32 kg"
+          "共 3 件"
         ]
       ],
+      "pieceNote": "美國國內線 Main Cabin，Gold、Platinum 每件限 23 kg，Platinum Pro、Executive Platinum 每件限 32 kg。",
       "note": "以開票或報到時的較高卡級為準，訂位須有會員號碼。票價已含行李時不重複加計，合作航空執飛的聯營班機另查。",
       "sources": [
         [
@@ -6925,8 +6934,7 @@ const travel = {
       "rows": [
         [
           "Silver",
-          "加購 5 折",
-          "指定線上管道，單件 23 kg"
+          "加購 5 折"
         ],
         [
           "Gold",
@@ -7015,27 +7023,28 @@ const travel = {
       "rows": [
         [
           "Silver",
-          "共 1 件 × 23 kg"
+          "共 1 件"
         ],
         [
           "Gold",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "Platinum",
-          "共 3 件 × 23 kg"
+          "共 3 件"
         ],
         [
           "Titanium",
-          "共 3 件 × 23 kg"
+          "共 3 件"
         ],
         [
           "Huakaʻi by Hawaiian",
-          "共 2 件 × 23 kg",
+          "共 2 件",
           "限符合資格的夏威夷居民"
         ]
       ],
-      "note": "每件限 50 磅（約 23 kg）。Huakaʻi 限島際航班，請勿與 Atmos 額度自行相加。Atmos 分級件數參考 The Points Guy，請依訂位明細確認。",
+      "pieceNote": "每件限 50 磅（約 23 kg）。",
+      "note": "Huakaʻi 限島際航班，請勿與 Atmos 額度自行相加。Atmos 分級件數參考 The Points Guy，請依訂位明細確認。",
       "sources": [
         [
           "Atmos 會員權益",
@@ -7130,8 +7139,7 @@ const travel = {
       "rows": [
         [
           "Plata",
-          "每件放寬至 32 kg",
-          "件數不變"
+          "加重不加件"
         ],
         [
           "Oro",
@@ -7151,7 +7159,7 @@ const travel = {
           "+1 件"
         ]
       ],
-      "pieceNote": "每件 23 kg。原票行李的 32 kg 放寬優惠不適用於加贈件。",
+      "pieceNote": "加贈行李每件限 23 kg。Plata 僅放寬原票行李至每件 32 kg，不增加件數。原票的加重優惠不適用於加贈件。",
       "note": "LEVEL 航班不適用。",
       "sources": [
         [
@@ -8125,14 +8133,15 @@ const travel = {
       "rows": [
         [
           "Solaseed Smile Club",
-          "共 3 件 × 23 kg"
+          "共 3 件"
         ]
       ],
+      "pieceNote": "日本國內線每件限 23 kg。",
       "note": "限會員本人，已含機票原有託運額度。",
       "sources": [
         [
-          "會員託運件數",
-          "https://www.solaseedair.jp/promotion/booking-renewal-2026/"
+          "會員託運件數與限重",
+          "https://www.solaseedair.jp/baggage/checked/"
         ]
       ]
     },
@@ -8222,17 +8231,18 @@ const travel = {
       "rows": [
         [
           "Frequent Traveller",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "Senator",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ],
         [
           "HON Circle",
-          "共 2 件 × 23 kg"
+          "共 2 件"
         ]
       ],
+      "pieceNote": "表列歐洲線經濟艙每件限 23 kg。",
       "note": "經濟艙 Basic、Light 不含免費託運。Senator 與 HON Circle 搭乘其他符合資格的艙等亦可多託運 1 件。",
       "sources": [
         [
@@ -8622,22 +8632,23 @@ const travel = {
       "rows": [
         [
           "Silver",
-          "共 1 件 × 32 kg"
+          "共 1 件"
         ],
         [
           "Gold",
-          "共 2 件 × 32 kg"
+          "共 2 件"
         ],
         [
           "Platinum",
-          "共 2 件 × 32 kg"
+          "共 2 件"
         ],
         [
           "Platinum One",
-          "共 2 件 × 32 kg"
+          "共 2 件"
         ]
       ],
-      "note": "表列已含原票額度。Dash 8 各卡級均無額外額度，通常限 1 件 23 kg。Lord Howe Island 航線為 2 件合計 23 kg，分別限 14 kg、9 kg。",
+      "pieceNote": "表列非 Dash 8 航班每件限 32 kg。",
+      "note": "Dash 8 各卡級均無額外額度，通常限 1 件 23 kg。Lord Howe Island 航線為 2 件合計 23 kg，分別限 14 kg、9 kg。",
       "sources": [
         [
           "澳航國內線與 Dash 8 例外",
@@ -9528,31 +9539,32 @@ const travel = {
       "rows": [
         [
           "A-List",
-          "共 1 件 × 50 磅",
+          "共 1 件",
           "至 2026/12/31"
         ],
         [
           "A-List Preferred",
-          "共 2 件 × 50 磅",
+          "共 2 件",
           "至 2026/12/31"
         ],
         [
           "Silver",
-          "共 1 件 × 50 磅",
+          "共 1 件",
           "2027/1/1 起"
         ],
         [
           "Gold",
-          "共 2 件 × 50 磅",
+          "共 2 件",
           "2027/1/1 起"
         ],
         [
           "Platinum",
-          "共 3 件 × 50 磅",
+          "共 3 件",
           "2027/1/1 起"
         ]
       ],
-      "note": "每件 50 磅，約 23 kg。透過合作航空公司訂位不適用。2027 年改採新卡級，Platinum 可免費託運前 3 件。",
+      "pieceNote": "每件限 50 磅（約 23 kg）。",
+      "note": "透過合作航空公司訂位不適用。2027 年改採新卡級，Platinum 可免費託運前 3 件。",
       "sources": [
         [
           "新舊卡級行李對照",
