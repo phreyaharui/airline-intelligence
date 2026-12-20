@@ -964,6 +964,21 @@ body:has(#filterSheet[open]){overflow:hidden}
  .loyalty .program{margin:8px 0 12px}
 }
 
+/* Each topic exposes the same roster control beside its own filters. */
+.topicHint{margin:-6px 0 14px;font-size:.91rem;color:#526984;line-height:1.55;text-wrap:pretty}
+.stationBar:has(.rosterSwitch){justify-content:space-between;flex-wrap:nowrap}
+@media(max-width:660px){
+ .topicHint{margin:-3px 0 10px;font-size:.875rem}
+ .stationBar{margin:0 0 10px}
+ .stationBar:has(.rosterSwitch) .airportPick{flex:1}
+ .catalogSwitch:has(.rosterSwitch) .memberSwitch{gap:2px}
+ .catalogSwitch:has(.rosterSwitch) .memberSwitch button{padding-inline:clamp(3px,calc(8vw - 22px),10px)}
+}
+@media(max-width:374px){
+ .stationBar:has(.rosterSwitch) .airportPick select{padding-inline:27px 23px;font-size:clamp(.9rem,4.5vw,1rem)}
+ .stationBar:has(.rosterSwitch) .airportPick .ic{left:6px;width:15px}
+ .stationBar:has(.rosterSwitch) .airportPick .down{left:auto;right:5px}
+}
 /* One short row per collapsed group. */
 .catalogSwitch:has(.rosterSwitch){display:flex;align-items:center;justify-content:space-between;gap:8px}
 .catalogSwitch:has(.rosterSwitch) .bagSwitch{width:fit-content;margin:0}
@@ -1029,6 +1044,7 @@ body:has(#roster[open]){overflow:hidden}
 }
 @media(max-width:359px){
  .catalogSwitch:has(.rosterSwitch) .bagSwitch button{padding-inline:5px;font-size:.875rem}
+ .catalogSwitch:has(.rosterSwitch) .memberSwitch button{font-size:.82rem;padding-inline:3px}
  .rosterSwitch{font-size:.8rem}
  .rosterAir{padding-inline:7px;gap:6px}
  .rosterAir b{font-size:.865rem}

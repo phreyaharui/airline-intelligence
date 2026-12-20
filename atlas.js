@@ -49,7 +49,7 @@ if(deepLink&&(introOnly(deepLink)||(deepLink.category&&(topic!==0||!deepLink.pro
 let memberView=requested==='cross'||params.get('view')==='cross'?'cross':
  requested==='upgrade'||params.get('view')==='upgrade'?'upgrade':'program';
 let creditTarget='';
-const expandedBrands=new Set();
+const expandedGroups=new Set();
 let showMemberBags=params.get('view')==='member';
 const closed=new Set();
 const terms=s=>s.normalize('NFKC').replaceAll('臺','台').replaceAll('托運','託運').replaceAll('公斤','kg').replaceAll('星盟金卡','星空聯盟金卡').replace(/star alliance gold/gi,'星空聯盟金卡').toLowerCase().replace(/(\d)\s*kg/g,'$1kg').trim();
@@ -248,8 +248,8 @@ function airportPicker(id,codes,chosen,global=false){
  (global?'<option value="">全部機場 · 依卡別比較</option>':'')+airportOptions(codes,chosen)+'</select>'+icon('down')+'</label>';
 }
 function loungeSearchHeader(){
- return '<div class="stationBar">'+airportPicker('airportFilter',airportCodes,airport,true)+
- '<span>'+(airport?'顯示已核對的航空公司及館別。按航空公司查看資格和攜伴限制。':'點選表格標題，展開航空公司的入場資格、外站禮遇或聯盟通則。')+'</span></div>';
+ return topicControls(airportPicker('airportFilter',airportCodes,airport,true),
+  airport?'顯示已核對的航空公司及館別。按航空公司查看資格和攜伴限制。':'點航空公司查入場資格與攜伴規定，或選機場查館別。','stationBar');
 }
 function queryRooms(id){
  const rows=roomList(id);
@@ -591,10 +591,16 @@ function creditDetails(a,show=false,includeIncoming=true){
 function brandIntro(content){
  return content?'<details class="brandIntro"><summary>品牌介紹'+icon('down')+'</summary>'+content+'</details>':'';
 }
-function familyOpen(id,filtered){
- if(filtered||creditMode()||(compact?.matches&&(brandScope()||airport)))return true;
- if(section==='all'&&(topic===3||compact?.matches))return expandedBrands.has(id);
- return !closed.has(id);
+// Filters reveal matching rows immediately. Each topic keeps its own manual expansions.
+function revealMatches(){
+ return !!(input.value.trim()||sel.value||airport||(creditMode()&&creditTarget)||(compact?.matches&&brandScope()));
+}
+function familyKey(id){
+ return [topic,topic===0?memberView:'',id].join('/');
+}
+function familyOpen(id){
+ if(revealMatches())return true;
+ return section==='all'?expandedGroups.has(familyKey(id)):!closed.has(id);
 }
 
 const brandScope=()=>topic===3&&brandView==='past';
@@ -658,7 +664,7 @@ function findRows(){
  if(q&&rows.some(a=>identityFields(a).includes(q)))return rows;
  return rows.concat(more);
 }
-// Compact membership preview, separate from the native summary control.
+// The roster and expanded table always use the same topic-specific rows.
 let showRoster=true;
 const rosterDlg=$('#roster');
 function groupSize(g,list){
@@ -700,18 +706,20 @@ rosterDlg.addEventListener('click',e=>{
  if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)rosterDlg.close();
 });
 function rosterEnabled(){
- return topic===3&&section==='all'&&!brandScope()&&!input.value.trim()&&!sel.value;
+ return section==='all'&&!brandScope()&&!revealMatches();
 }
-function rosterButton(){
- return '<button class="rosterSwitch" type="button" role="switch" aria-checked="'+showRoster+'">名單速覽<span aria-hidden="true"></span></button>';
+function topicControls(controls,hint='',className='bagSwitcher catalogSwitch'){
+ const toggle=rosterEnabled()?'<button class="rosterSwitch" type="button" role="switch" aria-checked="'+showRoster+'">名單速覽<span aria-hidden="true"></span></button>':'';
+ return '<div class="'+className+'">'+controls+toggle+'</div>'+
+  (hint?'<p class="topicHint">'+esc(hint)+'</p>':'');
 }
 
 function brandViews(){
  if(section!=='all')return '';
  const tab=(key,label)=>'<button type="button" data-catalog="'+key+'" aria-pressed="'+(brandView===key)+'">'+label+'</button>';
- return '<div class="bagSwitcher catalogSwitch"><div class="bagSwitch" role="group" aria-label="品牌範圍">'+
-  tab('live','現役品牌')+tab('past','停航與歷史')+'</div>'+
-  (rosterEnabled()?rosterButton():'')+(brandScope()?'<span>另列停航、合併與暫停客運的品牌。</span>':'')+'</div>';
+ return topicControls('<div class="bagSwitch" role="group" aria-label="品牌範圍">'+
+  tab('live','現役品牌')+tab('past','停航與歷史')+'</div>',
+  brandScope()?'另列停航、合併與暫停客運的品牌。':'');
 }
 function indexMark(a){
  if(!a.category)return tail(a);
@@ -752,7 +760,7 @@ function directoryProfile(a){
   refs([...(b?.sources||[]),...a.sources],'資料來源')+'</div><p class="asof">資料更新　'+profileUpdated(a.id)+'</p>');
 }
 function chooseBrandView(key){
- brandView=key;expandedBrands.clear();closed.clear();
+ brandView=key;expandedGroups.clear();closed.clear();
  if(!compact?.matches){sel.value='';input.value=''}
  render();
  $('#groups [data-catalog][aria-pressed=true]')?.focus({preventScroll:true});
@@ -820,9 +828,9 @@ function bagText(value){
 const memberBagGuide='「+」是額外額度，「共」已含機票原有額度。計重與計件依航線擇一，兩者不可相加。';
 function bagViews(){
  const tab=(key,label,on)=>'<button type="button" data-bagview="'+key+'" aria-pressed="'+on+'">'+label+'</button>';
- return '<div class="bagSwitcher"><div class="bagSwitch" role="group" aria-label="行李比較方式">'+
-  tab('ticket','機票行李',!showMemberBags)+tab('member','會員行李',showMemberBags)+'</div>'+
-  '<span>'+(showMemberBags?memberBagGuide:'經濟艙常見票種與航線。點選航空公司查看各艙等額度。')+'</span></div>';
+ return topicControls('<div class="bagSwitch" role="group" aria-label="行李比較方式">'+
+  tab('ticket','機票行李',!showMemberBags)+tab('member','會員行李',showMemberBags)+'</div>',
+  showMemberBags?memberBagGuide:'展開分類比較經濟艙額度，點航空公司查看各艙等規定。');
 }
 function gradeIndex(a,label){
  const names=tierScheme(a).cards.map(c=>c.name);
@@ -1010,7 +1018,7 @@ function render(){
  let content=show.map(g=>{
   const list=rows.filter(a=>section==='all'?primary(a)===g.id:matchGroup(a,g.id));
   if(!list.length)return '';
-  return '<details class="family" data-id="'+g.id+'" '+(familyOpen(g.id,query||sel.value)?'open':'')+'><summary>'+icon(g.id)+'<span class="famtitle">'+g.name+'</span><span class="fameng" lang="en">'+g.en+'</span><span class="famcount">'+groupSize(g,list)+'</span>'+icon('down')+'</summary>'+groupIntro(g)+(topic===1?baggageList(list,g):'<div class="list">'+list.map(a=>row(a,award)).join('')+'</div>')+'</details>'+(rosterEnabled()?rosterStrip(g,list):'');
+  return '<details class="family" data-id="'+g.id+'" '+(familyOpen(g.id)?'open':'')+'><summary>'+icon(g.id)+'<span class="famtitle">'+g.name+'</span><span class="fameng" lang="en">'+g.en+'</span><span class="famcount">'+groupSize(g,list)+'</span>'+icon('down')+'</summary>'+groupIntro(g)+(topic===1?baggageList(list,g):'<div class="list">'+list.map(a=>row(a,award)).join('')+'</div>')+'</details>'+(rosterEnabled()?rosterStrip(g,list):'');
  }).join('');
  if(topic===2)content=loungeSearchHeader()+(content||'<div class="empty"><b>這個範圍未收錄相符的館別</b><p>可換一座機場，或取消機場篩選查看航空公司的官方查詢入口。</p><button type="button" id="showAll">顯示全部航空公司</button></div>');
  if(topic===1)content=bagViews()+content;
@@ -1035,13 +1043,13 @@ $('#groups').addEventListener('change',e=>{
  if(match.code)input.value=match.rest;
  render();$('#airportFilter').focus({preventScroll:true});
 });
-function choose(id){section=id;brandView='live';selectedAirport='';closed.clear();expandedBrands.clear();if(id==='all')creditTarget='';input.value='';sel.value='';options();render()}
+function choose(id){section=id;brandView='live';selectedAirport='';closed.clear();expandedGroups.clear();if(id==='all')creditTarget='';input.value='';sel.value='';options();render()}
 // Reuse the live controls in the mobile sheet so that counts and selections cannot diverge.
 function setConditions(group,resetCountry=false){
  section=group;
  if(group!=='all')brandView='live';
  if(resetCountry)sel.value='';
- closed.clear();expandedBrands.clear();
+ closed.clear();expandedGroups.clear();
  render();
 }
 $('#menu').addEventListener('click',e=>{
@@ -1107,8 +1115,8 @@ $('#groups').addEventListener('click',e=>{
  }
  let b=e.target.closest('[data-code]'),sum=e.target.closest('summary');if(b)openAirline(b.dataset.code,topic===2?(e.target.closest('[data-station]')?.dataset.station||airport||queryRooms(b.dataset.code)[0]?.code):'');else if(sum?.parentElement.matches('.family')){
   const el=sum.parentElement,id=el.dataset.id;
-  if(input.value.trim()||sel.value||creditMode()||(compact?.matches&&(brandScope()||airport)))return;
-  if(section==='all'&&(topic===3||compact?.matches))el.open?expandedBrands.delete(id):expandedBrands.add(id);
+  if(revealMatches())return;
+  if(section==='all')el.open?expandedGroups.delete(familyKey(id)):expandedGroups.add(familyKey(id));
   else el.open?closed.add(id):closed.delete(id);
  }else if(e.target.closest('#showAll'))choose('all')
 });
@@ -1231,9 +1239,9 @@ function tierArt(){
 const tierDecoration=tierArt();
 function membershipViews(){
  const tab=(key,label)=>'<button type="button" data-memberview="'+key+'" aria-pressed="'+(memberView===key)+'">'+label+'</button>';
- return '<div class="bagSwitcher"><div class="bagSwitch memberSwitch" role="group" aria-label="會員制度顯示方式">'+
-  tab('program','會員計畫')+tab('upgrade','升等門檻')+tab('cross','夥伴累積')+'</div>'+
-  (memberView==='upgrade'?'<span>依目標卡級查看升等條件。「—」表示該項不適用。</span>':'')+'</div>';
+ return topicControls('<div class="bagSwitch memberSwitch" role="group" aria-label="會員制度顯示方式">'+
+  tab('program','會員計畫')+tab('upgrade','升等門檻')+tab('cross','夥伴累積')+'</div>',
+  memberView==='upgrade'?'依目標卡級查看升等條件。「—」表示該項不適用。':'');
 }
 function upgradeEntry(a){
  const p=a.program;
@@ -1412,7 +1420,7 @@ dlg.addEventListener('click',ev=>{
  dlg.querySelectorAll('[data-index]').forEach(b=>{b.setAttribute('aria-pressed',String(b===tab));$('#'+b.getAttribute('aria-controls')).hidden=b!==tab});
  dlg.scrollTop=0
 });
-$('#help').onclick=()=>popup('<h2 id="modalTitle">圖鑑使用說明 · 1.0</h2><p class="lead">目前收錄 '+directoryBrands.length+' 筆現役航空公司與營運品牌，另有 '+archivedBrands.length+' 筆停航與歷史資料。收錄筆數會隨查詢主題改變。</p><article><p>出發前請用票面航線、訂位艙等和實際承運航空公司核對最新規定。標示「待確認」的資料僅供參考。</p><h3>分類和計數</h3><p>品牌圖鑑的分類預設收合，點選分類標題即可展開。「名單速覽」可左右滑動，點航空公司即可查看資料。點右側「全部」可查看該分類的完整名單。搜尋或選擇國家時會自動展開符合的分類。圖鑑選列國際客運航空與各國主要區域航空。單純接駁或只服務少數地方的業者不另列品牌。查詢 KLM Cityhopper、QantasLink 或日本空中通勤，可在所屬航空公司的「基本資料」確認承運關係。</p><p>「簡介」標記代表僅提供航網與沿革。會員、行李與貴賓室分頁只顯示已整理該項資訊的航空公司。寰宇一家將阿拉斯加與夏威夷航空合列為一個成員，圖鑑分列兩個品牌。</p><h3>機尾與標誌</h3><p>已有圖源的品牌以尾翼圖顯示代表塗裝，其餘在速覽列顯示代碼，展開分類後使用分類圖示。不同年代、機型和彩繪機可能有別。點開「基本資料」可查看辨識特徵與圖源。各品牌標誌僅供辨識，權利歸原權利人所有。圖鑑與航空公司無隸屬或贊助關係。 <a href="marks/credits.html" target="_blank" rel="noopener noreferrer">圖繪與來源</a></p><h3>行李與貴賓室</h3><p>切換到「行李額度」，可選「機票行李」比較經濟艙票價，或選「會員行李」對照各卡級的禮遇。「+」是額外增加的額度，「共」已包含原票行李。點選航空公司，可按艙等、票種或航線查閱詳細表格、會員禮遇和來源。行李採各家代表航線與常見票種，計件時每件分別限重，計重時以可託運的總重量為準。「貴賓室」第一張表列出航空公司的卡別、艙等及指定外站禮遇。聯盟成員另有第二張表，同一聯盟共用相同的入場與攜伴規則，例外另列。自營館也可能接受聯盟會籍，指定外站也可能使用聯盟館，請依實際入場資格查閱。貴賓室表格預設收合。點標題可分別展開，再點一次即可收合。點機場代碼可查看當站規定。選擇出發機場可查各航空的指定館別，點進「各地貴賓室」可核對位置、資格及來源。自營、夥伴、聯盟、合約與付費館分開列示。未列出的館別仍可洽航空公司確認。攜伴人數不含會員本人，未列明的人數請向航空公司確認。</p><h3>會員制度</h3><p>選「升等門檻」可按航空公司對照各卡級的升等條件，也可以搜尋「長榮升等」。表中「—」代表該項不適用。點開航空公司後，選擇目標卡級即可標示對應的升等與行李額度。展開「會員行李額度」可對照各卡級的額度，展開「貴賓室與攜伴資格」可查入場條件。卡面與配色為圖鑑示意設計。搜尋 Flying Blue 或鳳凰知音可找出共用計畫的航空公司。各頁列出主要晉級途徑，續卡、貴賓室與行李規則依承運人、票價和會員所在地而異。購票前可從頁末來源查閱最新條款。</p><h3>夥伴哩程累積</h3><p>在「品牌圖鑑」或「會員計畫」找到搭乘的航空公司，點計畫名稱可在原處查看航線、班號及艙等限制。每一航段限選一個計畫。「跨聯盟」指兩家航空分屬不同聯盟。「航空夥伴」也包含獨立航空的合作。「共用計畫」代表共用一個會員帳戶。持有會員卡想反查時，展開「哪些航班能累積到…」。要比較多家航空可切換到「夥伴累積」，也能搜尋「星宇 夥伴」或「跨聯盟」。輸入「GA → SQ」或「GA SQ」，第一個代碼是執飛航空，第二個是要累積的會員計畫所屬航空。未列出的組合請向會員計畫確認。</p><h3>哩程兌換</h3><p>從頁首進入「哩程兌換」，選擇航空公司後，切換「座艙升等」或「免費票兌換」。可按原票子艙等篩選升等方式，酬賓票代碼另列在兌換頁。也可以搜尋「長榮升艙」或「華航免費票」。</p><h3>怎麼查</h3><p>可輸入中英文名稱、代碼、國家或代表機場。搜尋「韓亞」可查歷史資料，再連到大韓航空，輸入舊代碼 HA 也能查到夏威夷航空。也可以輸入「梅花」、「虎紋」或「鶴丸」辨識機尾。還可以搜尋「長榮 行李」、「新航 會員行李」、「國泰 貴賓室」或貴賓室名稱。</p></article>');
+$('#help').onclick=()=>popup('<h2 id="modalTitle">圖鑑使用說明 · 1.0</h2><p class="lead">目前收錄 '+directoryBrands.length+' 筆現役航空公司與營運品牌，另有 '+archivedBrands.length+' 筆停航與歷史資料。收錄筆數會隨查詢主題改變。</p><article><p>出發前請用票面航線、訂位艙等和實際承運航空公司核對最新規定。標示「待確認」的資料僅供參考。</p><h3>分類和計數</h3><p>四個主題都依聯盟與航空類型分類，預設收合。點分類標題即可展開。「名單速覽」可左右滑動，點航空公司就能查看目前主題的資料。點右側「全部」可查看該分類的完整名單。搜尋或選擇國家時會自動展開符合的分類。圖鑑選列國際客運航空與各國主要區域航空。單純接駁或只服務少數地方的業者不另列品牌。查詢 KLM Cityhopper、QantasLink 或日本空中通勤，可在所屬航空公司的「基本資料」確認承運關係。</p><p>「簡介」標記代表僅提供航網與沿革。會員、行李與貴賓室分頁只顯示已整理該項資訊的航空公司。寰宇一家將阿拉斯加與夏威夷航空合列為一個成員，圖鑑分列兩個品牌。</p><h3>機尾與標誌</h3><p>已有圖源的品牌以尾翼圖顯示代表塗裝，其餘在速覽列顯示代碼，展開分類後使用分類圖示。不同年代、機型和彩繪機可能有別。點開「基本資料」可查看辨識特徵與圖源。各品牌標誌僅供辨識，權利歸原權利人所有。圖鑑與航空公司無隸屬或贊助關係。 <a href="marks/credits.html" target="_blank" rel="noopener noreferrer">圖繪與來源</a></p><h3>行李與貴賓室</h3><p>切換到「行李額度」，可選「機票行李」比較經濟艙票價，或選「會員行李」對照各卡級的禮遇。「+」是額外增加的額度，「共」已包含原票行李。點選航空公司，可按艙等、票種或航線查閱詳細表格、會員禮遇和來源。行李採各家代表航線與常見票種，計件時每件分別限重，計重時以可託運的總重量為準。「貴賓室」第一張表列出航空公司的卡別、艙等及指定外站禮遇。聯盟成員另有第二張表，同一聯盟共用相同的入場與攜伴規則，例外另列。自營館也可能接受聯盟會籍，指定外站也可能使用聯盟館，請依實際入場資格查閱。貴賓室表格預設收合。點標題可分別展開，再點一次即可收合。點機場代碼可查看當站規定。選擇出發機場可查各航空的指定館別，點進「各地貴賓室」可核對位置、資格及來源。自營、夥伴、聯盟、合約與付費館分開列示。未列出的館別仍可洽航空公司確認。攜伴人數不含會員本人，未列明的人數請向航空公司確認。</p><h3>會員制度</h3><p>選「升等門檻」可按航空公司對照各卡級的升等條件，也可以搜尋「長榮升等」。表中「—」代表該項不適用。點開航空公司後，選擇目標卡級即可標示對應的升等與行李額度。展開「會員行李額度」可對照各卡級的額度，展開「貴賓室與攜伴資格」可查入場條件。卡面與配色為圖鑑示意設計。搜尋 Flying Blue 或鳳凰知音可找出共用計畫的航空公司。各頁列出主要晉級途徑，續卡、貴賓室與行李規則依承運人、票價和會員所在地而異。購票前可從頁末來源查閱最新條款。</p><h3>夥伴哩程累積</h3><p>在「品牌圖鑑」或「會員計畫」找到搭乘的航空公司，點計畫名稱可在原處查看航線、班號及艙等限制。每一航段限選一個計畫。「跨聯盟」指兩家航空分屬不同聯盟。「航空夥伴」也包含獨立航空的合作。「共用計畫」代表共用一個會員帳戶。持有會員卡想反查時，展開「哪些航班能累積到…」。要比較多家航空可切換到「夥伴累積」，也能搜尋「星宇 夥伴」或「跨聯盟」。輸入「GA → SQ」或「GA SQ」，第一個代碼是執飛航空，第二個是要累積的會員計畫所屬航空。未列出的組合請向會員計畫確認。</p><h3>哩程兌換</h3><p>從頁首進入「哩程兌換」，選擇航空公司後，切換「座艙升等」或「免費票兌換」。可按原票子艙等篩選升等方式，酬賓票代碼另列在兌換頁。也可以搜尋「長榮升艙」或「華航免費票」。</p><h3>怎麼查</h3><p>可輸入中英文名稱、代碼、國家或代表機場。搜尋「韓亞」可查歷史資料，再連到大韓航空，輸入舊代碼 HA 也能查到夏威夷航空。也可以輸入「梅花」、「虎紋」或「鶴丸」辨識機尾。還可以搜尋「長榮 行李」、「新航 會員行李」、「國泰 貴賓室」或貴賓室名稱。</p></article>');
 $('#close').onclick=()=>dlg.close();
 dlg.addEventListener('close',()=>document.body.classList.remove('locked'));
 dlg.addEventListener('click',e=>{if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()}});
