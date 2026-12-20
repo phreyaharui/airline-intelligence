@@ -1,4 +1,4 @@
-# 航空公司圖鑑｜Airline Atlas 1.1
+# 航空公司圖鑑｜Airline Atlas 1.2
 
 [品牌圖鑑](https://phreyaharui.github.io/airline-intelligence/) · [信用卡貴賓室](https://phreyaharui.github.io/airline-intelligence/?topic=lounge&view=cards) · [哩程兌換](https://phreyaharui.github.io/airline-intelligence/awards/)
 

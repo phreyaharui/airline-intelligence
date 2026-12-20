@@ -711,7 +711,7 @@ const cardLoungeGuide = {
     "at.1": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/terms",
     "ax.1": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/TPE/plaza-premium-lounge-zone-d-terminal1-XyCFK46AgL/",
     "ax.2": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/TPE/Plaza-Premium-Lounge-Zone-C-Terminal-1-d4kGDtc1jE/",
-    "ax.3": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/TPE/plaza-premium-lounge-zone-a-terminal-2-CPdHUIZgk5/",
+    "ax.3": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/TPE/Plaza-Premium-Lounge-Zona-A--Terminal-2-CPdHUIZgk5/",
     "ax.4": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/TPE/Plaza-Premium-Lounge-The-Crest--2--gpw67FLEYz/",
     "axJFK.0": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/JFK/-The-Centurion-Lounge--4-4--ErTeaB28Ky/",
     "axLAX.0": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/LAX/the-centurion-lounge-grab-and-go-terminal-internacional-4ZPl4dXooC/",
@@ -795,7 +795,7 @@ const cardLoungeGuide = {
     "ii.0": "https://www.prioritypass.com/en-GB/lounges/south-korea/incheon-international/icn8-sky-hub-lounge",
     "im.1": "https://www.prioritypass.com/en-GB/lounges/south-korea/incheon-international/icn3-matina",
     "iphnl.0": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/honolulu-international/hnl5-i-a-s-s-hawaii-lounge",
-    "itmos.1": "https://www.osaka-airport.co.jp/lounge/lounge-osaka",
+    "itmos.1": "https://www.osaka-airport.co.jp/en/lounge/lounge-osaka",
     "jcb.0": "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
     "jp31": "https://www.hokkaido-airports.com/zh-CHT/asahikawa/service/",
     "jp32": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/service/waitingroom-lounge/dmstc-lounge/",
@@ -827,7 +827,7 @@ const cardLoungeGuide = {
     "jp68": "https://www.naha-airport.co.jp/zh-hant/service/pay_area/lounge-hana/",
     "jp69": "https://www.iass.co.jp/en/lounge/hawaii.html",
     "kix.0": "https://www.prioritypass.com/en-GB/lounges/japan/kansai-international/kix12-airport-cafe-lounge-nodoka",
-    "kixno.0": "https://www.kansai-airport.or.jp/tw/service/lounge/credit-card",
+    "kixno.0": "https://www.kansai-airport.or.jp/spot/18446",
     "kl.2": "https://www.prioritypass.com/zh-Hant-TW/lounges/malaysia/kuala-lumpur-international/kul11-sphere-lounge",
     "klp.0": "https://www.samasamahotels.com/sphere/",
     "lh.0": "https://www.prioritypass.com/en-GB/lounges/united-kingdom/heathrow/lhr31-blush-lounge-by-plaza-premium-group",
@@ -838,7 +838,7 @@ const cardLoungeGuide = {
     "nar.0": "https://www.iass.co.jp/en/lounge/narita.html",
     "narpp.0": "https://www.prioritypass.com/en-GB/lounges/japan/narita-international/tyo-executive-lounge-2",
     "oitos.0": "https://www.oita-airport.jp/guide/loungekunisaki.s",
-    "ops.0": "https://www.plazapremiumlounge.com/en-uk/find/china-regions/taiwan/taipei/taiwan-taoyuan-international-airport",
+    "ops.0": "https://www.plazapremiumlounge.com/en-uk/find/china-regions/Taiwan/Taipei",
     "ppdp.0": "https://en.dragonpass.com.cn/lounge/399633",
     "ppdp.2": "https://en.dragonpass.com.cn/lounge/100923",
     "ppg.3": "https://memberhelp.prioritypass.com/en-GB/support/our-lounges/can-i-take-guests-into-the-lounge",
@@ -859,8 +859,6 @@ const cardLoungeGuide = {
     "tC.0": "https://www.prioritypass.com/en-GB/lounges/taiwan-region/taiwan-taoyuan-international/tpe5-plaza-premium-lounge-zone-c",
     "tD.0": "https://www.prioritypass.com/en-GB/lounges/taiwan-region/taiwan-taoyuan-international/tpe6-plaza-premium-lounge-zone-d",
     "tiat.0": "https://www.prioritypass.com/en-GB/lounges/japan/haneda/hnd10-tiat-lounge",
-    "tiat.1": "https://www.prioritypass.com/en-GB/lounges/japan/haneda",
-    "tp.1": "https://www.prioritypass.com/zh-Hant-TW/lounges/taiwan-region/taiwan-taoyuan-international",
     "tp.2": "https://www.prioritypass.com/zh-Hant-TW/lounges/taiwan-region/taiwan-taoyuan-international/tpe9-oriental-club-lounge",
     "ukbos.0": "https://www.kairport.co.jp/tw/service/lounge/lounge-kobe",
     "vc6.1": "https://www.visa.com.tw/support.html",
@@ -1109,18 +1107,29 @@ const cardLoungeGuide = {
     "amex.LGA1": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/LGA/La-sala-Centurion-Terminal-B-rALz196t39",
     "amex.SLC1": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/SLC/The-Centurion-Lounge-Abfertigungsbereich-B-QwpjoOEs8k/",
     "amex.MEL0": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MEL/the-american-express-lounge-terminal-2-international-WA8VPnMo5z/",
-    "amex.DCA1": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/DCA/The-Centurion-Lounge-2--DtCiyA4Yr2/"
+    "amex.DCA1": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/DCA/The-Centurion-Lounge-2--DtCiyA4Yr2/",
+    "tAnew": "https://www.prioritypass.com/en-GB/lounges/taiwan-region/taiwan-taoyuan-international/tpe8-plaza-premium-lounge-zone-a",
+    "mcAnew": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=TPE8",
+    "dpAnew": "https://en.dragonpass.com.cn/lounge/6832",
+    "tsa": "https://www.tsa.gov.tw/food/detail?culture=1&id=ae679ab2-ead8-4243-b28b-15234bc2c561",
+    "dp.SalonParis": "https://en.dragonpass.com.cn/lounge/4056606",
+    "hnd12": "https://www.prioritypass.com/en-GB/lounges/japan/haneda/hnd12-power-lounge-central?default=obOrigUrl_true",
+    "pp.DAD1": "https://www.prioritypass.com/en-GB/lounges/vietnam/da-nang-international",
+    "mc.DAD1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAD1",
+    "yul.op": "https://wwws.airfrance.ca/en/information/prepare/salons/yul",
+    "pp.CNXdom": "https://www.prioritypass.com/en-GB/lounges/thailand/chiang-mai-intl/cnx1-the-coral-executive-lounge",
+    "mc.CNXdom": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CNX1"
   },
   pending: [
     {
-      "code": "TPE",
-      "terminal": "T2",
-      "name": "環亞機場貴賓室 · A 區",
-      "reason": "環亞仍列出 The Terroir，美國運通標示暫停開放，Priority Pass 機場清單也未列出。此館不計入查詢結果，請先向館方確認。",
+      "code": "CDG",
+      "terminal": "T1",
+      "program": "dp",
+      "name": "Star Alliance Lounge",
+      "status": "龍騰暫停受理",
+      "reason": "龍騰名錄標示暫停使用，未計入可用館別。持航空公司邀請函或星空聯盟會員資格者，請另向航空公司確認。",
       "sources": [
-        "ops.0",
-        "ax.3",
-        "tp.1"
+        "dp.CDG"
       ]
     }
   ],
@@ -1133,26 +1142,31 @@ const cardLoungeGuide = {
       "hours": "05:00–19:00",
       "methods": {
         "amex": {
-          "source": "ax.2"
+          "source": "ax.2",
+          "rule": "限出發旅客。未滿 2 歲由成人陪同可免費入場。"
         },
         "pp": {
           "source": "tC.0",
-          "rule": "最多停留 2 小時。方案頁面列 05:00–23:00，與環亞公告不同，請以館方確認為準。"
+          "rule": "最多停留 2 小時。方案頁面列 05:00–23:00，與環亞公告不同，請以館方確認為準。未滿 2 歲免費。"
         },
         "dp": {
           "source": "dc.1",
-          "rule": "最多停留 2 小時。方案頁面列 05:00–21:00，與環亞公告不同，請以館方確認為準。"
+          "rule": "最多停留 2 小時。方案頁面列 05:00–21:00，與環亞公告不同，請以館方確認為準。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mvpp.2",
-          "rule": "最多停留 2 小時。方案名錄列 05:00–23:00，請先確認館方時間。"
+          "rule": "最多停留 2 小時。方案名錄列 05:00–23:00，請先確認館方時間。未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi",
-      "note": "環亞官網稱 The Jade。部分卡別的英文館名不同，請依 C 區找館。",
+      "note": "環亞稱 C 區為 The Jade。美國運通名錄的英文名稱與館方不同，請依航廈和分區找館。",
       "warning": "時間依環亞公告。各方案所列時段不同，請先向館方確認。",
       "sources": [
         "ops.0"
+      ],
+      "aliases": [
+        "The Jade",
+        "Zone C"
       ]
     },
     {
@@ -1163,25 +1177,67 @@ const cardLoungeGuide = {
       "hours": "24 小時",
       "methods": {
         "amex": {
-          "source": "ax.1"
+          "source": "ax.1",
+          "rule": "限從第一航廈出發，轉機旅客不適用。未滿 2 歲由成人陪同可免費入場。"
         },
         "pp": {
           "source": "tD.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "dp": {
           "source": "dp.5",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mvpp.3",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi",
-      "note": "環亞官網稱 The Blossom。請依 D 區找館。附近有機場公共淋浴間。",
+      "note": "環亞稱 D 區為 The Blossom。請依航廈和分區找館，附近有機場公共淋浴間。",
       "sources": [
         "ops.0"
+      ],
+      "aliases": [
+        "The Blossom",
+        "Zone D"
+      ]
+    },
+    {
+      "code": "TPE",
+      "terminal": "T2",
+      "name": "環亞機場貴賓室 · A 區",
+      "place": "國際線出境管制區 4 樓，出發大廳 A 區",
+      "hours": "05:00–00:00",
+      "methods": {
+        "amex": {
+          "source": "ax.3",
+          "rule": "限第二航廈出發。未滿 2 歲由成人陪同可免費入場。"
+        },
+        "pp": {
+          "source": "tAnew",
+          "window": "05:00–23:00",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dp": {
+          "source": "dpAnew",
+          "window": "05:00–23:59",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mcAnew",
+          "window": "05:00–23:00",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、付費淋浴",
+      "note": "環亞館名 The Terroir。請依 A 區指標前往，與 A1 區分開。",
+      "sources": [
+        "ops.0"
+      ],
+      "aliases": [
+        "The Terroir",
+        "Zone A"
       ]
     },
     {
@@ -1192,26 +1248,31 @@ const cardLoungeGuide = {
       "hours": "07:00–19:00",
       "methods": {
         "amex": {
-          "source": "ax.4"
+          "source": "ax.4",
+          "rule": "限出發旅客。未滿 2 歲由成人陪同可免費入場。"
         },
         "pp": {
           "source": "tA.0",
-          "rule": "最多停留 2 小時。方案頁面列 05:00–21:00，與環亞公告不同，請以館方確認為準。"
+          "rule": "最多停留 2 小時。方案頁面列 05:00–21:00，與環亞公告不同，請以館方確認為準。未滿 2 歲免費。"
         },
         "dp": {
           "source": "dp.4",
-          "rule": "最多停留 2 小時。方案頁面列 05:00–23:00，與環亞公告不同，請以館方確認為準。"
+          "rule": "最多停留 2 小時。方案頁面列 05:00–21:00，與環亞公告不同，請以館方確認為準。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mvpp.1",
-          "rule": "最多停留 2 小時。方案名錄列 05:00–21:00，請先確認館方時間。"
+          "rule": "最多停留 2 小時。方案名錄列 05:00–21:00，請先確認館方時間。未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi",
-      "note": "環亞官網稱 The Crest，與同航廈的 A 區是兩間不同的館。",
+      "note": "環亞館名 The Crest。請依 A1 區指標前往，與 A 區分開。",
       "warning": "時間依環亞公告。各方案所列時段不同，請先向館方確認。",
       "sources": [
         "ops.0"
+      ],
+      "aliases": [
+        "The Crest",
+        "Zone A1"
       ]
     },
     {
@@ -1223,41 +1284,50 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "tp.2",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "dp": {
           "source": "dp.2",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "cmtpe.0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi、淋浴",
-      "note": "Oriental Club Lounge。23:00–翌日 05:00 座位和餐飲有限，暫停淋浴服務。"
+      "note": "Oriental Club Lounge。23:00–翌日 05:00 座位和餐飲有限，暫停淋浴服務。",
+      "warning": "2026 年 12 月 25 日 23:00 至 26 日 05:00 清潔閉館。",
+      "alertUntil": "2026-12-26"
     },
     {
       "code": "TSA",
       "terminal": "T1",
       "name": "環亞機場貴賓室",
       "place": "國際線出境後 3 樓，近 8 號登機門",
-      "hours": "05:30–20:00",
+      "hours": "05:30–20:30",
       "methods": {
         "amex": {
           "source": "cmtaya.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲由成人陪同可免費。"
         },
         "pp": {
           "source": "cttsa.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
+          "window": "05:30–20:00"
         },
         "mc": {
           "source": "cmtsa.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
+          "window": "05:30–20:00"
         }
       },
-      "features": "餐飲、Wi-Fi"
+      "features": "餐飲、Wi-Fi",
+      "warning": "機場公告至 20:30。Priority Pass 和 Mastercard 名錄只列到 20:00，請預留入場時間。",
+      "sources": [
+        "tsa",
+        "ops.0"
+      ]
     },
     {
       "code": "KHH",
@@ -1302,15 +1372,16 @@ const cardLoungeGuide = {
       "hours": "24 小時",
       "methods": {
         "amex": {
-          "source": "hka.1"
+          "source": "hka.1",
+          "rule": "未滿 2 歲由成人陪同可免費。"
         },
         "pp": {
           "source": "hk1.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "cmhkg.1",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴"
@@ -1323,19 +1394,20 @@ const cardLoungeGuide = {
       "hours": "06:00–翌日 01:00",
       "methods": {
         "amex": {
-          "source": "hk3ax.2"
+          "source": "hk3ax.2",
+          "rule": "未滿 2 歲由成人陪同可免費。"
         },
         "pp": {
           "source": "hkei.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "dp": {
           "source": "ppdp.2",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "cmhkg.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴",
@@ -1351,19 +1423,20 @@ const cardLoungeGuide = {
       "hours": "24 小時",
       "methods": {
         "amex": {
-          "source": "hka.0"
+          "source": "hka.0",
+          "rule": "未滿 2 歲由成人陪同可免費。"
         },
         "pp": {
           "source": "hk6.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "dp": {
           "source": "ppdp.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "cmhkg.2",
-          "rule": "最多停留 2 小時。",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "08:00–翌日 01:00"
         }
       },
@@ -1378,11 +1451,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.HKG0",
-          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。"
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.HKG0",
-          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。"
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -1397,17 +1470,17 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.MFM0",
-          "rule": "最多停留 2 小時。",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "06:00–22:00"
         },
         "mc": {
           "source": "mc.MFM0",
-          "rule": "最多停留 2 小時。",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "06:00–22:00"
         },
         "dp": {
           "source": "dp.MFM0",
-          "rule": "最多停留 2 小時。",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "05:00–翌日 02:00"
         }
       },
@@ -1424,8 +1497,9 @@ const cardLoungeGuide = {
           "source": "jcb.0"
         },
         "pp": {
-          "source": "tiat.1",
-          "window": "09:00–16:00"
+          "source": "hnd12",
+          "window": "09:00–16:00",
+          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。本人及同行者須出示當日登機證。未滿 4 歲免費。"
         }
       },
       "features": "無酒精飲料",
@@ -1446,7 +1520,7 @@ const cardLoungeGuide = {
         "pp": {
           "source": "hhpp.1",
           "window": "09:00–16:00",
-          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。"
+          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。未滿 4 歲免費。"
         }
       },
       "features": "無酒精飲料",
@@ -1467,7 +1541,7 @@ const cardLoungeGuide = {
         "pp": {
           "source": "h1pps.0",
           "window": "09:00–16:00",
-          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。"
+          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。未滿 4 歲免費。"
         }
       },
       "features": "無酒精飲料",
@@ -1487,7 +1561,7 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "hhpp.2",
-          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。"
+          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。未滿 4 歲免費。"
         }
       },
       "features": "無酒精飲料一杯",
@@ -1507,7 +1581,7 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "h2pp.0",
-          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。Priority Pass 不同頁面的開放時段有出入，請先確認。"
+          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。Priority Pass 不同頁面的開放時段有出入，請先確認。未滿 4 歲免費。"
         }
       },
       "features": "無酒精飲料、兒童區",
@@ -1529,7 +1603,7 @@ const cardLoungeGuide = {
         "pp": {
           "source": "h2pp.1",
           "window": "09:00–16:00",
-          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。"
+          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。未滿 4 歲免費。"
         }
       },
       "features": "無酒精飲料、付費淋浴",
@@ -1550,7 +1624,7 @@ const cardLoungeGuide = {
         "pp": {
           "source": "h2pp.3",
           "window": "09:00–16:00",
-          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。"
+          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。未滿 4 歲免費。"
         }
       },
       "features": "無酒精飲料",
@@ -1585,7 +1659,7 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "tiat.0",
-          "rule": "最多停留 3 小時，最多攜伴 2 人。",
+          "rule": "最多停留 3 小時，最多攜伴 2 人。未滿 4 歲免費。",
           "window": "01:00–05:00"
         }
       },
@@ -1603,7 +1677,7 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "hnd.0",
-          "rule": "最多停留 3 小時，最多攜伴 2 人。"
+          "rule": "最多停留 3 小時，最多攜伴 2 人。未滿 4 歲免費。"
         }
       },
       "features": "餐飲、淋浴",
@@ -1640,11 +1714,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "ppn.3",
-          "rule": "限國內線或轉機旅客。"
+          "rule": "限國內線或轉機旅客。未滿 12 歲免費。"
         },
         "mc": {
           "source": "cmnrt.1",
-          "rule": "限抵達、出發或國內線轉機旅客。"
+          "rule": "限抵達、出發或國內線轉機旅客。未滿 12 歲免費。"
         }
       },
       "features": "飲料、Wi-Fi",
@@ -1661,11 +1735,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "ppn.2",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 6 歲免費。"
         },
         "mc": {
           "source": "cmnrt.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 6 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -1682,11 +1756,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "narpp.0",
-          "rule": "限抵達、出發或國內線轉機旅客。"
+          "rule": "限抵達、出發或國內線轉機旅客。未滿 12 歲免費。"
         },
         "mc": {
           "source": "cmtyo.0",
-          "rule": "限抵達、出發或國內線轉機旅客。"
+          "rule": "限抵達、出發或國內線轉機旅客。未滿 12 歲免費。"
         }
       },
       "features": "飲料、Wi-Fi",
@@ -1703,11 +1777,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "ppn.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 6 歲免費。"
         },
         "mc": {
           "source": "cmnrt.2",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 6 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -1724,11 +1798,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "kix.0",
-          "rule": "須出示 12 小時內出發的登機證，最多停留 3 小時。餐點及淋浴有選項限制。"
+          "rule": "須出示 12 小時內出發的登機證，最多停留 3 小時。餐點及淋浴有選項限制。未滿 6 歲免費。"
         },
         "mc": {
           "source": "cmkix.0",
-          "rule": "最多停留 3 小時。本人及同行者均須持 12 小時內出發的登機證，餐飲及淋浴依所選組合提供。"
+          "rule": "最多停留 3 小時。本人及同行者均須持 12 小時內出發的登機證，餐飲及淋浴依所選組合提供。未滿 6 歲免費。"
         }
       },
       "features": "飲料、淋浴"
@@ -1855,11 +1929,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "cjak.0",
-          "rule": "最多停留 3 小時。最多攜伴 4 人。"
+          "rule": "最多停留 3 小時。最多攜伴 4 人。未滿 2 歲免費。"
         },
         "mc": {
           "source": "cmfuk.0",
-          "rule": "最多停留 3 小時。最多攜伴 4 人。開放時間依航班調整，請先確認。"
+          "rule": "最多停留 3 小時。最多攜伴 4 人。開放時間依航班調整，請先確認。未滿 2 歲免費。"
         }
       },
       "features": "飲料、付費會議設施",
@@ -2353,11 +2427,11 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "cmicn.1",
-          "rule": "最多停留 5 小時。"
+          "rule": "最多停留 5 小時。未滿 3 歲免費。"
         },
         "dp": {
           "source": "ckorea4.0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 3 歲免費。"
         }
       },
       "features": "餐飲",
@@ -2378,7 +2452,7 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "cmicn.4",
-          "rule": "最多停留 5 小時。"
+          "rule": "最多停留 5 小時。未滿 3 歲免費。"
         }
       },
       "features": "餐飲",
@@ -2399,7 +2473,7 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "cmicn.2",
-          "rule": "最多停留 3 小時。本人及同行者均須出示已確認的當日登機證。"
+          "rule": "最多停留 3 小時。本人及同行者均須出示已確認的當日登機證。未滿 3 歲免費。"
         }
       },
       "features": "餐飲",
@@ -2418,11 +2492,12 @@ const cardLoungeGuide = {
           "source": "jcb.0"
         },
         "pp": {
-          "source": "im.1"
+          "source": "im.1",
+          "rule": "未滿 3 歲免費。"
         },
         "mc": {
           "source": "cmicn.3",
-          "rule": "最多停留 3 小時。本人及同行者均須出示已確認的當日登機證。"
+          "rule": "最多停留 3 小時。本人及同行者均須出示已確認的當日登機證。未滿 3 歲免費。"
         }
       },
       "features": "餐飲",
@@ -2447,7 +2522,7 @@ const cardLoungeGuide = {
         },
         "dp": {
           "source": "dp.ICN2",
-          "rule": "最多停留 3 小時。龍騰列大韓、法航、達美、荷航旅客及往返大邱、金海的國際線旅客。請先核對航班資格。"
+          "rule": "最多停留 3 小時。龍騰列大韓、法航、達美、荷航旅客及往返大邱、金海的國際線旅客。請先核對航班資格。未滿 3 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -2567,7 +2642,7 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.CJU0",
-          "rule": "兒童須由成人陪同。座位有限，可能管制入場。"
+          "rule": "兒童須由成人陪同。座位有限，可能管制入場。未滿 2 歲免費。"
         }
       },
       "features": ""
@@ -2581,11 +2656,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.PEK1",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.PEK1",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         }
       },
       "features": "按摩椅、休息區"
@@ -2599,11 +2674,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.PEK0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.PEK0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         }
       },
       "features": "按摩椅"
@@ -2617,11 +2692,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.PKX2",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.PKX2",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2638,11 +2713,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "pv.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "cmpvg.0",
-          "rule": "最多停留 2 小時。限出發旅客。",
+          "rule": "最多停留 2 小時。限出發旅客。未滿 2 歲免費。",
           "window": "06:00 至末班機"
         }
       },
@@ -2657,11 +2732,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.SHA0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.SHA0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2675,11 +2750,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.SHA2",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.SHA2",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2693,11 +2768,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.CAN0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.CAN0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2711,11 +2786,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.CAN4",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.CAN4",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2748,11 +2823,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.XMN1",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.XMN1",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2766,11 +2841,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.HGH1",
-          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。"
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.HGH1",
-          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。"
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2784,11 +2859,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.HGH2",
-          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。"
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.HGH2",
-          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。"
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -2802,11 +2877,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.TFU3",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.TFU3",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -2821,18 +2896,18 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "s1.0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "dp": {
           "source": "dps.0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "lk": {
           "source": "jcb.0"
         },
         "mc": {
           "source": "cmsin.1",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi、淋浴"
@@ -2846,19 +2921,19 @@ const cardLoungeGuide = {
       "methods": {
         "amex": {
           "source": "sina.1",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲由成人陪同可免費。"
         },
         "pp": {
           "source": "s1.3",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "dp": {
           "source": "dph.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "cmsinpp.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴"
@@ -2872,15 +2947,15 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "s3.1",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "dp": {
           "source": "dps.2",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "cmsin.2",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi、淋浴"
@@ -2894,18 +2969,18 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "s3.3",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "dp": {
           "source": "dps.1",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "lk": {
           "source": "jcb.0"
         },
         "mc": {
           "source": "cmsin.0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi、淋浴"
@@ -2919,14 +2994,14 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "s4.0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "lk": {
           "source": "jcb.0"
         },
         "mc": {
           "source": "cmsin4.0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴",
@@ -2946,11 +3021,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "b1.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 3 歲免費。"
         },
         "mc": {
           "source": "cmbkk.3",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 3 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -2967,11 +3042,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "b1.2",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 3 歲免費。"
         },
         "mc": {
           "source": "cmbk3.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 3 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -2988,11 +3063,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "b2.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 3 歲免費。"
         },
         "mc": {
           "source": "cmbk6.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 3 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -3009,11 +3084,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "bG.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 3 歲免費。"
         },
         "mc": {
           "source": "cmbkk.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 3 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -3027,11 +3102,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.DMK0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.DMK0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3049,10 +3124,29 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.CNX1",
-          "rule": "最多停留 3 小時。免費酒精飲品限啤酒。"
+          "rule": "最多停留 3 小時。免費酒精飲品限啤酒。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "CNX",
+      "terminal": "國內線",
+      "name": "The Coral Executive Lounge",
+      "place": "國內線出境安檢後 2 樓，近 8 號登機門",
+      "hours": "06:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.CNXdom",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。請穿著整齊休閒服裝。"
+        },
+        "mc": {
+          "source": "mc.CNXdom",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。請穿著整齊休閒服裝。"
+        }
+      },
+      "features": "飲料、休息座位",
+      "note": "視現場安排提供 15 分鐘免費肩頸按摩。國際線旅客請改查國際航廈。"
     },
     {
       "code": "HKT",
@@ -3063,17 +3157,17 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.HKT0",
-          "rule": "最多停留 3 小時。兒童須由成人陪同。",
+          "rule": "最多停留 3 小時。兒童須由成人陪同。未滿 2 歲免費。",
           "window": "09:00–00:00"
         },
         "mc": {
           "source": "mc.HKT0",
-          "rule": "最多停留 3 小時。兒童須由成人陪同。",
+          "rule": "最多停留 3 小時。兒童須由成人陪同。未滿 2 歲免費。",
           "window": "09:00–00:00"
         },
         "dp": {
           "source": "dp.HKT0",
-          "rule": "最多停留 3 小時。免費酒精飲品限啤酒。",
+          "rule": "最多停留 3 小時。免費酒精飲品限啤酒。未滿 2 歲免費。",
           "window": "06:00–23:59"
         }
       },
@@ -3088,11 +3182,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.HKT3",
-          "rule": "最多停留 3 小時。兒童須由成人陪同。"
+          "rule": "最多停留 3 小時。兒童須由成人陪同。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.HKT3",
-          "rule": "最多停留 3 小時。兒童須由成人陪同。"
+          "rule": "最多停留 3 小時。兒童須由成人陪同。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3106,11 +3200,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.USM0",
-          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。客滿時可能限制入場。"
+          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。客滿時可能限制入場。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.USM0",
-          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。客滿時可能限制入場。"
+          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。客滿時可能限制入場。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3127,18 +3221,19 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "kl.2",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時，最多攜伴 4 人。未滿 6 歲免費。名錄列 07:00–23:00，請先確認館方時間。"
         },
         "mc": {
           "source": "cmkl.0",
-          "rule": "最多停留 3 小時。方案名錄列 07:00–23:00，請先確認館方時間。"
+          "rule": "最多停留 3 小時。方案名錄列 07:00–23:00，請先確認館方時間。未滿 6 歲免費。"
         }
       },
       "features": "餐飲",
       "warning": "飯店與會籍方案公告的開門時間不同，早班機旅客請先向館方確認。",
       "sources": [
         "klp.0"
-      ]
+      ],
+      "note": "Priority Pass 和 Mastercard 提供當日指定小食，免費酒精飲品限啤酒。"
     },
     {
       "code": "PEN",
@@ -3149,11 +3244,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.PEN1",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.PEN1",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3167,12 +3262,12 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.PEN6",
-          "rule": "最多停留 2 小時。",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "07:00–翌日 02:00"
         },
         "mc": {
           "source": "mc.PEN6",
-          "rule": "最多停留 2 小時。",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "05:00–23:00"
         }
       },
@@ -3186,11 +3281,12 @@ const cardLoungeGuide = {
       "hours": "05:00–00:00",
       "methods": {
         "pp": {
-          "source": "pp.BKI1"
+          "source": "pp.BKI1",
+          "rule": "未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.BKI1",
-          "rule": "最多停留 4 小時。"
+          "rule": "最多停留 4 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3204,11 +3300,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.BKI3",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 6 歲免費。"
         },
         "mc": {
           "source": "mc.BKI3",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 6 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3225,11 +3321,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "sg.0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。每位成人可免費攜帶 2 名未滿 5 歲兒童。"
         },
         "mc": {
           "source": "cmsg.0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。每位成人可免費攜帶 2 名未滿 5 歲兒童。"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -3264,11 +3360,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "ha.0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 5 歲免費。"
         },
         "mc": {
           "source": "cmhanoi.0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 5 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -3304,24 +3400,39 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.DAD4",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "aliases": [
+        "Orchid Lounge"
+      ]
     },
     {
       "code": "DAD",
       "terminal": "T2",
       "name": "Vanda Lounge",
       "place": "國際線出境後夾層，近 4、5 號登機門",
-      "hours": "06:00–23:59",
+      "hours": "依入場方案而異",
       "methods": {
+        "pp": {
+          "source": "pp.DAD1",
+          "window": "09:00–翌日 01:00",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "mc.DAD1",
+          "window": "09:00–翌日 01:00",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
         "dp": {
           "source": "dp.DAD",
-          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
+          "window": "06:00–23:59"
         }
       },
-      "features": ""
+      "features": "飲料、Wi-Fi",
+      "warning": "Priority Pass 不同頁面的時段有出入。這裡採用機場清單時段，清晨或午夜前後出發請先確認。"
     },
     {
       "code": "CXR",
@@ -3428,7 +3539,7 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.MNL11",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 5 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3442,15 +3553,16 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.CEB1",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.CEB1",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "原館整修公告至 2026.12.21，期間改至 9 號登機門附近 Bench 店後方。請依現場指標確認。"
+      "warning": "原館整修公告至 2026.12.21，期間改至 9 號登機門附近 Bench 店後方。請依現場指標確認。",
+      "alertUntil": "2026-12-21"
     },
     {
       "code": "CEB",
@@ -3461,15 +3573,16 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.CEB0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.CEB0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "原館整修公告至 2026.12.21，期間改至 14、15 號登機門附近 Asian Kitchen 旁。請依現場指標確認。"
+      "warning": "原館整修公告至 2026.12.21，期間改至 14、15 號登機門附近 Asian Kitchen 旁。請依現場指標確認。",
+      "alertUntil": "2026-12-21"
     },
     {
       "code": "CRK",
@@ -3480,12 +3593,12 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.CRK0",
-          "rule": "最多停留 2 小時。",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "04:30–23:00"
         },
         "mc": {
           "source": "mc.CRK0",
-          "rule": "最多停留 2 小時。",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "週二、五、六 07:00–12:00，其餘日 09:00–12:00；每日另有 15:00–翌日 02:00"
         }
       },
@@ -3501,17 +3614,17 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.CGK0",
-          "rule": "最多停留 2 小時。",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "05:00–20:00"
         },
         "mc": {
           "source": "mc.CGK0",
-          "rule": "最多停留 2 小時。",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "05:00–20:00"
         },
         "dp": {
           "source": "dp.CGK0",
-          "rule": "最多停留 3 小時。",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
           "window": "04:00–22:00"
         }
       },
@@ -3526,11 +3639,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.CGK1",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.CGK1",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "兒童遊戲區、祈禱室、付費淋浴"
@@ -3543,10 +3656,12 @@ const cardLoungeGuide = {
       "hours": "06:00–翌日 02:00",
       "methods": {
         "pp": {
-          "source": "pp.DPS2"
+          "source": "pp.DPS2",
+          "rule": "未滿 2 歲免費。"
         },
         "mc": {
-          "source": "mc.DPS2"
+          "source": "mc.DPS2",
+          "rule": "未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -3652,11 +3767,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.KTM0",
-          "rule": "每人最多攜伴 2 人，可能另收費。"
+          "rule": "每人最多攜伴 2 人，可能另收費。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.KTM0",
-          "rule": "每人最多攜伴 2 人，可能另收費。"
+          "rule": "每人最多攜伴 2 人，可能另收費。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3688,11 +3803,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.MLE6",
-          "rule": "最多停留 2 小時。有服裝規定。"
+          "rule": "最多停留 2 小時。有服裝規定。未滿 3 歲免費。"
         },
         "mc": {
           "source": "mc.MLE6",
-          "rule": "最多停留 2 小時。有服裝規定。"
+          "rule": "最多停留 2 小時。有服裝規定。未滿 3 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -3725,11 +3840,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.DXB11",
-          "rule": "最多停留 4 小時。限國際線。"
+          "rule": "最多停留 4 小時。限國際線。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.DXB11",
-          "rule": "最多停留 4 小時。限國際線。"
+          "rule": "最多停留 4 小時。限國際線。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3743,11 +3858,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.DXB0",
-          "rule": "最多停留 3 小時。限阿聯酋航空及澳洲航空共掛班號航班。"
+          "rule": "最多停留 3 小時。限阿聯酋航空及澳洲航空共掛班號航班。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.DXB0",
-          "rule": "最多停留 3 小時。限阿聯酋航空及澳洲航空共掛班號航班。"
+          "rule": "最多停留 3 小時。限阿聯酋航空及澳洲航空共掛班號航班。未滿 2 歲免費。"
         }
       },
       "features": "付費淋浴，每次限 30 分鐘"
@@ -3761,11 +3876,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.AUH0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.AUH0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         }
       },
       "features": "祈禱室",
@@ -3780,11 +3895,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.DOH10",
-          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。"
+          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.DOH10",
-          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。"
+          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -3799,11 +3914,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.DOH0",
-          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。"
+          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.DOH0",
-          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。"
+          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3817,11 +3932,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.DOH13",
-          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。"
+          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.DOH13",
-          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。"
+          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3835,11 +3950,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.IST0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.IST0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "祈禱室、電腦、撞球桌"
@@ -3853,15 +3968,16 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.SYD0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.SYD0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "2026.12.17 至 12.31，每日 06:00–11:00 可能因客滿限制入場。"
+      "warning": "2026.12.17 至 12.31，每日 06:00–11:00 可能因客滿限制入場。",
+      "alertUntil": "2026-12-31"
     },
     {
       "code": "SYD",
@@ -3886,17 +4002,17 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.MEL0",
-          "rule": "最多停留 3 小時。限國際線。",
+          "rule": "最多停留 3 小時。限國際線。未滿 2 歲免費。",
           "window": "05:00–23:00"
         },
         "mc": {
           "source": "mc.MEL0",
-          "rule": "最多停留 3 小時。限國際線。",
+          "rule": "最多停留 3 小時。限國際線。未滿 2 歲免費。",
           "window": "05:00–23:00"
         },
         "dp": {
           "source": "dp.MEL1",
-          "rule": "最多停留 3 小時。未滿 18 歲須由成人陪同。淋浴可能另收費。",
+          "rule": "最多停留 3 小時。未滿 18 歲須由成人陪同。淋浴可能另收費。未滿 6 歲免費。",
           "window": "05:00–00:00"
         }
       },
@@ -3925,11 +4041,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.BNE0",
-          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。不接受球衣或變裝服飾。"
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。不接受球衣或變裝服飾。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.BNE0",
-          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。不接受球衣或變裝服飾。"
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。不接受球衣或變裝服飾。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -3944,11 +4060,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.PER1",
-          "rule": "最多停留 3 小時。限國際線及轉機旅客，未滿 12 歲須有成人陪同。請穿著整齊休閒服裝。"
+          "rule": "最多停留 3 小時。限國際線及轉機旅客，未滿 12 歲須有成人陪同。請穿著整齊休閒服裝。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.PER1",
-          "rule": "最多停留 3 小時。限國際線及轉機旅客，未滿 12 歲須有成人陪同。請穿著整齊休閒服裝。"
+          "rule": "最多停留 3 小時。限國際線及轉機旅客，未滿 12 歲須有成人陪同。請穿著整齊休閒服裝。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -3962,17 +4078,17 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.AKL0",
-          "rule": "最多停留 3 小時。兒童須由成人陪同。請穿著整齊休閒服裝。",
+          "rule": "最多停留 3 小時。兒童須由成人陪同。請穿著整齊休閒服裝。未滿 2 歲免費。",
           "window": "04:30–翌日 00:30"
         },
         "mc": {
           "source": "mc.AKL0",
-          "rule": "最多停留 3 小時。兒童須由成人陪同。請穿著整齊休閒服裝。",
+          "rule": "最多停留 3 小時。兒童須由成人陪同。請穿著整齊休閒服裝。未滿 2 歲免費。",
           "window": "04:30–翌日 00:30"
         },
         "dp": {
           "source": "dp.AKL0",
-          "rule": "最多停留 3 小時。未滿 18 歲須由成人陪同。",
+          "rule": "最多停留 3 小時。未滿 18 歲須由成人陪同。未滿 2 歲免費。",
           "window": "04:30–00:00"
         }
       },
@@ -3987,7 +4103,7 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.CHC0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         }
       },
       "features": ""
@@ -4005,7 +4121,7 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.GUM0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 3 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4038,11 +4154,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "lh.0",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "cmlhr.0",
-          "rule": "最多停留 2 小時。限國際線及轉機旅客。"
+          "rule": "最多停留 2 小時。限國際線及轉機旅客。未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi"
@@ -4056,15 +4172,15 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.LHR11",
-          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。未滿 12 歲可能限用家庭區，須有成人陪同。"
+          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。未滿 12 歲可能限用家庭區，須有成人陪同。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.LHR11",
-          "rule": "請穿著整齊休閒服裝。未滿 12 歲可能限用家庭區，須有成人陪同。限預定起飛前 3 小時內入場。"
+          "rule": "請穿著整齊休閒服裝。未滿 12 歲可能限用家庭區，須有成人陪同。限預定起飛前 3 小時內入場。未滿 2 歲免費。"
         },
         "dp": {
           "source": "dp.LHR0",
-          "rule": "最多停留 3 小時。香檳、調酒另計費。"
+          "rule": "最多停留 3 小時。香檳、調酒另計費。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4079,11 +4195,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.LHR12",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.LHR12",
-          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。"
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4097,11 +4213,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.LGW0",
-          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊，勿穿運動服。"
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊，勿穿運動服。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.LGW0",
-          "rule": "限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊，勿穿運動服。12 月 25 日休館。"
+          "rule": "限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊，勿穿運動服。12 月 25 日休館。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4115,11 +4231,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.CDG0",
-          "rule": "最多停留 3 小時。限非申根出發及轉機旅客。請穿著整齊休閒服裝。"
+          "rule": "最多停留 3 小時。限非申根出發及轉機旅客。請穿著整齊休閒服裝。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.CDG0",
-          "rule": "最多停留 3 小時。限非申根出發及轉機旅客。請穿著整齊休閒服裝。"
+          "rule": "最多停留 3 小時。限非申根出發及轉機旅客。請穿著整齊休閒服裝。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4127,18 +4243,17 @@ const cardLoungeGuide = {
     },
     {
       "code": "CDG",
-      "terminal": "T1",
-      "name": "Star Alliance Lounge",
-      "place": "出境審查後依 Qatar Lounge 指標，搭電梯到 10 樓",
-      "hours": "06:00–22:00",
+      "terminal": "T2C",
+      "name": "Salon Paris",
+      "place": "安檢與護照查驗後，登機區旁",
+      "hours": "14:00–22:00（龍騰入場時段）",
       "methods": {
         "dp": {
-          "source": "dp.CDG",
-          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+          "source": "dp.SalonParis",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。法航旅客優先，餐飲不得外帶。"
         }
       },
-      "features": "",
-      "note": "此處列龍騰方案的合作館別，航空聯盟會員資格請另查航空公司貴賓室。"
+      "features": "素食、飲料、Wi-Fi"
     },
     {
       "code": "AMS",
@@ -4149,15 +4264,15 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.AMS0",
-          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須有成人陪同。"
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須有成人陪同。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.AMS0",
-          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須有成人陪同。"
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須有成人陪同。未滿 2 歲免費。"
         },
         "dp": {
           "source": "dp.AMS0",
-          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。最多攜伴 3 人。"
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。最多攜伴 3 人。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4172,17 +4287,17 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.AMS10",
-          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須有成人陪同。",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須有成人陪同。未滿 2 歲免費。",
           "window": "06:00–21:00"
         },
         "mc": {
           "source": "mc.AMS10",
-          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須有成人陪同。20:30 截止入場。",
-          "window": "06:00–21:00"
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須有成人陪同。名錄列至 21:00，20:30 截止入場。未滿 2 歲免費。",
+          "window": "06:00–20:30"
         },
         "dp": {
           "source": "dp.AMS1",
-          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。未滿 2 歲免費。",
           "window": "06:00–22:00"
         }
       },
@@ -4201,11 +4316,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "fr.0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "cmfra.1",
-          "rule": "最多停留 3 小時。須出示當日出發登機證。"
+          "rule": "最多停留 3 小時。須出示當日出發登機證。未滿 2 歲免費。"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -4223,11 +4338,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "fr3.0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "cmfra.0",
-          "rule": "最多停留 3 小時。限國際線。"
+          "rule": "最多停留 3 小時。限國際線。未滿 2 歲免費。"
         }
       },
       "features": "餐飲、安靜區"
@@ -4241,11 +4356,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.MUC0",
-          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。"
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.MUC0",
-          "rule": "限預定起飛前 3 小時內入場。"
+          "rule": "限預定起飛前 3 小時內入場。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4277,11 +4392,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.VIE0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 4 歲免費。"
         },
         "mc": {
           "source": "mc.VIE0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 4 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4296,11 +4411,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.FCO0",
-          "rule": "最多停留 2 小時。限非申根航班。本人及同行者均須出示已確認的當日登機證。"
+          "rule": "最多停留 2 小時。限非申根航班。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.FCO0",
-          "rule": "最多停留 2 小時。限非申根航班。本人及同行者均須出示已確認的當日登機證。"
+          "rule": "最多停留 2 小時。限非申根航班。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4314,11 +4429,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.MXP1",
-          "rule": "最多停留 2 小時。限非申根航班。"
+          "rule": "最多停留 2 小時。限非申根航班。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.MXP1",
-          "rule": "最多停留 2 小時。限非申根航班。"
+          "rule": "最多停留 2 小時。限非申根航班。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4332,7 +4447,7 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.MAD1",
-          "rule": "最多停留 3 小時。限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。"
+          "rule": "最多停留 3 小時。限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。未滿 5 歲免費。"
         },
         "mc": {
           "source": "mc.MAD1",
@@ -4350,7 +4465,7 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.BCN0",
-          "rule": "最多停留 3 小時。限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。",
+          "rule": "最多停留 3 小時。限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。未滿 5 歲免費。",
           "window": "04:30–23:30"
         },
         "mc": {
@@ -4371,7 +4486,7 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.BCN10",
-          "rule": "最多停留 3 小時。限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。"
+          "rule": "最多停留 3 小時。限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。未滿 5 歲免費。"
         },
         "mc": {
           "source": "mc.BCN10",
@@ -4390,11 +4505,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.LIS0",
-          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。"
+          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.LIS0",
-          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。"
+          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4409,11 +4524,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.ATH0",
-          "rule": "最多停留 4 小時。有服裝規定。兒童須由成人陪同。"
+          "rule": "最多停留 4 小時。有服裝規定。兒童須由成人陪同。未滿 3 歲免費。"
         },
         "mc": {
           "source": "mc.ATH0",
-          "rule": "最多停留 4 小時。有服裝規定。兒童須由成人陪同。"
+          "rule": "最多停留 4 小時。有服裝規定。兒童須由成人陪同。未滿 3 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4428,11 +4543,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.BUD0",
-          "rule": "最多停留 2 小時。兒童須由成人陪同。"
+          "rule": "最多停留 2 小時。兒童須由成人陪同。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.BUD0",
-          "rule": "最多停留 2 小時。兒童須由成人陪同。"
+          "rule": "最多停留 2 小時。兒童須由成人陪同。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4465,11 +4580,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.HEL0",
-          "rule": "本人及同行者均須出示已確認的當日登機證。"
+          "rule": "本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.HEL0",
-          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。"
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4485,10 +4600,12 @@ const cardLoungeGuide = {
           "source": "jcb.0"
         },
         "pp": {
-          "source": "iphnl.0"
+          "source": "iphnl.0",
+          "rule": "未滿 3 歲免費。"
         },
         "mc": {
-          "source": "cmhn.0"
+          "source": "cmhn.0",
+          "rule": "未滿 3 歲免費。"
         }
       },
       "features": "無酒精飲料、Wi-Fi，不供餐",
@@ -4521,11 +4638,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.LAX1",
-          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。"
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.LAX1",
-          "rule": "限預定起飛前 3 小時內入場。"
+          "rule": "限預定起飛前 3 小時內入場。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4543,7 +4660,7 @@ const cardLoungeGuide = {
         }
       },
       "features": "餐飲、酒吧",
-      "note": "施工期間請依機場最新指標前往。",
+      "note": "目前使用第二航廈臨時館，第三航廈原館預計 2027 年重新開放。請依機場最新指標前往。",
       "sources": [
         "sfocl.0"
       ]
@@ -4557,11 +4674,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.SFO0",
-          "rule": "最多停留 2.5 小時。限預定起飛前 2.5 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "最多停留 2.5 小時。限預定起飛前 2.5 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.SFO0",
-          "rule": "限預定起飛前 2.5 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "限預定起飛前 2.5 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4576,11 +4693,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.SJC0",
-          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.SJC0",
-          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4594,11 +4711,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.ONT0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.ONT0",
-          "rule": "最多停留 3 小時。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。營業至 23:00 的日子，20:00 後可能因客滿限制入場。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4612,11 +4729,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.SEA10",
-          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.SEA10",
-          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4630,11 +4747,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.SEA0",
-          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.SEA0",
-          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4692,11 +4809,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.BOS0",
-          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.BOS0",
-          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4711,11 +4828,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.IAD1",
-          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。本人及同行者均須出示已確認的當日登機證。"
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.IAD1",
-          "rule": "限預定起飛前 3 小時內入場。本人及同行者均須出示已確認的當日登機證。"
+          "rule": "限預定起飛前 3 小時內入場。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4744,11 +4861,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.ORD2",
-          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。"
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.ORD2",
-          "rule": "限預定起飛前 3 小時內入場。"
+          "rule": "限預定起飛前 3 小時內入場。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4762,11 +4879,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.ATL0",
-          "rule": "最多停留 2.5 小時。限預定起飛前 2.5 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "最多停留 2.5 小時。限預定起飛前 2.5 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.ATL0",
-          "rule": "限預定起飛前 2.5 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "限預定起飛前 2.5 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4795,11 +4912,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.MIA0",
-          "rule": "最多停留 3 小時。入場須穿著上衣及鞋子。"
+          "rule": "最多停留 3 小時。入場須穿著上衣及鞋子。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.MIA0",
-          "rule": "最多停留 3 小時。入場須穿著上衣及鞋子。"
+          "rule": "最多停留 3 小時。入場須穿著上衣及鞋子。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4827,11 +4944,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.DFW0",
-          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.DFW0",
-          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4860,11 +4977,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.IAH1",
-          "rule": "最多停留 3 小時。兒童須由成人陪同。"
+          "rule": "最多停留 3 小時。兒童須由成人陪同。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.IAH1",
-          "rule": "最多停留 3 小時。兒童須由成人陪同。"
+          "rule": "最多停留 3 小時。兒童須由成人陪同。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4908,11 +5025,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.PHX0",
-          "rule": "限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊休閒服裝。"
+          "rule": "限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊休閒服裝。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.PHX0",
-          "rule": "限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊休閒服裝。"
+          "rule": "限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊休閒服裝。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4940,11 +5057,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.LAS0",
-          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.LAS0",
-          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -4973,17 +5090,17 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.YVR0",
-          "rule": "最多停留 2 小時。",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "06:30–翌日 01:00"
         },
         "mc": {
           "source": "mc.YVR0",
-          "rule": "最多停留 2 小時。",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "06:30–翌日 01:00"
         },
         "dp": {
           "source": "dp.YVR0",
-          "rule": "最多停留 2 小時。",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "06:30–翌日 01:30"
         }
       },
@@ -4998,12 +5115,12 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.YYZ0",
-          "rule": "最多停留 2 小時。加拿大國內線及赴美旅客無法使用。",
+          "rule": "最多停留 2 小時。加拿大國內線及赴美旅客無法使用。未滿 2 歲免費。",
           "window": "05:30–00:00"
         },
         "mc": {
           "source": "mc.YYZ0",
-          "rule": "最多停留 2 小時。加拿大國內線及赴美旅客無法使用。",
+          "rule": "最多停留 2 小時。加拿大國內線及赴美旅客無法使用。未滿 2 歲免費。",
           "window": "05:30–翌日 01:00"
         }
       },
@@ -5014,19 +5131,22 @@ const cardLoungeGuide = {
       "terminal": "主航廈",
       "name": "Air France Lounge",
       "place": "國際線出境後，近 57 號登機門",
-      "hours": "04:00–22:00",
+      "hours": "05:00–22:00",
       "methods": {
         "pp": {
           "source": "pp.YUL1",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.YUL1",
-          "rule": "最多停留 2 小時。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "法航、荷航旅客優先。15:30–18:30 僅限符合資格的法航及荷航旅客。"
+      "warning": "法航公告 05:00 開門，兩項會籍名錄均列 04:00，早班旅客請先向館方確認。15:30–18:30 限符合資格的法航、荷航旅客，其他時段兩航旅客優先。",
+      "sources": [
+        "yul.op"
+      ]
     },
     {
       "code": "MEX",
@@ -5055,11 +5175,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.GRU1",
-          "rule": "最多停留 3 小時。限國際線，可能因客滿限制入場。"
+          "rule": "最多停留 3 小時。限國際線，可能因客滿限制入場。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.GRU1",
-          "rule": "最多停留 3 小時。限國際線，可能因客滿限制入場。"
+          "rule": "最多停留 3 小時。限國際線，可能因客滿限制入場。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -5073,11 +5193,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.CAI0",
-          "rule": "最多停留 2 小時。限國際線。"
+          "rule": "最多停留 2 小時。限國際線。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.CAI0",
-          "rule": "最多停留 2 小時。限國際線。"
+          "rule": "最多停留 2 小時。限國際線。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -5091,11 +5211,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.JNB0",
-          "rule": "最多停留 4 小時。限預定起飛前 4 小時內入場，提早入場須另付費。"
+          "rule": "最多停留 4 小時。限預定起飛前 4 小時內入場，提早入場須另付費。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.JNB0",
-          "rule": "限預定起飛前 4 小時內入場，提早入場須另付費。"
+          "rule": "限預定起飛前 4 小時內入場，提早入場須另付費。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -5110,11 +5230,11 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.CPT0",
-          "rule": "限預定起飛前 4 小時內入場，提早入場須另付費。"
+          "rule": "限預定起飛前 4 小時內入場，提早入場須另付費。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.CPT0",
-          "rule": "限預定起飛前 4 小時內入場，提早入場須另付費。"
+          "rule": "限預定起飛前 4 小時內入場，提早入場須另付費。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
