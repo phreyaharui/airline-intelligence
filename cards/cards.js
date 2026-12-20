@@ -58,6 +58,7 @@ function findRooms(guide,filters,day){
         const search=[...terms,simplify(id==='jp'?'JCB 金卡以上':plan.label),...plan.aliases.split(' ').map(simplify)];
         if(id==='mc') search.push('mastercardairportexperiences');
         return words.every(word=>{
+          if(Object.hasOwn(guide.airports,word.toUpperCase())) return word.toUpperCase()===room.code;
           if(word==='jcb') return id==='jp'||id==='lk';
           if(word==='lk'||word==='loungekey') return id==='lk'||id==='mc';
           if(['pp','dp','amex','mc'].includes(word)) return id===word;
@@ -103,7 +104,12 @@ function startGuide(guide, host=null){
     for(const id of ids) group.append(new Option(accessPlans[id].label,id));
     program.append(group);
   }
-  for(const [id,[name]] of Object.entries(guide.airports)) airport.add(new Option(id+' · '+name,id));
+  for(const [label,codes] of Object.entries(guide.regions)){
+    const group=document.createElement('optgroup');
+    group.label=label;
+    for(const id of codes) group.append(new Option(id+' · '+guide.airports[id][0],id));
+    airport.append(group);
+  }
   function selectAirport(value){
     if(value&&!/^[A-Z]{3}$/.test(value)) value='';
     for(const opt of [...airport.options]) if(opt.dataset.missing) opt.remove();
@@ -166,7 +172,7 @@ function startGuide(guide, host=null){
     const expired=id&&!currentPlan(id,day);
     $('guide').innerHTML=plan?'<p>'+(expired?'本期權益已不在適用期間，請查閱最新公告。':plan.tip)+
       (plan.until?' <b>'+validTime(plan)+'</b>':'')+' '+link(plan.terms,'官方說明')+'</p>':
-      '<p>時間均為機場當地時間。免費次數及使用資格依發卡行與個人方案而定。</p>';
+      '<p>僅列已查核的合作館別。時間為機場當地時間，免費次數與入場資格依個人方案而定。</p>';
     const rows=findRooms(guide,{airport:ap,program:id,terminal,query},day);
     const groups=new Map();
     for(const row of rows){
@@ -177,7 +183,7 @@ function startGuide(guide, host=null){
     const pending=guide.pending.filter(r=>r.code===ap&&(!terminal||r.terminal===terminal)&&!query.trim()&&!id);
     $('count').textContent=groups.size+' 座機場 · '+rows.length+' 間貴賓室'+(pending.length?' · 另有 '+pending.length+' 間待確認':'');
     $('clear').disabled=!(ap||id||terminal||query);
-    const lookup=expired?'請先核對最新卡別條款，再改選其他入場方案。':visa?'本頁尚未收錄 Visa 專屬館別。若權益列出 Visa Airport Companion，請用該服務確認。若持有其他會籍，請選擇對應的入場方案。':ap&&!Object.hasOwn(guide.airports,ap)?'這座機場尚未完成信用卡館別查核，未收錄不代表沒有可用館別。':'可更換方案、選擇其他航廈，或查看此機場收錄的全部館別。';
+    const lookup=expired?'請先核對最新卡別條款，再改選其他入場方案。':visa?'本頁尚未收錄 Visa 專屬館別。若權益列出 Visa Airport Companion，請用該服務確認。若持有其他會籍，請選擇對應的入場方案。':ap&&!Object.hasOwn(guide.airports,ap)?'這座機場尚未完成信用卡館別查核，未收錄不代表沒有可用館別。':'此處只列已查核的合作館別。可更換方案或航廈，並向發卡行確認其他可用據點。';
     const empty=visa?'如何查詢 Visa 卡權益？':ap&&!Object.hasOwn(guide.airports,ap)?esc(ap)+' 尚未收錄信用卡貴賓室':expired?'這期權益目前不適用':'沒有符合條件的館別';
     let html=rows.length?'':'<section class="empty"><h2>'+empty+'</h2><p>'+lookup+(visa?' '+link('vc6.1','Visa 台灣'):'')+'</p><button id="all" type="button">'+(ap&&Object.hasOwn(guide.airports,ap)?'查看此機場全部館別':'查看全部館別')+'</button></section>';
     for(const [key,items] of groups){

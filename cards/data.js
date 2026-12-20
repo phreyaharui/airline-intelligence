@@ -2,6 +2,170 @@
 // Use one entry per location. Each access method has its own eligibility and hours.
 const cardLoungeGuide = {
   updated: '2026.12.20',
+  regions: {
+    "台灣": [
+      "TPE",
+      "TSA",
+      "KHH"
+    ],
+    "香港與澳門": [
+      "HKG",
+      "MFM"
+    ],
+    "日本": [
+      "HND",
+      "NRT",
+      "KIX",
+      "NGO",
+      "CTS",
+      "FUK",
+      "OKA",
+      "AKJ",
+      "AOJ",
+      "AXT",
+      "FSZ",
+      "HIJ",
+      "HKD",
+      "HSG",
+      "ITM",
+      "IZO",
+      "KCZ",
+      "KIJ",
+      "KKJ",
+      "KMI",
+      "KMJ",
+      "KMQ",
+      "KOJ",
+      "MYJ",
+      "NGS",
+      "OIT",
+      "OKJ",
+      "SDJ",
+      "TAK",
+      "TKS",
+      "TOY",
+      "UBJ",
+      "UKB",
+      "YGJ"
+    ],
+    "韓國": [
+      "ICN",
+      "GMP",
+      "PUS",
+      "CJU"
+    ],
+    "中國": [
+      "PEK",
+      "PKX",
+      "PVG",
+      "SHA",
+      "CAN",
+      "SZX",
+      "XMN",
+      "HGH",
+      "TFU"
+    ],
+    "東南亞": [
+      "SIN",
+      "BKK",
+      "DMK",
+      "CNX",
+      "HKT",
+      "USM",
+      "KUL",
+      "PEN",
+      "BKI",
+      "SGN",
+      "HAN",
+      "DAD",
+      "CXR",
+      "PQC",
+      "MNL",
+      "CEB",
+      "CRK",
+      "CGK",
+      "DPS",
+      "KTI",
+      "SAI"
+    ],
+    "南亞": [
+      "DEL",
+      "BOM",
+      "KTM",
+      "CMB",
+      "MLE"
+    ],
+    "中東與土耳其": [
+      "DXB",
+      "AUH",
+      "DOH",
+      "IST"
+    ],
+    "大洋洲": [
+      "SYD",
+      "MEL",
+      "BNE",
+      "PER",
+      "AKL",
+      "CHC",
+      "GUM"
+    ],
+    "歐洲": [
+      "LHR",
+      "LGW",
+      "CDG",
+      "AMS",
+      "FRA",
+      "MUC",
+      "ZRH",
+      "VIE",
+      "FCO",
+      "MXP",
+      "MAD",
+      "BCN",
+      "LIS",
+      "ATH",
+      "BUD",
+      "CPH",
+      "HEL"
+    ],
+    "美國": [
+      "HNL",
+      "LAX",
+      "SFO",
+      "SJC",
+      "ONT",
+      "SEA",
+      "JFK",
+      "LGA",
+      "BOS",
+      "IAD",
+      "DCA",
+      "ORD",
+      "ATL",
+      "MIA",
+      "DFW",
+      "IAH",
+      "DEN",
+      "PHX",
+      "SLC",
+      "LAS"
+    ],
+    "加拿大": [
+      "YVR",
+      "YYZ",
+      "YUL"
+    ],
+    "拉丁美洲": [
+      "MEX",
+      "GRU"
+    ],
+    "非洲": [
+      "CAI",
+      "JNB",
+      "CPT"
+    ]
+  },
   airports: {
     "TPE": [
       "台北桃園",
@@ -11,9 +175,17 @@ const cardLoungeGuide = {
       "台北松山",
       "台北松山 臺北松山 Songshan Taiwan Taipei 台灣"
     ],
+    "KHH": [
+      "高雄小港",
+      "台灣 Taiwan Kaohsiung 高雄國際機場 小港"
+    ],
     "HKG": [
       "香港",
       "赤鱲角 Hong Kong Chek Lap Kok"
+    ],
+    "MFM": [
+      "澳門",
+      "澳門 Macau Macao"
     ],
     "HND": [
       "東京羽田",
@@ -42,58 +214,6 @@ const cardLoungeGuide = {
     "OKA": [
       "沖繩那霸",
       "日本 Japan Okinawa Naha"
-    ],
-    "ICN": [
-      "首爾仁川",
-      "韓國 Seoul Incheon Korea"
-    ],
-    "SIN": [
-      "新加坡樟宜",
-      "Singapore Changi"
-    ],
-    "BKK": [
-      "曼谷蘇凡納布",
-      "泰國 素萬那普 Bangkok Suvarnabhumi Thailand"
-    ],
-    "PVG": [
-      "上海浦東",
-      "中國 Shanghai Pudong China"
-    ],
-    "KUL": [
-      "吉隆坡",
-      "馬來西亞 Kuala Lumpur Malaysia KLIA"
-    ],
-    "SGN": [
-      "胡志明市新山一",
-      "越南 西貢 Ho Chi Minh City Saigon Tan Son Nhat Vietnam"
-    ],
-    "HAN": [
-      "河內內排",
-      "越南 Hanoi Noi Bai Vietnam"
-    ],
-    "HNL": [
-      "檀香山",
-      "美國 夏威夷 Honolulu Hawaii USA"
-    ],
-    "LAX": [
-      "洛杉磯",
-      "美國 Los Angeles USA"
-    ],
-    "SFO": [
-      "舊金山",
-      "美國 三藩市 San Francisco USA"
-    ],
-    "JFK": [
-      "紐約甘迺迪",
-      "美國 New York Kennedy USA"
-    ],
-    "LHR": [
-      "倫敦希斯洛",
-      "英國 London Heathrow UK"
-    ],
-    "FRA": [
-      "法蘭克福",
-      "德國 Frankfurt Germany"
     ],
     "AKJ": [
       "旭川",
@@ -202,6 +322,386 @@ const cardLoungeGuide = {
     "YGJ": [
       "米子鬼太郎",
       "日本 Japan Yonago Kitaro"
+    ],
+    "ICN": [
+      "首爾仁川",
+      "韓國 Seoul Incheon Korea"
+    ],
+    "GMP": [
+      "首爾金浦",
+      "韓國 South Korea Seoul Gimpo 金浦"
+    ],
+    "PUS": [
+      "釜山金海",
+      "韓國 South Korea Busan Gimhae"
+    ],
+    "CJU": [
+      "濟州",
+      "韓國 South Korea Jeju 濟州島"
+    ],
+    "PEK": [
+      "北京首都",
+      "中國 北京 Beijing Capital China"
+    ],
+    "PKX": [
+      "北京大興",
+      "中國 北京 Beijing Daxing China"
+    ],
+    "PVG": [
+      "上海浦東",
+      "中國 Shanghai Pudong China"
+    ],
+    "SHA": [
+      "上海虹橋",
+      "中國 上海 Shanghai Hongqiao China"
+    ],
+    "CAN": [
+      "廣州白雲",
+      "中國 廣州 Guangzhou Baiyun China"
+    ],
+    "SZX": [
+      "深圳寶安",
+      "中國 深圳 Shenzhen Baoan Bao'an China"
+    ],
+    "XMN": [
+      "廈門高崎",
+      "中國 廈門 Xiamen Gaoqi China"
+    ],
+    "HGH": [
+      "杭州蕭山",
+      "中國 杭州 Hangzhou Xiaoshan China"
+    ],
+    "TFU": [
+      "成都天府",
+      "中國 成都 Chengdu Tianfu China"
+    ],
+    "SIN": [
+      "新加坡樟宜",
+      "Singapore Changi"
+    ],
+    "BKK": [
+      "曼谷蘇凡納布",
+      "泰國 素萬那普 Bangkok Suvarnabhumi Thailand"
+    ],
+    "DMK": [
+      "曼谷廊曼",
+      "泰國 Thailand Bangkok Don Mueang Muang"
+    ],
+    "CNX": [
+      "清邁",
+      "泰國 Thailand Chiang Mai"
+    ],
+    "HKT": [
+      "普吉島",
+      "泰國 Thailand Phuket"
+    ],
+    "USM": [
+      "蘇梅島",
+      "泰國 Thailand Koh Samui"
+    ],
+    "KUL": [
+      "吉隆坡",
+      "馬來西亞 Kuala Lumpur Malaysia KLIA"
+    ],
+    "PEN": [
+      "檳城",
+      "馬來西亞 Malaysia Penang"
+    ],
+    "BKI": [
+      "亞庇",
+      "馬來西亞 Malaysia Sabah Kota Kinabalu 沙巴 哥打京那巴魯"
+    ],
+    "SGN": [
+      "胡志明市新山一",
+      "越南 西貢 Ho Chi Minh City Saigon Tan Son Nhat Vietnam"
+    ],
+    "HAN": [
+      "河內內排",
+      "越南 Hanoi Noi Bai Vietnam"
+    ],
+    "DAD": [
+      "峴港",
+      "越南 Vietnam Da Nang"
+    ],
+    "CXR": [
+      "芽莊金蘭",
+      "越南 Vietnam Nha Trang Cam Ranh"
+    ],
+    "PQC": [
+      "富國島",
+      "越南 Vietnam Phu Quoc"
+    ],
+    "MNL": [
+      "馬尼拉",
+      "菲律賓 Philippines Manila Ninoy Aquino NAIA"
+    ],
+    "CEB": [
+      "宿霧",
+      "菲律賓 Philippines Cebu Mactan"
+    ],
+    "CRK": [
+      "克拉克",
+      "菲律賓 Philippines Clark"
+    ],
+    "CGK": [
+      "雅加達",
+      "印尼 Indonesia Jakarta Soekarno Hatta 蘇卡諾哈達"
+    ],
+    "DPS": [
+      "峇里島登巴薩",
+      "印尼 Indonesia Denpasar Bali Ngurah Rai 巴里島"
+    ],
+    "KTI": [
+      "金邊德崇",
+      "柬埔寨 Cambodia Phnom Penh Techo"
+    ],
+    "SAI": [
+      "暹粒",
+      "柬埔寨 Cambodia Siem Reap Angkor 吳哥窟"
+    ],
+    "DEL": [
+      "德里",
+      "印度 India Delhi Indira Gandhi 新德里"
+    ],
+    "BOM": [
+      "孟買",
+      "印度 India Mumbai Bombay"
+    ],
+    "KTM": [
+      "加德滿都",
+      "尼泊爾 Nepal Kathmandu Tribhuvan"
+    ],
+    "CMB": [
+      "可倫坡",
+      "斯里蘭卡 Sri Lanka Colombo Bandaranaike"
+    ],
+    "MLE": [
+      "馬列",
+      "馬爾地夫 馬累 馬利 Maldives Male Malé Velana"
+    ],
+    "DXB": [
+      "杜拜",
+      "阿拉伯聯合大公國 阿聯 UAE Dubai"
+    ],
+    "AUH": [
+      "阿布達比",
+      "阿拉伯聯合大公國 阿聯 UAE Abu Dhabi Zayed"
+    ],
+    "DOH": [
+      "杜哈",
+      "卡達 Qatar Doha Hamad 哈瑪德"
+    ],
+    "IST": [
+      "伊斯坦堡",
+      "土耳其 Turkey Türkiye Istanbul"
+    ],
+    "SYD": [
+      "雪梨",
+      "澳洲 Australia Sydney Kingsford Smith"
+    ],
+    "MEL": [
+      "墨爾本",
+      "澳洲 Australia Melbourne Tullamarine"
+    ],
+    "BNE": [
+      "布里斯本",
+      "澳洲 Australia Brisbane"
+    ],
+    "PER": [
+      "伯斯",
+      "澳洲 Australia Perth"
+    ],
+    "AKL": [
+      "奧克蘭",
+      "紐西蘭 New Zealand Auckland"
+    ],
+    "CHC": [
+      "基督城",
+      "紐西蘭 New Zealand Christchurch"
+    ],
+    "GUM": [
+      "關島",
+      "美國 USA Guam Won Pat"
+    ],
+    "LHR": [
+      "倫敦希斯洛",
+      "英國 London Heathrow UK"
+    ],
+    "LGW": [
+      "倫敦蓋威克",
+      "英國 UK London Gatwick"
+    ],
+    "CDG": [
+      "巴黎戴高樂",
+      "法國 France Paris Charles de Gaulle"
+    ],
+    "AMS": [
+      "阿姆斯特丹史基浦",
+      "荷蘭 Netherlands Amsterdam Schiphol"
+    ],
+    "FRA": [
+      "法蘭克福",
+      "德國 Frankfurt Germany"
+    ],
+    "MUC": [
+      "慕尼黑",
+      "德國 Germany Munich"
+    ],
+    "ZRH": [
+      "蘇黎世",
+      "瑞士 Switzerland Zurich Zürich"
+    ],
+    "VIE": [
+      "維也納",
+      "奧地利 Austria Vienna Schwechat"
+    ],
+    "FCO": [
+      "羅馬菲烏米奇諾",
+      "義大利 Italy Rome Leonardo da Vinci Fiumicino"
+    ],
+    "MXP": [
+      "米蘭馬爾彭薩",
+      "義大利 Italy Milan Malpensa"
+    ],
+    "MAD": [
+      "馬德里",
+      "西班牙 Spain Madrid Barajas"
+    ],
+    "BCN": [
+      "巴塞隆納",
+      "西班牙 Spain Barcelona El Prat"
+    ],
+    "LIS": [
+      "里斯本",
+      "葡萄牙 Portugal Lisbon"
+    ],
+    "ATH": [
+      "雅典",
+      "希臘 Greece Athens"
+    ],
+    "BUD": [
+      "布達佩斯",
+      "匈牙利 Hungary Budapest"
+    ],
+    "CPH": [
+      "哥本哈根",
+      "丹麥 Denmark Copenhagen Kastrup"
+    ],
+    "HEL": [
+      "赫爾辛基",
+      "芬蘭 Finland Helsinki Vantaa"
+    ],
+    "HNL": [
+      "檀香山",
+      "美國 夏威夷 Honolulu Hawaii USA"
+    ],
+    "LAX": [
+      "洛杉磯",
+      "美國 Los Angeles USA"
+    ],
+    "SFO": [
+      "舊金山",
+      "美國 三藩市 San Francisco USA"
+    ],
+    "SJC": [
+      "聖荷西（加州）",
+      "美國 USA San Jose San José 矽谷"
+    ],
+    "ONT": [
+      "安大略（加州）",
+      "美國 USA Ontario California 加州"
+    ],
+    "SEA": [
+      "西雅圖塔科馬",
+      "美國 USA Seattle Tacoma SeaTac"
+    ],
+    "JFK": [
+      "紐約甘迺迪",
+      "美國 New York Kennedy USA"
+    ],
+    "LGA": [
+      "紐約拉瓜迪亞",
+      "美國 USA New York LaGuardia"
+    ],
+    "BOS": [
+      "波士頓",
+      "美國 USA Boston Logan"
+    ],
+    "IAD": [
+      "華盛頓杜勒斯",
+      "美國 USA Washington Dulles"
+    ],
+    "DCA": [
+      "華盛頓雷根",
+      "美國 USA Washington Reagan National"
+    ],
+    "ORD": [
+      "芝加哥歐海爾",
+      "美國 USA Chicago O'Hare"
+    ],
+    "ATL": [
+      "亞特蘭大",
+      "美國 USA Atlanta Hartsfield Jackson"
+    ],
+    "MIA": [
+      "邁阿密",
+      "美國 USA Miami"
+    ],
+    "DFW": [
+      "達拉斯沃斯堡",
+      "美國 USA Dallas Fort Worth"
+    ],
+    "IAH": [
+      "休士頓布希",
+      "美國 USA Houston Bush"
+    ],
+    "DEN": [
+      "丹佛",
+      "美國 USA Denver"
+    ],
+    "PHX": [
+      "鳳凰城",
+      "美國 USA Phoenix Sky Harbor"
+    ],
+    "SLC": [
+      "鹽湖城",
+      "美國 USA Salt Lake City"
+    ],
+    "LAS": [
+      "拉斯維加斯",
+      "美國 USA Las Vegas Harry Reid"
+    ],
+    "YVR": [
+      "溫哥華",
+      "加拿大 Canada Vancouver"
+    ],
+    "YYZ": [
+      "多倫多皮爾遜",
+      "加拿大 Canada Toronto Pearson"
+    ],
+    "YUL": [
+      "蒙特婁特魯多",
+      "加拿大 Canada Montreal Montréal Trudeau"
+    ],
+    "MEX": [
+      "墨西哥城",
+      "墨西哥 Mexico City"
+    ],
+    "GRU": [
+      "聖保羅瓜魯尤斯",
+      "巴西 Brazil Sao Paulo São Paulo Guarulhos"
+    ],
+    "CAI": [
+      "開羅",
+      "埃及 Egypt Cairo"
+    ],
+    "JNB": [
+      "約翰尼斯堡",
+      "南非 South Africa Johannesburg Tambo"
+    ],
+    "CPT": [
+      "開普敦",
+      "南非 South Africa Cape Town"
     ]
   },
   links: {
@@ -363,7 +863,253 @@ const cardLoungeGuide = {
     "tp.1": "https://www.prioritypass.com/zh-Hant-TW/lounges/taiwan-region/taiwan-taoyuan-international",
     "tp.2": "https://www.prioritypass.com/zh-Hant-TW/lounges/taiwan-region/taiwan-taoyuan-international/tpe9-oriental-club-lounge",
     "ukbos.0": "https://www.kairport.co.jp/tw/service/lounge/lounge-kobe",
-    "vc6.1": "https://www.visa.com.tw/support.html"
+    "vc6.1": "https://www.visa.com.tw/support.html",
+    "dp.KHH": "https://en.dragonpass.com.cn/lounge/4178605",
+    "KHH.airport": "https://www.kia.gov.tw/FACNSER-service.html",
+    "pp.GMP0": "https://www.prioritypass.com/en-GB/lounges/south-korea/gimpo-international/gmp4-sky-hub-lounge",
+    "mc.GMP0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GMP4",
+    "dp.GMP0": "https://en.dragonpass.com.cn/lounge/372631",
+    "pp.PUS0": "https://www.prioritypass.com/en-GB/lounges/south-korea/gimhae-international/pus4-sky-hub-lounge",
+    "mc.PUS0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PUS4",
+    "pp.PUS1": "https://www.prioritypass.com/en-GB/lounges/south-korea/gimhae-international/pus6-n-sky-hub-lounge",
+    "mc.PUS1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PUS6",
+    "pp.CJU0": "https://www.prioritypass.com/en-GB/lounges/south-korea/jeju-international/cju-korean-air-lounge",
+    "pp.ICN10": "https://www.prioritypass.com/en-GB/lounges/south-korea/incheon-international/icn13-matina",
+    "mc.ICN10": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ICN13",
+    "dp.ICN2": "https://en.dragonpass.com.cn/lounge/359240",
+    "pp.ICN13": "https://www.prioritypass.com/en-GB/lounges/south-korea/incheon-international/icn14-sky-hub-lounge",
+    "mc.ICN13": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ICN14",
+    "dp.ICN3": "https://en.dragonpass.com.cn/lounge/372635",
+    "pp.ICN14": "https://www.prioritypass.com/en-GB/lounges/south-korea/incheon-international/icn18-sky-hub-lounge",
+    "mc.ICN14": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ICN18",
+    "pp.MFM0": "https://www.prioritypass.com/en-GB/lounges/macau/macau-international/mfm2-plaza-premium-lounge",
+    "mc.MFM0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MFM2",
+    "dp.MFM0": "https://en.dragonpass.com.cn/lounge/101473",
+    "pp.HKG0": "https://www.prioritypass.com/en-GB/lounges/hong-kong/hong-kong-international-chek-lap-kok/hkg18-kyra-lounge",
+    "mc.HKG0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HKG18",
+    "pp.CAN0": "https://www.prioritypass.com/en-GB/lounges/china/guangzhou-baiyun-international/can8-premium-lounge",
+    "mc.CAN0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CAN8",
+    "pp.CAN4": "https://www.prioritypass.com/en-GB/lounges/china/guangzhou-baiyun-international/can32-lounge-l35",
+    "mc.CAN4": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CAN32",
+    "pp.PEK1": "https://www.prioritypass.com/en-GB/lounges/china/beijing-capital-international/pek5-bgs-premier-lounge",
+    "mc.PEK1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PEK5",
+    "pp.PEK0": "https://www.prioritypass.com/en-GB/lounges/china/beijing-capital-international/pek4-bgs-premier-lounge",
+    "mc.PEK0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PEK4",
+    "pp.PKX2": "https://www.prioritypass.com/en-GB/lounges/china/beijing-daxing-international/pkx-east-pacific-passenger-lounge",
+    "mc.PKX2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PKX",
+    "pp.SHA0": "https://www.prioritypass.com/en-GB/lounges/china/shanghai-hongqiao-international/sha13-china-eastern-v01-international-lounge",
+    "mc.SHA0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SHA13",
+    "pp.SHA2": "https://www.prioritypass.com/en-GB/lounges/china/shanghai-hongqiao-international/sha4-vip-lounge-v03",
+    "mc.SHA2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SHA4",
+    "pp.SZX0": "https://www.prioritypass.com/en-GB/lounges/china/shenzhen-baoan-international/szx7-international-guest-lounge",
+    "mc.SZX0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SZX7",
+    "pp.XMN1": "https://www.prioritypass.com/en-GB/lounges/china/xiamen-gaoqi-international/xmn-first-class-lounge-7",
+    "mc.XMN1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=XMN",
+    "pp.TFU3": "https://www.prioritypass.com/en-GB/lounges/china/chengdu-tianfu-international/tfu2-china-eastern-airlines-lounge",
+    "mc.TFU3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=TFU2",
+    "pp.HGH1": "https://www.prioritypass.com/en-GB/lounges/china/hangzhou-xiaoshan-international/hgh10-vip-lounge",
+    "mc.HGH1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HGH10",
+    "pp.HGH2": "https://www.prioritypass.com/en-GB/lounges/china/hangzhou-xiaoshan-international/hgh11-vip-lounge-26",
+    "mc.HGH2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HGH11",
+    "pp.DMK0": "https://www.prioritypass.com/en-GB/lounges/thailand/don-mueang-international/dmk3-miracle-lounge",
+    "mc.DMK0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DMK3",
+    "pp.CNX1": "https://www.prioritypass.com/zh-Hant-TW/lounges/thailand/chiang-mai-intl/cnx-the-coral-executive-lounge",
+    "mc.CNX1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CNX",
+    "pp.HKT0": "https://www.prioritypass.com/en-GB/lounges/thailand/phuket-international/hkt2-the-coral-executive-lounge",
+    "mc.HKT0": "https://airport.mastercard.com/lounge-finder/lounge?loungecode=HKT2",
+    "dp.HKT0": "https://en.dragonpass.com.cn/lounge/8801",
+    "pp.HKT3": "https://www.prioritypass.com/en-GB/lounges/thailand/phuket-international/hkt4-coral-premium-departure-lounge",
+    "mc.HKT3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HKT4",
+    "pp.USM0": "https://www.prioritypass.com/en-GB/lounges/thailand/samui/usm-blue-ribbon-club-lounge",
+    "mc.USM0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=USM",
+    "pp.DAD3": "https://www.prioritypass.com/en-GB/lounges/vietnam/da-nang-international/dad3-sh-premium-lounge-da-nang",
+    "mc.DAD3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAD3",
+    "pp.DAD4": "https://www.prioritypass.com/zh-Hant-TW/lounges/vietnam/da-nang-international/dad-cip-orchid-lounge",
+    "mc.DAD4": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAD",
+    "dp.DAD": "https://en.dragonpass.com.cn/lounge/398315",
+    "pp.CXR0": "https://www.prioritypass.com/en-GB/lounges/vietnam/nha-trang-cam-rahn-international/cxr4-sh-premium-lounge-cam-ranh",
+    "mc.CXR0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CXR4",
+    "pp.CXR2": "https://www.prioritypass.com/en-GB/lounges/vietnam/nha-trang-cam-rahn-international/cxr1-sun-coast-lounge",
+    "mc.CXR2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CXR1",
+    "pp.PQC1": "https://www.prioritypass.com/en-GB/lounges/vietnam/phu-quoc-international/pqc1-the-sens-leisure-lounge",
+    "mc.PQC1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PQC1",
+    "pp.PQC7": "https://www.prioritypass.com/en-GB/lounges/vietnam/phu-quoc-international/pqc-sh-premium-lounge-phu-quoc-1",
+    "mc.PQC7": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PQC",
+    "pp.SGN0": "https://www.prioritypass.com/en-GB/lounges/vietnam/tan-son-nhat-international/sgn4-jasmine-halal-lounge",
+    "mc.SGN0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SGN4",
+    "pp.MNL0": "https://www.prioritypass.com/en-GB/lounges/philippines/ninoy-aquino-international/mnl1-pagss-premium-lounge",
+    "dp.MNL0": "https://en.dragonpass.com.cn/lounge/101886",
+    "pp.MNL11": "https://www.prioritypass.com/ko-KR/lounges/philippines/ninoy-aquino-international/mnl10-pagss-lounge",
+    "mc.MNL11": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MNL10",
+    "pp.CEB1": "https://www.prioritypass.com/en-GB/lounges/philippines/cebu-mactan-intl/ceb1-plaza-premium-lounge",
+    "mc.CEB1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CEB1",
+    "pp.CEB0": "https://www.prioritypass.com/en-GB/lounges/philippines/cebu-mactan-intl/ceb-plaza-premium-lounge",
+    "mc.CEB0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CEB",
+    "pp.CRK0": "https://www.prioritypass.com/en-GB/lounges/philippines/clark-international/crk2-plaza-premium-lounge",
+    "mc.CRK0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CRK2",
+    "pp.PEN1": "https://www.prioritypass.com/en-GB/lounges/malaysia/penang-international/pen1-plaza-premium-lounge-international-departures",
+    "mc.PEN1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PEN1",
+    "pp.PEN6": "https://www.prioritypass.com/en-GB/lounges/malaysia/penang-international/pen-plaza-premium-lounge-domestic-departures",
+    "mc.PEN6": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PEN",
+    "pp.BKI1": "https://www.prioritypass.com/en-GB/lounges/malaysia/kota-kinabalu-international/bki3-travel-club-lounge",
+    "mc.BKI1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BKI3",
+    "pp.BKI3": "https://www.prioritypass.com/en-GB/lounges/malaysia/kota-kinabalu-international/bki2-travel-club-lounge",
+    "mc.BKI3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BKI2",
+    "pp.CGK0": "https://www.prioritypass.com/en-GB/lounges/indonesia/jakarta-soekarno-hatta-intl/cgk15-saphire-lounge",
+    "mc.CGK0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CGK15",
+    "dp.CGK0": "https://en.dragonpass.com.cn/lounge/399558",
+    "pp.CGK1": "https://www.prioritypass.com/en-GB/lounges/indonesia/jakarta-soekarno-hatta-intl/cgk16-saphire-plaza-premium-lounge",
+    "mc.CGK1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CGK16",
+    "pp.DPS2": "https://www.prioritypass.com/en-GB/lounges/indonesia/ngurah-rai-international/dps9-concordia-lounge",
+    "mc.DPS2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DPS9",
+    "pp.KTI0": "https://www.prioritypass.com/en-GB/lounges/cambodia/techo-international/kti-plaza-premium-lounge",
+    "mc.KTI0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=KTI",
+    "pp.SAI0": "https://www.prioritypass.com/en-GB/lounges/cambodia/siem-reap-international/sai-angkor-lounge",
+    "mc.SAI0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAI",
+    "pp.DEL0": "https://www.prioritypass.com/en-GB/lounges/india/indira-gandhi-international/del15-encalm-lounge",
+    "mc.DEL0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DEL15",
+    "pp.DEL4": "https://www.prioritypass.com/en-GB/lounges/india/indira-gandhi-international/del20-encalm-lounge-del-arrivals",
+    "mc.DEL4": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DEL20",
+    "pp.BOM1": "https://www.prioritypass.com/en-GB/lounges/india/chhatrapati-shivaji-international/bom20-adani-lounge-east",
+    "mc.BOM1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BOM20",
+    "pp.MLE6": "https://www.prioritypass.com/en-GB/lounges/maldives/ibrahim-nasir-international/mle2-moonimaa-lounge",
+    "mc.MLE6": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MLE2",
+    "pp.MLE1": "https://www.prioritypass.com/en-GB/lounges/maldives/ibrahim-nasir-international/mle4-huvandhumaa-lounge-new-seaplane-terminal",
+    "mc.MLE1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MLE4",
+    "pp.CMB0": "https://www.prioritypass.com/en-GB/lounges/sri-lanka/colombo-bandaranaike-intl/cmb-palm-strip-lounge",
+    "mc.CMB0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CMB",
+    "pp.KTM0": "https://www.prioritypass.com/en-GB/lounges/nepal/tribhuvan-international/ktm-executive-lounge",
+    "mc.KTM0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=KTM",
+    "pp.DXB11": "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/dubai-international/dxb10-skyteam-lounge",
+    "mc.DXB11": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=dxb10",
+    "pp.DXB0": "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/dubai-international/dxb4-marhaba-lounge",
+    "mc.DXB0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DXB4",
+    "pp.AUH0": "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/abu-dhabi-international/auh12-pearl-lounge",
+    "mc.AUH0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=AUH12",
+    "pp.DOH10": "https://www.prioritypass.com/en-GB/lounges/qatar/hamad-international/doh2-al-maha-lounge-south-node",
+    "mc.DOH10": "https://airport.mastercard.com/lounge-finder/lounge?loungecode=DOH2",
+    "pp.DOH0": "https://www.prioritypass.com/en-GB/lounges/qatar/hamad-international/doh6-al-maha-lounge-north-node",
+    "mc.DOH0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DOH6",
+    "pp.DOH13": "https://www.prioritypass.com/en-GB/lounges/qatar/hamad-international/doh7-al-maha-lounge-southeast",
+    "mc.DOH13": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DOH7",
+    "pp.IST0": "https://www.prioritypass.com/en-GB/lounges/turkey/istanbul/ist9-iga-lounge-international",
+    "mc.IST0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ist9",
+    "pp.SYD0": "https://www.prioritypass.com/en-GB/lounges/australia/sydney-kingsford-smith/syd18-plaza-premium-lounge-international-departures",
+    "mc.SYD0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SYD18",
+    "dp.SYD": "https://en.dragonpass.com.cn/lounge/433297",
+    "pp.MEL0": "https://www.prioritypass.com/en-GB/lounges/australia/melbourne/mel8-marhaba-lounge",
+    "mc.MEL0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MEL8",
+    "dp.MEL1": "https://en.dragonpass.com.cn/lounge/432062",
+    "pp.BNE0": "https://www.prioritypass.com/en-GB/lounges/australia/brisbane/bne11-escape-lounges",
+    "mc.BNE0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BNE11",
+    "pp.PER1": "https://www.prioritypass.com/en-GB/lounges/australia/perth/per2-international-aspire-lounge",
+    "mc.PER1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PER2",
+    "pp.AKL0": "https://www.prioritypass.com/en-GB/lounges/new-zealand/auckland/akl-strata-lounge",
+    "mc.AKL0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=AKL",
+    "dp.AKL0": "https://en.dragonpass.com.cn/lounge/101159",
+    "pp.CHC0": "https://www.prioritypass.com/en-GB/lounges/new-zealand/christchurch-intl/chc-manaia-lounge",
+    "pp.GUM0": "https://www.prioritypass.com/zh-Hant-TW/lounges/guam/antonio-b-won-pat-international-guam-intl/gum2-sagan-bisita",
+    "mc.GUM0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GUM2",
+    "pp.LHR11": "https://www.prioritypass.com/en-GB/lounges/united-kingdom/heathrow/lhr25-no1-lounge-heathrow",
+    "mc.LHR11": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LHR25",
+    "dp.LHR0": "https://en.dragonpass.com.cn/lounge/101061",
+    "pp.LHR12": "https://www.prioritypass.com/en-GB/lounges/united-kingdom/heathrow/lhr35-plaza-premium-lounge",
+    "mc.LHR12": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LHR35",
+    "pp.LGW0": "https://www.prioritypass.com/en-GB/lounges/united-kingdom/gatwick/lgw14-club-aspire-lounge",
+    "mc.LGW0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LGW14",
+    "pp.CDG0": "https://www.prioritypass.com/en-GB/lounges/france/paris-charles-de-gaulle/cdg8-yotelair-paris-charles-de-gaulle",
+    "mc.CDG0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CDG8",
+    "dp.CDG": "https://en.dragonpass.com.cn/lounge/478698",
+    "pp.AMS0": "https://www.prioritypass.com/en-GB/lounges/netherlands/amsterdam-schiphol/ams2-aspire-lounge-no-26",
+    "mc.AMS0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=AMS2",
+    "dp.AMS0": "https://en.dragonpass.com.cn/lounge/101118",
+    "pp.AMS10": "https://www.prioritypass.com/zh-Hant-TW/lounges/netherlands/amsterdam-schiphol/ams-aspire-lounge-no-41",
+    "mc.AMS10": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ams",
+    "dp.AMS1": "https://en.dragonpass.com.cn/lounge/101119",
+    "pp.FCO0": "https://www.prioritypass.com/en-GB/lounges/italy/leonardo-da-vinci-fiumicino/fco2-plaza-premium-lounge",
+    "mc.FCO0": "https://airport.mastercard.com/lounge-finder/lounge?loungecode=FCO2",
+    "pp.MXP1": "https://www.prioritypass.com/en-GB/lounges/italy/milan-malpensa/milp-pergolesi-classic-lounge",
+    "mc.MXP1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MILP",
+    "pp.MUC0": "https://www.prioritypass.com/en-GB/lounges/germany/munich/muc2-airport-lounge-world",
+    "mc.MUC0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MUC2",
+    "pp.ZRH0": "https://www.prioritypass.com/en-GB/lounges/switzerland/zurich/zrh1-aspire-lounge",
+    "mc.ZRH0": "https://airport.mastercard.com/lounge-finder/lounge?loungecode=ZRH1",
+    "pp.VIE0": "https://www.prioritypass.com/en-GB/lounges/austria/vienna-international/vie7-vienna-lounge",
+    "mc.VIE0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=VIE7",
+    "pp.MAD1": "https://www.prioritypass.com/en-GB/lounges/spain/adolfo-suarez-madrid-barajas/madc-cibeles",
+    "mc.MAD1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MADC",
+    "pp.BCN0": "https://www.prioritypass.com/en-GB/lounges/spain/barcelona-el-prat/bcn8-sala-vip-pau-casals",
+    "mc.BCN0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BCN8",
+    "pp.BCN10": "https://www.prioritypass.com/en-GB/lounges/spain/barcelona-el-prat/bcn9-sala-vip-miro",
+    "mc.BCN10": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BCN9",
+    "pp.CPH0": "https://www.prioritypass.com/en-GB/lounges/denmark/copenhagen-kastrup/cph1-eventyr-lounge",
+    "mc.CPH0": "https://airport.mastercard.com/lounge-finder/lounge?loungecode=CPH1",
+    "pp.HEL0": "https://www.prioritypass.com/en-GB/lounges/finland/helsinki-vantaa/hel7-plaza-premium-lounge",
+    "mc.HEL0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HEL7",
+    "pp.BUD0": "https://www.prioritypass.com/en-GB/lounges/hungary/budapest-ferenc-liszt-international/bud8-skycourt-lounge",
+    "mc.BUD0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BUD8",
+    "pp.ATH0": "https://www.prioritypass.com/en-GB/lounges/greece/athens-international-eleftherios-venizelos/ath6-skyserv-aristotle-onassis-lounge",
+    "mc.ATH0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ATH6",
+    "pp.LIS0": "https://www.prioritypass.com/en-GB/lounges/portugal/lisbon-portela/lis6-ana-lounge-lisbon",
+    "mc.LIS0": "https://airport.mastercard.com/lounge-finder/lounge?loungecode=LIS6",
+    "pp.YVR0": "https://www.prioritypass.com/en-GB/lounges/canada/vancouver-international/yvr7-plaza-premium-lounge-international-departures",
+    "mc.YVR0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=YVR7",
+    "dp.YVR0": "https://en.dragonpass.com.cn/lounge/101133",
+    "pp.YYZ0": "https://www.prioritypass.com/en-GB/lounges/canada/toronto-pearson-international/yyz5-plaza-premium-lounge-international-departures",
+    "mc.YYZ0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=YYZ5",
+    "pp.YUL1": "https://www.prioritypass.com/en-GB/lounges/canada/montreal-trudeau-international/yul8-air-france-lounge-montreal",
+    "mc.YUL1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=YUL8",
+    "pp.SEA10": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/seattle-tacoma-international/sea7-the-club-sea",
+    "mc.SEA10": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=sea7",
+    "pp.SEA0": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/seattle-tacoma-international/sea6-the-club-sea",
+    "mc.SEA0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SEA6",
+    "pp.ORD2": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/ohare-international/ord12-wingtips-lounge-chicago",
+    "mc.ORD2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ORD12",
+    "pp.BOS0": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/logan-international/bos10-the-lounge",
+    "mc.BOS0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BOS10",
+    "pp.IAD1": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/washington-dulles-international/iad6-air-france-klm-lounge",
+    "mc.IAD1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=IAD6",
+    "pp.DFW0": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/dallas-fort-worth-international/dfw7-the-club-dfw",
+    "mc.DFW0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DFW7",
+    "pp.LAS0": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/harry-reid-international/las3-the-club-las",
+    "mc.LAS0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LAS3",
+    "pp.SJC0": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/san-jose-international/sjc-the-club-sjc-a15",
+    "mc.SJC0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SJC",
+    "pp.ATL0": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/hartsfield-jackson-atlanta-international/atl10-the-club-atl",
+    "mc.ATL0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ATL10",
+    "pp.SFO0": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/san-francisco-international/sfo20-the-club-sfo",
+    "mc.SFO0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SFO20",
+    "pp.MIA0": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/miami-international/mia14-turkish-airlines-lounge",
+    "mc.MIA0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MIA14",
+    "pp.IAH1": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/george-bush-intercontinental/iah6-klm-crown-lounge",
+    "mc.IAH1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=IAH6",
+    "pp.LAX1": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/los-angeles-international/lax23-virgin-atlantic-clubhouse-additional-fee-applies",
+    "mc.LAX1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LAX23",
+    "pp.ONT0": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/ontario-international/ont1-aspire-lounge",
+    "mc.ONT0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ONT1",
+    "pp.PHX0": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/phoenix-sky-harbor-international/phx6-escape-lounges",
+    "mc.PHX0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PHX6",
+    "pp.MEX0": "https://www.prioritypass.com/en-GB/lounges/mexico/mexico-city-international/mex14-the-lounge-mexico-by-global-lounge-network",
+    "mc.MEX0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MEX14",
+    "pp.GRU1": "https://www.prioritypass.com/en-GB/lounges/brazil/sao-paulo-guarulhos-governador-andre-franco-montoro-international/gru28-w-premium-lounge-the-pier",
+    "mc.GRU1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GRU28",
+    "pp.CAI0": "https://www.prioritypass.com/en-GB/lounges/egypt/cairo-international/cai-cac-lounge-by-plaza-premium-lounge-and-eas",
+    "mc.CAI0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CAI",
+    "pp.JNB0": "https://www.prioritypass.com/en-GB/lounges/south-africa/o-r-tambo-international/joh-bidvest-premier-lounge",
+    "mc.JNB0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=JOH",
+    "pp.CPT0": "https://www.prioritypass.com/en-GB/lounges/south-africa/cape-town-international/cpt1-cpt-premier-lounge",
+    "mc.CPT0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CPT1",
+    "amex.SEA0": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/SEA/Centurion---B-qaepzzmahS",
+    "amex.LAS1": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/LAS/--D-Pis7BLUc2y/",
+    "amex.ATL1": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/ATL/---E-KF4QDCUsaM/",
+    "amex.MIA1": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MIA/the-centurion-lounge-concourse-d-oqAlwnCGyo",
+    "amex.IAH1": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/IAH/Salon-The-Centurion--A-rogare-D-szoGgVnikl",
+    "amex.DFW0": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/DFW/Centurion---D-y4FS7hGiJz",
+    "amex.DEN0": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/DEN/The-Centurion-Lounge-Abfertigungsbereich-C-Y0gab269l3/",
+    "amex.LGA1": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/LGA/La-sala-Centurion-Terminal-B-rALz196t39",
+    "amex.SLC1": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/SLC/The-Centurion-Lounge-Abfertigungsbereich-B-QwpjoOEs8k/",
+    "amex.MEL0": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MEL/the-american-express-lounge-terminal-2-international-WA8VPnMo5z/",
+    "amex.DCA1": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/DCA/The-Centurion-Lounge-2--DtCiyA4Yr2/"
   },
   pending: [
     {
@@ -514,6 +1260,25 @@ const cardLoungeGuide = {
       "features": "餐飲、Wi-Fi"
     },
     {
+      "code": "KHH",
+      "terminal": "國際線",
+      "name": "南苑貴賓室 · Southern Premium Lounge",
+      "place": "國際線出境安檢後 3 樓左轉，直行約 200 公尺",
+      "hours": "05:30–20:30，視航班調整",
+      "methods": {
+        "dp": {
+          "source": "dp.KHH",
+          "rule": "最多停留 2 小時。未滿 2 歲可免費入場。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、行李寄放",
+      "note": "機場官網列名「南苑國際商務中心」。",
+      "warning": "龍騰列至 21:00，機場公告至 20:30。晚班機旅客請先向館方確認。",
+      "sources": [
+        "KHH.airport"
+      ]
+    },
+    {
       "code": "HKG",
       "terminal": "T1",
       "name": "The Centurion Lounge",
@@ -603,6 +1368,50 @@ const cardLoungeGuide = {
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴"
+    },
+    {
+      "code": "HKG",
+      "terminal": "T1",
+      "name": "Kyra Lounge",
+      "place": "出境後 6 樓，近 23 號登機門",
+      "hours": "05:30–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.HKG0",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。"
+        },
+        "mc": {
+          "source": "mc.HKG0",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "23:30 截止入場及點餐。"
+    },
+    {
+      "code": "MFM",
+      "terminal": "主航廈",
+      "name": "Plaza Premium Lounge",
+      "place": "國際線出境後，從 9、9A 號登機門對面搭電扶梯到夾層",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.MFM0",
+          "rule": "最多停留 2 小時。",
+          "window": "06:00–22:00"
+        },
+        "mc": {
+          "source": "mc.MFM0",
+          "rule": "最多停留 2 小時。",
+          "window": "06:00–22:00"
+        },
+        "dp": {
+          "source": "dp.MFM0",
+          "rule": "最多停留 2 小時。",
+          "window": "05:00–翌日 02:00"
+        }
+      },
+      "features": "兒童遊戲區、付費淋浴"
     },
     {
       "code": "HND",
@@ -1073,545 +1882,6 @@ const cardLoungeGuide = {
       ]
     },
     {
-      "code": "ICN",
-      "terminal": "T1",
-      "name": "SKY HUB Lounge · 東翼",
-      "place": "國際線出境後 4 樓，近 11 號登機門",
-      "hours": "每日 21:30–22:00 暫停開放",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "pp": {
-          "source": "ii.0",
-          "rule": "最多停留 5 小時，不接受兒童入場。"
-        },
-        "mc": {
-          "source": "cmicn.1",
-          "rule": "最多停留 5 小時。"
-        },
-        "dp": {
-          "source": "ckorea4.0",
-          "rule": "最多停留 3 小時。"
-        }
-      },
-      "features": "餐飲",
-      "sources": [
-        "ckorea.3"
-      ],
-      "warning": "登機門依仁川機場公告。部分權益名錄標示為 25 號，請依現場指標確認。"
-    },
-    {
-      "code": "ICN",
-      "terminal": "T1",
-      "name": "SKY HUB Lounge · 西翼",
-      "place": "國際線出境後 4 樓，近 42 號登機門",
-      "hours": "每日 21:30–22:00 暫停開放",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "mc": {
-          "source": "cmicn.4",
-          "rule": "最多停留 5 小時。"
-        }
-      },
-      "features": "餐飲",
-      "sources": [
-        "ckorea.3"
-      ],
-      "warning": "登機門依仁川機場公告。部分權益名錄標示為 29 號，請依現場指標確認。"
-    },
-    {
-      "code": "ICN",
-      "terminal": "T1",
-      "name": "Matina Lounge · 東翼",
-      "place": "國際線出境後 4 樓，近 11 號登機門",
-      "hours": "06:00–22:00",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "mc": {
-          "source": "cmicn.2",
-          "rule": "最多停留 3 小時。本人及同行者均須出示已確認的當日登機證。"
-        }
-      },
-      "features": "餐飲",
-      "sources": [
-        "icnic.1"
-      ]
-    },
-    {
-      "code": "ICN",
-      "terminal": "T1",
-      "name": "Matina Lounge · 西翼",
-      "place": "國際線出境後 4 樓，近 43 號登機門",
-      "hours": "06:00–22:00",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "pp": {
-          "source": "im.1"
-        },
-        "mc": {
-          "source": "cmicn.3",
-          "rule": "最多停留 3 小時。本人及同行者均須出示已確認的當日登機證。"
-        }
-      },
-      "features": "餐飲",
-      "sources": [
-        "icnic.1"
-      ]
-    },
-    {
-      "code": "SIN",
-      "terminal": "T1",
-      "name": "SATS Premier Lounge",
-      "place": "國際線出境後，轉機區 3 樓",
-      "hours": "24 小時",
-      "methods": {
-        "pp": {
-          "source": "s1.0",
-          "rule": "最多停留 3 小時。"
-        },
-        "dp": {
-          "source": "dps.0",
-          "rule": "最多停留 3 小時。"
-        },
-        "lk": {
-          "source": "jcb.0"
-        },
-        "mc": {
-          "source": "cmsin.1",
-          "rule": "最多停留 3 小時。"
-        }
-      },
-      "features": "餐飲、Wi-Fi、淋浴"
-    },
-    {
-      "code": "SIN",
-      "terminal": "T1",
-      "name": "環亞機場貴賓室",
-      "place": "出境後西側 3 樓，近 C1 登機門",
-      "hours": "24 小時",
-      "methods": {
-        "amex": {
-          "source": "sina.1",
-          "rule": "最多停留 2 小時。"
-        },
-        "pp": {
-          "source": "s1.3",
-          "rule": "最多停留 2 小時。"
-        },
-        "dp": {
-          "source": "dph.0",
-          "rule": "最多停留 2 小時。"
-        },
-        "mc": {
-          "source": "cmsinpp.0",
-          "rule": "最多停留 2 小時。"
-        }
-      },
-      "features": "餐飲、Wi-Fi、付費淋浴"
-    },
-    {
-      "code": "SIN",
-      "terminal": "T2",
-      "name": "SATS Premier Lounge",
-      "place": "國際線出境後，轉機區 3 樓",
-      "hours": "24 小時",
-      "methods": {
-        "pp": {
-          "source": "s3.1",
-          "rule": "最多停留 3 小時。"
-        },
-        "dp": {
-          "source": "dps.2",
-          "rule": "最多停留 3 小時。"
-        },
-        "mc": {
-          "source": "cmsin.2",
-          "rule": "最多停留 3 小時。"
-        }
-      },
-      "features": "餐飲、Wi-Fi、淋浴"
-    },
-    {
-      "code": "SIN",
-      "terminal": "T3",
-      "name": "SATS Premier Lounge",
-      "place": "國際線出境後，轉機區 3 樓",
-      "hours": "24 小時",
-      "methods": {
-        "pp": {
-          "source": "s3.3",
-          "rule": "最多停留 3 小時。"
-        },
-        "dp": {
-          "source": "dps.1",
-          "rule": "最多停留 3 小時。"
-        },
-        "lk": {
-          "source": "jcb.0"
-        },
-        "mc": {
-          "source": "cmsin.0",
-          "rule": "最多停留 3 小時。"
-        }
-      },
-      "features": "餐飲、Wi-Fi、淋浴"
-    },
-    {
-      "code": "SIN",
-      "terminal": "T4",
-      "name": "Blossom Lounge",
-      "place": "國際線出境後，文化區上方夾層",
-      "hours": "24 小時",
-      "methods": {
-        "pp": {
-          "source": "s4.0",
-          "rule": "最多停留 3 小時。"
-        },
-        "lk": {
-          "source": "jcb.0"
-        },
-        "mc": {
-          "source": "cmsin4.0",
-          "rule": "最多停留 3 小時。"
-        }
-      },
-      "features": "餐飲、Wi-Fi、付費淋浴",
-      "sources": [
-        "sg4.1"
-      ]
-    },
-    {
-      "code": "BKK",
-      "terminal": "主航廈",
-      "name": "Miracle First Class Lounge · A 區",
-      "place": "國際線出境後，A 指廊 3 樓東側第 2 區",
-      "hours": "24 小時",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "pp": {
-          "source": "b1.0",
-          "rule": "最多停留 2 小時。"
-        },
-        "mc": {
-          "source": "cmbkk.3",
-          "rule": "最多停留 2 小時。"
-        }
-      },
-      "features": "餐飲、Wi-Fi"
-    },
-    {
-      "code": "BKK",
-      "terminal": "主航廈",
-      "name": "Miracle First Class Lounge · C 區",
-      "place": "國際線出境後，C 指廊 3 樓東側",
-      "hours": "24 小時",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "pp": {
-          "source": "b1.2",
-          "rule": "最多停留 2 小時。"
-        },
-        "mc": {
-          "source": "cmbk3.0",
-          "rule": "最多停留 2 小時。"
-        }
-      },
-      "features": "餐飲、Wi-Fi"
-    },
-    {
-      "code": "BKK",
-      "terminal": "主航廈",
-      "name": "Miracle Business Class Lounge · F 區",
-      "place": "國際線出境後，F 指廊 3 樓",
-      "hours": "24 小時",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "pp": {
-          "source": "b2.0",
-          "rule": "最多停留 2 小時。"
-        },
-        "mc": {
-          "source": "cmbk6.0",
-          "rule": "最多停留 2 小時。"
-        }
-      },
-      "features": "餐飲、Wi-Fi"
-    },
-    {
-      "code": "BKK",
-      "terminal": "主航廈",
-      "name": "Miracle First Class Lounge · G 區",
-      "place": "國際線出境後，G 指廊 3 樓西側",
-      "hours": "24 小時",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "pp": {
-          "source": "bG.0",
-          "rule": "最多停留 2 小時。"
-        },
-        "mc": {
-          "source": "cmbkk.0",
-          "rule": "最多停留 2 小時。"
-        }
-      },
-      "features": "餐飲、Wi-Fi"
-    },
-    {
-      "code": "PVG",
-      "terminal": "S2",
-      "name": "VIP Lounge 170",
-      "place": "國際線出境後，衛星廳 170 號登機門旁",
-      "hours": "配合航班調整",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "pp": {
-          "source": "pv.0",
-          "rule": "最多停留 2 小時。"
-        },
-        "mc": {
-          "source": "cmpvg.0",
-          "rule": "最多停留 2 小時。限出發旅客。",
-          "window": "06:00 至末班機"
-        }
-      },
-      "features": "餐飲、Wi-Fi"
-    },
-    {
-      "code": "KUL",
-      "terminal": "T1",
-      "name": "Sphere Lounge",
-      "place": "安檢前，經空橋至 Sama-Sama Hotel",
-      "hours": "08:00–23:00",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "pp": {
-          "source": "kl.2",
-          "rule": "最多停留 3 小時。"
-        },
-        "mc": {
-          "source": "cmkl.0",
-          "rule": "最多停留 3 小時。方案名錄列 07:00–23:00，請先確認館方時間。"
-        }
-      },
-      "features": "餐飲",
-      "warning": "飯店與會籍方案公告的開門時間不同，早班機旅客請先向館方確認。",
-      "sources": [
-        "klp.0"
-      ]
-    },
-    {
-      "code": "SGN",
-      "terminal": "國際航廈",
-      "name": "Rose Business Lounge",
-      "place": "出境後 2 樓，近 8、9 號登機門",
-      "hours": "24 小時",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "pp": {
-          "source": "sg.0",
-          "rule": "最多停留 3 小時。"
-        },
-        "mc": {
-          "source": "cmsg.0",
-          "rule": "最多停留 3 小時。"
-        }
-      },
-      "features": "餐飲、Wi-Fi"
-    },
-    {
-      "code": "HAN",
-      "terminal": "T2",
-      "name": "SH Premium Lounge Ha Noi",
-      "place": "出境證照查驗後，東側 4 樓，近 21、22 號登機門",
-      "hours": "06:30–翌日 02:00",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "pp": {
-          "source": "ha.0",
-          "rule": "最多停留 3 小時。"
-        },
-        "mc": {
-          "source": "cmhanoi.0",
-          "rule": "最多停留 3 小時。"
-        }
-      },
-      "features": "餐飲、Wi-Fi"
-    },
-    {
-      "code": "HNL",
-      "terminal": "T2",
-      "name": "IASS Hawaii Lounge",
-      "place": "安檢後往中央指廊 Garden Court，搭電梯或走樓梯至地面層",
-      "hours": "07:30–18:00",
-      "methods": {
-        "jp": {
-          "source": "jcb.0"
-        },
-        "pp": {
-          "source": "iphnl.0"
-        },
-        "mc": {
-          "source": "cmhn.0"
-        }
-      },
-      "features": "無酒精飲料、Wi-Fi，不供餐",
-      "sources": [
-        "jp69"
-      ]
-    },
-    {
-      "code": "LAX",
-      "terminal": "B 航廈",
-      "name": "The Centurion Lounge",
-      "place": "國際航廈安檢後，從 4 樓搭電梯至 2 樓",
-      "hours": "06:00–22:00",
-      "methods": {
-        "amex": {
-          "source": "axLAX.0"
-        }
-      },
-      "features": "餐飲、酒吧、淋浴",
-      "sources": [
-        "LAXtime.1"
-      ]
-    },
-    {
-      "code": "SFO",
-      "terminal": "T2",
-      "name": "The Centurion Lounge",
-      "place": "安檢後 2 樓，D 登機區",
-      "hours": "05:00–23:00",
-      "methods": {
-        "amex": {
-          "source": "axSFO.1"
-        }
-      },
-      "features": "餐飲、酒吧",
-      "note": "施工期間請依機場最新指標前往。",
-      "sources": [
-        "sfocl.0"
-      ]
-    },
-    {
-      "code": "JFK",
-      "terminal": "T4",
-      "name": "The Centurion Lounge",
-      "place": "安檢後左轉，位於 4 樓",
-      "hours": "05:00–22:00",
-      "methods": {
-        "amex": {
-          "source": "axJFK.0"
-        }
-      },
-      "features": "餐飲、酒吧、淋浴",
-      "sources": [
-        "JFKtime.0"
-      ]
-    },
-    {
-      "code": "LHR",
-      "terminal": "T3",
-      "name": "The Centurion Lounge",
-      "place": "安檢後 A 區 2 樓",
-      "hours": "05:30–21:00",
-      "methods": {
-        "amex": {
-          "source": "axLHR.0"
-        }
-      },
-      "features": "餐飲、酒吧、淋浴",
-      "sources": [
-        "LHRtime.0"
-      ]
-    },
-    {
-      "code": "LHR",
-      "terminal": "T4",
-      "name": "Blush Lounge by Plaza Premium Group",
-      "place": "安檢後 2 樓，近 2 號登機門",
-      "hours": "週一至四 07:00–10:30，週五 07:00–22:00，週六 07:00–17:30，週日 07:00–10:30、15:30–17:30",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "pp": {
-          "source": "lh.0",
-          "rule": "最多停留 2 小時。"
-        },
-        "mc": {
-          "source": "cmlhr.0",
-          "rule": "最多停留 2 小時。限國際線及轉機旅客。"
-        }
-      },
-      "features": "餐飲、Wi-Fi"
-    },
-    {
-      "code": "FRA",
-      "terminal": "T1",
-      "name": "LuxxLounge",
-      "place": "安檢前，B、C 報到大廳之間的夾層",
-      "hours": "06:30–21:30",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "pp": {
-          "source": "fr.0",
-          "rule": "最多停留 3 小時。"
-        },
-        "mc": {
-          "source": "cmfra.1",
-          "rule": "最多停留 3 小時。須出示當日出發登機證。"
-        }
-      },
-      "features": "餐飲、Wi-Fi",
-      "note": "轉機旅客需先離開管制區，請確認入境資格並預留再次安檢的時間。"
-    },
-    {
-      "code": "FRA",
-      "terminal": "T3",
-      "name": "Priority Lounge",
-      "place": "國際線安檢與證照查驗後 5 樓",
-      "hours": "06:15–21:15",
-      "methods": {
-        "lk": {
-          "source": "jcb.0"
-        },
-        "pp": {
-          "source": "fr3.0",
-          "rule": "最多停留 3 小時。"
-        },
-        "mc": {
-          "source": "cmfra.0",
-          "rule": "最多停留 3 小時。限國際線。"
-        }
-      },
-      "features": "餐飲、安靜區"
-    },
-    {
       "code": "AKJ",
       "terminal": "國內線",
       "name": "LOUNGE TAISETSU",
@@ -2066,6 +2336,2788 @@ const cardLoungeGuide = {
       "sources": [
         "jp50"
       ]
+    },
+    {
+      "code": "ICN",
+      "terminal": "T1",
+      "name": "SKY HUB Lounge · 東翼",
+      "place": "國際線出境後 4 樓，近 11 號登機門",
+      "hours": "每日 21:30–22:00 暫停開放",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "pp": {
+          "source": "ii.0",
+          "rule": "最多停留 5 小時，不接受兒童入場。"
+        },
+        "mc": {
+          "source": "cmicn.1",
+          "rule": "最多停留 5 小時。"
+        },
+        "dp": {
+          "source": "ckorea4.0",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "餐飲",
+      "sources": [
+        "ckorea.3"
+      ],
+      "warning": "登機門依仁川機場公告。部分權益名錄標示為 25 號，請依現場指標確認。"
+    },
+    {
+      "code": "ICN",
+      "terminal": "T1",
+      "name": "SKY HUB Lounge · 西翼",
+      "place": "國際線出境後 4 樓，近 42 號登機門",
+      "hours": "每日 21:30–22:00 暫停開放",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "mc": {
+          "source": "cmicn.4",
+          "rule": "最多停留 5 小時。"
+        }
+      },
+      "features": "餐飲",
+      "sources": [
+        "ckorea.3"
+      ],
+      "warning": "登機門依仁川機場公告。部分權益名錄標示為 29 號，請依現場指標確認。"
+    },
+    {
+      "code": "ICN",
+      "terminal": "T1",
+      "name": "Matina Lounge · 東翼",
+      "place": "國際線出境後 4 樓，近 11 號登機門",
+      "hours": "06:00–22:00",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "mc": {
+          "source": "cmicn.2",
+          "rule": "最多停留 3 小時。本人及同行者均須出示已確認的當日登機證。"
+        }
+      },
+      "features": "餐飲",
+      "sources": [
+        "icnic.1"
+      ]
+    },
+    {
+      "code": "ICN",
+      "terminal": "T1",
+      "name": "Matina Lounge · 西翼",
+      "place": "國際線出境後 4 樓，近 43 號登機門",
+      "hours": "06:00–22:00",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "pp": {
+          "source": "im.1"
+        },
+        "mc": {
+          "source": "cmicn.3",
+          "rule": "最多停留 3 小時。本人及同行者均須出示已確認的當日登機證。"
+        }
+      },
+      "features": "餐飲",
+      "sources": [
+        "icnic.1"
+      ]
+    },
+    {
+      "code": "ICN",
+      "terminal": "T2",
+      "name": "Matina Lounge",
+      "place": "出境後由 252 號登機門旁上 4 樓，通過連通橋",
+      "hours": "06:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.ICN10",
+          "rule": "最多停留 3 小時。本人及同行者均須出示已確認的當日登機證。未滿 3 歲免費。"
+        },
+        "mc": {
+          "source": "mc.ICN10",
+          "rule": "最多停留 3 小時。本人及同行者均須出示已確認的當日登機證。未滿 3 歲免費。"
+        },
+        "dp": {
+          "source": "dp.ICN2",
+          "rule": "最多停留 3 小時。龍騰列大韓、法航、達美、荷航旅客及往返大邱、金海的國際線旅客。請先核對航班資格。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "供餐至 21:30。"
+    },
+    {
+      "code": "ICN",
+      "terminal": "T2",
+      "name": "SKY HUB Lounge · 268 號登機門",
+      "place": "出境後東翼 4 樓，近 268 號登機門",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.ICN13",
+          "rule": "最多停留 5 小時。未滿 3 歲免費。",
+          "window": "每日 21:30–22:00 暫停"
+        },
+        "mc": {
+          "source": "mc.ICN13",
+          "rule": "最多停留 5 小時。未滿 3 歲免費。",
+          "window": "每日 21:30–22:00 暫停"
+        },
+        "dp": {
+          "source": "dp.ICN3",
+          "rule": "最多停留 3 小時。未滿 3 歲免費。",
+          "window": "24 小時"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "Priority Pass 與 Mastercard 於 21:30–22:00 暫停入場。龍騰列為全天開放，請先確認。"
+    },
+    {
+      "code": "ICN",
+      "terminal": "T2",
+      "name": "SKY HUB Lounge · 247 號登機門",
+      "place": "出境後 4 樓，近 247 號登機門",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.ICN14",
+          "rule": "最多停留 5 小時。未滿 3 歲免費。"
+        },
+        "mc": {
+          "source": "mc.ICN14",
+          "rule": "最多停留 5 小時。未滿 3 歲免費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "每日 21:30–22:00 暫停入場。"
+    },
+    {
+      "code": "GMP",
+      "terminal": "國際線",
+      "name": "Sky Hub Lounge",
+      "place": "國際線出境安檢後 2 樓，近 35、R1 號登機門",
+      "hours": "06:30–20:00",
+      "methods": {
+        "pp": {
+          "source": "pp.GMP0",
+          "rule": "最多停留 5 小時。未滿 3 歲免費。"
+        },
+        "mc": {
+          "source": "mc.GMP0",
+          "rule": "最多停留 5 小時。未滿 3 歲免費。"
+        },
+        "dp": {
+          "source": "dp.GMP0",
+          "rule": "最多停留 3 小時。未滿 3 歲免費。19:30 截止入場及供餐。",
+          "window": "06:30–19:30"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "PUS",
+      "terminal": "國際線",
+      "name": "Sky Hub Lounge",
+      "place": "國際線出境安檢後 2 樓，9 與 10 號登機門之間",
+      "hours": "06:30–21:30",
+      "methods": {
+        "pp": {
+          "source": "pp.PUS0",
+          "rule": "最多停留 5 小時。未滿 3 歲免費。"
+        },
+        "mc": {
+          "source": "mc.PUS0",
+          "rule": "最多停留 5 小時。未滿 3 歲免費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "營業時間可能隨航班調整。"
+    },
+    {
+      "code": "PUS",
+      "terminal": "國際線",
+      "name": "N Sky Hub Lounge",
+      "place": "國際線出境安檢後 2 樓，2、3 號登機門對面",
+      "hours": "06:30–21:30",
+      "methods": {
+        "pp": {
+          "source": "pp.PUS1",
+          "rule": "最多停留 5 小時。未滿 3 歲免費。"
+        },
+        "mc": {
+          "source": "mc.PUS1",
+          "rule": "最多停留 5 小時。未滿 3 歲免費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "CJU",
+      "terminal": "主航廈",
+      "name": "Korean Air Lounge",
+      "place": "安檢前 3 樓，距報到櫃檯約 50 公尺",
+      "hours": "06:00–21:00",
+      "methods": {
+        "pp": {
+          "source": "pp.CJU0",
+          "rule": "兒童須由成人陪同。座位有限，可能管制入場。"
+        }
+      },
+      "features": ""
+    },
+    {
+      "code": "PEK",
+      "terminal": "T2",
+      "name": "BGS Premier Lounge",
+      "place": "國際線出境後，5 號登機門旁",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.PEK1",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "mc.PEK1",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "按摩椅、休息區"
+    },
+    {
+      "code": "PEK",
+      "terminal": "T3E",
+      "name": "BGS Premier Lounge",
+      "place": "國際線出境後，近 E19 登機門",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.PEK0",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "mc.PEK0",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "按摩椅"
+    },
+    {
+      "code": "PKX",
+      "terminal": "主航廈",
+      "name": "East Pacific Passenger Lounge",
+      "place": "國際線安檢後搭電梯下至 3 樓，依 Pay Lounge 指標前進",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.PKX2",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "mc.PKX2",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "PVG",
+      "terminal": "S2",
+      "name": "VIP Lounge 170",
+      "place": "國際線出境後，衛星廳 170 號登機門旁",
+      "hours": "配合航班調整",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "pp": {
+          "source": "pv.0",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "cmpvg.0",
+          "rule": "最多停留 2 小時。限出發旅客。",
+          "window": "06:00 至末班機"
+        }
+      },
+      "features": "餐飲、Wi-Fi"
+    },
+    {
+      "code": "SHA",
+      "terminal": "T1",
+      "name": "China Eastern V01 International Lounge",
+      "place": "國際線出境安檢後 4 樓，走廊盡頭",
+      "hours": "05:45 至東航末班機",
+      "methods": {
+        "pp": {
+          "source": "pp.SHA0",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "mc.SHA0",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "SHA",
+      "terminal": "T1",
+      "name": "VIP Lounge V03",
+      "place": "國際線出境後，A 樓搭電梯到 4 樓右轉",
+      "hours": "06:00 至末班機",
+      "methods": {
+        "pp": {
+          "source": "pp.SHA2",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "mc.SHA2",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "CAN",
+      "terminal": "T2",
+      "name": "Premium Lounge",
+      "place": "國際線安檢後 3 樓右轉，依貴賓室指標前進",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.CAN0",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "mc.CAN0",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "CAN",
+      "terminal": "T3",
+      "name": "Lounge L35",
+      "place": "國際線安檢後 4 樓，直行約 30 公尺右側",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.CAN4",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "mc.CAN4",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "SZX",
+      "terminal": "T3",
+      "name": "International Guest Lounge",
+      "place": "國際線出境後，近 308、309 號登機門",
+      "hours": "首班機起飛前 3 小時至末班機",
+      "methods": {
+        "pp": {
+          "source": "pp.SZX0",
+          "rule": "不接受兒童入場。"
+        },
+        "mc": {
+          "source": "mc.SZX0",
+          "rule": "名錄列未滿 2 歲可免費入場。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "兒童入場規定依方案不同，攜帶兒童請先確認。"
+    },
+    {
+      "code": "XMN",
+      "terminal": "T3",
+      "name": "First Class Lounge 7",
+      "place": "國際線安檢後，從 17 號登機門搭電扶梯上樓",
+      "hours": "07:00–20:00",
+      "methods": {
+        "pp": {
+          "source": "pp.XMN1",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "mc.XMN1",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "HGH",
+      "terminal": "T3",
+      "name": "VIP Lounge",
+      "place": "國內線出發安檢前 2 樓，近 13 號門",
+      "hours": "06:30–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.HGH1",
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。"
+        },
+        "mc": {
+          "source": "mc.HGH1",
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "HGH",
+      "terminal": "T4",
+      "name": "VIP Lounge 26",
+      "place": "國內線出發安檢前 4 樓，近 29 號門",
+      "hours": "06:30–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.HGH2",
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。"
+        },
+        "mc": {
+          "source": "mc.HGH2",
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "TFU",
+      "terminal": "T2",
+      "name": "China Eastern Airlines Lounge",
+      "place": "國內線安檢後 2 樓，214 號登機門對面",
+      "hours": "06:00 至東航末班機",
+      "methods": {
+        "pp": {
+          "source": "pp.TFU3",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "mc.TFU3",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "限搭乘中國東方航空（MU）、上海航空（FM）或中國聯合航空（KN）的國內線出發旅客。"
+    },
+    {
+      "code": "SIN",
+      "terminal": "T1",
+      "name": "SATS Premier Lounge",
+      "place": "國際線出境後，轉機區 3 樓",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "s1.0",
+          "rule": "最多停留 3 小時。"
+        },
+        "dp": {
+          "source": "dps.0",
+          "rule": "最多停留 3 小時。"
+        },
+        "lk": {
+          "source": "jcb.0"
+        },
+        "mc": {
+          "source": "cmsin.1",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、淋浴"
+    },
+    {
+      "code": "SIN",
+      "terminal": "T1",
+      "name": "環亞機場貴賓室",
+      "place": "出境後西側 3 樓，近 C1 登機門",
+      "hours": "24 小時",
+      "methods": {
+        "amex": {
+          "source": "sina.1",
+          "rule": "最多停留 2 小時。"
+        },
+        "pp": {
+          "source": "s1.3",
+          "rule": "最多停留 2 小時。"
+        },
+        "dp": {
+          "source": "dph.0",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "cmsinpp.0",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、付費淋浴"
+    },
+    {
+      "code": "SIN",
+      "terminal": "T2",
+      "name": "SATS Premier Lounge",
+      "place": "國際線出境後，轉機區 3 樓",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "s3.1",
+          "rule": "最多停留 3 小時。"
+        },
+        "dp": {
+          "source": "dps.2",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "cmsin.2",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、淋浴"
+    },
+    {
+      "code": "SIN",
+      "terminal": "T3",
+      "name": "SATS Premier Lounge",
+      "place": "國際線出境後，轉機區 3 樓",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "s3.3",
+          "rule": "最多停留 3 小時。"
+        },
+        "dp": {
+          "source": "dps.1",
+          "rule": "最多停留 3 小時。"
+        },
+        "lk": {
+          "source": "jcb.0"
+        },
+        "mc": {
+          "source": "cmsin.0",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、淋浴"
+    },
+    {
+      "code": "SIN",
+      "terminal": "T4",
+      "name": "Blossom Lounge",
+      "place": "國際線出境後，文化區上方夾層",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "s4.0",
+          "rule": "最多停留 3 小時。"
+        },
+        "lk": {
+          "source": "jcb.0"
+        },
+        "mc": {
+          "source": "cmsin4.0",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、付費淋浴",
+      "sources": [
+        "sg4.1"
+      ]
+    },
+    {
+      "code": "BKK",
+      "terminal": "主航廈",
+      "name": "Miracle First Class Lounge · A 區",
+      "place": "國際線出境後，A 指廊 3 樓東側第 2 區",
+      "hours": "24 小時",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "pp": {
+          "source": "b1.0",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "cmbkk.3",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "餐飲、Wi-Fi"
+    },
+    {
+      "code": "BKK",
+      "terminal": "主航廈",
+      "name": "Miracle First Class Lounge · C 區",
+      "place": "國際線出境後，C 指廊 3 樓東側",
+      "hours": "24 小時",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "pp": {
+          "source": "b1.2",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "cmbk3.0",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "餐飲、Wi-Fi"
+    },
+    {
+      "code": "BKK",
+      "terminal": "主航廈",
+      "name": "Miracle Business Class Lounge · F 區",
+      "place": "國際線出境後，F 指廊 3 樓",
+      "hours": "24 小時",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "pp": {
+          "source": "b2.0",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "cmbk6.0",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "餐飲、Wi-Fi"
+    },
+    {
+      "code": "BKK",
+      "terminal": "主航廈",
+      "name": "Miracle First Class Lounge · G 區",
+      "place": "國際線出境後，G 指廊 3 樓西側",
+      "hours": "24 小時",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "pp": {
+          "source": "bG.0",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "cmbkk.0",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "餐飲、Wi-Fi"
+    },
+    {
+      "code": "DMK",
+      "terminal": "T1",
+      "name": "Miracle Lounge",
+      "place": "國際線出境後 3 樓左轉，King Power 免稅店對面",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.DMK0",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "mc.DMK0",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "CNX",
+      "terminal": "國際線",
+      "name": "The Coral Executive Lounge",
+      "place": "國際線出境後 2 樓，退稅處旁",
+      "hours": "07:00–23:00",
+      "methods": {
+        "pp": {
+          "source": "pp.CNX1",
+          "rule": "最多停留 3 小時。免費酒精飲品限啤酒。"
+        },
+        "mc": {
+          "source": "mc.CNX1",
+          "rule": "最多停留 3 小時。免費酒精飲品限啤酒。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "HKT",
+      "terminal": "國際線",
+      "name": "The Coral Executive Lounge",
+      "place": "國際線安檢後 4 樓，近 15 號登機門",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.HKT0",
+          "rule": "最多停留 3 小時。兒童須由成人陪同。",
+          "window": "09:00–00:00"
+        },
+        "mc": {
+          "source": "mc.HKT0",
+          "rule": "最多停留 3 小時。兒童須由成人陪同。",
+          "window": "09:00–00:00"
+        },
+        "dp": {
+          "source": "dp.HKT0",
+          "rule": "最多停留 3 小時。免費酒精飲品限啤酒。",
+          "window": "06:00–23:59"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "HKT",
+      "terminal": "國際線",
+      "name": "The Coral Finest Business Class Lounge (Vista)",
+      "place": "國際線出境後 3 樓，近 11 號登機門",
+      "hours": "06:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.HKT3",
+          "rule": "最多停留 3 小時。兒童須由成人陪同。"
+        },
+        "mc": {
+          "source": "mc.HKT3",
+          "rule": "最多停留 3 小時。兒童須由成人陪同。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "USM",
+      "terminal": "國際線",
+      "name": "Blue Ribbon Club Lounge",
+      "place": "出境審查後，6 號登機門左側",
+      "hours": "06:30–20:00",
+      "methods": {
+        "pp": {
+          "source": "pp.USM0",
+          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。客滿時可能限制入場。"
+        },
+        "mc": {
+          "source": "mc.USM0",
+          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。客滿時可能限制入場。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "KUL",
+      "terminal": "T1",
+      "name": "Sphere Lounge",
+      "place": "安檢前，經空橋至 Sama-Sama Hotel",
+      "hours": "08:00–23:00",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "pp": {
+          "source": "kl.2",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "cmkl.0",
+          "rule": "最多停留 3 小時。方案名錄列 07:00–23:00，請先確認館方時間。"
+        }
+      },
+      "features": "餐飲",
+      "warning": "飯店與會籍方案公告的開門時間不同，早班機旅客請先向館方確認。",
+      "sources": [
+        "klp.0"
+      ]
+    },
+    {
+      "code": "PEN",
+      "terminal": "國際線",
+      "name": "Plaza Premium Lounge",
+      "place": "國際線出境後夾層，近 A3 登機門",
+      "hours": "06:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.PEN1",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "mc.PEN1",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "PEN",
+      "terminal": "國內線",
+      "name": "Plaza Premium Lounge",
+      "place": "國內線安檢後 2 樓，安檢口對面 S14、S14A",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.PEN6",
+          "rule": "最多停留 2 小時。",
+          "window": "07:00–翌日 02:00"
+        },
+        "mc": {
+          "source": "mc.PEN6",
+          "rule": "最多停留 2 小時。",
+          "window": "05:00–23:00"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "BKI",
+      "terminal": "T1",
+      "name": "Travel Club Lounge · 國際線",
+      "place": "國際線出境及轉機區，近 B6 登機門",
+      "hours": "05:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.BKI1"
+        },
+        "mc": {
+          "source": "mc.BKI1",
+          "rule": "最多停留 4 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "BKI",
+      "terminal": "T1",
+      "name": "Travel Club Lounge · 國內線",
+      "place": "國內線安檢後，近 A10 登機門",
+      "hours": "04:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.BKI3",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "mc.BKI3",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "SGN",
+      "terminal": "國際航廈",
+      "name": "Rose Business Lounge",
+      "place": "出境後 2 樓，近 8、9 號登機門",
+      "hours": "24 小時",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "pp": {
+          "source": "sg.0",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "cmsg.0",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "餐飲、Wi-Fi"
+    },
+    {
+      "code": "SGN",
+      "terminal": "國際航廈",
+      "name": "Jasmine Halal Lounge",
+      "place": "國際線出境安檢後左轉，近 17 號登機門",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.SGN0",
+          "rule": "最多停留 3 小時。每位成人可免費攜帶 2 名未滿 5 歲兒童。"
+        },
+        "mc": {
+          "source": "mc.SGN0",
+          "rule": "最多停留 3 小時。每位成人可免費攜帶 2 名未滿 5 歲兒童。"
+        }
+      },
+      "features": "祈禱室、按摩椅、電腦"
+    },
+    {
+      "code": "HAN",
+      "terminal": "T2",
+      "name": "SH Premium Lounge Ha Noi",
+      "place": "出境證照查驗後，東側 4 樓，近 21、22 號登機門",
+      "hours": "06:30–翌日 02:00",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "pp": {
+          "source": "ha.0",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "cmhanoi.0",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "餐飲、Wi-Fi"
+    },
+    {
+      "code": "DAD",
+      "terminal": "T1",
+      "name": "SH Premium Lounge Da Nang",
+      "place": "國內線安檢後 3 樓，近 6 號登機門",
+      "hours": "04:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.DAD3",
+          "rule": "最多停留 2 小時。每位持卡人可免費攜帶 1 名未滿 2 歲兒童。"
+        },
+        "mc": {
+          "source": "mc.DAD3",
+          "rule": "最多停留 2 小時。每位持卡人可免費攜帶 1 名未滿 2 歲兒童。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "DAD",
+      "terminal": "T2",
+      "name": "CIP Orchid Lounge",
+      "place": "國際線出境後夾層，近 6、7 號登機門",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.DAD4",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "mc.DAD4",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "DAD",
+      "terminal": "T2",
+      "name": "Vanda Lounge",
+      "place": "國際線出境後夾層，近 4、5 號登機門",
+      "hours": "06:00–23:59",
+      "methods": {
+        "dp": {
+          "source": "dp.DAD",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "features": ""
+    },
+    {
+      "code": "CXR",
+      "terminal": "T2",
+      "name": "SH Premium Lounge Cam Ranh",
+      "place": "國際線出境及轉機區 2 樓，近 4、5 號登機門",
+      "hours": "08:00–翌日 03:00",
+      "methods": {
+        "pp": {
+          "source": "pp.CXR0",
+          "rule": "最多停留 3 小時。未滿 5 歲免費。"
+        },
+        "mc": {
+          "source": "mc.CXR0",
+          "rule": "最多停留 3 小時。未滿 5 歲免費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "CXR",
+      "terminal": "T2",
+      "name": "Sun Coast Lounge",
+      "place": "國際線出境後 2 樓，往 1–3 號登機門的電梯對面",
+      "hours": "08:00–翌日 02:30",
+      "methods": {
+        "pp": {
+          "source": "pp.CXR2",
+          "rule": "最多停留 3 小時。每位成人可免費攜帶 2 名未滿 5 歲兒童。",
+          "window": "週一至六 08:00–翌日 02:30"
+        },
+        "mc": {
+          "source": "mc.CXR2",
+          "rule": "最多停留 3 小時。每位成人可免費攜帶 2 名未滿 5 歲兒童。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "Priority Pass 列週日休息，Mastercard 列每日開放。週日請先確認。"
+    },
+    {
+      "code": "PQC",
+      "terminal": "國際線",
+      "name": "The SENS Leisure Lounge",
+      "place": "國際線出境後 2 樓，近 7 號登機門",
+      "hours": "05:30–23:30",
+      "methods": {
+        "pp": {
+          "source": "pp.PQC1",
+          "rule": "最多停留 3 小時。每位持卡人可免費攜帶 2 名未滿 5 歲兒童。"
+        },
+        "mc": {
+          "source": "mc.PQC1",
+          "rule": "最多停留 3 小時。每位持卡人可免費攜帶 2 名未滿 5 歲兒童。"
+        }
+      },
+      "features": "按摩椅"
+    },
+    {
+      "code": "PQC",
+      "terminal": "國內線",
+      "name": "SH Premium Lounge Phu Quoc 1",
+      "place": "國內線安檢後 2 樓，12 號登機門旁",
+      "hours": "06:00–20:00",
+      "methods": {
+        "pp": {
+          "source": "pp.PQC7",
+          "rule": "最多停留 3 小時。每位成人可免費攜帶 2 名未滿 5 歲兒童。"
+        },
+        "mc": {
+          "source": "mc.PQC7",
+          "rule": "最多停留 3 小時。每位成人可免費攜帶 2 名未滿 5 歲兒童。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "MNL",
+      "terminal": "T1",
+      "name": "PAGSS Premium Lounge",
+      "place": "國際線出境後東側指廊，2 號登機門旁",
+      "hours": "全天開放，週一、四 01:30–02:30 暫停",
+      "methods": {
+        "pp": {
+          "source": "pp.MNL0",
+          "rule": "最多停留 3 小時。最多攜伴 2 人，未滿 8 歲免費。"
+        },
+        "dp": {
+          "source": "dp.MNL0",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "features": ""
+    },
+    {
+      "code": "MNL",
+      "terminal": "T3",
+      "name": "PAGSS Lounge",
+      "place": "國際線出境後 4 樓，近 114 號登機門",
+      "hours": "00:00–15:00（方案入場時段）",
+      "methods": {
+        "pp": {
+          "source": "pp.MNL11",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "mc.MNL11",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "CEB",
+      "terminal": "T1",
+      "name": "Plaza Premium Lounge",
+      "place": "國內線安檢後 1 樓右側",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.CEB1",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "mc.CEB1",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "原館整修公告至 2026.12.21，期間改至 9 號登機門附近 Bench 店後方。請依現場指標確認。"
+    },
+    {
+      "code": "CEB",
+      "terminal": "T2",
+      "name": "Plaza Premium Lounge",
+      "place": "國際線出境後搭電梯至 1 樓，20 號登機門對面",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.CEB0",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "mc.CEB0",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "原館整修公告至 2026.12.21，期間改至 14、15 號登機門附近 Asian Kitchen 旁。請依現場指標確認。"
+    },
+    {
+      "code": "CRK",
+      "terminal": "T2",
+      "name": "Plaza Premium Lounge",
+      "place": "國際線出境後 3 樓，轉機區",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.CRK0",
+          "rule": "最多停留 2 小時。",
+          "window": "04:30–23:00"
+        },
+        "mc": {
+          "source": "mc.CRK0",
+          "rule": "最多停留 2 小時。",
+          "window": "週二、五、六 07:00–12:00，其餘日 09:00–12:00；每日另有 15:00–翌日 02:00"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "各方案公告的時段不同，請先核對所持權益。"
+    },
+    {
+      "code": "CGK",
+      "terminal": "T2F",
+      "name": "Saphire Lounge",
+      "place": "國際線由 2 樓 5 號入口進入，安檢後正對面",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.CGK0",
+          "rule": "最多停留 2 小時。",
+          "window": "05:00–20:00"
+        },
+        "mc": {
+          "source": "mc.CGK0",
+          "rule": "最多停留 2 小時。",
+          "window": "05:00–20:00"
+        },
+        "dp": {
+          "source": "dp.CGK0",
+          "rule": "最多停留 3 小時。",
+          "window": "04:00–22:00"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "CGK",
+      "terminal": "T3",
+      "name": "Saphire Plaza Premium Lounge",
+      "place": "國際線出境後 2 樓，近 6 號登機門",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.CGK1",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "mc.CGK1",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "兒童遊戲區、祈禱室、付費淋浴"
+    },
+    {
+      "code": "DPS",
+      "terminal": "國際線",
+      "name": "Concordia Lounge",
+      "place": "國際線出境後搭電梯或走樓梯到 3 樓",
+      "hours": "06:00–翌日 02:00",
+      "methods": {
+        "pp": {
+          "source": "pp.DPS2"
+        },
+        "mc": {
+          "source": "mc.DPS2"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "峇里島安寧日休館。"
+    },
+    {
+      "code": "KTI",
+      "terminal": "國際線",
+      "name": "Plaza Premium Lounge",
+      "place": "國際線管制區 3 樓 H1，轉機旅客請勿先入境",
+      "hours": "06:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.KTI0",
+          "rule": "最多停留 2 小時。不接受兒童入場。"
+        },
+        "mc": {
+          "source": "mc.KTI0",
+          "rule": "最多停留 2 小時。請穿著整齊休閒服裝。名錄列未滿 2 歲免費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "兩項方案的兒童入場規定不同，請先確認。"
+    },
+    {
+      "code": "SAI",
+      "terminal": "國際線",
+      "name": "Angkor Lounge",
+      "place": "國際線出境後 3 樓，1 號指廊西側，近 1–3 號登機門",
+      "hours": "06:00–21:00",
+      "methods": {
+        "pp": {
+          "source": "pp.SAI0",
+          "rule": "最多停留 4 小時。未滿 3 歲免費。"
+        },
+        "mc": {
+          "source": "mc.SAI0",
+          "rule": "最多停留 4 小時。未滿 3 歲免費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "DEL",
+      "terminal": "T3",
+      "name": "Encalm Lounge",
+      "place": "國際線安檢後美食街樓層，Encalm Spa 旁",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.DEL0",
+          "rule": "最多停留 2 小時。未滿 6 歲免費。"
+        },
+        "mc": {
+          "source": "mc.DEL0",
+          "rule": "最多停留 2 小時。未滿 6 歲免費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "DEL",
+      "terminal": "T3",
+      "name": "Encalm Lounge · 抵達區",
+      "place": "抵達區出口前，近美食街",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.DEL4",
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。未滿 6 歲免費。"
+        },
+        "mc": {
+          "source": "mc.DEL4",
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。未滿 6 歲免費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "BOM",
+      "terminal": "T2",
+      "name": "Adani Silver International Lounge",
+      "place": "國際線安檢後 4 樓，免稅店旁",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.BOM1",
+          "rule": "最多停留 2 小時。未滿 3 歲免費。"
+        },
+        "mc": {
+          "source": "mc.BOM1",
+          "rule": "最多停留 2 小時。未滿 3 歲免費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "KTM",
+      "terminal": "國際線",
+      "name": "Executive Lounge",
+      "place": "出境審查後、安檢前，從右側樓梯或電扶梯上 2 樓",
+      "hours": "06:00–23:00",
+      "methods": {
+        "pp": {
+          "source": "pp.KTM0",
+          "rule": "每人最多攜伴 2 人，可能另收費。"
+        },
+        "mc": {
+          "source": "mc.KTM0",
+          "rule": "每人最多攜伴 2 人，可能另收費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "CMB",
+      "terminal": "主航廈",
+      "name": "Palm Strip Lounge",
+      "place": "國際線出境安檢後，搭免稅店旁電扶梯到 1 樓，再左轉約 20 公尺",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.CMB0",
+          "rule": "最多停留 3 小時。未滿 3 歲免費。"
+        },
+        "mc": {
+          "source": "mc.CMB0",
+          "rule": "最多停留 3 小時。未滿 3 歲免費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "MLE",
+      "terminal": "國內線",
+      "name": "Moonimaa Lounge",
+      "place": "國內線航廈正門外右側，報到及安檢前",
+      "hours": "06:00–23:00",
+      "methods": {
+        "pp": {
+          "source": "pp.MLE6",
+          "rule": "最多停留 2 小時。有服裝規定。"
+        },
+        "mc": {
+          "source": "mc.MLE6",
+          "rule": "最多停留 2 小時。有服裝規定。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "國際線旅客須在報到前使用，並預留返回國際航廈的時間。"
+    },
+    {
+      "code": "MLE",
+      "terminal": "水上飛機航廈",
+      "name": "Huvandhumaa Lounge",
+      "place": "Maldivian 水上飛機航廈安檢後地面層",
+      "hours": "06:00–17:30",
+      "methods": {
+        "pp": {
+          "source": "pp.MLE1",
+          "rule": "最多停留 2 小時。未滿 3 歲免費。"
+        },
+        "mc": {
+          "source": "mc.MLE1",
+          "rule": "最多停留 2 小時。未滿 3 歲免費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "DXB",
+      "terminal": "T1",
+      "name": "SkyTeam Lounge",
+      "place": "國際線 D 指廊貴賓室樓層，美食街旁、DIH Lounge 對面",
+      "hours": "02:00–20:00（方案入場時段）",
+      "methods": {
+        "pp": {
+          "source": "pp.DXB11",
+          "rule": "最多停留 4 小時。限國際線。"
+        },
+        "mc": {
+          "source": "mc.DXB11",
+          "rule": "最多停留 4 小時。限國際線。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "DXB",
+      "terminal": "T3",
+      "name": "Marhaba Lounge",
+      "place": "A 指廊出發層西側，A2、A3 登機門之間",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.DXB0",
+          "rule": "最多停留 3 小時。限阿聯酋航空及澳洲航空共掛班號航班。"
+        },
+        "mc": {
+          "source": "mc.DXB0",
+          "rule": "最多停留 3 小時。限阿聯酋航空及澳洲航空共掛班號航班。"
+        }
+      },
+      "features": "付費淋浴，每次限 30 分鐘"
+    },
+    {
+      "code": "AUH",
+      "terminal": "A 航廈",
+      "name": "Pearl Lounge",
+      "place": "安檢後 1 樓，近 D43 登機門",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.AUH0",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "mc.AUH0",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "祈禱室",
+      "note": "齋戒月不供酒精飲品。"
+    },
+    {
+      "code": "DOH",
+      "terminal": "主航廈",
+      "name": "Al Maha Lounge (South Node)",
+      "place": "安檢後南區免稅商場 2 樓，近 A、B、C 登機區",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.DOH10",
+          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。"
+        },
+        "mc": {
+          "source": "mc.DOH10",
+          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "尖峰時段 04:00–07:00、17:00–19:00、22:00–翌日 02:00 可能限制入場。"
+    },
+    {
+      "code": "DOH",
+      "terminal": "主航廈",
+      "name": "Al Maha Lounge (North/Orchard)",
+      "place": "出境後北區 1 樓，近 C14 登機門",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.DOH0",
+          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。"
+        },
+        "mc": {
+          "source": "mc.DOH0",
+          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "DOH",
+      "terminal": "主航廈",
+      "name": "Al Maha Lounge (Southeast)",
+      "place": "出境後 1 樓，近 C1–C4 登機門",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.DOH13",
+          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。"
+        },
+        "mc": {
+          "source": "mc.DOH13",
+          "rule": "最多停留 4 小時。請穿著整齊休閒服裝。兒童須由成人陪同。客滿時可能限制入場。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "IST",
+      "terminal": "國際線",
+      "name": "IGA Lounge",
+      "place": "國際線安檢及證照查驗後，上夾層右轉",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.IST0",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "mc.IST0",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "祈禱室、電腦、撞球桌"
+    },
+    {
+      "code": "SYD",
+      "terminal": "T1",
+      "name": "Plaza Premium Lounge · 出境區",
+      "place": "國際線出境後，25、26 號登機門對面",
+      "hours": "06:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.SYD0",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "mc.SYD0",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "2026.12.17 至 12.31，每日 06:00–11:00 可能因客滿限制入場。"
+    },
+    {
+      "code": "SYD",
+      "terminal": "T1",
+      "name": "Plaza Premium Lounge · 抵達區",
+      "place": "國際線非管制區 1 樓，抵達大廳 B 區",
+      "hours": "06:00–18:00",
+      "methods": {
+        "dp": {
+          "source": "dp.SYD",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "features": ""
+    },
+    {
+      "code": "MEL",
+      "terminal": "T2",
+      "name": "Marhaba Lounge",
+      "place": "國際線出境後 3 樓，9 與 11 號登機門之間",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.MEL0",
+          "rule": "最多停留 3 小時。限國際線。",
+          "window": "05:00–23:00"
+        },
+        "mc": {
+          "source": "mc.MEL0",
+          "rule": "最多停留 3 小時。限國際線。",
+          "window": "05:00–23:00"
+        },
+        "dp": {
+          "source": "dp.MEL1",
+          "rule": "最多停留 3 小時。未滿 18 歲須由成人陪同。淋浴可能另收費。",
+          "window": "05:00–00:00"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "MEL",
+      "terminal": "T2",
+      "name": "The Centurion Lounge",
+      "place": "國際線出境安檢後，從 9A 登機門旁搭電扶梯下樓",
+      "hours": "06:00–22:00",
+      "methods": {
+        "amex": {
+          "source": "amex.MEL0",
+          "rule": "未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "餐飲、Wi-Fi"
+    },
+    {
+      "code": "BNE",
+      "terminal": "國際線",
+      "name": "Escape Lounges",
+      "place": "國際線出境後 4 樓夾層，近 81 號登機門",
+      "hours": "06:00–翌日 01:00",
+      "methods": {
+        "pp": {
+          "source": "pp.BNE0",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。不接受球衣或變裝服飾。"
+        },
+        "mc": {
+          "source": "mc.BNE0",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。不接受球衣或變裝服飾。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "營業時間可能調整，閉館前 30 分鐘停止供餐。"
+    },
+    {
+      "code": "PER",
+      "terminal": "T1",
+      "name": "International Aspire Lounge",
+      "place": "國際線管制區，沿樓梯上 2 樓出發層",
+      "hours": "04:00–翌日 02:00",
+      "methods": {
+        "pp": {
+          "source": "pp.PER1",
+          "rule": "最多停留 3 小時。限國際線及轉機旅客，未滿 12 歲須有成人陪同。請穿著整齊休閒服裝。"
+        },
+        "mc": {
+          "source": "mc.PER1",
+          "rule": "最多停留 3 小時。限國際線及轉機旅客，未滿 12 歲須有成人陪同。請穿著整齊休閒服裝。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "AKL",
+      "terminal": "國際線",
+      "name": "Strata Lounge",
+      "place": "國際線安檢後 2 樓，依 Premium Lounges 指標上電扶梯後左側",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.AKL0",
+          "rule": "最多停留 3 小時。兒童須由成人陪同。請穿著整齊休閒服裝。",
+          "window": "04:30–翌日 00:30"
+        },
+        "mc": {
+          "source": "mc.AKL0",
+          "rule": "最多停留 3 小時。兒童須由成人陪同。請穿著整齊休閒服裝。",
+          "window": "04:30–翌日 00:30"
+        },
+        "dp": {
+          "source": "dp.AKL0",
+          "rule": "最多停留 3 小時。未滿 18 歲須由成人陪同。",
+          "window": "04:30–00:00"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "CHC",
+      "terminal": "國際線",
+      "name": "Manaia Lounge",
+      "place": "國際線出境後，29 號登機門對面",
+      "hours": "週二、四、六 04:15–22:00。週一、三、五、日 04:15–18:00，另於 20:30 開放至翌日 00:30（週五至 22:00）",
+      "methods": {
+        "pp": {
+          "source": "pp.CHC0",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": ""
+    },
+    {
+      "code": "GUM",
+      "terminal": "主航廈",
+      "name": "Sagan Bisita",
+      "place": "安檢後，7 號登機門對面",
+      "hours": "23:00–翌日 17:00",
+      "methods": {
+        "pp": {
+          "source": "pp.GUM0",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "mc.GUM0",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "LHR",
+      "terminal": "T3",
+      "name": "The Centurion Lounge",
+      "place": "安檢後 A 區 2 樓",
+      "hours": "05:30–21:00",
+      "methods": {
+        "amex": {
+          "source": "axLHR.0"
+        }
+      },
+      "features": "餐飲、酒吧、淋浴",
+      "sources": [
+        "LHRtime.0"
+      ]
+    },
+    {
+      "code": "LHR",
+      "terminal": "T4",
+      "name": "Blush Lounge by Plaza Premium Group",
+      "place": "安檢後 2 樓，近 2 號登機門",
+      "hours": "週一至四 07:00–10:30，週五 07:00–22:00，週六 07:00–17:30，週日 07:00–10:30、15:30–17:30",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "pp": {
+          "source": "lh.0",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "cmlhr.0",
+          "rule": "最多停留 2 小時。限國際線及轉機旅客。"
+        }
+      },
+      "features": "餐飲、Wi-Fi"
+    },
+    {
+      "code": "LHR",
+      "terminal": "T3",
+      "name": "No1 Lounge Heathrow",
+      "place": "安檢後從 World Duty Free 左側依 Lounge F、13–22 號登機門指標上樓",
+      "hours": "05:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.LHR11",
+          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。未滿 12 歲可能限用家庭區，須有成人陪同。"
+        },
+        "mc": {
+          "source": "mc.LHR11",
+          "rule": "請穿著整齊休閒服裝。未滿 12 歲可能限用家庭區，須有成人陪同。限預定起飛前 3 小時內入場。"
+        },
+        "dp": {
+          "source": "dp.LHR0",
+          "rule": "最多停留 3 小時。香檳、調酒另計費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "尖峰時段可能限流，預約座位另計費。"
+    },
+    {
+      "code": "LHR",
+      "terminal": "T3",
+      "name": "Plaza Premium Lounge · 抵達區",
+      "place": "入境審查後地面層，計程車候車區旁",
+      "hours": "06:00–14:00",
+      "methods": {
+        "pp": {
+          "source": "pp.LHR12",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "mc.LHR12",
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "LGW",
+      "terminal": "南航廈",
+      "name": "Club Aspire Lounge",
+      "place": "安檢後上 1 樓右轉，位於 WHSmith 與 Sunglasses Boutique 之間",
+      "hours": "06:00–19:00",
+      "methods": {
+        "pp": {
+          "source": "pp.LGW0",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊，勿穿運動服。"
+        },
+        "mc": {
+          "source": "mc.LGW0",
+          "rule": "限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊，勿穿運動服。12 月 25 日休館。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "CDG",
+      "terminal": "T2E",
+      "name": "YotelAir Paris Charles de Gaulle",
+      "place": "管制區內搭接駁電車往 L 登機區，依 Instant Paris 或 YOTEL 指標前進",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.CDG0",
+          "rule": "最多停留 3 小時。限非申根出發及轉機旅客。請穿著整齊休閒服裝。"
+        },
+        "mc": {
+          "source": "mc.CDG0",
+          "rule": "最多停留 3 小時。限非申根出發及轉機旅客。請穿著整齊休閒服裝。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "K、M 登機區旅客請預留往返時間。"
+    },
+    {
+      "code": "CDG",
+      "terminal": "T1",
+      "name": "Star Alliance Lounge",
+      "place": "出境審查後依 Qatar Lounge 指標，搭電梯到 10 樓",
+      "hours": "06:00–22:00",
+      "methods": {
+        "dp": {
+          "source": "dp.CDG",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "features": "",
+      "note": "此處列龍騰方案的合作館別，航空聯盟會員資格請另查航空公司貴賓室。"
+    },
+    {
+      "code": "AMS",
+      "terminal": "出發大廳 1",
+      "name": "Aspire Lounge (No.26)",
+      "place": "安檢後依 Lounge 26 指標前進",
+      "hours": "06:00–21:00",
+      "methods": {
+        "pp": {
+          "source": "pp.AMS0",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須有成人陪同。"
+        },
+        "mc": {
+          "source": "mc.AMS0",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須有成人陪同。"
+        },
+        "dp": {
+          "source": "dp.AMS0",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。最多攜伴 3 人。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "限申根航班，M 登機區旅客無法使用。"
+    },
+    {
+      "code": "AMS",
+      "terminal": "出發大廳 2",
+      "name": "Aspire Lounge (No.41)",
+      "place": "管制區 3 樓 Panorama Deck，依 Lounge 41 指標前進",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.AMS10",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須有成人陪同。",
+          "window": "06:00–21:00"
+        },
+        "mc": {
+          "source": "mc.AMS10",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須有成人陪同。20:30 截止入場。",
+          "window": "06:00–21:00"
+        },
+        "dp": {
+          "source": "dp.AMS1",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。",
+          "window": "06:00–22:00"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "限非申根航班，M 登機區旅客無法使用。"
+    },
+    {
+      "code": "FRA",
+      "terminal": "T1",
+      "name": "LuxxLounge",
+      "place": "安檢前，B、C 報到大廳之間的夾層",
+      "hours": "06:30–21:30",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "pp": {
+          "source": "fr.0",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "cmfra.1",
+          "rule": "最多停留 3 小時。須出示當日出發登機證。"
+        }
+      },
+      "features": "餐飲、Wi-Fi",
+      "note": "轉機旅客需先離開管制區，請確認入境資格並預留再次安檢的時間。"
+    },
+    {
+      "code": "FRA",
+      "terminal": "T3",
+      "name": "Priority Lounge",
+      "place": "國際線安檢與證照查驗後 5 樓",
+      "hours": "06:15–21:15",
+      "methods": {
+        "lk": {
+          "source": "jcb.0"
+        },
+        "pp": {
+          "source": "fr3.0",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "cmfra.0",
+          "rule": "最多停留 3 小時。限國際線。"
+        }
+      },
+      "features": "餐飲、安靜區"
+    },
+    {
+      "code": "MUC",
+      "terminal": "T1",
+      "name": "Airport Lounge World",
+      "place": "非申根航班，安檢後在 Pier 搭電梯上 4 樓",
+      "hours": "05:00–21:45",
+      "methods": {
+        "pp": {
+          "source": "pp.MUC0",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。"
+        },
+        "mc": {
+          "source": "mc.MUC0",
+          "rule": "限預定起飛前 3 小時內入場。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "ZRH",
+      "terminal": "主航廈",
+      "name": "Aspire Lounge",
+      "place": "非申根 E 登機區安檢後，從 2 樓上至 3 樓，位於 E52 上方",
+      "hours": "06:00–21:00",
+      "methods": {
+        "pp": {
+          "source": "pp.ZRH0",
+          "rule": "限非申根航班，有服裝規定，未滿 6 歲免費。"
+        },
+        "mc": {
+          "source": "mc.ZRH0",
+          "rule": "限非申根航班，有服裝規定，未滿 6 歲免費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "VIE",
+      "terminal": "T1",
+      "name": "Vienna Lounge",
+      "place": "安檢後、證照查驗前 2 樓，供 C、D 登機區旅客使用",
+      "hours": "04:30–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.VIE0",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "mc.VIE0",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "申根、非申根及轉機旅客均可。F、G 登機區旅客須預留搭乘接駁車的時間。"
+    },
+    {
+      "code": "FCO",
+      "terminal": "T3",
+      "name": "Plaza Premium Lounge",
+      "place": "出境安檢後 E 區上層",
+      "hours": "05:00–22:30",
+      "methods": {
+        "pp": {
+          "source": "pp.FCO0",
+          "rule": "最多停留 2 小時。限非申根航班。本人及同行者均須出示已確認的當日登機證。"
+        },
+        "mc": {
+          "source": "mc.FCO0",
+          "rule": "最多停留 2 小時。限非申根航班。本人及同行者均須出示已確認的當日登機證。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "MXP",
+      "terminal": "T1",
+      "name": "Pergolesi Classic Lounge",
+      "place": "非申根出發區中央衛星廳，近 B 登機區",
+      "hours": "06:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.MXP1",
+          "rule": "最多停留 2 小時。限非申根航班。"
+        },
+        "mc": {
+          "source": "mc.MXP1",
+          "rule": "最多停留 2 小時。限非申根航班。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "MAD",
+      "terminal": "T1",
+      "name": "Cibeles",
+      "place": "非申根出境後 2 樓，B26 與 B29 登機門之間",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.MAD1",
+          "rule": "最多停留 3 小時。限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。"
+        },
+        "mc": {
+          "source": "mc.MAD1",
+          "rule": "限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "BCN",
+      "terminal": "T1",
+      "name": "Sala VIP Pau Casals",
+      "place": "安檢後下樓至 Sky Center 右轉，依 VIP 指標上樓",
+      "hours": "04:30 起，關門時間依入場方案",
+      "methods": {
+        "pp": {
+          "source": "pp.BCN0",
+          "rule": "最多停留 3 小時。限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。",
+          "window": "04:30–23:30"
+        },
+        "mc": {
+          "source": "mc.BCN0",
+          "rule": "限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。",
+          "window": "04:30 至末班機"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "限 T1 申根及國內線航班。"
+    },
+    {
+      "code": "BCN",
+      "terminal": "T1",
+      "name": "Sala VIP Miro",
+      "place": "安檢與證照查驗後往 D 區，從 Burger King 前樓梯或電梯下樓",
+      "hours": "06:00–21:00",
+      "methods": {
+        "pp": {
+          "source": "pp.BCN10",
+          "rule": "最多停留 3 小時。限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。"
+        },
+        "mc": {
+          "source": "mc.BCN10",
+          "rule": "限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "限 T1 非申根洲際航班。"
+    },
+    {
+      "code": "LIS",
+      "terminal": "T1",
+      "name": "ANA Lounge",
+      "place": "安檢後、護照查驗前 6 樓，近 22 號登機門",
+      "hours": "04:00–23:00",
+      "methods": {
+        "pp": {
+          "source": "pp.LIS0",
+          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。"
+        },
+        "mc": {
+          "source": "mc.LIS0",
+          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "申根及非申根旅客均可。"
+    },
+    {
+      "code": "ATH",
+      "terminal": "A 廳",
+      "name": "Skyserv Aristotle Onassis Lounge",
+      "place": "非申根出境安檢後 2 樓，經免稅店往 A7 登機門",
+      "hours": "05:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.ATH0",
+          "rule": "最多停留 4 小時。有服裝規定。兒童須由成人陪同。"
+        },
+        "mc": {
+          "source": "mc.ATH0",
+          "rule": "最多停留 4 小時。有服裝規定。兒童須由成人陪同。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "限非申根國際線。B 廳及衛星航廈出發旅客無法使用。"
+    },
+    {
+      "code": "BUD",
+      "terminal": "T2",
+      "name": "SkyCourt Lounge",
+      "place": "管制區 2A 與 2B 之間，SkyCourt 美食街夾層",
+      "hours": "04:30–21:00",
+      "methods": {
+        "pp": {
+          "source": "pp.BUD0",
+          "rule": "最多停留 2 小時。兒童須由成人陪同。"
+        },
+        "mc": {
+          "source": "mc.BUD0",
+          "rule": "最多停留 2 小時。兒童須由成人陪同。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "CPH",
+      "terminal": "T3",
+      "name": "Pearl Lounge",
+      "place": "非申根 C 指廊，近 C26 登機門",
+      "hours": "07:30–20:00",
+      "methods": {
+        "pp": {
+          "source": "pp.CPH0",
+          "rule": "最多停留 2 小時。未滿 3 歲免費僅適用於持卡人及登記同行者本人的子女。"
+        },
+        "mc": {
+          "source": "mc.CPH0",
+          "rule": "最多停留 2 小時。未滿 3 歲免費僅適用於持卡人及登記同行者本人的子女。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "12:00–16:00 可能因客滿限制入場。"
+    },
+    {
+      "code": "HEL",
+      "terminal": "主航廈",
+      "name": "Plaza Premium Lounge",
+      "place": "非申根出境區夾層，34 與 40 號登機門之間",
+      "hours": "週一至六 06:00–00:00，週日 10:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.HEL0",
+          "rule": "本人及同行者均須出示已確認的當日登機證。"
+        },
+        "mc": {
+          "source": "mc.HEL0",
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "HNL",
+      "terminal": "T2",
+      "name": "IASS Hawaii Lounge",
+      "place": "安檢後往中央指廊 Garden Court，搭電梯或走樓梯至地面層",
+      "hours": "07:30–18:00",
+      "methods": {
+        "jp": {
+          "source": "jcb.0"
+        },
+        "pp": {
+          "source": "iphnl.0"
+        },
+        "mc": {
+          "source": "cmhn.0"
+        }
+      },
+      "features": "無酒精飲料、Wi-Fi，不供餐",
+      "sources": [
+        "jp69"
+      ]
+    },
+    {
+      "code": "LAX",
+      "terminal": "B 航廈",
+      "name": "The Centurion Lounge",
+      "place": "國際航廈安檢後，從 4 樓搭電梯至 2 樓",
+      "hours": "06:00–22:00",
+      "methods": {
+        "amex": {
+          "source": "axLAX.0"
+        }
+      },
+      "features": "餐飲、酒吧、淋浴",
+      "sources": [
+        "LAXtime.1"
+      ]
+    },
+    {
+      "code": "LAX",
+      "terminal": "B 航廈",
+      "name": "Virgin Atlantic Clubhouse",
+      "place": "Tom Bradley 國際航廈安檢後，搭中庭鐘塔旁電梯至 6 樓",
+      "hours": "08:00–22:30",
+      "methods": {
+        "pp": {
+          "source": "pp.LAX1",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。"
+        },
+        "mc": {
+          "source": "mc.LAX1",
+          "rule": "限預定起飛前 3 小時內入場。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "使用權益仍須現場另付每人 US$35，同行者亦同。12:00–22:30 可能限制入場。"
+    },
+    {
+      "code": "SFO",
+      "terminal": "T2",
+      "name": "The Centurion Lounge",
+      "place": "安檢後 2 樓，D 登機區",
+      "hours": "05:00–23:00",
+      "methods": {
+        "amex": {
+          "source": "axSFO.1"
+        }
+      },
+      "features": "餐飲、酒吧",
+      "note": "施工期間請依機場最新指標前往。",
+      "sources": [
+        "sfocl.0"
+      ]
+    },
+    {
+      "code": "SFO",
+      "terminal": "T1",
+      "name": "The Club SFO",
+      "place": "安檢後往 B 登機區，近 B4 登機門右側",
+      "hours": "04:30–23:30",
+      "methods": {
+        "pp": {
+          "source": "pp.SFO0",
+          "rule": "最多停留 2.5 小時。限預定起飛前 2.5 小時內入場。未滿 18 歲須由成人陪同。"
+        },
+        "mc": {
+          "source": "mc.SFO0",
+          "rule": "限預定起飛前 2.5 小時內入場。未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "國際航廈 A 區安檢後可步行前往，淋浴另計費。"
+    },
+    {
+      "code": "SJC",
+      "terminal": "A 航廈",
+      "name": "The Club SJC A15",
+      "place": "安檢後 3 樓，15 號登機門對面",
+      "hours": "05:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.SJC0",
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+        },
+        "mc": {
+          "source": "mc.SJC0",
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "ONT",
+      "terminal": "T4",
+      "name": "Aspire Lounge",
+      "place": "國內線安檢後左轉，2 樓 410、411 號登機門之間",
+      "hours": "週一、三、五、六 04:00–23:00，週二、四、日 04:00–18:00",
+      "methods": {
+        "pp": {
+          "source": "pp.ONT0",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "mc.ONT0",
+          "rule": "最多停留 3 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "SEA",
+      "terminal": "A 指廊",
+      "name": "The Club SEA",
+      "place": "安檢後，A11 登機門對面，可搭航廈電車前往",
+      "hours": "05:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.SEA10",
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+        },
+        "mc": {
+          "source": "mc.SEA10",
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "SEA",
+      "terminal": "南衛星廳",
+      "name": "The Club SEA",
+      "place": "安檢後 S9 登機門上方，搭電梯至夾層",
+      "hours": "06:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.SEA0",
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+        },
+        "mc": {
+          "source": "mc.SEA0",
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "SEA",
+      "terminal": "中央航廈",
+      "name": "The Centurion Lounge",
+      "place": "中央航廈美食街上方夾層，依電梯指標前往",
+      "hours": "05:00–22:00",
+      "methods": {
+        "amex": {
+          "source": "amex.SEA0",
+          "rule": "未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、淋浴"
+    },
+    {
+      "code": "JFK",
+      "terminal": "T4",
+      "name": "The Centurion Lounge",
+      "place": "安檢後左轉，位於 4 樓",
+      "hours": "05:00–22:00",
+      "methods": {
+        "amex": {
+          "source": "axJFK.0"
+        }
+      },
+      "features": "餐飲、酒吧、淋浴",
+      "sources": [
+        "JFKtime.0"
+      ]
+    },
+    {
+      "code": "LGA",
+      "terminal": "B 航廈",
+      "name": "The Centurion Lounge",
+      "place": "4 樓，近東側指廊人行天橋入口",
+      "hours": "05:00–22:00，週六至 21:00",
+      "methods": {
+        "amex": {
+          "source": "amex.LGA1",
+          "rule": "未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、淋浴"
+    },
+    {
+      "code": "BOS",
+      "terminal": "C 航廈",
+      "name": "The Lounge",
+      "place": "安檢後 1 樓，C19 登機門對面",
+      "hours": "06:00–22:00，週一、三、六至 22:30",
+      "methods": {
+        "pp": {
+          "source": "pp.BOS0",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+        },
+        "mc": {
+          "source": "mc.BOS0",
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "40–42 號登機門無法前往。14:30–20:00 可能限制入場。"
+    },
+    {
+      "code": "IAD",
+      "terminal": "A 指廊",
+      "name": "Air France - KLM Lounge",
+      "place": "安檢後 A22 登機門對面，其他指廊可搭電車前往",
+      "hours": "07:30–21:00",
+      "methods": {
+        "pp": {
+          "source": "pp.IAD1",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。本人及同行者均須出示已確認的當日登機證。"
+        },
+        "mc": {
+          "source": "mc.IAD1",
+          "rule": "限預定起飛前 3 小時內入場。本人及同行者均須出示已確認的當日登機證。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "每日 15:00–20:00 不接受此兩項方案入場，其他時段亦可能限流。"
+    },
+    {
+      "code": "DCA",
+      "terminal": "T2",
+      "name": "The Centurion Lounge",
+      "place": "2 樓南安檢站後，服務台對面",
+      "hours": "05:00–21:00，週六至 19:00",
+      "methods": {
+        "amex": {
+          "source": "amex.DCA1",
+          "rule": "未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、淋浴"
+    },
+    {
+      "code": "ORD",
+      "terminal": "T5",
+      "name": "Wingtips Lounge Chicago",
+      "place": "安檢後，近 M19 登機門",
+      "hours": "09:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.ORD2",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。"
+        },
+        "mc": {
+          "source": "mc.ORD2",
+          "rule": "限預定起飛前 3 小時內入場。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "ATL",
+      "terminal": "F 指廊",
+      "name": "The Club ATL",
+      "place": "安檢後夾層，禮拜堂旁",
+      "hours": "06:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.ATL0",
+          "rule": "最多停留 2.5 小時。限預定起飛前 2.5 小時內入場。未滿 18 歲須由成人陪同。"
+        },
+        "mc": {
+          "source": "mc.ATL0",
+          "rule": "限預定起飛前 2.5 小時內入場。未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "13:00–22:00 可能限制入場。"
+    },
+    {
+      "code": "ATL",
+      "terminal": "E 指廊",
+      "name": "The Centurion Lounge",
+      "place": "近 E11 登機門",
+      "hours": "06:00–23:00",
+      "methods": {
+        "amex": {
+          "source": "amex.ATL1",
+          "rule": "未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、淋浴"
+    },
+    {
+      "code": "MIA",
+      "terminal": "D、E 指廊",
+      "name": "Turkish Airlines Lounge",
+      "place": "E 指廊安檢後 2 樓，電扶梯左側。D 指廊可經連通道前往",
+      "hours": "05:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.MIA0",
+          "rule": "最多停留 3 小時。入場須穿著上衣及鞋子。"
+        },
+        "mc": {
+          "source": "mc.MIA0",
+          "rule": "最多停留 3 小時。入場須穿著上衣及鞋子。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "MIA",
+      "terminal": "北航廈",
+      "name": "The Centurion Lounge",
+      "place": "北航廈 4 樓，D14 登機門對面",
+      "hours": "05:00–22:00",
+      "methods": {
+        "amex": {
+          "source": "amex.MIA1",
+          "rule": "未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、淋浴"
+    },
+    {
+      "code": "DFW",
+      "terminal": "D 航廈",
+      "name": "The Club DFW",
+      "place": "安檢後夾層，近 D27 登機門",
+      "hours": "04:00–22:30",
+      "methods": {
+        "pp": {
+          "source": "pp.DFW0",
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+        },
+        "mc": {
+          "source": "mc.DFW0",
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "其他航廈旅客可搭 Skylink 前往，請預留往返時間。"
+    },
+    {
+      "code": "DFW",
+      "terminal": "D 航廈",
+      "name": "The Centurion Lounge",
+      "place": "D12 登機門對面",
+      "hours": "05:30–22:00",
+      "methods": {
+        "amex": {
+          "source": "amex.DFW0",
+          "rule": "未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、淋浴"
+    },
+    {
+      "code": "IAH",
+      "terminal": "D 航廈",
+      "name": "KLM Crown Lounge",
+      "place": "安檢後近 D16 登機門",
+      "hours": "06:00–21:00",
+      "methods": {
+        "pp": {
+          "source": "pp.IAH1",
+          "rule": "最多停留 3 小時。兒童須由成人陪同。"
+        },
+        "mc": {
+          "source": "mc.IAH1",
+          "rule": "最多停留 3 小時。兒童須由成人陪同。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "12:30–21:00 可能限制入場，營業時間隨航班調整。"
+    },
+    {
+      "code": "IAH",
+      "terminal": "D 航廈",
+      "name": "The Centurion Lounge",
+      "place": "近 D6 登機門，搭電梯至入口",
+      "hours": "06:00–21:30",
+      "methods": {
+        "amex": {
+          "source": "amex.IAH1",
+          "rule": "未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、淋浴",
+      "warning": "擴建期間座位及設施有限，可能臨時閉館。"
+    },
+    {
+      "code": "DEN",
+      "terminal": "C 指廊",
+      "name": "The Centurion Lounge",
+      "place": "C46、C48 登機門之間，搭電扶梯上夾層",
+      "hours": "05:00–22:00",
+      "methods": {
+        "amex": {
+          "source": "amex.DEN0",
+          "rule": "未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、淋浴"
+    },
+    {
+      "code": "PHX",
+      "terminal": "T3",
+      "name": "Escape Lounges",
+      "place": "安檢後 E 與 F 登機區之間",
+      "hours": "04:30–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.PHX0",
+          "rule": "限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊休閒服裝。"
+        },
+        "mc": {
+          "source": "mc.PHX0",
+          "rule": "限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊休閒服裝。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "SLC",
+      "terminal": "B 指廊",
+      "name": "The Centurion Lounge",
+      "place": "近 B31 登機門",
+      "hours": "04:45–23:15",
+      "methods": {
+        "amex": {
+          "source": "amex.SLC1",
+          "rule": "未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、淋浴"
+    },
+    {
+      "code": "LAS",
+      "terminal": "T3",
+      "name": "The Club LAS",
+      "place": "安檢後 E2 登機門對面",
+      "hours": "05:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.LAS0",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+        },
+        "mc": {
+          "source": "mc.LAS0",
+          "rule": "限預定起飛前 3 小時內入場。未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "16:00–22:00 可能因客滿限制入場。"
+    },
+    {
+      "code": "LAS",
+      "terminal": "D 指廊",
+      "name": "The Centurion Lounge",
+      "place": "D1 登機門對面",
+      "hours": "05:00–23:00",
+      "methods": {
+        "amex": {
+          "source": "amex.LAS1",
+          "rule": "未滿 18 歲須由成人陪同。"
+        }
+      },
+      "features": "餐飲、Wi-Fi、淋浴"
+    },
+    {
+      "code": "YVR",
+      "terminal": "國際線",
+      "name": "Plaza Premium Lounge (International Departures)",
+      "place": "國際線出境後 D 指廊 4 樓，D67 與 D68 登機門之間",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.YVR0",
+          "rule": "最多停留 2 小時。",
+          "window": "06:30–翌日 01:00"
+        },
+        "mc": {
+          "source": "mc.YVR0",
+          "rule": "最多停留 2 小時。",
+          "window": "06:30–翌日 01:00"
+        },
+        "dp": {
+          "source": "dp.YVR0",
+          "rule": "最多停留 2 小時。",
+          "window": "06:30–翌日 01:30"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "YYZ",
+      "terminal": "T3",
+      "name": "Plaza Premium Lounge (International Departures)",
+      "place": "國際線安檢後於 C32 搭電梯至 AT 轉機層",
+      "hours": "05:30 起，關門時間依方案",
+      "methods": {
+        "pp": {
+          "source": "pp.YYZ0",
+          "rule": "最多停留 2 小時。加拿大國內線及赴美旅客無法使用。",
+          "window": "05:30–00:00"
+        },
+        "mc": {
+          "source": "mc.YYZ0",
+          "rule": "最多停留 2 小時。加拿大國內線及赴美旅客無法使用。",
+          "window": "05:30–翌日 01:00"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "YUL",
+      "terminal": "主航廈",
+      "name": "Air France Lounge",
+      "place": "國際線出境後，近 57 號登機門",
+      "hours": "04:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.YUL1",
+          "rule": "最多停留 2 小時。"
+        },
+        "mc": {
+          "source": "mc.YUL1",
+          "rule": "最多停留 2 小時。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "warning": "法航、荷航旅客優先。15:30–18:30 僅限符合資格的法航及荷航旅客。"
+    },
+    {
+      "code": "MEX",
+      "terminal": "T1",
+      "name": "The Lounge Mexico by Global Lounge Network",
+      "place": "安檢後經 J 入口及免稅店，31 號登機門旁",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.MEX0",
+          "rule": "最多停留 4 小時。限 T1 出發旅客，每位持卡人可免費攜帶 1 名未滿 12 歲兒童。"
+        },
+        "mc": {
+          "source": "mc.MEX0",
+          "rule": "最多停留 4 小時。限 T1 出發旅客，每位持卡人可免費攜帶 1 名未滿 12 歲兒童。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "GRU",
+      "terminal": "T3",
+      "name": "W Premium Lounge - The Pier",
+      "place": "國際線安檢後，指廊末端右側登機門附近",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.GRU1",
+          "rule": "最多停留 3 小時。限國際線，可能因客滿限制入場。"
+        },
+        "mc": {
+          "source": "mc.GRU1",
+          "rule": "最多停留 3 小時。限國際線，可能因客滿限制入場。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "CAI",
+      "terminal": "T3",
+      "name": "CAC Lounge by Plaza Premium Lounge & EAS",
+      "place": "國際線出境安檢後 3 樓 E 區",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.CAI0",
+          "rule": "最多停留 2 小時。限國際線。"
+        },
+        "mc": {
+          "source": "mc.CAI0",
+          "rule": "最多停留 2 小時。限國際線。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "JNB",
+      "terminal": "A 航廈",
+      "name": "Bidvest Premier Lounge",
+      "place": "國際線出境後至免稅區盡頭，在 Out of Africa 店前搭電扶梯至夾層右側",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.JNB0",
+          "rule": "最多停留 4 小時。限預定起飛前 4 小時內入場，提早入場須另付費。"
+        },
+        "mc": {
+          "source": "mc.JNB0",
+          "rule": "限預定起飛前 4 小時內入場，提早入場須另付費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "note": "整修期間維持開放，可能因座位有限管制入場。"
+    },
+    {
+      "code": "CPT",
+      "terminal": "國際線",
+      "name": "CPT Premier Lounge",
+      "place": "國際線證照查驗後的出發大廳",
+      "hours": "週一至五 05:30–23:30，週六、日 06:00–23:30",
+      "methods": {
+        "pp": {
+          "source": "pp.CPT0",
+          "rule": "限預定起飛前 4 小時內入場，提早入場須另付費。"
+        },
+        "mc": {
+          "source": "mc.CPT0",
+          "rule": "限預定起飛前 4 小時內入場，提早入場須另付費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi"
     }
   ]
 };

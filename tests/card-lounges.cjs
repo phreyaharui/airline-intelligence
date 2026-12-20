@@ -70,6 +70,37 @@ assert.equal(find('HNL','','','日本').length,0);
 assert.equal(find('','jp').length,48);
 assert.equal(find('','lk').length,18);
 assert.equal(find('','','','LoungeKey','2027-01-01').length,find('','mc').length);
-assert.equal(find('ICN','mc').length,4);
-assert.equal(find('ICN').length,4);
+assert.equal(find('ICN','mc','T1').length,4);
+assert.equal(find('ICN','mc','T2').length,3);
 assert.equal(find('HKG','mc','','60')[0].room.methods.mc.window,'08:00–翌日 01:00');
+
+// Region menus must be complete and must not offer duplicate or empty airports.
+const airports=Object.keys(guide.airports);
+assert.deepEqual(Object.values(guide.regions).flat().join(','),airports.join(','));
+for(const code of airports){
+  assert.match(code,/^[A-Z]{3}$/);
+  assert.ok(find(code).length,code);
+}
+assert.equal(find('KHH','pp').length,0);
+assert.equal(find('KHH','dp')[0].room.name.includes('南苑'),true);
+assert.match(find('KHH','dp')[0].room.hours,/20:30/);
+assert.equal(find('','','','高雄 龍騰')[0].room.code,'KHH');
+assert.equal(find('GMP','dp')[0].room.methods.dp.window,'06:30–19:30');
+assert.match(find('GMP','pp')[0].room.methods.pp.rule,/5 小時/);
+assert.equal(find('ICN','pp','T2').length,3);
+assert.equal(find('DAD','dp','T2').length,1);
+assert.equal(find('DAD','pp','T1').length,1);
+assert.equal(find('SYD','dp','T1')[0].room.name.includes('抵達'),true);
+assert.equal(find('SYD','mc','T1')[0].room.name.includes('出境'),true);
+assert.equal(find('AMS','pp','出發大廳 2').length,1);
+assert.match(find('LAX','pp')[0].room.warning,/35/);
+assert.equal(find('SEA','amex').length,1);
+assert.equal(find('LGA','amex','B 航廈').length,1);
+assert.equal(find('','','','ＣＤＧ 龍騰')[0].room.code,'CDG');
+assert.equal(find('','','','Dubai PP').length,2);
+for(const code of airports){
+  assert.equal(find('','','',code.toLowerCase()).length,find(code).length,code);
+}
+assert.equal(find('SGN','','國際航廈').length,find('SGN').length);
+assert.equal(find('LAX','','B 航廈').length,find('LAX').length);
+assert.equal(find('GUM','mc')[0].room.hours,'23:00–翌日 17:00');
