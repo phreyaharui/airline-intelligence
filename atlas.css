@@ -881,11 +881,16 @@ body:has(#filterSheet[open]){overflow:hidden}
 #showResults{flex:1;background:var(--blue);color:white;border-radius:12px}
 #resetFilter{color:#3b577a}
 .partnerFold{border-radius:10px;background:#eff8f7;color:#125b55;overflow:hidden;margin:8px 0 12px}
-.list>.partnerFold{margin:0 12px 10px}
+.list>.partnerFold{margin:0 23px 12px 82px}
+@media(max-width:1100px){.list>.partnerFold{margin-inline:78px 18px}}
+@media(max-width:660px){.list>.partnerFold{margin:0 12px 10px}}
 .partnerFold+.entry{border-top:1px solid var(--line)}
 .partnerFold>summary,.sourceFold>summary{min-height:44px;display:flex;align-items:center;gap:9px;padding:8px 12px;line-height:1.45;font-size:.9rem;font-weight:600}
 .partnerFold>summary .down,.sourceFold>summary .down{width:16px;margin-left:auto}
 .partnerFold>summary:focus-visible{outline-offset:-3px}
+.loyalty .partnerFold{margin:12px 0 16px;border-bottom:0}
+.loyalty .partnerFold>summary,.loyalty .partnerFold[open]>summary{padding:8px 12px;min-height:44px;font-size:.9rem;color:#125b55}
+.partnerFold>summary:is(:hover,:focus-visible){background:#e2f1ef;color:#085e56}
 .partnerFold .earnInline,.partnerFold .creditDetails{margin:0 0 6px;grid-template-columns:1fr}
 .partnerFold .earnCaption{padding:4px 12px;font-weight:500;min-height:36px}
 .partnerFold .creditDetails>summary{font-size:.91rem;line-height:1.55;min-height:44px;justify-content:space-between}
@@ -956,7 +961,5 @@ body:has(#filterSheet[open]){overflow:hidden}
 }
 @media(max-width:660px){
  #detail:has(.profileDock .tabs){height:95dvh}
- .loyalty .partnerFold{margin:12px 0 16px;border-bottom:0}
- .loyalty .partnerFold>summary,.loyalty .partnerFold[open]>summary{padding:8px 12px;min-height:44px;font-size:.9rem;color:#125b55}
  .loyalty .program{margin:8px 0 12px}
 }

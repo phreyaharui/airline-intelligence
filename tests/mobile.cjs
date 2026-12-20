@@ -106,6 +106,38 @@ async function test() {
     assert.ok(await el('#menu').isVisible());
     assert.ok(await el('#country').isVisible());
     assert.ok(!await el('#filterButton').isVisible());
+    // Partner previews start closed on desktop too. Opening one must not
+    // trigger the carrier dialog or hide an explicit partner search.
+    assert.ok(await page.locator('.list>.partnerFold').count()>0);
+    assert.equal(await page.locator('.list>.partnerFold[open],.list>.earnInline').count(),0);
+    await page.fill('#search','NH');
+    const fold = el('.list>.partnerFold');
+    const toggle = fold.locator(':scope>summary');
+    const choice = fold.locator('.earnChoice').first();
+    assert.match(await toggle.innerText(),/含跨聯盟/);
+    assert.ok(!await choice.isVisible());
+    await toggle.press('Enter');
+    assert.ok(await choice.isVisible());
+    await choice.locator('summary').click();
+    assert.ok(await choice.locator('.earnTerms a').first().isVisible());
+    assert.ok(!await el('#detail').isVisible());
+    await toggle.click();
+    assert.ok(!await choice.isVisible());
+    await page.click('.list [data-code="NH"]');
+    for(const index of [4,0]){
+      await page.click('[data-index="'+index+'"]');
+      const detail = el('#panel'+index+' .partnerFold');
+      assert.ok(await detail.isVisible());
+      assert.ok(!await detail.locator('.earnChoice').first().isVisible());
+      await detail.locator(':scope>summary').click();
+      assert.ok(await detail.locator('.earnChoice').first().isVisible());
+    }
+    await page.click('#close');
+    await page.click('#topics [data-topic="0"]');
+    assert.ok(!await choice.isVisible());
+    await page.click('[data-memberview="cross"]');
+    assert.ok(await el('.creditEntry .creditLine').isVisible());
+    console.log('PASS desktop partner disclosures and direct search');
     await page.goto(base+'awards/');
     assert.ok(await el('#picker').isVisible());
     assert.ok(!await el('#open').isVisible());

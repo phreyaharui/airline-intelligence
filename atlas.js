@@ -579,7 +579,9 @@ function incomingCredit(a,show=false){
 function creditDetails(a,show=false,includeIncoming=true){
  const content=creditPreview(a,show)+(includeIncoming?incomingCredit(a,show):'');
  const choices=creditByFlight.get(a.id);
- if(!compact?.matches||show||!choices?.length)return content;
+ // Keep explicit partner searches expanded. In a regular list or profile
+ // use a single disclosure per carrier at every viewport size.
+ if(show||!choices?.length)return content;
  const count=new Set(choices.map(r=>creditPrograms[r.to])).size;
  const cross=choices.some(r=>creditKind(r)==='跨聯盟');
  const label=cross?'含跨聯盟':'夥伴累積';
