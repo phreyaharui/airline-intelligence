@@ -2,7 +2,7 @@
 // Each summary lists the route or fare, carry-on amount and qualification, then checked amount and qualification.
 // Lounge rows list the qualifying status or fare, access conditions and guest policy. Unspecified guest limits are not zero.
 // memberBags rows hold the status, one value per column, then an optional qualifier. + means additional, 共 includes the ticket.
-// pieceNote describes the extra bag limit. pieceLabel qualifies only +N 件 cells without an explicit weight.
+// Store additional pieces as +N 件 only. Keep all per-piece limits and exceptions in pieceNote, including cabin-specific rules.
 const travel = {
   "BR": {
     "scope": "長榮自營國際線 · 一般個人機票",
@@ -71,18 +71,18 @@ const travel = {
         ],
         [
           "銀卡",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ],
         [
           "金卡",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ],
         [
           "鑽石卡",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ]
       ],
       "pieceNote": "依訂位艙等。經濟艙、豪經艙每件 23 kg，商務艙系列每件 32 kg。",
@@ -259,19 +259,19 @@ const travel = {
       "rows": [
         [
           "Bronze",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Platinum",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Diamond",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Super Flyers Card",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "國際線依艙等。經濟艙、豪經艙每件 23 kg，商務艙、頭等艙加 1 件 32 kg。",
@@ -414,7 +414,7 @@ const travel = {
     ],
     "checked": "台灣往返新加坡按總重計。出發地或目的地在美國或加拿大時按件計，每件有獨立重量上限。",
     "memberBags": {
-      "scope": "新航自營經濟艙 · 美加線計件，其他航線計重",
+      "scope": "新航自營航班 · 美加線計件，其他航線計重（計重欄以經濟艙為例）",
       "columns": [
         "計重制",
         "計件制"
@@ -423,40 +423,40 @@ const travel = {
         [
           "KrisFlyer 菁英銀卡",
           "+10 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "KrisFlyer 菁英金卡",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "星空聯盟金卡",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "PPS Club",
           "+25 kg",
-          "+2 件 × 23 kg",
+          "+2 件",
           "Lite、Value"
         ],
         [
           "PPS Club",
           "+30 kg",
-          "+2 件 × 23 kg",
+          "+2 件",
           "Standard、Flexi"
         ],
         [
           "Solitaire PPS Club",
           "+25 kg",
-          "+2 件 × 23 kg",
+          "+2 件",
           "Lite、Value"
         ],
         [
           "Solitaire PPS Club",
           "+30 kg",
-          "+2 件 × 23 kg",
+          "+2 件",
           "Standard、Flexi"
         ]
       ],
@@ -567,19 +567,19 @@ const travel = {
       "rows": [
         [
           "Silver",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Gold",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Platinum",
-          "+2 件 × 23 kg"
+          "+2 件"
         ],
         [
           "星空聯盟金卡",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "銀卡各艙等均為 23 kg。金卡（含星盟金卡）及白金卡搭豪經艙 Plus、商務艙或頭等艙每件 32 kg，其他艙等每件 23 kg。",
@@ -872,21 +872,21 @@ const travel = {
         ],
         [
           "金卡",
-          "+1 件 × 23 kg",
-          "+1 件 × 28 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件",
+          "+1 件"
         ],
         [
           "翡翠卡",
-          "+1 件 × 23 kg",
-          "+1 件 × 28 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件",
+          "+1 件"
         ],
         [
           "晶鑽卡",
-          "+2 件 × 23 kg",
-          "+2 件 × 28 kg",
-          "+2 件 × 32 kg"
+          "+2 件",
+          "+2 件",
+          "+2 件"
         ]
       ],
       "pieceNote": "依搭乘艙等。經濟艙 23 kg、豪經艙 28 kg、商務艙 32 kg。",
@@ -1041,19 +1041,19 @@ const travel = {
       "rows": [
         [
           "Silver",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Gold",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Platinum",
-          "+2 件 × 23 kg"
+          "+2 件"
         ],
         [
           "Ultimate",
-          "+2 件 × 23 kg"
+          "+2 件"
         ]
       ],
       "pieceNote": "依搭乘艙等。經濟艙、豪經艙每件 23 kg，商務艙每件 32 kg。",
@@ -1148,19 +1148,19 @@ const travel = {
       "rows": [
         [
           "Silver",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Gold",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Platinum",
-          "+2 件 × 23 kg"
+          "+2 件"
         ],
         [
           "Ultimate",
-          "+2 件 × 23 kg"
+          "+2 件"
         ]
       ],
       "pieceNote": "依搭乘艙等。經濟艙、豪經艙每件 23 kg，商務艙每件 32 kg。",
@@ -1361,19 +1361,19 @@ const travel = {
         ],
         [
           "Titanium",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Gold",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Platinum",
-          "+2 件 × 23 kg"
+          "+2 件"
         ],
         [
           "Million Miler",
-          "+2 件 × 23 kg"
+          "+2 件"
         ]
       ],
       "pieceNote": "各卡級加贈件數不同，額外行李一律每件 23 kg。",
@@ -1478,22 +1478,22 @@ const travel = {
         ],
         [
           "金卡",
-          "+1 件 × 23 kg",
+          "+1 件",
           "手提共 10 kg"
         ],
         [
           "鑽石卡",
-          "+1 件 × 23 kg",
+          "+1 件",
           "手提共 15 kg"
         ],
         [
           "寰宇一家 Sapphire",
-          "+1 件 × 23 kg",
+          "+1 件",
           "限符合資格的票種"
         ],
         [
           "寰宇一家 Emerald",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "台港線金卡、鑽石卡及寰宇一家 Emerald 依艙等與票種。經濟艙、豪經艙每件 23 kg，商務艙、頭等艙每件 32 kg。Sapphire 適用票種限 23 kg。",
@@ -2087,18 +2087,18 @@ const travel = {
         ],
         [
           "ADVENTURER",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ],
         [
           "EXPLORER",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ],
         [
           "INSIGHTER",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ]
       ],
       "pieceNote": "按艙等查每件上限。經濟艙、豪經艙 23 kg，商務艙、頭等艙 32 kg。",
@@ -2253,12 +2253,12 @@ const travel = {
         [
           "Gold",
           "+16 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Platinum",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "金卡、白金卡搭經濟艙或豪經艙加 1 件 23 kg。全程搭商務艙或頭等艙則加 1 件 32 kg。",
@@ -3194,15 +3194,15 @@ const travel = {
         ],
         [
           "Gold",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Platinum",
-          "+2 件 × 23 kg"
+          "+2 件"
         ],
         [
           "星空聯盟金卡",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "依訂位艙等。經濟艙每件 23 kg，金卡及星盟金卡搭商務艙加 1 件 32 kg。",
@@ -3303,7 +3303,7 @@ const travel = {
       "rows": [
         [
           "25K",
-          "+1 件 × 23 kg",
+          "+1 件",
           "合計最多 2 件"
         ],
         [
@@ -3408,27 +3408,27 @@ const travel = {
         [
           "銀卡",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "金卡",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "白金卡",
           "+30 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "終身白金卡",
           "+30 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "其他星盟金卡",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "鳳凰知音銀卡以上依艙等。經濟艙、豪經艙每件 23 kg，商務艙、頭等艙每件 32 kg。其他星盟金卡各艙等均為 23 kg。",
@@ -3527,12 +3527,12 @@ const travel = {
         [
           "Gold",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Platinum",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "金卡、白金卡的計件制加贈行李每件 23 kg，不隨商務艙原票限重提高。",
@@ -3608,15 +3608,15 @@ const travel = {
         ],
         [
           "Gold",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Platinum",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Black",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "加贈的 1 件限 23 kg，須搭配已含託運的票價。",
@@ -3834,19 +3834,19 @@ const travel = {
         ],
         [
           "Silver",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Gold",
-          "+2 件 × 23 kg"
+          "+2 件"
         ],
         [
           "Diamond",
-          "+2 件 × 23 kg"
+          "+2 件"
         ],
         [
           "Magno",
-          "+2 件 × 23 kg"
+          "+2 件"
         ]
       ],
       "pieceNote": "經濟艙 Classic、Flex 每件 23 kg。商務艙 Classic、Flex 僅 Gold、Diamond、Magno 加 1 件 32 kg。",
@@ -4145,11 +4145,11 @@ const travel = {
         ],
         [
           "Senator",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "HON Circle",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "此表僅列經濟艙，每件 23 kg。商務艙請另查會員及票價條件。",
@@ -4236,23 +4236,23 @@ const travel = {
         ],
         [
           "Gold",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ],
         [
           "Elite",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ],
         [
           "Platinum",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ],
         [
           "其他星空聯盟金卡",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ]
       ],
       "pieceNote": "星盟金卡依搭乘艙等，經濟艙每件 23 kg，商務艙每件 32 kg。",
@@ -4352,17 +4352,17 @@ const travel = {
         [
           "Silver",
           "+15 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Gold",
           "+20 kg",
-          "+1 件 × 32 kg"
+          "+1 件"
         ],
         [
           "Platinum",
           "+32 kg",
-          "+2 件 × 23 kg"
+          "+2 件"
         ]
       ],
       "pieceNote": "依卡級。Silver 加 1 件 23 kg，Gold 加 1 件 32 kg，Platinum 加 2 件，每件 23 kg。",
@@ -4461,15 +4461,15 @@ const travel = {
       "rows": [
         [
           "Frequent Traveller",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Senator",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "HON Circle",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "依艙等及航線。經濟艙、豪經艙及國內線 Superior 每件 23 kg，國際線商務艙每件 32 kg。",
@@ -4557,19 +4557,19 @@ const travel = {
       "rows": [
         [
           "Frequent Traveller",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Senator",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "HON Circle",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "星空聯盟金卡",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "經濟艙每件 23 kg。其他艙等請按票種確認加贈件限重。",
@@ -4746,27 +4746,27 @@ const travel = {
         [
           "銀卡",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "金卡",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "白金卡",
           "+30 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "終身白金卡",
           "+30 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "其他星盟金卡",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "鳳凰知音銀卡以上依艙等。經濟艙、豪經艙每件 23 kg，商務艙、頭等艙每件 32 kg。其他星盟金卡各艙等均為 23 kg。",
@@ -4854,7 +4854,7 @@ const travel = {
         ],
         [
           "Silver",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Gold",
@@ -4862,11 +4862,11 @@ const travel = {
         ],
         [
           "Platinum",
-          "+1 件 × 32 kg"
+          "+1 件"
         ],
         [
           "Lifetime Platinum",
-          "+2 件 × 32 kg"
+          "+2 件"
         ],
         [
           "星空聯盟金卡",
@@ -4967,7 +4967,7 @@ const travel = {
         ],
         [
           "星空聯盟金卡",
-          "+1 件 × 23 kg",
+          "+1 件",
           "Comfort、Flex"
         ]
       ],
@@ -5054,17 +5054,17 @@ const travel = {
         [
           "Gold",
           "+20 kg（聯程）",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Navigator",
           "+20 kg（聯程）",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "星空聯盟金卡",
           "+20 kg（聯程）",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "依艙等。經濟艙每件 23 kg，商務艙加 1 件 32 kg。",
@@ -5175,17 +5175,17 @@ const travel = {
         [
           "Elite",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Elite Plus",
           "+25 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "星空聯盟金卡",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "依艙等。經濟艙每件 23 kg，商務艙每件 32 kg。",
@@ -5273,23 +5273,23 @@ const travel = {
       "rows": [
         [
           "Oro",
-          "+1 件 × 15 kg"
+          "+1 件"
         ],
         [
           "Platino",
-          "+1 件 × 15 kg"
+          "+1 件"
         ],
         [
           "Diamante",
-          "+1 件 × 15 kg"
+          "+1 件"
         ],
         [
           "天合聯盟 Elite",
-          "+1 件 × 15 kg"
+          "+1 件"
         ],
         [
           "天合聯盟 Elite Plus",
-          "+1 件 × 15 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "依航線及艙等。此例國內線 Flex 經濟艙加 1 件 15 kg，連同原票共 2 件，每件 15 kg。",
@@ -5574,19 +5574,19 @@ const travel = {
           "銀卡",
           "+20 kg",
           "+10 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "金卡",
           "+40 kg",
           "+20 kg",
-          "+1 件 × 32 kg"
+          "+1 件"
         ],
         [
           "白金卡",
           "+40 kg",
           "+20 kg",
-          "+1 件 × 32 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "銀卡依艙等，經濟艙每件 23 kg、商務艙及頭等艙 32 kg。金卡、白金卡在表列經濟艙也可加 1 件 32 kg。",
@@ -5806,18 +5806,18 @@ const travel = {
       "rows": [
         [
           "Silver",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ],
         [
           "Gold",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ],
         [
           "Platinum",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ]
       ],
       "pieceNote": "依搭乘艙等。經濟艙每件 23 kg，商務艙每件 32 kg。",
@@ -5900,18 +5900,18 @@ const travel = {
         [
           "Morning Calm",
           "+10 kg",
-          "+1 件 × 23 kg",
+          "+1 件",
           "美洲線經濟艙除外"
         ],
         [
           "Morning Calm Premium",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Million Miler",
           "+30 kg",
-          "+1 件 × 32 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "Morning Calm、Morning Calm Premium 依艙等，經濟艙每件 23 kg、商務艙及頭等艙 32 kg。Million Miler 各艙等均為 32 kg。",
@@ -6101,15 +6101,15 @@ const travel = {
       "rows": [
         [
           "Silver",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Gold",
-          "+2 件 × 23 kg"
+          "+2 件"
         ],
         [
           "Diamond",
-          "+2 件 × 23 kg"
+          "+2 件"
         ]
       ],
       "pieceNote": "此表適用歐洲線 Standard 經濟艙，原票和加贈行李每件均限 23 kg。",
@@ -6280,19 +6280,19 @@ const travel = {
       "rows": [
         [
           "Silver",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Gold",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Platinum",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Ultimate",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "依艙等。經濟艙每件 23 kg，商務艙加 1 件 32 kg。",
@@ -6381,11 +6381,11 @@ const travel = {
       "rows": [
         [
           "Silver",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Gold",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "Flying Club 銀卡、金卡的加贈件均限 23 kg。",
@@ -6483,22 +6483,22 @@ const travel = {
         [
           "銀卡",
           "+10 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "金卡",
           "+20 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "白金卡",
           "+30 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "黑鑽卡",
           "+40 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "依艙等。經濟艙每件 23 kg，商務艙及頭等艙每件 32 kg。",
@@ -6819,7 +6819,7 @@ const travel = {
         ],
         [
           "Platinum",
-          "+1 件 × 23 kg",
+          "+1 件",
           "Sapphire，合計上限 2 件"
         ],
         [
@@ -6930,15 +6930,15 @@ const travel = {
         ],
         [
           "Gold",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Platinum",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Platinum Lumo",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "Gold、Platinum、Platinum Lumo 加贈的 1 件限 23 kg。Silver 的折扣也適用 23 kg 行李。",
@@ -7135,20 +7135,20 @@ const travel = {
         ],
         [
           "Oro",
-          "+1 件 × 23 kg",
+          "+1 件",
           "原票含 0 或 1 件"
         ],
         [
           "Platino",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Platino Prime",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Infinita、Infinita Prime",
-          "+1 件 × 23 kg"
+          "+1 件"
         ]
       ],
       "pieceNote": "每件 23 kg。原票行李的 32 kg 放寬優惠不適用於加贈件。",
@@ -7496,17 +7496,17 @@ const travel = {
       "rows": [
         [
           "Silver",
-          "+1 件 × 23 kg",
+          "+1 件",
           "限自營航班"
         ],
         [
           "Gold",
-          "+1 件 × 23 kg",
+          "+1 件",
           "寰宇一家 Sapphire"
         ],
         [
           "Platinum",
-          "+1 件 × 23 kg",
+          "+1 件",
           "寰宇一家 Emerald"
         ]
       ],
@@ -7597,17 +7597,17 @@ const travel = {
         [
           "Silver Jay",
           "+10 kg",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Gold Sparrow",
-          "+1 件 × 23 kg",
-          "+1 件 × 23 kg"
+          "+1 件",
+          "+1 件"
         ],
         [
           "Platinum Hawk",
-          "+1 件 × 32 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ]
       ],
       "pieceNote": "依卡級。Silver Jay 與 Gold Sparrow 加贈件限 23 kg，Platinum Hawk 限 32 kg。",
@@ -7709,13 +7709,13 @@ const travel = {
         [
           "Gold",
           "+15 kg",
-          "+1 件 × 23 kg",
+          "+1 件",
           "計件限票面原含 1 件"
         ],
         [
           "Platinum",
           "+20 kg",
-          "+1 件 × 23 kg",
+          "+1 件",
           "計件不限原件數"
         ]
       ],
@@ -7800,18 +7800,18 @@ const travel = {
         ],
         [
           "銀卡",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ],
         [
           "金卡",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ],
         [
           "鑽石卡",
-          "+1 件 × 23 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件"
         ]
       ],
       "pieceNote": "依訂位艙等。經濟艙、豪經艙每件 23 kg，商務艙系列每件 32 kg。",
@@ -7920,21 +7920,21 @@ const travel = {
         ],
         [
           "金卡",
-          "+1 件 × 23 kg",
-          "+1 件 × 28 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件",
+          "+1 件"
         ],
         [
           "翡翠卡",
-          "+1 件 × 23 kg",
-          "+1 件 × 28 kg",
-          "+1 件 × 32 kg"
+          "+1 件",
+          "+1 件",
+          "+1 件"
         ],
         [
           "晶鑽卡",
-          "+2 件 × 23 kg",
-          "+2 件 × 28 kg",
-          "+2 件 × 32 kg"
+          "+2 件",
+          "+2 件",
+          "+2 件"
         ]
       ],
       "pieceNote": "依搭乘艙等。經濟艙 23 kg、豪經艙 28 kg、商務艙 32 kg。",
@@ -8313,19 +8313,19 @@ const travel = {
       "rows": [
         [
           "Silver",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Gold",
-          "+1 件 × 23 kg"
+          "+1 件"
         ],
         [
           "Platinum",
-          "+2 件 × 23 kg"
+          "+2 件"
         ],
         [
           "Ultimate",
-          "+2 件 × 23 kg"
+          "+2 件"
         ]
       ],
       "pieceNote": "採荷航規則的經濟艙每件 23 kg。",

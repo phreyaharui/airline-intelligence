@@ -174,11 +174,9 @@ for(const id of run('memberBagCarriers.map(a=>a.id)')){
   extraProfiles++;
   extraCells+=extra.length;
   assert.ok(b.pieceNote&&b.sources.length,id);
-  const expected=Array.from(extra,value=>value.split(' × ')[0]);
-  for(const value of extra){
-    const weight=value.split(' × ')[1];
-    if(weight)assert.ok(b.pieceNote.includes(weight),id+' missing '+weight+' in weight note');
-  }
+  // Never store a fixed weight on the grant itself, even when another view can hide it.
+  for(const value of extra)assert.match(value,/^\+\d+ 件$/,id+' '+value);
+  const expected=Array.from(extra);
   for(const view of ['memberBagEntry(a)','bags(a,true)','memberBagDetails(a)']){
     const markup=run('(a=>'+view+')(profileById.get("'+id+'"))').replaceAll('&nbsp;',' ');
     assert.equal(markup.split('class="bagFine pieceLimit"').length-1,1,id+' '+view);
@@ -201,7 +199,12 @@ assert.match(run('memberBagsFor("GA").pieceNote'),/原票每件限重相同/);
 assert.match(run('memberBagsFor("QR").pieceNote'),/23 kg.*32 kg/);
 assert.match(run('memberBagsFor("IB").pieceNote'),/23 kg.*32 kg.*不適用/);
 assert.match(run('memberBagsFor("ME").pieceNote'),/承運航空公司確認/);
-assert.equal(run('memberBagsFor("UL").rows.find(r=>r[0]==="Gold")[2]'),'+1 件 × 23 kg');
+assert.equal(run('memberBagsFor("UL").rows.find(r=>r[0]==="Gold")[2]'),'+1 件');
+assert.match(run('memberBagsFor("UL").pieceNote'),/Gold、Platinum.*23 kg/);
+const sqBags=run('memberBagsFor("SQ")');
+assert.deepEqual(Array.from(sqBags.rows,row=>row[1]),['+10 kg','+20 kg','+20 kg','+25 kg','+30 kg','+25 kg','+30 kg']);
+assert.deepEqual(Array.from(sqBags.rows,row=>row[2]),['+1 件','+1 件','+1 件','+2 件','+2 件','+2 件','+2 件']);
+assert.match(sqBags.pieceNote,/美加.*經濟艙、優選經濟艙每件 23 kg.*商務艙、頭等艙及套房每件 32 kg/);
 assert.doesNotMatch(run('memberBagTable(profileById.get("MH"))'),/pieceLimit|限重待確認/);
 assert.doesNotMatch(run('memberBagTable(profileById.get("BT"))'),/pieceLimit|限重待確認/);
 console.log('PASS per-piece status allowances', {extraProfiles,extraCells});
