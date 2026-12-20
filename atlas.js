@@ -174,14 +174,14 @@ function fieldNote(a){
  const m=markings[a.id];if(!m)return '';
  return '<section class="fieldNote" aria-label="機尾辨識">'+tail(a,true)+
  '<div><h3>機尾辨識</h3><p>'+esc(m.note)+'</p><div class="artRefs"><span>圖源</span>'+
- m.links.map(([label,url])=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>').join('')+'</div></div></section>';
+ m.links.map(([label,url])=>'<a href="'+esc(sourceAddress(url)||'#')+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>').join('')+'</div></div></section>';
 }
 document.addEventListener('error',e=>{
  const img=e.target;
  if(img?.classList?.contains('fin'))img.parentElement.classList.add('unavailable');
  if(img?.classList?.contains('brandMark'))img.hidden=true;
 },true);
-function sketch(a){return '<span class="tail" aria-hidden="true" style="--ink:#'+a.hues[0]+';--stripe:#'+a.hues[1]+'"><svg viewBox="0 0 62 48"><path fill="var(--ink)" d="M2 41c7-.8 11-5 17-13L35 6q2.3-3 5.3-3h13q2.1 0 1.5 2l-6.3 33c2.4 0 8 2 11 4H2z"/><path d="M12 36Q27 19 53.2 14l-1.9 10Q33 21 8 40Z" fill="var(--stripe)"/><path d="M6 40q24-16 45.2-14.5l-.8 4.7Q30 27 6 40Z" fill="#fff" opacity=".96"/><path d="M2 42h57" stroke="#132c54" stroke-width="1.6" opacity=".16"/></svg></span>'}
+function sketch(a){return '<span class="tail" aria-hidden="true"><svg viewBox="0 0 62 48"><path fill="#'+esc(a.hues[0])+'" d="M2 41c7-.8 11-5 17-13L35 6q2.3-3 5.3-3h13q2.1 0 1.5 2l-6.3 33c2.4 0 8 2 11 4H2z"/><path d="M12 36Q27 19 53.2 14l-1.9 10Q33 21 8 40Z" fill="#'+esc(a.hues[1])+'"/><path d="M6 40q24-16 45.2-14.5l-.8 4.7Q30 27 6 40Z" fill="#fff" opacity=".96"/><path d="M2 42h57" stroke="#132c54" stroke-width="1.6" opacity=".16"/></svg></span>'}
 
 // The selected view changes the list summary and the initial tab of each profile.
 const shortNames={BR:'長榮',CI:'華航',JX:'星宇',IT:'台灣虎航 虎航',AE:'華信',B7:'立榮',JL:'日航',NH:'全日空',SQ:'新航',CX:'國泰',KE:'大韓',TG:'泰航',PR:'菲航',VN:'越航',UA:'聯航',DL:'達美',AC:'加航',AF:'法航',KL:'荷航',QF:'澳航',NZ:'紐航',BA:'英航',UO:'香港快運',MM:'樂桃',TR:'酷航',MH:'馬航',EK:'阿聯酋 阿聯酋航空',EY:'阿提哈德 阿提哈德航空',HO:'吉祥 吉祥航空',PG:'曼谷航空',QR:'卡達航空',CA:'國航',MU:'東航',CZ:'南航',MF:'廈航',HU:'海航',ZH:'深航',AY:'芬航',VJ:'越捷',GJ:'長龍',RF:'可依','6E':'靛藍',BT:'波羅的海',AA:'美航',AS:'阿拉斯加 阿拉斯加航空',JQ:'捷星'};
@@ -373,7 +373,7 @@ function stationPanel(id,initial){
  if(!codes.length)return '<p class="stationMissing">本站尚未收錄個別館名。請依航空公司公布的當班服務確認。</p>'+
  (travel[id].loungeSources.some(r=>r[1]===loungeRefs[guide][1])?'':travelLinks([loungeRefs[guide]]));
  return '<div id="airportContent">'+airportBody(id,initial)+'</div><div class="stationMore"><p>僅列已核對的館別。請依當班邀請、營業時間及現場容量確認入場。</p>'+
- '<a target="_blank" rel="noopener noreferrer" href="'+esc(loungeRefs[guide][1])+'">'+esc(loungeRefs[guide][0])+' ↗</a></div>';
+ '<a target="_blank" rel="noopener noreferrer" href="'+esc(sourceAddress(loungeRefs[guide][1])||'#')+'">'+esc(loungeRefs[guide][0])+' ↗</a></div>';
 }
 function stationView(id,pick){
  const codes=stationCodes(id),initial=codes.includes(pick)?pick:codes[0];
@@ -568,7 +568,7 @@ function creditHeader(rows,q){
   '<p class="creditHint">'+creditIntro+creditTerms+'</p>';
 }
 function creditSource(r){
- const link=(url,guide)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+
+ const link=(url,guide)=>'<a href="'+esc(sourceAddress(url)||'#')+'" target="_blank" rel="noopener noreferrer" aria-label="'+
   esc(profileById.get(r.fly).zh+'與'+creditPrograms[r.to]+'的'+guide)+'">'+guide+'</a>';
  return link(r.url,r.url.includes('.pdf')?'官網規則（PDF）':'官網規則')+(r.more?' '+link(r.more,r.moreLabel):'');
 }
@@ -1091,7 +1091,7 @@ function syncMobileSearch(rows,query,current,award){
 }
 function groupIntro(group){
  if(section==='all')return '';
- const link=group.link?' <a href="'+group.link+'" target="_blank" rel="noopener noreferrer">參考來源</a>':'';
+ const link=group.link?' <a href="'+esc(sourceAddress(group.link)||'#')+'" target="_blank" rel="noopener noreferrer">參考來源</a>':'';
  const intro='<p class="intro">'+group.about+link+'</p>';
  return compact?.matches?'<details class="groupNote"><summary>關於'+group.name+icon('down')+'</summary>'+intro+'</details>':intro;
 }
@@ -1429,12 +1429,13 @@ const refNames=[
 function refs(links,label){
  const list=[...new Set(links.filter(Boolean))],seen=new Map();
  return '<div class="sources"><b>'+esc(label)+'</b>'+list.map((url,i)=>{
+  if(!sourceAddress(url))return '';
   const u=new URL(url),domain=u.hostname.replace(/^www\./,'');
   const description=refNames.find(([reg])=>reg.test(url))?.[1];
   const doc=u.pathname.toLowerCase().includes('.pdf')?' · PDF'+(u.hash.startsWith('#page=')?' '+u.hash.slice(6):''):'';
   const key=domain+(description?' · '+description:'')+doc;
   const idx=(seen.get(key)||0)+1;seen.set(key,idx);
-  return '<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(key)+(idx>1?' ('+idx+')':'')+'</a>'
+  return '<a target="_blank" rel="noopener noreferrer" href="'+esc(sourceAddress(url)||'#')+'">'+esc(key)+(idx>1?' ('+idx+')':'')+'</a>'
  }).join('')+'</div>';
 }
 
@@ -1446,8 +1447,9 @@ function benefitsTable(matrix,label,format=esc){
 }
 function travelLinks(links){
  return '<div class="sources travelLinks"><b>查閱來源</b>'+links.map(([name,url])=>{
+ if(!sourceAddress(url))return '';
  const domain=new URL(url).hostname.replace(/^www\./,'');
- return '<a href="'+esc(url)+'" title="'+esc(domain)+'" target="_blank" rel="noopener noreferrer">'+esc(name)+'</a>'
+ return '<a href="'+esc(sourceAddress(url)||'#')+'" title="'+esc(domain)+'" target="_blank" rel="noopener noreferrer">'+esc(name)+'</a>'
  }).join('')+'</div>'
 }
 function bagSection(symbol,title,matrix,note,exception){

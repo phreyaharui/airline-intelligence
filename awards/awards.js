@@ -458,7 +458,7 @@ function eligibilityLink(p){
  const label=v.levels?.[level]||v.routes?.[route]||v.source;
  const url=p.links.find(([name])=>name===label)?.[1];
  if(!url)return '';
- return '<a class="eligibilityLink" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' <span aria-hidden="true">↗</span></a>';
+ return '<a class="eligibilityLink" href="'+esc(sourceAddress(url)||'#')+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' <span aria-hidden="true">↗</span></a>';
 }
 function fareGuide(p,rows=[],refs=[],code=booking){
  const spec=p.levelGuides?.[level]||p.guides?.[route]||p.eligibility;
@@ -569,7 +569,7 @@ function detailsForScope(details,text,tip,hasChart){
  return hasChart?text+tip+details:details+text+tip;
 }
 function sources(links){
- const content='<div class="sources">'+links.map(([label,url])=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+'</a>').join('')+'</div>';
+ const content='<div class="sources">'+links.map(([label,url])=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(sourceAddress(url)||'#')+'">'+esc(label)+'</a>').join('')+'</div>';
  if(!mobile.matches||links.length<2)return content;
  return '<details class="referenceLinks"><summary>兌換資料來源（'+links.length+'）'+ic('chevron')+'</summary>'+content+'</details>';
 }

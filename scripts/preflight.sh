@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+python3 -B scripts/site_guard.py
+python3 -B scripts/test_guard.py
+node --check source-links.js
+node scripts/test-sources.cjs
+node --check atlas.js
+node --check awards/awards.js
+node tests/accrual.cjs
+node tests/award-tickets.cjs
