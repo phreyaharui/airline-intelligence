@@ -604,3 +604,23 @@ assert.match(roomHTML('UA','GUM'),/04:30–16:45/);
 assert.match(roomHTML('TN','PPT'),/6,000 太平洋法郎/);
 assert.match(roomHTML('BR','BNE'),/19:30–翌日 01:00.*20:30–23:30/);
 console.log('PASS Oceania lounge locations, guest rules, opening hours and closures');
+
+// Carrier-specific invitations remain separate from card-network entry.
+for(const [id,code,n] of [['QR','DOH',7],['EK','DXB',2],['EY','AUH',2],['TK','IST',4],['WY','MCT',2],['MH','KUL',3],['AI','DEL',3],['AI','BLR',2],['SV','JED',1]]){
+  assert.equal(run('roomList("'+id+'").filter(r=>r.code==="'+code+'").length'),n,id+' '+code);
+}
+assert.match(roomHTML('EK','DXB'),/Special.*C 指廊頭等艙館暫停開放.*B 指廊/);
+assert.match(roomHTML('QR','DOH'),/Al Mourjan Business Lounge South.*Lite.*洽購南館/);
+assert.match(roomHTML('QR','DOH'),/The Garden.*Lite 不適用本館/);
+assert.match(roomHTML('QR','DOH'),/Silver Lounge South.*B1.*銀卡限本人/);
+assert.match(roomHTML('EY','AUH'),/Comfort、Deluxe.*Value.*另付費.*金卡.*同筆訂位/);
+assert.match(run('airportBody("EY","AUH")'),/預先通關貴賓室暫停開放/);
+assert.match(roomHTML('WY','MCT'),/國內線經濟艙不適用.*兩段均由阿曼航空執飛.*Business Studio Lounge/);
+assert.match(roomHTML('TK','IST'),/國內線.*G6、G7.*Classic Plus/);
+assert.match(roomHTML('NH','IST'),/E1.*C1.*A6/);
+assert.match(roomHTML('RJ','AMM'),/起飛前 6 小時.*1,500 哩.*起飛前 3 小時/);
+assert.match(roomHTML('GF','BAH'),/The Pearl Lounge.*金卡.*1 人.*黑卡.*2 人/);
+assert.match(roomHTML('MH','KUL'),/Domestic Golden Lounge.*05:00–23:59.*轉機/);
+assert.match(roomHTML('AI','BLR'),/國內線安檢後 4 樓.*國際線出境及安檢後 3 樓/);
+assert.match(roomHTML('SQ','SIN'),/淋浴間和育嬰室僅設於 T3.*酷航航班不適用/);
+console.log('PASS Asia and Middle East airline lounges, guest rules and alternatives during closures');

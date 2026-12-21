@@ -112,6 +112,7 @@ lounge.monster
 loungekey.com
 loungereview.com
 m.airchina.com.cn
+m.qatarairways.com
 m.trinityairways.com
 main.eastarjet.com
 meablob.blob.core.windows.net
@@ -352,6 +353,7 @@ www.jetstar.com
 www.jewelchangiairport.com
 www.jfkairport.com
 www.juneyaoair.com
+www.kaia.sa
 www.kairport.co.jp
 www.kansai-airport.or.jp
 www.kenya-airways.com

@@ -217,6 +217,7 @@ function roomWords(query){
 function roomMatches(guide,room,words,id){
   const common=[room.code,...guide.airports[room.code],room.terminal,room.name,room.place||'',room.features||'',room.note||''];
   if(room.aliases) common.push(...room.aliases);
+  if(room.terminals) common.push(...room.terminals);
   if(room.amexNetwork==='plaza') common.push('環亞','環亞機場貴賓室','Plaza Premium Lounge');
   if(room.name.includes('Centurion')) common.push('百夫長');
   const terms=common.map(simplify);
@@ -301,7 +302,7 @@ function findRooms(guide,filters,day){
   for(const original of guide.rooms){
     const room=original.placeAfterAlert&&day>original.alertUntil?{...original,place:original.placeAfterAlert}:original;
     if(filters.airport && room.code!==filters.airport) continue;
-    if(filters.terminal && room.terminal!==filters.terminal) continue;
+    if(filters.terminal && !(room.terminals||[room.terminal]).includes(filters.terminal)) continue;
     const methods=Object.keys(room.methods).filter(id=>currentPlan(id,day) && (!filters.program||id===filters.program));
     if(!methods.length) continue;
     if(words.length){
@@ -318,12 +319,21 @@ function findRooms(guide,filters,day){
 }
 // Lounge opening days follow the airport clock. Taiwan card expiry still uses Taipei time.
 function loungeSchedule(room,now){
-  if(!room.specialHours) return {hours:room.hours,upcoming:''};
+  if(!room.specialHours&&!room.seasonalHours) return {hours:room.hours,upcoming:''};
   const local=new Intl.DateTimeFormat('sv-SE',{timeZone:room.timeZone}).format(now);
-  const upcoming=Object.entries(room.specialHours).filter(([date])=>date>local)
-    .sort(([a],[b])=>a.localeCompare(b)).map(([date,hours])=>date.replaceAll('-','.')+' '+hours).join('、');
-  const hours=room.specialHours[local]?'今日（'+local.replaceAll('-','.')+'）'+room.specialHours[local]:room.hours;
-  return {hours,upcoming};
+  const day=new Date(local+'T00:00:00Z').getUTCDay();
+  const periods=room.seasonalHours||[];
+  const active=periods.find(p=>p.start<=local&&local<=p.end&&(!p.weekdays||(day>0&&day<6)));
+  const today=room.specialHours?.[local]||active?.hours;
+  const hours=today?'今日（'+local.replaceAll('-','.')+'）'+today:room.hours;
+  const upcoming=Object.entries(room.specialHours||{}).filter(([date])=>date>local)
+    .map(([date,value])=>[date,date.replaceAll('-','.')+' '+value]);
+  for(const p of periods){
+    if(p.end<local)continue;
+    const dates=[p.start,p.end].map(d=>d.replaceAll('-','.')).join(' 至 ');
+    upcoming.push([p.start,dates+(p.weekdays?' 週一至週五 ':' 每日 ')+p.hours]);
+  }
+  return {hours,upcoming:upcoming.sort(([a],[b])=>a.localeCompare(b)).map(([,label])=>label).join('、')};
 }
 // A holiday exception for one program must not override other ways into the same lounge.
 function entryWindow(room,method,now){
@@ -351,6 +361,8 @@ function startGuide(guide, host=null){
     return url?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' <span aria-hidden="true">↗</span></a>':'';
   };
   const sources={
+    'as.ngo':'中部機場 · 環亞營業時間','as.cen':'中部機場 · 鶯館最後入場時間',
+    'as.mESB':'Mastercard · 整修及臨時館','as.mCOL':'Mastercard · 暫停服務公告',
     'oc.wsiOpen':'西雪梨機場 · 開放與付費入場','oc.wsiSq':'新航 · 位置及設施','oc.ep':'伯斯機場 · 各館樓層',
     'oc.operator':'Rex 各館時間','oc.syd2':'環亞雪梨國內線館','oc.aspire':'Aspire 館方位置',
     'oc.nzch':'基督城機場','oc.zq':'皇后鎮機場','oc.plZqn':'環亞合作館時段','oc.gm':'關島機場',
@@ -426,7 +438,7 @@ function startGuide(guide, host=null){
   const requested=!host||params.get('view')==='cards'?params.get('program'):null;
   if(Object.hasOwn(accessPlans,requested)) program.value=requested;
   const terminals=()=>{
-    const labels=[...new Set([...guide.rooms,...guide.pending,...guide.amexNotices].filter(r=>r.code===airport.value).map(r=>r.terminal))];
+    const labels=[...new Set([...guide.rooms,...guide.pending,...guide.amexNotices].filter(r=>r.code===airport.value).flatMap(r=>r.terminals||[r.terminal]))];
     return labels.every(t=>/^T[0-9]+[A-Z]?$/.test(t))?labels.sort((a,b)=>a.localeCompare(b,'en',{numeric:true})):labels;
   };
   const deepTerminal=!host||params.get('view')==='cards'?params.get('terminal'):null;

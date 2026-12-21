@@ -1896,7 +1896,7 @@ const travel = {
         "https://www.qatarairways.com/en-qa/Privilege-Club/member_benefits.html"
       ]
     ],
-    "loungeNote": "攜伴欄列出憑卡可邀請的人數。使用杜哈同行券時，會員須在場，雙方皆須搭乘卡達航空銷售且執飛的航班，同行者的起飛時間須在會員航班起飛後 3 小時內。進入 Premium Lounge 仍須持符合資格的機票。"
+    "loungeNote": "以會籍攜伴或兌換杜哈同行券時，雙方均須搭乘卡達航空銷售且執飛的航班，起飛時間相差不得超過 3 小時。使用同行券時會員須在場。Premium Lounge 另有票種限制。"
   },
   "QF": {
     "scope": "澳洲往返亞洲 · 經濟艙",
@@ -2323,7 +2323,7 @@ const travel = {
         "https://www.emirates.com/us/english/experience/our-lounges/paid-lounge-access/"
       ]
     ],
-    "loungeNote": "會員與同行者須搭乘同一班阿聯酋航空或澳洲航空執飛、掛 EK 班號的航班。金卡可帶 1 名成人或兒童，白金卡的兒童名額適用未滿 17 歲者。"
+    "loungeNote": "會員與同行者須搭乘同一班阿聯酋航空或澳洲航空執飛、掛 EK 班號的航班。金卡可帶 1 名成人或兒童，白金卡的兒童名額適用未滿 17 歲者。杜拜商務艙 Special 票本身不含免費入場。"
   },
   "EY": {
     "scope": "國際線經濟艙",
@@ -2415,6 +2415,16 @@ const travel = {
     "venue": "阿布達比 · 商務艙與頭等艙貴賓室",
     "loungeRows": [
       [
+        "商務艙 Comfort、Deluxe",
+        "含商務艙館。Value 一般須另付費，GuestSeat 依兌換條件",
+        "依票種"
+      ],
+      [
+        "頭等艙、The Residence",
+        "可使用頭等艙館",
+        "依票種"
+      ],
+      [
         "Etihad Guest 銀卡",
         "阿布達比商務艙館，依自選權益",
         "依當站確認"
@@ -2448,8 +2458,17 @@ const travel = {
       [
         "各站貴賓室",
         "https://www.etihad.com/en-ae/plan/fly-with-etihad/lounges"
+      ],
+      [
+        "阿提哈德 · 票價與貴賓室",
+        "https://www.etihad.com/en-ae/help/faq/fares"
+      ],
+      [
+        "阿提哈德 · 入口與赴美預先通關館公告",
+        "https://www.etihad.com/en-ae/help/faq/plan-your-trip"
       ]
-    ]
+    ],
+    "loungeNote": "阿布達比兩館入口在 A 航廈 C、D 指廊之間。另購入場限預定起飛前 4 小時內。"
   },
   "PR": {
     "scope": "桃園往返菲律賓",
@@ -3583,6 +3602,14 @@ const travel = {
       [
         "會員貴賓室條款",
         "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html"
+      ],
+      [
+        "印度航空 · 德里各航廈館別",
+        "https://www.airindia.com/in/en/experience/airport/lounge-services/lounge-finder.html?airportCode=DEL"
+      ],
+      [
+        "印度航空 · 班加羅爾館別",
+        "https://www.airindia.com/in/en/experience/airport/lounge-finder.html?airportCode=BLR"
       ]
     ]
   },
@@ -5258,7 +5285,7 @@ const travel = {
         "https://www.turkishairlines.com/zh-tw/any-questions/checked-baggage/"
       ]
     ],
-    "venue": "土耳其航空 · Lounge Miles&Smiles",
+    "venue": "土耳其航空 · 國際線與伊斯坦堡國內線貴賓室",
     "loungeRows": [
       [
         "星空聯盟金卡",
@@ -5269,12 +5296,30 @@ const travel = {
         "Miles&Smiles Elite、Elite Plus",
         "搭乘土航國際線經濟艙，也可選擇家庭攜伴",
         "1 位同班機旅客，或配偶及未滿 25 歲子女"
+      ],
+      [
+        "國內線 Classic Plus、Elite",
+        "伊斯坦堡國內線 Miles&Smiles 館",
+        "Classic Plus 限本人，Elite 可帶 1 人或配偶及子女"
+      ],
+      [
+        "國內線商務艙、Elite Plus",
+        "伊斯坦堡國內線 Business 館",
+        "Elite Plus 可帶 1 人或配偶及子女"
       ]
     ],
     "loungeSources": [
       [
         "國際線貴賓室",
         "https://www.turkishairlines.com/en-th/flights/fly-different/international-lounge/"
+      ],
+      [
+        "土航 · 伊斯坦堡館別與攜伴",
+        "https://www.turkishairlines.com/en-de/istanbul-airport/faq/"
+      ],
+      [
+        "土航 · 國內線分館",
+        "https://www.turkishairlines.com/de-int/flights/fly-different/domestic-lounge/"
       ]
     ]
   },
@@ -6283,6 +6328,10 @@ const travel = {
       [
         "貴賓室同行規定",
         "https://enews.vietnamairlines.com/2025/03/changes-to-skyteam-lounge-access-policy/"
+      ],
+      [
+        "吉達機場 · AlFursan 館與入場憑證",
+        "https://www.kaia.sa/en/Airport-Services/Lounges/Saudia-AlFursan-Lounge"
       ]
     ]
   },
@@ -7388,6 +7437,11 @@ const travel = {
         "未列明"
       ],
       [
+        "Enrich 白金卡、金卡",
+        "符合資格的航班可使用指定 Golden Lounge",
+        "依會籍及航班"
+      ],
+      [
         "單次入場券",
         "須符合購票資格，限單次入場。現場購券限當日、當館使用，共掛票不適用現場購券",
         "一人一券，不可轉讓"
@@ -7405,6 +7459,10 @@ const travel = {
       [
         "預購及現場購券條款",
         "https://www.malaysiaairlines.com/my/en/terms-and-conditions.html"
+      ],
+      [
+        "馬航 · 吉隆坡國內線館",
+        "https://www.malaysiaairlines.com/my/en/experience/lounge.html?id=35"
       ]
     ],
     "loungeNote": "一般限預定起飛前 3 小時入場，轉機看下一班航班。商務套房旅客及 Enrich 白金會員轉機不受此時限，抵達時可短暫使用一次。現場購券時，2 至 12 歲兒童半價，未滿 2 歲由合格成人陪同免費。",
@@ -7486,11 +7544,11 @@ const travel = {
         "https://services.omanair.com/au/en/PressRelease/oman-air-enhances-economy-fare-bundles-with-increased-baggage-allowance-on-selected-routes"
       ]
     ],
-    "venue": "曼谷蘇凡納布機場 · Oman Air Lounge",
+    "venue": "阿曼航空 · 馬斯喀特與曼谷",
     "loungeRows": [
       [
         "Sindbad 銀卡",
-        "限國際線，憑銀卡入場",
+        "國際線可使用商務艙館。馬斯喀特限起飛前 3 小時，純國內線經濟艙不適用",
         "未列明"
       ],
       [
@@ -7505,11 +7563,11 @@ const travel = {
       ],
       [
         "其他旅客",
-        "可付費入場",
+        "曼谷館可洽付費入場",
         "未列明"
       ]
     ],
-    "loungeNote": "銀卡相當於寰宇一家紅寶石。曼谷館的銀卡禮遇限阿曼航空自有規定，其他站另查。",
+    "loungeNote": "馬斯喀特的 Business Studio 館限持該票種的旅客。銀卡的國際線商務艙館禮遇由阿曼航空提供。",
     "loungeSources": [
       [
         "曼谷貴賓室",
@@ -7518,6 +7576,14 @@ const travel = {
       [
         "Sindbad 卡別與聯盟對應",
         "https://sindbad.omanair.com/benefits"
+      ],
+      [
+        "阿曼航空 · Sindbad 條款 3.2",
+        "https://sindbad.omanair.com/terms-and-conditions"
+      ],
+      [
+        "阿曼航空 · Business Studio 資格與位置",
+        "https://services.omanair.com/om/en/faqs-general-questions"
       ]
     ],
     "loungeReviewed": "2026-12-19"
@@ -7723,7 +7789,8 @@ const travel = {
         "安曼貴賓室",
         "https://www.rj.com/en/fly-rj/crown-class/crown-lounge"
       ]
-    ]
+    ],
+    "loungeNote": "商務艙可在起飛前 6 小時內使用，其他艙等限起飛前 3 小時內。"
   },
   "UL": {
     "scope": "國際線經濟艙",
