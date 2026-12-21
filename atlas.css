@@ -1106,3 +1106,59 @@ main[data-card-view=true] .controls{justify-content:space-between}
  main[data-card-view=true] .controls{grid-template-columns:1fr;margin-bottom:2px}
  main[data-card-view=true] .heading{display:none}
 }
+
+/* Airline details on tablets and desktops. Other dialogs stay compact. */
+@media (min-width:661px){
+ #detail:has(.profileDock){
+  --gutter:clamp(22px,3vw,40px);
+  width:min(92vw,clamp(900px,75vw,1120px));
+  max-height:92dvh;
+  scroll-padding-block:155px 24px;
+ }
+ #detail:has(.profileDock) .inside{
+  display:grid;grid-template-columns:minmax(0,1fr);
+  padding:0 var(--gutter) 28px;
+ }
+ #detail:has(.profileDock) :is(#detailContent,#close){grid-area:1 / 1}
+ #detail:has(.profileDock) #close{
+  position:sticky;top:24px;right:auto;z-index:6;
+  justify-self:end;align-self:start;margin-top:24px;width:42px;height:42px;
+ }
+ .profileDock{
+  position:sticky;top:0;z-index:5;background:#fff;
+  margin-inline:calc(-1 * var(--gutter));padding:18px var(--gutter) 0;
+ }
+ .profileDock .profile{margin-right:68px}
+ .profileDock .brandName h2{font-size:1.7rem}
+ .profileDock .brandName p{margin-top:3px}
+ .profileDock .tabs{gap:0;margin-top:12px}
+ .profileDock .tabs button{flex:1;min-height:50px;font-size:1.06rem}
+ .profileDock .tabs button:hover{background:#f5f9ff}
+ .profileDock:not(:has(.tabs)){padding-bottom:12px;border-bottom:1px solid var(--line)}
+ #detail .roomCard{padding:18px 22px}
+ #detail .roomCard .roomTitle{font-size:1.17rem}
+ #detail .roomWhere,#detail .roomCard .roomNote,#detail .roomCard .roomWho,#detail .guestRows{font-size:1rem}
+ #detail .guestRows thead th,#detail .roomDetails summary{font-size:.95rem}
+ #detail .roomCard .singleRule th{width:18%}
+ #detail .tierSet .tier{min-height:clamp(104px,13cqi,134px)}
+ #detail .tierSet.count4 .tierName{font-size:clamp(.94rem,8cqi,1.14rem)}
+}
+@media (min-width:900px){
+ /* Show the mode and the airport on the same line above the room list. */
+ .pane:has(> .stationSwitch):has(> #lounge-airports:not([hidden]) #airportContent > .inStation:first-child){
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 28px;
+  align-items:center;align-content:start;padding-top:18px;
+ }
+ .pane:has(> .stationSwitch) > #lounge-airports:not([hidden]):has(.inStation:first-child),
+ #airportContent:has(> .inStation:first-child){display:contents}
+ #airportContent:has(> .inStation:first-child) > :not(.inStation){grid-column:1 / -1}
+ .pane:has(> #lounge-airports:not([hidden]) .inStation:first-child) :is(.stationSwitch,.inStation){margin:0}
+ #detail .inStation{justify-content:flex-end}
+ #detail .inStation .airportPick{max-width:28rem}
+ #detail .tierSet.count5{grid-template-columns:repeat(5,minmax(0,1fr))}
+ #detail .tierSet.count5 li{grid-column:auto}
+}
+@media (min-width:661px) and (max-height:520px){
+ #detail:has(.profileDock){scroll-padding-top:12px}
+ .profileDock,#detail:has(.profileDock) #close{position:relative;top:auto}
+}
