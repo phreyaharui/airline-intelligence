@@ -4,9 +4,9 @@ const {join}=require('node:path');
 const vm=require('node:vm');
 const assert=require('node:assert/strict');
 const load=name=>readFileSync(join(__dirname,'..',name),'utf8');
-const {guide,plans,findRooms,currentPlan,sourceAddress,amexEntry,entryMethod,amexComparison}=vm.runInNewContext(
+const {guide,plans,findRooms,currentPlan,sourceAddress,amexEntry,entryMethod,amexComparison,amexRelated,axChecks}=vm.runInNewContext(
   ['source-links.js','cards/data.js','cards/cards.js'].map(load).join('\n')+
-  '\n({guide:cardLoungeGuide,plans:accessPlans,findRooms,currentPlan,sourceAddress,amexEntry,entryMethod,amexComparison})',{URL});
+  '\n({guide:cardLoungeGuide,plans:accessPlans,findRooms,currentPlan,sourceAddress,amexEntry,entryMethod,amexComparison,amexRelated,axChecks})',{URL});
 const keys=new Set();
 const checkSource=id=>assert.ok(id && sourceAddress(guide.links[id]),'Missing official link '+id);
 for(const [id,plan] of Object.entries(plans)){
@@ -80,12 +80,12 @@ assert.equal(find('ICN','mc','T1').length,4);
 assert.equal(find('ICN','mc','T2').length,3);
 assert.equal(find('HKG','mc','','60')[0].room.methods.mc.window,'08:00–翌日 01:00');
 
-// Region menus must be complete and must not offer duplicate or empty airports.
+// A status-only airport must show a notice even if no lounge can currently be entered.
 const airports=Object.keys(guide.airports);
 assert.deepEqual(Object.values(guide.regions).flat().join(','),airports.join(','));
 for(const code of airports){
   assert.match(code,/^[A-Z]{3}$/);
-  assert.ok(find(code).length,code);
+  assert.ok(find(code).length||amexRelated(guide,{airport:code,query:''}).notices.length,code);
 }
 assert.equal(find('KHH','pp').length,0);
 assert.equal(find('KHH','dp')[0].room.name.includes('南苑'),true);
@@ -240,14 +240,15 @@ for(const {room} of find('','vca')){
 }
 
 // Separate card, cabin, operating carrier and membership routes.
+['ax.twglobal','ax.lhEnd','ax.platinum','ax.evaglobal'].forEach(checkSource);
 for(const [,,, ,refs] of amexComparison) refs.forEach(checkSource);
 const ids=['amexblack','amex','amexeva'];
 for(const r of guide.rooms){
   const matches=ids.filter(id=>r.methods[id]);
   if(!matches.length)continue;
-  const all=['centurion','australia','sidecar'].includes(r.amexNetwork);
-  assert.deepEqual(matches,all?ids:r.amexNetwork==='eva'?['amexeva']:['amex','amexeva']);
-  if(r.methods.amex){
+  const all=['centurion','australia','sidecar','local'].includes(r.amexNetwork);
+  assert.deepEqual(matches,all?ids:r.amexNetwork==='mexico'?['amexblack','amex']:r.amexNetwork==='eva'?['amexeva']:['amex','amexeva']);
+  if(r.methods.amex&&r.methods.amexeva){
     assert.equal(entryMethod(r,'amexeva').window,r.methods.amex.window);
     assert.equal(entryMethod(r,'amexeva').rule,r.methods.amex.rule);
     assert.equal(entryMethod(r,'amexeva').source,r.methods.amex.source);
@@ -283,11 +284,57 @@ assert.equal(find('BNE','amex','','Escape').length,0);
 assert.equal(find('HND','amexblack','','Delta').length,0);
 assert.equal(find('HND','amex','','Delta One').length,0);
 assert.equal(find('PHX','amexblack','','Escape').length,0);
-assert.equal(find('','amexblack').length,21);
-assert.equal(find('','amex').length,47);
-assert.equal(find('','amexeva').length,51);
+const related=(airport='',program='',query='',terminal='')=>amexRelated(guide,{airport,program,query,terminal});
+for(const r of guide.amexNotices){
+  assert.ok(r.reason&&r.status&&r.sources.length&&!r.methods&&guide.airports[r.code]);
+  r.sources.forEach(checkSource);
+  assert.ok(!keys.has([r.code,r.terminal,r.name].join('/')));
+}
+for(const [,,refs] of Object.values(axChecks)) refs.forEach(checkSource);
+for(const id of ids){
+  for(const q of ['Sidecar','SideCar','Side Car','小型貴賓室','小型館']){
+    assert.equal(find('',id,'',q).length,1);
+    assert.equal(find('',id,'',q)[0].room.code,'LAS');
+    const {notices,checks}=related('',id,q);
+    assert.equal(notices.length,1);
+    assert.equal(notices[0].code,'CLT');
+    assert.match(notices[0].reason,/2027/);
+    assert.equal(checks.length,0);
+  }
+  assert.equal(find('LAS',id).length,2);
+  assert.equal(find('CLT',id).length,1);
+  assert.equal(find('CLT',id,'A 指廊').length,0);
+  assert.equal(related('CLT',id,'','D/E 指廊').notices.length,0);
+  assert.equal(related('CLT',id,'','A 指廊').notices.length,1);
+  assert.equal(find('BOM',id).length,0);
+  assert.match(related('BOM',id).notices[0].reason,/Coco Club.*Adani/);
+}
+assert.match(rules('LAS','amexblack','Sidecar'),/僅適用白金及 Delta Reserve/);
+assert.equal(find('LAS','amexblack','','小型貴賓室')[0].room.hours,'08:00–22:00');
+assert.ok(find('LAS','amex','','Sidecar')[0].room.place.includes('D1'));
+assert.equal(related('','pp','Sidecar').notices.length,0);
+assert.equal(related('','','CLT Sidecar').notices.length,1);
+assert.equal(related('','','TPE 黑卡').checks.length,4);
+assert.equal(related('','amexblack','TPE','T1').checks.length,2);
+assert.equal(related('','amexblack','環亞').checks.length,20);
+assert.equal(related('','amexblack','Escape').checks.length,2);
+assert.equal(related('HND','amexblack','Delta').checks.length,1);
+assert.equal(related('','amexblack').checks.filter(r=>r.amexNetwork==='delta').length,4);
+assert.equal(related('','amexblack').checks.length,26);
+assert.equal(related('','amexblack').checks.filter(r=>r.methods.amexblack||r.amexNetwork==='eva').length,0);
+assert.equal(related('TPE','amex').checks.length,0);
+assert.equal(related('TPE','pp').checks.length,0);
+assert.equal(related('','amexeva').checks.length,6);
+assert.equal(related('','','MEX 長白').checks.length,4);
+assert.equal(find('MEX','amexblack').length,4);
+assert.equal(find('MTY','amex').length,2);
+assert.equal(find('MTY','amexeva').length,0);
+assert.equal(find('MEX','amexeva').length,0);
+assert.equal(find('','amexblack').length,30);
+assert.equal(find('','amex').length,56);
+assert.equal(find('','amexeva').length,54);
 for(const word of ['AMEX','美國運通','美運','American Express']){
-  assert.equal(find('','','',word).length,51);
+  assert.equal(find('','','',word).length,60);
 }
 for(const [word,id] of [['長白','amexeva'],['長榮簽帳白金','amexeva'],['大白','amex'],['黑卡','amexblack'],['Centurion 卡','amexblack'],['百夫長卡','amexblack']]){
   const list=find('','','',word);

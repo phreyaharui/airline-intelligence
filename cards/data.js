@@ -128,7 +128,8 @@ const cardLoungeGuide = {
       "ATH",
       "BUD",
       "CPH",
-      "HEL"
+      "HEL",
+      "ARN"
     ],
     "美國": [
       "HNL",
@@ -150,7 +151,10 @@ const cardLoungeGuide = {
       "DEN",
       "PHX",
       "SLC",
-      "LAS"
+      "LAS",
+      "CLT",
+      "PHL",
+      "EWR"
     ],
     "加拿大": [
       "YVR",
@@ -159,6 +163,7 @@ const cardLoungeGuide = {
     ],
     "拉丁美洲": [
       "MEX",
+      "MTY",
       "GRU",
       "EZE"
     ],
@@ -593,6 +598,10 @@ const cardLoungeGuide = {
       "赫爾辛基",
       "芬蘭 Finland Helsinki Vantaa"
     ],
+    "ARN": [
+      "斯德哥爾摩阿蘭達",
+      "瑞典 Sweden Stockholm Arlanda"
+    ],
     "HNL": [
       "檀香山",
       "美國 夏威夷 Honolulu Hawaii USA"
@@ -673,6 +682,18 @@ const cardLoungeGuide = {
       "拉斯維加斯",
       "美國 USA Las Vegas Harry Reid"
     ],
+    "CLT": [
+      "夏洛特道格拉斯",
+      "美國 USA Charlotte Douglas 夏洛特道葛拉斯"
+    ],
+    "PHL": [
+      "費城",
+      "美國 USA Philadelphia"
+    ],
+    "EWR": [
+      "紐華克自由",
+      "美國 USA Newark Liberty 紐瓦克 紐約 New York"
+    ],
     "YVR": [
       "溫哥華",
       "加拿大 Canada Vancouver"
@@ -688,6 +709,10 @@ const cardLoungeGuide = {
     "MEX": [
       "墨西哥城",
       "墨西哥 Mexico City"
+    ],
+    "MTY": [
+      "蒙特雷",
+      "墨西哥 Mexico Monterrey 蒙特瑞"
     ],
     "GRU": [
       "聖保羅瓜魯尤斯",
@@ -711,6 +736,35 @@ const cardLoungeGuide = {
     ]
   },
   links: {
+    "ax.twglobal": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card",
+    "ax.lhEnd": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MUC/Lufthansa-Senator-Lounge-Non-Schengen--Terminal-2-Satellitengeb-ude-OxKAHufGCC/",
+    "ax.directory": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network/",
+    "ax.lasLaunch": "https://www.americanexpress.com/en-us/newsroom/travel-dining-experiences/american-express-opens-first-ever-sidecar-by-the-centurion-lounge/",
+    "ax.growth": "https://www.americanexpress.com/en-us/newsroom/travel-dining-experiences/with-32-locations-and-growing-american-express-expands-its-indu/",
+    "ax.clt": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/CLT/-The-Centurion-Lounge--D-E-cp2FkCMVBa/",
+    "ax.cltSide": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/CLT/Sidecar-by-the-Centurion-Lounge--A--Ad9GI9SxY0/",
+    "ax.cltSyear": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/CLT/Sidecar-by-the-Centurion-Lounge-Coming-Soon-Main-Terminal-Concourse-A-Ad9GI9SxY0/",
+    "ax.lasInfo": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LAS/Sidecar-by-the-Centurion-Lounge-Concourse-D-MRDikR6Vki/",
+    "ax.del": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/DEL/-The-Centurion-Lounge---3--9I3BrxTcBc/",
+    "ax.eze": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/EZE/The-Centurion-Lounge-Terminal-B-dTfz4sSqSd/",
+    "ax.mex10": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MEX/-The-Centurion-Lounge-1--BS5dOzTIjp/",
+    "ax.mex17": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MEX/-The-Centurion-Lounge--1--HfBUdhq7Bj/",
+    "ax.mex23": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MEX/Centurion-Club---Sala-F1-1--Q0JDcQDRXY",
+    "ax.mex2": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MEX/the-centurion-lounge-terminal2-DrKej2DZbr/",
+    "ax.mtyA": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MTY/Centurion-Club-A--T8Viw5oqRf/",
+    "ax.mtyB": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MTY/american-express-centurion-club-terminalb-3Yk8TT805n",
+    "ax.mexRules": "https://www.americanexpress.com/mx/beneficios/centurion-lounge.html",
+    "ax.evaglobal": "https://www.americanexpress.com/tw/campaigns/eva-platinum/rewards.html",
+    "ax.pontus": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ARN/American-Express-Lounge-by-Pontus-Frithiof-Terminal-5-wuF8H1KrZa/",
+    "ax.arnLocal": "https://www.americanexpress.com/content/dam/amex/se/documents/code-of-conduct-centurion.pdf#page=1",
+    "ax.arnPlat": "https://www.americanexpress.com/content/dam/amex/se/documents/amex-pop-up-lounge-tcs-platinum.pdf#page=1",
+    "ax.bomClosed": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/BOM/the-american-express-lounge-terminal-2-domestic-FvydWly2vt/",
+    "ax.phlClosed": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/PHL/The-Centurion-Lounge-Terminal-A-Ovest-BAUofPQyQa/",
+    "ax.lhr5": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LHR/The-Centurion-Lounge-Coming-Soon-Terminal-5-39XVJXOrjx/",
+    "ax.ewr": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/EWR/The-Centurion-Lounge-Coming-Soon-Terminal-A-mZHEN5cwFZ/",
+    "ax.bos": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/BOS/The-Centurion-Lounge-Coming-Soon-Terminal-C--z9si3QcopB/",
+    "ax.ppl": "https://www.plazapremiumlounge.com/en-uk/americanexpress",
+    "ax.cltTime": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/CLT/The-Centurion-Lounge-Main-Terminal-Concourse-D-E-cp2FkCMVBa/",
     "ax.centurion": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network/access/",
     "ax.australia": "https://www.americanexpress.com/en-au/credit-cards/membership-benefits/travel/airport-lounges/the-centurion-lounge/",
     "ax.platinum": "https://www.americanexpress.com/zh-tw/benefits/travel/the-platinum-card/",
@@ -1360,6 +1414,110 @@ const cardLoungeGuide = {
       "reason": "龍騰名錄標示暫停使用，未計入可用館別。持航空公司邀請函或星空聯盟會員資格者，請另向航空公司確認。",
       "sources": [
         "dp.CDG"
+      ]
+    }
+  ],
+  amexNotices: [
+    {
+      "code": "CLT",
+      "terminal": "A 指廊",
+      "name": "Sidecar by The Centurion Lounge",
+      "amexNetwork": "sidecar",
+      "status": "籌備中",
+      "reason": "預計 2027 年於主航廈 A 指廊安檢後開幕。入場時間與攜伴規則待公布。現有一般館位於 D/E 指廊。",
+      "sources": [
+        "ax.cltSide",
+        "ax.cltSyear",
+        "ax.growth"
+      ],
+      "aliases": [
+        "小型貴賓室",
+        "小型館",
+        "迷你貴賓室",
+        "迷你館"
+      ]
+    },
+    {
+      "code": "BOM",
+      "terminal": "T2",
+      "name": "The Centurion Lounge",
+      "amexNetwork": "centurion",
+      "status": "暫停營業",
+      "reason": "國內線館重開日待公告。美運公告黑卡可改到 T2 Coco Club 餐廳內的貴賓室，簽帳白金可改到 T2 Adani Lounge。替代館開放時間、長榮聯名卡與攜伴資格請先確認。",
+      "sources": [
+        "ax.bomClosed"
+      ],
+      "aliases": [
+        "Coco Club",
+        "Adani Lounge",
+        "印度國內線"
+      ]
+    },
+    {
+      "code": "PHL",
+      "terminal": "A 航廈西區",
+      "name": "The Centurion Lounge",
+      "amexNetwork": "centurion",
+      "status": "暫停營業",
+      "reason": "2026.10.16 起擴建，預計 2027 年底前重新開放。",
+      "sources": [
+        "ax.phlClosed"
+      ],
+      "aliases": []
+    },
+    {
+      "code": "EWR",
+      "terminal": "A 航廈",
+      "name": "The Centurion Lounge",
+      "amexNetwork": "centurion",
+      "status": "籌備中",
+      "reason": "預計 2027 年開幕，位於出境安檢後。",
+      "sources": [
+        "ax.ewr"
+      ],
+      "aliases": []
+    },
+    {
+      "code": "LHR",
+      "terminal": "T5",
+      "name": "The Centurion Lounge",
+      "amexNetwork": "centurion",
+      "status": "籌備中",
+      "reason": "預計 2028 年開幕，位於出境安檢後。現有一般館位於 T3。",
+      "sources": [
+        "ax.lhr5"
+      ],
+      "aliases": []
+    },
+    {
+      "code": "BOS",
+      "terminal": "C 航廈",
+      "name": "The Centurion Lounge",
+      "amexNetwork": "centurion",
+      "status": "籌備中",
+      "reason": "預計 2029 年開幕，位於出境安檢後。",
+      "sources": [
+        "ax.bos"
+      ],
+      "aliases": []
+    },
+    {
+      "code": "ARN",
+      "terminal": "T5",
+      "name": "American Express Lounge by Pontus Frithiof",
+      "amexNetwork": "pontus",
+      "status": "台灣卡待確認",
+      "reason": "T5 近 E 登機區，La Girafe 對面。館方另訂資格，適用黑卡主、附卡各可帶 2 位，適用一般白金各可帶 1 位。須出示有效 Access Card 與當日登機證。瑞典條款排除聯名卡，台灣長榮卡介紹則列瑞典，請先核對。",
+      "sources": [
+        "ax.pontus",
+        "ax.arnLocal",
+        "ax.arnPlat",
+        "ax.evaglobal"
+      ],
+      "aliases": [
+        "Centurion",
+        "百夫長",
+        "斯德哥爾摩"
       ]
     }
   ],
@@ -5204,6 +5362,28 @@ const cardLoungeGuide = {
       "features": "點心飲料、Wi-Fi"
     },
     {
+      "code": "DEL",
+      "terminal": "T1D",
+      "name": "The Centurion Lounge",
+      "place": "國內線安檢後 4 樓，近 2 號登機門",
+      "hours": "24 小時",
+      "amexNetwork": "local",
+      "methods": {
+        "amex": {
+          "source": "ax.del"
+        },
+        "amexeva": {
+          "source": "ax.del",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.del",
+          "terms": "ax.directory"
+        }
+      },
+      "note": "國內線出發區，請先確認登機證可進入該區。"
+    },
+    {
       "code": "BOM",
       "terminal": "T2",
       "name": "Adani Silver International Lounge",
@@ -7006,7 +7186,7 @@ const cardLoungeGuide = {
       "code": "LAS",
       "terminal": "D 指廊",
       "name": "Sidecar by The Centurion Lounge",
-      "place": "D1 登機門對面",
+      "place": "D 指廊，從 D1 登機門對面的 Centurion Lounge 步行可達",
       "hours": "08:00–22:00",
       "amexNetwork": "sidecar",
       "methods": {
@@ -7023,7 +7203,42 @@ const cardLoungeGuide = {
         }
       },
       "sources": [
-        "ax.lasTime"
+        "ax.lasTime",
+        "ax.lasInfo",
+        "ax.lasLaunch"
+      ],
+      "features": "掃描桌上 QR Code 點選小盤料理及飲品，送餐到座。",
+      "note": "2026.03.04 開幕。與一般館分開，座位有限，同行者可能分桌。未滿 21 歲可用座位較少。",
+      "aliases": [
+        "小型貴賓室",
+        "小型館",
+        "迷你貴賓室",
+        "迷你館"
+      ]
+    },
+    {
+      "code": "CLT",
+      "terminal": "D/E 指廊",
+      "name": "The Centurion Lounge",
+      "place": "安檢後，D 與 E 指廊交會處的夾層",
+      "hours": "05:30–22:30",
+      "amexNetwork": "centurion",
+      "methods": {
+        "amex": {
+          "source": "ax.clt"
+        },
+        "amexeva": {
+          "source": "ax.clt",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.clt",
+          "terms": "ax.centurion"
+        }
+      },
+      "features": "餐飲、家庭室、淋浴",
+      "sources": [
+        "ax.cltTime"
       ]
     },
     {
@@ -7159,6 +7374,113 @@ const cardLoungeGuide = {
       "features": "點心飲料、Wi-Fi"
     },
     {
+      "code": "MEX",
+      "terminal": "T1",
+      "name": "The Centurion Lounge · B 區",
+      "place": "國內線 B 區，近 10 號登機門",
+      "hours": "05:00–23:00",
+      "amexNetwork": "mexico",
+      "methods": {
+        "amex": {
+          "source": "ax.mex10"
+        },
+        "amexblack": {
+          "source": "ax.mex10",
+          "terms": "ax.directory"
+        }
+      },
+      "note": "部分餐點另計費。"
+    },
+    {
+      "code": "MEX",
+      "terminal": "T1",
+      "name": "The Centurion Lounge · 17–18 號門",
+      "place": "國內線，近 17、18 號登機門",
+      "hours": "05:00–22:00（墨西哥官網）",
+      "amexNetwork": "mexico",
+      "methods": {
+        "amex": {
+          "source": "ax.mex17"
+        },
+        "amexblack": {
+          "source": "ax.mex17",
+          "terms": "ax.directory"
+        }
+      },
+      "note": "全球名錄另列至 23:00，晚間請先確認。"
+    },
+    {
+      "code": "MEX",
+      "terminal": "T1",
+      "name": "The Centurion Lounge · 國際線",
+      "place": "國際線安檢後，近 23 號登機門",
+      "hours": "05:00–22:00（墨西哥官網）",
+      "amexNetwork": "mexico",
+      "methods": {
+        "amex": {
+          "source": "ax.mex23"
+        },
+        "amexblack": {
+          "source": "ax.mex23",
+          "terms": "ax.directory"
+        }
+      },
+      "note": "全球名錄另列至 23:00，晚間請先確認。"
+    },
+    {
+      "code": "MEX",
+      "terminal": "T2",
+      "name": "The Centurion Lounge",
+      "place": "安檢後搭電梯或電扶梯到夾層，沿走廊再上樓",
+      "hours": "05:00–23:00",
+      "amexNetwork": "mexico",
+      "methods": {
+        "amex": {
+          "source": "ax.mex2"
+        },
+        "amexblack": {
+          "source": "ax.mex2",
+          "terms": "ax.directory"
+        }
+      }
+    },
+    {
+      "code": "MTY",
+      "terminal": "A 航廈",
+      "name": "The Centurion Lounge",
+      "place": "近 4 號登機門",
+      "hours": "05:00–22:00（週六請先確認）",
+      "amexNetwork": "mexico",
+      "methods": {
+        "amex": {
+          "source": "ax.mtyA"
+        },
+        "amexblack": {
+          "source": "ax.mtyA",
+          "terms": "ax.directory"
+        }
+      },
+      "note": "墨西哥官網列每日營業至 22:00。全球名錄部分時段列週六至 21:00。"
+    },
+    {
+      "code": "MTY",
+      "terminal": "B 航廈",
+      "name": "The Centurion Lounge",
+      "place": "4 號登機門對面",
+      "hours": "05:00–22:00（週六請先確認）",
+      "amexNetwork": "mexico",
+      "methods": {
+        "amex": {
+          "source": "ax.mtyB"
+        },
+        "amexblack": {
+          "source": "ax.mtyB",
+          "terms": "ax.directory"
+        }
+      },
+      "note": "墨西哥官網列每日營業至 22:00。全球名錄部分時段列週六至 21:00。"
+    },
+    {
       "code": "GRU",
       "terminal": "T3",
       "name": "W Premium Lounge - The Pier",
@@ -7208,6 +7530,28 @@ const cardLoungeGuide = {
           "rule": "依阿根廷 Visa 公告，限合資格 Visa Signature 於起飛前 24 小時內使用。請提前 24 小時透過 App 預約，未預約者視現場名額入場。"
         }
       }
+    },
+    {
+      "code": "EZE",
+      "terminal": "B 航廈",
+      "name": "The Centurion Lounge",
+      "place": "國際線出境區，從 15 號登機門附近的樓梯上 2 樓",
+      "hours": "09:00–00:00（近期時刻表週四至 20:00，行前請複核）",
+      "amexNetwork": "local",
+      "methods": {
+        "amex": {
+          "source": "ax.eze"
+        },
+        "amexeva": {
+          "source": "ax.eze",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.eze",
+          "terms": "ax.directory"
+        }
+      },
+      "features": "自助餐、酒吧、家庭室"
     },
     {
       "code": "CAI",
