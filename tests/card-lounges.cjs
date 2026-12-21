@@ -4,9 +4,9 @@ const {join}=require('node:path');
 const vm=require('node:vm');
 const assert=require('node:assert/strict');
 const load=name=>readFileSync(join(__dirname,'..',name),'utf8');
-const {guide,plans,findRooms,currentPlan,sourceAddress,amexEntry,entryMethod,amexComparison,amexRelated}=vm.runInNewContext(
+const {guide,plans,findRooms,currentPlan,unionPayTerms,sourceAddress,amexEntry,entryMethod,amexComparison,amexRelated}=vm.runInNewContext(
   ['source-links.js','cards/data.js','cards/cards.js'].map(load).join('\n')+
-  '\n({guide:cardLoungeGuide,plans:accessPlans,findRooms,currentPlan,sourceAddress,amexEntry,entryMethod,amexComparison,amexRelated})',{URL});
+  '\n({guide:cardLoungeGuide,plans:accessPlans,findRooms,currentPlan,unionPayTerms,sourceAddress,amexEntry,entryMethod,amexComparison,amexRelated})',{URL});
 const keys=new Set();
 const checkSource=id=>assert.ok(id && sourceAddress(guide.links[id]),'Missing official link '+id);
 for(const [id,plan] of Object.entries(plans)){
@@ -173,7 +173,36 @@ assert.ok(plans.visa.applyUntil<plans.visa.until);
 assert.match(plans.visa.entry,/不能攜伴.*399.*4 次.*300/);
 assert.equal(find('GRU','','','VAC')[0].room.name,'Visa Infinite Lounge');
 assert.equal(find('EZE','','','Visa Signature').length,1);
-assert.equal(find('SIN','dc').length,5);
+assert.equal(find('SIN','dc').length,9);
+for(const id of ['pp','mc']){
+  assert.equal(find('SIN',id).length,10);
+  assert.equal(find('SIN',id,'','Marhaba').length,2);
+  assert.match(find('SIN',id,'T1','Marhaba')[0].room.methods[id].rule,/轉機旅客不適用/);
+  assert.match(find('SIN',id,'T3','Marhaba')[0].room.warning,/02:00–05:00/);
+  assert.match(find('SIN',id,'','Jewel')[0].room.methods[id].rule,/當日.*3 小時.*未滿 3 歲/);
+  assert.equal(find('HKG',id,'','Kyra').length,2);
+  assert.equal(find('HKG',id,'','Kyra 40')[0].room.hours,'06:00–00:00');
+  assert.equal(find('HKG',id,'','Kyra 23')[0].room.hours,'05:30–00:00');
+  assert.equal(find('ICN',id,'T1').length,4);
+  assert.equal(find('ICN',id,'T1 登機棟','115').length,1);
+  assert.match(find('ICN',id,'T1 登機棟','115')[0].room.methods[id].rule,/5 小時.*3 歲/);
+}
+assert.match(find('ICN','pp','T1','SKY HUB 東翼')[0].room.methods.pp.rule,/不接受兒童/);
+assert.match(find('ICN','pp','T1','SKY HUB 西翼')[0].room.methods.pp.rule,/未滿 3 歲免費/);
+assert.match(find('ICN','pp','T1','Matina 東翼')[0].room.methods.pp.rule,/07:00–19:30/);
+assert.equal(find('SIN','dc','','Jewel').length,0);
+assert.equal(find('SIN','lk').length,3);
+assert.equal(find('HKG','amexblack','','Kyra').length,0);
+for(const [terminal,near] of [['T1','Bench'],['T2','Asian Kitchen']]){
+  const room=find('CEB','pp',terminal)[0].room;
+  assert.ok(room.place.includes(near));
+  assert.ok(find('CEB','pp',terminal,'','2027-02-28')[0].room.place.includes(near));
+  assert.match(find('CEB','pp',terminal,'','2027-03-01')[0].room.place,/機場指標/);
+  assert.equal(find('CEB','pp',terminal,near,'2027-03-01').length,0);
+  assert.match(room.warning,/預計整修至 2027 年 2 月/);
+  assert.match(guide.links[room.sources[0]],/plazapremiumlounge\.com.*cebu/);
+}
+assert.match(plans.lk.entry,/虛擬卡須先註冊.*3\.25/);
 assert.equal(find('HND','','','大來').length,6);
 assert.equal(find('HND','dcjp','T2','南').length,0);
 assert.equal(find('NRT','dcjp').length,4);
@@ -195,12 +224,27 @@ for(const id of ['uhk','uprestige']){
     }
   }
 }
-assert.equal(find('TPE','uprestige','','','2027-01-01').length,0);
+for(const date of ['2026-12-31','2027-01-01','2027-01-31','2027-02-01','2027-06-30']){
+  assert.equal(find('TPE','uprestige','','',date).length,5);
+  assert.equal(find('','uprestige','','',date).length,32);
+}
+assert.equal(find('','uprestige','','','2027-07-01').length,0);
+assert.match(plans.uprestige.entry,/不能共用免費次數/);
+assert.match(plans.uhk.entry,/可與同行者共用/);
+for(const id of ['uprestige','uhk']){
+  assert.match(unionPayTerms(id,'2027-01-05'),/US\$35.*US\$38/);
+  assert.doesNotMatch(unionPayTerms(id,'2027-01-06'),/US\$35/);
+  assert.match(unionPayTerms(id,'2027-01-06'),/US\$38/);
+}
+assert.match(unionPayTerms('uprestige','2027-01-31'),/10 次.*5 次/);
+assert.doesNotMatch(unionPayTerms('uprestige','2027-02-01'),/10 次/);
+assert.match(unionPayTerms('uprestige','2027-02-01'),/5 次/);
+assert.equal(unionPayTerms('lk','2026-12-20'),'');
 assert.equal(find('TPE','uhk','','','2027-10-19').length,5);
 assert.equal(find('TPE','uhk','','','2027-10-20').length,0);
 assert.equal(find('SIN','','','Jewel 銀聯')[0].room.name,'Changi Lounge');
-assert.equal(find('','','','大來卡').length,117);
-assert.equal(find('','','','Diners Club').length,117);
+assert.equal(find('','','','大來卡').length,121);
+assert.equal(find('','','','Diners Club').length,121);
 
 assert.equal(find('HKG','uprestige','','60')[0].room.methods.uprestige.window,'06:00–翌日 01:00');
 for(const id of ['uhk','uprestige']){

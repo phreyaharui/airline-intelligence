@@ -217,7 +217,8 @@ function stationInfo(id,code,date=localToday){
 }
 function roomArea(r,date=localToday){
  const temp=r.temporaryArea;
- return temp&&temp.start<=date&&date<=temp.end?temp.location:r.area;
+ if(!temp||date<temp.start)return r.area;
+ return date<=temp.end?temp.location:(temp.after||r.area);
 }
 function stationNotice(id,code,open=false){
  const info=stationInfo(id,code);
@@ -369,6 +370,7 @@ function roomCard(r,id){
  const cardLink=(program,label)=>'<a href="?topic=lounge&amp;view=cards&amp;airport='+encodeURIComponent(r.code)+'&amp;program='+program+'&amp;terminal='+encodeURIComponent(cardRoom.terminal)+'">'+label+' →</a>';
  const routes=[];
  if(cardRoom&&byCard==='eva'){
+  if(['TPE','KHH'].includes(r.code))routes.push(esc(evaBoardingNotice));
   if(cardRoom.methods.amexblack)routes.push(esc(evaBlackAccess(cardRoom))+' '+cardLink('amexblack','查 Centurion 黑卡'));
   if(cardRoom.methods.amexeva)routes.push('長榮簽帳白金卡限本人，須另查航班、艙等及票種。 '+cardLink('amexeva','查長榮簽帳白金卡'));
  }else if(cardRoom&&byCard==='delta'){

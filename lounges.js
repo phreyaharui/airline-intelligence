@@ -2597,7 +2597,7 @@ const loungeGuide = {
   ],
   [
    "環亞 · 宿霧整修期間臨時館與原址",
-   "https://www.plazapremiumlounge.com/en-uk/find/asia/philippines/cebu/mactan-cebu-international-airport/departures-terminal-two?currency=USD&date=2026-10-31&propertycode=PRPRTY921&time=0900"
+   "https://www.plazapremiumlounge.com/en-uk/find/asia/philippines/cebu/mactan-cebu-international-airport/departures-terminal-two"
   ],
   [
    "越竹 · 河內 First Lounge",
@@ -4152,8 +4152,9 @@ const loungeGuide = {
      ],
      "temporaryArea": {
       "start": "2026-10-12",
-      "end": "2026-12-21",
-      "location": "T2 · 整修期間暫移至 14、15 號登機門附近，Asian Kitchen 旁（至 2026 年 12 月 21 日）"
+      "end": "2027-02-28",
+      "after": "T2 · 原館整修後的開放位置請依機場指標及當班邀請前往",
+      "location": "T2 · 整修期間暫移至 14、15 號登機門附近，Asian Kitchen 旁（原館預計整修至 2027 年 2 月）"
      }
     },
     {
@@ -6075,8 +6076,9 @@ const loungeGuide = {
      ],
      "temporaryArea": {
       "start": "2026-10-12",
-      "end": "2026-12-21",
-      "location": "T2 · 整修期間暫移至 14、15 號登機門附近，Asian Kitchen 旁（至 2026 年 12 月 21 日）"
+      "end": "2027-02-28",
+      "after": "T2 · 原館整修後的開放位置請依機場指標及當班邀請前往",
+      "location": "T2 · 整修期間暫移至 14、15 號登機門附近，Asian Kitchen 旁（原館預計整修至 2027 年 2 月）"
      }
     },
     {
@@ -6785,8 +6787,9 @@ const loungeGuide = {
      ],
      "temporaryArea": {
       "start": "2026-10-12",
-      "end": "2026-12-21",
-      "location": "T2 · 整修期間暫移至 14、15 號登機門附近，Asian Kitchen 旁（至 2026 年 12 月 21 日）"
+      "end": "2027-02-28",
+      "after": "T2 · 原館整修後的開放位置請依機場指標及當班邀請前往",
+      "location": "T2 · 整修期間暫移至 14、15 號登機門附近，Asian Kitchen 旁（原館預計整修至 2027 年 2 月）"
      }
     },
     {

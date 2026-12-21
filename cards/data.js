@@ -1423,7 +1423,32 @@ const cardLoungeGuide = {
     "ca.CDG": "https://www.visaairportcompanion.ca/lounges?airport=Paris+Charles+de+Gaulle+Airport&type=1&lang=en",
     "ca.AMS": "https://www.visaairportcompanion.ca/lounges?airport=Amsterdam+Airport+Schiphol&type=1&lang=en",
     "ca.FRA": "https://www.visaairportcompanion.ca/lounges?airport=Frankfurt+Airport&type=1&lang=en",
-    "ca.FCO": "https://www.visaairportcompanion.ca/lounges?airport=Rome+Fiumicino+Airport&type=1&lang=en"
+    "ca.FCO": "https://www.visaairportcompanion.ca/lounges?airport=Rome+Fiumicino+Airport&type=1&lang=en",
+    "pp.SIN0": "https://www.prioritypass.com/en-GB/lounges/singapore/singapore-changi-airport/sin0-ambassador-transit-lounge",
+    "pp.SIN8": "https://www.prioritypass.com/en-GB/lounges/singapore/singapore-changi-airport/sin8-ambassador-transit-lounge",
+    "pp.SIN21": "https://www.prioritypass.com/en-GB/lounges/singapore/singapore-changi-airport/sin21-changi-lounge",
+    "pp.SIN9": "https://www.prioritypass.com/en-GB/lounges/singapore/singapore-changi-airport/sin9-marhaba-lounge",
+    "pp.SIN17": "https://www.prioritypass.com/en-GB/lounges/singapore/singapore-changi-airport/sin17-marhaba-lounge",
+    "mc.SIN9": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SIN9",
+    "mc.SIN17": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SIN17",
+    "mc.SIN21": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SIN21",
+    "mc.SIN8": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SIN8",
+    "mc.SIN0": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SIN0",
+    "diners.SIN9": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Singapore.Singapore.dnata-lounge-1.SIN9/",
+    "diners.SIN0": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Singapore.Singapore.ambassador-transit-lounge-1.SIN0/",
+    "diners.SIN17": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Singapore.Singapore.dnata-lounge.SIN17/",
+    "diners.SIN8": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Singapore.Singapore.ambassador-transit-lounge.SIN8/",
+    "pp.HKG19": "https://www.prioritypass.com/en-GB/lounges/hong-kong/hong-kong-international-chek-lap-kok/hkg19-kyra-lounge",
+    "mc.HKG19": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HKG19",
+    "kyra23": "https://theclubairportlounges.com/lounges/hkg-kyra-lounge-terminal-1",
+    "kyra40": "https://theclubairportlounges.com/lounges/hkg-kyra-lounge-terminal-1-level-7",
+    "pp.ICN2": "https://www.prioritypass.com/en-GB/lounges/south-korea/incheon-international/icn2-matina",
+    "pp.ICN9": "https://www.prioritypass.com/en-GB/lounges/south-korea/incheon-international/icn9-sky-hub-lounge",
+    "mc.ICNconcourse": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ICN10",
+    "plazaCEB2": "https://www.plazapremiumlounge.com/en-uk/find/asia/philippines/cebu/mactan-cebu-international-airport/departures-terminal-two",
+    "plazaCEB1": "https://www.plazapremiumlounge.com/en-uk/find/asia/philippines/cebu/mactan-cebu-international-airport/domestic-departure-terminal-one",
+    "orientalDec": "https://www.orientalclublounge.com/news-detail/ChangeOpeningHours-Dec/",
+    "pp.ICNconcourse": "https://www.prioritypass.com/en-GB/lounges/south-korea/incheon-international/icn10-sky-hub-lounge"
   },
   pending: [
     {
@@ -1811,7 +1836,10 @@ const cardLoungeGuide = {
       "features": "餐飲、Wi-Fi、淋浴",
       "note": "Oriental Club Lounge。23:00–翌日 05:00 座位和餐飲有限，暫停淋浴服務。",
       "warning": "2026 年 12 月 25 日 23:00 至 26 日 05:00 清潔閉館。",
-      "alertUntil": "2026-12-26"
+      "alertUntil": "2026-12-26",
+      "sources": [
+        "orientalDec"
+      ]
     },
     {
       "code": "TPE",
@@ -2190,7 +2218,7 @@ const cardLoungeGuide = {
     {
       "code": "HKG",
       "terminal": "T1",
-      "name": "Kyra Lounge",
+      "name": "Kyra Lounge · 23 號閘口",
       "place": "出境後 6 樓，近 23 號登機門",
       "hours": "05:30–00:00",
       "methods": {
@@ -2204,7 +2232,43 @@ const cardLoungeGuide = {
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "note": "23:30 截止入場及點餐。"
+      "note": "最晚 23:30 入場。",
+      "aliases": [
+        "Gate 23",
+        "23 號登機門"
+      ],
+      "sources": [
+        "kyra23",
+        "hkh.0"
+      ]
+    },
+    {
+      "code": "HKG",
+      "terminal": "T1",
+      "name": "Kyra Lounge · 40 號閘口",
+      "place": "國際線出境西大堂 7 樓，近 40 號登機門",
+      "hours": "06:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.HKG19",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.HKG19",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 2 歲免費。"
+        }
+      },
+      "features": "餐飲、Wi-Fi",
+      "note": "最晚 23:30 入場。從東大堂可搭機場旅客捷運或步行約 10–15 分鐘，請預留返回登機門的時間。",
+      "aliases": [
+        "Gate 40",
+        "Kyra | Taste by Priceless",
+        "Kyra Taste by Priceless"
+      ],
+      "sources": [
+        "kyra40",
+        "hkh.0"
+      ]
     },
     {
       "code": "HKG",
@@ -3605,7 +3669,7 @@ const cardLoungeGuide = {
       "terminal": "T1",
       "name": "SKY HUB Lounge · 東翼",
       "place": "國際線出境後 4 樓，近 11 號登機門",
-      "hours": "每日 21:30–22:00 暫停開放",
+      "hours": "00:00–21:30、22:00–24:00",
       "methods": {
         "lk": {
           "source": "jcb.0"
@@ -3639,6 +3703,9 @@ const cardLoungeGuide = {
       "features": "餐飲",
       "sources": [
         "ckorea.3"
+      ],
+      "aliases": [
+        "Sky Hub East Wing"
       ]
     },
     {
@@ -3646,7 +3713,7 @@ const cardLoungeGuide = {
       "terminal": "T1",
       "name": "SKY HUB Lounge · 西翼",
       "place": "國際線出境後 4 樓，近 42 號登機門",
-      "hours": "每日 21:30–22:00 暫停開放",
+      "hours": "00:00–21:30、22:00–24:00",
       "methods": {
         "lk": {
           "source": "jcb.0"
@@ -3670,11 +3737,18 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.ICN"
+        },
+        "pp": {
+          "source": "pp.ICN9",
+          "rule": "最多停留 5 小時，未滿 3 歲免費。"
         }
       },
       "features": "餐飲",
       "sources": [
         "ckorea.3"
+      ],
+      "aliases": [
+        "Sky Hub West Wing"
       ]
     },
     {
@@ -3706,6 +3780,10 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.ICN"
+        },
+        "pp": {
+          "source": "pp.ICN2",
+          "rule": "最多停留 3 小時。本人及同行者均須出示當日已確認的登機證。未滿 3 歲免費。供餐至 21:30。07:00–19:30 可免費使用淋浴。"
         }
       },
       "features": "餐飲",
@@ -3725,7 +3803,7 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "im.1",
-          "rule": "未滿 3 歲免費。"
+          "rule": "最多停留 3 小時。本人及同行者均須出示當日已確認的登機證。未滿 3 歲免費。供餐至 21:30。"
         },
         "mc": {
           "source": "cmicn.3",
@@ -3863,7 +3941,7 @@ const cardLoungeGuide = {
       "terminal": "T1 登機棟",
       "name": "SKY HUB Lounge · 115 號登機門",
       "place": "國際線出境管制區，登機棟 4 樓，近 115 號登機門",
-      "hours": "06:00–22:00，21:30 停止供餐",
+      "hours": "06:00–22:00，供餐 06:30–21:30",
       "features": "餐飲",
       "sources": [
         "sk.icn"
@@ -3881,6 +3959,14 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.ICN"
+        },
+        "pp": {
+          "source": "pp.ICNconcourse",
+          "rule": "限國際線出發，最多停留 5 小時，未滿 3 歲免費。"
+        },
+        "mc": {
+          "source": "mc.ICNconcourse",
+          "rule": "限國際線出發，最多停留 5 小時，未滿 3 歲免費。"
         }
       }
     },
@@ -4471,7 +4557,7 @@ const cardLoungeGuide = {
       "aliases": [
         "Jewel"
       ],
-      "place": "Jewel 1 樓公共區，轉機旅客須先入境新加坡",
+      "place": "Jewel 1 樓公共區，近 E 區電梯、提前報到櫃檯對面。轉機旅客須先入境新加坡。",
       "hours": "06:00–22:00，21:00 停止供餐",
       "features": "餐飲、Wi-Fi",
       "note": "館方公告淋浴設施暫停開放。",
@@ -4484,6 +4570,14 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.SIN"
+        },
+        "pp": {
+          "source": "pp.SIN21",
+          "rule": "本人及同行者均須出示當日已確認的登機證。最多停留 3 小時，未滿 3 歲免費。每人含 1 份熱食、1 杯啤酒，另有無酒精飲料及點心。"
+        },
+        "mc": {
+          "source": "mc.SIN21",
+          "rule": "本人及同行者均須出示當日已確認的登機證。最多停留 3 小時，未滿 3 歲免費。每人含 1 份熱食、1 杯啤酒，另有無酒精飲料及點心。"
         }
       },
       "sources": [
@@ -4494,7 +4588,7 @@ const cardLoungeGuide = {
       "code": "SIN",
       "terminal": "T1",
       "name": "Marhaba Lounge",
-      "place": "出境轉機區 3 樓",
+      "place": "出境證照查驗後上 3 樓，水晶玉拉麵小籠包餐廳對面",
       "hours": "24 小時",
       "features": "餐飲、Wi-Fi",
       "sources": [
@@ -4509,6 +4603,18 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.SIN"
+        },
+        "pp": {
+          "source": "pp.SIN17",
+          "rule": "轉機旅客不適用。最多停留 3 小時，未滿 6 歲免費。"
+        },
+        "mc": {
+          "source": "mc.SIN17",
+          "rule": "轉機旅客不適用。最多停留 3 小時，未滿 6 歲免費。"
+        },
+        "dc": {
+          "source": "diners.SIN17",
+          "rule": "轉機旅客不適用。最多停留 3 小時，未滿 6 歲免費。"
         }
       }
     },
@@ -4516,7 +4622,7 @@ const cardLoungeGuide = {
       "code": "SIN",
       "terminal": "T3",
       "name": "Marhaba Lounge",
-      "place": "出境轉機區 3 樓",
+      "place": "出境轉機區 3 樓，Singapore Food Street 對面",
       "hours": "24 小時",
       "features": "餐飲、Wi-Fi",
       "sources": [
@@ -4531,14 +4637,27 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.SIN"
+        },
+        "pp": {
+          "source": "pp.SIN9",
+          "rule": "最多停留 3 小時，未滿 6 歲免費。開放時間可能隨航班調整。"
+        },
+        "mc": {
+          "source": "mc.SIN9",
+          "rule": "最多停留 3 小時，未滿 6 歲免費。開放時間可能隨航班調整。"
+        },
+        "dc": {
+          "source": "diners.SIN9",
+          "rule": "最多停留 3 小時，未滿 6 歲免費。開放時間可能隨航班調整。"
         }
-      }
+      },
+      "warning": "整修期間座位減少，館內洗手間及淋浴暫停使用。每日 02:00–05:00 僅供飲料。"
     },
     {
       "code": "SIN",
       "terminal": "T2",
       "name": "Ambassador Transit Lounge",
-      "place": "出境轉機區 3 樓",
+      "place": "出境轉機區 3 樓，往向日葵花園（Sunflower Garden）途中",
       "hours": "24 小時",
       "features": "餐飲、Wi-Fi",
       "sources": [
@@ -4553,6 +4672,18 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.SIN"
+        },
+        "pp": {
+          "source": "pp.SIN8",
+          "rule": "最多停留 3 小時，未滿 2 歲免費。酒精飲料供應時間為 06:00–00:00。"
+        },
+        "mc": {
+          "source": "mc.SIN8",
+          "rule": "最多停留 3 小時，未滿 2 歲免費。酒精飲料供應時間為 06:00–00:00。酒精飲料、健身房及客房另計費。"
+        },
+        "dc": {
+          "source": "diners.SIN8",
+          "rule": "最多停留 3 小時，未滿 2 歲免費。酒精飲料供應時間為 06:00–00:00。"
         }
       }
     },
@@ -4560,7 +4691,7 @@ const cardLoungeGuide = {
       "code": "SIN",
       "terminal": "T3",
       "name": "Ambassador Transit Lounge",
-      "place": "出境轉機區 3 樓",
+      "place": "出境轉機區，從 B1 登機門前搭電扶梯至 3 樓，電影院旁",
       "hours": "24 小時",
       "features": "餐飲、Wi-Fi",
       "sources": [
@@ -4575,6 +4706,18 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.SIN"
+        },
+        "pp": {
+          "source": "pp.SIN0",
+          "rule": "最多停留 3 小時，未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.SIN0",
+          "rule": "最多停留 3 小時，未滿 2 歲免費。酒精飲料、健身房及客房另計費。"
+        },
+        "dc": {
+          "source": "diners.SIN0",
+          "rule": "最多停留 3 小時，未滿 2 歲免費。"
         }
       }
     },
@@ -5227,7 +5370,8 @@ const cardLoungeGuide = {
       "code": "CEB",
       "terminal": "T1",
       "name": "Plaza Premium Lounge",
-      "place": "國內線安檢後 1 樓右側",
+      "place": "國內線出境區，整修期間請至 9 號登機門附近，Bench 服飾店後方",
+      "placeAfterAlert": "國內線出境區，整修後開放位置請依機場指標前往",
       "hours": "24 小時",
       "methods": {
         "pp": {
@@ -5243,14 +5387,18 @@ const cardLoungeGuide = {
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "原館整修公告至 2026.12.21，期間改至 9 號登機門附近 Bench 店後方。請依現場指標確認。",
-      "alertUntil": "2026-12-21"
+      "warning": "原館預計整修至 2027 年 2 月，實際復業時間請以環亞公告為準。",
+      "alertUntil": "2027-02-28",
+      "sources": [
+        "plazaCEB1"
+      ]
     },
     {
       "code": "CEB",
       "terminal": "T2",
       "name": "Plaza Premium Lounge",
-      "place": "國際線出境後搭電梯至 1 樓，20 號登機門對面",
+      "place": "國際線出境區，整修期間請至 14、15 號登機門附近，Asian Kitchen 旁",
+      "placeAfterAlert": "國際線出境區，整修後開放位置請依機場指標前往",
       "hours": "24 小時",
       "methods": {
         "pp": {
@@ -5263,8 +5411,11 @@ const cardLoungeGuide = {
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "原館整修公告至 2026.12.21，期間改至 14、15 號登機門附近 Asian Kitchen 旁。請依現場指標確認。",
-      "alertUntil": "2026-12-21"
+      "warning": "原館預計整修至 2027 年 2 月，實際復業時間請以環亞公告為準。",
+      "alertUntil": "2027-02-28",
+      "sources": [
+        "plazaCEB2"
+      ]
     },
     {
       "code": "CRK",

@@ -325,6 +325,7 @@ for(const [name,markup] of evaTpeCards){
   assert.equal(markup.includes('program=amexeva'),name!=='The Infinity');
 }
 assert.match(roomHTML('BR','KHH'),/program=amexeva/);
+for(const code of ['TPE','KHH'])assert.match(roomHTML('BR',code),/不提供登機廣播.*20 分鐘/);
 assert.doesNotMatch(roomHTML('BR','BKK'),/program=amexeva/);
 assert.match(roomHTML('DL','HND'),/program=amex&amp;terminal=T3/);
 assert.doesNotMatch(roomHTML('DL','JFK'),/program=amex/);
@@ -397,13 +398,17 @@ assert.match(roomHTML('SQ','NRT'),/SQ637 僅限第 5 衛星廊/);
 assert.match(roomHTML('SQ','KIX'),/KIX Lounge Premium.*Solitaire PPS Club.*KIX Lounge Kansai/);
 assert.match(roomHTML('NZ','TPE'),/兒童計入攜伴名額/);
 for(const [date,temporary] of [['2026-10-11T15:59:59Z',false],['2026-10-11T16:00:00Z',true],
- ['2026-12-21T15:59:59Z',true],['2026-12-21T16:00:00Z',false]]){
+ ['2026-12-21T15:59:59Z',true],['2026-12-21T16:00:00Z',true],
+ ['2027-02-28T15:59:59Z',true],['2027-02-28T16:00:00Z',false]]){
  const test=app(date);
  for(const id of ['BR','SQ','VJ']){
   const view=test.run('airportBody("'+id+'","CEB")');
   assert.equal(view.includes('14、15 號登機門'),temporary,date);
-  assert.equal(view.includes('20 號登機門'),!temporary,date);
-  if(id==='SQ')assert.equal(view.includes('安檢後、證照查驗前'),!temporary,date);
+  const before=date<'2026-10-11T16:00:00Z';
+  assert.equal(view.includes('20 號登機門'),before,date);
+  assert.equal(view.includes('預計整修至 2027 年 2 月'),temporary,date);
+  assert.equal(view.includes('整修後的開放位置'),!temporary&&!before,date);
+  if(id==='SQ')assert.equal(view.includes('安檢後、證照查驗前'),before,date);
  }
 }
 assert.match(roomHTML('JL','TSA'),/經濟艙 Flex Y/);
