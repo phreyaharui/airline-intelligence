@@ -392,6 +392,8 @@ function airportBody(id,code){
  let guidance='';
  if(id==='BR'&&rows.every(r=>r.kind==='聯盟')){
   guidance='<p class="stationPolicy">適用 BR 班號、長榮自營國際線。同行者須搭同一航班，孩童計入名額。</p>';
+ }else if(id==='BR'&&code==='PVG'){
+  guidance='<p class="stationPolicy">長榮指定兩館的入場資格不同。長榮銀卡持豪經艙機票請前往 77 號東航館。以星盟金卡入場請查看 71 號國航館。</p>';
  }else if(id==='BR'&&!['TPE','KHH','BKK'].includes(code)){
   guidance='<p class="stationPolicy">搭長榮自營 BR 班號出境，金卡可帶 1 人，鑽石卡可帶 2 人。須搭同班機，孩童計入名額。銀卡須持豪經艙票或以哩程、電子憑證確認升等。以長榮指定館別為準。</p>';
  }
@@ -408,11 +410,12 @@ function stationPanel(id,initial){
  '<a target="_blank" rel="noopener noreferrer" href="'+esc(sourceAddress(loungeRefs[guide][1])||'#')+'">'+esc(loungeRefs[guide][0])+' ↗</a></div>';
 }
 function stationView(id,pick){
- const codes=stationCodes(id),initial=codes.includes(pick)?pick:codes[0];
+ const codes=stationCodes(id);
  if(serviceNotes[id]&&!codes.length)return stationNotice(id,pick,true)+lounges(id);
- const notices=codes.length?(codes.includes(pick)?'':stationNotice(id,pick,true)):
-  noticeCodes(id).map(c=>stationNotice(id,c,c===pick)).join('');
- const mode=!!pick&&codes.includes(pick);
+ // A notice-only airport is a valid selection even without a room card.
+ const mode=!!(codes.length&&pick&&(codes.includes(pick)||stationInfo(id,pick)));
+ const initial=mode?pick:codes[0];
+ const notices=codes.length?'':noticeCodes(id).map(c=>stationNotice(id,c,c===pick)).join('');
  const switcher='<div class="bagSwitch stationSwitch" role="group" aria-label="貴賓室查詢方式">'+
  [['benefits',serviceNotes[id]?'入場條件':'卡別與艙等'],['airports','各地貴賓室']].map(([view,label],i)=>'<button type="button" data-lounge-view="'+view+'" aria-pressed="'+(!!i===mode)+'" aria-controls="lounge-'+view+'">'+label+'</button>').join('')+'</div>';
  return (codes.length?switcher:'')+'<div id="lounge-benefits" '+(mode?'hidden':'')+'>'+notices+lounges(id)+'</div>'+
@@ -1455,6 +1458,7 @@ function popup(s){
  content.innerHTML=s;
  if(compact?.matches){
   for(const links of content.querySelectorAll('.sources')){
+   if(links.closest('.roomDetails,.stationNotice'))continue;
    const count=links.querySelectorAll('a').length;
    if(count<2)continue;
    const fold=document.createElement('details');

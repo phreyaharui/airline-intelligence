@@ -301,7 +301,12 @@ const loungeGuide = {
   "NSN": "尼爾森",
   "DUD": "達尼丁",
   "IVC": "因弗卡吉爾",
-  "MCT": "馬斯喀特"
+  "MCT": "馬斯喀特",
+  "TOY": "富山",
+  "TAK": "高松",
+  "KMJ": "熊本",
+  "CJU": "濟州",
+  "SHI": "下地島"
  },
  "links": [
   [
@@ -3743,6 +3748,158 @@ const loungeGuide = {
   [
    "印度航空 · 班加羅爾館別",
    "https://www.airindia.com/in/en/experience/airport/lounge-finder.html?airportCode=BLR"
+  ],
+  [
+   "華航 · 選取機場後查看「貴賓室」",
+   "https://www.china-airlines.com/us/zh/prepare-for-the-fly/information/airport-and-vip-lounge.html"
+  ],
+  [
+   "中部機場 · 鶯館合作航空與最晚入場時間",
+   "https://www.centrair.jp/tzh/service/lounge/the-coral-lounge-uguisu.html"
+  ],
+  [
+   "Priority Pass · 河內東側館位置",
+   "https://www.prioritypass.com/zh-Hant-TW/lounges/vietnam/noi-bai-international/han3-sh-premium-lounge-ha-noi"
+  ],
+  [
+   "Priority Pass · 河內西側館位置",
+   "https://www.prioritypass.com/zh-Hant-TW/lounges/vietnam/noi-bai-international/han6-sh-premium-lounge-west-wing"
+  ],
+  [
+   "星宇 · 下地島機場服務",
+   "https://www.starlux-airlines.com/en-NZ/check-in-fly/travel-information/airport-and-transportation/northeast-asia/japan/Shimojishima%20"
+  ],
+  [
+   "星宇 · 仙台機場指定館",
+   "https://www.starlux-airlines.com/en-Global/check-in-fly/travel-information/airport-and-transportation/northeast-asia/japan/Sendai"
+  ],
+  [
+   "星宇 · 函館機場指定館",
+   "https://www.starlux-airlines.com/en-TH/check-in-fly/travel-information/airport-and-transportation/northeast-asia/japan/Hakodate"
+  ],
+  [
+   "星宇 · 熊本機場指定館",
+   "https://www.starlux-airlines.com/en-JP/check-in-fly/travel-information/airport-and-transportation/northeast-asia/japan/Kumamoto"
+  ],
+  [
+   "星宇 · 高松機場指定館",
+   "https://www.starlux-airlines.com/en-AU/check-in-fly/travel-information/airport-and-transportation/northeast-asia/japan/Takamatsu"
+  ],
+  [
+   "星宇 · 神戶機場指定館",
+   "https://www.starlux-airlines.com/en-NZ/check-in-fly/travel-information/airport-and-transportation/northeast-asia/japan/Kobe"
+  ],
+  [
+   "星宇 · 釜山金海機場指定館",
+   "https://www.starlux-airlines.com/en-AU/check-in-fly/travel-information/airport-and-transportation/northeast-asia/korea"
+  ],
+  [
+   "星宇 · 宿霧機場指定館",
+   "https://www.starlux-airlines.com/en-Global/check-in-fly/travel-information/airport-and-transportation/southeast-asia/philippines"
+  ],
+  [
+   "星宇 · 富國島機場指定館",
+   "https://www.starlux-airlines.com/en-US/check-in-fly/travel-information/airport-and-transportation/southeast-asia/vietnam/Phu%20Quoc%20Island"
+  ],
+  [
+   "星宇 · 峇里島登巴薩機場指定館",
+   "https://www.starlux-airlines.com/en-NZ/check-in-fly/travel-information/airport-and-transportation/southeast-asia/indonesia/bali"
+  ],
+  [
+   "星宇 · 雅加達機場指定館",
+   "https://www.starlux-airlines.com/en-AU/check-in-fly/travel-information/airport-and-transportation/southeast-asia/indonesia/jakarta"
+  ],
+  [
+   "河內機場 · Lac Viet 館位置",
+   "https://noibaiairport.vn/en/dine-shop/phong-khach-hang-thuong-gia-cao-cap-lac-viet-cang-hang-khong-quoc-te-noi-bai"
+  ],
+  [
+   "星宇 · 河內四館位置與時段",
+   "https://www.starlux-airlines.com/en-Global/check-in-fly/travel-information/airport-and-transportation/southeast-asia/vietnam/hanoi"
+  ],
+  [
+   "星宇 · 曼谷蘇凡納布機場指定館",
+   "https://www.starlux-airlines.com/en-VN/check-in-fly/travel-information/airport-and-transportation/southeast-asia/thailand"
+  ],
+  [
+   "日航 · 各館貴賓室券適用範圍",
+   "https://www.jal.co.jp/jp/ja/jmb/lsp/jgc/common/pdf_sites/lounge-list_261019.pdf#page=1"
+  ],
+  [
+   "日航 · 北京首都出境動線",
+   "https://www.jal.co.jp/jp/en/inter/airport/pek/info/index.html"
+  ],
+  [
+   "日航 · 北京首都入場條件及位置",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/pek/"
+  ],
+  [
+   "日航 · 上海浦東出境動線",
+   "https://www.jal.co.jp/jp/en/inter/airport/pvg/info/"
+  ],
+  [
+   "日航 · 上海浦東入場條件及位置",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/pvg/"
+  ],
+  [
+   "日航 · 上海虹橋入場條件及位置",
+   "https://www.jal.co.jp/jp/ja/inter/service/lounge/sha/index.html"
+  ],
+  [
+   "日航 · 廣州白雲航廈及樓層",
+   "https://www.jal.co.jp/jp/en/inter/airport/can/info/"
+  ],
+  [
+   "日航 · 廣州白雲入場條件及位置",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/can/"
+  ],
+  [
+   "日航 · 大連周水子入場條件及位置",
+   "https://www.jal.co.jp/jp/ja/inter/service/lounge/dlc/index.html"
+  ],
+  [
+   "日航 · 天津濱海入場條件及位置",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/tsn/"
+  ],
+  [
+   "日航 · 首爾金浦入場條件及位置",
+   "https://www.jal.co.jp/jp/ja/inter/service/lounge/gmp/"
+  ],
+  [
+   "日航 · 河內內排入場條件及位置",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/han/"
+  ],
+  [
+   "日航 · 吉隆坡入場條件及位置",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/kul/"
+  ],
+  [
+   "日航 · 馬尼拉入場條件及位置",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/mnl/"
+  ],
+  [
+   "日航 · 胡志明市新山一入場條件及位置",
+   "https://www.jal.co.jp/jp/ja/inter/service/lounge/sgn/"
+  ],
+  [
+   "日航 · 雅加達兩館樓層圖",
+   "https://www.jal.co.jp/jp/ja/inter/service/lounge/cgk/index.html"
+  ],
+  [
+   "日航 · 雅加達入場條件及位置",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/cgk/"
+  ],
+  [
+   "日航 · 曼谷開放時段及入場資格",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/bkk/"
+  ],
+  [
+   "日航 · 樟宜機場出境動線",
+   "https://www.jal.co.jp/jp/en/inter/airport/sin/info/"
+  ],
+  [
+   "大韓航空 · 貴賓室哩程兌換",
+   "https://www.koreanair.com/contents/skypass/use-miles/additional-service/lounge"
   ]
  ],
  "records": {
@@ -4024,7 +4181,7 @@ const loungeGuide = {
     },
     {
      "code": "NRT",
-     "area": "T1 · 31 號登機門附近",
+     "area": "T1 · 中央大樓 3 樓，31 號登機門右側 · 08:45–20:30",
      "name": "United Club",
      "kind": "自營",
      "access": "持當日合格登機證，按下列資格入場。",
@@ -4054,8 +4211,11 @@ const loungeGuide = {
      "links": [
       10,
       1,
-      8
-     ]
+      8,
+      49,
+      38
+     ],
+     "note": "館內設有自助酒吧，未滿 20 歲須有成人陪同。"
     },
     {
      "code": "LHR",
@@ -4756,7 +4916,7 @@ const loungeGuide = {
     },
     {
      "code": "SHA",
-     "area": "T1 · A 棟 4 樓",
+     "area": "T1 A 棟 · 出境後從服務台前搭電扶梯上 4 樓 · 06:00 至末班機",
      "name": "V01 東方航空貴賓室",
      "kind": "夥伴",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4768,11 +4928,11 @@ const loungeGuide = {
      ]
     },
     {
-     "code": "PVG",
-     "area": "T2 · 77 號登機門樓上",
-     "name": "77 東方航空貴賓室",
+     "code": "SHA",
+     "area": "T1 A 棟 · 出境後從服務台前搭電扶梯上 4 樓 · 07:00–20:00",
+     "name": "V02 中國國際航空貴賓室",
      "kind": "夥伴",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
+     "access": "請依長榮報到櫃檯發出的入場邀請或登機證前往指定館。",
      "guest": "依長榮當站安排",
      "links": [
       37,
@@ -4781,8 +4941,35 @@ const loungeGuide = {
      ]
     },
     {
+     "code": "PVG",
+     "area": "T2 · 77 號登機門前搭電扶梯上樓 · 06:00–24:00，依航班調整",
+     "name": "77 東方航空貴賓室",
+     "kind": "夥伴",
+     "access": "長榮商務艙、無限萬哩遊鑽石卡及金卡會員，或持豪經艙機票的長榮銀卡會員。",
+     "guest": "銀卡限本人。金卡可帶 1 人，鑽石卡可帶 2 人，須搭同班機。",
+     "links": [
+      37,
+      30,
+      31
+     ]
+    },
+    {
+     "code": "PVG",
+     "area": "T2 · 69、71 號登機門之間搭電扶梯上樓 · 05:00–翌日 01:00",
+     "name": "71 中國國際航空星空聯盟貴賓室",
+     "kind": "夥伴",
+     "access": "限符合資格的長榮商務艙旅客或星空聯盟金卡會員。",
+     "guest": "憑星盟金卡可帶 1 位同班機旅客，長榮會員另依當班邀請。",
+     "links": [
+      37,
+      30,
+      31
+     ],
+     "note": "長榮銀卡搭豪經艙的指定館為 77 號東航館。"
+    },
+    {
      "code": "PEK",
-     "area": "T3-E · E19 附近",
+     "area": "T3-E · E19 登機門左側搭電扶梯上樓 · 04:15–翌日 02:00，依航班調整",
      "name": "中國國際航空商務艙貴賓室",
      "kind": "夥伴",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4795,7 +4982,7 @@ const loungeGuide = {
     },
     {
      "code": "TFU",
-     "area": "T1 · 3 樓",
+     "area": "T1 · 安檢及證照查驗後下至 3 樓，電梯後方 · 07:00–22:30，依航班調整",
      "name": "國際頭等艙／商務艙貴賓室",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4808,7 +4995,7 @@ const loungeGuide = {
     },
     {
      "code": "CAN",
-     "area": "T3 · 4 樓",
+     "area": "T3 · 國際線出境管制區 4 樓 · 06:00 至末班機",
      "name": "L35 Premium Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4821,7 +5008,7 @@ const loungeGuide = {
     },
     {
      "code": "HGH",
-     "area": "T4 · 5 樓左側",
+     "area": "T4 · 安檢後走左側通道上 5 樓 · 夏季 06:30–23:30，冬季 06:30–22:30",
      "name": "V25 Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4834,7 +5021,7 @@ const loungeGuide = {
     },
     {
      "code": "HGH",
-     "area": "T4 · 5 樓右側",
+     "area": "T4 · 安檢後走右側通道上 5 樓 · 週二、四、六 06:30–翌日 00:50，其餘日 06:30–22:25",
      "name": "V23 Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4847,7 +5034,7 @@ const loungeGuide = {
     },
     {
      "code": "SZX",
-     "area": "T3 · 3 樓",
+     "area": "T3 · 3 樓安檢後左轉，依航班開放",
      "name": "深圳航空尊鵬閣",
      "kind": "夥伴",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4859,8 +5046,21 @@ const loungeGuide = {
      ]
     },
     {
+     "code": "SZX",
+     "area": "T3 · 3 樓安檢後右轉，往 9 號登機門對面，依航班開放",
+     "name": "深圳機場國際貴賓室",
+     "kind": "合約",
+     "access": "請依長榮報到櫃檯發出的入場邀請或登機證前往指定館。",
+     "guest": "依長榮當站安排",
+     "links": [
+      37,
+      30,
+      31
+     ]
+    },
+    {
      "code": "XMN",
-     "area": "T3 · 3 樓 16、17 號登機門方向",
+     "area": "T3 · 通關後往 16、17 號登機門方向，上 3 樓 · 07:00–20:00，依航班調整",
      "name": "7 號國際頭等艙休息室",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4899,7 +5099,7 @@ const loungeGuide = {
     },
     {
      "code": "HND",
-     "area": "T3 · 4 樓 110 號登機門對面上樓",
+     "area": "T3 · 110 號登機門對面搭電扶梯上 4 樓 · 05:00 起，依航班調整",
      "name": "ANA Lounge",
      "kind": "夥伴",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4925,7 +5125,7 @@ const loungeGuide = {
     },
     {
      "code": "NRT",
-     "area": "T1 · 第 4 衛星廳 4 樓，42 號登機門附近",
+     "area": "T1 · 第 4 衛星廳 4 樓，近 42 號登機門 · 07:30–21:45",
      "name": "Turkish Airlines Lounge",
      "kind": "夥伴",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4937,8 +5137,23 @@ const loungeGuide = {
      ]
     },
     {
+     "code": "NRT",
+     "area": "T1 · 中央大樓 3 樓，31 號登機門右側 · 08:45–20:30",
+     "name": "United Club",
+     "kind": "夥伴",
+     "access": "請依長榮報到櫃檯發出的入場邀請或登機證前往指定館。",
+     "guest": "依長榮當站安排",
+     "links": [
+      38,
+      30,
+      31,
+      49
+     ],
+     "note": "館內設有自助酒吧，未滿 20 歲須有成人陪同。"
+    },
+    {
      "code": "FUK",
-     "area": "國際線 4 樓 · 55 號登機門附近",
+     "area": "國際線 · 55 號登機門旁免稅店右側搭電梯上 4 樓 · 07:00–21:00，依航班調整",
      "name": "Lounge Fukuoka",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4977,7 +5192,7 @@ const loungeGuide = {
     },
     {
      "code": "CTS",
-     "area": "管制區 4 樓 · 69 號登機門對面上樓",
+     "area": "國際線 · 出境後由 69 號登機門對面上 4 樓，依航班開放",
      "name": "Royal Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4990,7 +5205,7 @@ const loungeGuide = {
     },
     {
      "code": "SDJ",
-     "area": "安檢前 · 3 樓",
+     "area": "安檢前 · 從 2 樓商店區上 3 樓右轉到底 · 07:00–20:00",
      "name": "Airport Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4999,11 +5214,12 @@ const loungeGuide = {
       38,
       30,
       31
-     ]
+     ],
+     "note": "邀請卡或餐券也可抵用餐飲。安檢前限 3 樓餐廳，安檢後限 MMC café。"
     },
     {
      "code": "KMQ",
-     "area": "安檢前 · 2 樓",
+     "area": "安檢前 · 2 樓 · 07:00–19:30",
      "name": "Sky Lounge 白山",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5012,11 +5228,12 @@ const loungeGuide = {
       38,
       30,
       31
-     ]
+     ],
+     "note": "邀請卡也可改在出境安檢前的 2 樓餐廳使用。"
     },
     {
      "code": "HKD",
-     "area": "國內線航廈 2 樓",
+     "area": "國內線航廈 2 樓 · 08:00–19:30，依航班調整",
      "name": "Business Lounge A Spring",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5029,7 +5246,7 @@ const loungeGuide = {
     },
     {
      "code": "OKA",
-     "area": "國際線 4 樓 · 42 號登機門對面上樓",
+     "area": "國際線 2 樓通關後左轉，從 42 號登機門對面搭電梯上 4 樓 · 07:00–20:30",
      "name": "Lounge RYURIN",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5042,7 +5259,7 @@ const loungeGuide = {
     },
     {
      "code": "AOJ",
-     "area": "安檢前 · 2 樓",
+     "area": "安檢前 · 航廈 2 樓 · 06:35–20:25",
      "name": "Airport Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5051,11 +5268,12 @@ const loungeGuide = {
       38,
       30,
       31
-     ]
+     ],
+     "note": "持邀請卡或替代餐券，也可在安檢前 2 樓 Tully’s Coffee 或對面的 Mori No Restaurant Ryan 使用。"
     },
     {
      "code": "MYJ",
-     "area": "安檢前 · 2 樓",
+     "area": "安檢前 · 2 樓商店區旁 · 06:30–19:30",
      "name": "Business Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5068,7 +5286,7 @@ const loungeGuide = {
     },
     {
      "code": "MYJ",
-     "area": "安檢前 · 3 樓",
+     "area": "安檢前 · 3 樓觀景台旁 · 08:30–19:30",
      "name": "Sky Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5081,7 +5299,7 @@ const loungeGuide = {
     },
     {
      "code": "GMP",
-     "area": "國際線 3 樓 · 36 號登機門附近",
+     "area": "國際線 · 3 樓證照查驗後左轉，近 36 號登機門 · 06:30–20:00",
      "name": "Sky Hub Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5094,7 +5312,7 @@ const loungeGuide = {
     },
     {
      "code": "ICN",
-     "area": "T1 · 4 樓 42 號登機門對面上樓",
+     "area": "T1 · 從 42 號登機門對面上 4 樓，通過空橋 · 06:00–23:30",
      "name": "Star Alliance Lounge",
      "kind": "聯盟",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5107,7 +5325,7 @@ const loungeGuide = {
     },
     {
      "code": "PUS",
-     "area": "安檢後右側 · 3 號登機門對面",
+     "area": "國際線 · 出境查驗後右轉，3 號登機門對面 · 06:30–21:30",
      "name": "Sky Hub Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5116,6 +5334,20 @@ const loungeGuide = {
       38,
       30,
       31
+     ]
+    },
+    {
+     "code": "PUS",
+     "area": "國際線 · 出境查驗後左轉，搭電扶梯或電梯上 3 樓 · 06:00–22:00",
+     "name": "Air Busan Lounge 釜山航空貴賓室",
+     "kind": "夥伴",
+     "access": "請依長榮報到櫃檯發出的入場邀請或登機證前往指定館。",
+     "guest": "依長榮當站安排",
+     "links": [
+      38,
+      30,
+      31,
+      414
      ]
     },
     {
@@ -5133,7 +5365,7 @@ const loungeGuide = {
     },
     {
      "code": "HAN",
-     "area": "22 號登機門對面上 4 樓",
+     "area": "出境安檢後右轉，從 22 號登機門對面上 4 樓 · 05:00–24:00",
      "name": "Song Hong Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5142,11 +5374,12 @@ const loungeGuide = {
       39,
       30,
       31
-     ]
+     ],
+     "note": "符合資格的旅客可在 Song Hong 與 NASCO 兩館中擇一使用。"
     },
     {
      "code": "HAN",
-     "area": "22 號登機門對面上 4 樓",
+     "area": "出境安檢後右轉，從 22 號登機門對面上 4 樓 · 05:00–24:00",
      "name": "NASCO Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5155,11 +5388,12 @@ const loungeGuide = {
       39,
       30,
       31
-     ]
+     ],
+     "note": "符合資格的旅客可在 Song Hong 與 NASCO 兩館中擇一使用。"
     },
     {
      "code": "SGN",
-     "area": "9 與 15 號登機門之間",
+     "area": "國際線 · 安檢後左轉，9 與 15 號登機門之間 · 24 小時",
      "name": "Rose Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5171,8 +5405,21 @@ const loungeGuide = {
      ]
     },
     {
+     "code": "SGN",
+     "area": "國際線 · 通過 2 樓證照查驗及安檢後上 3 樓 · 24 小時",
+     "name": "Le Saigonnais Business Lounge",
+     "kind": "合約",
+     "access": "請依長榮報到櫃檯發出的入場邀請或登機證前往指定館。",
+     "guest": "依長榮當站安排",
+     "links": [
+      39,
+      30,
+      31
+     ]
+    },
+    {
      "code": "DAD",
-     "area": "T2 · 出境夾層",
+     "area": "T2 · 2 樓安檢後右轉約 100 公尺，上夾層",
      "name": "CIP Orchid Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5184,8 +5431,21 @@ const loungeGuide = {
      ]
     },
     {
+     "code": "DAD",
+     "area": "T2 · 2 樓安檢後左轉約 100 公尺，上夾層",
+     "name": "Vanda Lounge",
+     "kind": "合約",
+     "access": "請依長榮報到櫃檯發出的入場邀請或登機證前往指定館。",
+     "guest": "依長榮當站安排",
+     "links": [
+      39,
+      30,
+      31
+     ]
+    },
+    {
      "code": "CNX",
-     "area": "國際線出境區 · 8 號登機門附近",
+     "area": "國際線 2 樓 · 8 號登機門對面 · 07:00–23:00",
      "name": "Thai Royal Orchid Lounge",
      "kind": "夥伴",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5237,7 +5497,7 @@ const loungeGuide = {
     },
     {
      "code": "KUL",
-     "area": "衛星航廈 · C21–C27 方向上樓",
+     "area": "衛星航廈 · 搭機場電車抵達後，往 C21–C27 方向上樓 · 24 小時",
      "name": "Global Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -5246,7 +5506,8 @@ const loungeGuide = {
       39,
       30,
       31
-     ]
+     ],
+     "note": "非航班作業時段使用，館方會依停留時間另行收費。"
     },
     {
      "code": "SIN",
@@ -5361,7 +5622,7 @@ const loungeGuide = {
     },
     {
      "code": "KTI",
-     "area": "安檢後往餐飲區上樓",
+     "area": "出境後左轉，從餐飲區旁上樓，通過空橋 · 06:00–24:00",
      "name": "Plaza Premium First",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -6180,7 +6441,7 @@ const loungeGuide = {
     },
     {
      "code": "NRT",
-     "area": "T2 · 本館 2 樓，出境安檢後",
+     "area": "T2 本館 · 出境後 2 樓，近 71 號登機門 · 07:35–19:50，依航班調整",
      "name": "Dynasty Lounge 華航貴賓室",
      "kind": "自營",
      "access": "以下為華航、華信自營國際線出境的會員資格。商務艙及聯盟旅客依航班邀請入場。",
@@ -6215,15 +6476,16 @@ const loungeGuide = {
      "links": [
       49,
       46,
-      47
+      47,
+      860
      ]
     },
     {
      "code": "BKK",
-     "area": "國際線 D 區 · 3 樓",
+     "area": "國際線 D 指廊西側 3 樓，近 D8 · 08:00–18:30 · CI834、CI832、CI836、CI840",
      "name": "Dynasty Lounge 華航貴賓室",
      "kind": "自營",
-     "access": "以下為華航、華信自營國際線出境的會員資格。商務艙及聯盟旅客依航班邀請入場。",
+     "access": "適用 CI834、CI832、CI836、CI840 的合格旅客。CI838 請依邀請前往 F 指廊法航館。",
      "guest": "依卡別",
      "note": "會員與受邀人皆須搭乘當日華航或華信自營國際線出境。當天到館申請，視容量受理。未滿 2 歲同行嬰兒免扣哩，滿 2 歲比照成人。",
      "rules": [
@@ -6255,8 +6517,32 @@ const loungeGuide = {
      "links": [
       50,
       46,
-      47
+      47,
+      860
      ]
+    },
+    {
+     "code": "BKK",
+     "area": "國際線 F 指廊 3 樓 · CI838",
+     "name": "Air France Lounge 法航貴賓室",
+     "kind": "合約",
+     "access": "適用 CI838 時段，須持華航指定入場邀請。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ],
+     "note": "本館不受理華航哩程折抵。華航列示服務時段為 06:30–翌日 02:35。"
     },
     {
      "code": "SFO",
@@ -6301,23 +6587,80 @@ const loungeGuide = {
     },
     {
      "code": "HND",
-     "area": "第三航廈 · 國際線出境區 4 樓",
+     "area": "T3 · 國際線出境區 4 樓 · CI221、CI223",
      "name": "TIAT Lounge",
      "kind": "合約",
-     "access": "羽田機場列華航為合作航空，請持當日華航指定邀請或合格登機證。",
+     "access": "搭 CI221 或 CI223，請依華航報到櫃檯發出的入場邀請前往。",
      "guest": "依華航非自營館規則",
-     "note": "晶鑽卡於非自營館可邀請 1 位親友。",
      "links": [
       52,
       46,
-      512
+      512,
+      860
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
      ]
+    },
+    {
+     "code": "HND",
+     "area": "T3 · 出境區 4 樓 · CI221、CI223",
+     "name": "JAL Sakura Lounge 櫻花貴賓室",
+     "kind": "合約",
+     "access": "搭 CI221 或 CI223 且獲華航指定使用本館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46,
+      122
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ],
+     "note": "華航列示服務時段為 06:00–翌日 01:55。"
+    },
+    {
+     "code": "HND",
+     "area": "T3 · 出境區 5 樓 · 限 CI221",
+     "name": "Delta Sky Club",
+     "kind": "合約",
+     "access": "華航僅列 CI221 時段，須持當班入場邀請。CI223 請依邀請前往日航櫻花館或 TIAT Lounge。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ],
+     "note": "華航旅客適用時段為 09:30–16:30。"
     },
     {
      "code": "FUK",
      "kind": "合約",
      "name": "Lounge Fukuoka",
-     "area": "國際航廈 · 4 樓",
+     "area": "國際航廈 · 出境後從中央免稅店右側入口上 4 樓",
      "access": "華航自營國際線商務艙及合格會員，請依當日邀請入場。",
      "guest": "依航空公司當日邀請",
      "rules": [
@@ -6332,7 +6675,8 @@ const loungeGuide = {
      ],
      "links": [
       53,
-      54
+      54,
+      860
      ]
     },
     {
@@ -6412,7 +6756,7 @@ const loungeGuide = {
     {
      "code": "SIN",
      "name": "Marhaba Lounge",
-     "area": "T3 · 出境管制區 3 樓",
+     "area": "T3 · 南側過境大廳 3 樓，依航班開放",
      "kind": "合約",
      "access": "華航自營國際線合格商務艙、受邀會員及天合聯盟 Elite Plus 旅客。依當日邀請確認。",
      "guest": "依會員計畫及當站邀請確認",
@@ -6428,7 +6772,8 @@ const loungeGuide = {
      ],
      "links": [
       59,
-      54
+      54,
+      860
      ]
     },
     {
@@ -6480,12 +6825,1055 @@ const loungeGuide = {
      "code": "NGO",
      "name": "Plaza Premium Lounge 環亞貴賓室",
      "kind": "合約",
-     "area": "T1 · 國際線出境區 2 樓，出境查驗後右轉搭專用電梯",
+     "area": "T1 · 國際線出境區 2 樓，近 18 號登機門，出境查驗後右轉搭專用電梯",
      "access": "中部國際機場列為合作航空公司。僅限航空公司指定旅客，報到時請確認當班入場邀請。",
      "guest": "以當班邀請為準。自行購買入場券或使用信用卡的規定另計。",
      "links": [
       513,
-      514
+      514,
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "NGO",
+     "area": "T1 · 國際線出境區 2 樓，近 19 號登機門",
+     "name": "KAL Lounge",
+     "kind": "合約",
+     "access": "華航列為適用天合聯盟 Elite Plus 的指定館，須持符合規定的當日國際線登機證。",
+     "guest": "Elite Plus 可帶 1 位同班機旅客。",
+     "links": [
+      860,
+      46,
+      284
+     ],
+     "note": "華航列示入場時段為 07:10–13:40、17:45–19:40。"
+    },
+    {
+     "code": "NGO",
+     "area": "T1 · 國際線出境區 2 樓，證照查驗後左轉，近 19 號登機門",
+     "name": "The Coral Finest Business Class Lounge · Uguisu 鶯",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46,
+      861
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ],
+     "note": "華航列示 07:00–21:00。週一、三、五、日最晚 20:30 入場，週二、四、六最晚 20:15 入場。"
+    },
+    {
+     "code": "KIX",
+     "area": "T1 本館 · 通關後 3 樓 · 06:30–翌日 00:30",
+     "name": "KIX Lounge Kansai",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "KIX",
+     "area": "T1 本館 · 通關後 3 樓 · 06:30–翌日 00:30",
+     "name": "KIX Lounge Premium",
+     "kind": "合約",
+     "access": "華航僅指定晶鑽卡（Paragon）會員使用本館。商務艙機票本身不含 Premium 館。",
+     "guest": "晶鑽卡在非自營館可邀 1 人，同行者可用館別依華航邀請。",
+     "links": [
+      860,
+      46
+     ]
+    },
+    {
+     "code": "CTS",
+     "area": "國際航廈 · 出境管制區 4 樓，依航班開放",
+     "name": "Royal Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "TOY",
+     "area": "證照查驗前 · 08:45–17:55",
+     "name": "富山機場貴賓室",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "TAK",
+     "area": "航廈 2 樓 · 06:30–19:00",
+     "name": "高松機場貴賓室",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "OKA",
+     "area": "國際線出境 · 通過 2 樓證照查驗後搭專用電梯上 4 樓",
+     "name": "Lounge RYURIN 琉輪",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ],
+     "note": "預定起飛前 2 小時開放。華航列示時段為 08:45–20:35，依航班調整。"
+    },
+    {
+     "code": "ICN",
+     "area": "T2 · 253 號登機門附近 4 樓 · 華航時段 06:00–24:00",
+     "name": "Korean Air Prestige Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ],
+     "note": "同航廈另有其他大韓航空貴賓室，請依當班邀請前往指定入口。"
+    },
+    {
+     "code": "GMP",
+     "area": "國際航廈 · 近 34 號登機門，4 樓 · 06:10–19:30",
+     "name": "KAL Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "PUS",
+     "area": "金海機場國際線出境大廳 3 樓 · 05:30–20:30，依航班調整",
+     "name": "Korean Air Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "PEK",
+     "area": "T3 · 國際及港澳台出境區，近 E19 登機門 · 24 小時",
+     "name": "中國國際航空貴賓室",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "PEK",
+     "area": "T3 · 國際及港澳台出境區，近 E20 登機門 · 24 小時",
+     "name": "中國國際航空頭等艙貴賓室",
+     "kind": "合約",
+     "access": "限華航指定使用頭等艙館的旅客，請核對邀請上的館名。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "PVG",
+     "area": "T1 · 安檢後右轉上樓，依航班開放",
+     "name": "東方航空 36 號貴賓室",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "SHA",
+     "area": "T1 A 棟 · 國際線出境區 4 樓 · 06:00–19:00",
+     "name": "V03 貴賓室",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "SHA",
+     "area": "T1 A 棟 · 國際線出境區 4 樓 · 06:00–20:00",
+     "name": "V01 東方航空貴賓室",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "CAN",
+     "area": "T2 · 邊檢後直行約 50 公尺左轉 · 04:30–翌日 00:30，依航班調整",
+     "name": "中國南方航空貴賓室",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "CAN",
+     "area": "T2 · 邊檢後直行約 50 公尺右轉，搭電扶梯上樓 · 06:00–翌日 01:00",
+     "name": "國際頭等艙貴賓室",
+     "kind": "合約",
+     "access": "僅限華航指定使用本館的旅客，請確認邀請上的館名。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "SZX",
+     "area": "T3 · 安檢後左轉，1 號安檢口對面，依航班開放",
+     "name": "深圳航空尊鵬閣國際廳",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "SZX",
+     "area": "T3 · 國際及港澳台出境大廳，依航班開放",
+     "name": "深圳機場國際貴賓室 ①",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "SZX",
+     "area": "T3 · 國際及港澳台出境大廳",
+     "name": "深圳機場國際貴賓室 ②",
+     "kind": "合約",
+     "access": "視 ① 館使用情況加開，請依當班華航邀請入場。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "SZX",
+     "area": "T3 · 出境管制區西翼，314 號登機門旁 · 14:00–翌日 02:00",
+     "name": "深圳機場國際貴賓室 ③",
+     "kind": "合約",
+     "access": "CI586 暫不使用本館。其餘航班依華航當日邀請。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "XMN",
+     "area": "高崎機場出境大廳 · 近 17 號登機門 · 06:00–20:00",
+     "name": "廈門機場貴賓室",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "FOC",
+     "area": "T2 · 國際線安檢後右轉約 200 公尺，依航班開放",
+     "name": "福州長樂機場頭等艙候機室",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "CKG",
+     "area": "江北機場安檢後 · H05 登機門對面，依航班開放",
+     "name": "重慶機場貴賓室",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "WUH",
+     "area": "T3 · 334 號登機門對面，起飛前 2 小時開放",
+     "name": "1 號頭等艙及商務艙貴賓室",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ],
+     "note": "共掛他航執飛時，請依實際承運航空公司的邀請。"
+    },
+    {
+     "code": "WUH",
+     "area": "T3 · 329 號登機門對面，起飛前 2 小時開放",
+     "name": "3 號頭等艙及商務艙貴賓室",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ],
+     "note": "共掛他航執飛時，請依實際承運航空公司的邀請。"
+    },
+    {
+     "code": "CNX",
+     "area": "國際線 2 樓 · 通過出境查驗後走廊盡頭 · 08:00–23:00，依航班調整",
+     "name": "The Coral Executive Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "CNX",
+     "area": "國際線 2 樓 · 8 號登機門對面 · 07:30–翌日 00:30，依航班調整",
+     "name": "THAI Royal Orchid Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "KUL",
+     "area": "T1 · 衛星大樓西區 2 樓夾層 · 24 小時",
+     "name": "Malaysia Airlines Golden Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "PEN",
+     "area": "出境夾層 · 近 A3 登機門 · 06:00–22:00",
+     "name": "Plaza Premium Lounge 環亞貴賓室",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "MNL",
+     "area": "T1 · 近 7 號登機門 · 05:00–24:00，依航班調整",
+     "name": "PAGSS Top Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "CEB",
+     "area": "T2 · 20 號登機門對面下至 1 樓",
+     "name": "Plaza Premium Lounge 環亞貴賓室",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46,
+      594
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ],
+     "temporaryArea": {
+      "start": "2026-10-12",
+      "end": "2027-02-28",
+      "after": "T2 · 原館整修後的開放位置請依機場指標及當班邀請前往",
+      "location": "T2 · 整修期間暫移至 14、15 號登機門附近，Asian Kitchen 旁（原館預計整修至 2027 年 2 月）"
+     }
+    },
+    {
+     "code": "SGN",
+     "area": "國際線出境 3 樓 · 近 18 號登機門 · 24 小時",
+     "name": "Lotus Lounge 1",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "SGN",
+     "area": "國際線出境 2 樓 · 18 號登機門旁 · 24 小時",
+     "name": "Lotus Lounge 2",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "HAN",
+     "area": "T2 · 國際線出境 4 樓，近 21 號登機門 · 06:00–翌日 02:00",
+     "name": "SH Premium Lounge · 21 號登機門",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46,
+      862
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "HAN",
+     "area": "T2 · 國際線出境 4 樓，近 37 號登機門 · 06:00–翌日 02:00",
+     "name": "SH Premium Lounge · 37 號登機門",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46,
+      863
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "HAN",
+     "area": "國際線管制區 · 從 36、37 號登機門之間上樓 · 24 小時",
+     "name": "Airport Business Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "HAN",
+     "area": "國際線管制區 · 從 21、22 號登機門之間上樓 · 24 小時",
+     "name": "Lotus Business Class Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "DAD",
+     "area": "T2 · 近 6 號登機門，機場首班機起飛前 3 小時至末班機",
+     "name": "CIP Orchid Lounge 1",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "DAD",
+     "area": "T2 · 夾層，近 5 號登機門，機場首班機起飛前 3 小時至末班機",
+     "name": "Vanda Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "DPS",
+     "area": "國際線出境 4 樓，依航班開放",
+     "name": "Garuda Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "DPS",
+     "area": "國際線出境 4 樓，依航班開放",
+     "name": "Tujuwan Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "CGK",
+     "area": "T3 · 國際線 2 樓，近 6、7 號登機門 · 03:00–24:00",
+     "name": "Saphire–Plaza Premium Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "CGK",
+     "area": "T3 · 國際線出境區 · 04:00–24:00",
+     "name": "Garuda Lounge SkyTeam",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "KTI",
+     "area": "J1 · 出境區 3 樓夾層 · 06:00–翌日 01:00",
+     "name": "Plaza Premium First 環亞優逸庭",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
+     ]
+    },
+    {
+     "code": "RGN",
+     "area": "T1 · 出境大廳 2 樓，依航班開放",
+     "name": "Mingalar Sky Lounge",
+     "kind": "合約",
+     "access": "搭華航或華信自營國際線出境，依艙等、會籍及當班邀請使用指定館。",
+     "guest": "依華航非自營館規定",
+     "links": [
+      860,
+      46
+     ],
+     "rules": [
+      [
+       "華夏金卡",
+       "依當班邀請，限本人"
+      ],
+      [
+       "翡翠卡、晶鑽卡",
+       "獲邀使用非自營館時，可帶 1 位親友"
+      ]
      ]
     }
    ]
@@ -6715,7 +8103,7 @@ const loungeGuide = {
     },
     {
      "code": "NRT",
-     "area": "T2 · 主樓 4 樓",
+     "area": "T2 本館 · 南側出境查驗後，從 3 樓搭電扶梯上 4 樓",
      "name": "JAL First Class Lounge",
      "kind": "夥伴",
      "access": "星宇自營航班的頭等艙旅客。",
@@ -6728,7 +8116,7 @@ const loungeGuide = {
     },
     {
      "code": "NRT",
-     "area": "T2 · 主樓 3 樓",
+     "area": "T2 本館 · 南側出境查驗後正前方 3 樓 · 07:00–22:00",
      "name": "JAL Sakura Lounge",
      "kind": "夥伴",
      "access": "星宇自營航班的商務艙旅客。",
@@ -6765,7 +8153,7 @@ const loungeGuide = {
     },
     {
      "code": "FUK",
-     "area": "國際線管制區 4 樓",
+     "area": "國際線出境查驗後上 4 樓 · 出境查驗開始至當日最後登機時間",
      "name": "Lounge Fukuoka",
      "kind": "合約",
      "access": "星宇指定合作館。請於報到時依艙等或 COSMILE 會籍確認獲邀的館別。",
@@ -6827,7 +8215,7 @@ const loungeGuide = {
     },
     {
      "code": "BKK",
-     "area": "國際線 3 樓 C、D 區",
+     "area": "國際線 3 樓 C、D 區 · 24 小時",
      "name": "The Coral Finest Business Class Lounge",
      "kind": "合約",
      "access": "星宇指定合作館。請於報到時依艙等或 COSMILE 會籍確認獲邀的館別。",
@@ -6839,7 +8227,7 @@ const loungeGuide = {
     },
     {
      "code": "BKK",
-     "area": "國際線 3 樓 F 區",
+     "area": "國際線 3 樓 F 區 · 07:00–翌日 01:00",
      "name": "Air France–KLM SkyLounge",
      "kind": "夥伴",
      "access": "星宇指定合作館。請於報到時依艙等或 COSMILE 會籍確認獲邀的館別。",
@@ -6851,7 +8239,7 @@ const loungeGuide = {
     },
     {
      "code": "BKK",
-     "area": "國際線 3 樓 C、D、F、G 區",
+     "area": "主航廈 · 國際線 3 樓 C、D、F、G 區 · 24 小時",
      "name": "Miracle Lounge",
      "kind": "合約",
      "access": "星宇指定合作館。請於報到時依艙等或 COSMILE 會籍確認獲邀的館別。",
@@ -6862,8 +8250,21 @@ const loungeGuide = {
      ]
     },
     {
+     "code": "BKK",
+     "area": "SAT-1 衛星航廈 · 國際線出境 4 樓 · 24 小時",
+     "name": "Miracle Lounge · SAT-1",
+     "kind": "合約",
+     "access": "搭乘星宇自營航班，依艙等或 COSMILE 會籍取得當班入場邀請。",
+     "guest": "依卡級與當班指定館別確認。",
+     "links": [
+      877,
+      65
+     ],
+     "note": "請依當班登機航廈及星宇邀請使用。"
+    },
+    {
      "code": "CNX",
-     "area": "國際線 · 8 號登機門對面",
+     "area": "國際線出境後右轉，8 號登機門對面 · 07:00–23:00",
      "name": "Thai Royal Orchid Lounge",
      "kind": "夥伴",
      "access": "星宇指定合作館。請於報到時依艙等或 COSMILE 會籍確認獲邀的館別。",
@@ -6875,7 +8276,7 @@ const loungeGuide = {
     },
     {
      "code": "CNX",
-     "area": "國際出境區",
+     "area": "國際線出境管制區 2 樓 · 08:00–23:00",
      "name": "The Coral Lounge",
      "kind": "合約",
      "access": "星宇指定合作館。請於報到時依艙等或 COSMILE 會籍確認獲邀的館別。",
@@ -6887,7 +8288,7 @@ const loungeGuide = {
     },
     {
      "code": "DAD",
-     "area": "T2 · 國際出境區",
+     "area": "T2 · 國際線出境查驗後上夾層，首班機起飛前 2 小時至末班機",
      "name": "CIP Orchid Lounge 1",
      "kind": "合約",
      "access": "星宇指定合作館。請於報到時依艙等或 COSMILE 會籍確認獲邀的館別。",
@@ -6899,7 +8300,7 @@ const loungeGuide = {
     },
     {
      "code": "DAD",
-     "area": "T2 · 國際出境區",
+     "area": "T2 · 國際線出境查驗後上夾層，首班機起飛前 2 小時至末班機",
      "name": "Vanda Lounge",
      "kind": "合約",
      "access": "星宇指定合作館。請於報到時依艙等或 COSMILE 會籍確認獲邀的館別。",
@@ -6911,19 +8312,60 @@ const loungeGuide = {
     },
     {
      "code": "HAN",
-     "area": "國際線 4 樓",
+     "area": "T2 · 國際線出境 4 樓 · 24 小時",
      "name": "Lotus Lounge",
      "kind": "夥伴",
      "access": "星宇指定合作館。請於報到時依艙等或 COSMILE 會籍確認獲邀的館別。",
      "guest": "依卡級及當班邀請確認",
      "links": [
       78,
-      65
+      65,
+      876
      ]
     },
     {
+     "code": "HAN",
+     "area": "T2 · 國際線出境 4 樓東翼，近 21、22 號登機門 · 06:00–翌日 02:00",
+     "name": "SH Premium Lounge Ha Noi 2",
+     "kind": "合約",
+     "access": "搭乘星宇自營航班，依艙等或 COSMILE 會籍取得當班入場邀請。",
+     "guest": "依卡級與當班指定館別確認。",
+     "links": [
+      876,
+      65,
+      862
+     ]
+    },
+    {
+     "code": "HAN",
+     "area": "T2 · 國際線出境 4 樓西翼，近 37 號登機門 · 06:00–翌日 02:00",
+     "name": "SH Premium Lounge Ha Noi 3",
+     "kind": "合約",
+     "access": "搭乘星宇自營航班，依艙等或 COSMILE 會籍取得當班入場邀請。",
+     "guest": "依卡級與當班指定館別確認。",
+     "links": [
+      876,
+      65,
+      863
+     ]
+    },
+    {
+     "code": "HAN",
+     "area": "T2 · 國際線出境 4 樓西翼，近 36、37 號登機門",
+     "name": "Lac Viet Premium Lounge",
+     "kind": "合約",
+     "access": "搭乘星宇自營航班，依艙等或 COSMILE 會籍取得當班入場邀請。",
+     "guest": "依卡級與當班指定館別確認。",
+     "links": [
+      876,
+      65,
+      875
+     ],
+     "note": "國際航廈首班機起飛前 3 小時開放至末班機。"
+    },
+    {
      "code": "SGN",
-     "area": "國際線 3 樓 · 17、18 號登機門間",
+     "area": "國際線 · 從 17、18 號登機門之間的美妝免稅店內搭電梯至 3 樓",
      "name": "Le Saigonnais Business Lounge",
      "kind": "合約",
      "access": "星宇自營航班的頭等艙旅客。",
@@ -6936,7 +8378,7 @@ const loungeGuide = {
     },
     {
      "code": "SGN",
-     "area": "國際線 1 樓 · 17、18 號登機門間",
+     "area": "國際線 · 從 17、18 號登機門之間的美妝免稅店內搭電梯至 1 樓",
      "name": "Apricot Business Lounge",
      "kind": "合約",
      "access": "星宇自營航班的商務艙旅客。",
@@ -6960,7 +8402,7 @@ const loungeGuide = {
     },
     {
      "code": "KUL",
-     "area": "T1 · 2 樓 C21–C27 附近",
+     "area": "T1 · 2 樓，近 C21–C27 登機門 · 24 小時",
      "name": "Global Lounge",
      "kind": "合約",
      "access": "星宇指定合作館。請於報到時依艙等或 COSMILE 會籍確認獲邀的館別。",
@@ -6968,7 +8410,8 @@ const loungeGuide = {
      "links": [
       81,
       65
-     ]
+     ],
+     "note": "星宇旅客最多使用 3 小時。館內沒有登機廣播，請自行留意登機門及時間。"
     },
     {
      "code": "PEN",
@@ -6985,7 +8428,7 @@ const loungeGuide = {
     },
     {
      "code": "CRK",
-     "area": "國際線管制區 · 9 號登機門旁",
+     "area": "國際線管制區 · 9 號登機門旁 · 08:00–翌日 03:00",
      "name": "Plaza Premium Lounge",
      "kind": "合約",
      "access": "星宇指定合作館。請於報到時依艙等或 COSMILE 會籍確認獲邀的館別。",
@@ -6997,7 +8440,7 @@ const loungeGuide = {
     },
     {
      "code": "MNL",
-     "area": "國際線管制區 4 樓 · 114 號登機門旁上樓",
+     "area": "國際線管制區 · 從 114 號登機門旁搭電梯上 4 樓 · 24 小時",
      "name": "PAGSS Premium Lounge",
      "kind": "合約",
      "access": "星宇指定合作館。請於報到時依艙等或 COSMILE 會籍確認獲邀的館別。",
@@ -7102,6 +8545,134 @@ const loungeGuide = {
       513
      ],
      "note": "機場另將星宇列為環亞合作航空。兩館適用條件未分列，請在報到時確認指定館別。"
+    },
+    {
+     "code": "SDJ",
+     "area": "安檢前 · 由 2 樓中央電扶梯上 3 樓，右轉到底左側 · 07:00–20:00",
+     "name": "Business Lounge East Side",
+     "kind": "合約",
+     "access": "搭乘星宇自營航班，依艙等或 COSMILE 會籍取得當班入場邀請。",
+     "guest": "依卡級與當班指定館別確認。",
+     "links": [
+      865,
+      65
+     ]
+    },
+    {
+     "code": "HKD",
+     "area": "國內線航廈 2 樓 · 08:00–19:30",
+     "name": "A Spring",
+     "kind": "合約",
+     "access": "搭乘星宇自營航班，依艙等或 COSMILE 會籍取得當班入場邀請。",
+     "guest": "依卡級與當班指定館別確認。",
+     "links": [
+      866,
+      65
+     ]
+    },
+    {
+     "code": "KMJ",
+     "area": "國內線航廈 2 樓 · 06:30 至末班機",
+     "name": "Lounge ASO",
+     "kind": "合約",
+     "access": "搭乘星宇自營航班，依艙等或 COSMILE 會籍取得當班入場邀請。",
+     "guest": "依卡級與當班指定館別確認。",
+     "links": [
+      867,
+      65
+     ]
+    },
+    {
+     "code": "TAK",
+     "area": "安檢前 · 國內線航廈 2 樓東側 · 06:00 至末班機",
+     "name": "Lounge Sanuki",
+     "kind": "合約",
+     "access": "搭乘星宇自營航班，依艙等或 COSMILE 會籍取得當班入場邀請。",
+     "guest": "依卡級與當班指定館別確認。",
+     "links": [
+      868,
+      65
+     ]
+    },
+    {
+     "code": "UKB",
+     "area": "T2 · 國際線出境管制區 1 樓，D 出口對面 · 安檢開始至末班機",
+     "name": "Lounge Kobe",
+     "kind": "合約",
+     "access": "搭乘星宇自營航班，依艙等或 COSMILE 會籍取得當班入場邀請。",
+     "guest": "依卡級與當班指定館別確認。",
+     "links": [
+      869,
+      65
+     ]
+    },
+    {
+     "code": "PUS",
+     "area": "國際航廈 · 出境查驗後搭電扶梯上 3 樓 · 05:40–22:20，依航班調整",
+     "name": "Korean Air Lounge",
+     "kind": "合約",
+     "access": "星宇自營航班商務艙旅客。持會員身分入場時請核對當班指定館別。",
+     "guest": "依卡級與當班指定館別確認。",
+     "links": [
+      870,
+      65
+     ]
+    },
+    {
+     "code": "CEB",
+     "area": "T2 · 20 號登機門對面下至 1 樓",
+     "name": "Plaza Premium Lounge",
+     "kind": "合約",
+     "access": "搭乘星宇自營航班，依艙等或 COSMILE 會籍取得當班入場邀請。",
+     "guest": "依卡級與當班指定館別確認。",
+     "links": [
+      871,
+      65,
+      594
+     ],
+     "temporaryArea": {
+      "start": "2026-10-12",
+      "end": "2027-02-28",
+      "after": "T2 · 原館整修後的開放位置請依機場指標及當班邀請前往",
+      "location": "T2 · 整修期間暫移至 14、15 號登機門附近，Asian Kitchen 旁（原館預計整修至 2027 年 2 月）"
+     }
+    },
+    {
+     "code": "PQC",
+     "area": "國際線出境管制區 · 通過證照查驗後右轉 · 05:30–23:30",
+     "name": "The SENS Leisure Lounge",
+     "kind": "合約",
+     "access": "搭乘星宇自營航班，依艙等或 COSMILE 會籍取得當班入場邀請。",
+     "guest": "依卡級與當班指定館別確認。",
+     "links": [
+      872,
+      65
+     ]
+    },
+    {
+     "code": "DPS",
+     "area": "國際線出境區 · 通過證照查驗後步行約 5 分鐘 · 08:00–23:59",
+     "name": "Tujuwan Lounge",
+     "kind": "合約",
+     "access": "星宇自營航班商務艙旅客。持會員身分入場時請核對當班指定館別。",
+     "guest": "依卡級與當班指定館別確認。",
+     "links": [
+      873,
+      65
+     ]
+    },
+    {
+     "code": "CGK",
+     "area": "T3 國際線出境 2 樓 · 近 6 號登機門 · 10:00–24:00",
+     "name": "Saphire–Plaza Premium First",
+     "kind": "合約",
+     "access": "搭乘星宇自營航班，依艙等或 COSMILE 會籍取得當班入場邀請。",
+     "guest": "依卡級與當班指定館別確認。",
+     "links": [
+      874,
+      65
+     ],
+     "note": "請核對邀請上的 First 館名，附近另有 Plaza Premium Lounge。"
     }
    ]
   },
@@ -9077,15 +10648,18 @@ const loungeGuide = {
     },
     {
      "code": "NRT",
-     "area": "T1 · 第 3 衛星廊",
+     "area": "T1 · 中央大樓 3 樓，31 號登機門右側 · 08:45–20:30",
      "name": "United Club",
      "kind": "夥伴",
      "access": "限搭乘新航出發的商務艙旅客、PPS Club 或 KrisFlyer 菁英金卡會員。",
      "guest": "單憑商務艙機票限本人。符合該館資格的 PPS Club、KrisFlyer 菁英金卡會員可帶 1 位同班機旅客。",
      "links": [
       473,
-      476
-     ]
+      476,
+      49,
+      38
+     ],
+     "note": "館內設有自助酒吧，未滿 20 歲須有成人陪同。"
     },
     {
      "code": "NRT",
@@ -11146,26 +12720,29 @@ const loungeGuide = {
     },
     {
      "code": "SIN",
-     "area": "國際線出境區",
+     "area": "T1 · 國際線出境查驗後，往 Marhaba Lounge 指標前行",
      "name": "Marhaba Lounge",
      "kind": "合約",
      "access": "搭乘日航自營 JL 班號的頭等艙、商務艙、豪經艙或經濟艙 Flex Y，亦開放合格會員。",
      "guest": "JMB 鑽石、藍寶石、JGC Premier 或 JGC 會員可攜 1 位",
      "note": "機場升等至豪經艙不適用。適用會員可另使用貴賓室券邀請第 2、3 位同行者。",
      "links": [
-      117
+      117,
+      896
      ]
     },
     {
      "code": "BKK",
-     "area": "",
+     "area": "主航廈 · 出境查驗後下至 3 樓",
      "name": "Sakura Lounge",
      "kind": "自營",
      "access": "搭乘日航自營 JL 班號的頭等艙、商務艙、豪經艙或經濟艙 Flex Y，亦開放合格會員。",
      "guest": "JMB 鑽石、藍寶石、JGC Premier 或 JGC 會員可攜 1 位",
-     "note": "適用會員可另使用貴賓室券邀請第 2、3 位同行者。",
+     "note": "上午從 JL708 起飛前 2 小時 30 分開放至 JL32 起飛，晚間從 JL34 起飛前 3 小時開放至 JL728 起飛。客滿時可能改派其他館。機場當日升等豪經艙不適用。合格會員可另以貴賓室券邀請第 2、3 位同行者。",
      "links": [
-      118
+      118,
+      895,
+      120
      ]
     },
     {
@@ -11305,7 +12882,7 @@ const loungeGuide = {
     },
     {
      "code": "KIX",
-     "area": "國際線出境",
+     "area": "國際線 · 通過 2 樓免稅店區後，由中央搭電扶梯或電梯上 3 樓",
      "name": "KIX Lounge Premium",
      "kind": "合約",
      "access": "搭乘日航自營國際線，艙等以實際航班為準。",
@@ -11344,7 +12921,7 @@ const loungeGuide = {
     },
     {
      "code": "NGO",
-     "area": "國際線出境",
+     "area": "T1 · 國際線出境查驗後，下至 2 樓",
      "name": "Sakura Lounge 櫻花貴賓室",
      "kind": "自營",
      "access": "搭乘日航自營國際線，艙等以實際航班為準。",
@@ -11659,6 +13236,582 @@ const loungeGuide = {
      "guest": "依當日邀請資格。",
      "links": [
       439
+     ]
+    },
+    {
+     "code": "PEK",
+     "area": "T3 · 國際線出境 3 樓",
+     "name": "BGS Premium Lounge",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      880,
+      879,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "憑票限本人。機場當日升等豪經艙不適用。"
+      ]
+     ]
+    },
+    {
+     "code": "PVG",
+     "area": "T1 · 國際線出境管制區",
+     "name": "SAA No.39 Lounge 上海機場 39 號貴賓室",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      882,
+      881,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "憑票限本人。機場當日升等豪經艙不適用。"
+      ]
+     ]
+    },
+    {
+     "code": "SHA",
+     "area": "國際線出境 · 安檢後上 4 樓",
+     "name": "V01 東方航空貴賓室",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      883,
+      878,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "憑票限本人。機場當日升等豪經艙不適用。"
+      ]
+     ]
+    },
+    {
+     "code": "CAN",
+     "area": "T2 · 出境查驗後搭電梯或電扶梯上 4 樓",
+     "name": "Premium Lounge",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      885,
+      884,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "憑票限本人。機場當日升等豪經艙不適用。"
+      ]
+     ]
+    },
+    {
+     "code": "DLC",
+     "area": "國際線 2 樓 · 安檢後左轉，往 24–28 號登機門方向",
+     "name": "First Class Lounge",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      886,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "憑票限本人。機場當日升等豪經艙不適用。"
+      ]
+     ]
+    },
+    {
+     "code": "TSN",
+     "area": "國際線出境區 · 安檢後往樓梯及電梯方向",
+     "name": "TBIA First Class Lounge 共用貴賓室",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      887,
+      878,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "憑票限本人。機場當日升等豪經艙不適用。"
+      ]
+     ]
+    },
+    {
+     "code": "GMP",
+     "area": "國際航廈 · 出境查驗後左轉，搭電梯或電扶梯上 4 樓",
+     "name": "KAL Lounge 大韓航空貴賓室",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      888,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "單憑票種不適用本館"
+      ]
+     ]
+    },
+    {
+     "code": "HAN",
+     "area": "T2 · 國際線出境 4 樓西翼，近 36、37 號登機門",
+     "name": "Lac Viet Premium Lounge",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      889,
+      875,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "憑票限本人。機場當日升等豪經艙不適用。"
+      ]
+     ],
+     "note": "日航指定三館擇一使用。"
+    },
+    {
+     "code": "HAN",
+     "area": "T2 · 國際線出境 4 樓東翼，近 21、22 號登機門",
+     "name": "SH Premium Lounge Ha Noi 2",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      889,
+      862,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "憑票限本人。機場當日升等豪經艙不適用。"
+      ]
+     ],
+     "note": "日航指定三館擇一使用。"
+    },
+    {
+     "code": "HAN",
+     "area": "T2 · 國際線出境 4 樓西翼，近 37 號登機門",
+     "name": "SH Premium Lounge Ha Noi 3",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      889,
+      863,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "憑票限本人。機場當日升等豪經艙不適用。"
+      ]
+     ],
+     "note": "日航指定三館擇一使用。"
+    },
+    {
+     "code": "KUL",
+     "area": "T1 · 通過出境查驗後，搭機場電車前往衛星大樓",
+     "name": "Malaysia Airlines Golden Lounge Satellite",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      890,
+      878,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "憑票限本人。機場當日升等豪經艙不適用。"
+      ]
+     ],
+     "note": "日航貴賓室券可用於 Golden Lounge 商務艙區，不適用 Platinum 館。"
+    },
+    {
+     "code": "MNL",
+     "area": "T3 · 通過 3 樓出境查驗及安檢後上 4 樓",
+     "name": "First Meridian Lounge",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      891,
+      878,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "憑票限本人。機場當日升等豪經艙不適用。"
+      ]
+     ]
+    },
+    {
+     "code": "SGN",
+     "area": "國際線 · 出境查驗及安檢後搭電梯上 3 樓",
+     "name": "Le Saigonnais Business Lounge",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      892,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "憑票限本人。機場當日升等豪經艙不適用。"
+      ]
+     ]
+    },
+    {
+     "code": "SGN",
+     "area": "國際線 · 出境查驗及安檢後搭電梯下至 1 樓",
+     "name": "Apricot Business Lounge",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      892,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "憑票限本人。機場當日升等豪經艙不適用。"
+      ]
+     ]
+    },
+    {
+     "code": "CGK",
+     "area": "國際線 · 出境查驗後右轉，搭電扶梯往夾層",
+     "name": "Garuda Indonesia Lounge",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      894,
+      893,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "單憑票種不適用本館"
+      ]
+     ],
+     "note": "搭豪經艙或經濟艙 Flex Y，請依票種資格改往 Saphire–Plaza Premium Lounge。"
+    },
+    {
+     "code": "CGK",
+     "area": "國際線 · 出境查驗後右轉，搭電扶梯往 2 樓",
+     "name": "Saphire–Plaza Premium Lounge",
+     "kind": "合約",
+     "access": "搭乘日航自營、掛 JL 班號的國際線出境，依當班實際提供的艙等或會籍入場。",
+     "guest": "依艙等或會籍",
+     "links": [
+      893,
+      120,
+      121
+     ],
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 人。第 2、3 位同行者須各持 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "單憑此會籍無法入場"
+      ],
+      [
+       "頭等艙",
+       "可帶 1 位同班機旅客"
+      ],
+      [
+       "商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "豪經艙、經濟艙 Flex Y",
+       "憑票限本人。機場當日升等豪經艙不適用。"
+      ]
      ]
     }
    ]
@@ -24806,6 +26959,158 @@ const loungeGuide = {
      "links": [
       61
      ]
+    },
+    {
+     "code": "GMP",
+     "area": "金浦機場 · 國內線航廈出發區",
+     "name": "Korean Air Lounge · 國內線",
+     "kind": "自營",
+     "access": "大韓航空商務艙、合格會員或持有效入場券的旅客。請依出發航廈選擇館別。",
+     "guest": "依資格",
+     "links": [
+      279,
+      587,
+      897
+     ],
+     "rules": [
+      [
+       "Million Miler、Morning Calm Premium 或 Select",
+       "可帶 1 位當日搭乘大韓航空或天合聯盟航班的旅客。"
+      ],
+      [
+       "Morning Calm Club",
+       "每兩年 4 次，可另扣 1 次帶 1 位搭乘 KE 班號航班的旅客。"
+      ],
+      [
+       "SKYPASS 貴賓室券",
+       "2,000 哩／人，限搭機當天在出發機場使用，須持 KE 班號機票。"
+      ]
+     ],
+     "note": "哩程券每人 1 張，滿 2 歲比照成人。可預約入場，未預約時依現場空位安排。"
+    },
+    {
+     "code": "GMP",
+     "area": "金浦機場 · 國際線出境區，請依報到時指定的入口前往",
+     "name": "Korean Air Lounge · 國際線",
+     "kind": "自營",
+     "access": "大韓航空商務艙、合格會員或持有效入場券的旅客。請依出發航廈選擇館別。",
+     "guest": "依資格",
+     "links": [
+      279,
+      587,
+      897
+     ],
+     "rules": [
+      [
+       "Million Miler、Morning Calm Premium 或 Select",
+       "可帶 1 位當日搭乘大韓航空或天合聯盟航班的旅客。"
+      ],
+      [
+       "Morning Calm Club",
+       "每兩年 4 次，可另扣 1 次帶 1 位搭乘 KE 班號航班的旅客。"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "可帶 1 位同班國際線旅客。"
+      ],
+      [
+       "SKYPASS 貴賓室券",
+       "4,000 哩／人，限搭機當天在出發機場使用，須持 KE 班號機票。"
+      ]
+     ],
+     "note": "哩程券每人 1 張，滿 2 歲比照成人。可預約入場，未預約時依現場空位安排。"
+    },
+    {
+     "code": "PUS",
+     "area": "金海機場 · 國內線航廈出發區",
+     "name": "Korean Air Lounge · 國內線",
+     "kind": "自營",
+     "access": "大韓航空商務艙、合格會員或持有效入場券的旅客。請依出發航廈選擇館別。",
+     "guest": "依資格",
+     "links": [
+      279,
+      587,
+      897
+     ],
+     "rules": [
+      [
+       "Million Miler、Morning Calm Premium 或 Select",
+       "可帶 1 位當日搭乘大韓航空或天合聯盟航班的旅客。"
+      ],
+      [
+       "Morning Calm Club",
+       "每兩年 4 次，可另扣 1 次帶 1 位搭乘 KE 班號航班的旅客。"
+      ],
+      [
+       "SKYPASS 貴賓室券",
+       "2,000 哩／人，限搭機當天在出發機場使用，須持 KE 班號機票。"
+      ]
+     ],
+     "note": "哩程券每人 1 張，滿 2 歲比照成人。可預約入場，未預約時依現場空位安排。"
+    },
+    {
+     "code": "PUS",
+     "area": "金海機場 · 國際線出境查驗後搭電扶梯上 3 樓",
+     "name": "Korean Air Lounge · 國際線",
+     "kind": "自營",
+     "access": "大韓航空商務艙、合格會員或持有效入場券的旅客。請依出發航廈選擇館別。",
+     "guest": "依資格",
+     "links": [
+      279,
+      587,
+      897,
+      870
+     ],
+     "rules": [
+      [
+       "Million Miler、Morning Calm Premium 或 Select",
+       "可帶 1 位當日搭乘大韓航空或天合聯盟航班的旅客。"
+      ],
+      [
+       "Morning Calm Club",
+       "每兩年 4 次，可另扣 1 次帶 1 位搭乘 KE 班號航班的旅客。"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "可帶 1 位同班國際線旅客。"
+      ],
+      [
+       "SKYPASS 貴賓室券",
+       "4,000 哩／人，限搭機當天在出發機場使用，須持 KE 班號機票。"
+      ]
+     ],
+     "note": "哩程券每人 1 張，滿 2 歲比照成人。可預約入場，未預約時依現場空位安排。"
+    },
+    {
+     "code": "CJU",
+     "area": "濟州機場 · 出發大廳，請在通過安檢前確認入口",
+     "name": "Korean Air Lounge",
+     "kind": "自營",
+     "access": "大韓航空商務艙、合資格會員或持有效貴賓室券的出境旅客。",
+     "guest": "依會籍及航班",
+     "links": [
+      279,
+      587,
+      897
+     ],
+     "rules": [
+      [
+       "Million Miler、Morning Calm Premium 或 Select",
+       "可帶 1 位當日搭乘大韓或天合聯盟航班的旅客。"
+      ],
+      [
+       "Morning Calm Club",
+       "每兩年 4 次，攜帶 1 位搭乘 KE 班號航班的旅客另扣 1 次。"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "合格國際線可帶 1 位同班機旅客。"
+      ],
+      [
+       "SKYPASS 貴賓室券",
+       "國內線每人 2,000 哩，國際線每人 4,000 哩。須持當日 KE 班號機票。"
+      ]
+     ]
     }
    ]
   },
@@ -31892,11 +34197,26 @@ const loungeGuide = {
     "title": "Maple Lounge 整修暫停開放",
     "text": "廣島機場國際線 2 樓 Maple Lounge 自 2026 年 8 月 17 日起整修，公告停用至 2027 年 2 月 28 日。當日替代安排請洽航空公司。",
     "links": [
-     518
+     518,
+     860
     ],
     "through": "2027-02-28",
     "afterTitle": "Maple Lounge 整修後入場安排",
     "afterText": "整修後的開放日期依館方公告，當班入場安排請洽航空公司。"
+   },
+   "KOJ": {
+    "title": "入場安排與聯盟資格",
+    "text": "本站不適用天合聯盟 Elite Plus 貴賓室禮遇。其他入場資格與當班安排請在報到時向華航確認。",
+    "links": [
+     860
+    ]
+   },
+   "KMJ": {
+    "title": "入場安排與聯盟資格",
+    "text": "本站不適用天合聯盟 Elite Plus 貴賓室禮遇。其他入場資格與當班安排請在報到時向華航確認。",
+    "links": [
+     860
+    ]
    }
   },
   "CA": {
@@ -32057,6 +34377,15 @@ const loungeGuide = {
     "links": [
      842,
      843
+    ]
+   }
+  },
+  "JX": {
+   "SHI": {
+    "title": "下地島機場未設貴賓室",
+    "text": "星宇旅客可於報到時向櫃檯洽詢當日提供的候機服務。",
+    "links": [
+     864
     ]
    }
   }

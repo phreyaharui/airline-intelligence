@@ -281,6 +281,7 @@ for (const [q, station, carrier] of [
   ['BRSHA', 'SHA', 'BR'], ['臺灣桃園國際機場長榮', 'TPE', 'BR'],
   ['東航浦東','PVG','MU'],['上航浦東','PVG','FM'],['越竹河內','HAN','QH'],['川航昆明','KMG','3U'],
   ['QantasLink ASP','ASP','QF'],['ASP Qantas Link','ASP','QF'],['澳航區域航空愛麗斯泉','ASP','QF'],
+  ['華航關西','KIX','CI'], ['JX PUS','PUS','JX'], ['JL GMP','GMP','JL'], ['大韓航空濟州','CJU','KE'],
   ['CI TPE', 'TPE', 'CI'], ['HND ANA', 'HND', 'NH'], ['ANA HND', 'HND', 'NH']
 ]) {
   run('topic=2; section="all"; brandView="live"; sel.value=""; selectedAirport=""');
@@ -404,7 +405,7 @@ for(const [date,temporary] of [['2026-10-11T15:59:59Z',false],['2026-10-11T16:00
  ['2026-12-21T15:59:59Z',true],['2026-12-21T16:00:00Z',true],
  ['2027-02-28T15:59:59Z',true],['2027-02-28T16:00:00Z',false]]){
  const test=app(date);
- for(const id of ['BR','SQ','VJ']){
+ for(const id of ['BR','SQ','VJ','CI','JX']){
   const view=test.run('airportBody("'+id+'","CEB")');
   assert.equal(view.includes('14、15 號登機門'),temporary,date);
   const before=date<'2026-10-11T16:00:00Z';
@@ -624,3 +625,63 @@ assert.match(roomHTML('MH','KUL'),/Domestic Golden Lounge.*05:00–23:59.*轉機
 assert.match(roomHTML('AI','BLR'),/國內線安檢後 4 樓.*國際線出境及安檢後 3 樓/);
 assert.match(roomHTML('SQ','SIN'),/淋浴間和育嬰室僅設於 T3.*酷航航班不適用/);
 console.log('PASS Asia and Middle East airline lounges, guest rules and alternatives during closures');
+
+// Invitations can differ by flight, ticket and lounge even at the same terminal.
+const roomByName=(id,code,part)=>run(`(()=>{
+ const entries=roomList("${id}").filter(r=>r.code==="${code}"&&r.name.includes("${part}"));
+ if(entries.length!==1)throw Error("Expected one ${id} ${code} ${part}");
+ return roomCard(entries[0],"${id}");
+})()`);
+for(const [id,code,n] of [
+ ['CI','HND',3],['CI','KIX',2],['CI','BKK',2],['CI','HAN',4],['CI','NGO',3],['CI','SZX',4],
+ ['BR','NRT',3],['BR','PVG',2],['BR','DAD',2],['BR','SHA',2],['BR','PUS',2],['BR','SZX',2],
+ ['JX','HAN',4],['JX','BKK',4],['JL','HAN',3],['JL','CGK',2],['KE','GMP',2],['KE','PUS',2]
+])assert.equal(run('roomList("'+id+'").filter(r=>r.code==="'+code+'").length'),n,id+' '+code);
+assert.match(roomByName('CI','KIX','Premium'),/晶鑽卡.*Paragon/);
+assert.doesNotMatch(roomByName('CI','KIX','Premium'),/華夏金卡|翡翠卡/);
+assert.match(roomByName('CI','HND','Delta'),/限 CI221.*CI223 請依邀請/);
+assert.match(roomByName('CI','HND','TIAT'),/CI221、CI223/);
+assert.match(roomByName('CI','BKK','Air France'),/CI838.*不受理華航哩程折抵/);
+assert.doesNotMatch(roomByName('CI','BKK','Air France'),/5,000 哩|10,000 哩/);
+assert.match(roomByName('CI','SZX','③'),/CI586 暫不使用/);
+assert.match(roomByName('CI','NGO','KAL'),/Elite Plus/);
+assert.match(roomByName('CI','ICN','Prestige'),/T2.*253/);
+for(const [id,code,expected] of [['CI','KMJ',/不適用天合聯盟/],['CI','KOJ',/不適用天合聯盟/],['JX','SHI',/未設貴賓室/]]){
+ assert.equal(roomHTML(id,code),'');
+ assert.match(run('airportBody("'+id+'","'+code+'")'),expected);
+}
+assert.match(roomByName('BR','PVG','77'),/持豪經艙機票的長榮銀卡/);
+assert.match(roomByName('BR','PVG','71'),/商務艙旅客或星空聯盟金卡/);
+assert.doesNotMatch(run('airportBody("BR","PVG")'),/電子憑證確認升等/);
+assert.match(roomByName('BR','KUL','Global'),/非航班作業時段.*收費/);
+assert.match(roomByName('BR','PUS','Air Busan'),/左轉.*3 樓/);
+assert.match(roomByName('BR','PUS','Sky Hub'),/右轉.*3 號/);
+for(const id of ['UA','BR','SQ'])assert.match(roomByName(id,'NRT','United Club'),/31 號.*未滿 20 歲/);
+assert.match(roomByName('JX','KUL','Global'),/3 小時.*沒有登機廣播/);
+assert.match(roomByName('JX','BKK','SAT-1'),/4 樓/);
+assert.match(roomByName('JX','PUS','Korean Air'),/商務艙/);
+assert.match(roomByName('JX','CGK','Plaza Premium First'),/6 號登機門/);
+assert.match(roomByName('JL','CGK','Garuda'),/Flex Y.*單憑票種不適用本館.*Saphire/);
+assert.match(roomByName('JL','CGK','Saphire'),/Flex Y.*機場當日升等豪經艙不適用/);
+assert.match(roomHTML('JL','GMP'),/4 樓.*Flex Y.*單憑票種不適用/);
+assert.match(roomHTML('JL','MNL'),/First Meridian Lounge.*T3/);
+assert.match(roomHTML('JL','KUL'),/不適用 Platinum/);
+for(const id of ['JL','JX']){
+ assert.match(roomByName(id,'HAN','Noi 2'),/東翼.*21、22/);
+ assert.match(roomByName(id,'HAN','Noi 3'),/西翼.*37/);
+}
+for(const code of ['GMP','PUS']){
+ const domestic=roomByName('KE',code,'國內線');
+ assert.match(domestic,/2,000 哩/);
+ assert.doesNotMatch(domestic,/Elite Plus|4,000 哩/);
+ assert.match(roomByName('KE',code,'國際線'),/Elite Plus.*4,000 哩/);
+}
+assert.match(roomHTML('KE','CJU'),/國內線每人 2,000 哩.*國際線每人 4,000 哩/);
+console.log('PASS Asian partner lounge invitations, operating airlines, flight exceptions and guest limits');
+for(const [id,code] of [['JX','SHI'],['CI','KMJ'],['CI','KOJ'],['CI','HIJ'],['VJ','HIJ']]){
+ const panel=run('stationView("'+id+'","'+code+'")');
+ assert.ok(panel.includes('<div id="lounge-airports" ><div id="airportContent">'));
+ assert.ok(panel.includes('value="'+code+'" selected'));
+ assert.equal((panel.match(/class="stationNotice"/g)||[]).length,1);
+ assert.doesNotMatch(panel,/class="roomCard"/);
+}
