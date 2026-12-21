@@ -351,6 +351,10 @@ function startGuide(guide, host=null){
     return url?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' <span aria-hidden="true">↗</span></a>':'';
   };
   const sources={
+    'oc.wsiOpen':'西雪梨機場 · 開放與付費入場','oc.wsiSq':'新航 · 位置及設施','oc.ep':'伯斯機場 · 各館樓層',
+    'oc.operator':'Rex 各館時間','oc.syd2':'環亞雪梨國內線館','oc.aspire':'Aspire 館方位置',
+    'oc.nzch':'基督城機場','oc.zq':'皇后鎮機場','oc.plZqn':'環亞合作館時段','oc.gm':'關島機場',
+    'oc.closure':'環亞整修公告','oc.dPER2':'龍騰出行','oc.dSky':'龍騰出行',
     'af.plS':'環亞開羅 3S 館','af.nboOp':'環亞奈洛比館',
     'af.d102225':'龍騰出行','af.d102224':'龍騰出行','af.d102222':'龍騰出行','af.mLOS4':'Mastercard 搬遷公告',
     'af.d385033':'龍騰出行','af.d425662':'龍騰出行','af.mMBA1':'Mastercard 館別狀態',
@@ -515,7 +519,7 @@ function startGuide(guide, host=null){
       const hours=entryWindow(r,entryMethod(r,id),now);
       if(!hours) continue;
       if(!windows.has(hours)) windows.set(hours,new Set());
-      const label=amexIds.includes(id)&&ax.length>1?'美運一般及長榮簽帳白金':accessPlans[id].badge;
+      const label=id!=='amexblack'&&amexIds.includes(id)&&ax.includes('amex')&&ax.includes('amexeva')?'美運一般及長榮簽帳白金':accessPlans[id].badge;
       windows.get(hours).add(label);
     }
     const windowRules=Array.from(windows,([hours,labels])=>

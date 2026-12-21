@@ -142,6 +142,7 @@ newsroom.southwest.com
 newsroom.swiss.com
 newweb.vietjetair.com
 noibaiairport.vn
+nz.airtahitinui.com
 nzhistory.govt.nz
 oauth.lifemiles.com
 onboard.srilankan.com
@@ -194,6 +195,7 @@ tokyo-haneda.com
 travelweekly.com.au
 tw.airbusan.com
 tw.news.yahoo.com
+uk.airtahitinui.com
 ultimallamada.com
 united.mediaroom.com
 unitedperksplus.united.com
@@ -247,6 +249,7 @@ www.ana.co.jp
 www.aomori-airport.co.jp
 www.arabnews.com
 www.aspirelounges.com
+www.aucklandairport.co.nz
 www.australianfrequentflyer.com.au
 www.austrian.com
 www.austrianairlines.ag
@@ -263,12 +266,14 @@ www.brusselsairlines.com
 www.brusselsairport.be
 www.businesstraveller.com
 www.caa.gov.tw
+www.cairnsairport.com.au
 www.cardu.com.tw
 www.cathaypacific.com
 www.ceair.com
 www.centrair.jp
 www.changiairport.com
 www.china-airlines.com
+www.christchurchairport.co.nz
 www.condor.com
 www.copaair.com
 www.cph.dk
@@ -408,7 +413,9 @@ www.prod.aucklandairport.co.nz
 www.qantas.com
 www.qantasnewsroom.com.au
 www.qatarairways.com
+www.queenstownairport.co.nz
 www.retonkao.com
+www.rex.com.au
 www.riga-airport.com
 www.rj.com
 www.routesonline.com
@@ -473,6 +480,7 @@ www.voegol.com.br
 www.vuela.aeromexico.com
 www.vueling.com
 www.walkerhill.com
+www.wellingtonairport.co.nz
 www.westjet.com
 www.wsiairport.com.au
 www.xiamenair.com

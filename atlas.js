@@ -278,7 +278,7 @@ function matchAirport(q){
    if(!code)continue;
    // An ambiguous abbreviation should not pick an arbitrary airport.
    if(found&&(found.code!==code||found.rest!==rest)){
-    const listed=(c,name)=>loungeCarriers.some(a=>(stationCodes(a.id).includes(c)||stationAdvisories[a.id]?.[c])&&identityFields(a).includes(name));
+    const listed=(c,name)=>loungeCarriers.some(a=>(stationCodes(a.id).includes(c)||stationAdvisories[a.id]?.[c])&&stationFields(a).includes(name));
     const current=listed(code,rest),previous=listed(found.code,found.rest);
     if(current===previous)return miss;
     if(previous)continue;
@@ -711,7 +711,9 @@ for(const [id,byCabin] of Object.entries(cabinBags)){
  const words=terms(names.join(' '));
  travelTerms.get(id)[1]+=' '+words;
 }
-const stationCarriers=new Set(loungeCarriers.flatMap(identityFields));
+// Regional brands share the parent airline's lounge list. Skip internal two-letter IDs.
+const stationFields=a=>[...identityFields(a),...(regionalOperators[a.id]?.terms||[]).filter(t=>t.length>2).map(terms)];
+const stationCarriers=new Set(loungeCarriers.flatMap(stationFields));
 // Prefer an airline's own abbreviation over the same text in a partner's aliases.
 const stationNames=new Map();
 for(const a of loungeCarriers){
@@ -721,7 +723,7 @@ for(const a of loungeCarriers){
   stationNames.get(word).add(a.id);
  }
 }
-const matchesStationCarrier=(a,q)=>stationNames.get(q)?.has(a.id)??identityFields(a).includes(q);
+const matchesStationCarrier=(a,q)=>stationNames.get(q)?.has(a.id)??stationFields(a).includes(q);
 const maxTextLength=items=>Math.max(...Array.from(items,item=>item.length));
 const longestStationQuery=maxTextLength(stationCarriers)+
  maxTextLength([...airportByName.keys(),...Object.keys(airportShortNames),...airportCodes])+' 國際機場 '.length;

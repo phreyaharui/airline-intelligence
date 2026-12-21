@@ -106,7 +106,7 @@ const firstLoungeTitles={
  JC:'日航集團貴賓室',HC:'日航集團貴賓室',QL:'澳航集團貴賓室',CZ:'自營與合作貴賓室',HU:'合約貴賓室',
  IT:'票價與入場資格',MM:'票價與航廈限制',UO:'航班延誤保障',AK:'航班延誤保障',TR:'票價與付費入場','5J':'機場另購',NZ:'自營與合作貴賓室',
  '7C':'票價與合作使用券',VJ:'指定貴賓室',FR:'票價與付費入場',U2:'合約貴賓室',WN:'自營貴賓室計畫',JQ:'套票與合作貴賓室',
- FJ:'夥伴貴賓室',OU:'合約貴賓室',UX:'指定貴賓室',RO:'合約貴賓室',SV:'指定貴賓室'
+ FJ:'自營與合作貴賓室',OU:'合約貴賓室',UX:'指定貴賓室',RO:'合約貴賓室',SV:'指定貴賓室'
 };
 // A row group separates the airline's own rooms from its invitations at
 // outstations without implying ownership of a contract or alliance lounge.
@@ -160,10 +160,27 @@ function buildLoungeSections(a){
    ]}
   ]);
  }
+ if(id==='QF'){
+  setCarrierGroups(primary,[
+   {label:'國際線自營館',rows:v.loungeRows},
+   {label:'澳洲國內線',rows:[
+    ['澳航金卡','Qantas Club，阿得雷德另可使用國內線商務艙館','1 人'],
+    ['澳航 Platinum、Platinum One','國內線商務艙館或 Qantas Club','2 人'],
+    ['寰宇一家藍寶石','Qantas Club，不含國內線商務艙館','1 人，亦須搭乘聯盟合格航班'],
+    ['寰宇一家綠寶石','國內線商務艙館或 Qantas Club','1 人，亦須搭乘聯盟合格航班']
+   ]}
+  ]);
+ }
  if(id==='NZ'){
   primary.scope='紐航 Koru 會員與商務艙旅客';
   setCarrierGroups(primary,[
    {label:'自營國際 Koru Lounge',rows:v.loungeRows},
+   {label:'紐西蘭國內線及區域線 · 起飛前 4 小時內',rows:[
+    ['Koru Gold','一般國內線館與區域館','1 人'],
+    ['Koru Platinum、Black','一般國內線館、奧克蘭與威靈頓區域館','3 人，其他一般區域館限 1 人'],
+    ['Koru Silver','紐航開票且自營，須使用有效單次券，視空位開放','限本人'],
+    ['基督城 Regional Express','限合格旅客，3 歲以上兒童無法入場','不接受攜伴，2 歲以下幼兒視空位安排']
+   ]},
    {label:'洛杉磯 · 紐航指定的星盟館',rows:[
     ['Koru Gold、Platinum、Black','紐航開票的合格出發航班，起飛前 3 小時內','1 人，同班機'],
     ['商務艙','紐航開票的合格出發航班，起飛前 3 小時內','限本人']
@@ -203,13 +220,13 @@ function buildLoungeSections(a){
  if(id==='JQ'){
   primary.rows=[...v.loungeRows,...rooms.filter(r=>r.kind==='聯盟').map(r=>['商務艙 Max 套票','仁川 '+r.name+'，限 JQ 或 QF 班號國際線出發',r.guest])];
   primary.note='依捷星套票資格入場，使用時段從開放報到至開始登機前。';
-  primary.codes=allied;
+  primary.codes=codes('夥伴','聯盟','合約');
  }
  if(id==='A3'){
   primary.scope='雅典機場 · 自營與指定合作館';
   primary.rows=carrierRows.map(([who,where,guest])=>[who,where.replace('兩人改至','會員與同行者改至'),guest]);
  }
- if(id==='FJ')primary.scope='雪梨、新加坡及香港的澳航指定館';
+ if(id==='FJ')primary.codes=codes('自營','夥伴','合約');
  if(id==='AE'){
   primary.rows=v.loungeRows.map(([who,where,guest])=>[who,where==='自營貴賓室'?'華航自營館':where==='非自營貴賓室'?'華航指定的非自營館':where,guest]);
  }

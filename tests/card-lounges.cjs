@@ -48,6 +48,11 @@ for(const r of [...guide.rooms,...guide.pending]){
     checkSource(method.source);
     if(method.terms) checkSource(method.terms);
     const host=new URL(guide.links[method.source]).hostname;
+    // WSI publishes the accepted programmes directly on the airport website.
+    if(r.code==='WSI'&&r.name==='The Rayleigh Lounge'&&['pp','dp'].includes(id)){
+      assert.equal(guide.links[method.source],'https://www.wsiairport.com.au/premium-journey-wsi');
+      continue;
+    }
     assert.equal(host,{pp:'www.prioritypass.com',mc:'airport.mastercard.com',lk:'www.tw.jcb',jp:'www.tw.jcb',amex:'www.americanexpress.com',amexblack:'www.americanexpress.com',
       amexeva:r.amexNetwork==='eva'?'www.evaair.com':'www.americanexpress.com',dp:'en.dragonpass.com.cn',
       visa:'www.youfirst.com.tw',vca:'www.visaairportcompanion.ca',vac:r.code==='GRU'?'www.visa.com.br':'www.visa.com.ar',
@@ -125,7 +130,7 @@ for(const code of airports){
 assert.equal(find('SGN','','國際航廈').length,find('SGN').length);
 assert.equal(find('LAX','','B 航廈').length+1,find('LAX').length);
 assert.equal(find('LAX','','T3')[0].room.name,'Delta Sky Club');
-assert.equal(find('GUM','mc')[0].room.hours,'23:00–翌日 17:00');
+assert.equal(find('GUM','mc')[0].room.hours,'23:30–翌日 11:30、12:30–17:00');
 
 // Each benefit and entry window is scoped to the specific membership.
 assert.match(plans.lk.entry,/2 次.*8 次.*35 美元/);
@@ -246,8 +251,8 @@ assert.equal(unionPayTerms('lk','2026-12-20'),'');
 assert.equal(find('TPE','uhk','','','2027-10-19').length,5);
 assert.equal(find('TPE','uhk','','','2027-10-20').length,0);
 assert.equal(find('SIN','','','Jewel 銀聯')[0].room.name,'Changi Lounge');
-assert.equal(find('','','','大來卡').length,121);
-assert.equal(find('','','','Diners Club').length,121);
+assert.equal(find('','','','大來卡').length,127);
+assert.equal(find('','','','Diners Club').length,127);
 
 assert.equal(find('HKG','uprestige','','60')[0].room.methods.uprestige.window,'06:00–翌日 01:00');
 for(const id of ['uhk','uprestige']){
@@ -463,8 +468,8 @@ for(const [area,operator,pp] of [['C','05:00–19:00','05:00–23:00'],['A1','07
   assert.match(room.methods.pp.rule,/2 小時.*未滿 2 歲免費/);
 }
 const plaza=find('','amexblack','','環亞').map(row=>row.room);
-assert.equal(plaza.length,26);
-assert.equal(plaza.filter(r=>r.methods.pp).length,25);
+assert.equal(plaza.length,32);
+assert.equal(plaza.filter(r=>r.methods.pp).length,30);
 assert.equal(find('TSA','amexblack').length,1);
 assert.equal(find('TPE','amexblack','','Oriental').length,0);
 assert.equal(find('TPE','amexblack','T1').length,2);
@@ -500,15 +505,15 @@ assert.equal(audit.length,6);
 assert.equal(audit.filter(r=>r.methods.pp).length,1);
 assert.equal(find('PHX','pp','T4','','2026-12-21').filter(e=>e.room.amexNetwork==='escape').length,0);
 assert.equal(related('','amexblack','PP').notices.length,0);
-assert.equal(find('','amexblack','','PP').length,25);
+assert.equal(find('','amexblack','','PP').length,30);
 assert.equal(find('SYD','pp','T1','抵達').length,1);
 const sydArr=find('SYD','pp','T1','抵達')[0].room;
 assert.match(guide.links[sydArr.methods.pp.source],/syd19-plaza-premium-lounge-international-arrivals/);
 assert.equal(sydArr.hours,'06:00–20:00');
 assert.equal(sydArr.methods.dp.window,'06:00–18:00');
-assert.equal(find('SYD','pp','T1','Priority Pass').length,2);
-assert.equal(new Set([...audit,...plaza].map(r=>r.methods.amex.source)).size,32);
-assert.equal(new Set([...audit,...plaza].filter(r=>r.methods.pp).map(r=>r.methods.pp.source)).size,26);
+assert.equal(find('SYD','pp','T1','Priority Pass').length,3);
+assert.equal(new Set([...audit,...plaza].map(r=>r.methods.amex.source)).size,38);
+assert.equal(new Set([...audit,...plaza].filter(r=>r.methods.pp).map(r=>r.methods.pp.source)).size,31);
 for(const r of audit){
   assert.ok(r.centurionReview.note&&r.centurionReview.note.length>=10);
   if(r.centurionReview.source)checkSource(r.centurionReview.source);
@@ -522,17 +527,17 @@ assert.match(plans.amexblack.tip,/1,550.*Priority Pass/);
 assert.match(find('KTI','amexblack')[0].room.methods.pp.rule,/不接受兒童/);
 assert.match(find('YVR','amexblack','','環亞')[0].room.methods.amexblack.rule,/3 小時.*2 小時/);
 assert.match(audit.find(r=>r.code==='SEA'&&r.name.includes('A11')).centurionReview.note,/Delta One/);
-console.log('26 Plaza Premium primary-card listings, %d pending partners, 26 same-room PP routes.',guide.pending.length);
+console.log('32 Plaza Premium primary-card listings, %d pending partners, 31 same-room PP routes.',guide.pending.length);
 assert.ok(audit.every(r=>!r.methods.amexblack&&r.amexNetwork!=='eva'));
 assert.equal(find('MEX','amexblack').length,4);
 assert.equal(find('MTY','amex').length,2);
 assert.equal(find('MTY','amexeva').length,0);
 assert.equal(find('MEX','amexeva').length,0);
-assert.equal(find('','amexblack').length,60);
-assert.equal(find('','amex').length,62);
-assert.equal(find('','amexeva').length,60);
+assert.equal(find('','amexblack').length,66);
+assert.equal(find('','amex').length,68);
+assert.equal(find('','amexeva').length,66);
 for(const word of ['AMEX','美國運通','美運','American Express']){
-  assert.equal(find('','','',word).length,67);
+  assert.equal(find('','','',word).length,73);
 }
 for(const [word,id] of [['長白','amexeva'],['長榮簽帳白金','amexeva'],['大白','amex'],['黑卡','amexblack'],['Centurion 卡','amexblack'],['百夫長卡','amexblack']]){
   const list=find('','','',word);
@@ -714,3 +719,47 @@ assert.equal(guide.pending.filter(r=>r.code==='CMN'&&r.program==='dp').length,2)
 assert.match(find('LVI','mc')[0].room.methods.mc.rule,/12 月 25 日/);
 assert.match(find('VFA','pp','','Dzimbahwe')[0].room.methods.pp.rule,/未滿 12 歲不得/);
 console.log('PASS African lounge access, departures, arrivals, children and closures');
+
+// Oceania. Separate departures, arrivals, reciprocal access and card windows.
+const oceania=guide.rooms.filter(r=>guide.regions['大洋洲'].includes(r.code));
+assert.equal(oceania.length,23);
+assert.equal(new Set(oceania.map(r=>r.code)).size,12);
+assert.equal(find('WSI','pp')[0].room,find('WSI','dp')[0].room);
+assert.equal(find('WSI','mc').length,0);
+assert.equal(find('SYD','','','Rayleigh').length,0);
+for(const room of oceania){
+  assert.ok(room.departureZones.length);
+  if(room.hours==='依入場方案而異'){
+    for(const id of Object.keys(room.methods)){
+      const m=entryMethod(room,id);
+      if(id==='vca')assert.match(m.rule,/入場時段以 Visa Airport Companion/);
+      else assert.ok(m.window,room.name+' '+id);
+    }
+  }
+}
+assert.equal(find('SYD','','','出境').length,3);
+assert.equal(find('SYD','mc','','抵達').length,1);
+assert.equal(find('SYD','dp','','出發').length,1);
+assert.equal(find('SYD','amex','T2','國內線').length,1);
+assert.equal(find('SYD','pp','T2','環亞').length,0);
+assert.match(find('SYD','mc','T2')[0].room.hours,/週六 06:00/);
+assert.equal(find('MEL','dp','T2','The House')[0].room.name,'Aspire Lounge');
+assert.equal(find('ADL','','T1','國內線').length,2);
+assert.equal(find('ADL','amex','','國際線').length,1);
+assert.match(rules('ADL','amexeva','國際線'),/3 小時.*Priority Pass.*2 小時/);
+assert.match(find('MEL','dc','T2','Aspire')[0].room.methods.pp.rule,/起飛前 3 小時/);
+assert.match(find('PER','dp','T1')[0].room.methods.dp.rule,/20 澳元/);
+assert.equal(find('PER','dp','T2').length,0);
+assert.equal(find('BNE','dp').length,0);
+assert.equal(guide.pending.filter(r=>r.code==='BNE'&&r.reason.includes('2027 年 1 月 20 日')).length,4);
+assert.equal(find('ZQN','','','國內線').length,0);
+const manaia=find('ZQN','dp')[0].room;
+assert.match(manaia.methods.pp.window,/18:20/);
+assert.match(manaia.methods.dp.window,/18:30/);
+assert.equal(entryMethod(manaia,'amexeva').window,'07:00–20:30');
+assert.match(find('CHC','mc')[0].room.methods.mc.window,/20:00/);
+assert.match(find('CHC','pp')[0].room.methods.pp.window,/20:30/);
+assert.match(find('NAN','pp')[0].room.methods.pp.rule,/未滿 3 歲/);
+assert.match(find('GUM','dp')[0].room.methods.dp.rule,/2 小時/);
+assert.equal(find('SPN','mc')[0].room.hours,'23:00–翌日 16:30');
+console.log('PASS Oceania card access, terminals, split hours and closures');

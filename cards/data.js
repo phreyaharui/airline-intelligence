@@ -104,12 +104,17 @@ const cardLoungeGuide = {
     ],
     "大洋洲": [
       "SYD",
+      "WSI",
       "MEL",
       "BNE",
+      "ADL",
       "PER",
       "AKL",
       "CHC",
-      "GUM"
+      "ZQN",
+      "NAN",
+      "GUM",
+      "SPN"
     ],
     "歐洲": [
       "LHR",
@@ -585,31 +590,51 @@ const cardLoungeGuide = {
     ],
     "SYD": [
       "雪梨",
-      "澳洲 Australia Sydney Kingsford Smith"
+      "澳洲 Australia Sydney Kingsford Smith 大洋洲 Oceania"
+    ],
+    "WSI": [
+      "西雪梨",
+      "澳洲 Australia Western Sydney Nancy-Bird Walton 大洋洲 Oceania"
     ],
     "MEL": [
       "墨爾本",
-      "澳洲 Australia Melbourne Tullamarine"
+      "澳洲 Australia Melbourne Tullamarine 大洋洲 Oceania"
     ],
     "BNE": [
       "布里斯本",
-      "澳洲 Australia Brisbane"
+      "澳洲 Australia Brisbane 大洋洲 Oceania"
+    ],
+    "ADL": [
+      "阿得雷德",
+      "阿德雷德 阿德萊德 澳洲 Australia Adelaide 大洋洲 Oceania"
     ],
     "PER": [
       "伯斯",
-      "澳洲 Australia Perth"
+      "澳洲 Australia Perth 大洋洲 Oceania"
     ],
     "AKL": [
       "奧克蘭",
-      "紐西蘭 New Zealand Auckland"
+      "紐西蘭 New Zealand Auckland 大洋洲 Oceania"
     ],
     "CHC": [
       "基督城",
-      "紐西蘭 New Zealand Christchurch"
+      "紐西蘭 New Zealand Christchurch 大洋洲 Oceania"
+    ],
+    "ZQN": [
+      "皇后鎮",
+      "紐西蘭 New Zealand Queenstown 大洋洲 Oceania"
+    ],
+    "NAN": [
+      "楠迪",
+      "斐濟 Fiji Nadi 大洋洲 Oceania"
     ],
     "GUM": [
       "關島",
-      "美國 USA Guam Won Pat"
+      "美國 USA Guam Won Pat 大洋洲 Oceania"
+    ],
+    "SPN": [
+      "塞班島",
+      "北馬里亞納群島 美國 USA Saipan Northern Mariana Islands 大洋洲 Oceania"
     ],
     "LHR": [
       "倫敦希斯洛",
@@ -2441,7 +2466,64 @@ const cardLoungeGuide = {
     "af.mGBE2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GBE2",
     "af.d102225": "https://en.dragonpass.com.cn/lounge/102225",
     "af.d102224": "https://en.dragonpass.com.cn/lounge/102224",
-    "af.d102222": "https://en.dragonpass.com.cn/lounge/102222"
+    "af.d102222": "https://en.dragonpass.com.cn/lounge/102222",
+    "oc.mArr": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SYD19",
+    "oc.dcArr": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Australia.Sydney.plaza-premium-lounge-international-arrivals-2.SYD19/",
+    "oc.pThe": "https://www.prioritypass.com/en-GB/lounges/australia/sydney-kingsford-smith/syd16l-the-house",
+    "oc.mThe": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SYD16L",
+    "oc.dThe": "https://en.dragonpass.com.cn/lounge/382219",
+    "oc.dcThe": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Australia.Sydney.the-house-1.SYD16L/",
+    "oc.pAsp": "https://www.prioritypass.com/en-GB/lounges/australia/melbourne/mel11l-the-house",
+    "oc.mAsp": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MEL11L",
+    "oc.dAsp": "https://en.dragonpass.com.cn/lounge/382215",
+    "oc.dcAsp": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Australia.Melbourne.the-house.MEL11L/",
+    "oc.operator": "https://www.rex.com.au/ff/LoungeBenefit.aspx?pos=lprl",
+    "oc.pSYR": "https://www.prioritypass.com/en-GB/lounges/australia/sydney-kingsford-smith/syd13-rex-lounge",
+    "oc.mSYR": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SYD13",
+    "oc.dcSYR": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Australia.Sydney.rex-lounge.SYD13/",
+    "oc.pMLR": "https://www.prioritypass.com/en-GB/lounges/australia/melbourne/mel5-rex-lounge",
+    "oc.mMLR": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MEL5",
+    "oc.dcMLR": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Australia.Melbourne.rex-lounge-1.MEL5/",
+    "oc.pADR": "https://www.prioritypass.com/en-GB/lounges/australia/adelaide/adl-rex-lounge",
+    "oc.mADR": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ADL",
+    "oc.syd2": "https://www.plazapremiumlounge.com/en-uk/find/Asia/Australia/Sydney/Sydney-Airport/Plaza-Premium-Lounge-Dom-Dep-T2",
+    "oc.aSYD": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/SYD/Plaza-Premium-Lounge-Terminal-2-Domestic--ozRKVeveld/",
+    "oc.pMEL": "https://www.prioritypass.com/zh-Hant-TW/lounges/australia/melbourne/mel6-plaza-premium-lounge",
+    "oc.mMEL": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MEL6",
+    "oc.dcMEL": "https://www.dinersclub.com/cardmembers/airport-lounges-details.Australia.Melbourne.plaza-premium-lounge-41.MEL6/",
+    "oc.aMEL": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MEL/Plaza-Premium-Lounge-Terminal-2-International-Departures-6I2WcQVJXf/",
+    "oc.pADL": "https://www.prioritypass.com/en-GB/lounges/australia/adelaide/adl4-plaza-premium-lounge",
+    "oc.mADL": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ADL4",
+    "oc.aADL": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/ADL/Plaza-Premium-Lounge-Terminal-1-seD2NBAFoV/",
+    "oc.pADLd": "https://www.prioritypass.com/en-GB/lounges/australia/adelaide/adl5-plaza-premium-lounge",
+    "oc.mADLd": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ADL5",
+    "oc.dADLd": "https://en.dragonpass.com.cn/lounge/4798447",
+    "oc.aADLd": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/ADL/Plaza-Premium-Lounge-Domestic-Departures--1-oPTrmtnX6G/",
+    "oc.wsiOpen": "https://www.wsiairport.com.au/corporate/media-releases/premium-travel-takes-wsi",
+    "oc.wsiSq": "https://www.singaporeair.com/en_UK/id/flying-withus/before-the-flight/lounges/partner/",
+    "oc.wsi": "https://www.wsiairport.com.au/premium-journey-wsi",
+    "oc.aspire": "https://www.aspirelounges.com/airport-lounges/perth-international-airport-aspire-lounge",
+    "oc.ep": "https://www.perthairport.com.au/at-the-airport/facilities-and-services/",
+    "oc.dPER": "https://en.dragonpass.com.cn/lounge/426087",
+    "oc.nzch": "https://www.christchurchairport.co.nz/travellers/at-the-airport/information-and-services/airline-lounges/",
+    "oc.aCHC": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/CHC/Manaia-Lounge-Terminal-Internacional-BwYlXjEoYU/",
+    "oc.mCHC": "https://airport.mastercard.com/lounge-finder/lounge?loungecode=CHC",
+    "oc.dCHC": "https://en.dragonpass.com.cn/lounge/340923",
+    "oc.zq": "https://www.queenstownairport.co.nz/at-the-airport/eat-and-drink/manaia-lounge/",
+    "oc.plZqn": "https://www.plazapremiumlounge.com/en-uk/find/asia/new-zealand/queenstown/queenstown-airport/manaia-lounge",
+    "oc.pZQN": "https://www.prioritypass.com/en-GB/lounges/new-zealand/queenstown/zqn-manaia-lounge",
+    "oc.mZQN": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ZQN",
+    "oc.dZQN": "https://en.dragonpass.com.cn/lounge/340925",
+    "oc.aZQN": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/ZQN/Manaia-Lounge-Terminal-Internacional-K7H111l3YJ/",
+    "oc.pNAN": "https://www.prioritypass.com/en-GB/lounges/fiji/nadi-international/nan1-fiji-airways-premier-lounge",
+    "oc.mNAN": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=NAN1",
+    "oc.gm": "https://www.guamairport.com/passenger/passenger-services/airport-lounges",
+    "oc.dGUM": "https://en.dragonpass.com.cn/lounge/101143",
+    "oc.pSPN": "https://www.prioritypass.com/en-GB/lounges/northern-mariana-islands/saipan-international-francisco-c-ada-intl/spn-hafa-adai-garden",
+    "oc.mSPN": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SPN",
+    "oc.closure": "https://www.plazapremiumlounge.com/en-uk/find/asia/australia/brisbane/brisbane-airport/international-departures-near-gate-seventy-seven",
+    "oc.dPER2": "https://en.dragonpass.com.cn/lounge/426088",
+    "oc.dSky": "https://en.dragonpass.com.cn/lounge/6802"
   },
   pending: [
     {
@@ -2609,6 +2691,72 @@ const cardLoungeGuide = {
       "reason": "此館暫不接受龍騰會員入場。",
       "sources": [
         "af.d102222"
+      ]
+    },
+    {
+      "code": "BNE",
+      "terminal": "國際線",
+      "program": "dp",
+      "name": "Plaza Premium Lounge",
+      "status": "整修暫停開放",
+      "reason": "國際航廈 3 樓、77 號登機門附近。環亞公告整修至 2027 年 1 月 20 日，復業依館方公告。",
+      "sources": [
+        "oc.closure"
+      ]
+    },
+    {
+      "code": "BNE",
+      "terminal": "國際線",
+      "program": "amex",
+      "name": "Plaza Premium Lounge",
+      "status": "整修暫停開放",
+      "reason": "國際航廈 3 樓、77 號登機門附近。環亞公告整修至 2027 年 1 月 20 日，復業依館方公告。",
+      "sources": [
+        "oc.closure"
+      ]
+    },
+    {
+      "code": "BNE",
+      "terminal": "國際線",
+      "program": "amexeva",
+      "name": "Plaza Premium Lounge",
+      "status": "整修暫停開放",
+      "reason": "國際航廈 3 樓、77 號登機門附近。環亞公告整修至 2027 年 1 月 20 日，復業依館方公告。",
+      "sources": [
+        "oc.closure"
+      ]
+    },
+    {
+      "code": "BNE",
+      "terminal": "國際線",
+      "program": "amexblack",
+      "name": "Plaza Premium Lounge",
+      "status": "整修暫停開放",
+      "reason": "國際航廈 3 樓、77 號登機門附近。環亞公告整修至 2027 年 1 月 20 日，復業依館方公告。",
+      "sources": [
+        "oc.closure"
+      ]
+    },
+    {
+      "code": "PER",
+      "terminal": "T2",
+      "program": "dp",
+      "name": "Aspire Lounge · 國內線",
+      "status": "龍騰暫停受理",
+      "reason": "T2 國內線館暫不接受龍騰入場，T1 國際線館仍依國際航班資格開放。",
+      "sources": [
+        "oc.dPER2"
+      ]
+    },
+    {
+      "code": "SYD",
+      "terminal": "T1",
+      "program": "dp",
+      "name": "SkyTeam Lounge",
+      "status": "龍騰暫停受理",
+      "reason": "持航空公司邀請的旅客請依當班入場指示前往。",
+      "sources": [
+        "oc.dSky"
       ]
     }
   ],
@@ -7065,9 +7213,12 @@ const cardLoungeGuide = {
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "2026.12.17 至 12.31，每日 06:00–11:00 可能因客滿限制入場。",
+      "warning": "2026.12.17 至 12.31 每日 06:00–11:00，Priority Pass 等方案可能因客滿限制入場。",
       "alertUntil": "2026-12-31",
-      "amexNetwork": "plaza"
+      "amexNetwork": "plaza",
+      "departureZones": [
+        "intl"
+      ]
     },
     {
       "code": "SYD",
@@ -7099,12 +7250,23 @@ const cardLoungeGuide = {
         "amexblack": {
           "source": "ax.twglobal",
           "rule": "位於入境後的公共區域，仍在管制區內轉機的旅客須先具備入境資格。淋浴另計費。"
+        },
+        "mc": {
+          "source": "oc.mArr",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。淋浴另收費。"
+        },
+        "dc": {
+          "source": "oc.dcArr"
         }
       },
       "features": "餐飲、淋浴（另付費）",
       "amexNetwork": "plaza",
       "sources": [
         "ax.sydArr"
+      ],
+      "departureZones": [
+        "intl",
+        "arrival"
       ]
     },
     {
@@ -7129,6 +7291,122 @@ const cardLoungeGuide = {
       },
       "sources": [
         "ax.sydtime"
+      ],
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "SYD",
+      "terminal": "T1",
+      "name": "The House",
+      "place": "國際線安檢後往 51–63 號登機門方向，在 50 號登機門前",
+      "hours": "05:00–22:00",
+      "departureZones": [
+        "intl"
+      ],
+      "methods": {
+        "pp": {
+          "source": "oc.pThe",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 2 歲免費。高級酒類、單點餐食及淋浴等升級服務每人另付 20 澳元。"
+        },
+        "mc": {
+          "source": "oc.mThe",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 2 歲免費。高級酒類、單點餐食及淋浴等升級服務每人另付 20 澳元。"
+        },
+        "dp": {
+          "source": "oc.dThe",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。高級酒類、單點餐食或淋浴等升級服務每人另付 20 澳元。"
+        },
+        "dc": {
+          "source": "oc.dcThe",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 2 歲免費。高級酒類、單點餐食及淋浴等升級服務每人另付 20 澳元。"
+        }
+      },
+      "aliases": [
+        "The House by Aspire"
+      ]
+    },
+    {
+      "code": "SYD",
+      "terminal": "T2",
+      "name": "REX Lounge",
+      "place": "國內線安檢後，近 G2 號登機門",
+      "hours": "週一至五 05:30–19:00，週六 06:00–17:00，週日 07:30–19:00",
+      "departureZones": [
+        "dom"
+      ],
+      "methods": {
+        "pp": {
+          "source": "oc.pSYR",
+          "rule": "每位成人可免費帶 2 位未滿 12 歲兒童。"
+        },
+        "mc": {
+          "source": "oc.mSYR",
+          "rule": "每位成人可免費帶 2 位未滿 12 歲兒童。"
+        },
+        "dc": {
+          "source": "oc.dcSYR"
+        }
+      },
+      "sources": [
+        "oc.operator"
+      ],
+      "note": "週六請按 Rex 公布的 06:00 開館時間安排行程。"
+    },
+    {
+      "code": "SYD",
+      "terminal": "T2",
+      "name": "Plaza Premium Lounge · 國內線",
+      "place": "國內線出發 B 指廊，49 號登機門對面",
+      "hours": "05:30–20:00",
+      "departureZones": [
+        "dom"
+      ],
+      "methods": {
+        "amex": {
+          "source": "oc.aSYD",
+          "rule": "直接憑卡最多停留 3 小時。未滿 2 歲由成人陪同可免費入場。"
+        },
+        "amexeva": {
+          "source": "oc.aSYD",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "限 T2 國內線出發。"
+        }
+      },
+      "sources": [
+        "oc.syd2"
+      ],
+      "note": "淋浴另計費。",
+      "amexNetwork": "plaza"
+    },
+    {
+      "code": "WSI",
+      "terminal": "國際線",
+      "name": "The Rayleigh Lounge",
+      "place": "國際線出境區 1 樓夾層，靠近 E 區登機門",
+      "hours": "依當日國際線航班開放",
+      "departureZones": [
+        "intl"
+      ],
+      "methods": {
+        "pp": {
+          "source": "oc.wsi",
+          "rule": "西雪梨機場公告接受此會籍。可用次數、攜伴及適用時段請先在自己的會員 App 確認。"
+        },
+        "dp": {
+          "source": "oc.wsi",
+          "rule": "西雪梨機場公告接受此會籍。可用次數、攜伴及適用時段請先在自己的會員 App 確認。"
+        }
+      },
+      "note": "另提供現場付費入場，每人 69 澳元，視空位供應。",
+      "features": "餐飲、淋浴、Wi-Fi、工作區",
+      "sources": [
+        "oc.wsiOpen",
+        "oc.wsiSq"
       ]
     },
     {
@@ -7155,14 +7433,17 @@ const cardLoungeGuide = {
         },
         "dc": {
           "source": "diners.MEL8",
-          "rule": "入場時段請查 Diners Club Travel Tools。"
+          "window": "05:00–23:00"
         },
         "vca": {
           "source": "ca.MEL",
           "rule": "入場時段以 Visa Airport Companion 顯示為準。"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "departureZones": [
+        "intl"
+      ]
     },
     {
       "code": "MEL",
@@ -7184,7 +7465,105 @@ const cardLoungeGuide = {
         }
       },
       "features": "餐飲、Wi-Fi",
-      "amexNetwork": "australia"
+      "amexNetwork": "australia",
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "MEL",
+      "terminal": "T2",
+      "name": "Aspire Lounge",
+      "place": "國際線安檢後，從 8 號登機門對面搭電梯到 1 樓",
+      "hours": "07:00–24:00",
+      "departureZones": [
+        "intl"
+      ],
+      "methods": {
+        "pp": {
+          "source": "oc.pAsp",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 2 歲免費。",
+          "window": "07:00–23:59"
+        },
+        "mc": {
+          "source": "oc.mAsp",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 2 歲免費。"
+        },
+        "dp": {
+          "source": "oc.dAsp",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。高級酒類、單點餐食或淋浴等升級服務每人另付 20 澳元。"
+        },
+        "dc": {
+          "source": "oc.dcAsp"
+        }
+      },
+      "aliases": [
+        "The House by Aspire"
+      ],
+      "note": "部分入場憑證仍使用 The House by Aspire 名稱，請循 Aspire 指標前往。"
+    },
+    {
+      "code": "MEL",
+      "terminal": "T4",
+      "name": "REX Lounge",
+      "place": "國內線安檢後，近 30 號登機門",
+      "hours": "週一至五 06:00–19:00，週六 06:00–12:00，週日 10:00–19:00",
+      "departureZones": [
+        "dom"
+      ],
+      "methods": {
+        "pp": {
+          "source": "oc.pMLR",
+          "rule": "每位成人可免費帶 2 位未滿 12 歲兒童。"
+        },
+        "mc": {
+          "source": "oc.mMLR",
+          "rule": "每位成人可免費帶 2 位未滿 12 歲兒童。"
+        },
+        "dc": {
+          "source": "oc.dcMLR"
+        }
+      },
+      "sources": [
+        "oc.operator"
+      ]
+    },
+    {
+      "code": "MEL",
+      "terminal": "T2",
+      "name": "Plaza Premium Lounge",
+      "place": "國際線出境後，9 號登機門附近的貴賓室區",
+      "hours": "08:30–24:00",
+      "departureZones": [
+        "intl"
+      ],
+      "methods": {
+        "pp": {
+          "source": "oc.pMEL",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
+          "window": "08:30–23:59"
+        },
+        "mc": {
+          "source": "oc.mMEL",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "oc.dcMEL"
+        },
+        "amex": {
+          "source": "oc.aMEL",
+          "rule": "直接憑卡最多停留 3 小時，使用 Priority Pass 則為 2 小時。未滿 2 歲由成人陪同可免費入場。"
+        },
+        "amexeva": {
+          "source": "oc.aMEL",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "限 T2 國際線出發。"
+        }
+      },
+      "amexNetwork": "plaza"
     },
     {
       "code": "BNE",
@@ -7203,13 +7582,109 @@ const cardLoungeGuide = {
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "note": "營業時間可能調整，閉館前 30 分鐘停止供餐。"
+      "note": "營業時間可能調整，閉館前 30 分鐘停止供餐。",
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "ADL",
+      "terminal": "T1",
+      "name": "REX Lounge",
+      "place": "國內線安檢後，近 10 號登機門",
+      "hours": "週一至五 05:00–19:00，週六 05:00–13:30，週日 07:00–19:00",
+      "departureZones": [
+        "dom"
+      ],
+      "methods": {
+        "pp": {
+          "source": "oc.pADR",
+          "rule": "每位成人可免費帶 2 位未滿 12 歲兒童。"
+        },
+        "mc": {
+          "source": "oc.mADR",
+          "rule": "每位成人可免費帶 2 位未滿 12 歲兒童。"
+        }
+      },
+      "sources": [
+        "oc.operator"
+      ]
+    },
+    {
+      "code": "ADL",
+      "terminal": "T1",
+      "name": "Plaza Premium Lounge · 國際線",
+      "place": "國際線安檢及護照查驗後右轉，位於 1 樓",
+      "hours": "週一、四、六 08:00–13:00，其餘日 08:00–12:00。每日另開放 16:00–21:30",
+      "departureZones": [
+        "intl"
+      ],
+      "methods": {
+        "pp": {
+          "source": "oc.pADL",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "oc.mADL",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "amex": {
+          "source": "oc.aADL",
+          "rule": "直接憑卡最多停留 3 小時，使用 Priority Pass 則為 2 小時。未滿 2 歲由成人陪同可免費入場。"
+        },
+        "amexeva": {
+          "source": "oc.aADL",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "限 T1 國際線出發。"
+        }
+      },
+      "amexNetwork": "plaza"
+    },
+    {
+      "code": "ADL",
+      "terminal": "T1",
+      "name": "Plaza Premium Lounge · 國內線",
+      "place": "國內線安檢後 2 樓，近 16 號登機門",
+      "hours": "05:00–20:00",
+      "departureZones": [
+        "dom"
+      ],
+      "methods": {
+        "pp": {
+          "source": "oc.pADLd",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "oc.mADLd",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dp": {
+          "source": "oc.dADLd",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。須出示續程登機證。"
+        },
+        "amex": {
+          "source": "oc.aADLd",
+          "rule": "限國內線出發，未滿 2 歲由成人陪同可免費入場。"
+        },
+        "amexeva": {
+          "source": "oc.aADLd",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "限 T1 國內線出發。"
+        }
+      },
+      "amexNetwork": "plaza"
     },
     {
       "code": "PER",
       "terminal": "T1",
       "name": "International Aspire Lounge",
-      "place": "國際線管制區，沿樓梯上 2 樓出發層",
+      "place": "T1 國際線出境後，穿過免稅店往 54 號登機門方向，右側上樓至 3 樓",
       "hours": "04:00–翌日 02:00",
       "methods": {
         "pp": {
@@ -7219,9 +7694,20 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.PER1",
           "rule": "最多停留 3 小時。限國際線及轉機旅客，未滿 12 歲須有成人陪同。請穿著整齊休閒服裝。未滿 2 歲免費。"
+        },
+        "dp": {
+          "source": "oc.dPER",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。淋浴另付 20 澳元。"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "departureZones": [
+        "intl"
+      ],
+      "sources": [
+        "oc.aspire",
+        "oc.ep"
+      ]
     },
     {
       "code": "AKL",
@@ -7250,28 +7736,136 @@ const cardLoungeGuide = {
           "rule": "入場時段以 Visa Airport Companion 顯示為準。"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "departureZones": [
+        "intl"
+      ]
     },
     {
       "code": "CHC",
       "terminal": "國際線",
       "name": "Manaia Lounge",
       "place": "國際線出境後，29 號登機門對面",
-      "hours": "週二、四、六 04:15–22:00。週一、三、五、日 04:15–18:00，另於 20:30 開放至翌日 00:30（週五至 22:00）",
+      "hours": "依入場方案而異",
       "methods": {
         "pp": {
           "source": "pp.CHC0",
-          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
+          "window": "週二、四、六 04:15–22:00。週一、三、五、日 04:15–18:00，另於 20:30 開放至翌日 00:30（週五至 22:00）"
+        },
+        "amex": {
+          "source": "oc.aCHC",
+          "rule": "直接憑卡最多停留 3 小時。未滿 2 歲由成人陪同可免費入場。",
+          "window": "週二、四、六 04:15–22:00。週一、三、五、日 04:15–18:00，另於 20:30 開放至翌日 00:30（週五至 22:00）"
+        },
+        "amexeva": {
+          "source": "oc.aCHC",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "限國際線出發。",
+          "window": "週二、四、六 04:15–22:00。週一、三、五、日 04:15–18:00，另於 20:30 開放至翌日 00:30（週五至 22:00）"
+        },
+        "mc": {
+          "source": "oc.mCHC",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。淋浴另收費。",
+          "window": "每日 04:15–18:00，週一、三、五、六、日另開放 20:00–22:00"
+        },
+        "dp": {
+          "source": "oc.dCHC",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
+          "window": "週二、四、六 04:15–22:00。週一、三、五、日 04:15–18:00，另於 20:30 開放至翌日 00:30（週五至 22:00）"
         }
       },
-      "features": ""
+      "features": "",
+      "departureZones": [
+        "intl"
+      ],
+      "sources": [
+        "oc.nzch"
+      ],
+      "note": "國際線出境後使用。晚間場次依入場方案而異，請在離開市區前確認。",
+      "amexNetwork": "plaza"
+    },
+    {
+      "code": "ZQN",
+      "terminal": "國際線",
+      "name": "Manaia Lounge",
+      "place": "國際線安檢及護照查驗後，8、9 號登機門上方 1 樓",
+      "hours": "依入場方案而異",
+      "departureZones": [
+        "intl"
+      ],
+      "methods": {
+        "pp": {
+          "source": "oc.pZQN",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
+          "window": "10:10–17:30、18:20–21:00"
+        },
+        "mc": {
+          "source": "oc.mZQN",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
+          "window": "10:10–17:30、18:20–21:00"
+        },
+        "dp": {
+          "source": "oc.dZQN",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
+          "window": "10:10–17:30、18:30–21:00"
+        },
+        "amex": {
+          "source": "oc.aZQN",
+          "rule": "限國際線出發。未滿 2 歲由成人陪同可免費入場。",
+          "window": "07:00–20:30"
+        },
+        "amexeva": {
+          "source": "oc.aZQN",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "限國際線出發。",
+          "window": "07:00–20:30"
+        }
+      },
+      "sources": [
+        "oc.zq",
+        "oc.plZqn"
+      ],
+      "note": "尖峰時段可能因客滿限制入場。環亞合作方案與其他會籍的開放時段不同。",
+      "amexNetwork": "plaza"
+    },
+    {
+      "code": "NAN",
+      "terminal": "主航廈",
+      "name": "Fiji Airways Premier Lounge",
+      "place": "國際線出境後，穿過免稅店，在地面層往出發層的電扶梯後方左側",
+      "hours": "05:00–23:00",
+      "departureZones": [
+        "intl"
+      ],
+      "methods": {
+        "pp": {
+          "source": "oc.pNAN",
+          "rule": "限預定起飛前 3 小時內入場。未滿 3 歲免費。"
+        },
+        "mc": {
+          "source": "oc.mNAN",
+          "rule": "限預定起飛前 3 小時內入場。未滿 3 歲免費。"
+        }
+      },
+      "aliases": [
+        "斐濟航空"
+      ],
+      "features": "兒童遊戲區",
+      "note": "開放時間可能隨航班調整。"
     },
     {
       "code": "GUM",
       "terminal": "主航廈",
       "name": "Sagan Bisita",
-      "place": "安檢後，7 號登機門對面",
-      "hours": "23:00–翌日 17:00",
+      "place": "西側登機區，7 號登機門對面",
+      "hours": "23:30–翌日 11:30、12:30–17:00",
       "methods": {
         "pp": {
           "source": "pp.GUM0",
@@ -7280,9 +7874,41 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.GUM0",
           "rule": "最多停留 3 小時。未滿 3 歲免費。"
+        },
+        "dp": {
+          "source": "oc.dGUM",
+          "rule": "最多停留 2 小時。未滿 3 歲免費。"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "departureZones": [
+        "intl"
+      ],
+      "sources": [
+        "oc.gm"
+      ],
+      "warning": "機場公告每日 11:30–12:30 休息，晚間 23:30 開館。請依現場開放時間入場。"
+    },
+    {
+      "code": "SPN",
+      "terminal": "主航廈",
+      "name": "Hafa Adai Garden",
+      "place": "通過安檢及證照查驗後，6 號登機門旁",
+      "hours": "23:00–翌日 16:30",
+      "departureZones": [
+        "intl",
+        "dom"
+      ],
+      "methods": {
+        "pp": {
+          "source": "oc.pSPN",
+          "rule": "最多停留 3 小時。未滿 3 歲免費。"
+        },
+        "mc": {
+          "source": "oc.mSPN",
+          "rule": "最多停留 3 小時。未滿 3 歲免費。"
+        }
+      }
     },
     {
       "code": "LHR",

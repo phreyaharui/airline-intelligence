@@ -1979,7 +1979,7 @@ const travel = {
         "https://www.qantas.com/en-tw/frequent-flyer/status-tiers/gold"
       ]
     ],
-    "venue": "澳洲航空 · 自營國際線貴賓室",
+    "venue": "澳洲航空 · 國內線與國際線貴賓室",
     "loungeRows": [
       [
         "澳航金卡",
@@ -2014,9 +2014,21 @@ const travel = {
       [
         "Platinum One 攜伴",
         "https://www.qantas.com/en-au/frequent-flyer/status-tiers/platinum-one/lounge-access"
+      ],
+      [
+        "澳航入場及攜伴規則",
+        "https://www.qantas.com/en-sg/at-the-airport/lounges/access"
+      ],
+      [
+        "Qantas Club",
+        "https://www.qantas.com/en-tw/at-the-airport/lounges/qantas-club/access"
+      ],
+      [
+        "寰宇一家攜伴條款",
+        "https://www.oneworld.com/airport-lounges"
       ]
     ],
-    "loungeReviewed": "2026-12-20"
+    "loungeReviewed": "2026-12-21"
   },
   "JX": {
     "scope": "星宇自營國際線 · 一般個人機票",
@@ -3150,7 +3162,8 @@ const travel = {
         "商務艙 Max 貴賓室",
         "https://www.jetstar.com/au/en/help/lounge-access-for-business-max-passengers"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-21"
   },
   "A3": {
     "scope": "歐洲線經濟艙",
@@ -3661,7 +3674,7 @@ const travel = {
         "https://www.airnewzealand.tw/checked-in-baggage"
       ]
     ],
-    "venue": "奧克蘭等機場 · 自營國際 Koru Lounge",
+    "venue": "紐西蘭航空 · 國際線、國內線及區域線 Koru Lounge",
     "loungeRows": [
       [
         "Koru Gold",
@@ -3682,9 +3695,18 @@ const travel = {
       [
         "紐航夥伴貴賓室",
         "https://www.airnewzealand.com/koru/tier-benefits/koru-lounges/partner-lounges"
+      ],
+      [
+        "紐航 · 區域館與攜伴例外",
+        "https://www.airnewzealand.com/koru/tier-benefits/koru-lounges/regional-lounges"
+      ],
+      [
+        "紐航 · 國內線館與攜伴",
+        "https://www.airnewzealand.com/koru/tier-benefits/koru-lounges/domestic-lounges"
       ]
     ],
-    "loungeNote": "夥伴貴賓室另依各站規則，兒童計入攜伴名額。"
+    "loungeNote": "夥伴貴賓室另依各站規則，兒童計入攜伴名額。",
+    "loungeReviewed": "2026-12-21"
   },
   "OS": {
     "scope": "歐洲線經濟艙",
@@ -6893,12 +6915,17 @@ const travel = {
         "https://www.australianfrequentflyer.com.au/fiji-airways-a350-economy-review/"
       ]
     ],
-    "venue": "雪梨機場 · 指定聯盟貴賓室",
+    "venue": "楠迪自營館、澳航及其他指定合作館",
     "loungeRows": [
       [
+        "斐濟航空商務艙",
+        "FJ 班號及自營國際線，楠迪 Premier 或指定商務艙館",
+        "限本人"
+      ],
+      [
         "寰宇一家藍寶石、綠寶石",
-        "搭乘斐濟航空出發，雙方均須搭乘聯盟成員掛班號且執飛的合格航班",
-        "1 人"
+        "寰宇一家成員銷售且執飛的合格航班，綠寶石可使用指定頭等艙館",
+        "1 人，亦須搭乘聯盟合格航班"
       ]
     ],
     "loungeSources": [
@@ -6909,8 +6936,21 @@ const travel = {
       [
         "斐濟航空入盟",
         "https://www.oneworld.com/news/2025-03-31-paradise-found-oneworld-welcomes-fiji-airways-to-global-alliance"
+      ],
+      [
+        "寰宇一家攜伴條款",
+        "https://www.oneworld.com/airport-lounges"
+      ],
+      [
+        "澳航 · 楠迪館位置及時間",
+        "https://www.qantas.com/en-au/at-the-airport/lounges/locations/nadi-partner"
+      ],
+      [
+        "澳航與斐濟航空 · 航線與共掛班號",
+        "https://www.qantas.com/en-tw/where-we-fly/partner-airlines/fiji-airways"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-21"
   },
   "AY": {
     "scope": "芬航經濟艙",

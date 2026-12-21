@@ -280,6 +280,7 @@ for (const [q, station, carrier] of [
   ['China Airlines TPE', 'TPE', 'CI'], ['JAL HND lounge', 'HND', 'JL'],
   ['BRSHA', 'SHA', 'BR'], ['臺灣桃園國際機場長榮', 'TPE', 'BR'],
   ['東航浦東','PVG','MU'],['上航浦東','PVG','FM'],['越竹河內','HAN','QH'],['川航昆明','KMG','3U'],
+  ['QantasLink ASP','ASP','QF'],['ASP Qantas Link','ASP','QF'],['澳航區域航空愛麗斯泉','ASP','QF'],
   ['CI TPE', 'TPE', 'CI'], ['HND ANA', 'HND', 'NH'], ['ANA HND', 'HND', 'NH']
 ]) {
   run('topic=2; section="all"; brandView="live"; sel.value=""; selectedAirport=""');
@@ -353,6 +354,8 @@ for(const id of ['JL','NH']){
 for(const [id,code,title] of [
  ['6E','LHR','Stretch+ 票價含入場'],['BT','AMS','暫停提供貴賓室'],['VJ','HIJ','整修暫停開放'],['VJ','DEL','報到航廈與入場邀請'],['VJ','KIX','國際線貴賓室位置'],
  ['5J','TPE','機場另購'],['VJ','TPE','報到時詢問指定館別'],['VJ','TNN','未提供貴賓室'],
+ ['SQ','CNS','永久關閉'],['QF','EMD','區域貴賓室暫停開放'],['QF','HBA','整修暫停開放'],
+ ['VJ','BNE','整修暫停開放'],['PR','BNE','整修暫停開放'],
  ['NZ','HBA','整修暫停開放'],['SQ','DRW','暫停提供貴賓室'],['TR','SIN','機場另購'],
  ['FR','DUB','機場另購'],['RF','CJJ','入場資格請洽航空公司'],['GJ','HGH','入場券與攜伴']
 ]){
@@ -582,3 +585,22 @@ assert.match(roomHTML('TP','CMN'),/銀卡不適用/);
 assert.match(roomHTML('TK','JNB'),/07:00–23:30/);
 assert.match(roomHTML('HU','CAI'),/3E.*指廊/);
 console.log('PASS African lounge locations, transfers, guest access and airline hours');
+
+// Oceania: terminal-specific permissions and closures must survive filtering.
+for(const [id,airport,count] of [['QF','SYD',4],['QF','MEL',4],['QF','PER',4],['QF','BNE',3],['QF','ADL',2],['QF','HBA',0],['QF','EMD',0],['SQ','CNS',0],['SQ','WSI',1],['NZ','AKL',4],['NZ','CHC',3],['NZ','WLG',2],['NZ','ZQN',1],['VA','BNE',1],['FJ','NAN',1],['CX','MEL',2]]){
+ assert.equal(run('roomList("'+id+'").filter(r=>r.code==="'+airport+'").length'),count,id+' '+airport);
+}
+assert.match(run('stationInfo("SQ","CNS").title'),/永久關閉/);
+for(const id of ['VJ','PR']){
+ assert.equal(run('roomList("'+id+'").filter(r=>r.code==="BNE").length'),0);
+ assert.match(run('stationInfo("'+id+'","BNE","2027-01-20").text'),/1 月 20 日/);
+ assert.match(run('stationInfo("'+id+'","BNE","2027-01-21").title'),/整修後安排/);
+}
+assert.match(roomHTML('QF','SYD'),/Qantas Club.*國內線 T3.*Qantas Domestic Business Lounge.*藍寶石.*Qantas Sydney International Lounge.*Qantas First Lounge/);
+assert.match(roomHTML('NZ','CHC'),/Regional Express.*不接受攜伴/);
+assert.match(roomHTML('NZ','IVC'),/09:30–10:00/);
+assert.match(roomHTML('VA','BNE'),/落地後 60 分鐘/);
+assert.match(roomHTML('UA','GUM'),/04:30–16:45/);
+assert.match(roomHTML('TN','PPT'),/6,000 太平洋法郎/);
+assert.match(roomHTML('BR','BNE'),/19:30–翌日 01:00.*20:30–23:30/);
+console.log('PASS Oceania lounge locations, guest rules, opening hours and closures');

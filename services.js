@@ -1484,7 +1484,7 @@ const serviceNotes = {
    "1 件 23 kg",
    "Choice、Flex 的一般及 Red 會員，Lite 另計。高卡會員另有增加件數規定。"
   ],
-  "access": "布里斯本國內線館依商務艙、合格 Velocity 會員等身分開放，國際線轉機另核對。",
+  "access": "維珍澳洲設有 7 間國內線館。商務艙、合格 Velocity 會員與貴賓室會員也可在有空位時於抵達後使用至落地後 60 分鐘。",
   "bagSources": [
    [
     "行李 1 · virginaustralia.com",
@@ -1503,6 +1503,10 @@ const serviceNotes = {
    [
     "貴賓室 2 · virginaustralia.com",
     "https://www.virginaustralia.com/uk/en/travel-info/at-the-airport/lounge/terms-and-conditions/"
+   ],
+   [
+    "維珍澳洲 · 各會籍與抵達後入場",
+    "https://www.virginaustralia.com/jp/en/travel-info/at-the-airport/lounge/"
    ]
   ]
  },
@@ -1514,7 +1518,7 @@ const serviceNotes = {
    "1 件 23 kg",
    "聯程與特殊票種以電子機票列示為準。"
   ],
-  "access": "在大溪地法阿機場或指定外站可購 Lounge Pass，票券依出發機場適用。",
+  "access": "Poerava 商務艙及 Club Tiare GOLD 享指定館禮遇，金卡可邀 1 位同班機旅客。另可購買 Lounge Pass。",
   "bagSources": [
    [
     "行李 · airtahitinui.com",
@@ -1525,6 +1529,10 @@ const serviceNotes = {
    [
     "貴賓室 · airtahitinui.com",
     "https://www.airtahitinui.com/en/lounge-pass"
+   ],
+   [
+    "Club Tiare 金卡攜伴",
+    "https://nz.airtahitinui.com/our-loyalty-program-its-advantages?language=en"
    ]
   ]
  },
@@ -1536,7 +1544,7 @@ const serviceNotes = {
    "1 件 23 kg",
    "限所列航段，往返法國本土與島際航線另有規定。"
   ],
-  "access": "可預購努美阿 Hibiscus Lounge 或指定合作館的入場服務，須視容量而定。",
+  "access": "Business Hibiscus 商務艙可使用指定館。合格經濟艙、豪經艙旅客可於出發前至少 24 小時加購，每人一券。",
   "bagSources": [
    [
     "行李 1 · aircalin.com",
@@ -1555,6 +1563,10 @@ const serviceNotes = {
    [
     "貴賓室 2 · aircalin.com",
     "https://www.aircalin.com/en/lounge-access?rd=1"
+   ],
+   [
+    "Aircalin · Business Hibiscus",
+    "https://us.aircalin.com/en/business-hibiscus-class"
    ]
   ]
  },

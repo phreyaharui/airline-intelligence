@@ -277,7 +277,30 @@ const loungeGuide = {
   "JRO": "吉力馬札羅",
   "ZNZ": "桑吉巴",
   "EBB": "恩德培",
-  "LUN": "路沙卡"
+  "LUN": "路沙卡",
+  "ZQN": "皇后鎮",
+  "CBR": "坎培拉",
+  "BME": "布魯姆",
+  "CFS": "科夫斯港",
+  "DPO": "德文港",
+  "EMD": "艾默拉爾德",
+  "GLT": "格拉德斯通",
+  "KGI": "卡爾古利",
+  "KTA": "卡拉薩",
+  "LST": "朗塞斯頓",
+  "MKY": "麥凱",
+  "ROK": "羅克漢普頓",
+  "TMW": "塔姆沃思",
+  "TSV": "湯斯維爾",
+  "POM": "莫士比港",
+  "HLZ": "漢密爾頓（紐西蘭）",
+  "TRG": "陶朗加",
+  "NPL": "新普利茅斯",
+  "NPE": "納皮爾",
+  "PMR": "北帕默斯頓",
+  "NSN": "尼爾森",
+  "DUD": "達尼丁",
+  "IVC": "因弗卡吉爾"
  },
  "links": [
   [
@@ -3255,6 +3278,394 @@ const loungeGuide = {
   [
    "塞席爾館位置",
    "https://www.prioritypass.com/en-GB/lounges/seychelles/seychelles-international/sez-salon-vallee-de-mai"
+  ],
+  [
+   "澳航 · 阿得雷德館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/adelaide-qantas-club"
+  ],
+  [
+   "澳航 · 阿得雷德館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/adelaide-business"
+  ],
+  [
+   "澳航 · 愛麗斯泉館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/alice-springs-qantas-club"
+  ],
+  [
+   "澳航 · 布里斯本館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/brisbane-qantas-club"
+  ],
+  [
+   "澳航 · 布里斯本館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/brisbane-domestic-business"
+  ],
+  [
+   "澳航 · 布魯姆館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/broome-regional"
+  ],
+  [
+   "澳航 · 凱恩斯館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/cairns-qantas-club"
+  ],
+  [
+   "凱恩斯機場 · T2 位置",
+   "https://www.cairnsairport.com.au/travelling/airport-guide/lounges/"
+  ],
+  [
+   "澳航 · 坎培拉館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/canberra-qantas-club"
+  ],
+  [
+   "澳航 · 坎培拉館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/canberra-domestic-business"
+  ],
+  [
+   "澳航 · 科夫斯港館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/coffs-harbour-regional"
+  ],
+  [
+   "澳航 · 達爾文館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/darwin-qantas-club"
+  ],
+  [
+   "澳航 · 德文港館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/devonport-regional"
+  ],
+  [
+   "澳航 · 艾默拉爾德館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/emerald-regional"
+  ],
+  [
+   "澳航 · 格拉德斯通館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/gladstone-regional"
+  ],
+  [
+   "澳航 · 黃金海岸館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/gold-coast-qantas-club"
+  ],
+  [
+   "澳航 · 卡爾古利館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/kalgoorlie-regional"
+  ],
+  [
+   "澳航 · 卡拉薩館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/karratha-regional"
+  ],
+  [
+   "澳航 · 朗塞斯頓館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/launceston-regional"
+  ],
+  [
+   "澳航 · 麥凱館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/mackay-regional"
+  ],
+  [
+   "澳航 · 墨爾本館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/melbourne-qantas-club"
+  ],
+  [
+   "澳航 · 墨爾本館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/melbourne-domestic-business"
+  ],
+  [
+   "澳航 · 伯斯館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/perth-qantas-club"
+  ],
+  [
+   "澳航 · 伯斯館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/perth-domestic-business"
+  ],
+  [
+   "澳航 · 羅克漢普頓館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/rockhampton-regional"
+  ],
+  [
+   "澳航 · 雪梨館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/sydney-qantas-club"
+  ],
+  [
+   "澳航 · 雪梨館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/sydney-domestic-business"
+  ],
+  [
+   "澳航 · 塔姆沃思館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/tamworth-regional"
+  ],
+  [
+   "澳航 · 湯斯維爾館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/townsville-qantas-club"
+  ],
+  [
+   "澳航 · 布里斯本館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/brisbane-international"
+  ],
+  [
+   "澳航 · 墨爾本館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/melbourne-international"
+  ],
+  [
+   "澳航 · 墨爾本館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/melbourne-first"
+  ],
+  [
+   "澳航 · 伯斯館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/perth-international"
+  ],
+  [
+   "澳航 · 伯斯館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/perth-partner"
+  ],
+  [
+   "澳航 · 雪梨館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/sydney-first"
+  ],
+  [
+   "澳航 · 奧克蘭館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/auckland-international"
+  ],
+  [
+   "澳航 · 基督城館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/christchurch-partner"
+  ],
+  [
+   "澳航 · 皇后鎮館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/queenstown-partner"
+  ],
+  [
+   "澳航 · 威靈頓館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/wellington-international"
+  ],
+  [
+   "澳航 · 阿皮亞法萊奧洛館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/apia-partner"
+  ],
+  [
+   "澳航 · 楠迪館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/nadi-partner"
+  ],
+  [
+   "澳航 · 努美阿館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/noumea-partner"
+  ],
+  [
+   "澳航 · 莫士比港館位置及時間",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/port-moresby-partner"
+  ],
+  [
+   "紐航 · 區域館與攜伴例外",
+   "https://www.airnewzealand.com/koru/tier-benefits/koru-lounges/regional-lounges"
+  ],
+  [
+   "紐航 · 國內線館與攜伴",
+   "https://www.airnewzealand.com/koru/tier-benefits/koru-lounges/domestic-lounges"
+  ],
+  [
+   "Koru Silver 使用券",
+   "https://www.airnewzealand.com/koru/tiers/koru-silver"
+  ],
+  [
+   "威靈頓機場 · 各館開放時間",
+   "https://www.wellingtonairport.co.nz/services/lounges/"
+  ],
+  [
+   "基督城機場 · 四館位置與適用航班",
+   "https://www.christchurchairport.co.nz/travellers/at-the-airport/information-and-services/airline-lounges/"
+  ],
+  [
+   "奧克蘭機場 · 國際航廈地圖",
+   "https://www.aucklandairport.co.nz/content/dam/aia/files/airport-map-pdfs/2026/RetailMapA4_website_26Mar2026.pdf#page=1"
+  ],
+  [
+   "大溪地航空 · 法阿機場服務",
+   "https://www.airtahitinui.com/en/tahiti-international-airport-ppt"
+  ],
+  [
+   "布里斯本機場 · 紐航館",
+   "https://www.bne.com.au/passenger/shop-dine-explore/lounges/air-new-zealand-lounge"
+  ],
+  [
+   "皇后鎮機場 · 國內線 Koru 與國際線 Manaia",
+   "https://www.queenstownairport.co.nz/flights/airline-information/"
+  ],
+  [
+   "維珍澳洲 · 各會籍與抵達後入場",
+   "https://www.virginaustralia.com/jp/en/travel-info/at-the-airport/lounge/"
+  ],
+  [
+   "維珍澳洲 · 雪梨館",
+   "https://www.virginaustralia.com/jp/en/travel-info/at-the-airport/lounge/domestic/sydney/"
+  ],
+  [
+   "維珍澳洲 · 墨爾本館",
+   "https://www.virginaustralia.com/jp/en/travel-info/at-the-airport/lounge/domestic/melbourne/"
+  ],
+  [
+   "維珍澳洲 · 黃金海岸館",
+   "https://www.virginaustralia.com/jp/en/travel-info/at-the-airport/lounge/domestic/gold-coast/"
+  ],
+  [
+   "維珍澳洲 · 阿得雷德館",
+   "https://www.virginaustralia.com/jp/en/travel-info/at-the-airport/lounge/domestic/adelaide/"
+  ],
+  [
+   "維珍澳洲 · 布里斯本館",
+   "https://www.virginaustralia.com/jp/en/travel-info/at-the-airport/lounge/domestic/brisbane/"
+  ],
+  [
+   "維珍澳洲 · 伯斯館",
+   "https://www.virginaustralia.com/jp/en/travel-info/at-the-airport/lounge/domestic/perth/"
+  ],
+  [
+   "維珍澳洲 · 坎培拉館",
+   "https://www.virginaustralia.com/jp/en/travel-info/at-the-airport/lounge/domestic/canberra/"
+  ],
+  [
+   "維珍澳洲 · 楠迪機場服務",
+   "https://www.virginaustralia.com/us/en/travel-info/at-the-airport/guides/international/nadi-fiji/"
+  ],
+  [
+   "維珍澳洲 · 皇后鎮機場服務",
+   "https://www.virginaustralia.com/us/en/travel-info/at-the-airport/guides/international/queenstown/"
+  ],
+  [
+   "環亞布里斯本 · 整修公告",
+   "https://www.plazapremiumlounge.com/en-uk/find/asia/australia/brisbane/brisbane-airport/international-departures-near-gate-seventy-seven"
+  ],
+  [
+   "菲航 · myPAL 各機場指定館",
+   "https://www.philippineairlines.com/id/en/mypal-travel-boost/mypal-lounge.html"
+  ],
+  [
+   "長榮 · 布里斯本機場",
+   "https://www.evaair.com/en-global/fly-prepare/at-the-airport/worldwide-airports/?countryCode=BNE"
+  ],
+  [
+   "Escape Lounges · 凱恩斯閉館公告",
+   "https://escapelounges.com/au/airport-lounges/cairns/"
+  ],
+  [
+   "西雪梨機場 · 新航旅客入場",
+   "https://www.wsiairport.com.au/corporate/media-releases/premium-travel-begins-boarding-wsi"
+  ],
+  [
+   "新航 · 墨爾本新館時程",
+   "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/financial-results/slide-q2fy2627.pdf#page=32"
+  ],
+  [
+   "墨爾本機場 · 銀刃貴賓室",
+   "https://www.melbourneairport.com.au/relax/singapore-airlines-silverkris-lounge"
+  ],
+  [
+   "伯斯機場 · 各館位置",
+   "https://www.perthairport.com.au/at-the-airport/facilities-and-services/"
+  ],
+  [
+   "環亞國際線館位置",
+   "https://www.prioritypass.com/en-GB/lounges/australia/adelaide/adl4-plaza-premium-lounge"
+  ],
+  [
+   "伯斯 Aspire · 館方位置",
+   "https://www.aspirelounges.com/airport-lounges/perth-international-airport-aspire-lounge"
+  ],
+  [
+   "全日空 · 雪梨外站貴賓室",
+   "https://www.ana.co.jp/en/sg/travel-information/lounges/sydney/"
+  ],
+  [
+   "全日空 · 伯斯外站貴賓室",
+   "https://www.ana.co.jp/zh/tw/travel-information/lounges/perth/"
+  ],
+  [
+   "貴賓室位置",
+   "https://www.prioritypass.com/en-GB/lounges/new-zealand/auckland/akl-strata-lounge"
+  ],
+  [
+   "貴賓室位置",
+   "https://www.prioritypass.com/en-GB/lounges/australia/melbourne/mel8-marhaba-lounge"
+  ],
+  [
+   "全亞洲航空 · 墨爾本指定館",
+   "https://www.airasia.com/aa/about-us/en/gb/premium-lounge.html"
+  ],
+  [
+   "Aspire 館入口",
+   "https://www.prioritypass.com/en-GB/lounges/australia/melbourne/mel11l-the-house"
+  ],
+  [
+   "雪梨 The House 位置",
+   "https://www.prioritypass.com/en-GB/lounges/australia/sydney-kingsford-smith/syd16l-the-house"
+  ],
+  [
+   "Aircalin · Business Hibiscus",
+   "https://us.aircalin.com/en/business-hibiscus-class"
+  ],
+  [
+   "布里斯本機場 · 澳航館入口",
+   "https://www.bne.com.au/passenger/shop-dine-explore/lounges/qantas-lounge"
+  ],
+  [
+   "Club Tiare 金卡攜伴",
+   "https://nz.airtahitinui.com/our-loyalty-program-its-advantages?language=en"
+  ],
+  [
+   "大溪地航空 · 雪梨指定館",
+   "https://uk.airtahitinui.com/sydney-international-airport-syd"
+  ],
+  [
+   "大溪地航空 · 商務艙貴賓室",
+   "https://www.airtahitinui.com/en/airports-and-lounges"
+  ],
+  [
+   "墨爾本機場 · 貴賓室樓層",
+   "https://www.melbourneairport.com.au/lounges-in-the-airport"
+  ],
+  [
+   "布里斯本機場 · 阿聯酋館位置",
+   "https://www.bne.com.au/passenger/shop-dine-explore/lounges/emirates-lounge"
+  ],
+  [
+   "澳航與斐濟航空 · 航線與共掛班號",
+   "https://www.qantas.com/en-tw/where-we-fly/partner-airlines/fiji-airways"
+  ],
+  [
+   "楠迪館位置與時間",
+   "https://www.prioritypass.com/en-GB/lounges/fiji/nadi-international/nan1-fiji-airways-premier-lounge"
+  ],
+  [
+   "國泰航空 · 雪梨國際線館",
+   "https://www.cathaypacific.com/cx/en_NP/destinations/lounges/sydney-syd/qantas-international-business-lounge.html"
+  ],
+  [
+   "國泰航空 · 雪梨頭等艙館",
+   "https://www.cathaypacific.com/cx/en_NP/destinations/lounges/sydney-syd/qantas-international-first-lounge.html"
+  ],
+  [
+   "國泰航空 · 墨爾本國際線館",
+   "https://www.cathaypacific.com/cx/en_AU/destinations/lounges/melbourne-mel/qantas-international-business-lounge.html"
+  ],
+  [
+   "國泰航空 · 墨爾本頭等艙館",
+   "https://www.cathaypacific.com/cx/en_AU/destinations/lounges/melbourne-mel/qantas-international-first-lounge.html"
+  ],
+  [
+   "國泰航空 · 布里斯本國際線館",
+   "https://www.cathaypacific.com/cx/en_ID/destinations/lounges/brisbane-bne/qantas-international-lounge.html"
+  ],
+  [
+   "國泰航空 · 阿得雷德指定館",
+   "https://www.cathaypacific.com/cx/en_IN/destinations/lounges/adelaide-adl/plaza-premium-lounge-international-departures.html"
+  ],
+  [
+   "國泰航空 · 伯斯指定館",
+   "https://www.cathaypacific.com/cx/en_NZ/destinations/lounges/perth-per/aspire-lounge.html"
+  ],
+  [
+   "國泰航空 · 奧克蘭指定館",
+   "https://www.cathaypacific.com/cx/en_CA/destinations/lounges/auckland-akl/air-new-zealand-koru-lounge.html"
+  ],
+  [
+   "國泰航空 · 基督城指定館",
+   "https://www.cathaypacific.com/cx/zh_TW/destinations/lounges/christchurch-chc/air-new-zealand-international-lounge.html"
   ]
  ],
  "records": {
@@ -3642,7 +4053,7 @@ const loungeGuide = {
     },
     {
      "code": "GUM",
-     "area": "登機區 · 10 與 11 號登機門之間",
+     "area": "登機區 · 10 與 11 號登機門之間 · 04:30–16:45",
      "name": "United Club",
      "kind": "自營",
      "access": "持當日合格登機證，按下列資格入場。",
@@ -4912,7 +5323,7 @@ const loungeGuide = {
     },
     {
      "code": "BNE",
-     "area": "國際線 · 81 號登機門附近上樓",
+     "area": "國際線出境後往 81 號登機門方向，左前方搭電扶梯上樓 · 19:30–翌日 01:00",
      "name": "Escape Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4920,12 +5331,24 @@ const loungeGuide = {
      "links": [
       41,
       30,
-      31
-     ]
+      31,
+      808
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ]
+     ],
+     "note": "以上適用長榮班號且自營，兒童計入名額。共掛航班另依班號及訂位資格。Escape 館無淋浴設備。"
     },
     {
      "code": "BNE",
-     "area": "國際線 · 81 號登機門附近上樓",
+     "area": "國際線出境後往 81 號登機門方向，左前方搭電扶梯上樓 · 20:30–23:30",
      "name": "SilverKris Lounge",
      "kind": "夥伴",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4933,8 +5356,20 @@ const loungeGuide = {
      "links": [
       41,
       30,
-      31
-     ]
+      31,
+      808
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ]
+     ],
+     "note": "以上適用長榮班號且自營，兒童計入名額。共掛航班另依班號及訂位資格。依長榮指定時段及邀請入場。"
     },
     {
      "code": "YVR",
@@ -5826,7 +6261,7 @@ const loungeGuide = {
     {
      "code": "SYD",
      "name": "SkyTeam Lounge",
-     "area": "T1 · B 區東側 25、26 號登機門對面",
+     "area": "T1 出境後 B 區東側，24 號登機門旁、25 與 26 號門對面",
      "kind": "聯盟",
      "access": "華航自營國際線合格商務艙、受邀會員及天合聯盟 Elite Plus 旅客。依當日邀請確認。",
      "guest": "依會員計畫及當站邀請確認",
@@ -5842,8 +6277,10 @@ const loungeGuide = {
      ],
      "links": [
       55,
-      54
-     ]
+      54,
+      128
+     ],
+     "note": "週一、三、六 05:30–13:30，其餘日 05:30–12:30。晚間週四、日 18:00–22:00，其餘日 17:30–22:00。"
     },
     {
      "code": "AMS",
@@ -7087,59 +7524,48 @@ const loungeGuide = {
      ]
     },
     {
-     "code": "BNE",
-     "name": "Plaza Premium Lounge",
-     "kind": "合約",
-     "area": "國際航廈 3 樓 · 77 號登機門附近",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      590,
-      591
-     ]
-    },
-    {
      "code": "MEL",
      "name": "Aspire Lounge",
      "kind": "合約",
-     "area": "T2 · 國際線安檢後",
+     "area": "國際線 T2 出境後，從 8 號登機門對面搭電梯到 1 樓",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
      "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
       590,
-      592
+      592,
+      821
      ]
     },
     {
      "code": "SYD",
      "name": "The House",
      "kind": "合約",
-     "area": "T1 · 50 號登機門附近",
+     "area": "T1 出境後往 51–63 號登機門方向，50 號門前",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
      "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
       590,
-      593
+      593,
+      822
      ]
     },
     {
      "code": "PER",
      "name": "Aspire Lounge",
      "kind": "合約",
-     "area": "T1 · 54 號登機門附近",
+     "area": "T1 國際線出境後 3 樓，54 號登機門附近",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
      "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
       590,
-      575
+      575,
+      815
      ]
     },
     {
@@ -7425,7 +7851,7 @@ const loungeGuide = {
     },
     {
      "code": "BNE",
-     "area": "國際航廈出境大廳 4 樓 · 81 號登機門附近",
+     "area": "國際航廈出境大廳 4 樓 · 81 號登機門附近 · 06:20–08:50、11:35–14:20、15:10–17:55、20:05–22:50",
      "name": "SilverKris Lounge",
      "kind": "自營",
      "access": "新航自營航班商務艙旅客，以及符合資格的 PPS、KrisFlyer 菁英金卡或星盟金卡會員。",
@@ -7443,11 +7869,12 @@ const loungeGuide = {
      "links": [
       101,
       103
-     ]
+     ],
+     "note": "以上為新航公布時段，依當日航班調整。"
     },
     {
      "code": "MEL",
-     "area": "國際線 T2 · 請核對當班通知及機場指標",
+     "area": "國際線 T2，請依當日邀請前往 · 03:55–06:25、07:15–09:45、13:20–18:55、21:35–24:00",
      "name": "SilverKris Lounge",
      "kind": "自營",
      "access": "搭乘新航自營航班，依當日艙等或會籍分區。",
@@ -7469,13 +7896,15 @@ const loungeGuide = {
      "links": [
       101,
       103,
-      582
+      582,
+      811,
+      812
      ],
-     "note": "新航指南列出衛星航廈 1 樓。機場公告的新址在 3 樓、10 與 11 號登機門旁，新舊館切換日期請向報到櫃檯確認。"
+     "note": "新航指南列衛星航廈 1 樓，新館規劃在 3 樓、10 與 11 號登機門旁。搬遷期間請在報到時確認入口。"
     },
     {
      "code": "PER",
-     "area": "國際航廈出境區 · 52 號登機門對面",
+     "area": "國際線 T1 出境後 2 樓，52 號登機門對面 · 03:40–06:20、10:50–13:30、14:05–16:45、22:20–翌日 01:00",
      "name": "SilverKris Lounge",
      "kind": "自營",
      "access": "新航自營航班商務艙旅客，以及符合資格的 PPS、KrisFlyer 菁英金卡或星盟金卡會員。",
@@ -7492,8 +7921,10 @@ const loungeGuide = {
      ],
      "links": [
       101,
-      103
-     ]
+      103,
+      813
+     ],
+     "note": "以上為新航公布時段，依當日航班調整。"
     },
     {
      "code": "ICN",
@@ -7519,7 +7950,7 @@ const loungeGuide = {
     },
     {
      "code": "SYD",
-     "area": "T1 · 3 樓",
+     "area": "T1 出境後 3 樓，59 號登機門附近 · 05:30–19:00",
      "name": "SilverKris Lounge",
      "kind": "自營",
      "access": "搭乘新航自營航班，依當日艙等或會籍分區。",
@@ -7540,8 +7971,10 @@ const loungeGuide = {
      ],
      "links": [
       101,
-      103
-     ]
+      103,
+      128
+     ],
+     "note": "以上為新航公布時段，依當日航班調整。"
     },
     {
      "code": "FUK",
@@ -7558,14 +7991,15 @@ const loungeGuide = {
     },
     {
      "code": "ADL",
-     "area": "T1 國際線出境 1 樓",
+     "area": "國際線 T1，安檢及護照查驗後右轉至 1 樓",
      "name": "Plaza Premium Lounge",
      "kind": "合約",
      "access": "搭乘新航自營航班出發，依當日登機證或報到櫃檯指定入場。他航執飛的共掛航班依承運人規定。",
      "guest": "單憑商務艙機票限本人。符合該館資格的 PPS Club、KrisFlyer 菁英金卡會員可帶 1 位同班機旅客。",
      "links": [
       473,
-      476
+      476,
+      814
      ]
     },
     {
@@ -7615,8 +8049,10 @@ const loungeGuide = {
      "guest": "單憑商務艙機票限本人。符合該館資格的 PPS Club、KrisFlyer 菁英金卡會員可帶 1 位同班機旅客。",
      "links": [
       473,
-      476
-     ]
+      476,
+      482
+     ],
+     "note": "奧克蘭國際線館整修期間，請依新航報到時通知的館別入場。"
     },
     {
      "code": "BWN",
@@ -7704,18 +8140,6 @@ const loungeGuide = {
      ]
     },
     {
-     "code": "CNS",
-     "area": "T1 國際線出境 · 3 號登機門附近",
-     "name": "Escape Lounge",
-     "kind": "合約",
-     "access": "搭乘新航自營航班出發，依當日登機證或報到櫃檯指定入場。他航執飛的共掛航班依承運人規定。",
-     "guest": "單憑商務艙機票限本人。符合該館資格的 PPS Club、KrisFlyer 菁英金卡會員可帶 1 位同班機旅客。",
-     "links": [
-      473,
-      476
-     ]
-    },
-    {
      "code": "CPT",
      "area": "國際出發區，過 A3 登機門後，位於 Icons 餐廳上方",
      "name": "Bidvest Premier Lounge",
@@ -7785,14 +8209,15 @@ const loungeGuide = {
     },
     {
      "code": "CHC",
-     "area": "免稅店後方",
+     "area": "國際線出境後，免稅店內",
      "name": "紐西蘭航空國際線貴賓室",
      "kind": "夥伴",
      "access": "搭乘新航自營航班出發，依當日登機證或報到櫃檯指定入場。他航執飛的共掛航班依承運人規定。",
      "guest": "單憑商務艙機票限本人。符合該館資格的 PPS Club、KrisFlyer 菁英金卡會員可帶 1 位同班機旅客。",
      "links": [
       473,
-      476
+      476,
+      791
      ]
     },
     {
@@ -8507,7 +8932,7 @@ const loungeGuide = {
     },
     {
      "code": "WSI",
-     "area": "西雪梨國際機場 · 國際線出境夾層",
+     "area": "西雪梨國際機場 · 國際線出境區 1 樓夾層，E 區登機門附近",
      "name": "Rayleigh Lounge",
      "kind": "合約",
      "access": "搭乘新航自營航班出發，依當日登機證或報到櫃檯指定入場。他航執飛的共掛航班依承運人規定。",
@@ -8516,7 +8941,8 @@ const loungeGuide = {
       473,
       476,
       481,
-      484
+      484,
+      810
      ],
      "note": "請確認機票為 WSI 西雪梨。SYD 雪梨金斯福史密斯機場另有 SilverKris 貴賓室。"
     },
@@ -9552,11 +9978,13 @@ const loungeGuide = {
      "code": "SYD",
      "name": "Air New Zealand Lounge 紐西蘭航空貴賓室",
      "kind": "夥伴",
-     "area": "國際線出境區",
+     "area": "國際線 T1 出境後，59 號登機門附近",
      "access": "搭乘全日空自營國際線由本站出發，以下按入場資格分列。",
      "guest": "依入場資格。",
      "links": [
-      543
+      543,
+      816,
+      128
      ],
      "rules": [
       [
@@ -9571,7 +9999,8 @@ const loungeGuide = {
        "ANA 鑽石、白金、Super Flyers 或星空聯盟金卡",
        "可帶 1 位同班機旅客"
       ]
-     ]
+     ],
+     "note": "不接受 ANA SUITE LOUNGE 使用券。"
     },
     {
      "code": "PER",
@@ -9583,7 +10012,9 @@ const loungeGuide = {
      "links": [
       544,
       545,
-      575
+      575,
+      817,
+      815
      ],
      "rules": [
       [
@@ -9598,7 +10029,8 @@ const loungeGuide = {
        "ANA 鑽石、白金、Super Flyers 或星空聯盟金卡",
        "可帶 1 位同班機旅客"
       ]
-     ]
+     ],
+     "note": "不接受 ANA SUITE LOUNGE 使用券。"
     },
     {
      "code": "BOM",
@@ -11296,17 +11728,18 @@ const loungeGuide = {
    "stations": [
     {
      "code": "SYD",
-     "area": "T1 · B 區東側 25、26 號登機門對面",
+     "area": "T1 出境後 B 區東側，24 號登機門旁、25 與 26 號門對面",
      "name": "SkyTeam Lounge",
      "kind": "聯盟",
-     "access": "搭乘越航自營商務艙從雪梨出發。",
+     "access": "搭乘越航合格國際線商務艙，或以天合聯盟 Elite Plus 資格入場。",
      "guest": "依當站確認",
      "links": [
       127,
       128,
       126,
       55
-     ]
+     ],
+     "note": "週一、三、六 05:30–13:30，其餘日 05:30–12:30。晚間週四、日 18:00–22:00，其餘日 17:30–22:00。"
     },
     {
      "code": "HAN",
@@ -11473,14 +11906,16 @@ const loungeGuide = {
     },
     {
      "code": "SYD",
-     "area": "",
+     "area": "T1 國際線出境後，50 號登機門前",
      "name": "The House",
      "kind": "付費",
      "access": "搭乘菲航自營航班，持付費經濟艙或豪經艙機票可預購 myPAL Lounge。",
      "guest": "按人購買",
      "note": "出發前最多使用 3 小時。",
      "links": [
-      130
+      130,
+      807,
+      593
      ]
     },
     {
@@ -11530,6 +11965,45 @@ const loungeGuide = {
       513,
       514
      ]
+    },
+    {
+     "code": "MEL",
+     "area": "T2 出境後，9、11 號登機門間搭電梯上 3 樓",
+     "name": "Marhaba Lounge",
+     "kind": "付費",
+     "access": "菲航自營航班的合格經濟艙及豪經艙旅客可預購 myPAL Lounge。",
+     "guest": "按人購買",
+     "links": [
+      807,
+      819
+     ],
+     "note": "出發前最多使用 3 小時。請先確認當班可預購。"
+    },
+    {
+     "code": "PER",
+     "area": "T1 免稅店後往 54 號登機門方向，右側上樓",
+     "name": "Aspire Lounge",
+     "kind": "付費",
+     "access": "菲航自營航班的合格經濟艙及豪經艙旅客可預購 myPAL Lounge。",
+     "guest": "按人購買",
+     "links": [
+      807,
+      575
+     ],
+     "note": "出發前最多使用 3 小時。請先確認當班可預購。"
+    },
+    {
+     "code": "GUM",
+     "area": "西側登機區 7 號登機門對面 · 23:30–翌日 11:30、12:30–17:00",
+     "name": "Sagan Bisita Lounge",
+     "kind": "付費",
+     "access": "菲航自營航班的合格經濟艙及豪經艙旅客可預購 myPAL Lounge。",
+     "guest": "按人購買",
+     "links": [
+      807,
+      13
+     ],
+     "note": "出發前最多使用 3 小時。請先確認當班可預購。"
     }
    ]
   },
@@ -11763,13 +12237,15 @@ const loungeGuide = {
     {
      "code": "SYD",
      "name": "SkyTeam Lounge",
-     "area": "T1 · B 區東側 25、26 號登機門對面",
+     "area": "T1 出境後 B 區東側，24 號登機門旁、25 與 26 號門對面",
      "kind": "聯盟",
      "access": "限搭乘合格國際線的商務艙或天合聯盟 Elite Plus 旅客，依實際承運航空與當日邀請確認。",
      "guest": "依會員計畫及當站邀請確認",
      "links": [
-      55
-     ]
+      55,
+      128
+     ],
+     "note": "週一、三、六 05:30–13:30，其餘日 05:30–12:30。晚間週四、日 18:00–22:00，其餘日 17:30–22:00。"
     },
     {
      "code": "AMS",
@@ -12369,13 +12845,14 @@ const loungeGuide = {
     },
     {
      "code": "ADL",
-     "area": "阿得雷德機場",
+     "area": "國內線出發層，22 號登機門對面",
      "name": "Qantas Club",
      "kind": "夥伴",
      "access": "限紐航開票的合格出發航班，起飛前 3 小時內使用。兒童計入攜伴名額，Koru Silver 使用券與 Koru Club 額外攜伴加購不適用。",
      "guest": "依票種和會籍",
      "links": [
-      156
+      156,
+      744
      ],
      "rules": [
       [
@@ -12398,13 +12875,14 @@ const loungeGuide = {
     },
     {
      "code": "APW",
-     "area": "國際線出境區",
+     "area": "國際線出境後，3、4 號登機門附近",
      "name": "Faleolo Airport Lounge",
      "kind": "夥伴",
      "access": "限紐航開票的合格出發航班，起飛前 3 小時內使用。兒童計入攜伴名額，Koru Silver 使用券與 Koru Club 額外攜伴加購不適用。",
      "guest": "依票種和會籍",
      "links": [
-      156
+      156,
+      783
      ],
      "rules": [
       [
@@ -12449,13 +12927,14 @@ const loungeGuide = {
     },
     {
      "code": "OOL",
-     "area": "黃金海岸機場",
+     "area": "安檢後左側",
      "name": "Qantas Club",
      "kind": "夥伴",
      "access": "限紐航開票的合格出發航班，起飛前 3 小時內使用。兒童計入攜伴名額，Koru Silver 使用券與 Koru Club 額外攜伴加購不適用。",
      "guest": "依票種和會籍",
      "links": [
-      156
+      156,
+      759
      ],
      "rules": [
       [
@@ -12601,13 +13080,14 @@ const loungeGuide = {
     },
     {
      "code": "NOU",
-     "area": "La Tontouta 國際機場",
+     "area": "出發大廳 2 樓，從免稅品提貨處與酒吧間搭電梯",
      "name": "Salon Hibiscus",
      "kind": "夥伴",
      "access": "限紐航開票的合格出發航班，起飛前 3 小時內使用。兒童計入攜伴名額，Koru Silver 使用券與 Koru Club 額外攜伴加購不適用。",
      "guest": "依票種和會籍",
      "links": [
-      156
+      156,
+      785
      ],
      "rules": [
       [
@@ -12630,13 +13110,14 @@ const loungeGuide = {
     },
     {
      "code": "PPT",
-     "area": "大溪地法阿機場",
+     "area": "法阿機場 T1 國際線安檢後，候機區樓上",
      "name": "Air Tahiti Nui Lounge",
      "kind": "夥伴",
      "access": "限紐航開票的合格出發航班，起飛前 3 小時內使用。兒童計入攜伴名額，Koru Silver 使用券與 Koru Club 額外攜伴加購不適用。",
      "guest": "依票種和會籍",
      "links": [
-      156
+      156,
+      793
      ],
      "rules": [
       [
@@ -12695,14 +13176,16 @@ const loungeGuide = {
     },
     {
      "code": "SYD",
-     "area": "T1 · 通關後 59 號登機門附近",
+     "area": "T1 出境後 59 號登機門附近 · 06:00–21:00，配合航班調整",
      "name": "Sydney International Koru Lounge",
      "kind": "自營",
-     "access": "適用紐航國際線出發旅客。商務艙與符合條件的聯程旅客請憑登機證核對。",
+     "access": "限紐航國際線出發的合格旅客。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
      "guest": "視當日空間及會員資格",
      "links": [
       158,
-      159
+      159,
+      128,
+      789
      ],
      "rules": [
       [
@@ -12723,7 +13206,7 @@ const loungeGuide = {
       ],
       [
        "Koru Silver",
-       "須有有效使用券，客滿或限制時段不受理"
+       "限紐航開票且自營，須有有效使用券並視空位受理"
       ]
      ],
      "note": "雪梨館開放合格轉機旅客。 Gold、Platinum、Black、Koru Club、Platinum Nominee 及 Black Nominee 另可帶至多 3 位 3 至 17 歲兒童，依當日容量辦理。"
@@ -12733,10 +13216,11 @@ const loungeGuide = {
      "area": "國際線出發區",
      "name": "Melbourne International Koru Lounge",
      "kind": "自營",
-     "access": "適用紐航國際線出發旅客。商務艙與符合條件的聯程旅客請憑登機證核對。",
+     "access": "限紐航國際線出發的合格旅客。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
      "guest": "視當日空間及會員資格",
      "links": [
-      158
+      158,
+      789
      ],
      "rules": [
       [
@@ -12757,21 +13241,22 @@ const loungeGuide = {
       ],
       [
        "Koru Silver",
-       "須有有效使用券，客滿或限制時段不受理"
+       "限紐航開票且自營，須有有效使用券並視空位受理"
       ]
      ],
      "note": " Gold、Platinum、Black、Koru Club、Platinum Nominee 及 Black Nominee 另可帶至多 3 位 3 至 17 歲兒童，依當日容量辦理。"
     },
     {
      "code": "AKL",
-     "area": "奧克蘭國際線出境區",
+     "area": "國際線出境區 · 整修期間依報到通知分館",
      "name": "Auckland International Koru Lounge",
      "kind": "自營",
-     "access": "適用紐航國際線出發旅客。商務艙與符合條件的聯程旅客請憑登機證核對。",
+     "access": "限紐航國際線出發的合格旅客。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
      "guest": "視當日空間及會員資格",
      "links": [
       158,
-      482
+      482,
+      789
      ],
      "rules": [
       [
@@ -12792,21 +13277,23 @@ const loungeGuide = {
       ],
       [
        "Koru Silver",
-       "須有有效使用券，客滿或限制時段不受理"
+       "限紐航開票且自營，須有有效使用券並視空位受理"
       ]
      ],
-     "note": "整修期間依報到分配使用。Silver 使用券於 05:00–09:00 及 16:00–19:00 受限。合格轉機旅客可使用。 Gold、Platinum、Black、Koru Club、Platinum Nominee 及 Black Nominee 另可帶至多 3 位 3 至 17 歲兒童，依當日容量辦理。"
+     "note": "整修預計持續至 2027 年底。整修期間依報到分配使用。Silver 使用券於 05:00–09:00 及 16:00–19:00 受限。合格轉機旅客可使用。 Gold、Platinum、Black、Koru Club、Platinum Nominee 及 Black Nominee 另可帶至多 3 位 3 至 17 歲兒童，依當日容量辦理。"
     },
     {
      "code": "AKL",
-     "area": "國際線 2 樓 · 往登機門方向",
+     "area": "國際線出境區 2 樓，往登機門方向 · 05:00–10:00、15:30–21:15，限受邀旅客",
      "name": "The Lookout Lounge",
      "kind": "自營",
-     "access": "適用紐航國際線出發旅客。商務艙與符合條件的聯程旅客請憑登機證核對。",
+     "access": "限報到時收到 Air NZ App 或簡訊邀請者。館內無洗手間，可使用航廈 1、2 樓設施。",
      "guest": "視當日空間及會員資格",
      "links": [
       158,
-      482
+      482,
+      792,
+      789
      ],
      "rules": [
       [
@@ -12827,20 +13314,22 @@ const loungeGuide = {
       ],
       [
        "Koru Silver",
-       "須有有效使用券，客滿或限制時段不受理"
+       "限紐航開票且自營，須有有效使用券並視空位受理"
       ]
      ],
      "note": "整修期間的臨時館，僅於尖峰時段開放。須於機場報到時收到 Air NZ App 或簡訊邀請，銀卡使用券可能受限。 Gold、Platinum、Black、Koru Club、Platinum Nominee 及 Black Nominee 另可帶至多 3 位 3 至 17 歲兒童，依當日容量辦理。"
     },
     {
      "code": "WLG",
-     "area": "國際線出境區",
+     "area": "國際線安檢及護照查驗後，穿過免稅店右轉 · 起飛前 90 分鐘開放",
      "name": "Wellington International Koru Lounge",
      "kind": "自營",
-     "access": "適用紐航國際線出發旅客。商務艙與符合條件的聯程旅客請憑登機證核對。",
+     "access": "限紐航國際線出發的合格旅客。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
      "guest": "視當日空間及會員資格",
      "links": [
-      158
+      158,
+      790,
+      789
      ],
      "rules": [
       [
@@ -12861,20 +13350,22 @@ const loungeGuide = {
       ],
       [
        "Koru Silver",
-       "須有有效使用券，客滿或限制時段不受理"
+       "限紐航開票且自營，須有有效使用券並視空位受理"
       ]
      ],
      "note": "本館不開放過境使用。 Gold、Platinum、Black、Koru Club、Platinum Nominee 及 Black Nominee 另可帶至多 3 位 3 至 17 歲兒童，依當日容量辦理。"
     },
     {
      "code": "CHC",
-     "area": "國際線出境區",
+     "area": "國際出發區免稅店內 · 起飛前 2 小時 30 分鐘開放",
      "name": "Christchurch International Koru Lounge",
      "kind": "自營",
-     "access": "適用紐航國際線出發旅客。商務艙與符合條件的聯程旅客請憑登機證核對。",
+     "access": "限紐航國際線出發的合格旅客。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
      "guest": "視當日空間及會員資格",
      "links": [
-      158
+      158,
+      791,
+      789
      ],
      "rules": [
       [
@@ -12895,20 +13386,22 @@ const loungeGuide = {
       ],
       [
        "Koru Silver",
-       "須有有效使用券，客滿或限制時段不受理"
+       "限紐航開票且自營，須有有效使用券並視空位受理"
       ]
      ],
      "note": "本館不開放過境使用。 Gold、Platinum、Black、Koru Club、Platinum Nominee 及 Black Nominee 另可帶至多 3 位 3 至 17 歲兒童，依當日容量辦理。"
     },
     {
      "code": "BNE",
-     "area": "國際線出境區",
+     "area": "國際線出境後，82 號登機門附近夾層 · 紐航班機起飛前 3 小時開放",
      "name": "Brisbane International Koru Lounge",
      "kind": "自營",
-     "access": "適用紐航國際線出發旅客。商務艙與符合條件的聯程旅客請憑登機證核對。",
+     "access": "限紐航國際線出發的合格旅客。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
      "guest": "視當日空間及會員資格",
      "links": [
-      158
+      158,
+      794,
+      789
      ],
      "rules": [
       [
@@ -12929,20 +13422,22 @@ const loungeGuide = {
       ],
       [
        "Koru Silver",
-       "須有有效使用券，客滿或限制時段不受理"
+       "限紐航開票且自營，須有有效使用券並視空位受理"
       ]
      ],
      "note": " Gold、Platinum、Black、Koru Club、Platinum Nominee 及 Black Nominee 另可帶至多 3 位 3 至 17 歲兒童，依當日容量辦理。"
     },
     {
      "code": "PER",
-     "area": "國際線出境區",
+     "area": "T1 出境後 2 樓，52A 號登機門旁",
      "name": "Perth International Koru Lounge",
      "kind": "自營",
-     "access": "適用紐航國際線出發旅客。商務艙與符合條件的聯程旅客請憑登機證核對。",
+     "access": "限紐航國際線出發的合格旅客。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
      "guest": "視當日空間及會員資格",
      "links": [
-      158
+      158,
+      777,
+      789
      ],
      "rules": [
       [
@@ -12963,20 +13458,21 @@ const loungeGuide = {
       ],
       [
        "Koru Silver",
-       "須有有效使用券，客滿或限制時段不受理"
+       "限紐航開票且自營，須有有效使用券並視空位受理"
       ]
      ],
      "note": " Gold、Platinum、Black、Koru Club、Platinum Nominee 及 Black Nominee 另可帶至多 3 位 3 至 17 歲兒童，依當日容量辦理。"
     },
     {
      "code": "NAN",
-     "area": "國際線出境區",
+     "area": "楠迪國際線出境區 · 紐航 Koru 館，與斐濟航空 Premier 館分開",
      "name": "Nadi International Koru Lounge",
      "kind": "自營",
-     "access": "適用紐航國際線出發旅客。商務艙與符合條件的聯程旅客請憑登機證核對。",
+     "access": "限紐航國際線出發的合格旅客。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
      "guest": "視當日空間及會員資格",
      "links": [
-      158
+      158,
+      789
      ],
      "rules": [
       [
@@ -12997,20 +13493,21 @@ const loungeGuide = {
       ],
       [
        "Koru Silver",
-       "須有有效使用券，客滿或限制時段不受理"
+       "限紐航開票且自營，須有有效使用券並視空位受理"
       ]
      ],
      "note": " Gold、Platinum、Black、Koru Club、Platinum Nominee 及 Black Nominee 另可帶至多 3 位 3 至 17 歲兒童，依當日容量辦理。"
     },
     {
      "code": "RAR",
-     "area": "國際線出境區",
+     "area": "拉洛東加國際線出境區 · 設有淋浴間",
      "name": "Rarotonga International Koru Lounge",
      "kind": "自營",
-     "access": "適用紐航國際線出發旅客。商務艙與符合條件的聯程旅客請憑登機證核對。",
+     "access": "限紐航國際線出發的合格旅客。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
      "guest": "視當日空間及會員資格",
      "links": [
-      158
+      158,
+      789
      ],
      "rules": [
       [
@@ -13031,10 +13528,493 @@ const loungeGuide = {
       ],
       [
        "Koru Silver",
-       "須有有效使用券，客滿或限制時段不受理"
+       "限紐航開票且自營，須有有效使用券並視空位受理"
       ]
      ],
      "note": " Gold、Platinum、Black、Koru Club、Platinum Nominee 及 Black Nominee 另可帶至多 3 位 3 至 17 歲兒童，依當日容量辦理。"
+    },
+    {
+     "code": "AKL",
+     "area": "國內航廈 · 國內線出發區",
+     "name": "Domestic Koru Lounge · 國內線",
+     "kind": "自營",
+     "access": "限紐航合格國內線，最早於起飛前 4 小時入場。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
+     "guest": "依下列資格",
+     "links": [
+      788,
+      789
+     ],
+     "rules": [
+      [
+       "Koru Gold",
+       "1 位"
+      ],
+      [
+       "Koru Platinum、Black",
+       "3 位"
+      ],
+      [
+       "Koru Club、Platinum Nominee、Black Nominee",
+       "須紐航開票且自營，可帶 1 位"
+      ],
+      [
+       "Koru Family Nominee",
+       "限紐航開票且自營，僅本人"
+      ],
+      [
+       "Koru Silver",
+       "限紐航開票且自營，每年 2 張單次券，視空位受理"
+      ]
+     ],
+     "note": "具攜伴資格的會員另可帶最多 3 位 3 至 17 歲兒童。同行者須搭乘紐航自營國內線並同時入場，2 歲以下幼兒依空位安排。"
+    },
+    {
+     "code": "WLG",
+     "area": "西南指廊 2 樓，13–17 號登機門旁 · 每日首班機前 1 小時至末班機",
+     "name": "Domestic Koru Lounge · 國內線",
+     "kind": "自營",
+     "access": "限紐航合格國內線，最早於起飛前 4 小時入場。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
+     "guest": "依下列資格",
+     "links": [
+      788,
+      789,
+      790,
+      787
+     ],
+     "rules": [
+      [
+       "Koru Gold",
+       "1 位"
+      ],
+      [
+       "Koru Platinum、Black",
+       "3 位"
+      ],
+      [
+       "Koru Club、Platinum Nominee、Black Nominee",
+       "須紐航開票且自營，可帶 1 位"
+      ],
+      [
+       "Koru Family Nominee",
+       "限紐航開票且自營，僅本人"
+      ],
+      [
+       "Koru Silver",
+       "限紐航開票且自營，每年 2 張單次券，視空位受理"
+      ]
+     ],
+     "note": "另設 Regional Koru Lounge，位於主航廈 1 樓區域登機門附近，平日開放。機場公告該區域館 12 月 19 日至 1 月 26 日休館，出發前請確認。具攜伴資格的會員另可帶最多 3 位 3 至 17 歲兒童。同行者須搭乘紐航自營國內線並同時入場，2 歲以下幼兒依空位安排。"
+    },
+    {
+     "code": "CHC",
+     "area": "國內線出發區 · 每日首班機前 1 小時至末班機",
+     "name": "Domestic Koru Lounge · 國內線",
+     "kind": "自營",
+     "access": "限紐航合格國內線，最早於起飛前 4 小時入場。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
+     "guest": "依下列資格",
+     "links": [
+      788,
+      789,
+      791
+     ],
+     "rules": [
+      [
+       "Koru Gold",
+       "1 位"
+      ],
+      [
+       "Koru Platinum、Black",
+       "3 位"
+      ],
+      [
+       "Koru Club、Platinum Nominee、Black Nominee",
+       "須紐航開票且自營，可帶 1 位"
+      ],
+      [
+       "Koru Family Nominee",
+       "限紐航開票且自營，僅本人"
+      ],
+      [
+       "Koru Silver",
+       "限紐航開票且自營，每年 2 張單次券，視空位受理"
+      ]
+     ],
+     "note": "具攜伴資格的會員另可帶最多 3 位 3 至 17 歲兒童。同行者須搭乘紐航自營國內線並同時入場，2 歲以下幼兒依空位安排。"
+    },
+    {
+     "code": "ZQN",
+     "area": "國內線出發區 1 樓 · 每日開放",
+     "name": "Domestic Koru Lounge · 國內線",
+     "kind": "自營",
+     "access": "限紐航合格國內線，最早於起飛前 4 小時入場。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
+     "guest": "依下列資格",
+     "links": [
+      788,
+      789,
+      795
+     ],
+     "rules": [
+      [
+       "Koru Gold",
+       "1 位"
+      ],
+      [
+       "Koru Platinum、Black",
+       "3 位"
+      ],
+      [
+       "Koru Club、Platinum Nominee、Black Nominee",
+       "須紐航開票且自營，可帶 1 位"
+      ],
+      [
+       "Koru Family Nominee",
+       "限紐航開票且自營，僅本人"
+      ],
+      [
+       "Koru Silver",
+       "限紐航開票且自營，每年 2 張單次券，視空位受理"
+      ]
+     ],
+     "note": "具攜伴資格的會員另可帶最多 3 位 3 至 17 歲兒童。同行者須搭乘紐航自營國內線並同時入場，2 歲以下幼兒依空位安排。"
+    },
+    {
+     "code": "AKL",
+     "area": "區域線登機門旁 1 樓 · 首班區域線起飛前 1 小時開放",
+     "name": "Regional Koru Lounge · 區域線",
+     "kind": "自營",
+     "access": "限紐航合格國內線，最早於起飛前 4 小時入場。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
+     "guest": "依下列資格",
+     "links": [
+      787,
+      789
+     ],
+     "rules": [
+      [
+       "Koru Gold",
+       "1 位"
+      ],
+      [
+       "Koru Platinum、Black",
+       "3 位"
+      ],
+      [
+       "Koru Club、Platinum Nominee、Black Nominee",
+       "須紐航開票且自營，可帶 1 位"
+      ],
+      [
+       "Koru Family Nominee",
+       "限紐航開票且自營，僅本人"
+      ],
+      [
+       "Koru Silver",
+       "限紐航開票且自營，每年 2 張單次券，視空位受理"
+      ]
+     ],
+     "note": "具攜伴資格的會員另可帶最多 3 位 3 至 17 歲兒童。同行者須搭乘紐航自營國內線並同時入場，2 歲以下幼兒依空位安排。"
+    },
+    {
+     "code": "CHC",
+     "area": "地面層 Fly Thru Café 後方，3–14 號登機門旁",
+     "name": "Christchurch Regional Express Lounge",
+     "kind": "自營",
+     "access": "限紐航合格國內線，最早於起飛前 4 小時入場。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
+     "guest": "依下列資格",
+     "links": [
+      787,
+      789,
+      791
+     ],
+     "rules": [
+      [
+       "合格旅客",
+       "不接受攜伴，3 歲以上兒童也無法入場。2 歲以下幼兒視空位安排。"
+      ],
+      [
+       "Koru Silver",
+       "限紐航開票且自營，須持有效使用券並視空位受理"
+      ]
+     ],
+     "note": "需要攜伴時，請先確認能否前往一般國內線館。"
+    },
+    {
+     "code": "HLZ",
+     "area": "登機門上方樓層",
+     "name": "Regional Koru Lounge · 區域線",
+     "kind": "自營",
+     "access": "限紐航合格國內線，最早於起飛前 4 小時入場。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
+     "guest": "依下列資格",
+     "links": [
+      787,
+      789
+     ],
+     "rules": [
+      [
+       "Koru Gold",
+       "1 位"
+      ],
+      [
+       "Koru Platinum、Black",
+       "1 位"
+      ],
+      [
+       "Koru Club、Platinum Nominee、Black Nominee",
+       "須紐航開票且自營，可帶 1 位"
+      ],
+      [
+       "Koru Family Nominee",
+       "限紐航開票且自營，僅本人"
+      ],
+      [
+       "Koru Silver",
+       "限紐航開票且自營，每年 2 張單次券，視空位受理"
+      ]
+     ],
+     "note": "具攜伴資格的會員另可帶最多 3 位 3 至 17 歲兒童。同行者須搭乘紐航自營國內線並同時入場，2 歲以下幼兒依空位安排。"
+    },
+    {
+     "code": "TRG",
+     "area": "區域線候機區",
+     "name": "Regional Koru Lounge · 區域線",
+     "kind": "自營",
+     "access": "限紐航合格國內線，最早於起飛前 4 小時入場。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
+     "guest": "依下列資格",
+     "links": [
+      787,
+      789
+     ],
+     "rules": [
+      [
+       "Koru Gold",
+       "1 位"
+      ],
+      [
+       "Koru Platinum、Black",
+       "1 位"
+      ],
+      [
+       "Koru Club、Platinum Nominee、Black Nominee",
+       "須紐航開票且自營，可帶 1 位"
+      ],
+      [
+       "Koru Family Nominee",
+       "限紐航開票且自營，僅本人"
+      ],
+      [
+       "Koru Silver",
+       "限紐航開票且自營，每年 2 張單次券，視空位受理"
+      ]
+     ],
+     "note": "具攜伴資格的會員另可帶最多 3 位 3 至 17 歲兒童。同行者須搭乘紐航自營國內線並同時入場，2 歲以下幼兒依空位安排。"
+    },
+    {
+     "code": "NPL",
+     "area": "航廈地面層",
+     "name": "Regional Koru Lounge · 區域線",
+     "kind": "自營",
+     "access": "限紐航合格國內線，最早於起飛前 4 小時入場。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
+     "guest": "依下列資格",
+     "links": [
+      787,
+      789
+     ],
+     "rules": [
+      [
+       "Koru Gold",
+       "1 位"
+      ],
+      [
+       "Koru Platinum、Black",
+       "1 位"
+      ],
+      [
+       "Koru Club、Platinum Nominee、Black Nominee",
+       "須紐航開票且自營，可帶 1 位"
+      ],
+      [
+       "Koru Family Nominee",
+       "限紐航開票且自營，僅本人"
+      ],
+      [
+       "Koru Silver",
+       "限紐航開票且自營，每年 2 張單次券，視空位受理"
+      ]
+     ],
+     "note": "具攜伴資格的會員另可帶最多 3 位 3 至 17 歲兒童。同行者須搭乘紐航自營國內線並同時入場，2 歲以下幼兒依空位安排。"
+    },
+    {
+     "code": "NPE",
+     "area": "航廈 1 樓",
+     "name": "Regional Koru Lounge · 區域線",
+     "kind": "自營",
+     "access": "限紐航合格國內線，最早於起飛前 4 小時入場。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
+     "guest": "依下列資格",
+     "links": [
+      787,
+      789
+     ],
+     "rules": [
+      [
+       "Koru Gold",
+       "1 位"
+      ],
+      [
+       "Koru Platinum、Black",
+       "1 位"
+      ],
+      [
+       "Koru Club、Platinum Nominee、Black Nominee",
+       "須紐航開票且自營，可帶 1 位"
+      ],
+      [
+       "Koru Family Nominee",
+       "限紐航開票且自營，僅本人"
+      ],
+      [
+       "Koru Silver",
+       "限紐航開票且自營，每年 2 張單次券，視空位受理"
+      ]
+     ],
+     "note": "具攜伴資格的會員另可帶最多 3 位 3 至 17 歲兒童。同行者須搭乘紐航自營國內線並同時入場，2 歲以下幼兒依空位安排。"
+    },
+    {
+     "code": "PMR",
+     "area": "航廈 1 樓 · 預計 2027 年 2 月起整修",
+     "name": "Regional Koru Lounge · 區域線",
+     "kind": "自營",
+     "access": "限紐航合格國內線，最早於起飛前 4 小時入場。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
+     "guest": "依下列資格",
+     "links": [
+      787,
+      789
+     ],
+     "rules": [
+      [
+       "Koru Gold",
+       "1 位"
+      ],
+      [
+       "Koru Platinum、Black",
+       "1 位"
+      ],
+      [
+       "Koru Club、Platinum Nominee、Black Nominee",
+       "須紐航開票且自營，可帶 1 位"
+      ],
+      [
+       "Koru Family Nominee",
+       "限紐航開票且自營，僅本人"
+      ],
+      [
+       "Koru Silver",
+       "限紐航開票且自營，每年 2 張單次券，視空位受理"
+      ]
+     ],
+     "note": "新館預計於 2027 年中開放，施工期間替代安排請查紐航公告。具攜伴資格的會員另可帶最多 3 位 3 至 17 歲兒童。同行者須搭乘紐航自營國內線並同時入場，2 歲以下幼兒依空位安排。"
+    },
+    {
+     "code": "NSN",
+     "area": "報到區上方夾層",
+     "name": "Regional Koru Lounge · 區域線",
+     "kind": "自營",
+     "access": "限紐航合格國內線，最早於起飛前 4 小時入場。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
+     "guest": "依下列資格",
+     "links": [
+      787,
+      789
+     ],
+     "rules": [
+      [
+       "Koru Gold",
+       "1 位"
+      ],
+      [
+       "Koru Platinum、Black",
+       "1 位"
+      ],
+      [
+       "Koru Club、Platinum Nominee、Black Nominee",
+       "須紐航開票且自營，可帶 1 位"
+      ],
+      [
+       "Koru Family Nominee",
+       "限紐航開票且自營，僅本人"
+      ],
+      [
+       "Koru Silver",
+       "限紐航開票且自營，每年 2 張單次券，視空位受理"
+      ]
+     ],
+     "note": "具攜伴資格的會員另可帶最多 3 位 3 至 17 歲兒童。同行者須搭乘紐航自營國內線並同時入場，2 歲以下幼兒依空位安排。"
+    },
+    {
+     "code": "DUD",
+     "area": "區域線候機區",
+     "name": "Regional Koru Lounge · 區域線",
+     "kind": "自營",
+     "access": "限紐航合格國內線，最早於起飛前 4 小時入場。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
+     "guest": "依下列資格",
+     "links": [
+      787,
+      789
+     ],
+     "rules": [
+      [
+       "Koru Gold",
+       "1 位"
+      ],
+      [
+       "Koru Platinum、Black",
+       "1 位"
+      ],
+      [
+       "Koru Club、Platinum Nominee、Black Nominee",
+       "須紐航開票且自營，可帶 1 位"
+      ],
+      [
+       "Koru Family Nominee",
+       "限紐航開票且自營，僅本人"
+      ],
+      [
+       "Koru Silver",
+       "限紐航開票且自營，每年 2 張單次券，視空位受理"
+      ]
+     ],
+     "note": "具攜伴資格的會員另可帶最多 3 位 3 至 17 歲兒童。同行者須搭乘紐航自營國內線並同時入場，2 歲以下幼兒依空位安排。"
+    },
+    {
+     "code": "IVC",
+     "area": "登機門旁 · 首班機前 1 小時至末班機，噴射機執飛日另有安檢",
+     "name": "Regional Koru Lounge · 區域線",
+     "kind": "自營",
+     "access": "限紐航合格國內線，最早於起飛前 4 小時入場。同張 086 聯程機票銜接紐航國際線 Business Premier，且出發航段為 NZ 班號並由紐航執飛，亦可憑票使用。",
+     "guest": "依下列資格",
+     "links": [
+      787,
+      789
+     ],
+     "rules": [
+      [
+       "Koru Gold",
+       "1 位"
+      ],
+      [
+       "Koru Platinum、Black",
+       "1 位"
+      ],
+      [
+       "Koru Club、Platinum Nominee、Black Nominee",
+       "須紐航開票且自營，可帶 1 位"
+      ],
+      [
+       "Koru Family Nominee",
+       "限紐航開票且自營，僅本人"
+      ],
+      [
+       "Koru Silver",
+       "限紐航開票且自營，每年 2 張單次券，視空位受理"
+      ]
+     ],
+     "note": "有噴射機航班當天，09:30–10:00 間因安檢短暫關閉。已入館旅客需離場，再次安檢後才能返回。具攜伴資格的會員另可帶最多 3 位 3 至 17 歲兒童。同行者須搭乘紐航自營國內線並同時入場，2 歲以下幼兒依空位安排。"
     }
    ]
   },
@@ -13102,28 +14082,43 @@ const loungeGuide = {
      ]
     },
     {
-     "code": "SYD",
-     "area": "國際線管制區 3 樓",
-     "name": "Qantas Sydney International Lounge",
+     "code": "OOL",
+     "area": "安檢後左側",
+     "name": "Gold Coast Qantas Club",
      "kind": "夥伴",
-     "access": "商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號國際線出發。",
-     "guest": "依當站確認",
-     "note": "自開放報到起至開始登機前使用。",
+     "access": "限國際線商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號的合格班機。",
+     "guest": "套票權益限合格旅客，攜伴另依會籍。",
      "links": [
-      160
-     ]
+      160,
+      759
+     ],
+     "note": "自開放報到至開始登機。抵達或轉機續程未購買此套票時無法使用。"
     },
     {
      "code": "MEL",
-     "area": "國際線管制區 1 樓",
-     "name": "Qantas Melbourne International Business Lounge",
+     "area": "T2 出境後 1 樓，從出發大廳進入",
+     "name": "Qantas International Lounge",
      "kind": "夥伴",
-     "access": "商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號國際線出發。",
-     "guest": "依當站確認",
-     "note": "自開放報到起至開始登機前使用。",
+     "access": "限國際線商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號的合格班機。",
+     "guest": "套票權益限合格旅客，攜伴另依會籍。",
      "links": [
-      160
-     ]
+      160,
+      774
+     ],
+     "note": "自開放報到至開始登機。抵達或轉機續程未購買此套票時無法使用。"
+    },
+    {
+     "code": "SYD",
+     "area": "T1 出境後從 3 樓出發層搭電扶梯",
+     "name": "Qantas Sydney International Lounge",
+     "kind": "夥伴",
+     "access": "限國際線商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號的合格班機。",
+     "guest": "套票權益限合格旅客，攜伴另依會籍。",
+     "links": [
+      160,
+      191
+     ],
+     "note": "自開放報到至開始登機。抵達或轉機續程未購買此套票時無法使用。"
     }
    ]
   },
@@ -14032,13 +15027,15 @@ const loungeGuide = {
     {
      "code": "SYD",
      "name": "SkyTeam Lounge",
-     "area": "T1 · B 區東側 25、26 號登機門對面",
+     "area": "T1 出境後 B 區東側，24 號登機門旁、25 與 26 號門對面",
      "kind": "聯盟",
      "access": "限搭乘合格國際線的商務艙或天合聯盟 Elite Plus 旅客，依實際承運航空與當日邀請確認。",
      "guest": "依會員計畫及當站邀請確認",
      "links": [
-      55
-     ]
+      55,
+      128
+     ],
+     "note": "週一、三、六 05:30–13:30，其餘日 05:30–12:30。晚間週四、日 18:00–22:00，其餘日 17:30–22:00。"
     },
     {
      "code": "AMS",
@@ -16534,6 +17531,1307 @@ const loungeGuide = {
       180
      ],
      "note": "搭乘澳航銷售及執飛的合格頭等艙，或持符合資格的 Chairman’s Lounge、Platinum One 會籍，可使用 First 餐區並帶 1 位同班機旅客。"
+    },
+    {
+     "code": "ADL",
+     "area": "國內線出發層，22 號登機門對面 · 澳航自營航班起飛前 1 小時開放，最晚至 21:15",
+     "name": "Qantas Club",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      744,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "ADL",
+     "area": "國內及國際線出發，通關前，22 號登機門對面 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Domestic Business Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      745,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航商務艙",
+       "可帶 1 位符合當日航班條件的旅客"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "寰宇一家綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ],
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "阿得雷德適用，1 位同日搭乘合格航班的旅客"
+      ]
+     ],
+     "note": "國際線旅客請預留出境查驗時間。攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "ASP",
+     "area": "9 號登機門旁 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Club",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      746,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "BNE",
+     "area": "國內線出發層，22 號登機門附近 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Club",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      747,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "BNE",
+     "area": "國內線出發層，22 號登機門附近，Qantas Club 櫃檯右側 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Domestic Business Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      748,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航商務艙",
+       "可帶 1 位符合當日航班條件的旅客"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "寰宇一家綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "僅憑寰宇一家藍寶石會籍無法使用此商務艙館，可改查 Qantas Club。攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "BME",
+     "area": "安檢後上層 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Regional Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      749,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "CNS",
+     "area": "國內線 T2，安檢後往 20 號登機門方向搭電扶梯上樓 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Club",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      750,
+      180,
+      398,
+      186,
+      751
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "CBR",
+     "area": "安檢後右轉，搭電扶梯上樓至貴賓室大廳 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Club",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      752,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "CBR",
+     "area": "安檢後右轉，搭電扶梯上樓至貴賓室大廳 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Domestic Business Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      753,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航商務艙",
+       "可帶 1 位符合當日航班條件的旅客"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "寰宇一家綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "僅憑寰宇一家藍寶石會籍無法使用此商務艙館，可改查 Qantas Club。攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "CFS",
+     "area": "地面層，報到櫃檯旁 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Regional Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      754,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "DRW",
+     "area": "1 樓，4 號登機門旁，國際線旅客請在出境前使用 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Club",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      755,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "DPO",
+     "area": "安檢後，登機門旁 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Regional Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      756,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "GLT",
+     "area": "通過 3 號登機門後，航廈盡頭 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Regional Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      758,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "OOL",
+     "area": "安檢後左側 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Club",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      759,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "KGI",
+     "area": "地面層，報到櫃檯旁 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Regional Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      760,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "KTA",
+     "area": "安檢後夾層 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Regional Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      761,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "LST",
+     "area": "報到櫃檯旁 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Regional Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      762,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "MKY",
+     "area": "出發大廳 1 樓 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Regional Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      763,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "MEL",
+     "area": "國內線 T1，安檢後從 1 樓搭電扶梯上樓 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Club",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      764,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。臨時出口在館內中央的 12 號樓梯，也可搭櫃檯對面電梯。"
+    },
+    {
+     "code": "MEL",
+     "area": "國內線 T1，安檢後從 1 樓搭電扶梯上樓 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Domestic Business Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      765,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航商務艙",
+       "可帶 1 位符合當日航班條件的旅客"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "寰宇一家綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "僅憑寰宇一家藍寶石會籍無法使用此商務艙館，可改查 Qantas Club。攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。臨時出口在館內中央的 12 號樓梯，也可搭櫃檯對面電梯。"
+    },
+    {
+     "code": "PER",
+     "area": "國內線 T4，從出發層搭電扶梯 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Club",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      766,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "PER",
+     "area": "國內線 T4 出發層，15 號登機門旁 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Domestic Business Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      767,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航商務艙",
+       "可帶 1 位符合當日航班條件的旅客"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "寰宇一家綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "僅憑寰宇一家藍寶石會籍無法使用此商務艙館，可改查 Qantas Club。攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "ROK",
+     "area": "安檢後 1 樓 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Regional Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      768,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "SYD",
+     "area": "國內線 T3，4、5 號登機門對面 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Club",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      769,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "SYD",
+     "area": "國內線 T3，4、5 號登機門對面 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Domestic Business Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      770,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航商務艙",
+       "可帶 1 位符合當日航班條件的旅客"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "寰宇一家綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "僅憑寰宇一家藍寶石會籍無法使用此商務艙館，可改查 Qantas Club。攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "TMW",
+     "area": "安檢後出發大廳 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Regional Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      771,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "TSV",
+     "area": "安檢後地面層左側 · 澳航自營航班起飛前 1 小時開放，至澳航末班機出發",
+     "name": "Qantas Club",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      772,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "BNE",
+     "area": "國際航廈安檢後 3 樓 · 05:15–23:30",
+     "name": "Qantas International Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      773,
+      180,
+      398
+     ],
+     "rules": [
+      [
+       "澳航頭等艙、商務艙",
+       "可帶 1 位搭乘當日合格航班的旅客"
+      ],
+      [
+       "澳航金卡、Platinum、Platinum One",
+       "1 位"
+      ],
+      [
+       "Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "MEL",
+     "area": "T2 出境後 1 樓，從出發大廳進入 · 04:45–24:00",
+     "name": "Qantas International Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      774,
+      180,
+      398
+     ],
+     "rules": [
+      [
+       "澳航頭等艙、商務艙",
+       "可帶 1 位搭乘當日合格航班的旅客"
+      ],
+      [
+       "澳航金卡、Platinum、Platinum One",
+       "1 位"
+      ],
+      [
+       "Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "MEL",
+     "area": "T2 出境後 3 樓，從 9、10 號登機門附近搭電扶梯 · 04:45–24:00",
+     "name": "Qantas First Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      775,
+      180,
+      398
+     ],
+     "rules": [
+      [
+       "澳航頭等艙、Platinum、Platinum One",
+       "可帶 1 位搭乘當日合格航班的旅客"
+      ],
+      [
+       "寰宇一家綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "PER",
+     "area": "T3 護照查驗後，出發層 1 樓 · 國際線起飛前 3 小時開放",
+     "name": "Qantas International Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      776,
+      180,
+      398
+     ],
+     "rules": [
+      [
+       "澳航頭等艙、商務艙",
+       "可帶 1 位搭乘當日合格航班的旅客"
+      ],
+      [
+       "澳航金卡、Platinum、Platinum One",
+       "1 位"
+      ],
+      [
+       "Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "PER",
+     "area": "T1 出境後 2 樓，通過免稅店，在 52A 號登機門旁 · 澳航自營航班起飛前 2 小時 30 分鐘",
+     "name": "Air New Zealand International Koru Lounge",
+     "kind": "夥伴",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      777,
+      180
+     ],
+     "rules": [
+      [
+       "澳航商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "澳航金卡、Platinum、Platinum One",
+       "1 位同班機旅客"
+      ],
+      [
+       "Qantas Club 1 年或 2 年會籍",
+       "1 位同班機旅客"
+      ]
+     ],
+     "note": "合作館的兒童名額另依館方規定。請先確認是 T1 出發，澳航自營國際線館在 T3。"
+    },
+    {
+     "code": "SYD",
+     "area": "T1 出境後從 3 樓出發層搭電扶梯 · 05:00–22:00",
+     "name": "Qantas Sydney International Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      191,
+      180,
+      398
+     ],
+     "rules": [
+      [
+       "澳航頭等艙、商務艙",
+       "可帶 1 位搭乘當日合格航班的旅客"
+      ],
+      [
+       "澳航金卡、Platinum、Platinum One",
+       "1 位"
+      ],
+      [
+       "Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "SYD",
+     "area": "T1 出境後從 3 樓出發層搭電扶梯或電梯 · 05:00–22:00",
+     "name": "Qantas First Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      778,
+      180,
+      398
+     ],
+     "rules": [
+      [
+       "澳航頭等艙、Platinum、Platinum One",
+       "可帶 1 位搭乘當日合格航班的旅客"
+      ],
+      [
+       "寰宇一家綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "AKL",
+     "area": "國際航廈出境後 2 樓 · 04:00–20:00",
+     "name": "Qantas International Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      779,
+      180,
+      398
+     ],
+     "rules": [
+      [
+       "澳航頭等艙、商務艙",
+       "可帶 1 位搭乘當日合格航班的旅客"
+      ],
+      [
+       "澳航金卡、Platinum、Platinum One",
+       "1 位"
+      ],
+      [
+       "Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "CHC",
+     "area": "國際線出境後 1 樓，29 號登機門對面 · 澳航自營航班起飛前 90 分鐘",
+     "name": "Manaia Lounge",
+     "kind": "夥伴",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      780,
+      180
+     ],
+     "rules": [
+      [
+       "澳航商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "澳航金卡、Platinum、Platinum One",
+       "1 位同班機旅客"
+      ],
+      [
+       "Qantas Club 1 年或 2 年會籍",
+       "1 位同班機旅客"
+      ]
+     ],
+     "note": "合作館的兒童名額另依館方規定。"
+    },
+    {
+     "code": "ZQN",
+     "area": "國際線出境後上樓，8 號登機門對面 · 澳航或捷星航班起飛前 2 小時",
+     "name": "Manaia Lounge",
+     "kind": "夥伴",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      781,
+      180
+     ],
+     "rules": [
+      [
+       "澳航商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "澳航金卡、Platinum、Platinum One",
+       "1 位同班機旅客"
+      ],
+      [
+       "Qantas Club 1 年或 2 年會籍",
+       "1 位同班機旅客"
+      ]
+     ],
+     "note": "合作館的兒童名額另依館方規定。"
+    },
+    {
+     "code": "WLG",
+     "area": "國際航廈出境候機區 · 04:00–06:00，之後於澳航自營航班起飛前 2 小時開放至末班機",
+     "name": "Qantas International Lounge",
+     "kind": "自營",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      782,
+      180,
+      398
+     ],
+     "rules": [
+      [
+       "澳航頭等艙、商務艙",
+       "可帶 1 位搭乘當日合格航班的旅客"
+      ],
+      [
+       "澳航金卡、Platinum、Platinum One",
+       "1 位"
+      ],
+      [
+       "Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "APW",
+     "area": "國際線出境後，3、4 號登機門附近 · 澳航自營航班起飛前 3 小時",
+     "name": "Faleolo Airport Lounge",
+     "kind": "夥伴",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      783,
+      180
+     ],
+     "rules": [
+      [
+       "澳航商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "澳航金卡、Platinum、Platinum One",
+       "1 位同班機旅客"
+      ],
+      [
+       "Qantas Club 1 年或 2 年會籍",
+       "1 位同班機旅客"
+      ]
+     ],
+     "note": "合作館的兒童名額另依館方規定。"
+    },
+    {
+     "code": "NAN",
+     "area": "國際線出境後，免稅店後方地面層 · 起飛前 3 小時",
+     "name": "Fiji Airways Premier Lounge",
+     "kind": "夥伴",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      784,
+      180
+     ],
+     "rules": [
+      [
+       "澳航商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "澳航金卡、Platinum、Platinum One",
+       "1 位同班機旅客"
+      ],
+      [
+       "Qantas Club 1 年或 2 年會籍",
+       "1 位同班機旅客"
+      ]
+     ],
+     "note": "合作館的兒童名額另依館方規定。"
+    },
+    {
+     "code": "NOU",
+     "area": "出發大廳 2 樓，從免稅品提貨處與酒吧間搭電梯 · 起飛前 3 小時",
+     "name": "Aircalin Hibiscus Lounge",
+     "kind": "夥伴",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      785,
+      180
+     ],
+     "rules": [
+      [
+       "澳航商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "澳航金卡、Platinum、Platinum One",
+       "1 位同班機旅客"
+      ],
+      [
+       "Qantas Club 1 年或 2 年會籍",
+       "1 位同班機旅客"
+      ]
+     ],
+     "note": "合作館的兒童名額另依館方規定。"
+    },
+    {
+     "code": "POM",
+     "area": "國際航廈安檢後，3、4 號登機門附近 · 澳航自營航班起飛前 4 小時",
+     "name": "Paradise Lounge · Air Niugini",
+     "kind": "夥伴",
+     "access": "依澳航自營、QF 班號的當日出發航班及登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      786,
+      180
+     ],
+     "rules": [
+      [
+       "澳航商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "澳航金卡、Platinum、Platinum One",
+       "1 位同班機旅客"
+      ],
+      [
+       "Qantas Club 1 年或 2 年會籍",
+       "1 位同班機旅客"
+      ]
+     ],
+     "note": "合作館的兒童名額另依館方規定。"
     }
    ]
   },
@@ -16542,14 +18840,15 @@ const loungeGuide = {
    "stations": [
     {
      "code": "ASP",
-     "area": "9 號登機門旁",
+     "area": "9 號登機門旁 · 澳航自營航班起飛前 1 小時開放至末班機出發",
      "name": "Alice Springs Qantas Club",
-     "kind": "自營",
+     "kind": "夥伴",
      "access": "持 Qantas Club 1 年或 2 年會籍，下一段搭當日 QF 班號航班。",
      "guest": "1 人，須搭乘當日合格航班",
      "links": [
       187,
-      186
+      186,
+      180
      ]
     }
    ]
@@ -16857,7 +19156,7 @@ const loungeGuide = {
     },
     {
      "code": "SYD",
-     "area": "T1 · 出境後 3 樓",
+     "area": "T1 出境後從 3 樓出發層搭電扶梯 · 05:00–22:00",
      "name": "Qantas Sydney International Lounge",
      "kind": "夥伴",
      "access": "Alaska Lounge+ 會員搭乘當日自營國際線，持付費或酬賓票。",
@@ -16872,19 +19171,6 @@ const loungeGuide = {
   "FJ": {
    "guide": 180,
    "stations": [
-    {
-     "code": "SYD",
-     "area": "T1 · 出境後 3 樓",
-     "name": "Qantas Sydney International Lounge",
-     "kind": "夥伴",
-     "access": "持寰宇一家藍寶石或綠寶石會籍，搭乘 FJ 銷售並執飛的國際線出發。",
-     "guest": "1 人，須搭乘寰宇一家合格航班",
-     "links": [
-      191,
-      180,
-      192
-     ]
-    },
     {
      "code": "SIN",
      "area": "T1 · 出境後左轉搭手扶梯",
@@ -16911,6 +19197,220 @@ const loungeGuide = {
       192,
       12
      ]
+    },
+    {
+     "code": "NAN",
+     "area": "國際線出境後，免稅店後方地面層 · 05:00–23:00，依航班調整",
+     "name": "Fiji Airways Premier Lounge",
+     "kind": "自營",
+     "access": "適用由斐濟航空銷售並執飛的合格國際線出發。",
+     "guest": "依下列資格",
+     "links": [
+      192,
+      398,
+      784,
+      830,
+      831
+     ],
+     "rules": [
+      [
+       "合格商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "紐航 Koru 館另有入場資格。"
+    },
+    {
+     "code": "SYD",
+     "area": "T1 出境後從 3 樓出發層搭電扶梯 · 05:00–22:00",
+     "name": "Qantas Sydney International Lounge",
+     "kind": "夥伴",
+     "access": "適用由斐濟航空銷售並執飛的合格國際線出發。",
+     "guest": "依下列資格",
+     "links": [
+      192,
+      398,
+      191,
+      830,
+      180
+     ],
+     "rules": [
+      [
+       "合格商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。"
+    },
+    {
+     "code": "SYD",
+     "area": "T1 出境後從 3 樓出發層搭電扶梯或電梯 · 05:00–22:00",
+     "name": "Qantas First Lounge",
+     "kind": "夥伴",
+     "access": "適用由斐濟航空銷售並執飛的合格國際線出發。",
+     "guest": "依下列資格",
+     "links": [
+      192,
+      398,
+      778,
+      830,
+      180
+     ],
+     "rules": [
+      [
+       "寰宇一家綠寶石",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "持商務艙機票或藍寶石會籍可查澳航國際線商務艙館。"
+    },
+    {
+     "code": "MEL",
+     "area": "T2 出境後 1 樓，從出發大廳進入 · 04:45–24:00",
+     "name": "Qantas International Lounge",
+     "kind": "夥伴",
+     "access": "適用由斐濟航空銷售並執飛的合格國際線出發。",
+     "guest": "依下列資格",
+     "links": [
+      192,
+      398,
+      774,
+      830,
+      180
+     ],
+     "rules": [
+      [
+       "合格商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。"
+    },
+    {
+     "code": "MEL",
+     "area": "T2 出境後 3 樓，從 9、10 號登機門附近搭電扶梯 · 04:45–24:00",
+     "name": "Qantas First Lounge",
+     "kind": "夥伴",
+     "access": "適用由斐濟航空銷售並執飛的合格國際線出發。",
+     "guest": "依下列資格",
+     "links": [
+      192,
+      398,
+      775,
+      830,
+      180
+     ],
+     "rules": [
+      [
+       "寰宇一家綠寶石",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "持商務艙機票或藍寶石會籍可查澳航國際線商務艙館。"
+    },
+    {
+     "code": "BNE",
+     "area": "國際航廈安檢後 3 樓 · 05:15–23:30",
+     "name": "Qantas International Lounge",
+     "kind": "夥伴",
+     "access": "適用由斐濟航空銷售並執飛的合格國際線出發。",
+     "guest": "依下列資格",
+     "links": [
+      192,
+      398,
+      773,
+      830,
+      180
+     ],
+     "rules": [
+      [
+       "合格商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。"
+    },
+    {
+     "code": "AKL",
+     "area": "國際航廈出境後 2 樓 · 04:00–20:00",
+     "name": "Qantas International Lounge",
+     "kind": "夥伴",
+     "access": "適用由斐濟航空銷售並執飛的合格國際線出發。",
+     "guest": "依下列資格",
+     "links": [
+      192,
+      398,
+      779,
+      830,
+      180
+     ],
+     "rules": [
+      [
+       "合格商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。"
+    },
+    {
+     "code": "WLG",
+     "area": "國際航廈出境候機區 · 04:00–06:00，其餘時段配合澳航班機",
+     "name": "Qantas International Lounge",
+     "kind": "夥伴",
+     "access": "適用由斐濟航空銷售並執飛的合格國際線出發。",
+     "guest": "依下列資格",
+     "links": [
+      192,
+      398,
+      782,
+      830,
+      180
+     ],
+     "rules": [
+      [
+       "合格商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。"
+    },
+    {
+     "code": "CHC",
+     "area": "國際線出境後，29 號登機門對面",
+     "name": "Manaia Lounge",
+     "kind": "合約",
+     "access": "搭乘斐濟航空自營國際線，依合格票種、會籍及當班邀請入場。",
+     "guest": "以當日邀請所列名額為準。",
+     "links": [
+      791,
+      830,
+      398
+     ],
+     "note": "請在報到時確認合作館的當班使用安排。"
     }
    ]
   },
@@ -18010,6 +20510,174 @@ const loungeGuide = {
       ]
      ],
      "note": "同行者須搭乘同班 EK 班號的阿聯酋或澳航航班。商務艙 Special 本身不含入場。另有付費入場，視空位供應。"
+    },
+    {
+     "code": "SYD",
+     "area": "國際線 T1 出境後 3 樓，58 號登機門附近 · 04:00–08:30、17:10–21:15",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘合格阿聯酋航班，依艙等、票價或會籍入場。",
+     "guest": "依下列資格",
+     "links": [
+      218,
+      128
+     ],
+     "rules": [
+      [
+       "頭等艙、商務艙 Saver、Flex、Flex Plus",
+       "依票種限本人"
+      ],
+      [
+       "Skywards 金卡",
+       "1 位成人或兒童"
+      ],
+      [
+       "Skywards 白金卡",
+       "1 位成人及 2 位未滿 17 歲兒童"
+      ],
+      [
+       "經濟艙、豪經艙、商務艙 Special",
+       "單憑票種需付費，視空位供應"
+      ]
+     ],
+     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。"
+    },
+    {
+     "code": "MEL",
+     "area": "國際線 T2 安檢後 3 樓，10 號登機門附近",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘合格阿聯酋航班，依艙等、票價或會籍入場。",
+     "guest": "依下列資格",
+     "links": [
+      218,
+      828
+     ],
+     "rules": [
+      [
+       "頭等艙、商務艙 Saver、Flex、Flex Plus",
+       "依票種限本人"
+      ],
+      [
+       "Skywards 金卡",
+       "1 位成人或兒童"
+      ],
+      [
+       "Skywards 白金卡",
+       "1 位成人及 2 位未滿 17 歲兒童"
+      ],
+      [
+       "經濟艙、豪經艙、商務艙 Special",
+       "單憑票種需付費，視空位供應"
+      ]
+     ],
+     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。"
+    },
+    {
+     "code": "BNE",
+     "area": "國際航廈安檢後 3 樓，75 號登機門附近",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘合格阿聯酋航班，依艙等、票價或會籍入場。",
+     "guest": "依下列資格",
+     "links": [
+      218,
+      829
+     ],
+     "rules": [
+      [
+       "頭等艙、商務艙 Saver、Flex、Flex Plus",
+       "依票種限本人"
+      ],
+      [
+       "Skywards 金卡",
+       "1 位成人或兒童"
+      ],
+      [
+       "Skywards 白金卡",
+       "1 位成人及 2 位未滿 17 歲兒童"
+      ],
+      [
+       "經濟艙、豪經艙、商務艙 Special",
+       "單憑票種需付費，視空位供應"
+      ]
+     ],
+     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。"
+    },
+    {
+     "code": "PER",
+     "area": "國際線 T1 安檢後 1 樓",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘合格阿聯酋航班，依艙等、票價或會籍入場。",
+     "guest": "依下列資格",
+     "links": [
+      218,
+      813
+     ],
+     "rules": [
+      [
+       "頭等艙、商務艙 Saver、Flex、Flex Plus",
+       "依票種限本人"
+      ],
+      [
+       "Skywards 金卡",
+       "1 位成人或兒童"
+      ],
+      [
+       "Skywards 白金卡",
+       "1 位成人及 2 位未滿 17 歲兒童"
+      ],
+      [
+       "經濟艙、豪經艙、商務艙 Special",
+       "單憑票種需付費，視空位供應"
+      ]
+     ],
+     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。"
+    },
+    {
+     "code": "AKL",
+     "area": "國際航廈出境後 2 樓，Strata 與澳航館之間",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘合格阿聯酋航班，依艙等、票價或會籍入場。",
+     "guest": "依下列資格",
+     "links": [
+      218,
+      792
+     ],
+     "rules": [
+      [
+       "頭等艙、商務艙 Saver、Flex、Flex Plus",
+       "依票種限本人"
+      ],
+      [
+       "Skywards 金卡",
+       "1 位成人或兒童"
+      ],
+      [
+       "Skywards 白金卡",
+       "1 位成人及 2 位未滿 17 歲兒童"
+      ],
+      [
+       "經濟艙、豪經艙、商務艙 Special",
+       "單憑票種需付費，視空位供應"
+      ]
+     ],
+     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。"
+    },
+    {
+     "code": "CHC",
+     "area": "國際線出境後，29 號登機門對面",
+     "name": "Manaia Lounge",
+     "kind": "合約",
+     "access": "限阿聯酋當日出發的受邀旅客，請憑當班登機證或邀請入場。",
+     "guest": "依阿聯酋當班邀請。",
+     "links": [
+      791,
+      218
+     ],
+     "note": "此為合作館，阿聯酋自營館的單次付費方案不適用。"
     }
    ]
   },
@@ -21187,6 +23855,182 @@ const loungeGuide = {
       513,
       514
      ]
+    },
+    {
+     "code": "SYD",
+     "area": "T1 出境後從 3 樓出發層搭電扶梯 · 05:00–22:00",
+     "name": "Qantas Sydney International Lounge",
+     "kind": "夥伴",
+     "access": "限國泰銷售並執飛的合格國際航班，由當站出發。",
+     "guest": "依下列資格",
+     "links": [
+      832,
+      191,
+      398
+     ],
+     "rules": [
+      [
+       "合格商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "不接受國泰會員階段獎賞的 Lounge Pass。"
+    },
+    {
+     "code": "SYD",
+     "area": "T1 出境後從 3 樓出發層搭電扶梯或電梯 · 05:00–22:00",
+     "name": "Qantas First Lounge",
+     "kind": "夥伴",
+     "access": "限國泰銷售並執飛的合格國際航班，由當站出發。",
+     "guest": "依下列資格",
+     "links": [
+      833,
+      778,
+      398
+     ],
+     "rules": [
+      [
+       "寰宇一家綠寶石",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ],
+      [
+       "合格頭等艙",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "不接受國泰會員階段獎賞的 Lounge Pass。"
+    },
+    {
+     "code": "MEL",
+     "area": "T2 出境後 1 樓，從出發大廳進入 · 週三 05:30–23:15，其餘日 04:45–23:15",
+     "name": "Qantas International Lounge",
+     "kind": "夥伴",
+     "access": "限國泰銷售並執飛的合格國際航班，由當站出發。",
+     "guest": "依下列資格",
+     "links": [
+      834,
+      774,
+      398
+     ],
+     "rules": [
+      [
+       "合格商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "不接受國泰會員階段獎賞的 Lounge Pass。"
+    },
+    {
+     "code": "MEL",
+     "area": "T2 出境後 3 樓，從 9、10 號登機門附近搭電扶梯 · 週三 05:30–23:15，其餘日 04:45–23:15",
+     "name": "Qantas First Lounge",
+     "kind": "夥伴",
+     "access": "限國泰銷售並執飛的合格國際航班，由當站出發。",
+     "guest": "依下列資格",
+     "links": [
+      835,
+      775,
+      398
+     ],
+     "rules": [
+      [
+       "寰宇一家綠寶石",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ],
+      [
+       "合格頭等艙",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "不接受國泰會員階段獎賞的 Lounge Pass。"
+    },
+    {
+     "code": "BNE",
+     "area": "國際航廈安檢後 3 樓 · 國泰航班起飛前 3 小時開放",
+     "name": "Qantas International Lounge",
+     "kind": "夥伴",
+     "access": "限國泰銷售並執飛的合格國際航班，由當站出發。",
+     "guest": "依下列資格",
+     "links": [
+      836,
+      773,
+      398,
+      824
+     ],
+     "rules": [
+      [
+       "合格商務艙",
+       "依艙等限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "不接受國泰會員階段獎賞的 Lounge Pass。機場及澳航標示入口在安檢後 3 樓，請在報到時確認當班動線。"
+    },
+    {
+     "code": "ADL",
+     "area": "T1 國際線出境區 1 樓，18–20 號登機門之間",
+     "name": "Plaza Premium Lounge",
+     "kind": "合約",
+     "access": "限國泰合格國際線出發，請依當班艙等、會籍與報到櫃檯核發的邀請入場。",
+     "guest": "合作館依國泰當班邀請，攜伴請在報到時確認。",
+     "links": [
+      837,
+      814,
+      398
+     ],
+     "note": "未滿 18 歲須有成人陪同。"
+    },
+    {
+     "code": "PER",
+     "area": "T1 國際線出境後 3 樓 · 國泰航班起飛前 3 小時開放",
+     "name": "Aspire Lounge",
+     "kind": "合約",
+     "access": "限國泰合格國際線出發，請依當班艙等、會籍與報到櫃檯核發的邀請入場。",
+     "guest": "合作館依國泰當班邀請，攜伴請在報到時確認。",
+     "links": [
+      838,
+      575,
+      398
+     ]
+    },
+    {
+     "code": "AKL",
+     "area": "國際航廈出境區",
+     "name": "Air New Zealand Koru Lounge",
+     "kind": "合約",
+     "access": "限國泰合格國際線出發，請依當班艙等、會籍與報到櫃檯核發的邀請入場。",
+     "guest": "合作館依國泰當班邀請，攜伴請在報到時確認。",
+     "links": [
+      839,
+      482,
+      398
+     ],
+     "note": "紐航館整修期間，請以國泰報到時分配的館別為準。"
+    },
+    {
+     "code": "CHC",
+     "area": "國際線通關後右轉，穿過免稅店",
+     "name": "Air New Zealand International Lounge",
+     "kind": "合約",
+     "access": "限國泰合格國際線出發，請依當班艙等、會籍與報到櫃檯核發的邀請入場。",
+     "guest": "合作館依國泰當班邀請，攜伴請在報到時確認。",
+     "links": [
+      840,
+      791,
+      398
+     ],
+     "note": "國泰指定紐航館，機場另列 Manaia 為部分國泰航班合作館，請先查看當班邀請。"
     }
    ]
   },
@@ -21548,13 +24392,15 @@ const loungeGuide = {
     {
      "code": "SYD",
      "name": "SkyTeam Lounge",
-     "area": "T1 · B 區東側 25、26 號登機門對面",
+     "area": "T1 出境後 B 區東側，24 號登機門旁、25 與 26 號門對面",
      "kind": "聯盟",
      "access": "限搭乘合格國際線的商務艙或天合聯盟 Elite Plus 旅客，依實際承運航空與當日邀請確認。",
      "guest": "依會員計畫及當站邀請確認",
      "links": [
-      55
-     ]
+      55,
+      128
+     ],
+     "note": "週一、三、六 05:30–13:30，其餘日 05:30–12:30。晚間週四、日 18:00–22:00，其餘日 17:30–22:00。"
     },
     {
      "code": "AMS",
@@ -22153,7 +24999,8 @@ const loungeGuide = {
      "access": "海航公布的出境合作館。須依當班報到櫃檯核發的邀請入場，服務時間配合航班作業。",
      "guest": "以該站邀請為準，金鵬會員一般攜伴名額不直接套用。",
      "links": [
-      286
+      286,
+      818
      ],
      "note": "未滿 18 歲須由家長或法定監護人全程陪同。"
     },
@@ -22165,20 +25012,24 @@ const loungeGuide = {
      "access": "海航公布的出境合作館。須依當班報到櫃檯核發的邀請入場，服務時間配合航班作業。",
      "guest": "以該站邀請為準，金鵬會員一般攜伴名額不直接套用。",
      "links": [
-      286
+      286,
+      819
      ],
      "note": "須出示邀請卡及機票，未滿 18 歲不得單獨入場。"
     },
     {
      "code": "SYD",
-     "area": "T1 · 24 號登機門旁",
+     "area": "T1 出境後 B 區東側，24 號登機門旁、25 與 26 號門對面",
      "name": "SkyTeam Lounge",
      "kind": "合約",
      "access": "海航公布的出境合作館。須依當班報到櫃檯核發的邀請入場，服務時間配合航班作業。",
      "guest": "以該站邀請為準，金鵬會員一般攜伴名額不直接套用。",
      "links": [
-      286
-     ]
+      286,
+      55,
+      128
+     ],
+     "note": "週一、三、六 05:30–13:30，其餘日 05:30–12:30。晚間週四、日 18:00–22:00，其餘日 17:30–22:00。"
     },
     {
      "code": "AUH",
@@ -22867,13 +25718,15 @@ const loungeGuide = {
     {
      "code": "SYD",
      "name": "SkyTeam Lounge",
-     "area": "T1 · B 區東側 25、26 號登機門對面",
+     "area": "T1 出境後 B 區東側，24 號登機門旁、25 與 26 號門對面",
      "kind": "聯盟",
      "access": "限搭乘合格國際線的商務艙或天合聯盟 Elite Plus 旅客，依實際承運航空與當日邀請確認。",
      "guest": "依會員計畫及當站邀請確認",
      "links": [
-      55
-     ]
+      55,
+      128
+     ],
+     "note": "週一、三、六 05:30–13:30，其餘日 05:30–12:30。晚間週四、日 18:00–22:00，其餘日 17:30–22:00。"
     },
     {
      "code": "YVR",
@@ -26477,13 +29330,16 @@ const loungeGuide = {
     },
     {
      "code": "MEL",
-     "area": "",
-     "name": "The House Lounge by Aspire",
+     "area": "T2 出境後，從 8 號登機門對面搭電梯到 1 樓",
+     "name": "Aspire Lounge · The House by Aspire",
      "kind": "合約",
      "access": "2026 年 12 月 1 日起，D7 Premium Flatbed 票可在吉隆坡或墨爾本出發當日使用指定館 3 小時。ZoneUp 升等不適用。",
      "guest": "每張合格登機證限本人入場 1 次。",
      "links": [
-      416
+      416,
+      820,
+      592,
+      821
      ]
     }
    ]
@@ -27241,19 +30097,259 @@ const loungeGuide = {
    ]
   },
   "VA": {
-   "guide": 442,
+   "guide": 796,
    "stations": [
     {
-     "code": "BNE",
-     "area": "國內線",
-     "name": "Virgin Australia Lounge",
+     "code": "SYD",
+     "area": "國內線航廈，安檢後右側，或從美食街搭電扶梯",
+     "name": "Virgin Australia Lounge · 國內線",
      "kind": "自營",
-     "access": "布里斯本國內線館依商務艙、合格 Velocity 會員等身分開放，國際線轉機另核對。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "限當日維珍澳洲合格航班。每日首班機起飛前 60 分鐘至末班機開始登機。",
+     "guest": "依下列資格",
      "links": [
-      442,
+      796,
+      797,
       443
-     ]
+     ],
+     "rules": [
+      [
+       "商務艙",
+       "限本人"
+      ],
+      [
+       "Velocity Gold",
+       "1 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "Velocity Platinum、Platinum Plus",
+       "3 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "貴賓室會員或終身會員",
+       "1 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "Velocity Silver",
+       "使用單次券，每人 1 張。同行者須搭乘當日維珍澳洲航班。"
+      ]
+     ],
+     "note": "有空位時，商務艙、Velocity Gold 以上或貴賓室會員也可於抵達後使用至落地後 60 分鐘。金卡以上受邀賓客可以不搭機，但須與會員同進同出。未滿 2 歲免費。"
+    },
+    {
+     "code": "MEL",
+     "area": "國內線 T3，安檢後右轉",
+     "name": "Virgin Australia Lounge · 國內線",
+     "kind": "自營",
+     "access": "限當日維珍澳洲合格航班。每日首班機起飛前 60 分鐘至末班機開始登機。",
+     "guest": "依下列資格",
+     "links": [
+      796,
+      798,
+      443
+     ],
+     "rules": [
+      [
+       "商務艙",
+       "限本人"
+      ],
+      [
+       "Velocity Gold",
+       "1 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "Velocity Platinum、Platinum Plus",
+       "3 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "貴賓室會員或終身會員",
+       "1 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "Velocity Silver",
+       "使用單次券，每人 1 張。同行者須搭乘當日維珍澳洲航班。"
+      ]
+     ],
+     "note": "有空位時，商務艙、Velocity Gold 以上或貴賓室會員也可於抵達後使用至落地後 60 分鐘。金卡以上受邀賓客可以不搭機，但須與會員同進同出。未滿 2 歲免費。"
+    },
+    {
+     "code": "OOL",
+     "area": "航廈南端，18 號登機門對面",
+     "name": "Virgin Australia Lounge · 國內線",
+     "kind": "自營",
+     "access": "限當日維珍澳洲合格航班。每日首班機起飛前 60 分鐘至末班機開始登機。國內與國際線同航廈，搭乘維珍澳洲自營國際線的合格旅客出境前也可使用。",
+     "guest": "依下列資格",
+     "links": [
+      796,
+      799,
+      443
+     ],
+     "rules": [
+      [
+       "商務艙",
+       "限本人"
+      ],
+      [
+       "Velocity Gold",
+       "1 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "Velocity Platinum、Platinum Plus",
+       "3 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "貴賓室會員或終身會員",
+       "1 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "Velocity Silver",
+       "使用單次券，每人 1 張。同行者須搭乘當日維珍澳洲航班。"
+      ]
+     ],
+     "note": "有空位時，商務艙、Velocity Gold 以上或貴賓室會員也可於抵達後使用至落地後 60 分鐘。金卡以上受邀賓客可以不搭機，但須與會員同進同出。未滿 2 歲免費。"
+    },
+    {
+     "code": "ADL",
+     "area": "國內線出發層，15 號登機門對面",
+     "name": "Virgin Australia Lounge · 國內線",
+     "kind": "自營",
+     "access": "限當日維珍澳洲合格航班。每日首班機起飛前 60 分鐘至末班機開始登機。國內與國際線同航廈，搭乘維珍澳洲自營國際線的合格旅客出境前也可使用。",
+     "guest": "依下列資格",
+     "links": [
+      796,
+      800,
+      443
+     ],
+     "rules": [
+      [
+       "商務艙",
+       "限本人"
+      ],
+      [
+       "Velocity Gold",
+       "1 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "Velocity Platinum、Platinum Plus",
+       "3 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "貴賓室會員或終身會員",
+       "1 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "Velocity Silver",
+       "使用單次券，每人 1 張。同行者須搭乘當日維珍澳洲航班。"
+      ]
+     ],
+     "note": "有空位時，商務艙、Velocity Gold 以上或貴賓室會員也可於抵達後使用至落地後 60 分鐘。金卡以上受邀賓客可以不搭機，但須與會員同進同出。未滿 2 歲免費。"
+    },
+    {
+     "code": "BNE",
+     "area": "國內線出發層，41 號登機門對面",
+     "name": "Virgin Australia Lounge · 國內線",
+     "kind": "自營",
+     "access": "限當日維珍澳洲合格航班。每日首班機起飛前 60 分鐘至末班機開始登機。",
+     "guest": "依下列資格",
+     "links": [
+      796,
+      801,
+      443
+     ],
+     "rules": [
+      [
+       "商務艙",
+       "限本人"
+      ],
+      [
+       "Velocity Gold",
+       "1 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "Velocity Platinum、Platinum Plus",
+       "3 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "貴賓室會員或終身會員",
+       "1 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "Velocity Silver",
+       "使用單次券，每人 1 張。同行者須搭乘當日維珍澳洲航班。"
+      ]
+     ],
+     "note": "有空位時，商務艙、Velocity Gold 以上或貴賓室會員也可於抵達後使用至落地後 60 分鐘。金卡以上受邀賓客可以不搭機，但須與會員同進同出。未滿 2 歲免費。"
+    },
+    {
+     "code": "PER",
+     "area": "國內線 T1，安檢後左轉",
+     "name": "Virgin Australia Lounge · 國內線",
+     "kind": "自營",
+     "access": "限當日維珍澳洲合格航班。每日首班機起飛前 60 分鐘至末班機開始登機。",
+     "guest": "依下列資格",
+     "links": [
+      796,
+      802,
+      443
+     ],
+     "rules": [
+      [
+       "商務艙",
+       "限本人"
+      ],
+      [
+       "Velocity Gold",
+       "1 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "Velocity Platinum、Platinum Plus",
+       "3 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "貴賓室會員或終身會員",
+       "1 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "Velocity Silver",
+       "使用單次券，每人 1 張。同行者須搭乘當日維珍澳洲航班。"
+      ]
+     ],
+     "note": "有空位時，商務艙、Velocity Gold 以上或貴賓室會員也可於抵達後使用至落地後 60 分鐘。金卡以上受邀賓客可以不搭機，但須與會員同進同出。未滿 2 歲免費。"
+    },
+    {
+     "code": "CBR",
+     "area": "國內線西指廊 3 樓",
+     "name": "Virgin Australia Lounge · 國內線",
+     "kind": "自營",
+     "access": "限當日維珍澳洲合格航班。每日首班機起飛前 60 分鐘至末班機開始登機。",
+     "guest": "依下列資格",
+     "links": [
+      796,
+      803,
+      443
+     ],
+     "rules": [
+      [
+       "商務艙",
+       "限本人"
+      ],
+      [
+       "Velocity Gold",
+       "1 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "Velocity Platinum、Platinum Plus",
+       "3 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "貴賓室會員或終身會員",
+       "1 位賓客及最多 3 位 2 至 17 歲兒童"
+      ],
+      [
+       "Velocity Silver",
+       "使用單次券，每人 1 張。同行者須搭乘當日維珍澳洲航班。"
+      ]
+     ],
+     "note": "有空位時，商務艙、Velocity Gold 以上或貴賓室會員也可於抵達後使用至落地後 60 分鐘。金卡以上受邀賓客可以不搭機，但須與會員同進同出。未滿 2 歲免費。"
     }
    ]
   },
@@ -27262,14 +30358,79 @@ const loungeGuide = {
    "stations": [
     {
      "code": "PPT",
-     "area": "法阿機場",
+     "area": "法阿機場國際候機區 1 樓，免稅店旁",
      "name": "Air Tahiti Nui Lounge",
      "kind": "自營",
-     "access": "在大溪地法阿機場或指定外站可購 Lounge Pass，票券依出發機場適用。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "Poerava 商務艙或持當站有效 Lounge Pass，依當日出發航班入場。",
+     "guest": "依下列資格",
      "links": [
-      444
-     ]
+      444,
+      825,
+      827,
+      793
+     ],
+     "rules": [
+      [
+       "Club Tiare GOLD",
+       "搭乘大溪地航空航班，1 位同班機旅客"
+      ],
+      [
+       "Lounge Pass",
+       "6,000 太平洋法郎，按人計費"
+      ]
+     ],
+     "note": "請在訂位時確認當班的 Lounge Pass 適用條件。"
+    },
+    {
+     "code": "AKL",
+     "area": "國際航廈出境後 2 樓，循 Premium Lounges 指標上樓左側",
+     "name": "Strata Lounge",
+     "kind": "夥伴",
+     "access": "Poerava 商務艙或持當站有效 Lounge Pass，依當日出發航班入場。",
+     "guest": "依下列資格",
+     "links": [
+      444,
+      825,
+      827,
+      792
+     ],
+     "rules": [
+      [
+       "Club Tiare GOLD",
+       "搭乘大溪地航空航班，1 位同班機旅客"
+      ],
+      [
+       "Lounge Pass",
+       "85 紐元，按人計費"
+      ]
+     ],
+     "note": "請在訂位時確認當班的 Lounge Pass 適用條件。"
+    },
+    {
+     "code": "SYD",
+     "area": "T1 出境後 3 樓 · 05:00–22:00",
+     "name": "Qantas International Business Lounge",
+     "kind": "夥伴",
+     "access": "Poerava 商務艙或持當站有效 Lounge Pass，依當日出發航班入場。",
+     "guest": "依下列資格",
+     "links": [
+      444,
+      825,
+      827,
+      826,
+      191
+     ],
+     "rules": [
+      [
+       "Club Tiare GOLD",
+       "搭乘大溪地航空航班，1 位同班機旅客"
+      ],
+      [
+       "Lounge Pass",
+       "依訂位可購選項，按人計費"
+      ]
+     ],
+     "note": "共掛航班由實際承運人確認資格，請依當日邀請入場。"
     }
    ]
   },
@@ -27278,15 +30439,148 @@ const loungeGuide = {
    "stations": [
     {
      "code": "NOU",
-     "area": "La Tontouta 機場 2 樓",
+     "area": "La Tontouta 機場 2 樓 · 往巴黎、曼谷、新加坡、大溪地提前 2 小時 30 分鐘，其餘指定航線提前 2 小時開放",
      "name": "Hibiscus Lounge",
      "kind": "自營",
-     "access": "可預購努美阿 Hibiscus Lounge 或指定合作館的入場服務，須視容量而定。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "Business Hibiscus 依商務艙資格入場。SB 班號且由 Aircalin 自營的經濟艙及豪經艙可加購。",
+     "guest": "依下列資格",
      "links": [
       445,
-      446
-     ]
+      446,
+      823
+     ],
+     "rules": [
+      [
+       "經濟艙、豪經艙加購",
+       "6,000 太平洋法郎／人，限本人使用"
+      ],
+      [
+       "使用時段",
+       "當日報到後至登機前，最多 3 小時"
+      ]
+     ],
+     "note": "出發前最晚 24 小時預購，依空位供應。未成年人須有成人陪同，滿 2 歲同價。經曼谷往巴黎加購兩地套票為 12,000 太平洋法郎。"
+    },
+    {
+     "code": "SYD",
+     "area": "T1 出境後 3 樓，從出發層搭電扶梯",
+     "name": "Qantas International Business Lounge",
+     "kind": "夥伴",
+     "access": "Business Hibiscus 依商務艙資格入場。SB 班號且由 Aircalin 自營的經濟艙及豪經艙可加購。",
+     "guest": "依下列資格",
+     "links": [
+      445,
+      446,
+      823
+     ],
+     "rules": [
+      [
+       "經濟艙、豪經艙加購",
+       "80 澳元／人，限本人使用"
+      ],
+      [
+       "使用時段",
+       "當日報到後至登機前，最多 3 小時"
+      ]
+     ],
+     "note": "出發前最晚 24 小時預購，依空位供應。未成年人須有成人陪同，滿 2 歲同價。"
+    },
+    {
+     "code": "BNE",
+     "area": "國際航廈，請在報到時確認入口",
+     "name": "Qantas International Lounge",
+     "kind": "夥伴",
+     "access": "Business Hibiscus 依商務艙資格入場。SB 班號且由 Aircalin 自營的經濟艙及豪經艙可加購。",
+     "guest": "依下列資格",
+     "links": [
+      445,
+      446,
+      823,
+      824
+     ],
+     "rules": [
+      [
+       "經濟艙、豪經艙加購",
+       "80 澳元／人，限本人使用"
+      ],
+      [
+       "使用時段",
+       "當日報到後至登機前，最多 3 小時"
+      ]
+     ],
+     "note": "出發前最晚 24 小時預購，依空位供應。未成年人須有成人陪同，滿 2 歲同價。機場標示安檢後 3 樓，Aircalin 另列臨時報到區入口。請先詢問地勤再通關。"
+    },
+    {
+     "code": "AKL",
+     "area": "國際航廈出境後 · 起飛前 2 小時開放",
+     "name": "Air New Zealand International Lounge",
+     "kind": "夥伴",
+     "access": "Business Hibiscus 依商務艙資格入場。SB 班號且由 Aircalin 自營的經濟艙及豪經艙可加購。",
+     "guest": "依下列資格",
+     "links": [
+      445,
+      446,
+      823
+     ],
+     "rules": [
+      [
+       "經濟艙、豪經艙加購",
+       "88 紐元／人，限本人使用"
+      ],
+      [
+       "使用時段",
+       "當日報到後至登機前，最多 3 小時"
+      ]
+     ],
+     "note": "出發前最晚 24 小時預購，依空位供應。未成年人須有成人陪同，滿 2 歲同價。"
+    },
+    {
+     "code": "PPT",
+     "area": "T1 國際線安檢後，候機區樓上 · 起飛前 3 小時開放",
+     "name": "Air Tahiti Nui Lounge",
+     "kind": "夥伴",
+     "access": "Business Hibiscus 依商務艙資格入場。SB 班號且由 Aircalin 自營的經濟艙及豪經艙可加購。",
+     "guest": "依下列資格",
+     "links": [
+      445,
+      446,
+      823
+     ],
+     "rules": [
+      [
+       "經濟艙、豪經艙加購",
+       "6,000 太平洋法郎／人，限本人使用"
+      ],
+      [
+       "使用時段",
+       "當日報到後至登機前，最多 3 小時"
+      ]
+     ],
+     "note": "出發前最晚 24 小時預購，依空位供應。未成年人須有成人陪同，滿 2 歲同價。"
+    },
+    {
+     "code": "NAN",
+     "area": "國際線免稅店後方地面層 · 05:00–23:00，配合航班調整",
+     "name": "Fiji Airways Premier Lounge",
+     "kind": "夥伴",
+     "access": "Business Hibiscus 依商務艙資格入場。SB 班號且由 Aircalin 自營的經濟艙及豪經艙可加購。",
+     "guest": "依下列資格",
+     "links": [
+      445,
+      446,
+      823
+     ],
+     "rules": [
+      [
+       "經濟艙、豪經艙加購",
+       "122 斐濟元／人，限本人使用"
+      ],
+      [
+       "使用時段",
+       "當日報到後至登機前，最多 3 小時"
+      ]
+     ],
+     "note": "出發前最晚 24 小時預購，依空位供應。未成年人須有成人陪同，滿 2 歲同價。"
     }
    ]
   },
@@ -27947,6 +31241,20 @@ const loungeGuide = {
      468,
      585
     ]
+   },
+   "BNE": {
+    "title": "Plaza Premium Lounge 整修暫停開放",
+    "text": "國際航廈 3 樓、77 號登機門附近的環亞館公告整修至 2027 年 1 月 20 日。持 SkyBoss 合格機票，請在越捷報到時詢問當班替代安排。",
+    "links": [
+     806,
+     468,
+     584,
+     590,
+     591
+    ],
+    "through": "2027-01-20",
+    "afterTitle": "Plaza Premium Lounge 整修後安排",
+    "afterText": "請先確認 77 號登機門附近的環亞館是否已恢復服務。持 SkyBoss 合格機票，請在越捷報到時詢問當班替代安排。"
    }
   },
   "RF": {
@@ -28005,6 +31313,14 @@ const loungeGuide = {
     "links": [
      503,
      504
+    ]
+   },
+   "CNS": {
+    "title": "Escape Lounge 已永久關閉",
+    "text": "國際航廈 3 號登機門附近的 Escape Lounge 已結束營業。請在新航報到時確認當班替代安排。國內線 T2 的 Qantas Club 另有入場資格。",
+    "links": [
+     809,
+     473
     ]
    }
   },
@@ -28263,6 +31579,52 @@ const loungeGuide = {
     "links": [
      613
     ]
+   }
+  },
+  "QF": {
+   "EMD": {
+    "title": "區域貴賓室暫停開放",
+    "text": "報到櫃檯旁的 Regional Lounge 暫停服務，復業時間依澳航公告。",
+    "links": [
+     757
+    ]
+   },
+   "HBA": {
+    "title": "Qantas Club 整修暫停開放",
+    "text": "澳航預計 2027 年初恢復營業。請在出發前查閱館方復業公告。",
+    "links": [
+     475
+    ]
+   }
+  },
+  "VA": {
+   "NAN": {
+    "title": "未提供自營或合作館",
+    "text": "本站無維珍澳洲自營館或合作館。如持有其他入場憑證，請另查信用卡與會籍資格。",
+    "links": [
+     804
+    ]
+   },
+   "ZQN": {
+    "title": "未提供自營或合作館",
+    "text": "本站無維珍澳洲自營館或合作館。如持有其他入場憑證，請另查信用卡與會籍資格。",
+    "links": [
+     805
+    ]
+   }
+  },
+  "PR": {
+   "BNE": {
+    "title": "Plaza Premium Lounge 整修暫停開放",
+    "text": "國際航廈 3 樓、77 號登機門附近的環亞館公告整修至 2027 年 1 月 20 日。已預購 myPAL Lounge 者，請向菲航確認當班安排。",
+    "links": [
+     806,
+     807,
+     591
+    ],
+    "through": "2027-01-20",
+    "afterTitle": "Plaza Premium Lounge 整修後安排",
+    "afterText": "請先確認 77 號登機門附近的環亞館是否已恢復服務。已預購 myPAL Lounge 者，請向菲航確認當班安排。"
    }
   }
  }
