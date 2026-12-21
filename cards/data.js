@@ -1432,7 +1432,7 @@ const cardLoungeGuide = {
       "program": "dp",
       "name": "Star Alliance Lounge",
       "status": "龍騰暫停受理",
-      "reason": "龍騰名錄標示暫停使用，未計入可用館別。持航空公司邀請函或星空聯盟會員資格者，請另向航空公司確認。",
+      "reason": "此館暫不接受龍騰出行。持航空公司邀請函或星空聯盟會籍者，入場資格另依航空公司規定。",
       "sources": [
         "dp.CDG"
       ]
@@ -1464,7 +1464,7 @@ const cardLoungeGuide = {
       "name": "The Centurion Lounge",
       "amexNetwork": "centurion",
       "status": "暫停營業",
-      "reason": "國內線館重開日待公告。美運公告黑卡可改到 T2 Coco Club 餐廳內的貴賓室，簽帳白金可改到 T2 Adani Lounge。替代館開放時間、長榮聯名卡與攜伴資格請先確認。",
+      "reason": "國內線館重開日待公告。美運公告黑卡可改到 T2 Coco Club 餐廳內的貴賓室，簽帳白金可改到 T2 Adani Lounge。替代館開放時間、長榮聯名卡及攜伴資格依館方規定。",
       "sources": [
         "ax.bomClosed"
       ],
@@ -1556,16 +1556,17 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "tC.0",
-          "rule": "最多停留 2 小時，未滿 2 歲免費。環亞公告營業時間為 05:00–19:00，請以館方開放時間為準。",
-          "window": "05:00–23:00"
+          "rule": "最多停留 2 小時，未滿 2 歲免費。",
+          "listedWindow": "05:00–23:00",
+          "window": "05:00–19:00"
         },
         "dp": {
           "source": "dc.1",
-          "rule": "最多停留 2 小時。方案頁面列 05:00–21:00，與環亞公告不同，請以館方確認為準。未滿 2 歲免費。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mvpp.2",
-          "rule": "最多停留 2 小時。方案名錄列 05:00–23:00，請先確認館方時間。未滿 2 歲免費。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "visa": {
           "source": "visa.list"
@@ -1578,7 +1579,7 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.N01154",
-          "rule": "最多停留 2 小時，未滿 2 歲免費。Visa 名錄列 05:00–21:00，請依館方較短的營業時間安排。"
+          "rule": "最多停留 2 小時，未滿 2 歲免費。"
         },
         "amexeva": {
           "source": "ax.2",
@@ -1586,12 +1587,11 @@ const cardLoungeGuide = {
         },
         "amexblack": {
           "source": "ax.twglobal",
-          "rule": "T1 C 區是 The Jade，往 B 登機區。美運的英文館名與環亞、PP 名錄相反，請依分區找館。"
+          "rule": "前往 T1 的 B 登機區，依環亞 C 區指標入場。"
         }
       },
       "features": "餐飲、Wi-Fi",
-      "note": "環亞稱 C 區為 The Jade。部分信用卡名錄的英文館名與館方不同，請依航廈和分區找館。",
-      "warning": "各方案的入場時段依所持卡別或會籍而異。",
+      "note": "環亞 C 區為 The Jade，請依航廈和分區指標前往。",
       "sources": [
         "ops.0",
         "ax.jade"
@@ -1644,7 +1644,7 @@ const cardLoungeGuide = {
         },
         "amexblack": {
           "source": "ax.twglobal",
-          "rule": "T1 D 區是 The Blossom，往 A 登機區。美運白金名錄限第一航廈出發，排除轉機。請依分區找館。"
+          "rule": "T1 D 區是 The Blossom，往 A 登機區。美運白金限第一航廈出發，轉機旅客不適用。請依分區找館。"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -1729,16 +1729,17 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "tA.0",
-          "rule": "最多停留 2 小時，未滿 2 歲免費。環亞公告營業時間為 07:00–19:00，請以館方開放時間為準。",
-          "window": "05:00–21:00"
+          "rule": "最多停留 2 小時，未滿 2 歲免費。",
+          "listedWindow": "05:00–21:00",
+          "window": "07:00–19:00"
         },
         "dp": {
           "source": "dp.4",
-          "rule": "最多停留 2 小時。方案頁面列 05:00–21:00，與環亞公告不同，請以館方確認為準。未滿 2 歲免費。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mvpp.1",
-          "rule": "最多停留 2 小時。方案名錄列 05:00–21:00，請先確認館方時間。未滿 2 歲免費。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
         },
         "visa": {
           "source": "visa.list"
@@ -1751,7 +1752,7 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.N01156",
-          "rule": "最多停留 2 小時，未滿 2 歲免費。Visa 名錄列 05:00–21:00，請依館方較短的營業時間安排。"
+          "rule": "最多停留 2 小時，未滿 2 歲免費。"
         },
         "amexeva": {
           "source": "ax.4",
@@ -1764,7 +1765,6 @@ const cardLoungeGuide = {
       },
       "features": "餐飲、Wi-Fi",
       "note": "環亞館名 The Crest。請依 A1 區指標前往，與 A 區分開。",
-      "warning": "各方案的入場時段依所持卡別或會籍而異。",
       "sources": [
         "ops.0",
         "ax.crest"
@@ -1958,11 +1958,11 @@ const cardLoungeGuide = {
         },
         "amexblack": {
           "source": "ax.twglobal",
-          "rule": "僅限國際線出發，國內線無法進入。PP 公告的截止時間較機場公告早 30 分鐘。"
+          "rule": "僅限國際線出發，國內線無法進入。另持 PP 者最晚 20:00 入場。"
         }
       },
       "features": "餐飲、Wi-Fi",
-      "warning": "機場公告至 20:30。Priority Pass 和 Mastercard 名錄只列到 20:00，請預留入場時間。",
+      "warning": "Priority Pass 和 Mastercard 最晚 20:00 入場。",
       "sources": [
         "tsa",
         "ops.0"
@@ -1988,8 +1988,8 @@ const cardLoungeGuide = {
         }
       },
       "features": "餐飲、Wi-Fi、行李寄放",
-      "note": "機場官網列名「南苑國際商務中心」。",
-      "warning": "龍騰列至 21:00，機場公告至 20:30。晚班機旅客請先向館方確認。",
+      "note": "現場請找「南苑國際商務中心」。",
+      "warning": "晚班機旅客請在 20:30 前使用，實際關閉時間隨航班調整。",
       "sources": [
         "KHH.airport"
       ]
@@ -2112,13 +2112,13 @@ const cardLoungeGuide = {
         },
         "uhk": {
           "source": "uhk.HKG4",
-          "rule": "最多停留 2 小時，未滿 2 歲免費。淋浴另收費。銀聯名錄列 23:00–翌日 15:00，部分時段館方未營業。請先確認當日可用時間。",
-          "window": "23:00–翌日 01:00、06:00–15:00（與營業時間重疊的時段）"
+          "rule": "最多停留 2 小時，未滿 2 歲免費。淋浴另收費。01:00–06:00 休館。",
+          "window": "23:00–翌日 01:00、06:00–15:00"
         },
         "uprestige": {
           "source": "uprestige.HKG4",
-          "rule": "最多停留 2 小時，未滿 2 歲免費。淋浴另收費。銀聯名錄列 23:00–翌日 15:00，部分時段館方未營業。請先確認當日可用時間。",
-          "window": "23:00–翌日 01:00、06:00–15:00（與營業時間重疊的時段）"
+          "rule": "最多停留 2 小時，未滿 2 歲免費。淋浴另收費。01:00–06:00 休館。",
+          "window": "23:00–翌日 01:00、06:00–15:00"
         },
         "vca": {
           "source": "ca.HKG"
@@ -2278,7 +2278,7 @@ const cardLoungeGuide = {
         },
         "amexblack": {
           "source": "ax.twglobal",
-          "rule": "國際線出發。美運白金與 PP 公告時段不同，請依實際入場憑證查詢。館方營業時間為 05:00–翌日 02:00，黑卡入場時段依館方規定。"
+          "rule": "國際線出發。館方營業時間為 05:00–翌日 02:00，黑卡入場時段依館方規定。"
         }
       },
       "features": "兒童遊戲區、付費淋浴",
@@ -2407,7 +2407,7 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "h2pp.0",
-          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。Priority Pass 不同頁面的開放時段有出入，請先確認。未滿 4 歲免費。"
+          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。實際入場時段依當日館方安排。未滿 4 歲免費。"
         },
         "vca": {
           "source": "ca.HND"
@@ -2416,8 +2416,7 @@ const cardLoungeGuide = {
       "features": "無酒精飲料、兒童區",
       "sources": [
         "hnh.2"
-      ],
-      "warning": "樓層依羽田機場公告。Priority Pass 列出的樓層與機場不同，請依現場指標前往。"
+      ]
     },
     {
       "code": "HND",
@@ -2511,7 +2510,7 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.HND",
-          "rule": "請在加拿大方案名錄核對可用時段，館方全天營業不代表會籍可全天入場。"
+          "rule": "此館全天營業，會籍入場時段以 Visa Airport Companion 顯示為準。"
         }
       },
       "features": "餐飲、淋浴",
@@ -2984,7 +2983,7 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "cmfuk.0",
-          "rule": "最多停留 3 小時。最多攜伴 4 人。開放時間依航班調整，請先確認。未滿 2 歲免費。"
+          "rule": "最多停留 3 小時。最多攜伴 4 人。開放時間依航班調整。未滿 2 歲免費。"
         }
       },
       "features": "飲料、付費會議設施",
@@ -3045,7 +3044,7 @@ const cardLoungeGuide = {
         },
         "dcjp": {
           "source": "dcjp.AKJ",
-          "rule": "同行者每人 ¥1,100。大來名錄時段與機場公告不同，請先向館方確認。"
+          "rule": "同行者每人 ¥1,100。入場時段依館方當日安排。"
         }
       },
       "features": "",
@@ -3085,7 +3084,7 @@ const cardLoungeGuide = {
         },
         "dcjp": {
           "source": "dcjp.AXT",
-          "rule": "同行者每人 ¥1,100。大來名錄時段與機場公告不同，請先向館方確認。"
+          "rule": "同行者每人 ¥1,100。入場時段依館方當日安排。"
         }
       },
       "features": "",
@@ -3105,7 +3104,7 @@ const cardLoungeGuide = {
         },
         "dcjp": {
           "source": "dcjp.FSZ",
-          "rule": "同行者每人 ¥1,100，4–12 歲 ¥550。大來名錄時段與機場公告不同，請先向館方確認。"
+          "rule": "同行者每人 ¥1,100，4–12 歲 ¥550。入場時段依館方當日安排。"
         }
       },
       "features": "",
@@ -3145,7 +3144,7 @@ const cardLoungeGuide = {
         },
         "dcjp": {
           "source": "dcjp.HKD",
-          "rule": "最多停留 1 小時。同行者每人 ¥1,050。大來名錄時段與機場公告不同，請先向館方確認。"
+          "rule": "最多停留 1 小時。同行者每人 ¥1,050。入場時段依館方當日安排。"
         }
       },
       "features": "",
@@ -3205,7 +3204,7 @@ const cardLoungeGuide = {
         },
         "dcjp": {
           "source": "dcjp.IZO",
-          "rule": "同行者每人 ¥880，3–11 歲 ¥440。大來名錄時段與機場公告不同，請先向館方確認。"
+          "rule": "同行者每人 ¥880，3–11 歲 ¥440。入場時段依館方當日安排。"
         }
       },
       "features": "電話亭",
@@ -3218,7 +3217,7 @@ const cardLoungeGuide = {
       "terminal": "航廈",
       "name": "LOUNGE BLUE SKY",
       "place": "安檢前，旅客航廈 2 樓",
-      "hours": "依首末班機調整，出發前請確認",
+      "hours": "依首末班機調整",
       "methods": {
         "jp": {
           "source": "jcb.0",
@@ -3246,7 +3245,7 @@ const cardLoungeGuide = {
         },
         "dcjp": {
           "source": "dcjp.KIJ",
-          "rule": "最多停留 2 小時。同行者每人 ¥1,210。大來名錄時段與機場公告不同，請先向館方確認。"
+          "rule": "最多停留 2 小時。同行者每人 ¥1,210。入場時段依館方當日安排。"
         }
       },
       "features": "",
@@ -3287,7 +3286,7 @@ const cardLoungeGuide = {
         },
         "dcjp": {
           "source": "dcjp.KMI",
-          "rule": "最多停留 2 小時。同行者每人 ¥1,100，4–12 歲 ¥550。大來名錄時段與機場公告不同，請先向館方確認。"
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100，4–12 歲 ¥550。入場時段依館方當日安排。"
         }
       },
       "features": "",
@@ -3328,7 +3327,7 @@ const cardLoungeGuide = {
         },
         "dcjp": {
           "source": "dcjp.KMQ",
-          "rule": "最多停留 2 小時。同行者每人 ¥1,100，3–11 歲 ¥550。大來名錄時段與機場公告不同，請先向館方確認。"
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100，3–11 歲 ¥550。入場時段依館方當日安排。"
         }
       },
       "features": "",
@@ -3368,7 +3367,7 @@ const cardLoungeGuide = {
         },
         "dcjp": {
           "source": "dcjp.MYJ",
-          "rule": "最多停留 2 小時。同行者每人 ¥1,100。大來名錄時段與機場公告不同，請先向館方確認。"
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100。入場時段依館方當日安排。"
         }
       },
       "features": "",
@@ -3408,7 +3407,7 @@ const cardLoungeGuide = {
         },
         "dcjp": {
           "source": "dcjp.NGS",
-          "rule": "最多停留 2 小時。同行者每人 ¥1,100，4–12 歲 ¥550。大來名錄時段與機場公告不同，請先向館方確認。"
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100，4–12 歲 ¥550。入場時段依館方當日安排。"
         }
       },
       "features": "",
@@ -3491,7 +3490,7 @@ const cardLoungeGuide = {
         },
         "dcjp": {
           "source": "dcjp.TAK",
-          "rule": "最多停留 2 小時。同行者每人 ¥1,100，3–11 歲 ¥550。大來名錄時段與機場公告不同，請先向館方確認。"
+          "rule": "最多停留 2 小時。同行者每人 ¥1,100，3–11 歲 ¥550。入場時段依館方當日安排。"
         }
       },
       "features": "插座、USB 充電",
@@ -3511,7 +3510,7 @@ const cardLoungeGuide = {
         },
         "dcjp": {
           "source": "dcjp.TKS",
-          "rule": "最多停留 1 小時。同行者每人 ¥1,018，兒童 ¥509。大來名錄時段與機場公告不同，請先向館方確認。"
+          "rule": "最多停留 1 小時。同行者每人 ¥1,018，兒童 ¥509。入場時段依館方當日安排。"
         }
       },
       "features": "",
@@ -3531,7 +3530,7 @@ const cardLoungeGuide = {
         },
         "dcjp": {
           "source": "dcjp.TOY",
-          "rule": "最多停留 2 小時。同行者每人 ¥1,050，3–11 歲 ¥520。大來名錄時段與機場公告不同，請先向館方確認。"
+          "rule": "最多停留 2 小時。同行者每人 ¥1,050，3–11 歲 ¥520。入場時段依館方當日安排。"
         }
       },
       "features": "Wi-Fi",
@@ -3572,7 +3571,7 @@ const cardLoungeGuide = {
         },
         "dcjp": {
           "source": "dcjp.UKB",
-          "rule": "抵達後不可使用。同行者每人 ¥1,050。大來名錄時段與機場公告不同，請先向館方確認。"
+          "rule": "抵達後不可使用。同行者每人 ¥1,050。入場時段依館方當日安排。"
         }
       },
       "features": "飲料、報刊、網路",
@@ -3640,8 +3639,7 @@ const cardLoungeGuide = {
       "features": "餐飲",
       "sources": [
         "ckorea.3"
-      ],
-      "warning": "登機門依仁川機場公告。部分權益名錄標示為 25 號，請依現場指標確認。"
+      ]
     },
     {
       "code": "ICN",
@@ -3677,8 +3675,7 @@ const cardLoungeGuide = {
       "features": "餐飲",
       "sources": [
         "ckorea.3"
-      ],
-      "warning": "登機門依仁川機場公告。部分權益名錄標示為 29 號，請依現場指標確認。"
+      ]
     },
     {
       "code": "ICN",
@@ -3770,7 +3767,7 @@ const cardLoungeGuide = {
         },
         "dp": {
           "source": "dp.ICN2",
-          "rule": "最多停留 3 小時。龍騰列大韓、法航、達美、荷航旅客及往返大邱、金海的國際線旅客。請先核對航班資格。未滿 3 歲免費。"
+          "rule": "最多停留 3 小時。適用大韓、法航、達美、荷航旅客，以及往返大邱、金海的國際線旅客。未滿 3 歲免費。"
         },
         "ukr": {
           "source": "up.kr.list",
@@ -3784,7 +3781,7 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.ICN",
-          "rule": "請以加拿大方案名錄確認航班及航空公司限制。"
+          "rule": "適用航班及航空公司以 Visa Airport Companion 顯示為準。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -3814,7 +3811,7 @@ const cardLoungeGuide = {
         },
         "ukr": {
           "source": "up.kr.list",
-          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 ₩22,000，入場年齡依館方規定。請先向館方確認每日暫停入場時段。"
+          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 ₩22,000，入場年齡依館方規定。每日暫停入場時段依館方安排。"
         },
         "uhk": {
           "source": "uhk.ICN"
@@ -3824,11 +3821,10 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.ICN",
-          "rule": "請於 Visa Airport Companion 確認可用時段。"
+          "rule": "入場時段以 Visa Airport Companion 顯示為準。"
         }
       },
-      "features": "點心飲料、Wi-Fi",
-      "warning": "Priority Pass 與 Mastercard 於 21:30–22:00 暫停入場。龍騰列為全天開放，請先確認。"
+      "features": "點心飲料、Wi-Fi"
     },
     {
       "code": "ICN",
@@ -3931,7 +3927,7 @@ const cardLoungeGuide = {
         },
         "ukr": {
           "source": "up.kr.list",
-          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 ₩22,000，入場年齡依館方規定。銀聯名錄列 3 樓，其他名錄列 2 樓，請依現場指標。"
+          "rule": "以指定銀聯卡付款，同行成人最多 2 人享每人 ₩34,000。36 個月以下兒童免費（含 36 個月），超過 36 個月至 10 歲每人 ₩22,000，入場年齡依館方規定。請依 35、R1 號登機門附近的 Sky Hub 指標前往。"
         },
         "vca": {
           "source": "ca.GMP"
@@ -4189,11 +4185,11 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.SZX0",
-          "rule": "名錄列未滿 2 歲可免費入場。"
+          "rule": "未滿 2 歲可免費入場。"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "兒童入場規定依方案不同，攜帶兒童請先確認。"
+      "warning": "兒童入場年齡與費用依所持會籍而異。"
     },
     {
       "code": "XMN",
@@ -4770,7 +4766,7 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.HKT",
-          "rule": "請於 Visa Airport Companion 確認可用時段。"
+          "rule": "入場時段以 Visa Airport Companion 顯示為準。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -4826,11 +4822,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "kl.2",
-          "rule": "最多停留 3 小時，最多攜伴 4 人。未滿 6 歲免費。名錄列 07:00–23:00，請先確認館方時間。"
+          "rule": "最多停留 3 小時，最多攜伴 4 人。未滿 6 歲免費。"
         },
         "mc": {
           "source": "cmkl.0",
-          "rule": "最多停留 3 小時。方案名錄列 07:00–23:00，請先確認館方時間。未滿 6 歲免費。"
+          "rule": "最多停留 3 小時。未滿 6 歲免費。"
         },
         "dc": {
           "source": "diners.KUL11"
@@ -4840,7 +4836,7 @@ const cardLoungeGuide = {
         }
       },
       "features": "餐飲",
-      "warning": "飯店與會籍方案公告的開門時間不同，早班機旅客請先向館方確認。",
+      "warning": "早班機旅客請以飯店 08:00 開門時間安排行程。",
       "sources": [
         "klp.0"
       ],
@@ -5032,7 +5028,7 @@ const cardLoungeGuide = {
           "rule": "最多停留 3 小時，未滿 2 歲免費。"
         }
       },
-      "note": "內排機場列全天營業，Visa 加拿大名錄另有入場時段。"
+      "note": "此館全天營業，持加拿大 Visa 卡須依指定時段入場。"
     },
     {
       "code": "DAD",
@@ -5106,11 +5102,10 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.DAD",
-          "rule": "請於 Visa Airport Companion 確認可用時段。"
+          "rule": "入場時段以 Visa Airport Companion 顯示為準。"
         }
       },
-      "features": "飲料、Wi-Fi",
-      "warning": "Priority Pass 不同頁面的時段有出入。這裡採用機場清單時段，清晨或午夜前後出發請先確認。"
+      "features": "飲料、Wi-Fi"
     },
     {
       "code": "CXR",
@@ -5148,7 +5143,7 @@ const cardLoungeGuide = {
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "Priority Pass 列週日休息，Mastercard 列每日開放。週日請先確認。"
+      "warning": "週日不接受 Priority Pass，Mastercard 每日適用。"
     },
     {
       "code": "PQC",
@@ -5303,11 +5298,11 @@ const cardLoungeGuide = {
         },
         "amexblack": {
           "source": "ax.twglobal",
-          "rule": "限國際線出發，櫃位 L3-174。美運白金與 PP 的開放時段不同。館方營業時間為 07:00–12:00、15:00–翌日 02:00，黑卡入場時段依館方規定。"
+          "rule": "限國際線出發，櫃位 L3-174。館方營業時間為 07:00–12:00、15:00–翌日 02:00，黑卡入場時段依館方規定。"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "各方案公告的時段不同，請先核對所持權益。",
+      "warning": "入場時段依所持卡別或會籍而異。",
       "amexNetwork": "plaza",
       "sources": [
         "ax.hrCRK",
@@ -5411,7 +5406,7 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.KTI0",
-          "rule": "最多停留 2 小時。請穿著整齊休閒服裝。名錄列未滿 2 歲免費。"
+          "rule": "最多停留 2 小時。請穿著整齊休閒服裝。未滿 2 歲免費。"
         },
         "amex": {
           "source": "ax.ppKTI",
@@ -5423,11 +5418,11 @@ const cardLoungeGuide = {
         },
         "amexblack": {
           "source": "ax.twglobal",
-          "rule": "限國際線管制區。轉機請勿先入境。PP 對兒童的規定與白金卡不同。"
+          "rule": "限國際線管制區。轉機請勿先入境。"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "各方案的兒童入場規定不同，請先確認。",
+      "warning": "兒童入場年齡與費用依所持卡別或會籍而異。",
       "amexNetwork": "plaza"
     },
     {
@@ -5863,7 +5858,7 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.MEL",
-          "rule": "請於 Visa Airport Companion 確認可用時段。"
+          "rule": "入場時段以 Visa Airport Companion 顯示為準。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -5951,7 +5946,7 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.AKL",
-          "rule": "請於 Visa Airport Companion 確認可用時段。"
+          "rule": "入場時段以 Visa Airport Companion 顯示為準。"
         }
       },
       "features": "點心飲料、Wi-Fi"
@@ -6187,7 +6182,7 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.AMS10",
-          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須有成人陪同。名錄列至 21:00，20:30 截止入場。未滿 2 歲免費。",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須有成人陪同。20:30 截止入場。未滿 2 歲免費。",
           "window": "06:00–20:30"
         },
         "dp": {
@@ -6197,7 +6192,7 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.AMS",
-          "rule": "請於 Visa Airport Companion 確認可用時段。"
+          "rule": "入場時段以 Visa Airport Companion 顯示為準。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -6353,7 +6348,7 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.FCO0",
-          "rule": "最多停留 2 小時。限非申根航班。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。Mastercard 名錄另列週六至 23:00，晚間請先確認館方是否延長營業。"
+          "rule": "最多停留 2 小時。限非申根航班。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。週六晚間請以現場營業時間為準。"
         },
         "vca": {
           "source": "ca.FCO",
@@ -6546,7 +6541,7 @@ const cardLoungeGuide = {
         },
         "amexblack": {
           "source": "ax.twglobal",
-          "rule": "赫爾辛基機場明列 Aurora 接受 Centurion，未細分發卡地。持 PP 請至隔壁的 Lumi。"
+          "rule": "符合資格的 Centurion 卡可使用 Aurora。持 PP 請至隔壁的 Lumi。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -7260,7 +7255,7 @@ const cardLoungeGuide = {
       "terminal": "T4",
       "name": "The Centurion Lounge",
       "place": "安檢後 3 樓，B21、B22 登機門附近，與 Escape 共用入口",
-      "hours": "06:00–21:00（美運名錄）",
+      "hours": "06:00–21:00",
       "amexNetwork": "centurion",
       "methods": {
         "amex": {
@@ -7279,7 +7274,7 @@ const cardLoungeGuide = {
         "ax.phxtime",
         "ax.phoenix"
       ],
-      "warning": "機場網站另列 07:00–20:00，出發前請再查。持美運卡當日僅能擇一使用此館或鳳凰城 Escape。"
+      "warning": "早晚開放時間可能調整，建議安排在 07:00–20:00 間使用。持美運卡當日僅能擇一使用此館或鳳凰城 Escape。"
     },
     {
       "code": "PHX",
@@ -7456,7 +7451,7 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.YVR",
-          "rule": "請於 Visa Airport Companion 確認可用時段。"
+          "rule": "入場時段以 Visa Airport Companion 顯示為準。"
         },
         "amex": {
           "source": "ax.ppYVR",
@@ -7469,7 +7464,7 @@ const cardLoungeGuide = {
         },
         "amexblack": {
           "source": "ax.twglobal",
-          "rule": "限國際線出發，不含赴美航班。美運名錄列合資格卡直接入場最多 3 小時，PP 最多 2 小時。館方營業時間為 06:30–翌日 01:00，黑卡入場時段依館方規定。"
+          "rule": "限國際線出發，不含赴美航班。憑符合資格的美運卡最多停留 3 小時，PP 最多 2 小時。館方營業時間為 06:30–翌日 01:00，黑卡入場時段依館方規定。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -7502,7 +7497,7 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.YYZ",
-          "rule": "請於 Visa Airport Companion 確認可用時段。"
+          "rule": "入場時段以 Visa Airport Companion 顯示為準。"
         },
         "amex": {
           "source": "ax.ppYYZ",
@@ -7548,7 +7543,7 @@ const cardLoungeGuide = {
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "法航公告 05:00 開門，Priority Pass、Mastercard 名錄均列 04:00，早班旅客請先向館方確認。15:30–18:30 限符合資格的法航、荷航旅客，其他時段兩航旅客優先。",
+      "warning": "早班機旅客請以 05:00 開門時間安排入場。15:30–18:30 限符合資格的法航、荷航旅客，其他時段兩航旅客優先。",
       "sources": [
         "yul.op"
       ]
@@ -7597,7 +7592,7 @@ const cardLoungeGuide = {
       "terminal": "T1",
       "name": "The Centurion Lounge · 17–18 號門",
       "place": "國內線，近 17、18 號登機門",
-      "hours": "05:00–22:00（墨西哥官網）",
+      "hours": "05:00–22:00",
       "amexNetwork": "mexico",
       "methods": {
         "amex": {
@@ -7607,15 +7602,14 @@ const cardLoungeGuide = {
           "source": "ax.mex17",
           "terms": "ax.directory"
         }
-      },
-      "note": "全球名錄另列至 23:00，晚間請先確認。"
+      }
     },
     {
       "code": "MEX",
       "terminal": "T1",
       "name": "The Centurion Lounge · 國際線",
       "place": "國際線安檢後，近 23 號登機門",
-      "hours": "05:00–22:00（墨西哥官網）",
+      "hours": "05:00–22:00",
       "amexNetwork": "mexico",
       "methods": {
         "amex": {
@@ -7625,8 +7619,7 @@ const cardLoungeGuide = {
           "source": "ax.mex23",
           "terms": "ax.directory"
         }
-      },
-      "note": "全球名錄另列至 23:00，晚間請先確認。"
+      }
     },
     {
       "code": "MEX",
@@ -7650,7 +7643,7 @@ const cardLoungeGuide = {
       "terminal": "A 航廈",
       "name": "The Centurion Lounge",
       "place": "近 4 號登機門",
-      "hours": "05:00–22:00（週六請先確認）",
+      "hours": "05:00–22:00",
       "amexNetwork": "mexico",
       "methods": {
         "amex": {
@@ -7661,14 +7654,14 @@ const cardLoungeGuide = {
           "terms": "ax.directory"
         }
       },
-      "note": "墨西哥官網列每日營業至 22:00。全球名錄部分時段列週六至 21:00。"
+      "note": "週六可能提前至 21:00 關閉。"
     },
     {
       "code": "MTY",
       "terminal": "B 航廈",
       "name": "The Centurion Lounge",
       "place": "4 號登機門對面",
-      "hours": "05:00–22:00（週六請先確認）",
+      "hours": "05:00–22:00",
       "amexNetwork": "mexico",
       "methods": {
         "amex": {
@@ -7679,7 +7672,7 @@ const cardLoungeGuide = {
           "terms": "ax.directory"
         }
       },
-      "note": "墨西哥官網列每日營業至 22:00。全球名錄部分時段列週六至 21:00。"
+      "note": "週六可能提前至 21:00 關閉。"
     },
     {
       "code": "GRU",
@@ -7737,7 +7730,7 @@ const cardLoungeGuide = {
       "terminal": "B 航廈",
       "name": "The Centurion Lounge",
       "place": "國際線出境區，從 15 號登機門附近的樓梯上 2 樓",
-      "hours": "09:00–00:00（近期時刻表週四至 20:00，行前請複核）",
+      "hours": "09:00–00:00（週四可能提前至 20:00 關閉）",
       "amexNetwork": "local",
       "methods": {
         "amex": {

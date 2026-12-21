@@ -203,7 +203,9 @@ assert.equal(find('','','','大來卡').length,117);
 assert.equal(find('','','','Diners Club').length,117);
 
 assert.equal(find('HKG','uprestige','','60')[0].room.methods.uprestige.window,'06:00–翌日 01:00');
-assert.match(find('HKG','uhk','','35')[0].room.methods.uhk.window,/重疊/);
+for(const id of ['uhk','uprestige']){
+  assert.equal(find('HKG',id,'','35')[0].room.methods[id].window,'23:00–翌日 01:00、06:00–15:00');
+}
 assert.equal(find('','vac','','Infinite').length,1);
 assert.equal(find('','vac','','Signature').length,1);
 assert.equal(find('','','','Visa 商務御璽卡').length,6);
@@ -335,7 +337,20 @@ for(const r of guide.amexNotices){
   r.sources.forEach(checkSource);
   assert.ok(!keys.has([r.code,r.terminal,r.name].join('/')));
 }
-const reviewText=/實務整理|查核|待確認|公開資料推定|未見可公開引用|卡優|須核對直接入場/;
+const reviewText=/實務整理|查核|待確認|公開資料推定|未見可公開引用|卡優|須核對直接入場|已核對的|尚未查到|名錄列|名錄時段|不同頁面|有出入|這裡採用|未計入可用館別|本頁先列/;
+for(const [id,p] of Object.entries(plans)){
+  assert.doesNotMatch([p.label,p.tip,p.entry].join(''),reviewText,id);
+}
+for(const r of guide.rooms){
+  const description=[r.name,r.hours,r.place,r.note,r.warning,r.features];
+  for(const m of Object.values(r.methods))description.push(m.rule,m.window);
+  assert.doesNotMatch(description.join(''),reviewText,r.code+' '+r.name);
+}
+for(const n of guide.pending)assert.doesNotMatch(n.status+n.reason,reviewText);
+assert.match(guide.pending.find(n=>n.code==='CDG'&&n.program==='dp').status,/暫停/);
+assert.match(find('TPE','pp','','Oriental')[0].room.warning,/清潔閉館/);
+assert.match(find('YUL','mc','','Air France')[0].room.warning,/15:30–18:30/);
+assert.match(find('AKJ','dcjp')[0].room.methods.dcjp.rule,/¥1,100/);
 for(const row of amexComparison) assert.doesNotMatch(row.slice(0,4).join(''),reviewText);
 for(const r of guide.amexNotices)assert.doesNotMatch(r.status+r.reason,reviewText);
 for(const {room} of find('','amexblack')){
@@ -396,8 +411,9 @@ for(const q of ['東方宇逸','Oriental Club Lounge']){
 for(const [area,operator,pp] of [['C','05:00–19:00','05:00–23:00'],['A1','07:00–19:00','05:00–21:00']]){
   const room=find('TPE','amexblack','',area)[0].room;
   assert.equal(room.hours,operator);
-  assert.equal(room.methods.pp.window,pp);
-  assert.ok(room.methods.pp.rule.includes(operator));
+  assert.equal(room.methods.pp.listedWindow,pp);
+  assert.equal(room.methods.pp.window,operator);
+  assert.match(room.methods.pp.rule,/2 小時.*未滿 2 歲免費/);
 }
 const plaza=find('','amexblack','','環亞').map(row=>row.room);
 assert.equal(plaza.length,20);

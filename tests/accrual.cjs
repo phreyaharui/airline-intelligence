@@ -252,7 +252,7 @@ run('showMemberBags=false');
   }
 }
 assert.ok(run('Object.values(serviceNotes).every(n=>n.summary.length===5&&n.access&&n.bagSources.length&&n.loungeSources.length&&[...n.bagSources,...n.loungeSources].every(([,url])=>new URL(url).protocol==="https:"))'));
-assert.ok(run('Object.keys(serviceNotes).every(id=>!["機場另購","航廈限制","尚待確認"].includes(serviceNotes[id].label)||!stationCodes(id).length)'));
+assert.ok(run('Object.keys(serviceNotes).every(id=>!["機場另購","航廈限制","入場資格請洽航空公司"].includes(serviceNotes[id].label)||!stationCodes(id).length)'));
 assert.match(run('bags(profileById.get("GJ"),false)').replaceAll('&nbsp;',' '),/超級經濟艙各 20 kg，公務艙 40 kg/);
 assert.match(run('bags(profileById.get("SL"),false)'),/依電子機票/);
 const airports = Array.from(run('airportCodes'));
@@ -311,6 +311,11 @@ const roomHTML = (id, code, kind) => run('roomList("' + id + '").filter(r=>r.cod
   '"&&(!"' + (kind || '') + '"||r.kind==="' + (kind || '') + '")).map(r=>roomCard(r,"' + id + '")).join("")');
 assert.equal((roomHTML('BR','TPE').match(/program=amexeva/g)||[]).length,3);
 assert.equal((roomHTML('BR','TPE').match(/program=amexblack/g)||[]).length,4);
+// The lounge directory shows passenger instructions, not editorial status notes.
+const loungeReview=/待確認|尚未查到|未確認|資格待核|已核對的|查核|未列免費攜伴名額|不預設免費攜伴/;
+assert.doesNotMatch(run('JSON.stringify(stationAdvisories)'),loungeReview);
+assert.doesNotMatch(run('JSON.stringify(Object.values(serviceNotes).map(n=>[n.label,n.access,n.guest]))'),loungeReview);
+assert.doesNotMatch(run('JSON.stringify(loungeGuide.records)'),loungeReview);
 const evaTpeCards=run('roomList("BR").filter(r=>r.code==="TPE").map(r=>[r.name,roomCard(r,"BR")])');
 for(const [name,markup] of evaTpeCards){
   assert.match(markup,/黑卡不限艙等/);
@@ -345,10 +350,10 @@ for(const id of ['JL','NH']){
 }
 // A notice alone must never be counted as an invitation to a named lounge.
 for(const [id,code,title] of [
- ['6E','LHR','Stretch+ 票價含入場'],['BT','AMS','暫停提供貴賓室'],['VJ','HIJ','整修暫停開放'],['VJ','DEL','航廈與指定館別待確認'],['VJ','KIX','國際線館別與樓層待確認'],
- ['5J','TPE','機場另購'],['VJ','TPE','指定館別待確認'],['VJ','TNN','未提供貴賓室'],
+ ['6E','LHR','Stretch+ 票價含入場'],['BT','AMS','暫停提供貴賓室'],['VJ','HIJ','整修暫停開放'],['VJ','DEL','報到航廈與入場邀請'],['VJ','KIX','國際線貴賓室位置'],
+ ['5J','TPE','機場另購'],['VJ','TPE','報到時詢問指定館別'],['VJ','TNN','未提供貴賓室'],
  ['NZ','HBA','整修暫停開放'],['SQ','DRW','暫停提供貴賓室'],['TR','SIN','機場另購'],
- ['FR','DUB','機場另購'],['RF','CJJ','入場資格待確認'],['GJ','HGH','現行資格待確認']
+ ['FR','DUB','機場另購'],['RF','CJJ','入場資格請洽航空公司'],['GJ','HGH','入場券與攜伴']
 ]){
  run('topic=2; section="all"; sel.value=""; selectedAirport=""');
  typeQuery(id+' '+code);
@@ -384,7 +389,7 @@ assert.ok(run('stationCodes("SC").includes("HND")&&stationCodes("HO").includes("
 for(const id of ['CA','MU','CI','VJ']){
  assert.equal(roomHTML(id,'HIJ'),'');
  assert.match(run('stationInfo("'+id+'","HIJ","2027-02-28").title'),/暫停開放/);
- assert.match(run('stationInfo("'+id+'","HIJ","2027-03-01").title'),/待確認/);
+ assert.match(run('stationInfo("'+id+'","HIJ","2027-03-01").title'),/整修後入場安排/);
 }
 assert.match(run('airportBody("CX","HKG")'),/寰宇堂商務館暫停開放/);
 assert.match(roomHTML('JL','TPE'),/第二航廈.*4 樓/);

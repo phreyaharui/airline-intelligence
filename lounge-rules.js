@@ -197,7 +197,7 @@ function buildLoungeSections(a){
   }
  }
  if(id==='HU'){
-  primary.note='金鵬俱樂部一般規定為白金卡可帶 2 位、金卡 1 位同行程旅客。桃園合約館未公布適用卡級及攜伴名額，請以海航當班邀請為準。';
+  primary.note='金鵬俱樂部一般規定為白金卡可帶 2 位、金卡 1 位同行程旅客。桃園合約館適用卡級及攜伴名額以海航當班邀請為準。';
   primary.sources=[['金鵬會員手冊 · 卡級通則','https://ffp.hnair.com/FFPClub/cn/jpjh/hysc/201809/P020260807583597344901.pdf#page=28']];
  }
  if(id==='JQ'){

@@ -57,7 +57,7 @@ const serviceNotes = {
    "依票種",
    "GO GO Promo 不含託運。GO GO 為 1 件 20 kg，Value GO 為 2 件合計 30 kg，Flex GO 為 2 件合計 40 kg。"
   ],
-  "access": "香港機場另有自費貴賓室，部分位於第一航廈。請先確認出境後可抵達的區域，再向館方預訂。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+  "access": "香港機場另有自費貴賓室，部分位於第一航廈。請先確認出境後可抵達的區域，再向館方預訂。 此為機場另售的付費服務。",
   "label": "機場另購",
   "bagSources": [
    [
@@ -274,8 +274,8 @@ const serviceNotes = {
    "依票種",
    "Ultra Lite 不含，Basic Lite 為 15 kg。此為通路資料，請核對訂位確認書。"
   ],
-  "label": "尚待確認",
-  "access": "尚未查到可依航空指定館別或免費入場的公開規定。桃園第一航廈服務電話 03-383-3519，清州站 +82 43-210-6521。",
+  "label": "入場資格請洽航空公司",
+  "access": "指定館別與免費入場資格請洽可依航空。桃園第一航廈服務電話 03-383-3519，清州站 +82 43-210-6521。",
   "warning": "通路參考，請核對訂位",
   "bagSources": [
    [
@@ -310,7 +310,7 @@ const serviceNotes = {
    "依電子機票",
    "部分台灣通路商品含 20 kg。一般機票請查票面免費託運額度，加購請查管理訂位。"
   ],
-  "access": "曼谷廊曼國際線第一航廈管制區有 Miracle Lounge、The Coral Executive Lounge。國內線第二航廈另設館別，不能跨區使用。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+  "access": "曼谷廊曼國際線第一航廈管制區有 Miracle Lounge、The Coral Executive Lounge。國內線第二航廈另設館別，不能跨區使用。 此為機場另售的付費服務。",
   "label": "機場另購",
   "warning": "通路參考，請核對訂位",
   "bagSources": [
@@ -372,7 +372,7 @@ const serviceNotes = {
    "20 kg",
    "Value Pack Lite 的泰國國內線為 15 kg，國際線為 20 kg。基本票不適用套裝額度。"
   ],
-  "access": "曼谷廊曼國際線第一航廈管制區有 Miracle Lounge、The Coral Executive Lounge。國內線第二航廈另設館別，不能跨區使用。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+  "access": "曼谷廊曼國際線第一航廈管制區有 Miracle Lounge、The Coral Executive Lounge。國內線第二航廈另設館別，不能跨區使用。 此為機場另售的付費服務。",
   "label": "機場另購",
   "bagSources": [
    [
@@ -430,7 +430,7 @@ const serviceNotes = {
    "20 kg",
    "Value Pack Lite 的菲律賓國內線為 15 kg，國際線為 20 kg。僅限已含套裝的訂位。"
   ],
-  "access": "菲亞洲航空公告馬尼拉國際線自 2026 年 3 月 29 日起移至第一航廈。出境旅客可另洽西側衛星廊 9 號登機門旁的 marhaba Lounge。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+  "access": "菲亞洲航空公告馬尼拉國際線自 2026 年 3 月 29 日起移至第一航廈。出境旅客可另洽西側衛星廊 9 號登機門旁的 marhaba Lounge。 此為機場另售的付費服務。",
   "label": "機場另購",
   "bagSources": [
    [
@@ -799,8 +799,8 @@ const serviceNotes = {
    "20 kg",
    "中國境內線經濟艙與超級經濟艙各 20 kg，公務艙 40 kg。依 2025 年 3 月 30 日生效的修訂表，特殊票種另查票面。"
   ],
-  "access": "長龍航空在杭州蕭山 T3 設有自營貴賓室。中國境內線公務艙及乘雲金卡有旅客使用紀錄，適用票種與攜伴名額尚待確認，請在報到時詢問能否領取入場券。",
-  "label": "杭州 T3 自營館 · 資格待核",
+  "access": "長龍航空在杭州蕭山 T3 設有自營貴賓室。搭乘中國境內線公務艙或持乘雲金卡的旅客，可在報到時向長龍航空詢問入場券及攜伴條件。",
+  "label": "杭州 T3 自營館 · 入場券與攜伴",
   "warning": "運送條款轉載，請核對票面",
   "bagSources": [
    [
@@ -851,7 +851,7 @@ const serviceNotes = {
    "依訂位",
    "通路列 Super Saver 不含託運，Value 15 kg、Flexi 25 kg。航線與銷售地有差異，請以確認信為準。"
   ],
-  "access": "若由吉隆坡第一航廈國際線出發，可另查 Contact Pier 的 Plaza Premium Lounge。請核對實際出發航廈。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+  "access": "若由吉隆坡第一航廈國際線出發，可另查 Contact Pier 的 Plaza Premium Lounge。請核對實際出發航廈。 此為機場另售的付費服務。",
   "label": "機場另購",
   "warning": "通路參考，請核對訂位",
   "bagSources": [
@@ -1321,7 +1321,7 @@ const serviceNotes = {
    "不含",
    "可單獨購買登機箱及託運，或選含行李的套裝。"
   ],
-  "access": "丹佛機場 A 登機區的 Capital One Lounge 列有單次付費入場方案，視當日容量及現場條件而定。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+  "access": "丹佛機場 A 登機區的 Capital One Lounge 列有單次付費入場方案，視當日容量及現場條件而定。 此為機場另售的付費服務。",
   "label": "機場另購",
   "bagSources": [
    [
@@ -1374,7 +1374,7 @@ const serviceNotes = {
    "另付費",
    "Basic、Standard 的第一件託運另收費，一般每件上限 23 kg。"
   ],
-  "access": "多倫多皮爾遜機場第三航廈的 Plaza Premium Lounge 有單次使用方案。應依國內、國際或美國出境區選館，不適用市區的 YTZ 機場。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+  "access": "多倫多皮爾遜機場第三航廈的 Plaza Premium Lounge 有單次使用方案。應依國內、國際或美國出境區選館，不適用市區的 YTZ 機場。 此為機場另售的付費服務。",
   "label": "機場另購",
   "bagSources": [
    [
@@ -1636,7 +1636,7 @@ const serviceNotes = {
    "15／23／30 kg",
    "Fly 15 kg、Fly Flex 23 kg、Fly Flex + 30 kg。奧克尼群島島際航班另計。"
   ],
-  "access": "洛根航空表示在格拉斯哥沒有自營館。另有機場 UpperDeck Lounge，須獨立確認入場與付費方式，機票本身不保證入場。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+  "access": "洛根航空表示在格拉斯哥沒有自營館。另有機場 UpperDeck Lounge，須獨立確認入場與付費方式，機票本身不保證入場。 此為機場另售的付費服務。",
   "label": "機場另購",
   "bagSources": [
    [

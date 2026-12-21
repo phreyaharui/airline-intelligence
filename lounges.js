@@ -5776,7 +5776,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T1 · 國內線",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -5789,7 +5789,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T2 · 國際線",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -5801,7 +5801,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T1 · 國內線",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -5814,7 +5814,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T1 · 國內線 E 廳",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -5827,7 +5827,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T2 · 國際線",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -5840,7 +5840,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T1 · 國內線",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -5852,7 +5852,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T2 · 國際線",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -5864,7 +5864,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T1 · 國內線",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -5877,7 +5877,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T2 · 國際線",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -5890,7 +5890,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T2 · 國際線",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -5903,7 +5903,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T2 · 國際線",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -5916,7 +5916,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "國內線、國際線各依出發區域使用",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -5928,7 +5928,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "國內線、國際線各依出發區域使用",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -5940,7 +5940,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T2 · 國際線衛星大樓安檢後 2 樓",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -5954,7 +5954,7 @@ const loungeGuide = {
      "kind": "夥伴",
      "area": "國際線 3 樓 · 4 號登機門附近",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -5967,7 +5967,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "出境區 2 樓 · G 登機區",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -5979,7 +5979,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "出境區 2 樓",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -5991,7 +5991,7 @@ const loungeGuide = {
      "kind": "夥伴",
      "area": "4 樓 · 77 號登機門附近",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -6003,7 +6003,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "國際線出境區",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -6015,7 +6015,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "國際線出境區",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -6027,7 +6027,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "國際線 3 樓 · 分館依當日邀請",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -6040,7 +6040,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "國際線 3 樓 · 分館依當日邀請",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -6053,7 +6053,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T1 · 管制區東廊 2 號登機門旁",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -6066,7 +6066,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T2 · 20 號登機門對面搭電梯至 1 樓",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -6085,7 +6085,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T2 · 國際線出境 3 樓 L3-174",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -6098,7 +6098,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "出境登機區附近",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584
@@ -6110,7 +6110,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T1 · 國際線",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -6124,7 +6124,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "2 樓夾層 · 出境查驗與安檢後",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -6138,7 +6138,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "國際航廈 3 樓 · 77 號登機門附近",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -6152,7 +6152,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T2 · 國際線安檢後",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -6166,7 +6166,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T1 · 50 號登機門附近",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -6180,7 +6180,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T1 · 54 號登機門附近",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -6194,7 +6194,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "國際線出境區",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -6207,7 +6207,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "出境 1 樓",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -6220,7 +6220,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T3 · 國際線",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -6234,7 +6234,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "出境區夾層",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -6247,7 +6247,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "T2 · 國際線",
      "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "不預設免費攜伴。同行者請另核對票種及當班邀請。",
+     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
      "links": [
       468,
       584,
@@ -17905,7 +17905,7 @@ const loungeGuide = {
      "name": "澳門航空貴賓室",
      "kind": "自營",
      "access": "商務艙可用澳門航空自營館，會員及其他票種請核對當班邀請。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       409
      ]
@@ -17921,7 +17921,7 @@ const loungeGuide = {
      "name": "遨堂 Club Autus",
      "kind": "自營",
      "access": "港航商務艙（不含非自願升等）、金鵬俱樂部白金、金、銀卡旅客可用。須持當日登機證。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       410,
       12
@@ -17938,7 +17938,7 @@ const loungeGuide = {
      "name": "國內線共用貴賓室 Common Lounge",
      "kind": "夥伴",
      "access": "須以同一張機票銜接日航國際線與捷星日本執飛的 JL 共掛國內線。一般 GK 自售票不適用。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       411,
       450,
@@ -17961,7 +17961,7 @@ const loungeGuide = {
      "name": "國內線共用貴賓室 Common Lounge",
      "kind": "夥伴",
      "access": "須以同一張機票銜接日航國際線與捷星日本執飛的 JL 共掛國內線。一般 GK 自售票不適用。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       411,
       450,
@@ -17984,7 +17984,7 @@ const loungeGuide = {
      "name": "Sakura Lounge 櫻花貴賓室",
      "kind": "夥伴",
      "access": "須以同一張機票銜接日航國際線與捷星日本執飛的 JL 共掛國內線。一般 GK 自售票不適用。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       411,
       450,
@@ -18007,7 +18007,7 @@ const loungeGuide = {
      "name": "Sakura Lounge 櫻花貴賓室",
      "kind": "夥伴",
      "access": "須以同一張機票銜接日航國際線與捷星日本執飛的 JL 共掛國內線。一般 GK 自售票不適用。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       411,
       450,
@@ -18030,7 +18030,7 @@ const loungeGuide = {
      "name": "Sakura Lounge 櫻花貴賓室",
      "kind": "夥伴",
      "access": "須以同一張機票銜接日航國際線與捷星日本執飛的 JL 共掛國內線。一般 GK 自售票不適用。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       411,
       450,
@@ -18053,7 +18053,7 @@ const loungeGuide = {
      "name": "Sakura Lounge 櫻花貴賓室",
      "kind": "夥伴",
      "access": "須以同一張機票銜接日航國際線與捷星日本執飛的 JL 共掛國內線。一般 GK 自售票不適用。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       411,
       450,
@@ -18076,7 +18076,7 @@ const loungeGuide = {
      "name": "Sakura Lounge 櫻花貴賓室",
      "kind": "夥伴",
      "access": "須以同一張機票銜接日航國際線與捷星日本執飛的 JL 共掛國內線。一般 GK 自售票不適用。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       411,
       450,
@@ -18104,7 +18104,7 @@ const loungeGuide = {
      "name": "AIRPORT LOUNGE／POWER LOUNGE",
      "kind": "合約",
      "access": "VEGA 會員搭星悅航空國內線出發，可使用羽田第一航廈指定館。第二航廈僅限符合轉機條件的旅客，不含 POWER LOUNGE PREMIUM。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       412
      ]
@@ -18120,7 +18120,7 @@ const loungeGuide = {
      "name": "中華航空貴賓室（梅苑）",
      "kind": "夥伴",
      "access": "桃園與那霸間的豪華經濟艙可使用出發地指定館。當日在機場升等不適用，經濟艙須另具會員等資格。",
-     "guest": "同行者請另核對資格，未確認免費攜伴名額。",
+     "guest": "同行者須另向航空公司查詢免費攜伴資格。",
      "links": [
       413,
       460,
@@ -18133,7 +18133,7 @@ const loungeGuide = {
      "name": "Lounge 琉輪",
      "kind": "合約",
      "access": "桃園與那霸間的豪華經濟艙可使用出發地指定館。當日在機場升等不適用，經濟艙須另具會員等資格。",
-     "guest": "同行者請另核對資格，未確認免費攜伴名額。",
+     "guest": "同行者須另向航空公司查詢免費攜伴資格。",
      "links": [
       413
      ]
@@ -18149,7 +18149,7 @@ const loungeGuide = {
      "name": "Air Busan Lounge",
      "kind": "自營",
      "access": "釜山出發國際線 Premium 或 Smart Up 套餐含入場，其他旅客可查詢付費加購。當日須出示登機證。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       414,
       415
@@ -18193,7 +18193,7 @@ const loungeGuide = {
      "name": "Sky Lounge",
      "kind": "自營",
      "access": "商務艙和 Royal Skies 金卡可用指定館。銀卡的免費禮遇限汶萊機場 Sky Lounge。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       417,
       418
@@ -18210,7 +18210,7 @@ const loungeGuide = {
      "name": "Plaza Premium Lounge 環亞機場貴賓室",
      "kind": "付費",
      "access": "國際線可加購指定貴賓室，航司訂位頁依出發站報價。台灣出發的經濟艙票價表亦列為付費服務。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       419,
       420
@@ -18222,7 +18222,7 @@ const loungeGuide = {
      "name": "Sun Executive Lounge",
      "kind": "付費",
      "access": "國際線可加購指定貴賓室，航司訂位頁依出發站報價。台灣出發的經濟艙票價表亦列為付費服務。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       419,
       420
@@ -18234,7 +18234,7 @@ const loungeGuide = {
      "name": "SH Premium Lounge HAN 2",
      "kind": "付費",
      "access": "國際線可加購指定貴賓室，航司訂位頁依出發站報價。台灣出發的經濟艙票價表亦列為付費服務。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       419,
       420
@@ -18246,7 +18246,7 @@ const loungeGuide = {
      "name": "Jasmine、Hala 或 Apricot",
      "kind": "付費",
      "access": "國際線可加購指定貴賓室，航司訂位頁依出發站報價。台灣出發的經濟艙票價表亦列為付費服務。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       419,
       420
@@ -18258,7 +18258,7 @@ const loungeGuide = {
      "name": "oneworld Lounge",
      "kind": "付費",
      "access": "國際線可加購指定貴賓室，航司訂位頁依出發站報價。台灣出發的經濟艙票價表亦列為付費服務。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       419,
       420
@@ -18270,7 +18270,7 @@ const loungeGuide = {
      "name": "Plaza Premium Lounge",
      "kind": "付費",
      "access": "國際線可加購指定貴賓室，航司訂位頁依出發站報價。台灣出發的經濟艙票價表亦列為付費服務。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       419,
       420
@@ -18282,7 +18282,7 @@ const loungeGuide = {
      "name": "SATS Lounge",
      "kind": "付費",
      "access": "國際線可加購指定貴賓室，航司訂位頁依出發站報價。台灣出發的經濟艙票價表亦列為付費服務。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       419,
       420
@@ -18294,7 +18294,7 @@ const loungeGuide = {
      "name": "Coral Finest Business Class Lounge",
      "kind": "付費",
      "access": "國際線可加購指定貴賓室，航司訂位頁依出發站報價。台灣出發的經濟艙票價表亦列為付費服務。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       419,
       420
@@ -18306,7 +18306,7 @@ const loungeGuide = {
      "name": "International First Class and Business Class Lounge",
      "kind": "付費",
      "access": "國際線可加購指定貴賓室，航司訂位頁依出發站報價。台灣出發的經濟艙票價表亦列為付費服務。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       419,
       420
@@ -18318,7 +18318,7 @@ const loungeGuide = {
      "name": "Travel Club Lounge",
      "kind": "付費",
      "access": "國際線可加購指定貴賓室，航司訂位頁依出發站報價。台灣出發的經濟艙票價表亦列為付費服務。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       419,
       420
@@ -18330,7 +18330,7 @@ const loungeGuide = {
      "name": "China Eastern Airlines Lounge",
      "kind": "付費",
      "access": "國際線可加購指定貴賓室，航司訂位頁依出發站報價。台灣出發的經濟艙票價表亦列為付費服務。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       419,
       420
@@ -18342,7 +18342,7 @@ const loungeGuide = {
      "name": "Adani Silver Lounge",
      "kind": "付費",
      "access": "國際線可加購指定貴賓室，航司訂位頁依出發站報價。台灣出發的經濟艙票價表亦列為付費服務。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       419,
       420
@@ -18359,7 +18359,7 @@ const loungeGuide = {
      "name": "春秋航空付費貴賓室服務",
      "kind": "付費",
      "access": "可加購指定機場貴賓室。上海浦東、石家莊、重慶等列在服務範圍，請核對出發航廈及實際銷售館別。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       421,
       422
@@ -18376,7 +18376,7 @@ const loungeGuide = {
      "name": "The Shanyraq",
      "kind": "自營",
      "access": "商務艙、Nomad Club 鑽石及金卡可使用指定 Shanyraq 貴賓室。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       423,
       424
@@ -18393,7 +18393,7 @@ const loungeGuide = {
      "name": "Nok Air Lounge",
      "kind": "自營",
      "access": "Nok Max 登機證持有人及符合資格的 Nok Fan Club 會員可用。Nok Smile 會員每年 1 次，請核對會員紀錄。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       425
      ]
@@ -18409,7 +18409,7 @@ const loungeGuide = {
      "name": "Aer Lingus Lounge",
      "kind": "自營",
      "access": "AerClub 銀卡、白金卡及 Concierge 會員須出示有效電子會員卡並符合航班及館別條件。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       426,
       427
@@ -18421,7 +18421,7 @@ const loungeGuide = {
      "name": "Aer Lingus Lounge",
      "kind": "自營",
      "access": "AerClub 銀卡、白金卡及 Concierge 會員須出示有效電子會員卡並符合航班及館別條件。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       426,
       427
@@ -18438,7 +18438,7 @@ const loungeGuide = {
      "name": "Icelandair Saga Lounge",
      "kind": "自營",
      "access": "Saga Premium 旅客在 KEF 仍有入場資格。2025 年 4 月起部分外站禮遇調整，不可將此規則套用全部外站。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       428,
       429
@@ -18455,7 +18455,7 @@ const loungeGuide = {
      "name": "Lufthansa Lounge",
      "kind": "夥伴",
      "access": "商務艙可在指定機場使用合作館。法蘭克福列有漢莎航空館及 Luxx Lounge，請核對航班當日開放區域。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       430,
       431
@@ -18467,7 +18467,7 @@ const loungeGuide = {
      "name": "Luxx Lounge",
      "kind": "合約",
      "access": "商務艙可在指定機場使用合作館。法蘭克福列有漢莎航空館及 Luxx Lounge，請核對航班當日開放區域。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       430,
       431
@@ -18484,7 +18484,7 @@ const loungeGuide = {
      "name": "The Pearl Lounge（整修期間替代館）",
      "kind": "合約",
      "access": "機場公告自 2026 年 10 月 7 日起整修 Falcon Gold Lounge，原入場資格不變，期間改用 The Pearl Lounge。請向櫃檯確認是否恢復原館。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       432,
       433
@@ -18496,7 +18496,7 @@ const loungeGuide = {
      "name": "Falcon Gold Lounge",
      "kind": "自營",
      "access": "海灣航空列有 Falcon Gold Lounge，請依票種、會籍及當日邀請確認資格。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       432,
       433
@@ -18508,7 +18508,7 @@ const loungeGuide = {
      "name": "Falcon Gold Lounge",
      "kind": "自營",
      "access": "海灣航空列有 Falcon Gold Lounge，請依票種、會籍及當日邀請確認資格。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       432,
       433
@@ -18525,7 +18525,7 @@ const loungeGuide = {
      "name": "Bayan Lounge",
      "kind": "自營",
      "access": "持頭等或商務艙票的旅客可使用科威特機場 Bayan Lounge。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       434
      ]
@@ -18541,7 +18541,7 @@ const loungeGuide = {
      "name": "flydubai Business Class Lounge",
      "kind": "自營",
      "access": "搭乘 flydubai 從杜拜第二航廈出發的商務艙、Emirates Skywards 白金與金卡會員可入場。經濟艙金卡旅客仍需回指定登機門。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       435
      ]
@@ -18584,7 +18584,7 @@ const loungeGuide = {
      "name": "WestJet Elevation Lounge",
      "kind": "自營",
      "access": "WestJet Rewards 白金與金卡依會籍享免費入場。銀卡與 Teal 會員要持有效使用券。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       437
      ]
@@ -18600,7 +18600,7 @@ const loungeGuide = {
      "name": "LATAM Lounge",
      "kind": "自營",
      "access": "聖地牙哥國際線出發，依艙等、LATAM Pass 身分或付費資格分配館別，各區入場條件不同。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       438,
       439
@@ -18644,7 +18644,7 @@ const loungeGuide = {
      "name": "Azul Lounge",
      "kind": "自營",
      "access": "坎皮納斯機場列有 Azul 貴賓室，依航班、會員或合作方案核對入場資格。另有付費通行證。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       441
      ]
@@ -18660,7 +18660,7 @@ const loungeGuide = {
      "name": "Virgin Australia Lounge",
      "kind": "自營",
      "access": "布里斯本國內線館依商務艙、合格 Velocity 會員等身分開放，國際線轉機另核對。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       442,
       443
@@ -18677,7 +18677,7 @@ const loungeGuide = {
      "name": "Air Tahiti Nui Lounge",
      "kind": "自營",
      "access": "在大溪地法阿機場或指定外站可購 Lounge Pass，票券依出發機場適用。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       444
      ]
@@ -18693,7 +18693,7 @@ const loungeGuide = {
      "name": "Hibiscus Lounge",
      "kind": "自營",
      "access": "可預購努美阿 Hibiscus Lounge 或指定合作館的入場服務，須視容量而定。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       445,
       446
@@ -18710,7 +18710,7 @@ const loungeGuide = {
      "name": "Amédée Maingard Lounge",
      "kind": "自營",
      "access": "商務艙旅客及 Kestrelflyer 金卡會員可免費入場。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       447
      ]
@@ -18726,7 +18726,7 @@ const loungeGuide = {
      "name": "SLOW Lounge",
      "kind": "合約",
      "access": "指定國內及區域航線的商務艙 C、J、Z、D、全額經濟艙 Y 或符合條件的 Skybucks Emerald 會員適用，尖峰時段受限。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       448
      ]
@@ -18737,7 +18737,7 @@ const loungeGuide = {
      "name": "SLOW Lounge",
      "kind": "合約",
      "access": "指定國內及區域航線的商務艙 C、J、Z、D、全額經濟艙 Y 或符合條件的 Skybucks Emerald 會員適用，尖峰時段受限。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       448
      ]
@@ -18748,7 +18748,7 @@ const loungeGuide = {
      "name": "SLOW Lounge",
      "kind": "合約",
      "access": "指定國內及區域航線的商務艙 C、J、Z、D、全額經濟艙 Y 或符合條件的 Skybucks Emerald 會員適用，尖峰時段受限。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       448
      ]
@@ -18764,7 +18764,7 @@ const loungeGuide = {
      "name": "Dream Lounge",
      "kind": "自營",
      "access": "盧安達航空班機商務艙旅客可用機場 Dream Lounge。亦可向接待櫃檯洽詢付費入場，視容量而定。",
-     "guest": "名額待確認，同行者請另核對資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       449
      ]
@@ -19052,7 +19052,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "安檢後 · 轉機中心旁，往 C 登機門方向",
      "access": "持當日 airBaltic 機票並搭乘該公司自營航班的商務艙旅客或 airBaltic Club VIP 會員。每次最多 3 小時。",
-     "guest": "未列免費攜伴名額，同行者請另確認資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       608,
       609,
@@ -19067,7 +19067,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "機場單一航廈",
      "access": "持當日 airBaltic 機票並搭乘該公司自營航班的商務艙旅客或 airBaltic Club VIP 會員。每次最多 3 小時。",
-     "guest": "未列免費攜伴名額，同行者請另確認資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       608
      ]
@@ -19078,7 +19078,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "主航廈",
      "access": "持當日 airBaltic 機票並搭乘該公司自營航班的商務艙旅客或 airBaltic Club VIP 會員。每次最多 3 小時。",
-     "guest": "未列免費攜伴名額，同行者請另確認資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       608
      ]
@@ -19089,7 +19089,7 @@ const loungeGuide = {
      "kind": "合約",
      "area": "登機區 1 樓",
      "access": "持當日 airBaltic 機票並搭乘該公司自營航班的商務艙旅客或 airBaltic Club VIP 會員。每次最多 3 小時。",
-     "guest": "未列免費攜伴名額，同行者請另確認資格。",
+     "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       608
      ]
@@ -19110,8 +19110,8 @@ const loungeGuide = {
   },
   "VJ": {
    "TPE": {
-    "title": "指定館別待確認",
-    "text": "越捷列出 Tiger Lounge（3 樓 C 區），台灣售票通路則列第一航廈環亞貴賓室。越捷在第一航廈報到，請持 SkyBoss 等合格機票向櫃檯確認當班館別。",
+    "title": "報到時詢問指定館別",
+    "text": "持 SkyBoss 等合格機票的旅客，請在第一航廈越捷報到櫃檯詢問當班指定館別，再依邀請前往。",
     "links": [
      486,
      467,
@@ -19144,8 +19144,8 @@ const loungeGuide = {
      468
     ],
     "through": "2027-02-28",
-    "afterTitle": "Maple Lounge 復業狀態待確認",
-    "afterText": "原公告的整修期間已結束，請先確認館方復業公告及當班邀請。"
+    "afterTitle": "Maple Lounge 整修後入場安排",
+    "afterText": "整修後的開放日期依館方公告，當班入場安排請洽航空公司。"
    },
    "XIY": {
     "title": "未提供貴賓室",
@@ -19162,24 +19162,24 @@ const loungeGuide = {
     ]
    },
    "DEL": {
-    "title": "航廈與指定館別待確認",
-    "text": "越捷的貴賓室名單列出第一航廈 Encalm，航廈表則列出第三航廈。請依機票前往報到，並向櫃檯確認本班指定館別。",
+    "title": "報到航廈與入場邀請",
+    "text": "請到機票所列航廈的越捷櫃檯報到，再依當班邀請前往指定貴賓室。",
     "links": [
      583,
      468
     ]
    },
    "KIX": {
-    "title": "國際線館別與樓層待確認",
-    "text": "越捷資料列出 2 樓 Kansai Lounge，但機場將國際線 KIX Lounge Kansai 列在第一航廈 3 樓，另有同名相近的國內線館。請按越捷當班邀請前往。",
+    "title": "國際線貴賓室位置",
+    "text": "國際線 KIX Lounge Kansai 位於第一航廈 3 樓，國內線另有名稱相近的館別。請依越捷當班邀請前往。",
     "links": [
      468,
      99
     ]
    },
    "HKG": {
-    "title": "環亞指定館別待確認",
-    "text": "越捷列出 1 號登機門附近的環亞貴賓室，館方在此處列名為 Plaza Premium First。未確認該票種能使用 First 館，請於報到時核對邀請。",
+    "title": "環亞貴賓室入場邀請",
+    "text": "1 號登機門附近為 Plaza Premium First。入場前請查看越捷當班邀請是否涵蓋 First 館。",
     "links": [
      468,
      585
@@ -19188,8 +19188,8 @@ const loungeGuide = {
   },
   "RF": {
    "TPE": {
-    "title": "入場資格待確認",
-    "text": "桃園第一航廈 3 樓由熊航服務代理，機場服務電話 03-383-3519。尚未查到可依航空提供指定館別或免費入場的公開規定。",
+    "title": "入場資格請洽航空公司",
+    "text": "桃園第一航廈 3 樓由熊航服務代理，機場服務電話 03-383-3519。指定館別與免費入場資格請洽可依航空。",
     "links": [
      506,
      508,
@@ -19197,8 +19197,8 @@ const loungeGuide = {
     ]
    },
    "CJJ": {
-    "title": "入場資格待確認",
-    "text": "清州機場公布的可依航空櫃檯電話為 +82 43-210-6521。尚未查到指定館別及入場資格，請在出發前向航空公司確認。",
+    "title": "入場資格請洽航空公司",
+    "text": "清州機場公布的可依航空櫃檯電話為 +82 43-210-6521。指定館別及入場資格請洽當班航空公司。",
     "links": [
      507,
      470
@@ -19207,8 +19207,8 @@ const loungeGuide = {
   },
   "GJ": {
    "HGH": {
-    "title": "T3 自營館 · 現行資格待確認",
-    "text": "長龍航空在杭州蕭山 T3 設有自營貴賓室。中國境內線公務艙及乘雲金卡有旅客使用紀錄，適用票種與攜伴名額尚待確認，請在報到時詢問能否領取入場券。",
+    "title": "T3 自營館 · 入場券與攜伴",
+    "text": "長龍航空在杭州蕭山 T3 設有自營貴賓室。搭乘中國境內線公務艙或持乘雲金卡的旅客，可在報到時向長龍航空詢問入場券及攜伴條件。",
     "links": [
      471,
      509,
@@ -19268,7 +19268,7 @@ const loungeGuide = {
   "F9": {
    "DEN": {
     "title": "機場另購",
-    "text": "丹佛機場 A 登機區的 Capital One Lounge 列有單次付費入場方案，視當日容量及現場條件而定。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+    "text": "丹佛機場 A 登機區的 Capital One Lounge 列有單次付費入場方案，視當日容量及現場條件而定。 此為機場另售的付費服務。",
     "links": [
      489
     ]
@@ -19277,7 +19277,7 @@ const loungeGuide = {
   "FD": {
    "DMK": {
     "title": "機場另購",
-    "text": "曼谷廊曼國際線第一航廈管制區有 Miracle Lounge、The Coral Executive Lounge。國內線第二航廈另設館別，不能跨區使用。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+    "text": "曼谷廊曼國際線第一航廈管制區有 Miracle Lounge、The Coral Executive Lounge。國內線第二航廈另設館別，不能跨區使用。 此為機場另售的付費服務。",
     "links": [
      490,
      491
@@ -19287,7 +19287,7 @@ const loungeGuide = {
   "HB": {
    "HKG": {
     "title": "機場另購",
-    "text": "香港機場另有自費貴賓室，部分位於第一航廈。請先確認出境後可抵達的區域，再向館方預訂。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+    "text": "香港機場另有自費貴賓室，部分位於第一航廈。請先確認出境後可抵達的區域，再向館方預訂。 此為機場另售的付費服務。",
     "links": [
      492
     ]
@@ -19296,7 +19296,7 @@ const loungeGuide = {
   "LM": {
    "GLA": {
     "title": "機場另購",
-    "text": "洛根航空表示在格拉斯哥沒有自營館。另有機場 UpperDeck Lounge，須獨立確認入場與付費方式，機票本身不保證入場。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+    "text": "洛根航空表示在格拉斯哥沒有自營館。另有機場 UpperDeck Lounge，須獨立確認入場與付費方式，機票本身不保證入場。 此為機場另售的付費服務。",
     "links": [
      493
     ]
@@ -19305,7 +19305,7 @@ const loungeGuide = {
   "OD": {
    "KUL": {
     "title": "機場另購",
-    "text": "若由吉隆坡第一航廈國際線出發，可另查 Contact Pier 的 Plaza Premium Lounge。請核對實際出發航廈。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+    "text": "若由吉隆坡第一航廈國際線出發，可另查 Contact Pier 的 Plaza Premium Lounge。請核對實際出發航廈。 此為機場另售的付費服務。",
     "links": [
      494
     ]
@@ -19314,7 +19314,7 @@ const loungeGuide = {
   "PD": {
    "YYZ": {
     "title": "機場另購",
-    "text": "多倫多皮爾遜機場第三航廈的 Plaza Premium Lounge 有單次使用方案。應依國內、國際或美國出境區選館，不適用市區的 YTZ 機場。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+    "text": "多倫多皮爾遜機場第三航廈的 Plaza Premium Lounge 有單次使用方案。應依國內、國際或美國出境區選館，不適用市區的 YTZ 機場。 此為機場另售的付費服務。",
     "links": [
      495,
      496
@@ -19324,7 +19324,7 @@ const loungeGuide = {
   "SL": {
    "DMK": {
     "title": "機場另購",
-    "text": "曼谷廊曼國際線第一航廈管制區有 Miracle Lounge、The Coral Executive Lounge。國內線第二航廈另設館別，不能跨區使用。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+    "text": "曼谷廊曼國際線第一航廈管制區有 Miracle Lounge、The Coral Executive Lounge。國內線第二航廈另設館別，不能跨區使用。 此為機場另售的付費服務。",
     "links": [
      490,
      491
@@ -19354,7 +19354,7 @@ const loungeGuide = {
   "Z2": {
    "MNL": {
     "title": "機場另購",
-    "text": "菲亞洲航空公告馬尼拉國際線自 2026 年 3 月 29 日起移至第一航廈。出境旅客可另洽西側衛星廊 9 號登機門旁的 marhaba Lounge。 這是機場另售的服務，未確認有航空公司提供的免費入場權益。",
+    "text": "菲亞洲航空公告馬尼拉國際線自 2026 年 3 月 29 日起移至第一航廈。出境旅客可另洽西側衛星廊 9 號登機門旁的 marhaba Lounge。 此為機場另售的付費服務。",
     "links": [
      500,
      501
@@ -19402,8 +19402,8 @@ const loungeGuide = {
      518
     ],
     "through": "2027-02-28",
-    "afterTitle": "Maple Lounge 復業狀態待確認",
-    "afterText": "原公告的整修期間已結束，請先確認館方復業公告及當班邀請。"
+    "afterTitle": "Maple Lounge 整修後入場安排",
+    "afterText": "整修後的開放日期依館方公告，當班入場安排請洽航空公司。"
    }
   },
   "CA": {
@@ -19414,8 +19414,8 @@ const loungeGuide = {
      518
     ],
     "through": "2027-02-28",
-    "afterTitle": "Maple Lounge 復業狀態待確認",
-    "afterText": "原公告的整修期間已結束，請先確認館方復業公告及當班邀請。"
+    "afterTitle": "Maple Lounge 整修後入場安排",
+    "afterText": "整修後的開放日期依館方公告，當班入場安排請洽航空公司。"
    }
   },
   "MU": {
@@ -19426,8 +19426,8 @@ const loungeGuide = {
      518
     ],
     "through": "2027-02-28",
-    "afterTitle": "Maple Lounge 復業狀態待確認",
-    "afterText": "原公告的整修期間已結束，請先確認館方復業公告及當班邀請。"
+    "afterTitle": "Maple Lounge 整修後入場安排",
+    "afterText": "整修後的開放日期依館方公告，當班入場安排請洽航空公司。"
    }
   },
   "TG": {
@@ -19467,35 +19467,35 @@ const loungeGuide = {
   },
   "6E": {
    "IST": {
-    "title": "Stretch+ 票價含入場，館別待確認",
+    "title": "Stretch+ 票價含入場",
     "text": "IndiGo 的國際線票價表列此站適用 Stretch+ 免費入場，Stretch 未含此項。指定館別、航廈及攜伴請於報到時確認。",
     "links": [
      613
     ]
    },
    "MAN": {
-    "title": "Stretch+ 票價含入場，館別待確認",
+    "title": "Stretch+ 票價含入場",
     "text": "IndiGo 的國際線票價表列此站適用 Stretch+ 免費入場，Stretch 未含此項。指定館別、航廈及攜伴請於報到時確認。",
     "links": [
      613
     ]
    },
    "AMS": {
-    "title": "Stretch+ 票價含入場，館別待確認",
+    "title": "Stretch+ 票價含入場",
     "text": "IndiGo 的國際線票價表列此站適用 Stretch+ 免費入場，Stretch 未含此項。指定館別、航廈及攜伴請於報到時確認。",
     "links": [
      613
     ]
    },
    "ATH": {
-    "title": "Stretch+ 票價含入場，館別待確認",
+    "title": "Stretch+ 票價含入場",
     "text": "IndiGo 的國際線票價表列此站適用 Stretch+ 免費入場，Stretch 未含此項。指定館別、航廈及攜伴請於報到時確認。",
     "links": [
      613
     ]
    },
    "LHR": {
-    "title": "Stretch+ 票價含入場，館別待確認",
+    "title": "Stretch+ 票價含入場",
     "text": "IndiGo 的國際線票價表列此站適用 Stretch+ 免費入場，Stretch 未含此項。指定館別、航廈及攜伴請於報到時確認。",
     "links": [
      613
