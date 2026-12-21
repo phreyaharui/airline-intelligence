@@ -4284,7 +4284,7 @@ const travel = {
         "https://www.egyptair.com/en/Pages/EconomyFlex.aspx"
       ]
     ],
-    "venue": "埃及航空 · 指定貴賓室",
+    "venue": "開羅 · 依出發航廈及登機區分館",
     "loungeRows": [
       [
         "星空聯盟金卡",
@@ -4308,10 +4308,11 @@ const travel = {
         "https://www.egyptair.com/en/Pages/EconomyFlex.aspx"
       ],
       [
-        "貴賓室",
-        "https://www.egyptair.com/de/fly/lounges/Seiten/default.aspx"
+        "埃及航空各館",
+        "https://www.egyptair.com/en/fly/lounges/Pages/default.aspx"
       ]
-    ]
+    ],
+    "loungeNote": "T3 分國際線與國內線。T2 出發及季節性航廈分別使用指定 CAC 館及 Loloa 館。"
   },
   "ET": {
     "scope": "國際線經濟艙常見額度",
@@ -4423,7 +4424,8 @@ const travel = {
         "各館入場資格",
         "https://www.ethiopianairlines.com/services/services-at-the-airport/lounges-at-addis-ababa"
       ]
-    ]
+    ],
+    "loungeNote": "阿迪斯阿貝巴 T2 自預計起飛前 5 小時開放入場。憑商務艙使用 Cloud Nine 時須出示本站出發的商務艙登機證。"
   },
   "AZ": {
     "scope": "歐洲線經濟艙",
@@ -4900,17 +4902,32 @@ const travel = {
         "https://www.flysaa.com/en/manage-fly/baggage/checked-baggage"
       ]
     ],
-    "venue": "約翰尼斯堡 O.R. 坦博機場國際出發區 · SAA Premium Lounge",
+    "venue": "南非航空 · The Lounge 出發館及國際抵達館",
     "loungeRows": [
       [
-        "星空聯盟金卡",
-        "同行者須同搭星空聯盟航班",
-        "1 人"
+        "自營商務艙",
+        "Premium 出發館，或約翰尼斯堡自營國際線抵達館",
+        "限本人"
       ],
       [
-        "南非航空自營商務艙",
-        "憑艙等入場",
+        "Voyager 銀卡",
+        "Premium 出發館，國際線限自營航班",
         "限本人"
+      ],
+      [
+        "Voyager 金卡",
+        "Premium 出發館",
+        "1 人，抵達館限本人"
+      ],
+      [
+        "Voyager 白金卡、終身白金卡",
+        "指定 Premium 及 Platinum 出發館",
+        "白金 2 人、終身白金 3 人，抵達館限 1 人"
+      ],
+      [
+        "星空聯盟金卡",
+        "指定 Premium 出發館，須搭乘星盟航班",
+        "同班機 1 人"
       ]
     ],
     "loungeSources": [
@@ -4918,7 +4935,8 @@ const travel = {
         "各館入場與攜伴人數",
         "https://www.flysaa.com/manage-fly/before-flying/at-the-airport/lounges"
       ]
-    ]
+    ],
+    "loungeNote": "約翰尼斯堡國際抵達館的航空公司資格限南非航空自營抵達航班。"
   },
   "LX": {
     "scope": "歐洲線經濟艙",
@@ -5846,17 +5864,22 @@ const travel = {
         "https://www.kenya-airways.com/en-us/plan/baggage-information/baggage-allowance/"
       ]
     ],
-    "venue": "奈洛比 · Pride、Simba、Asante",
+    "venue": "奈洛比 · Pride、Simba、Asante、Msafiri",
     "loungeRows": [
       [
-        "肯亞航空商務艙",
-        "憑艙等入場",
-        "未列明"
+        "肯亞航空商務艙或合格 Elite Plus 會員",
+        "國際線指定館",
+        "依會籍及當日航班"
       ],
       [
-        "經濟艙付費入場",
-        "依停留時間計費，前 3 小時每人 40 美元，3 至 6 小時 75 美元",
-        "逐人付費，2 至 12 歲半價"
+        "國際線付費入場",
+        "前 3 小時 40 美元，3–6 小時 75 美元，6–9 小時 110 美元，9–12 小時 140 美元",
+        "2–12 歲半價，未滿 2 歲免費"
+      ],
+      [
+        "Msafiri 國內線付費入場",
+        "T1D，前 3 小時 25 美元，Elite Plus 邀請優惠 10 美元",
+        "2–12 歲 10 美元，未滿 2 歲免費"
       ]
     ],
     "loungeSources": [

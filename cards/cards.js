@@ -240,13 +240,14 @@ function roomMatches(guide,room,words,id){
       return terms.some(part=>non?/非申根|nonschengen/.test(part):/申根|schengen/.test(part.replace(/非申根|nonschengen/g,'')));
     }
     // Match the accessible departure zone, not a warning directing travellers elsewhere.
-    if(room.departureZones){
-      if(/^(赴美線?|美國線|美國預先清關|transborder|us|美國航線)$/.test(word))return room.departureZones.includes('us');
-      if(/^(抵達|入境|到達|arrivals?)$/.test(word))return room.departureZones.includes('arrival');
-      if(/^(出發|出境|departures?)$/.test(word))return !room.departureZones.some(z=>z==='arrival'||z==='public')&&(word!=='出境'||room.departureZones.some(z=>z==='intl'||z==='us'));
-      if(/^加拿大國內線?$/.test(word))return guide.regions['加拿大'].includes(room.code)&&room.departureZones.includes('dom');
-      if(/^(國內線?|domestic)$/.test(word))return room.departureZones.includes('dom');
-      if(/^(國際線?|international)$/.test(word))return room.departureZones.includes('intl');
+    const zones=room.methods?.[id]?.departureZones||room.departureZones;
+    if(zones){
+      if(/^(赴美線?|美國線|美國預先清關|transborder|us|美國航線)$/.test(word))return zones.includes('us');
+      if(/^(抵達|入境|到達|arrivals?)$/.test(word))return zones.includes('arrival');
+      if(/^(出發|出境|departures?)$/.test(word))return (zones.includes('dep')||!zones.some(z=>z==='arrival'||z==='public'))&&(word!=='出境'||zones.some(z=>z==='intl'||z==='us'));
+      if(/^加拿大國內線?$/.test(word))return guide.regions['加拿大'].includes(room.code)&&zones.includes('dom');
+      if(/^(國內線?|domestic)$/.test(word))return zones.includes('dom');
+      if(/^(國際線?|international)$/.test(word))return zones.includes('intl');
     }
     if(word==='jcb') return id==='jp'||id==='lk';
     if(word==='lk'||word==='loungekey') return ['lk','mc','uhk','uprestige'].includes(id);
@@ -350,6 +351,10 @@ function startGuide(guide, host=null){
     return url?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' <span aria-hidden="true">↗</span></a>':'';
   };
   const sources={
+    'af.plS':'環亞開羅 3S 館','af.nboOp':'環亞奈洛比館',
+    'af.d102225':'龍騰出行','af.d102224':'龍騰出行','af.d102222':'龍騰出行','af.mLOS4':'Mastercard 搬遷公告',
+    'af.d385033':'龍騰出行','af.d425662':'龍騰出行','af.mMBA1':'Mastercard 館別狀態',
+    'af.mMBA':'Mastercard 替代館','af.pMBA1':'PP 館別資訊','af.pMBA':'PP 替代館',
     'la.sjo':'聖荷西機場','la.jm':'牙買加館方時間','la.sclA':'The Lounge 位置','la.sclB':'Pacific Club 位置',
     'la.gol':'GOL 入場方案','la.plG':'環亞抵達館','la.mSAN4':'Mastercard 館別狀態','la.avlocal':'Avianca 館別指引','la.cmcity':'美洲機場館別',
     'sfo.ci':'舊金山機場・華航','sfo.vs':'舊金山機場・維珍','jfk.af':'法航紐約館','ord.af':'法航芝加哥館',
@@ -602,7 +607,7 @@ function startGuide(guide, host=null){
       if(!groups.has(key)) groups.set(key,[]);
       groups.get(key).push(row);
     }
-    const pending=guide.pending.filter(r=>{
+    const changes=guide.pending.filter(r=>{
       if(!currentPlan(r.program,day)) return false;
       if((ap&&r.code!==ap)||(terminal&&r.terminal!==terminal)||(id&&id!==r.program)) return false;
       const words=query.trim().split(/\s+/).filter(Boolean).map(simplify);
@@ -612,6 +617,15 @@ function startGuide(guide, host=null){
       const terms=[...location,simplify(r.name),simplify(r.terminal),r.program,simplify(plan.label),...plan.aliases.split(' ').map(simplify)];
       return words.every(w=>terms.some(t=>t.includes(w)));
     });
+    // A closure can affect several programmes at the same physical lounge.
+    const byNotice=new Map();
+    for(const r of changes){
+      const key=[r.code,r.terminal,r.name,r.status,r.reason].join('|');
+      const prev=byNotice.get(key);
+      if(prev)prev.sources=[...new Set([...prev.sources,...r.sources])];
+      else byNotice.set(key,{...r});
+    }
+    const pending=[...byNotice.values()];
     const tally=rows.length?groups.size+' 座機場 · '+rows.length+' 間貴賓室':'';
     $('count').textContent=twOnly?'PP 名錄 '+taiwanPP.length+' 間':
       diningOnly?'PP 僅列餐飲':[tally,notices.length?notices.length+' 則館別公告':'',pending.length?pending.length+' 項館別異動':''].filter(Boolean).join(' · ')||'0 間貴賓室';

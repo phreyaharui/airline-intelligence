@@ -562,3 +562,23 @@ assert.match(roomHTML('IB','EZE'),/Admirals Club/);
 assert.match(roomHTML('QR','GRU'),/QR774/);
 assert.match(roomHTML('QF','SCL'),/起飛前 3 小時/);
 console.log('PASS Latin American and Caribbean airport and carrier eligibility');
+
+// African hubs use distinct arrival, departure, cabin and paid guest policies.
+for(const [id,airport,count] of [['SA','JNB',5],['SA','CPT',2],['4Z','JNB',2],['MS','CAI',6],['KQ','NBO',4],['ET','ADD',4],['AT','CMN',2],['TK','ALG',2],['TK','DSS',3]]){
+ assert.equal(run('roomList("'+id+'").filter(r=>r.code==="'+airport+'").length'),count,id+' '+airport);
+}
+assert.match(roomHTML('SA','JNB'),/國際抵達館.*04:30–12:30.*自營國際線抵達.*單憑星空聯盟金卡無法使用/);
+assert.match(roomHTML('4Z','JNB'),/SLOW International.*登機前 90 分鐘.*國內線.*17:30/);
+assert.match(roomHTML('SQ','CPT'),/A3.*Icons/);
+assert.match(roomHTML('MS','CAI'),/Alioth.*Almeisan.*F10.*Elteir.*國內線.*Loloa/);
+assert.match(roomHTML('ET','ADD'),/續程經濟艙.*5 小時.*Silver/);
+assert.match(roomHTML('KQ','NBO'),/Pride.*Simba.*Asante.*Msafiri.*T1D.*25 美元/);
+assert.match(roomHTML('KL','NBO','付費'),/購券.*40 美元/);
+assert.match(roomHTML('MK','MRU'),/4 小時.*55 歐元.*3 小時/);
+assert.match(roomHTML('EK','CAI'),/Special.*不開放付費/);
+assert.match(roomHTML('VS','JNB'),/Upper Class.*同班機/);
+assert.match(roomHTML('AT','AGA'),/國內線/);
+assert.match(roomHTML('TP','CMN'),/銀卡不適用/);
+assert.match(roomHTML('TK','JNB'),/07:00–23:30/);
+assert.match(roomHTML('HU','CAI'),/3E.*指廊/);
+console.log('PASS African lounge locations, transfers, guest access and airline hours');

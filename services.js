@@ -1566,7 +1566,7 @@ const serviceNotes = {
    "依票面件數",
    "一般每件託運上限 23 kg。免費件數依航線、票價與會籍確認。"
   ],
-  "access": "商務艙旅客及 Kestrelflyer 金卡會員可免費入場。",
+  "access": "商務艙及 Kestrelflyer 金卡可免費入場。模里西斯自營館最多使用 4 小時，經濟艙可依空位付費入場。",
   "bagSources": [
    [
     "行李 1 · airmauritius.com",
@@ -1592,7 +1592,7 @@ const serviceNotes = {
    "合計 20 kg",
    "商務艙一般託運 30 kg，聯程另查。"
   ],
-  "access": "指定國內及區域航線的商務艙 C、J、Z、D、全額經濟艙 Y 或符合條件的 Skybucks Emerald 會員適用，尖峰時段受限。",
+  "access": "指定國內及區域航線的商務艙 C、J、Z、D、全額經濟艙 Y 或符合條件的 Skybucks Emerald 會員適用。登機前 90 分鐘開放入場，國內線另有尖峰限制。",
   "bagSources": [
    [
     "行李 · flyairlink.com",
@@ -1614,7 +1614,7 @@ const serviceNotes = {
    "1 或 2 件",
    "Lite 1 件，Saver、Classic、Flex 2 件，每件 23 kg。"
   ],
-  "access": "盧安達航空班機商務艙旅客可用機場 Dream Lounge。亦可向接待櫃檯洽詢付費入場，視容量而定。",
+  "access": "搭乘盧安達航空商務艙或持合格 DreamMiles 菁英會籍，可使用吉佳利 Dream Lounge。亦可向接待櫃檯洽詢付費入場，視容量而定。",
   "bagSources": [
    [
     "行李 · rwandair.com",
