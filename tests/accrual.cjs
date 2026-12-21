@@ -309,6 +309,11 @@ assert.equal(run('findRows()[0].id'), '5J');
 const memberTable = id => run('loungeTable(profileById.get("' + id + '"),"member")');
 const roomHTML = (id, code, kind) => run('roomList("' + id + '").filter(r=>r.code==="' + code +
   '"&&(!"' + (kind || '') + '"||r.kind==="' + (kind || '') + '")).map(r=>roomCard(r,"' + id + '")).join("")');
+assert.equal((roomHTML('BR','TPE').match(/program=amexeva/g)||[]).length,3);
+assert.match(roomHTML('BR','KHH'),/program=amexeva/);
+assert.doesNotMatch(roomHTML('BR','BKK'),/program=amexeva/);
+assert.match(roomHTML('DL','HND'),/program=amex&amp;terminal=T3/);
+assert.doesNotMatch(roomHTML('DL','JFK'),/program=amex/);
 for (const id of ['CI', 'BR', 'PG', 'OS', 'GA', 'WY']) {
   const table = memberTable(id);
   assert.ok(table.length);

@@ -1,7 +1,8 @@
 'use strict';
 // Use one entry per location. Each access method has its own eligibility and hours.
 const cardLoungeGuide = {
-  updated: '2026.12.20',
+  updated: '2026.12.21',
+  amexUpdated: '2026.12.21',
   regions: {
     "台灣": [
       "TPE",
@@ -710,6 +711,49 @@ const cardLoungeGuide = {
     ]
   },
   links: {
+    "ax.centurion": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network/access/",
+    "ax.australia": "https://www.americanexpress.com/en-au/credit-cards/membership-benefits/travel/airport-lounges/the-centurion-lounge/",
+    "ax.platinum": "https://www.americanexpress.com/zh-tw/benefits/travel/the-platinum-card/",
+    "ax.eva": "https://www.evaair.com/zh-tw/infinity-mileagelands/member-special-offers/co-brand-cards/2021-01-01-americanexpress-promotion-card.html",
+    "ax.evatw": "https://www.americanexpress.com/zh-tw/benefits/the-platinum-card/termsandconditions-evaplat/",
+    "ax.escape": "https://escapelounges.com/us/access/",
+    "ax.delta": "https://www.delta.com/us/en/delta-sky-club/access",
+    "ax.taipei": "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=TPE",
+    "ax.kaohsiung": "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=KHH",
+    "ax.phoenix": "https://www.skyharbor.com/at-the-airport/amenities/airport-lounges/",
+    "ax.phxtime": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/PHX/The-Centurion-Lounge-A-rogare-4-elNaV6OF3f/",
+    "ax.sydtime": "https://www.americanexpress.com/en-au/credit-cards/membership-benefits/travel/airport-lounges/the-centurion-lounge/sydney/index.html",
+    "ax.amstime": "https://www.americanexpress.com/en-us/newsroom/travel-dining-experiences/american-express-expands-its-global-lounge-collection-with-new/",
+    "ax.lasTime": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LAS/Sidecar-by-the-Centurion-Concourse-D-MRDikR6Vki/",
+    "ax.phx": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/PHX/-The-Centurion-Lounge--4-elNaV6OF3f/",
+    "ax.phx3": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/PHX/escape-lounges-the-centurion-studio-partner-terminal-3-nUdpL45s19/",
+    "ax.phx4": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/PHX/escape-lounge-terminal-4-tjoOEVpBVD/",
+    "ax.las": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/LAS/Sidecar-by-the-Centurion-Concourse-D-MRDikR6Vki/",
+    "ax.ams": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/AMS/The-Centurion-Lounge-Main-Terminal-JIw6B8onvm/",
+    "ax.syd": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/SYD/The-Centurion-Lounge-1--NzK3EJi2uS/",
+    "ax.hndDL": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/HND/Delta-Sky-Club--3-BznGO3bkrd/",
+    "ax.laxDL": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/LAX/Delta-Sky-Club-3--WGr0qFHejX/",
+    "ax.sea1DL": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/SEA/delta-air-lines-delta-sky-club-concourse-a-ZqCfgThylg/",
+    "ax.sea11DL": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/SEA/Delta-Sky-Club-Porte-11-Hall-de-gare-A-b5SwQ7bzBz/",
+    "ax.hndDLtime": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/HND/Delta-Sky-Club-Terminal-3-BznGO3bkrd/",
+    "ax.laxDLtime": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LAX/Delta-Sky-Club-Terminal-3-WGr0qFHejX/",
+    "ax.sea1DLtime": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SEA/Delta-Sky-Club-Gate-1-A-Concourse-ZqCfgThylg/",
+    "ax.sea11DLtime": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SEA/Delta-Sky-Club-Gate-11-A-Concourse-b5SwQ7bzBz/",
+    "ax.ppMFM": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MFM/Plaza-Premium-Lounge-Terminal-principal-u4J6FxcDf1/",
+    "ax.ppPEN": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/PEN/Plaza-Premium-Lounge-International-Departures--International-Terminal-kKIuOGAE0z/",
+    "ax.ppCRK": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/CRK/Plaza-Premium-Lounge--2--2nBN9Bh4hJ/",
+    "ax.ppCGK": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/CGK/Saphire---Plaza-Premium-Lounge-Terminal-3-Voli-internazionali-QVSuSMMWo3/",
+    "ax.ppKTI": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/KTI/Plaza-Premium-Lounge-International-Terminal-l5kRCgQNVQ/",
+    "ax.ppSYD": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/SYD/Plaza-Premium-Lounge-1--qGCFPxNNRd/",
+    "ax.ppSYD1": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/SYD/Plaza-Premium-Lounge--1--wQI2s1NHNm/",
+    "ax.ppHEL": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/HEL/Plaza-Premium-Lounge-Terminal-Principale-Voli-non-Schengen-hEshYvRGVB/",
+    "ax.ppYVR": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/YVR/Plaza-Premium-Lounge-partenze-internazionali--Terminal-internazionale-WrjacJPkij",
+    "ax.ppYYZ": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/YYZ/Plaza-Premium-Lounge-A-rogare-3-vols-internationaux-hors-tats-Unis--O3yLc1vU2M/",
+    "ax.ppCAI2": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/CAI/CAC-Lounge-by-Plaza-Premium-Lounge-EAS-Terminal-3-rvq7Fh2qMB/",
+    "ax.hrYVR": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YVR/Plaza-Premium-Lounge-International-Terminal-Non-USA--WrjacJPkij/",
+    "ax.hrYYZ": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YYZ/Plaza-Premium-Lounge-Terminal-3-International-Non-USA--O3yLc1vU2M/",
+    "ax.hrMFM": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/MFM/Plaza-Premium-Lounge-Main-Terminal-u4J6FxcDf1/",
+    "ax.hrCRK": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/CRK/Plaza-Premium-Lounge-Terminal-2-International-2nBN9Bh4hJ/",
     "JFKtime.0": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/The-Centurion-Lounge-Terminal-4-ErTeaB28Ky/",
     "LAXtime.1": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LAX/the-centurion-lounge-internationales-terminal-4ZPl4dXooC/",
     "LHRtime.0": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LHR/the-centurion-lounge-terminal-3-OhxqTRVf9E/",
@@ -1355,6 +1399,10 @@ const cardLoungeGuide = {
         "vca": {
           "source": "ca.N01154",
           "rule": "最多停留 2 小時，未滿 2 歲免費。Visa 名錄列 05:00–21:00，請依館方較短的營業時間安排。"
+        },
+        "amexeva": {
+          "source": "ax.2",
+          "sameAs": "amex"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -1366,7 +1414,8 @@ const cardLoungeGuide = {
       "aliases": [
         "The Jade",
         "Zone C"
-      ]
+      ],
+      "amexNetwork": "plaza"
     },
     {
       "code": "TPE",
@@ -1403,6 +1452,10 @@ const cardLoungeGuide = {
         "vca": {
           "source": "ca.N01155",
           "rule": "最多停留 2 小時，未滿 2 歲免費。"
+        },
+        "amexeva": {
+          "source": "ax.1",
+          "sameAs": "amex"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -1413,7 +1466,8 @@ const cardLoungeGuide = {
       "aliases": [
         "The Blossom",
         "Zone D"
-      ]
+      ],
+      "amexNetwork": "plaza"
     },
     {
       "code": "TPE",
@@ -1451,6 +1505,10 @@ const cardLoungeGuide = {
           "source": "ca.N01242",
           "rule": "最多停留 2 小時，未滿 2 歲免費。",
           "window": "05:00–23:59"
+        },
+        "amexeva": {
+          "source": "ax.3",
+          "sameAs": "amex"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴",
@@ -1461,7 +1519,8 @@ const cardLoungeGuide = {
       "aliases": [
         "The Terroir",
         "Zone A"
-      ]
+      ],
+      "amexNetwork": "plaza"
     },
     {
       "code": "TPE",
@@ -1498,6 +1557,10 @@ const cardLoungeGuide = {
         "vca": {
           "source": "ca.N01156",
           "rule": "最多停留 2 小時，未滿 2 歲免費。Visa 名錄列 05:00–21:00，請依館方較短的營業時間安排。"
+        },
+        "amexeva": {
+          "source": "ax.4",
+          "sameAs": "amex"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -1509,7 +1572,8 @@ const cardLoungeGuide = {
       "aliases": [
         "The Crest",
         "Zone A1"
-      ]
+      ],
+      "amexNetwork": "plaza"
     },
     {
       "code": "TPE",
@@ -1550,6 +1614,78 @@ const cardLoungeGuide = {
       "alertUntil": "2026-12-26"
     },
     {
+      "code": "TPE",
+      "terminal": "T2",
+      "name": "長榮航空 · The Garden",
+      "place": "出境證照查驗後，搭電扶梯至 4 樓",
+      "hours": "05:15–23:30",
+      "amexNetwork": "eva",
+      "methods": {
+        "amexeva": {
+          "source": "ax.eva",
+          "rule": "限購買並實際搭乘商務艙、桂冠艙或皇璽桂冠艙。I 艙酬賓票、Z 艙升等及非自願升等不適用。I、Z 艙請使用商務艙指定館，其他會籍資格另計。",
+          "terms": "ax.evatw"
+        }
+      },
+      "sources": [
+        "ax.taipei"
+      ],
+      "aliases": [
+        "長榮航空",
+        "EVA Air",
+        "BR",
+        "長榮貴賓室"
+      ]
+    },
+    {
+      "code": "TPE",
+      "terminal": "T2",
+      "name": "長榮航空 · The Star",
+      "place": "出境證照查驗後，搭電扶梯至 4 樓",
+      "hours": "04:30–23:30",
+      "amexNetwork": "eva",
+      "methods": {
+        "amexeva": {
+          "source": "ax.eva",
+          "rule": "限搭乘豪華經濟艙。",
+          "terms": "ax.evatw"
+        }
+      },
+      "sources": [
+        "ax.taipei"
+      ],
+      "aliases": [
+        "長榮航空",
+        "EVA Air",
+        "BR",
+        "長榮貴賓室"
+      ]
+    },
+    {
+      "code": "TPE",
+      "terminal": "T2",
+      "name": "長榮航空 · The Club",
+      "place": "出境證照查驗後，從右側電扶梯上 4 樓右轉",
+      "hours": "05:30–10:00、16:00–21:30",
+      "amexNetwork": "eva",
+      "methods": {
+        "amexeva": {
+          "source": "ax.eva",
+          "rule": "限搭乘經濟艙。請留意中午休館時段。",
+          "terms": "ax.evatw"
+        }
+      },
+      "sources": [
+        "ax.taipei"
+      ],
+      "aliases": [
+        "長榮航空",
+        "EVA Air",
+        "BR",
+        "長榮貴賓室"
+      ]
+    },
+    {
       "code": "TSA",
       "terminal": "T1",
       "name": "環亞機場貴賓室",
@@ -1558,7 +1694,7 @@ const cardLoungeGuide = {
       "methods": {
         "amex": {
           "source": "cmtaya.0",
-          "rule": "最多停留 2 小時。未滿 2 歲由成人陪同可免費。"
+          "rule": "限國際線出發，最多停留 2 小時。未滿 2 歲兒童由成人陪同可免費入場。"
         },
         "pp": {
           "source": "cttsa.0",
@@ -1581,6 +1717,10 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.TSA"
+        },
+        "amexeva": {
+          "source": "cmtaya.0",
+          "sameAs": "amex"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -1588,7 +1728,8 @@ const cardLoungeGuide = {
       "sources": [
         "tsa",
         "ops.0"
-      ]
+      ],
+      "amexNetwork": "plaza"
     },
     {
       "code": "KHH",
@@ -1616,6 +1757,29 @@ const cardLoungeGuide = {
       ]
     },
     {
+      "code": "KHH",
+      "terminal": "國際線",
+      "name": "長榮航空貴賓室",
+      "place": "國際航廈 3 樓，安檢及證照查驗後右轉",
+      "hours": "週一至四、六 05:00–18:00，週五、日 05:00–20:30，依航班調整",
+      "amexNetwork": "eva",
+      "methods": {
+        "amexeva": {
+          "source": "ax.eva",
+          "terms": "ax.evatw"
+        }
+      },
+      "sources": [
+        "ax.kaohsiung"
+      ],
+      "aliases": [
+        "長榮航空",
+        "EVA Air",
+        "BR",
+        "長榮貴賓室"
+      ]
+    },
+    {
       "code": "HKG",
       "terminal": "T1",
       "name": "The Centurion Lounge",
@@ -1624,12 +1788,21 @@ const cardLoungeGuide = {
       "methods": {
         "amex": {
           "source": "axk.0"
+        },
+        "amexeva": {
+          "source": "axk.0",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "axk.0",
+          "terms": "ax.centurion"
         }
       },
       "features": "餐飲、酒吧、淋浴",
       "sources": [
         "hkh.0"
-      ]
+      ],
+      "amexNetwork": "centurion"
     },
     {
       "code": "HKG",
@@ -1663,9 +1836,14 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.HKG"
+        },
+        "amexeva": {
+          "source": "hka.1",
+          "sameAs": "amex"
         }
       },
-      "features": "餐飲、Wi-Fi、付費淋浴"
+      "features": "餐飲、Wi-Fi、付費淋浴",
+      "amexNetwork": "plaza"
     },
     {
       "code": "HKG",
@@ -1702,12 +1880,17 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.HKG"
+        },
+        "amexeva": {
+          "source": "hk3ax.2",
+          "sameAs": "amex"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴",
       "sources": [
         "hg35.3"
-      ]
+      ],
+      "amexNetwork": "plaza"
     },
     {
       "code": "HKG",
@@ -1745,9 +1928,14 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.HKG"
+        },
+        "amexeva": {
+          "source": "hka.0",
+          "sameAs": "amex"
         }
       },
-      "features": "餐飲、Wi-Fi、付費淋浴"
+      "features": "餐飲、Wi-Fi、付費淋浴",
+      "amexNetwork": "plaza"
     },
     {
       "code": "HKG",
@@ -1828,9 +2016,22 @@ const cardLoungeGuide = {
           "source": "dp.MFM0",
           "rule": "最多停留 2 小時。未滿 2 歲免費。",
           "window": "05:00–翌日 02:00"
+        },
+        "amex": {
+          "source": "ax.ppMFM",
+          "rule": "未滿 2 歲兒童由成人陪同可免費入場。",
+          "window": "05:30–23:00"
+        },
+        "amexeva": {
+          "source": "ax.ppMFM",
+          "sameAs": "amex"
         }
       },
-      "features": "兒童遊戲區、付費淋浴"
+      "features": "兒童遊戲區、付費淋浴",
+      "amexNetwork": "plaza",
+      "sources": [
+        "ax.hrMFM"
+      ]
     },
     {
       "code": "HND",
@@ -2090,12 +2291,21 @@ const cardLoungeGuide = {
       "methods": {
         "amex": {
           "source": "axh.0"
+        },
+        "amexeva": {
+          "source": "axh.0",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "axh.0",
+          "terms": "ax.centurion"
         }
       },
       "features": "餐飲、酒吧、淋浴",
       "sources": [
         "hnh.2"
-      ]
+      ],
+      "amexNetwork": "centurion"
     },
     {
       "code": "HND",
@@ -2113,6 +2323,31 @@ const cardLoungeGuide = {
           "rule": "最多停留 3 小時。"
         }
       }
+    },
+    {
+      "code": "HND",
+      "terminal": "T3",
+      "name": "Delta Sky Club",
+      "place": "國際線出境區 5 樓，近 114 號登機門",
+      "hours": "10:00–21:15",
+      "amexNetwork": "delta",
+      "methods": {
+        "amex": {
+          "source": "ax.hndDL"
+        },
+        "amexeva": {
+          "source": "ax.hndDL",
+          "sameAs": "amex"
+        }
+      },
+      "sources": [
+        "ax.hndDLtime"
+      ],
+      "aliases": [
+        "達美航空",
+        "達美飛凡貴賓室",
+        "DL"
+      ]
     },
     {
       "code": "NRT",
@@ -3853,9 +4088,14 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.SIN"
+        },
+        "amexeva": {
+          "source": "sina.1",
+          "sameAs": "amex"
         }
       },
-      "features": "餐飲、Wi-Fi、付費淋浴"
+      "features": "餐飲、Wi-Fi、付費淋浴",
+      "amexNetwork": "plaza"
     },
     {
       "code": "SIN",
@@ -4356,9 +4596,18 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.PEN1",
           "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "amex": {
+          "source": "ax.ppPEN",
+          "rule": "限國際線出發。未滿 2 歲兒童由成人陪同可免費入場。"
+        },
+        "amexeva": {
+          "source": "ax.ppPEN",
+          "sameAs": "amex"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "amexNetwork": "plaza"
     },
     {
       "code": "PEN",
@@ -4774,10 +5023,23 @@ const cardLoungeGuide = {
         "dc": {
           "source": "diners.CRK2",
           "rule": "入場時段請查 Diners Club Travel Tools。"
+        },
+        "amex": {
+          "source": "ax.ppCRK",
+          "rule": "限國際線出發。未滿 2 歲兒童由成人陪同可免費入場。",
+          "window": "週二、五、六 07:00–12:00，其他日 09:00–12:00。每日另有 15:00–翌日 02:00"
+        },
+        "amexeva": {
+          "source": "ax.ppCRK",
+          "sameAs": "amex"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "各方案公告的時段不同，請先核對所持權益。"
+      "warning": "各方案公告的時段不同，請先核對所持權益。",
+      "amexNetwork": "plaza",
+      "sources": [
+        "ax.hrCRK"
+      ]
     },
     {
       "code": "CGK",
@@ -4821,9 +5083,18 @@ const cardLoungeGuide = {
         },
         "dc": {
           "source": "diners.CGK16"
+        },
+        "amex": {
+          "source": "ax.ppCGK",
+          "rule": "限第三航廈國際線出發。未滿 2 歲兒童由成人陪同可免費入場。"
+        },
+        "amexeva": {
+          "source": "ax.ppCGK",
+          "sameAs": "amex"
         }
       },
-      "features": "兒童遊戲區、祈禱室、付費淋浴"
+      "features": "兒童遊戲區、祈禱室、付費淋浴",
+      "amexNetwork": "plaza"
     },
     {
       "code": "DPS",
@@ -4864,10 +5135,19 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.KTI0",
           "rule": "最多停留 2 小時。請穿著整齊休閒服裝。名錄列未滿 2 歲免費。"
+        },
+        "amex": {
+          "source": "ax.ppKTI",
+          "rule": "限國際線管制區內旅客，最多停留 2 小時。已辦理入境的抵達與轉機旅客無法進入。請穿著整齊休閒服裝。未滿 2 歲兒童由成人陪同可免費入場。"
+        },
+        "amexeva": {
+          "source": "ax.ppKTI",
+          "sameAs": "amex"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "兩項方案的兒童入場規定不同，請先確認。"
+      "warning": "各方案的兒童入場規定不同，請先確認。",
+      "amexNetwork": "plaza"
     },
     {
       "code": "SAI",
@@ -5171,11 +5451,20 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.SYD"
+        },
+        "amex": {
+          "source": "ax.ppSYD",
+          "rule": "限第一航廈國際線出發，最多停留 2 小時。未滿 2 歲兒童由成人陪同可免費入場。"
+        },
+        "amexeva": {
+          "source": "ax.ppSYD",
+          "sameAs": "amex"
         }
       },
       "features": "點心飲料、Wi-Fi",
       "warning": "2026.12.17 至 12.31，每日 06:00–11:00 可能因客滿限制入場。",
-      "alertUntil": "2026-12-31"
+      "alertUntil": "2026-12-31",
+      "amexNetwork": "plaza"
     },
     {
       "code": "SYD",
@@ -5190,9 +5479,42 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.SYD"
+        },
+        "amex": {
+          "source": "ax.ppSYD1",
+          "rule": "請至抵達區 B，淋浴另付費。未滿 2 歲兒童由成人陪同可免費入場。"
+        },
+        "amexeva": {
+          "source": "ax.ppSYD1",
+          "sameAs": "amex"
         }
       },
-      "features": ""
+      "features": "",
+      "amexNetwork": "plaza"
+    },
+    {
+      "code": "SYD",
+      "terminal": "T1",
+      "name": "The Centurion Lounge",
+      "place": "國際線出境安檢後，近 50–63 號登機門",
+      "hours": "06:00–21:00，夏令時間延長至 22:00",
+      "amexNetwork": "australia",
+      "methods": {
+        "amex": {
+          "source": "ax.syd"
+        },
+        "amexeva": {
+          "source": "ax.syd",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.syd",
+          "terms": "ax.australia"
+        }
+      },
+      "sources": [
+        "ax.sydtime"
+      ]
     },
     {
       "code": "MEL",
@@ -5235,11 +5557,19 @@ const cardLoungeGuide = {
       "hours": "06:00–22:00",
       "methods": {
         "amex": {
+          "source": "amex.MEL0"
+        },
+        "amexeva": {
           "source": "amex.MEL0",
-          "rule": "未滿 18 歲須由成人陪同。"
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "amex.MEL0",
+          "terms": "ax.australia"
         }
       },
-      "features": "餐飲、Wi-Fi"
+      "features": "餐飲、Wi-Fi",
+      "amexNetwork": "australia"
     },
     {
       "code": "BNE",
@@ -5348,12 +5678,21 @@ const cardLoungeGuide = {
       "methods": {
         "amex": {
           "source": "axLHR.0"
+        },
+        "amexeva": {
+          "source": "axLHR.0",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "axLHR.0",
+          "terms": "ax.centurion"
         }
       },
       "features": "餐飲、酒吧、淋浴",
       "sources": [
         "LHRtime.0"
-      ]
+      ],
+      "amexNetwork": "centurion"
     },
     {
       "code": "LHR",
@@ -5544,6 +5883,33 @@ const cardLoungeGuide = {
       },
       "features": "點心飲料、Wi-Fi",
       "warning": "限非申根航班，M 登機區旅客無法使用。"
+    },
+    {
+      "code": "AMS",
+      "terminal": "主航廈",
+      "name": "The Centurion Lounge",
+      "place": "非申根出境區，E 與 F 指廊間 2 樓，循 Lounge 50 指標",
+      "hours": "06:00–21:30",
+      "amexNetwork": "centurion",
+      "methods": {
+        "amex": {
+          "source": "ax.ams"
+        },
+        "amexeva": {
+          "source": "ax.ams",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.ams",
+          "terms": "ax.centurion"
+        }
+      },
+      "sources": [
+        "ax.amstime"
+      ],
+      "aliases": [
+        "Lounge 50"
+      ]
     },
     {
       "code": "FRA",
@@ -5861,9 +6227,18 @@ const cardLoungeGuide = {
         },
         "dc": {
           "source": "diners.HEL7"
+        },
+        "amex": {
+          "source": "ax.ppHEL",
+          "rule": "限非申根航班出發，未滿 18 歲須由成人陪同。未滿 2 歲兒童由成人陪同可免費入場。"
+        },
+        "amexeva": {
+          "source": "ax.ppHEL",
+          "sameAs": "amex"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "amexNetwork": "plaza"
     },
     {
       "code": "HNL",
@@ -5901,12 +6276,21 @@ const cardLoungeGuide = {
       "methods": {
         "amex": {
           "source": "axLAX.0"
+        },
+        "amexeva": {
+          "source": "axLAX.0",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "axLAX.0",
+          "terms": "ax.centurion"
         }
       },
       "features": "餐飲、酒吧、淋浴",
       "sources": [
         "LAXtime.1"
-      ]
+      ],
+      "amexNetwork": "centurion"
     },
     {
       "code": "LAX",
@@ -5928,6 +6312,31 @@ const cardLoungeGuide = {
       "warning": "使用權益仍須現場另付每人 US$35，同行者亦同。12:00–22:30 可能限制入場。"
     },
     {
+      "code": "LAX",
+      "terminal": "T3",
+      "name": "Delta Sky Club",
+      "place": "連接第二、第三航廈的 Sky Way 通道",
+      "hours": "04:15–翌日 00:30",
+      "amexNetwork": "delta",
+      "methods": {
+        "amex": {
+          "source": "ax.laxDL"
+        },
+        "amexeva": {
+          "source": "ax.laxDL",
+          "sameAs": "amex"
+        }
+      },
+      "sources": [
+        "ax.laxDLtime"
+      ],
+      "aliases": [
+        "達美航空",
+        "達美飛凡貴賓室",
+        "DL"
+      ]
+    },
+    {
       "code": "SFO",
       "terminal": "T2",
       "name": "The Centurion Lounge",
@@ -5936,13 +6345,22 @@ const cardLoungeGuide = {
       "methods": {
         "amex": {
           "source": "axSFO.1"
+        },
+        "amexeva": {
+          "source": "axSFO.1",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "axSFO.1",
+          "terms": "ax.centurion"
         }
       },
       "features": "餐飲、酒吧",
       "note": "目前使用第二航廈臨時館，第三航廈原館預計 2027 年重新開放。請依機場最新指標前往。",
       "sources": [
         "sfocl.0"
-      ]
+      ],
+      "amexNetwork": "centurion"
     },
     {
       "code": "SFO",
@@ -6052,11 +6470,69 @@ const cardLoungeGuide = {
       "hours": "05:00–22:00",
       "methods": {
         "amex": {
+          "source": "amex.SEA0"
+        },
+        "amexeva": {
           "source": "amex.SEA0",
-          "rule": "未滿 18 歲須由成人陪同。"
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "amex.SEA0",
+          "terms": "ax.centurion"
         }
       },
-      "features": "餐飲、Wi-Fi、淋浴"
+      "features": "餐飲、Wi-Fi、淋浴",
+      "amexNetwork": "centurion"
+    },
+    {
+      "code": "SEA",
+      "terminal": "A 指廊",
+      "name": "Delta Sky Club · A1",
+      "place": "A1 登機門附近",
+      "hours": "04:15–23:35",
+      "amexNetwork": "delta",
+      "methods": {
+        "amex": {
+          "source": "ax.sea1DL"
+        },
+        "amexeva": {
+          "source": "ax.sea1DL",
+          "sameAs": "amex"
+        }
+      },
+      "sources": [
+        "ax.sea1DLtime"
+      ],
+      "aliases": [
+        "達美航空",
+        "達美飛凡貴賓室",
+        "DL"
+      ]
+    },
+    {
+      "code": "SEA",
+      "terminal": "A 指廊",
+      "name": "Delta Sky Club · A11",
+      "place": "A11 登機門附近",
+      "hours": "05:00–22:30",
+      "amexNetwork": "delta",
+      "methods": {
+        "amex": {
+          "source": "ax.sea11DL"
+        },
+        "amexeva": {
+          "source": "ax.sea11DL",
+          "sameAs": "amex"
+        }
+      },
+      "sources": [
+        "ax.sea11DLtime"
+      ],
+      "aliases": [
+        "達美航空",
+        "達美飛凡貴賓室",
+        "DL"
+      ]
     },
     {
       "code": "JFK",
@@ -6067,12 +6543,21 @@ const cardLoungeGuide = {
       "methods": {
         "amex": {
           "source": "axJFK.0"
+        },
+        "amexeva": {
+          "source": "axJFK.0",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "axJFK.0",
+          "terms": "ax.centurion"
         }
       },
       "features": "餐飲、酒吧、淋浴",
       "sources": [
         "JFKtime.0"
-      ]
+      ],
+      "amexNetwork": "centurion"
     },
     {
       "code": "LGA",
@@ -6082,11 +6567,19 @@ const cardLoungeGuide = {
       "hours": "05:00–22:00，週六至 21:00",
       "methods": {
         "amex": {
+          "source": "amex.LGA1"
+        },
+        "amexeva": {
           "source": "amex.LGA1",
-          "rule": "未滿 18 歲須由成人陪同。"
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "amex.LGA1",
+          "terms": "ax.centurion"
         }
       },
-      "features": "餐飲、Wi-Fi、淋浴"
+      "features": "餐飲、Wi-Fi、淋浴",
+      "amexNetwork": "centurion"
     },
     {
       "code": "BOS",
@@ -6137,11 +6630,19 @@ const cardLoungeGuide = {
       "hours": "05:00–21:00，週六至 19:00",
       "methods": {
         "amex": {
+          "source": "amex.DCA1"
+        },
+        "amexeva": {
           "source": "amex.DCA1",
-          "rule": "未滿 18 歲須由成人陪同。"
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "amex.DCA1",
+          "terms": "ax.centurion"
         }
       },
-      "features": "餐飲、Wi-Fi、淋浴"
+      "features": "餐飲、Wi-Fi、淋浴",
+      "amexNetwork": "centurion"
     },
     {
       "code": "ORD",
@@ -6188,11 +6689,19 @@ const cardLoungeGuide = {
       "hours": "06:00–23:00",
       "methods": {
         "amex": {
+          "source": "amex.ATL1"
+        },
+        "amexeva": {
           "source": "amex.ATL1",
-          "rule": "未滿 18 歲須由成人陪同。"
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "amex.ATL1",
+          "terms": "ax.centurion"
         }
       },
-      "features": "餐飲、Wi-Fi、淋浴"
+      "features": "餐飲、Wi-Fi、淋浴",
+      "amexNetwork": "centurion"
     },
     {
       "code": "MIA",
@@ -6223,11 +6732,19 @@ const cardLoungeGuide = {
       "hours": "05:00–22:00",
       "methods": {
         "amex": {
+          "source": "amex.MIA1"
+        },
+        "amexeva": {
           "source": "amex.MIA1",
-          "rule": "未滿 18 歲須由成人陪同。"
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "amex.MIA1",
+          "terms": "ax.centurion"
         }
       },
-      "features": "餐飲、Wi-Fi、淋浴"
+      "features": "餐飲、Wi-Fi、淋浴",
+      "amexNetwork": "centurion"
     },
     {
       "code": "DFW",
@@ -6259,11 +6776,19 @@ const cardLoungeGuide = {
       "hours": "05:30–22:00",
       "methods": {
         "amex": {
+          "source": "amex.DFW0"
+        },
+        "amexeva": {
           "source": "amex.DFW0",
-          "rule": "未滿 18 歲須由成人陪同。"
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "amex.DFW0",
+          "terms": "ax.centurion"
         }
       },
-      "features": "餐飲、Wi-Fi、淋浴"
+      "features": "餐飲、Wi-Fi、淋浴",
+      "amexNetwork": "centurion"
     },
     {
       "code": "IAH",
@@ -6295,12 +6820,20 @@ const cardLoungeGuide = {
       "hours": "06:00–21:30",
       "methods": {
         "amex": {
+          "source": "amex.IAH1"
+        },
+        "amexeva": {
           "source": "amex.IAH1",
-          "rule": "未滿 18 歲須由成人陪同。"
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "amex.IAH1",
+          "terms": "ax.centurion"
         }
       },
       "features": "餐飲、Wi-Fi、淋浴",
-      "warning": "擴建期間座位及設施有限，可能臨時閉館。"
+      "warning": "擴建期間座位及設施有限，可能臨時閉館。",
+      "amexNetwork": "centurion"
     },
     {
       "code": "DEN",
@@ -6310,11 +6843,19 @@ const cardLoungeGuide = {
       "hours": "05:00–22:00",
       "methods": {
         "amex": {
+          "source": "amex.DEN0"
+        },
+        "amexeva": {
           "source": "amex.DEN0",
-          "rule": "未滿 18 歲須由成人陪同。"
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "amex.DEN0",
+          "terms": "ax.centurion"
         }
       },
-      "features": "餐飲、Wi-Fi、淋浴"
+      "features": "餐飲、Wi-Fi、淋浴",
+      "amexNetwork": "centurion"
     },
     {
       "code": "PHX",
@@ -6333,9 +6874,67 @@ const cardLoungeGuide = {
         },
         "dc": {
           "source": "diners.PHX6"
+        },
+        "amex": {
+          "source": "ax.phx3"
+        },
+        "amexeva": {
+          "source": "ax.phx3",
+          "sameAs": "amex"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "amexNetwork": "escape",
+      "sources": [
+        "ax.phoenix"
+      ]
+    },
+    {
+      "code": "PHX",
+      "terminal": "T4",
+      "name": "The Centurion Lounge",
+      "place": "安檢後 3 樓，B21、B22 登機門附近，與 Escape 共用入口",
+      "hours": "06:00–21:00（美運名錄）",
+      "amexNetwork": "centurion",
+      "methods": {
+        "amex": {
+          "source": "ax.phx"
+        },
+        "amexeva": {
+          "source": "ax.phx",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.phx",
+          "terms": "ax.centurion"
+        }
+      },
+      "sources": [
+        "ax.phxtime",
+        "ax.phoenix"
+      ],
+      "warning": "機場網站另列 07:00–20:00，出發前請再查。持美運卡當日僅能擇一使用此館或鳳凰城 Escape。"
+    },
+    {
+      "code": "PHX",
+      "terminal": "T4",
+      "name": "Escape Lounges",
+      "place": "B22 登機門對面上層，與 Centurion Lounge 共用入口",
+      "hours": "05:00–22:00",
+      "amexNetwork": "escape",
+      "methods": {
+        "amex": {
+          "source": "ax.phx4"
+        },
+        "amexeva": {
+          "source": "ax.phx4",
+          "sameAs": "amex"
+        }
+      },
+      "sources": [
+        "ax.phoenix",
+        "ax.phxtime"
+      ]
     },
     {
       "code": "SLC",
@@ -6345,11 +6944,19 @@ const cardLoungeGuide = {
       "hours": "04:45–23:15",
       "methods": {
         "amex": {
+          "source": "amex.SLC1"
+        },
+        "amexeva": {
           "source": "amex.SLC1",
-          "rule": "未滿 18 歲須由成人陪同。"
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "amex.SLC1",
+          "terms": "ax.centurion"
         }
       },
-      "features": "餐飲、Wi-Fi、淋浴"
+      "features": "餐飲、Wi-Fi、淋浴",
+      "amexNetwork": "centurion"
     },
     {
       "code": "LAS",
@@ -6381,11 +6988,43 @@ const cardLoungeGuide = {
       "hours": "05:00–23:00",
       "methods": {
         "amex": {
+          "source": "amex.LAS1"
+        },
+        "amexeva": {
           "source": "amex.LAS1",
-          "rule": "未滿 18 歲須由成人陪同。"
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "amex.LAS1",
+          "terms": "ax.centurion"
         }
       },
-      "features": "餐飲、Wi-Fi、淋浴"
+      "features": "餐飲、Wi-Fi、淋浴",
+      "amexNetwork": "centurion"
+    },
+    {
+      "code": "LAS",
+      "terminal": "D 指廊",
+      "name": "Sidecar by The Centurion Lounge",
+      "place": "D1 登機門對面",
+      "hours": "08:00–22:00",
+      "amexNetwork": "sidecar",
+      "methods": {
+        "amex": {
+          "source": "ax.las"
+        },
+        "amexeva": {
+          "source": "ax.las",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.las",
+          "terms": "ax.centurion"
+        }
+      },
+      "sources": [
+        "ax.lasTime"
+      ]
     },
     {
       "code": "YVR",
@@ -6412,9 +7051,22 @@ const cardLoungeGuide = {
         "vca": {
           "source": "ca.YVR",
           "rule": "請於 Visa Airport Companion 確認可用時段。"
+        },
+        "amex": {
+          "source": "ax.ppYVR",
+          "rule": "限年滿 18 歲的持卡人搭乘非美國線國際航班出發。直接出示美運卡最多停留 3 小時，使用 Priority Pass 則為 2 小時。未滿 2 歲兒童由成人陪同可免費入場。",
+          "window": "06:30–翌日 01:00"
+        },
+        "amexeva": {
+          "source": "ax.ppYVR",
+          "sameAs": "amex"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "amexNetwork": "plaza",
+      "sources": [
+        "ax.hrYVR"
+      ]
     },
     {
       "code": "YYZ",
@@ -6440,9 +7092,22 @@ const cardLoungeGuide = {
         "vca": {
           "source": "ca.YYZ",
           "rule": "請於 Visa Airport Companion 確認可用時段。"
+        },
+        "amex": {
+          "source": "ax.ppYYZ",
+          "rule": "限年滿 18 歲的持卡人從第三航廈搭乘非美國線國際航班出發。未滿 2 歲兒童由成人陪同可免費入場。",
+          "window": "05:30–00:00"
+        },
+        "amexeva": {
+          "source": "ax.ppYYZ",
+          "sameAs": "amex"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "amexNetwork": "plaza",
+      "sources": [
+        "ax.hrYYZ"
+      ]
     },
     {
       "code": "YUL",
@@ -6558,9 +7223,18 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.CAI0",
           "rule": "最多停留 2 小時。限國際線。未滿 2 歲免費。"
+        },
+        "amex": {
+          "source": "ax.ppCAI2",
+          "rule": "限第三航廈國際線出發。未滿 2 歲兒童由成人陪同可免費入場。"
+        },
+        "amexeva": {
+          "source": "ax.ppCAI2",
+          "sameAs": "amex"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "amexNetwork": "plaza"
     },
     {
       "code": "JNB",

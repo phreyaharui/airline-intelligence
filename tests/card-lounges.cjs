@@ -4,9 +4,9 @@ const {join}=require('node:path');
 const vm=require('node:vm');
 const assert=require('node:assert/strict');
 const load=name=>readFileSync(join(__dirname,'..',name),'utf8');
-const {guide,plans,findRooms,currentPlan,sourceAddress}=vm.runInNewContext(
+const {guide,plans,findRooms,currentPlan,sourceAddress,amexEntry,entryMethod,amexComparison}=vm.runInNewContext(
   ['source-links.js','cards/data.js','cards/cards.js'].map(load).join('\n')+
-  '\n({guide:cardLoungeGuide,plans:accessPlans,findRooms,currentPlan,sourceAddress})',{URL});
+  '\n({guide:cardLoungeGuide,plans:accessPlans,findRooms,currentPlan,sourceAddress,amexEntry,entryMethod,amexComparison})',{URL});
 const keys=new Set();
 const checkSource=id=>assert.ok(id && sourceAddress(guide.links[id]),'Missing official link '+id);
 for(const [id,plan] of Object.entries(plans)){
@@ -33,7 +33,8 @@ for(const r of [...guide.rooms,...guide.pending]){
     checkSource(method.source);
     if(method.terms) checkSource(method.terms);
     const host=new URL(guide.links[method.source]).hostname;
-    assert.equal(host,{pp:'www.prioritypass.com',mc:'airport.mastercard.com',lk:'www.tw.jcb',jp:'www.tw.jcb',amex:'www.americanexpress.com',dp:'en.dragonpass.com.cn',
+    assert.equal(host,{pp:'www.prioritypass.com',mc:'airport.mastercard.com',lk:'www.tw.jcb',jp:'www.tw.jcb',amex:'www.americanexpress.com',amexblack:'www.americanexpress.com',
+      amexeva:r.amexNetwork==='eva'?'www.evaair.com':'www.americanexpress.com',dp:'en.dragonpass.com.cn',
       visa:'www.youfirst.com.tw',vca:'www.visaairportcompanion.ca',vac:r.code==='GRU'?'www.visa.com.br':'www.visa.com.ar',
       dc:'www.dinersclub.com',dcjp:'www.diners.co.jp',ukr:'www.unionpayintl.com',
       uhk:'loungekey.com',uprestige:'loungekey.com'}[id]);
@@ -42,7 +43,7 @@ for(const r of [...guide.rooms,...guide.pending]){
 const find=(airport='',program='',terminal='',query='',day='2026-12-20')=>
   findRooms(guide,{airport,program,terminal,query},day);
 assert.equal(find().length,guide.rooms.length);
-assert.equal(find('TPE').length,5);
+assert.equal(find('TPE').length,8);
 assert.equal(find('TPE','amex','T2').length,2);
 assert.equal(find('TPE','pp','T2').length,3);
 assert.equal(find('','', '', 'ＴＰＥ 龍騰').length,5);
@@ -99,7 +100,7 @@ assert.equal(find('SYD','dp','T1')[0].room.name.includes('抵達'),true);
 assert.equal(find('SYD','mc','T1')[0].room.name.includes('出境'),true);
 assert.equal(find('AMS','pp','出發大廳 2').length,1);
 assert.match(find('LAX','pp')[0].room.warning,/35/);
-assert.equal(find('SEA','amex').length,1);
+assert.equal(find('SEA','amex').length,3);
 assert.equal(find('LGA','amex','B 航廈').length,1);
 assert.equal(find('','','','ＣＤＧ 龍騰')[0].room.code,'CDG');
 assert.equal(find('','','','Dubai PP').length,2);
@@ -107,7 +108,8 @@ for(const code of airports){
   assert.equal(find('','','',code.toLowerCase()).length,find(code).length,code);
 }
 assert.equal(find('SGN','','國際航廈').length,find('SGN').length);
-assert.equal(find('LAX','','B 航廈').length,find('LAX').length);
+assert.equal(find('LAX','','B 航廈').length+1,find('LAX').length);
+assert.equal(find('LAX','','T3')[0].room.name,'Delta Sky Club');
 assert.equal(find('GUM','mc')[0].room.hours,'23:00–翌日 17:00');
 
 // Each benefit and entry window is scoped to the specific membership.
@@ -236,3 +238,60 @@ for(const {room} of find('','vca')){
     assert.match(url.searchParams.get('loungeCode'),/^N[0-9]+$/);
   }
 }
+
+// Separate card, cabin, operating carrier and membership routes.
+for(const [,,, ,refs] of amexComparison) refs.forEach(checkSource);
+const ids=['amexblack','amex','amexeva'];
+for(const r of guide.rooms){
+  const matches=ids.filter(id=>r.methods[id]);
+  if(!matches.length)continue;
+  const all=['centurion','australia','sidecar'].includes(r.amexNetwork);
+  assert.deepEqual(matches,all?ids:r.amexNetwork==='eva'?['amexeva']:['amex','amexeva']);
+  if(r.methods.amex){
+    assert.equal(entryMethod(r,'amexeva').window,r.methods.amex.window);
+    assert.equal(entryMethod(r,'amexeva').rule,r.methods.amex.rule);
+    assert.equal(entryMethod(r,'amexeva').source,r.methods.amex.source);
+  }
+  for(const id of matches){
+    const detail=amexEntry(r,id);
+    assert.ok(detail.lines.length);
+    detail.sources.forEach(checkSource);
+    if(id==='amexblack')assert.doesNotMatch(detail.lines.join(''),/出發前 3 小時|1 位同班機|限起飛前 90/);
+  }
+}
+const rules=(code,id,query='')=>amexEntry(find(code,id,'',query)[0].room,id).lines.join('');
+assert.equal(find('TPE','amexblack').length,0);
+assert.equal(find('TPE','amex').length,4);
+assert.equal(find('TPE','amexeva').length,7);
+assert.equal(find('TPE','amexeva','T2','Garden').length,1);
+assert.equal(find('TPE','amex','','Garden').length,0);
+assert.equal(find('KHH','amexeva').length,1);
+assert.equal(find('KHH','amex').length,0);
+assert.match(rules('TPE','amexeva','Garden'),/I 艙.*Z 艙.*非自願升等.*不可攜伴/);
+assert.match(rules('TPE','amexeva','Star'),/豪華經濟艙/);
+assert.match(rules('TPE','amexeva','Club'),/經濟艙/);
+assert.match(rules('TPE','amexeva','Blossom'),/轉機旅客不適用/);
+assert.match(rules('TSA','amex'),/國際線出發/);
+assert.match(rules('YVR','amexeva'),/3 小時.*Priority Pass.*2 小時/);
+assert.match(rules('LAS','amexeva','Sidecar'),/90 分鐘/);
+assert.match(rules('HKG','amexblack'),/2 位賓客.*未滿 18 歲/);
+assert.match(rules('HKG','amex','百夫長'),/1 位同班機.*3 小時.*5 小時/);
+assert.match(rules('SYD','amexblack'),/17 歲以下/);
+assert.match(rules('HND','amexeva','達美'),/基本經濟艙.*轉機.*付費/);
+assert.match(rules('PHX','amex','Escape'),/美國發行/);
+assert.equal(find('BNE','amex','','Escape').length,0);
+assert.equal(find('HND','amexblack','','Delta').length,0);
+assert.equal(find('HND','amex','','Delta One').length,0);
+assert.equal(find('PHX','amexblack','','Escape').length,0);
+assert.equal(find('','amexblack').length,21);
+assert.equal(find('','amex').length,47);
+assert.equal(find('','amexeva').length,51);
+for(const word of ['AMEX','美國運通','美運','American Express']){
+  assert.equal(find('','','',word).length,51);
+}
+for(const [word,id] of [['長白','amexeva'],['長榮簽帳白金','amexeva'],['大白','amex'],['黑卡','amexblack'],['Centurion 卡','amexblack'],['百夫長卡','amexblack']]){
+  const list=find('','','',word);
+  assert.equal(list.length,find('',id).length,word);
+  assert.ok(list.every(row=>row.methods.join(',')===id),word);
+}
+console.log('Taiwan Amex cards and program-specific room restrictions passed.');

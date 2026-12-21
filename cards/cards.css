@@ -151,3 +151,46 @@ footer .wrap{gap:6px;padding:23px 0;flex-wrap:wrap}
  .tag{font-size:.81rem;padding:4px 8px}
  .tags{gap:6px}
 }
+
+/* Taiwan-issued Amex cards, with a separate enrolment path for Priority Pass. */
+.amexblack{background:#252e40;color:#fff}
+.amexeva{background:#ddf5ec;color:#006347}
+.axPanel{border-top:1px solid var(--line);margin-top:16px;padding-top:12px}
+.axTop,.axActions,.axButtons,.axToggle{display:flex;align-items:center;flex-wrap:wrap}
+.axTop{justify-content:space-between;gap:4px 8px;color:#405b7e;font-size:.87rem;font-weight:650}
+.axDate{font-size:.8rem;font-weight:450;color:var(--muted);font-variant-numeric:tabular-nums}
+.axButtons{gap:8px;margin-top:8px}
+.axButtons button{min-height:42px;padding:8px 18px;font-size:.91rem;color:#18395f;background:#f6f9ff;border:1px solid #d8e2ef;border-radius:9px;line-height:1.4}
+.axButtons button:hover{border-color:#749ac7}
+.axButtons button[aria-pressed=true]{background:#1456bf;color:white;border-color:#1456bf}
+.axButtons [data-ax=amexblack][aria-pressed=true]{background:#252e40;border-color:#252e40}
+.axButtons [data-ax=amexeva][aria-pressed=true]{background:#076348;border-color:#076348}
+.axActions{gap:3px 22px;margin-top:7px}
+.axActions button{text-align:left;min-height:36px;line-height:1.38;font-size:.91rem}
+.axToggle{gap:6px;flex-wrap:nowrap}
+.axToggle svg{flex:none;stroke:currentColor;fill:none;width:18px;height:18px;stroke-width:1.9}
+.axToggle[aria-expanded=true] svg{transform:rotate(180deg)}
+.axSection{font-size:.93rem;line-height:1.6;color:#354f72;padding:14px 0;border-top:1px solid var(--line)}
+.axSection h3{font-size:1rem;color:var(--ink);margin-bottom:9px}
+.axPair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.axPair>div,.axEva{border-radius:9px;padding:10px 14px;background:#f2f5f8;overflow-wrap:anywhere}
+.axPair>div+div{background:#edf5ff}
+.axPair h4{color:#27354b;font-size:.89rem;line-height:1.5;margin-bottom:4px}
+.axPair>div+div h4{color:#174e90}
+.axEva{margin-top:8px;background:#e8f7ef;color:#05533f}
+.axNote{margin-top:8px;color:#496383;font-size:.88rem}
+.axNotice{font-size:.88rem;color:#3c597d;margin-top:7px;font-weight:600}
+.axMethod .keyRule{font-weight:600;color:#183c69}
+.axMethod p:last-of-type:not(:first-of-type){font-size:.9rem}
+@media(max-width:650px){
+ .axTop{font-size:.83rem}
+ .axButtons{display:grid;grid-template-columns:1.38fr 1fr 1fr;gap:5px}
+ .axButtons button{font-size:.86rem;padding:7px 2px;min-height:44px;height:100%;text-wrap:balance;overflow-wrap:anywhere}
+ .axActions{gap:0 12px}
+ .axActions button{font-size:.88rem;min-height:40px}
+ .axPair{grid-template-columns:minmax(0,1fr);gap:6px}
+ .axPair>div,.axEva{padding:10px 12px}
+ .axSection .links{gap:5px 13px}
+ .axSection .links a{padding:5px 0}
+}
+@media(max-width:359px){.axButtons button{font-size:.8rem}.axDate{font-size:.76rem}}

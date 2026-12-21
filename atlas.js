@@ -362,11 +362,17 @@ function roomCard(r,id){
   const more=[...network.sources,...(id==='BR'?travel[id].loungeSources.filter(([n])=>n.includes('銀卡')):[])];
   for(const entry of more)if(!links.some(link=>link[1]===entry[1]))links.push(entry);
  }
+ // A card benefit is independent of the airline's own guest allowance.
+ const byCard=id==='BR'?'eva':id==='DL'&&r.name==='Delta Sky Club'?'delta':'';
+ const cardRoom=byCard&&cardLoungeGuide.rooms.find(room=>room.amexNetwork===byCard&&room.code===r.code&&
+   (room.name===r.name||room.name==='長榮航空 · '+r.name));
+ const cardRoute=cardRoom?'<p class="roomNote">'+(byCard==='eva'?'長榮簽帳白金卡限本人，須另查航班及艙等。':'美運簽帳白金卡另有航班及票種限制。')+
+   ' <a href="?topic=lounge&amp;view=cards&amp;airport='+encodeURIComponent(r.code)+'&amp;program='+(byCard==='eva'?'amexeva':'amex')+'&amp;terminal='+encodeURIComponent(cardRoom.terminal)+'">查信用卡入場規定 →</a></p>':'';
  return '<section class="roomCard"><div class="roomTitle">'+roomHeading(r)+'</div>'+
  (roomArea(r)?'<div class="roomWhere">'+icon('pin')+esc(roomArea(r))+'</div>':'')+
  '<details class="roomAccess"><summary aria-label="'+esc(r.name+'・入場與攜伴規定')+'">入場與攜伴規定'+icon('down')+'</summary>'+
  (rows?.length?'<p class="roomWho">'+esc(r.access)+'</p>':'')+rules+(note?'<p class="roomNote">'+esc(note)+'</p>':'')+
- '</details>'+reciprocal+'<details class="roomDetails"><summary>查閱來源'+icon('down')+'</summary>'+travelLinks(links)+'</details></section>';
+ cardRoute+'</details>'+reciprocal+'<details class="roomDetails"><summary>查閱來源'+icon('down')+'</summary>'+travelLinks(links)+'</details></section>';
 }
 function airportBody(id,code){
  const codes=stationCodes(id),rows=roomList(id).filter(r=>r.code===code);

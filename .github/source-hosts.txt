@@ -55,6 +55,7 @@ en.dragonpass.com.cn
 enews.vietnamairlines.com
 english.kitakyu-air.jp
 enrich.malaysiaairlines.com
+escapelounges.com
 eservice.evaair.com
 extint.csair.com
 faq.flyfrontier.com
@@ -406,6 +407,7 @@ www.sendai-airport.co.jp
 www.shenzhenair.com
 www.sichuanair.com
 www.singaporeair.com
+www.skyharbor.com
 www.skyteamlounges.com
 www.solaseedair.jp
 www.southwest.com
