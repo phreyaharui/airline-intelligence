@@ -216,7 +216,17 @@ const loungeGuide = {
   "AYT": "安塔利亞",
   "UIH": "歸仁符吉",
   "DLI": "大叻蓮姜",
-  "KMG": "昆明長水"
+  "KMG": "昆明長水",
+  "YUL": "蒙特婁特魯多",
+  "LGA": "紐約拉瓜迪亞",
+  "DCA": "華盛頓雷根",
+  "CLT": "夏洛特道格拉斯",
+  "SLC": "鹽湖城",
+  "SAN": "聖地牙哥（加州）",
+  "ANC": "安克拉治",
+  "PDX": "波特蘭（奧勒岡州）",
+  "MSP": "明尼阿波利斯聖保羅",
+  "DTW": "底特律都會"
  },
  "links": [
   [
@@ -2790,6 +2800,230 @@ const loungeGuide = {
   [
    "法蘭克福機場 Z 區位置與時間",
    "https://www.frankfurt-airport.com/en/locations/l/lufthansa-senator-lounge/lh-senator-3.html"
+  ],
+  [
+   "杜勒斯機場貴賓室位置",
+   "https://www.flydulles.com/travel-information/services-amenities/airport-lounges"
+  ],
+  [
+   "休士頓機場法航與荷航貴賓室",
+   "https://www.fly2houston.com/airport-business/newsroom/articles/item/air-france-unveils-refreshed-lounge-at-iah-terminal-d/"
+  ],
+  [
+   "休士頓機場 Executive Club",
+   "https://www.fly2houston.com/airport-business/newsroom/articles/item/houston-airports-completes-full-renovation-of-iah-executive-club/"
+  ],
+  [
+   "星宇機場及入場資訊",
+   "https://www.starlux-airlines.com/en-AU/check-in-fly/travel-information/airport-and-transportation/north-america"
+  ],
+  [
+   "阿拉斯加航空營業時間",
+   "https://www.alaskaair.com/en-au/content/airport-lounge/location-and-hours"
+  ],
+  [
+   "舊金山機場華航貴賓室",
+   "https://www.flysfo.com/passengers/flight-info/airlines-sfo/china-airlines"
+  ],
+  [
+   "加航 Café 入場規定",
+   "https://www.aircanada.com/tw/en/aco/home/fly/premium-services/accafe.html"
+  ],
+  [
+   "舊金山機場位置與時間",
+   "https://www.flysfo.com/passengers/shop-dine-relax/lounges?airline_terminal=2"
+  ],
+  [
+   "蒙特婁機場國內線位置",
+   "https://yulsatisfaction.admtl.com/hc/en-ca/articles/29197031444253-Where-is-the-Air-Canada-Maple-Leaf-Lounge-Canada-located"
+  ],
+  [
+   "蒙特婁機場赴美線位置",
+   "https://yulsatisfaction.admtl.com/hc/en-ca/articles/29203147839261-Where-is-the-Air-Canada-Maple-Leaf-Lounge-United-States-located"
+  ],
+  [
+   "蒙特婁機場國際線位置",
+   "https://yulsatisfaction.admtl.com/hc/en-ca/articles/29198253198621-Where-is-the-Air-Canada-Maple-Leaf-Lounge-International-located"
+  ],
+  [
+   "卡加利機場館別及時間",
+   "https://www.yyc.com/shop-dine-relax/lounges"
+  ],
+  [
+   "溫哥華機場 Café",
+   "https://www.yvr.ca/en/passengers/dine-shop-and-services/567"
+  ],
+  [
+   "蒙特婁機場 Café",
+   "https://yulsatisfaction.admtl.com/hc/en-ca/articles/29092993946269-Where-is-the-Air-Canada-Caf%C3%A9-located"
+  ],
+  [
+   "西捷金卡攜伴",
+   "https://www.westjet.com/en-gb/rewards/tiers/gold"
+  ],
+  [
+   "西捷白金卡攜伴",
+   "https://www.westjet.com/en-gb/rewards/tiers/platinum"
+  ],
+  [
+   "轉機動線",
+   "https://www.prioritypass.com/en-GB/lounges/canada/calgary-international/yyc6-elevation-lounge"
+  ],
+  [
+   "D 指廊位置",
+   "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/harry-reid-international/las4-the-club-las"
+  ],
+  [
+   "多倫多 Signature Suite 入場規定及重開公告",
+   "https://www.aircanada.com/ca/en/ado/home/fly/premium-services/signature-suite.html"
+  ],
+  [
+   "溫哥華 Signature Suite 入場規定",
+   "https://www.aircanada.com/ch/en/aco/home/fly/premium-services/signature-suite.html"
+  ],
+  [
+   "JFK 美航館別與營業時間",
+   "https://www.aa.com/web/i18n/travelInformation/airportAmenities/jfk-club.html"
+  ],
+  [
+   "ORD 美航館別與營業時間",
+   "https://www.aa.com/web/i18n/travelInformation/airportAmenities/ord-club.html"
+  ],
+  [
+   "DFW 美航館別與營業時間",
+   "https://www.aa.com/web/i18n/travelInformation/airportAmenities/dfw-club.html"
+  ],
+  [
+   "CLT 美航館別與營業時間",
+   "https://www.aa.com/web/i18n/travelInformation/airportAmenities/clt-club.html"
+  ],
+  [
+   "Provisions 服務與入場資格",
+   "https://www.aa.com/pubcontent/en_US/travel-info/clubs/provisions-lounge.html"
+  ],
+  [
+   "MIA 美航館別與營業時間",
+   "https://www.aa.com/pubcontent/en_US/travelInformation/airportAmenities/mia-club.html"
+  ],
+  [
+   "PHL 美航館別與營業時間",
+   "https://www.aa.com/pubcontent/en_US/travelInformation/airportAmenities/phl-club.html"
+  ],
+  [
+   "DCA 美航館別與營業時間",
+   "https://www.aa.com/web/i18n/travelInformation/airportAmenities/dca-club.html"
+  ],
+  [
+   "PHX 美航館別與營業時間",
+   "https://www.aa.com/web/i18n/travelInformation/airportAmenities/phx-club.html"
+  ],
+  [
+   "BOS 美航館別與營業時間",
+   "https://www.aa.com/pubcontent/en_US/travelInformation/airportAmenities/bos-club.html"
+  ],
+  [
+   "DEN 美航館別與營業時間",
+   "https://www.aa.com/web/i18n/travelInformation/airportAmenities/den-club.html"
+  ],
+  [
+   "SFO 美航館別與營業時間",
+   "https://www.aa.com/pubcontent/en_US/travelInformation/airportAmenities/sfo-club.html"
+  ],
+  [
+   "LGA 美航館別與營業時間",
+   "https://www.aa.com/web/i18n/travelInformation/airportAmenities/lga-club.html"
+  ],
+  [
+   "IAH 美航館別與營業時間",
+   "https://www.aa.com/web/i18n/travelInformation/airportAmenities/iah-club.html"
+  ],
+  [
+   "EWR 美航館別與營業時間",
+   "https://www.aa.com/web/i18n/travelInformation/airportAmenities/ewr-club.html"
+  ],
+  [
+   "ATL 美航館別與營業時間",
+   "https://www.aa.com/pubcontent/en_US/travelInformation/airportAmenities/atl-club.html"
+  ],
+  [
+   "YYZ 美航館別與營業時間",
+   "https://www.aa.com/pubcontent/en_US/travelInformation/airportAmenities/yyz-club.html"
+  ],
+  [
+   "HNL 美航館別與營業時間",
+   "https://www.aa.com/pubcontent/en_US/travelInformation/airportAmenities/hnl-club.html"
+  ],
+  [
+   "SEA 達美貴賓室位置及時間",
+   "https://www.delta.com/us/en/delta-sky-club/locations?airportCode=SEA"
+  ],
+  [
+   "LGA 達美貴賓室位置及時間",
+   "https://www.delta.com/eu/en/airports/united-states/new-york-city-sky-club-laguardia-airport-map"
+  ],
+  [
+   "HNL 達美貴賓室位置及時間",
+   "https://www.delta.com/us/en/delta-sky-club/locations?airportCode=HNL"
+  ],
+  [
+   "SFO 達美貴賓室位置及時間",
+   "https://www.delta.com/global/en/airports/united-states/san-francisco-sky-club-airport-map"
+  ],
+  [
+   "BOS 達美貴賓室位置及時間",
+   "https://www.delta.com/us/en/airports/united-states/boston-sky-club-airport-map"
+  ],
+  [
+   "SLC 達美貴賓室位置及時間",
+   "https://www.delta.com/global/en/airports/united-states/salt-lake-city-sky-club-airport-map"
+  ],
+  [
+   "MSP 達美貴賓室位置及時間",
+   "https://www.delta.com/us/en/delta-sky-club/locations?airportCode=MSP"
+  ],
+  [
+   "DTW 達美貴賓室位置及時間",
+   "https://www.delta.com/us/en/airports/united-states/detroit-sky-club-airport-map"
+  ],
+  [
+   "ATL 達美貴賓室位置及時間",
+   "https://www.delta.com/us/en/airports/united-states/atlanta-sky-club-airport-map"
+  ],
+  [
+   "西側衛星廊位置",
+   "https://en.dragonpass.com.cn/lounge/10850953"
+  ],
+  [
+   "D18B 位置",
+   "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/george-bush-intercontinental/iah7-air-france-lounge"
+  ],
+  [
+   "法航當站貴賓室",
+   "https://wwws.airfrance.us/information/prepare/salons/sfo"
+  ],
+  [
+   "法航當站貴賓室",
+   "https://wwws.airfrance.us/information/prepare/salons/yul"
+  ],
+  [
+   "法航當站貴賓室",
+   "https://wwws.airfrance.us/information/prepare/salons/bos"
+  ],
+  [
+   "M17 附近位置",
+   "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/ohare-international/ord11-air-france-lounge"
+  ],
+  [
+   "法航當站貴賓室",
+   "https://wwws.airfrance.us/information/prepare/salons/ord"
+  ],
+  [
+   "A 指廊位置",
+   "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/washington-dulles-international/iad6-air-france-klm-lounge"
+  ],
+  [
+   "D16 附近位置",
+   "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/george-bush-intercontinental/iah6-klm-crown-lounge"
   ]
  ],
  "records": {
@@ -2965,7 +3199,7 @@ const loungeGuide = {
     },
     {
      "code": "IAD",
-     "area": "C 區 · C17 附近",
+     "area": "C 指廊 · C18 附近",
      "name": "United Polaris Lounge 北極星貴賓室",
      "kind": "自營",
      "access": "限合格的聯航 Polaris 票價及下列夥伴長程國際線。",
@@ -2993,7 +3227,8 @@ const loungeGuide = {
       1,
       2,
       3,
-      4
+      4,
+      643
      ]
     },
     {
@@ -3422,7 +3657,115 @@ const loungeGuide = {
     },
     {
      "code": "IAD",
-     "area": "E 區 · E14、E16 對面",
+     "area": "C 指廊 · C7 附近",
+     "name": "United Club · C7",
+     "kind": "自營",
+     "access": "持當日合格登機證，按下列資格入場。",
+     "guest": "依資格",
+     "note": "以 MileagePlus 金卡以上資格使用美國境內 United Club，須有合格國際行程。",
+     "rules": [
+      [
+       "合格國際商務艙或 Polaris Base",
+       "限本人"
+      ],
+      [
+       "星盟金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "Individual 會籍",
+       "限本人"
+      ],
+      [
+       "All Access 會籍",
+       "2 位成人，或 1 位成人及未滿 18 歲受扶養子女"
+      ],
+      [
+       "有效單次券",
+       "每人 1 張，未滿 2 歲幼兒除外，視容量受理"
+      ]
+     ],
+     "links": [
+      643,
+      1,
+      8
+     ]
+    },
+    {
+     "code": "IAD",
+     "area": "C 指廊 · C17 附近",
+     "name": "United Club · C17",
+     "kind": "自營",
+     "access": "持當日合格登機證，按下列資格入場。",
+     "guest": "依資格",
+     "note": "以 MileagePlus 金卡以上資格使用美國境內 United Club，須有合格國際行程。",
+     "rules": [
+      [
+       "合格國際商務艙或 Polaris Base",
+       "限本人"
+      ],
+      [
+       "星盟金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "Individual 會籍",
+       "限本人"
+      ],
+      [
+       "All Access 會籍",
+       "2 位成人，或 1 位成人及未滿 18 歲受扶養子女"
+      ],
+      [
+       "有效單次券",
+       "每人 1 張，未滿 2 歲幼兒除外，視容量受理"
+      ]
+     ],
+     "links": [
+      643,
+      1,
+      8
+     ]
+    },
+    {
+     "code": "IAD",
+     "area": "D 指廊 · D8 附近",
+     "name": "United Club · D8",
+     "kind": "自營",
+     "access": "持當日合格登機證，按下列資格入場。",
+     "guest": "依資格",
+     "note": "以 MileagePlus 金卡以上資格使用美國境內 United Club，須有合格國際行程。",
+     "rules": [
+      [
+       "合格國際商務艙或 Polaris Base",
+       "限本人"
+      ],
+      [
+       "星盟金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "Individual 會籍",
+       "限本人"
+      ],
+      [
+       "All Access 會籍",
+       "2 位成人，或 1 位成人及未滿 18 歲受扶養子女"
+      ],
+      [
+       "有效單次券",
+       "每人 1 張，未滿 2 歲幼兒除外，視容量受理"
+      ]
+     ],
+     "links": [
+      643,
+      1,
+      8
+     ]
+    },
+    {
+     "code": "IAD",
+     "area": "E 指廊 · AeroTrain 車站旁，E14、E16 對面",
      "name": "United Club",
      "kind": "自營",
      "access": "持當日合格登機證，按下列資格入場。",
@@ -3453,7 +3796,8 @@ const loungeGuide = {
      "links": [
       25,
       1,
-      8
+      8,
+      643
      ]
     },
     {
@@ -4363,94 +4707,222 @@ const loungeGuide = {
     },
     {
      "code": "YVR",
-     "area": "國際線 4 樓 · D67 與 D68 之間",
+     "area": "非美國線國際出發 · 4 樓 D67 與 D68 之間",
      "name": "Plaza Premium Lounge",
      "kind": "合約",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
-     "guest": "依長榮當站安排",
+     "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
+     "guest": "依長榮會員等級及班號",
      "links": [
       42,
       30,
       31
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ],
+      [
+       "其他聯營票",
+       "金卡限本人，鑽石卡可帶 1 位同班機旅客"
+      ]
      ]
+    },
+    {
+     "code": "YYZ",
+     "area": "T1 · 國內線環亞貴賓室，D 安檢站後 3 樓",
+     "name": "Plaza Premium Lounge · 國內線",
+     "kind": "合約",
+     "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
+     "guest": "依長榮會員等級及班號",
+     "links": [
+      42,
+      30,
+      31
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ],
+      [
+       "其他聯營票",
+       "金卡限本人，鑽石卡可帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "國際線環亞館整修期間，長榮邀請旅客改走 D 安檢站。離館後需下至 2 樓，請預留 10–15 分鐘步行至 E 區登機門。"
     },
     {
      "code": "ORD",
-     "area": "M18 登機門附近",
+     "area": "T5 · M18 附近，07:00–00:00",
      "name": "LOT Business Lounge",
      "kind": "夥伴",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
-     "guest": "依長榮當站安排",
+     "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
+     "guest": "依長榮會員等級及班號",
      "links": [
       42,
       30,
       31
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ],
+      [
+       "其他聯營票",
+       "金卡限本人，鑽石卡可帶 1 位同班機旅客"
+      ]
      ]
     },
     {
      "code": "DFW",
-     "area": "D 航廈 4 樓 · D14–D16 對面",
+     "area": "D 航廈 4 樓 · D14–D16 對面，自 D18 安檢後搭電扶梯上樓",
      "name": "Plaza Premium First",
      "kind": "合約",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
-     "guest": "依長榮當站安排",
+     "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
+     "guest": "依長榮會員等級及班號",
      "links": [
       42,
       30,
       31
-     ]
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ],
+      [
+       "其他聯營票",
+       "金卡限本人，鑽石卡可帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "起飛前 3 小時 30 分開放，依邀請函分館，未滿 21 歲須成人陪同。此館提供淋浴。"
     },
     {
      "code": "DFW",
-     "area": "D 航廈 4 樓 · D14–D16 對面",
+     "area": "D 航廈 4 樓 · D14–D16 對面，自 D18 安檢後搭電扶梯上樓",
      "name": "Plaza Premium Lounge",
      "kind": "合約",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
-     "guest": "依長榮當站安排",
+     "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
+     "guest": "依長榮會員等級及班號",
      "links": [
       42,
       30,
       31
-     ]
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ],
+      [
+       "其他聯營票",
+       "金卡限本人，鑽石卡可帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "起飛前 3 小時 30 分開放，依邀請函分館，未滿 21 歲須成人陪同。淋浴限 Plaza Premium First 館。"
     },
     {
      "code": "IAH",
-     "area": "D 航廈 · D12 旁",
+     "area": "D 航廈 · D12 旁，起飛前 4 小時開放",
      "name": "Executive Club",
      "kind": "合約",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
-     "guest": "依長榮當站安排",
+     "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
+     "guest": "依長榮會員等級及班號",
      "links": [
       42,
       30,
-      31
+      31,
+      645
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ],
+      [
+       "其他聯營票",
+       "金卡限本人，鑽石卡可帶 1 位同班機旅客"
+      ]
      ]
     },
     {
      "code": "LAX",
-     "area": "Tom Bradley 國際航廈 · 6 樓",
+     "area": "Tom Bradley 國際航廈 · 中庭鐘塔旁搭電梯至 6 樓，07:30–00:00",
      "name": "Star Alliance Lounge",
      "kind": "聯盟",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
-     "guest": "依長榮當站安排",
-     "note": "長榮金卡、鑽石卡均限 1 位同班機旅客，孩童占名額。",
+     "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
+     "guest": "依長榮會員等級及班號",
      "links": [
       42,
       30,
       31
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "其他聯營票",
+       "金卡限本人，鑽石卡可帶 1 位同班機旅客"
+      ]
      ]
     },
     {
      "code": "JFK",
-     "area": "T1 · 安檢後左側",
+     "area": "T1 · 安檢後左側，起飛前 4 小時開放",
      "name": "Lufthansa Lounge",
      "kind": "夥伴",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
-     "guest": "依長榮當站安排",
+     "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
+     "guest": "依長榮會員等級及班號",
      "links": [
       42,
       30,
       31
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ],
+      [
+       "其他聯營票",
+       "金卡限本人，鑽石卡可帶 1 位同班機旅客"
+      ]
      ]
     },
     {
@@ -4458,77 +4930,166 @@ const loungeGuide = {
      "area": "國際航廈 A 區 · 3 樓安檢後左側",
      "name": "Air France Lounge",
      "kind": "夥伴",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
-     "guest": "依長榮當站安排",
+     "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
+     "guest": "依長榮會員等級及班號",
      "links": [
       42,
       30,
       31
-     ]
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ],
+      [
+       "其他聯營票",
+       "金卡限本人，鑽石卡可帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "長榮於起飛前 3 小時 30 分起安排入場，請依邀請函指定的館別前往。未滿 21 歲須成人陪同。"
     },
     {
      "code": "SFO",
      "area": "國際航廈 A 區 · 4 樓",
      "name": "Golden Gate Lounge",
      "kind": "合約",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
-     "guest": "依長榮當站安排",
+     "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
+     "guest": "依長榮會員等級及班號",
      "links": [
       42,
       30,
       31
-     ]
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ],
+      [
+       "其他聯營票",
+       "金卡限本人，鑽石卡可帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "長榮於起飛前 3 小時 30 分起安排入場，請依邀請函指定的館別前往。未滿 21 歲須成人陪同。"
     },
     {
      "code": "SFO",
      "area": "國際航廈 A 區 · 4 樓",
      "name": "Air India Maharaja Lounge",
      "kind": "夥伴",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
-     "guest": "依長榮當站安排",
+     "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
+     "guest": "依長榮會員等級及班號",
      "links": [
       42,
       30,
       31
-     ]
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ],
+      [
+       "其他聯營票",
+       "金卡限本人，鑽石卡可帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "長榮於起飛前 3 小時 30 分起安排入場，請依邀請函指定的館別前往。未滿 21 歲須成人陪同。"
     },
     {
      "code": "SFO",
      "area": "國際航廈 A 區 · 3 樓 A5 旁",
      "name": "British Airways Lounge",
      "kind": "夥伴",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
-     "guest": "依長榮當站安排",
+     "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
+     "guest": "依長榮會員等級及班號",
      "links": [
       42,
       30,
       31
-     ]
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ],
+      [
+       "其他聯營票",
+       "金卡限本人，鑽石卡可帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "長榮於起飛前 3 小時 30 分起安排入場，請依邀請函指定的館別前往。未滿 21 歲須成人陪同。"
     },
     {
      "code": "SEA",
-     "area": "S 區 · S9 樓上",
+     "area": "南衛星廊 · 搭電車往 S 區，由 S9 旁上樓，起飛前 3 小時 30 分開放",
      "name": "The Club at SEA",
      "kind": "合約",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
-     "guest": "依長榮當站安排",
+     "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
+     "guest": "依長榮會員等級及班號",
      "links": [
       42,
       30,
       31
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ],
+      [
+       "其他聯營票",
+       "金卡限本人，鑽石卡可帶 1 位同班機旅客"
+      ]
      ]
     },
     {
      "code": "IAD",
-     "area": "A 區 · A19 旁",
+     "area": "搭 AeroTrain 前往 A 區 · A19 旁，起飛前 3 小時 30 分開放",
      "name": "Air France Lounge",
      "kind": "夥伴",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
-     "guest": "依長榮當站安排",
+     "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
+     "guest": "依長榮會員等級及班號",
      "links": [
       42,
       30,
-      31
+      31,
+      643
+     ],
+     "rules": [
+      [
+       "長榮金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "長榮鑽石卡",
+       "2 位同班機旅客"
+      ],
+      [
+       "其他聯營票",
+       "金卡限本人，鑽石卡可帶 1 位同班機旅客"
+      ]
      ]
     },
     {
@@ -4956,7 +5517,7 @@ const loungeGuide = {
     },
     {
      "code": "SFO",
-     "area": "國際航廈 A 區 · 4 樓 A1 附近",
+     "area": "國際航廈 A 區 · 4 樓 A1 附近，08:30–23:40",
      "name": "China Airlines Lounge 華航貴賓室",
      "kind": "自營",
      "access": "以下為華航、華信自營國際線出境的會員資格。商務艙及聯盟旅客依航班邀請入場。",
@@ -4991,7 +5552,8 @@ const loungeGuide = {
      "links": [
       51,
       46,
-      47
+      47,
+      648
      ]
     },
     {
@@ -5702,25 +6264,26 @@ const loungeGuide = {
     },
     {
      "code": "LAX",
-     "area": "管制區 5 樓",
+     "area": "Tom Bradley 國際航廈 · 安檢後 5 樓",
      "name": "Qantas First Lounge",
      "kind": "夥伴",
      "access": "星宇自營航班的頭等艙旅客。",
      "guest": "依頭等艙邀請確認",
-     "note": "頭等館按艙等邀請，會員攜伴請另核對館別。",
+     "note": "頭等館關閉時改用 Qantas Oneworld Lounge。",
      "links": [
       85,
-      65
+      65,
+      646
      ]
     },
     {
      "code": "LAX",
-     "area": "管制區 5 樓",
+     "area": "Tom Bradley 國際航廈 · 安檢後 5 樓，06:30 起",
      "name": "Qantas Oneworld Lounge",
      "kind": "夥伴",
      "access": "星宇自營航班的商務艙，以及頭等館關閉時的頭等艙旅客。",
      "guest": "依卡級及當班邀請確認",
-     "note": "美航銷售的 AA／JX 聯營商務艙請先確認資格。",
+     "note": "美國航空銷售、星宇執飛的 AA／JX 聯營商務艙，暫不適用此項權益。未滿 21 歲須成人陪同。",
      "links": [
       85,
       65
@@ -5733,33 +6296,36 @@ const loungeGuide = {
      "kind": "夥伴",
      "access": "星宇自營航班的頭等艙、商務艙旅客。",
      "guest": "依卡級及當班邀請確認",
-     "note": "美航銷售的 AA／JX 聯營商務艙請先確認資格。",
+     "note": "美國航空銷售、星宇執飛的 AA／JX 聯營商務艙，暫不適用此項權益。未滿 18 歲須成人陪同。",
      "links": [
       86,
-      65
+      65,
+      189,
+      647
      ]
     },
     {
      "code": "SEA",
-     "area": "S 區夾層",
+     "area": "南衛星廊 · S9 上方夾層",
      "name": "The Club at SEA",
      "kind": "合約",
      "access": "星宇自營航班的頭等艙、商務艙旅客。",
      "guest": "依卡級及當班邀請確認",
-     "note": "美航銷售的 AA／JX 聯營商務艙請先確認資格。",
+     "note": "美國航空銷售、星宇執飛的 AA／JX 聯營商務艙，暫不適用此項權益。未滿 18 歲須成人陪同。",
      "links": [
       87,
-      65
+      65,
+      42
      ]
     },
     {
      "code": "ONT",
-     "area": "410 與 411 號登機門之間",
+     "area": "T4 · 410 與 411 號登機門之間",
      "name": "Swissport Aspire Lounge",
      "kind": "合約",
      "access": "星宇自營航班的頭等艙、商務艙旅客。",
      "guest": "依卡級及當班邀請確認",
-     "note": "美航銷售的 AA／JX 聯營商務艙請先確認資格。",
+     "note": "美國航空銷售、星宇執飛的 AA／JX 聯營商務艙，暫不適用此項權益。",
      "links": [
       88,
       65
@@ -5767,12 +6333,12 @@ const loungeGuide = {
     },
     {
      "code": "PHX",
-     "area": "B 區 · B22 對面",
+     "area": "T4 · B22 對面",
      "name": "Escape Lounge",
      "kind": "合約",
      "access": "星宇自營航班的頭等艙、商務艙旅客。",
      "guest": "依卡級及當班邀請確認",
-     "note": "美航銷售的 AA／JX 聯營商務艙請先確認資格。",
+     "note": "未滿 18 歲須成人陪同。未滿 21 歲不可坐在吧檯或飲酒。",
      "links": [
       89,
       65
@@ -9124,12 +9690,13 @@ const loungeGuide = {
      "code": "IAD",
      "name": "Turkish Airlines Lounge",
      "kind": "夥伴",
-     "area": "B 區 · B42 登機門對面",
+     "area": "B 指廊 · B43 旁，B42 對面",
      "access": "搭乘全日空自營國際線由本站出發，以下按入場資格分列。",
      "guest": "依入場資格。",
      "links": [
       555,
-      322
+      322,
+      643
      ],
      "rules": [
       [
@@ -9155,7 +9722,8 @@ const loungeGuide = {
      "guest": "依入場資格。",
      "links": [
       555,
-      578
+      578,
+      643
      ],
      "rules": [
       [
@@ -12338,10 +12906,24 @@ const loungeGuide = {
      "area": "T6",
      "name": "Air Canada Maple Leaf Lounge",
      "kind": "自營",
-     "access": "星空聯盟金卡搭乘加航出發，須出示會員卡及當日有效機票或登機證。",
-     "guest": "免費 1 人，須同班",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
      "links": [
       161
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
      ]
     },
     {
@@ -12349,11 +12931,129 @@ const loungeGuide = {
      "area": "國際出發區 · E77 旁上層",
      "name": "Air Canada Signature Suite",
      "kind": "自營",
-     "access": "加航自營前往歐洲、亞洲、南美、紐西蘭或澳洲的指定 Signature Class。",
-     "guest": "僅本人",
-     "note": "付費票須原訂 J/C/D/Z/P。Aeroplan 限商務或頭等 Latitude 獎勵票 J/C/D/Z/P/I。",
+     "access": "多倫多國際出發，依開票艙等、承運航空或會籍判斷。",
+     "guest": "依下列資格",
+     "note": "加航 Signature Class 付費票須原訂 J/C/D/Z/P。Aeroplan 限商務或頭等 Latitude 獎勵票 J/C/D/Z/P/I。R 艙升等、Standard 獎勵票、星盟升等及其他航空公司開立的商務艙獎勵票不適用。",
      "links": [
+      661,
       164
+     ],
+     "rules": [
+      [
+       "加航自營 Signature Class",
+       "飛歐洲、亞洲、南美、澳洲或紐西蘭，符合下列票種限本人"
+      ],
+      [
+       "HON Circle",
+       "搭加航、Rouge、Express、漢莎、瑞航、奧航、布魯塞爾航空或 Air Dolomiti 國際線，不限艙等，可攜 1 位同班機旅客及未滿 2 歲幼兒"
+      ],
+      [
+       "漢莎或瑞航國際線頭等艙",
+       "可攜 1 位同班機旅客及未滿 2 歲幼兒"
+      ],
+      [
+       "阿聯酋自營頭等艙",
+       "憑當日合格機票入場"
+      ]
+     ]
+    },
+    {
+     "code": "YYZ",
+     "area": "T1 · 加拿大國內線出發",
+     "name": "Air Canada Maple Leaf Lounge · 國內線",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "上述 Aeroplan 會員搭乘加航、Rouge 或 Express 抵達時亦可使用此國內線館。"
+    },
+    {
+     "code": "YYZ",
+     "area": "T1 · 美國預先清關區",
+     "name": "Air Canada Maple Leaf Lounge · 赴美線",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "YYZ",
+     "area": "T1 · 非美國線國際出發",
+     "name": "Air Canada Maple Leaf Lounge · 國際線",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "Signature Suite 須另外符合資格。"
+    },
+    {
+     "code": "YYZ",
+     "area": "T1 · 國內線 D20 對面，05:00–21:30",
+     "name": "Air Canada Café",
+     "kind": "自營",
+     "access": "限搭乘已確認的加航國內線出發航班。原訂起飛前 3 小時內入場，轉機旅客例外。",
+     "guest": "依下列資格",
+     "links": [
+      649,
+      161
+     ],
+     "rules": [
+      [
+       "商務艙、Premium Rouge",
+       "持當日合格登機證"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite 或星盟金卡",
+       "須出示會員資格，同行者依 Café 規定入場"
+      ]
      ]
     },
     {
@@ -12361,11 +13061,126 @@ const loungeGuide = {
      "area": "國際線楓葉貴賓室 2 樓 · D52 旁",
      "name": "Air Canada Signature Suite",
      "kind": "自營",
-     "access": "加航自營前往歐洲、亞洲、南美、紐西蘭或澳洲的指定 Signature Class。",
-     "guest": "僅本人",
-     "note": "付費票須原訂 J/C/D/Z/P。Aeroplan 限商務或頭等 Latitude 獎勵票 J/C/D/Z/P/I。",
+     "access": "溫哥華國際出發，依開票艙等、承運航空或會籍判斷。",
+     "guest": "依下列資格",
+     "note": "加航 Signature Class 付費票須原訂 J/C/D/Z/P。Aeroplan 限商務或頭等 Latitude 獎勵票 J/C/D/Z/P/I。R 艙升等、Standard 獎勵票、星盟升等及其他航空公司開立的商務艙獎勵票不適用。",
      "links": [
+      662
+     ],
+     "rules": [
+      [
+       "加航自營 Signature Class",
+       "飛歐洲、亞洲、南美、澳洲或紐西蘭，符合下列票種限本人"
+      ],
+      [
+       "HON Circle",
+       "搭加航、Rouge、Express、漢莎、瑞航、奧航、布魯塞爾航空或 Air Dolomiti 國際線，不限艙等，可攜 1 位同班機旅客及未滿 2 歲幼兒"
+      ],
+      [
+       "漢莎或瑞航國際線頭等艙",
+       "可攜 1 位同班機旅客及未滿 2 歲幼兒"
+      ]
+     ]
+    },
+    {
+     "code": "YVR",
+     "area": "加拿大國內線出發區",
+     "name": "Air Canada Maple Leaf Lounge · 國內線",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "上述 Aeroplan 會員搭乘加航、Rouge 或 Express 抵達時亦可使用此國內線館。"
+    },
+    {
+     "code": "YVR",
+     "area": "美國預先清關區",
+     "name": "Air Canada Maple Leaf Lounge · 赴美線",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "YVR",
+     "area": "非美國線國際出發區 · D52 旁，與 Signature Suite 共用入口",
+     "name": "Air Canada Maple Leaf Lounge · 國際線",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161,
       164
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "Signature Suite 須另外符合資格。"
+    },
+    {
+     "code": "YVR",
+     "area": "國內線 · C50 附近，05:00–00:00",
+     "name": "Air Canada Café",
+     "kind": "自營",
+     "access": "限搭乘已確認的加航國內線出發航班。原訂起飛前 3 小時內入場，轉機旅客例外。",
+     "guest": "依下列資格",
+     "links": [
+      649,
+      161,
+      655
+     ],
+     "rules": [
+      [
+       "商務艙、Premium Rouge",
+       "持當日合格登機證"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite 或星盟金卡",
+       "須出示會員資格，同行者依 Café 規定入場"
+      ]
      ]
     },
     {
@@ -12378,6 +13193,187 @@ const loungeGuide = {
      "links": [
       162
      ]
+    },
+    {
+     "code": "LGA",
+     "area": "B 航廈 · 東側指廊",
+     "name": "Air Canada Maple Leaf Lounge",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "SFO",
+     "area": "T2 · 安檢後 4 樓，05:30–19:15",
+     "name": "Air Canada Maple Leaf Lounge",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161,
+      650,
+      473
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "YUL",
+     "area": "國內線出發區 · 3–5 號登機門附近",
+     "name": "Air Canada Maple Leaf Lounge · 國內線",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161,
+      651
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "上述 Aeroplan 會員搭乘加航、Rouge 或 Express 抵達時亦可使用此國內線館。"
+    },
+    {
+     "code": "YUL",
+     "area": "美國預先清關區 · 73 號登機門旁",
+     "name": "Air Canada Maple Leaf Lounge · 赴美線",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161,
+      652
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "YUL",
+     "area": "非美國線國際出發區 · 52 號登機門旁",
+     "name": "Air Canada Maple Leaf Lounge · 國際線",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161,
+      653
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "YUL",
+     "area": "國內線 · 5 號登機門附近，楓葉貴賓室下方",
+     "name": "Air Canada Café",
+     "kind": "自營",
+     "access": "限搭乘已確認的加航國內線出發航班。原訂起飛前 3 小時內入場，轉機旅客例外。",
+     "guest": "依下列資格",
+     "links": [
+      649,
+      161,
+      656
+     ],
+     "rules": [
+      [
+       "商務艙、Premium Rouge",
+       "持當日合格登機證"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite 或星盟金卡",
+       "須出示會員資格，同行者依 Café 規定入場"
+      ]
+     ]
+    },
+    {
+     "code": "YYC",
+     "area": "國內線航廈 · C 指廊安檢後，04:00–翌日 01:00",
+     "name": "Air Canada Maple Leaf Lounge · 國內線",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161,
+      654
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "上述 Aeroplan 會員搭乘加航、Rouge 或 Express 抵達時亦可使用此國內線館。"
     }
    ]
   },
@@ -12442,7 +13438,7 @@ const loungeGuide = {
     },
     {
      "code": "JFK",
-     "area": "T4 · A、B 廊之間，主安檢站旁",
+     "area": "T4 · A、B 廊之間，主安檢站旁 · 04:30–23:00",
      "name": "Delta One Lounge",
      "kind": "自營",
      "access": "當日出發或抵達旅客須能進入管制區。搭乘指定夥伴航班時，限當日出發或轉機使用。",
@@ -12454,7 +13450,7 @@ const loungeGuide = {
        "限本人，未滿 2 歲幼兒免費"
       ],
       [
-       "Delta 360° 搭合格 Delta First 或 Delta One",
+       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic）",
        "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元，須搭當日達美自營班機"
       ],
       [
@@ -12464,6 +13460,66 @@ const loungeGuide = {
      ],
      "links": [
       168
+     ]
+    },
+    {
+     "code": "JFK",
+     "area": "T4 · A8 附近，05:00–22:30",
+     "name": "Delta Sky Club · A",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      48,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "JFK",
+     "area": "T4 · B31 附近，04:45–23:30",
+     "name": "Delta Sky Club · B",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      48,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
      ]
     },
     {
@@ -12480,7 +13536,7 @@ const loungeGuide = {
        "限本人，未滿 2 歲幼兒免費"
       ],
       [
-       "Delta 360° 搭合格 Delta First 或 Delta One",
+       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic）",
        "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元，須搭當日達美自營班機"
       ],
       [
@@ -12490,6 +13546,66 @@ const loungeGuide = {
      ],
      "links": [
       168
+     ]
+    },
+    {
+     "code": "SEA",
+     "area": "A 指廊 · A1 附近，04:15–23:35",
+     "name": "Delta Sky Club · A1",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      681,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "SEA",
+     "area": "A 指廊 · A11 附近，05:00–22:30",
+     "name": "Delta Sky Club · A11",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      681,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
      ]
     },
     {
@@ -12506,7 +13622,7 @@ const loungeGuide = {
        "限本人，未滿 2 歲幼兒免費"
       ],
       [
-       "Delta 360° 搭合格 Delta First 或 Delta One",
+       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic）",
        "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元，須搭當日達美自營班機"
       ],
       [
@@ -12519,8 +13635,98 @@ const loungeGuide = {
      ]
     },
     {
+     "code": "BOS",
+     "area": "A 航廈 · 主樓 A6 旁",
+     "name": "Delta Sky Club · A6",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      685,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "BOS",
+     "area": "A 航廈 · 衛星廊 A18 旁",
+     "name": "Delta Sky Club · A18",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      685,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "BOS",
+     "area": "E 航廈 · 國際線 E13 旁",
+     "name": "Delta Sky Club · E13",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      685,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
      "code": "LAX",
-     "area": "T3 · 美食街對面",
+     "area": "T3 · 美食街對面 · 04:15–23:30",
      "name": "Delta One Lounge",
      "kind": "自營",
      "access": "當日出發或抵達旅客須能進入管制區。搭乘指定夥伴航班時，限當日出發或轉機使用。",
@@ -12532,7 +13738,7 @@ const loungeGuide = {
        "限本人，未滿 2 歲幼兒免費"
       ],
       [
-       "Delta 360° 搭合格 Delta First 或 Delta One",
+       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic）",
        "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元，須搭當日達美自營班機"
       ],
       [
@@ -12546,7 +13752,7 @@ const loungeGuide = {
     },
     {
      "code": "LAX",
-     "area": "T2 · 夾層",
+     "area": "T2 · 夾層 · 初期開放，整修分階段進行",
      "name": "Delta One Lounge",
      "kind": "自營",
      "access": "當日出發或抵達旅客須能進入管制區。搭乘指定夥伴航班時，限當日出發或轉機使用。",
@@ -12558,7 +13764,7 @@ const loungeGuide = {
        "限本人，未滿 2 歲幼兒免費"
       ],
       [
-       "Delta 360° 搭合格 Delta First 或 Delta One",
+       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic）",
        "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元，須搭當日達美自營班機"
       ],
       [
@@ -12601,24 +13807,32 @@ const loungeGuide = {
     },
     {
      "code": "LAX",
-     "area": "T3 · Sky Way",
+     "area": "T3 · Sky Way，04:15–翌日 00:30",
      "name": "Delta Sky Club",
      "kind": "自營",
-     "access": "適用合格國際線旅客。此處另列會員規則，其他信用卡及付費會籍請查達美條款。",
-     "guest": "依資格",
-     "rules": [
-      [
-       "達美金卡以上搭 Premium Select、Delta One 或夥伴對應艙等",
-       "1 位，亦須搭乘合格艙等"
-      ],
-      [
-       "其他天合聯盟 Elite Plus",
-       "合格國際行程可帶 1 位"
-      ]
-     ],
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
      "links": [
       169,
       170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
      ]
     },
     {
@@ -12633,6 +13847,639 @@ const loungeGuide = {
       512
      ],
      "note": "館方規定每次最多使用 3 小時。僅列持航空公司使用券的入場方式。"
+    },
+    {
+     "code": "LGA",
+     "area": "C 航廈 · 安檢出口左側，04:45–21:30，週六至 19:30",
+     "name": "Delta Sky Club",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      682,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "HNL",
+     "area": "主指廊 · F1 對面，06:45–23:15",
+     "name": "Delta Sky Club",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      683,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "SFO",
+     "area": "T1 · 2 樓 C3、C4 附近，04:30–23:30",
+     "name": "Delta Sky Club",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      684,
+      170,
+      51
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "SLC",
+     "area": "A 指廊 2 樓 · 機場廣場東側，04:45–23:15",
+     "name": "Delta Sky Club · A",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      686,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "SLC",
+     "area": "B 指廊中央 · 05:45–22:30",
+     "name": "Delta Sky Club · B",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      686,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "MSP",
+     "area": "C12 旁，06:00–22:00",
+     "name": "Delta Sky Club · C",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      687,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "MSP",
+     "area": "F 指廊入口，04:15–22:15",
+     "name": "Delta Sky Club · F／G",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      687,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "MSP",
+     "area": "G17、G18 附近，06:00–22:00",
+     "name": "Delta Sky Club · G",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      687,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "DTW",
+     "area": "The Link 登機層 A38 對面，04:15–22:30",
+     "name": "Delta Sky Club · A38",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      688,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "DTW",
+     "area": "登機層 A43 對面，07:00–21:00",
+     "name": "Delta Sky Club · A43",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      688,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "DTW",
+     "area": "快線電車北站 2 樓，A68 對面，06:00–21:00，週六 06:30–12:30",
+     "name": "Delta Sky Club · A68",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      688,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "DTW",
+     "area": "快線電車南站 2 樓，A18 對面，06:00–21:00，週六 06:30–12:30",
+     "name": "Delta Sky Club · A18",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      688,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "DTW",
+     "area": "登機層 C9 與 B2 之間，06:00–21:00",
+     "name": "Delta Sky Club · B／C",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      688,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "ATL",
+     "area": "A 指廊中央 2 樓，05:30–22:30",
+     "name": "Delta Sky Club · A",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      689,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "ATL",
+     "area": "A17 附近，06:00–22:00",
+     "name": "Delta Sky Club · A17",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      689,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "ATL",
+     "area": "B18 附近，05:30–22:30",
+     "name": "Delta Sky Club · B18",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      689,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "整修期間維持營業。"
+    },
+    {
+     "code": "ATL",
+     "area": "C37 附近，06:45–22:30",
+     "name": "Delta Sky Club · C37",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      689,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "ATL",
+     "area": "D 指廊中央 D18 附近，06:00–22:00",
+     "name": "Delta Sky Club · D18",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      689,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "ATL",
+     "area": "E15 對面，06:30–22:30",
+     "name": "Delta Sky Club · E15",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      689,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "整修期間維持營業，洗手間部分暫停使用。"
+    },
+    {
+     "code": "ATL",
+     "area": "F 指廊夾層，06:45–00:00",
+     "name": "Delta Sky Club · F",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      689,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "ATL",
+     "area": "T6 附近，04:30–21:00",
+     "name": "Delta Sky Club · T",
+     "kind": "自營",
+     "access": "持當日合格登機證。美國與加勒比地區間航班不列入此處的國際線資格。信用卡及付費會員另依達美條款。",
+     "guest": "依下列資格",
+     "links": [
+      689,
+      170
+     ],
+     "rules": [
+      [
+       "當日 Delta One",
+       "含銜接同日國際線 Delta One 的國內航段"
+      ],
+      [
+       "其他天合聯盟航空國際線頭等艙、商務艙",
+       "全程各航段須確認為頭等艙或商務艙"
+      ],
+      [
+       "達美金卡、白金、鑽石會員",
+       "合格國際線 Premium Select、Delta One 或夥伴對應艙等可攜 1 位，同行者也須搭合格艙等"
+      ],
+      [
+       "其他天合聯盟 Elite Plus",
+       "合格國際行程可帶 1 位同班機旅客"
+      ]
+     ]
     }
    ]
   },
@@ -12674,7 +14521,7 @@ const loungeGuide = {
     },
     {
      "code": "JFK",
-     "area": "T8 · 14 號登機門上方",
+     "area": "T8 · 14 號登機門上方，04:15–23:30",
      "name": "Chelsea Lounge",
      "kind": "自營",
      "access": "美航執飛的指定當日 Flagship First 或 Business Plus 航班。",
@@ -12695,7 +14542,7 @@ const loungeGuide = {
     },
     {
      "code": "JFK",
-     "area": "T8 · 14 號登機門上方",
+     "area": "T8 · 14 號登機門上方，04:15–23:30",
      "name": "Soho Lounge",
      "kind": "自營",
      "access": "AAdvantage Executive Platinum 或 Platinum Pro 搭乘當日合格國際航班。",
@@ -12706,7 +14553,7 @@ const loungeGuide = {
     },
     {
      "code": "JFK",
-     "area": "T8 · 12 號登機門上方",
+     "area": "T8 · 12 號登機門上方，04:15–翌日 01:15",
      "name": "Greenwich Lounge",
      "kind": "自營",
      "access": "搭乘當日合格 Flagship Business，例如紐約至倫敦、洛杉磯或舊金山。",
@@ -12716,8 +14563,182 @@ const loungeGuide = {
      ]
     },
     {
+     "code": "JFK",
+     "area": "T8 · C 指廊 3 樓，42 號登機門對面，04:15–22:30",
+     "name": "Admirals Club",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      663,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
      "code": "ORD",
-     "area": "T3 · H、K 區交接處",
+     "area": "T3 · H、K 區交接處 · 04:15–22:15",
+     "name": "Flagship Lounge",
+     "kind": "自營",
+     "access": "依美航當日指定國際線、跨洲或特定國內線，以及票面 Flagship 資格判定。",
+     "guest": "依資格",
+     "rules": [
+      [
+       "合格國際線頭等艙",
+       "1 位"
+      ],
+      [
+       "其他合格頭等艙或商務艙",
+       "限本人"
+      ],
+      [
+       "AAdvantage 白金以上或 Atmos Gold 以上",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位"
+      ],
+      [
+       "ConciergeKey",
+       "直系家庭成員或最多 2 位同行者"
+      ],
+      [
+       "單次入場券",
+       "限本人，現場視容量出售"
+      ]
+     ],
+     "note": "年滿 21 歲可購買單次券，每位 150 美元或 15,000 哩。館內 Flagship Dining 另有資格限制。",
+     "links": [
+      176
+     ]
+    },
+    {
+     "code": "ORD",
+     "area": "T3 · G8 對面，06:00–22:15",
+     "name": "Admirals Club · G",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      664,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "ORD",
+     "area": "T3 · H6 與 K6 間通道，04:15–22:15",
+     "name": "Admirals Club · H／K",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      664,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "ORD",
+     "area": "T3 · L1 前方，05:00–21:45",
+     "name": "Admirals Club · L",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      664,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "DFW",
+     "area": "D 航廈 · D23 附近 · 05:00–23:15",
      "name": "Flagship Lounge",
      "kind": "自營",
      "access": "依美航當日指定國際線、跨洲或特定國內線，以及票面 Flagship 資格判定。",
@@ -12755,45 +14776,143 @@ const loungeGuide = {
     },
     {
      "code": "DFW",
-     "area": "D 航廈 · D23 附近",
-     "name": "Flagship Lounge",
+     "area": "A 航廈 · A24 對面，04:00–22:15",
+     "name": "Admirals Club · A",
      "kind": "自營",
-     "access": "依美航當日指定國際線、跨洲或特定國內線，以及票面 Flagship 資格判定。",
-     "guest": "依資格",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      665,
+      173
+     ],
      "rules": [
       [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
        "合格國際線頭等艙",
-       "1 位"
+       "可帶 1 位持合格寰宇一家登機證的旅客"
       ],
       [
-       "其他合格頭等艙或商務艙",
-       "限本人"
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
       ],
       [
-       "AAdvantage 白金以上或 Atmos Gold 以上",
+       "AAdvantage 白金、白金 Pro、行政白金",
        "合格國際線可帶 1 位"
       ],
       [
        "其他寰宇一家綠寶石、藍寶石",
-       "合格聯盟航班可帶 1 位"
-      ],
-      [
-       "ConciergeKey",
-       "直系家庭成員或最多 2 位同行者"
-      ],
-      [
-       "單次入場券",
-       "限本人，現場視容量出售"
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ],
-     "note": "年滿 21 歲可購買單次券，每位 150 美元或 15,000 哩。館內 Flagship Dining 另有資格限制。",
+     ]
+    },
+    {
+     "code": "DFW",
+     "area": "B 航廈 · B3 與 B4 之間，05:30–22:15",
+     "name": "Admirals Club · B",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
      "links": [
-      176
+      665,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "DFW",
+     "area": "C 航廈 · C19 與 C20 之間，05:00–22:15",
+     "name": "Admirals Club · C",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      665,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "DFW",
+     "area": "D 航廈 · D24 附近，05:00–22:15",
+     "name": "Admirals Club · D",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      665,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
      ]
     },
     {
      "code": "LAX",
-     "area": "T4 · 41 號登機門附近",
+     "area": "T4 · 41 號登機門附近 · 04:30–翌日 01:00",
      "name": "Flagship Lounge",
      "kind": "自營",
      "access": "依美航當日指定國際線、跨洲或特定國內線，以及票面 Flagship 資格判定。",
@@ -12831,7 +14950,113 @@ const loungeGuide = {
     },
     {
      "code": "MIA",
-     "area": "D 區 · D30 附近",
+     "area": "D 區 · D30 附近 · 05:00–22:30",
+     "name": "Flagship Lounge",
+     "kind": "自營",
+     "access": "依美航當日指定國際線、跨洲或特定國內線，以及票面 Flagship 資格判定。",
+     "guest": "依資格",
+     "rules": [
+      [
+       "合格國際線頭等艙",
+       "1 位"
+      ],
+      [
+       "其他合格頭等艙或商務艙",
+       "限本人"
+      ],
+      [
+       "AAdvantage 白金以上或 Atmos Gold 以上",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位"
+      ],
+      [
+       "ConciergeKey",
+       "直系家庭成員或最多 2 位同行者"
+      ],
+      [
+       "單次入場券",
+       "限本人，現場視容量出售"
+      ]
+     ],
+     "note": "年滿 21 歲可購買單次券，每位 150 美元或 15,000 哩。館內 Flagship Dining 另有資格限制。",
+     "links": [
+      176
+     ]
+    },
+    {
+     "code": "MIA",
+     "area": "北航廈 · D30 對面，05:00–22:30",
+     "name": "Admirals Club · D30",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      668,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "MIA",
+     "area": "北航廈 · D15 上方 3 樓，05:30–22:30",
+     "name": "Admirals Club · D15",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      668,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "PHL",
+     "area": "A 西航廈 · A15、A16 之間夾層 · 08:00–21:30",
      "name": "Flagship Lounge",
      "kind": "自營",
      "access": "依美航當日指定國際線、跨洲或特定國內線，以及票面 Flagship 資格判定。",
@@ -12869,62 +15094,206 @@ const loungeGuide = {
     },
     {
      "code": "PHL",
-     "area": "A 西航廈 · A15、A16 之間夾層",
-     "name": "Flagship Lounge",
+     "area": "西側 A 航廈 · A15 與 A16 之間夾層，05:00–21:30",
+     "name": "Admirals Club · A West",
      "kind": "自營",
-     "access": "依美航當日指定國際線、跨洲或特定國內線，以及票面 Flagship 資格判定。",
-     "guest": "依資格",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      669,
+      173
+     ],
      "rules": [
       [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
        "合格國際線頭等艙",
-       "1 位"
+       "可帶 1 位持合格寰宇一家登機證的旅客"
       ],
       [
-       "其他合格頭等艙或商務艙",
-       "限本人"
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
       ],
       [
-       "AAdvantage 白金以上或 Atmos Gold 以上",
+       "AAdvantage 白金、白金 Pro、行政白金",
        "合格國際線可帶 1 位"
       ],
       [
        "其他寰宇一家綠寶石、藍寶石",
-       "合格聯盟航班可帶 1 位"
-      ],
-      [
-       "ConciergeKey",
-       "直系家庭成員或最多 2 位同行者"
-      ],
-      [
-       "單次入場券",
-       "限本人，現場視容量出售"
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ],
-     "note": "年滿 21 歲可購買單次券，每位 150 美元或 15,000 哩。館內 Flagship Dining 另有資格限制。",
+     ]
+    },
+    {
+     "code": "PHL",
+     "area": "B、C 航廈之間 3 樓 · 04:30–21:30",
+     "name": "Admirals Club · B／C",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
      "links": [
-      176
+      669,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "PHL",
+     "area": "F 航廈 · 美食街上方 2 樓，06:30–21:30",
+     "name": "Admirals Club · F",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      669,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
      ]
     },
     {
      "code": "LAX",
-     "area": "B 航廈 151、153 間，T4 近 41，區域航廈 52D、52E 對面",
+     "area": "Tom Bradley 國際航廈 B · 151 與 153 號門之間，04:30–翌日 00:15",
      "name": "Admirals Club",
      "kind": "自營",
-     "access": "搭美航合格國際線頭等艙或商務艙出發。",
-     "guest": "依票種",
-     "rules": [
-      [
-       "國際頭等艙",
-       "1 人，須持合格聯盟登機證"
-      ],
-      [
-       "商務艙",
-       "僅本人"
-      ]
-     ],
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
      "links": [
       177,
       173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "LAX",
+     "area": "T4 · 41 號登機門附近，04:30–翌日 01:00",
+     "name": "Admirals Club · T4",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      177,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "LAX",
+     "area": "區域航廈 · 52D、52E 對面，06:15–21:15，依航班調整",
+     "name": "Admirals Club · American Eagle",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      177,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
      ]
     },
     {
@@ -12951,6 +15320,588 @@ const loungeGuide = {
      "links": [
       176
      ]
+    },
+    {
+     "code": "CLT",
+     "area": "B 指廊 · B3 與 B5 之間，05:15–22:45",
+     "name": "Admirals Club · B",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      666,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "CLT",
+     "area": "C、D 指廊交會處 · 05:15–22:45",
+     "name": "Admirals Club · D",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      666,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "CLT",
+     "area": "A 指廊 · A1 旁，至 21:15",
+     "name": "Provisions by Admirals Club",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      666,
+      173,
+      667
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ],
+     "note": "以外帶輕食及無酒精飲料為主，可站立用餐。清晨開放時間請依當日公告。"
+    },
+    {
+     "code": "DCA",
+     "area": "T2 · C24 旁夾層，04:45–22:15，週六至 21:15",
+     "name": "Admirals Club · C",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      670,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ],
+     "note": "D36 館整修暫停開放，請使用 C 或 E 指廊館。"
+    },
+    {
+     "code": "DCA",
+     "area": "T2 · E46 旁夾層，04:15–22:15，週六至 20:45",
+     "name": "Admirals Club · E",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      670,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "PHX",
+     "area": "A7–A9 上方，05:30–00:00",
+     "name": "Admirals Club · A7",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      671,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "PHX",
+     "area": "A19–A21 之間，03:30–21:00",
+     "name": "Admirals Club · A19",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      671,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "PHX",
+     "area": "B5、B7 上方，05:30–21:00",
+     "name": "Admirals Club · B",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      671,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "BOS",
+     "area": "B 航廈 · 安檢後上層 B4 旁，04:00–20:30",
+     "name": "Admirals Club",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      672,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "DEN",
+     "area": "C 指廊 · 32 號登機門附近夾層，04:30–23:30",
+     "name": "Admirals Club",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      673,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "SFO",
+     "area": "T1 · B13 附近，04:30–23:30",
+     "name": "Admirals Club",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      674,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "LGA",
+     "area": "B 航廈 · A 指廊 30 與 31 號登機門附近，04:30–21:30",
+     "name": "Admirals Club",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      675,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "IAH",
+     "area": "A 航廈 · A25 與 A26 附近，04:15–19:45",
+     "name": "Admirals Club",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      676,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "EWR",
+     "area": "A 航廈 · A8 對面夾層，04:00–19:15",
+     "name": "Admirals Club",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      677,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "ATL",
+     "area": "T 指廊 · T11 對面，05:00–20:00，週六至 19:45",
+     "name": "Admirals Club",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      678,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "YYZ",
+     "area": "T3 · 轉機層免稅店附近，05:00–19:15，週六至 18:00",
+     "name": "Admirals Club",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      679,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "HNL",
+     "area": "T2 · 3 號中央安檢站對面，The Local @HNL 樓上 3 樓，04:45–23:00",
+     "name": "Admirals Club / Sakura Lounge",
+     "kind": "自營",
+     "access": "會員須持當日由美航、寰宇一家成員或愛爾蘭航空銷售或執飛的出發或抵達登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      680,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ],
+     "note": "與日本航空共用，以上為美航使用時段。"
     }
    ]
   },
@@ -12996,7 +15947,7 @@ const loungeGuide = {
     },
     {
      "code": "LAX",
-     "area": "出境管制區 5 樓",
+     "area": "Tom Bradley 國際航廈 · 出境管制區 5 樓，06:30–00:00",
      "name": "Los Angeles Business Lounge",
      "kind": "自營",
      "access": "澳航 Gold、Platinum 或 Platinum One 搭乘當日澳航自營 QF 班號國際線。",
@@ -13008,7 +15959,7 @@ const loungeGuide = {
     },
     {
      "code": "LAX",
-     "area": "出境管制區 5 樓",
+     "area": "Tom Bradley 國際航廈 · 出境管制區 5 樓，11:00 至澳航末班機出發",
      "name": "Qantas Los Angeles First Lounge",
      "kind": "自營",
      "access": "澳航 Platinum、Platinum One 持當日澳航自營 QF 班號機票。",
@@ -13084,26 +16035,110 @@ const loungeGuide = {
     },
     {
      "code": "SEA",
-     "area": "N13–N18 上方夾層",
+     "area": "N13–N18 上方夾層 · 05:00–23:00",
      "name": "Alaska Lounge · N",
      "kind": "自營",
-     "access": "搭阿拉斯加或夏威夷航空的付費或酬賓頭等艙，當日至少一段達 2,000 哩。",
-     "guest": "依當站確認",
+     "access": "會員與同行者均須出示當日合格登機證。",
+     "guest": "依下列資格",
      "links": [
       190,
-      189
+      189,
+      647
+     ],
+     "rules": [
+      [
+       "Alaska Lounge 或 Lounge+ 會員",
+       "可帶配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者"
+      ],
+      [
+       "阿拉斯加或夏威夷航空付費或酬賓頭等艙",
+       "當日至少 1 段自營航班達 2,000 哩。Club 49 會員往返或經阿拉斯加州不受里程限制"
+      ],
+      [
+       "美、加、墨境內及區間 U 艙升等",
+       "升等本身不含免費入場"
+      ]
+     ]
+    },
+    {
+     "code": "SEA",
+     "area": "C16 旁夾層 · 05:00–19:00，2026 年 12 月 24、25 日休館，請改往 D 或 N 指廊",
+     "name": "Alaska Lounge · C",
+     "kind": "自營",
+     "access": "會員與同行者均須出示當日合格登機證。",
+     "guest": "依下列資格",
+     "links": [
+      190,
+      189,
+      647
+     ],
+     "rules": [
+      [
+       "Alaska Lounge 或 Lounge+ 會員",
+       "可帶配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者"
+      ],
+      [
+       "阿拉斯加或夏威夷航空付費或酬賓頭等艙",
+       "當日至少 1 段自營航班達 2,000 哩。Club 49 會員往返或經阿拉斯加州不受里程限制"
+      ],
+      [
+       "美、加、墨境內及區間 U 艙升等",
+       "升等本身不含免費入場"
+      ]
+     ]
+    },
+    {
+     "code": "SEA",
+     "area": "4 號安檢站後方 · 05:00–23:00",
+     "name": "Alaska Lounge · D",
+     "kind": "自營",
+     "access": "會員與同行者均須出示當日合格登機證。",
+     "guest": "依下列資格",
+     "links": [
+      190,
+      189,
+      647
+     ],
+     "rules": [
+      [
+       "Alaska Lounge 或 Lounge+ 會員",
+       "可帶配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者"
+      ],
+      [
+       "阿拉斯加或夏威夷航空付費或酬賓頭等艙",
+       "當日至少 1 段自營航班達 2,000 哩。Club 49 會員往返或經阿拉斯加州不受里程限制"
+      ],
+      [
+       "美、加、墨境內及區間 U 艙升等",
+       "升等本身不含免費入場"
+      ]
      ]
     },
     {
      "code": "LAX",
-     "area": "T6 · 64 號登機門附近夾層",
+     "area": "T6 · 64 號登機門附近夾層，05:00–23:00",
      "name": "Alaska Lounge",
      "kind": "自營",
-     "access": "搭阿拉斯加或夏威夷航空的付費或酬賓頭等艙，當日至少一段達 2,000 哩。",
-     "guest": "依當站確認",
+     "access": "會員與同行者均須出示當日合格登機證。",
+     "guest": "依下列資格",
      "links": [
       190,
-      189
+      189,
+      647
+     ],
+     "rules": [
+      [
+       "Alaska Lounge 或 Lounge+ 會員",
+       "可帶配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者"
+      ],
+      [
+       "阿拉斯加或夏威夷航空付費或酬賓頭等艙",
+       "當日至少 1 段自營航班達 2,000 哩。Club 49 會員往返或經阿拉斯加州不受里程限制"
+      ],
+      [
+       "美、加、墨境內及區間 U 艙升等",
+       "升等本身不含免費入場"
+      ]
      ]
     },
     {
@@ -13118,6 +16153,149 @@ const loungeGuide = {
       512
      ],
      "note": "館方規定每次最多使用 3 小時。僅列持航空公司使用券的入場方式。"
+    },
+    {
+     "code": "SFO",
+     "area": "T1 · B6 對面，05:00–23:00",
+     "name": "Alaska Lounge",
+     "kind": "自營",
+     "access": "會員與同行者均須出示當日合格登機證。",
+     "guest": "依下列資格",
+     "links": [
+      190,
+      189,
+      647
+     ],
+     "rules": [
+      [
+       "Alaska Lounge 或 Lounge+ 會員",
+       "可帶配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者"
+      ],
+      [
+       "阿拉斯加或夏威夷航空付費或酬賓頭等艙",
+       "當日至少 1 段自營航班達 2,000 哩。Club 49 會員往返或經阿拉斯加州不受里程限制"
+      ],
+      [
+       "美、加、墨境內及區間 U 艙升等",
+       "升等本身不含免費入場"
+      ]
+     ]
+    },
+    {
+     "code": "PDX",
+     "area": "南廳夾層 · 04:30–22:30",
+     "name": "Alaska Lounge",
+     "kind": "自營",
+     "access": "會員與同行者均須出示當日合格登機證。",
+     "guest": "依下列資格",
+     "links": [
+      190,
+      189,
+      647
+     ],
+     "rules": [
+      [
+       "Alaska Lounge 或 Lounge+ 會員",
+       "可帶配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者"
+      ],
+      [
+       "阿拉斯加或夏威夷航空付費或酬賓頭等艙",
+       "當日至少 1 段自營航班達 2,000 哩。Club 49 會員往返或經阿拉斯加州不受里程限制"
+      ],
+      [
+       "美、加、墨境內及區間 U 艙升等",
+       "升等本身不含免費入場"
+      ]
+     ]
+    },
+    {
+     "code": "ANC",
+     "area": "C 指廊 · C1 附近，05:00–翌日 01:00，2026 年 12 月 24 日提早於 19:00 關閉，25 日於 15:30 關閉",
+     "name": "Alaska Lounge",
+     "kind": "自營",
+     "access": "會員與同行者均須出示當日合格登機證。",
+     "guest": "依下列資格",
+     "links": [
+      190,
+      189,
+      647
+     ],
+     "rules": [
+      [
+       "Alaska Lounge 或 Lounge+ 會員",
+       "可帶配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者"
+      ],
+      [
+       "阿拉斯加或夏威夷航空付費或酬賓頭等艙",
+       "當日至少 1 段自營航班達 2,000 哩。Club 49 會員往返或經阿拉斯加州不受里程限制"
+      ],
+      [
+       "美、加、墨境內及區間 U 艙升等",
+       "升等本身不含免費入場"
+      ]
+     ]
+    },
+    {
+     "code": "LAS",
+     "area": "T3 · E2 對面",
+     "name": "The Club LAS · T3",
+     "kind": "夥伴",
+     "access": "Alaska Lounge+ 會員，須從本站搭乘當日阿拉斯加或夏威夷航空班機出發。",
+     "guest": "配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者，視現場容量受理。",
+     "links": [
+      189,
+      190
+     ]
+    },
+    {
+     "code": "LAS",
+     "area": "D 指廊 · D33 附近",
+     "name": "The Club LAS · D",
+     "kind": "夥伴",
+     "access": "Alaska Lounge+ 會員，須從本站搭乘當日阿拉斯加或夏威夷航空班機出發。",
+     "guest": "配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者，視現場容量受理。",
+     "links": [
+      189,
+      190,
+      660
+     ]
+    },
+    {
+     "code": "PHX",
+     "area": "T3 · E、F 指廊之間",
+     "name": "Escape Lounge",
+     "kind": "夥伴",
+     "access": "Alaska Lounge+ 會員，須從本站搭乘當日阿拉斯加或夏威夷航空班機出發。",
+     "guest": "配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者，視現場容量受理。",
+     "links": [
+      189,
+      190
+     ],
+     "note": "同行者限起飛前 3 小時內入場。"
+    },
+    {
+     "code": "SAN",
+     "area": "T2 · 東側安檢站與通往西側的空橋之間",
+     "name": "Aspire Lounge",
+     "kind": "夥伴",
+     "access": "Alaska Lounge+ 會員，須從本站搭乘當日阿拉斯加或夏威夷航空班機出發。",
+     "guest": "配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者，視現場容量受理。",
+     "links": [
+      189,
+      190
+     ]
+    },
+    {
+     "code": "HNL",
+     "area": "T1 · 3 樓",
+     "name": "The Plumeria Lounge",
+     "kind": "夥伴",
+     "access": "Alaska Lounge 或 Lounge+ 會員，須從本站搭乘當日阿拉斯加或夏威夷航空班機出發。",
+     "guest": "配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者，視現場容量受理。",
+     "links": [
+      189,
+      190
+     ]
     }
    ]
   },
@@ -13129,7 +16307,7 @@ const loungeGuide = {
      "area": "T1 · 3 樓",
      "name": "The Plumeria Lounge",
      "kind": "自營",
-     "access": "Alaska Lounge、Lounge+ 會員持當日合格登機證入場。",
+     "access": "Alaska Lounge 或 Lounge+ 會員須從檀香山搭乘當日阿拉斯加或夏威夷航空航班出發。",
      "guest": "配偶或伴侶及未滿 21 歲子女，或 2 位同行旅客",
      "links": [
       190,
@@ -13759,7 +16937,8 @@ const loungeGuide = {
      "guest": "依當站確認",
      "links": [
       223,
-      224
+      224,
+      643
      ]
     },
     {
@@ -13877,13 +17056,14 @@ const loungeGuide = {
     },
     {
      "code": "IAD",
-     "area": "B 區 · B43 附近",
+     "area": "B 指廊 · B43 旁，B42 對面",
      "name": "Turkish Airlines Lounge",
      "kind": "自營",
      "access": "搭乘土航國際線商務艙或持符合資格的 Miles&Smiles 會籍，報到時確認入場。",
      "guest": "依當站確認",
      "links": [
-      229
+      229,
+      643
      ]
     },
     {
@@ -16589,54 +19769,79 @@ const loungeGuide = {
    "stations": [
     {
      "code": "JFK",
-     "area": "T1 · 1 號登機門旁",
+     "area": "T1 · 1 號門旁，週一、三、五、日 12:00–00:00，週二、四、六 07:00–00:00",
      "name": "Air France Lounge",
      "kind": "自營",
-     "access": "限出發航廈，受邀旅客須同行並一起到櫃檯報到。",
+     "access": "限本人出發航廈。同行者須一同到櫃檯，並搭乘同班法航、荷航或天合聯盟班機，視容量入場。",
      "guest": "依下列資格",
+     "links": [
+      306,
+      305
+     ],
      "rules": [
       [
-       "商務艙 Standard、Flex",
-       "僅本人"
+       "La Première",
+       "可攜 1 位同行者，另可帶未滿 12 歲兒童"
       ],
       [
-       "Flying Blue 金卡、白金卡",
-       "1 人"
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue 金卡",
+       "1 位同行者"
+      ],
+      [
+       "Flying Blue 白金卡",
+       "1 位同行者，另可帶未滿 18 歲兒童"
       ],
       [
        "Flying Blue Ultimate",
-       "最多 8 人"
+       "最多 8 位同行者"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "起飛前 3 小時內或轉機期間，可帶 1 位同班機旅客"
       ]
-     ],
-     "links": [
-      306,
-      307
      ]
     },
     {
      "code": "LAX",
-     "area": "",
+     "area": "Tom Bradley 國際航廈 · 經地下通道到西側衛星廊 6 樓，09:00–23:30",
      "name": "Air France Lounge",
      "kind": "自營",
-     "access": "限出發航廈，受邀旅客須同行並一起到櫃檯報到。",
+     "access": "限本人出發航廈。同行者須一同到櫃檯，並搭乘同班法航、荷航或天合聯盟班機，視容量入場。",
      "guest": "依下列資格",
+     "links": [
+      308,
+      305,
+      690
+     ],
      "rules": [
       [
-       "商務艙 Standard、Flex",
-       "僅本人"
+       "La Première",
+       "可攜 1 位同行者，另可帶未滿 12 歲兒童"
       ],
       [
-       "Flying Blue 金卡、白金卡",
-       "1 人"
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue 金卡",
+       "1 位同行者"
+      ],
+      [
+       "Flying Blue 白金卡",
+       "1 位同行者，另可帶未滿 18 歲兒童"
       ],
       [
        "Flying Blue Ultimate",
-       "最多 8 人"
+       "最多 8 位同行者"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "起飛前 3 小時內或轉機期間，可帶 1 位同班機旅客"
       ]
-     ],
-     "links": [
-      308,
-      307
      ]
     },
     {
@@ -16667,28 +19872,38 @@ const loungeGuide = {
     },
     {
      "code": "IAH",
-     "area": "D 航廈 · D12 登機門對面",
+     "area": "D 航廈 · D18 附近，D18B 對面",
      "name": "Air France Lounge",
      "kind": "自營",
-     "access": "限出發航廈，受邀旅客須同行並一起到櫃檯報到。",
+     "access": "限本人出發航廈。同行者須一同到櫃檯，並搭乘同班法航、荷航或天合聯盟班機，視容量入場。",
      "guest": "依下列資格",
+     "links": [
+      310,
+      305,
+      644,
+      691
+     ],
      "rules": [
       [
        "商務艙 Standard、Flex",
-       "僅本人"
+       "憑機票限本人"
       ],
       [
-       "Flying Blue 金卡、白金卡",
-       "1 人"
+       "Flying Blue 金卡",
+       "1 位同行者"
+      ],
+      [
+       "Flying Blue 白金卡",
+       "1 位同行者，另可帶未滿 18 歲兒童"
       ],
       [
        "Flying Blue Ultimate",
-       "最多 8 人"
+       "最多 8 位同行者"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "起飛前 3 小時內或轉機期間，可帶 1 位同班機旅客"
       ]
-     ],
-     "links": [
-      310,
-      307
      ]
     },
     {
@@ -16889,6 +20104,41 @@ const loungeGuide = {
      ]
     },
     {
+     "code": "SFO",
+     "area": "國際航廈 A 區 · 安檢後左側 3 樓，近 A1，10:00–20:30",
+     "name": "Air France Lounge",
+     "kind": "自營",
+     "access": "限本人出發航廈。同行者須一同到櫃檯，並搭乘同班法航、荷航或天合聯盟班機，視容量入場。",
+     "guest": "依下列資格",
+     "links": [
+      692,
+      305,
+      51
+     ],
+     "rules": [
+      [
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue 金卡",
+       "1 位同行者"
+      ],
+      [
+       "Flying Blue 白金卡",
+       "1 位同行者，另可帶未滿 18 歲兒童"
+      ],
+      [
+       "Flying Blue Ultimate",
+       "最多 8 位同行者"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "起飛前 3 小時內或轉機期間，可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
      "code": "YVR",
      "name": "SkyTeam Lounge",
      "area": "國際線出境區 · D53",
@@ -16933,6 +20183,145 @@ const loungeGuide = {
       307
      ],
      "note": "無成人陪同的未成年旅客無法入場。"
+    },
+    {
+     "code": "YUL",
+     "area": "非美國線國際出境區 · 1 樓 55、57 號登機門之間，05:00–22:00",
+     "name": "Air France Lounge",
+     "kind": "自營",
+     "access": "限本人出發航廈。同行者須一同到櫃檯，並搭乘同班法航、荷航或天合聯盟班機，視容量入場。",
+     "guest": "依下列資格",
+     "links": [
+      693,
+      305
+     ],
+     "rules": [
+      [
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue 金卡",
+       "1 位同行者"
+      ],
+      [
+       "Flying Blue 白金卡",
+       "1 位同行者，另可帶未滿 18 歲兒童"
+      ],
+      [
+       "Flying Blue Ultimate",
+       "最多 8 位同行者"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "起飛前 3 小時內或轉機期間，可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "BOS",
+     "area": "E 航廈 · 安檢後右轉往 E4，搭專用電梯或走樓梯，08:00–22:30",
+     "name": "Air France Lounge",
+     "kind": "自營",
+     "access": "限本人出發航廈。同行者須一同到櫃檯，並搭乘同班法航、荷航或天合聯盟班機，視容量入場。",
+     "guest": "依下列資格",
+     "links": [
+      694,
+      305,
+      685
+     ],
+     "rules": [
+      [
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue 金卡",
+       "1 位同行者"
+      ],
+      [
+       "Flying Blue 白金卡",
+       "1 位同行者，另可帶未滿 18 歲兒童"
+      ],
+      [
+       "Flying Blue Ultimate",
+       "最多 8 位同行者"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "起飛前 3 小時內或轉機期間，可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "ORD",
+     "area": "T5 · 免稅店後 M17 附近，05:30–23:30",
+     "name": "Air France Lounge",
+     "kind": "自營",
+     "access": "限本人出發航廈。同行者須一同到櫃檯，並搭乘同班法航、荷航或天合聯盟班機，視容量入場。",
+     "guest": "依下列資格",
+     "links": [
+      696,
+      305,
+      695
+     ],
+     "rules": [
+      [
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue 金卡",
+       "1 位同行者"
+      ],
+      [
+       "Flying Blue 白金卡",
+       "1 位同行者，另可帶未滿 18 歲兒童"
+      ],
+      [
+       "Flying Blue Ultimate",
+       "最多 8 位同行者"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "起飛前 3 小時內或轉機期間，可帶 1 位同班機旅客"
+      ]
+     ]
+    },
+    {
+     "code": "IAD",
+     "area": "A 指廊 · A19 旁，A22 對面",
+     "name": "Air France Lounge",
+     "kind": "自營",
+     "access": "限本人出發航廈。同行者須一同到櫃檯，並搭乘同班法航、荷航或天合聯盟班機，視容量入場。",
+     "guest": "依下列資格",
+     "links": [
+      643,
+      305,
+      697
+     ],
+     "rules": [
+      [
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue 金卡",
+       "1 位同行者"
+      ],
+      [
+       "Flying Blue 白金卡",
+       "1 位同行者，另可帶未滿 18 歲兒童"
+      ],
+      [
+       "Flying Blue Ultimate",
+       "最多 8 位同行者"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "起飛前 3 小時內或轉機期間，可帶 1 位同班機旅客"
+      ]
+     ]
     }
    ]
   },
@@ -16941,7 +20330,7 @@ const loungeGuide = {
    "stations": [
     {
      "code": "IAH",
-     "area": "",
+     "area": "D 航廈 · D16 附近，06:00–21:00",
      "name": "KLM Crown Lounge",
      "kind": "自營",
      "access": "持當日出發或轉機的合格登機證。",
@@ -16958,7 +20347,9 @@ const loungeGuide = {
      ],
      "links": [
       313,
-      314
+      314,
+      644,
+      698
      ]
     },
     {
@@ -17192,7 +20583,7 @@ const loungeGuide = {
     },
     {
      "code": "JFK",
-     "area": "T8",
+     "area": "T8 · 14 號登機門上方，04:15–23:30",
      "name": "Chelsea Lounge",
      "kind": "自營",
      "access": "搭英航長程頭等艙，或達 Chelsea 額外會籍門檻的合格旅客。",
@@ -17200,12 +20591,13 @@ const loungeGuide = {
      "note": "英航與美國航空共同營運。",
      "links": [
       319,
-      318
+      318,
+      175
      ]
     },
     {
      "code": "JFK",
-     "area": "T8",
+     "area": "T8 · 14 號登機門上方，04:15–23:30",
      "name": "Soho Lounge",
      "kind": "自營",
      "access": "持英航金卡搭乘符合資格的航班。",
@@ -17213,12 +20605,13 @@ const loungeGuide = {
      "note": "英航與美國航空共同營運。",
      "links": [
       319,
-      318
+      318,
+      175
      ]
     },
     {
      "code": "JFK",
-     "area": "T8",
+     "area": "T8 · 12 號登機門上方，04:15–翌日 01:15",
      "name": "Greenwich Lounge",
      "kind": "自營",
      "access": "搭英航 Club World 商務艙或持英航銀卡搭乘合格航班。",
@@ -17226,7 +20619,8 @@ const loungeGuide = {
      "note": "英航與美國航空共同營運。",
      "links": [
       319,
-      318
+      318,
+      175
      ]
     },
     {
@@ -17249,19 +20643,20 @@ const loungeGuide = {
    "stations": [
     {
      "code": "IAD",
-     "area": "B 區 · B42 登機門對面",
+     "area": "B 指廊 · B43 旁，B42 對面",
      "name": "Turkish Airlines Lounge",
      "kind": "夥伴",
      "access": "頭等艙、商務艙旅客及 HON Circle、Senator 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      322
+      322,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "C 區 · C14 與 C18 之間",
+     "area": "C 指廊 · C18 附近",
      "name": "United Polaris Lounge",
      "kind": "夥伴",
      "access": "持合格的當日長程國際線機票，限該航段出發站使用。",
@@ -17282,31 +20677,34 @@ const loungeGuide = {
       323,
       324,
       325,
-      326
+      326,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "C 區 · C14 與 C18 之間",
+     "area": "C 指廊 · C17 附近",
      "name": "United Club",
      "kind": "夥伴",
      "access": "頭等艙、商務艙旅客及 HON Circle、Senator 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      322
+      322,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "B 區 · B50 登機門",
+     "area": "B 指廊 · AeroTrain 車站對面，由登機層搭電梯前往",
      "name": "British Airways Lounge",
      "kind": "夥伴",
      "access": "頭等艙旅客或 HON Circle 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      322
+      322,
+      643
      ]
     },
     {
@@ -17615,19 +21013,20 @@ const loungeGuide = {
    "stations": [
     {
      "code": "IAD",
-     "area": "B 區 · B42 登機門對面",
+     "area": "B 指廊 · B43 旁，B42 對面",
      "name": "Turkish Airlines Lounge",
      "kind": "夥伴",
      "access": "頭等艙、商務艙旅客及 HON Circle、Senator 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      331
+      331,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "C 區 · C14 與 C18 之間",
+     "area": "C 指廊 · C18 附近",
      "name": "United Polaris Lounge",
      "kind": "夥伴",
      "access": "持合格的當日長程國際線機票，限該航段出發站使用。",
@@ -17648,31 +21047,34 @@ const loungeGuide = {
       332,
       324,
       325,
-      326
+      326,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "C 區 · C14 與 C18 之間",
+     "area": "C 指廊 · C17 附近",
      "name": "United Club",
      "kind": "夥伴",
      "access": "頭等艙、商務艙旅客及 HON Circle、Senator 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      331
+      331,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "B 區 · B50 登機門",
+     "area": "B 指廊 · AeroTrain 車站對面，由登機層搭電梯前往",
      "name": "British Airways Lounge",
      "kind": "夥伴",
      "access": "頭等艙旅客或 HON Circle 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      331
+      331,
+      643
      ]
     },
     {
@@ -17984,19 +21386,20 @@ const loungeGuide = {
    "stations": [
     {
      "code": "IAD",
-     "area": "B 區 · B42 登機門對面",
+     "area": "B 指廊 · B43 旁，B42 對面",
      "name": "Turkish Airlines Lounge",
      "kind": "夥伴",
      "access": "商務艙旅客及 HON Circle、Senator 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      336
+      336,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "C 區 · C14 與 C18 之間",
+     "area": "C 指廊 · C18 附近",
      "name": "United Polaris Lounge",
      "kind": "夥伴",
      "access": "持合格的當日長程國際線機票，限該航段出發站使用。",
@@ -18012,31 +21415,34 @@ const loungeGuide = {
       336,
       324,
       325,
-      326
+      326,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "C 區 · C14 與 C18 之間",
+     "area": "C 指廊 · C17 附近",
      "name": "United Club",
      "kind": "夥伴",
      "access": "商務艙旅客及 HON Circle、Senator 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      336
+      336,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "B 區 · B50 登機門",
+     "area": "B 指廊 · AeroTrain 車站對面，由登機層搭電梯前往",
      "name": "British Airways Lounge",
      "kind": "夥伴",
      "access": "HON Circle 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      336
+      336,
+      643
      ]
     },
     {
@@ -18096,14 +21502,15 @@ const loungeGuide = {
    "stations": [
     {
      "code": "JFK",
-     "area": "T8",
+     "area": "T8 · 12 號登機門上方，04:15–翌日 01:15",
      "name": "Greenwich Lounge",
      "kind": "夥伴",
      "access": "持合格商務艙機票或寰宇一家藍寶石、綠寶石會籍。",
      "guest": "依當站確認",
      "links": [
       339,
-      340
+      340,
+      175
      ]
     },
     {
@@ -18394,14 +21801,15 @@ const loungeGuide = {
    "stations": [
     {
      "code": "JFK",
-     "area": "T8",
+     "area": "T8 · 12 號登機門上方，04:15–翌日 01:15",
      "name": "Greenwich Lounge",
      "kind": "夥伴",
      "access": "持合格商務艙機票或寰宇一家藍寶石、綠寶石會籍。",
      "guest": "依當站確認",
      "links": [
       339,
-      349
+      349,
+      175
      ]
     },
     {
@@ -18769,43 +22177,46 @@ const loungeGuide = {
     },
     {
      "code": "IAD",
-     "area": "B 區 · B42 登機門對面",
+     "area": "B 指廊 · B43 旁，B42 對面",
      "name": "Turkish Airlines Lounge",
      "kind": "夥伴",
      "access": "商務艙旅客及 HON Circle、Senator 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      364
+      364,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "C 區 · C14 與 C18 之間",
+     "area": "C 指廊 · C17 附近",
      "name": "United Club",
      "kind": "夥伴",
      "access": "商務艙旅客及 HON Circle、Senator 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      364
+      364,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "B 區 · B50 登機門",
+     "area": "B 指廊 · AeroTrain 車站對面，由登機層搭電梯前往",
      "name": "British Airways Lounge",
      "kind": "夥伴",
      "access": "HON Circle 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      364
+      364,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "C 區 · C14 與 C18 之間",
+     "area": "C 指廊 · C18 附近",
      "name": "United Polaris Lounge",
      "kind": "夥伴",
      "access": "持合格的當日長程國際線機票，限該航段出發站使用。",
@@ -18821,7 +22232,8 @@ const loungeGuide = {
       364,
       324,
       325,
-      326
+      326,
+      643
      ]
     },
     {
@@ -18896,19 +22308,20 @@ const loungeGuide = {
    "stations": [
     {
      "code": "IAD",
-     "area": "B 區 · B42 登機門對面",
+     "area": "B 指廊 · B43 旁，B42 對面",
      "name": "Turkish Airlines Lounge",
      "kind": "夥伴",
      "access": "商務艙旅客及 HON Circle、Senator 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      370
+      370,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "C 區 · C14 與 C18 之間",
+     "area": "C 指廊 · C18 附近",
      "name": "United Polaris Lounge",
      "kind": "夥伴",
      "access": "持合格的當日長程國際線機票，限該航段出發站使用。",
@@ -18924,31 +22337,34 @@ const loungeGuide = {
       370,
       324,
       325,
-      326
+      326,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "C 區 · C14 與 C18 之間",
+     "area": "C 指廊 · C17 附近",
      "name": "United Club",
      "kind": "夥伴",
      "access": "商務艙旅客及 HON Circle、Senator 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      370
+      370,
+      643
      ]
     },
     {
      "code": "IAD",
-     "area": "B 區 · B50 登機門",
+     "area": "B 指廊 · AeroTrain 車站對面，由登機層搭電梯前往",
      "name": "British Airways Lounge",
      "kind": "夥伴",
      "access": "HON Circle 會員。",
      "guest": "依當站確認",
      "note": "漢莎貴賓室整修期間適用，請以當日安排為準。",
      "links": [
-      370
+      370,
+      643
      ]
     },
     {
@@ -19967,14 +23383,36 @@ const loungeGuide = {
    "stations": [
     {
      "code": "YYC",
-     "area": "卡加利機場",
+     "area": "國內線 B 指廊 2 樓 · 05:00–22:15",
      "name": "WestJet Elevation Lounge",
      "kind": "自營",
-     "access": "WestJet Rewards 白金與金卡依會籍享免費入場。銀卡與 Teal 會員要持有效使用券。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "A、B、C 區旅客可用。D 區國際線旅客須從 B 或 C 安檢站進入。赴美線無法前往。",
+     "guest": "依下列資格",
      "links": [
-      437
-     ]
+      437,
+      657,
+      658,
+      659
+     ],
+     "rules": [
+      [
+       "WestJet Rewards 白金、金卡",
+       "可攜最多 5 名直系親屬，含配偶、同居伴侶或 24 歲以下受扶養子女，皆須持當日西捷登機證"
+      ],
+      [
+       "銀卡、Teal",
+       "須持有效貴賓室使用券"
+      ],
+      [
+       "波音 787-9 商務艙",
+       "含購買商務艙票的銜接航段"
+      ],
+      [
+       "Delta One",
+       "當日國際行程須包含卡加利"
+      ]
+     ],
+     "note": "未滿 18 歲須有成人陪同。"
     }
    ]
   },

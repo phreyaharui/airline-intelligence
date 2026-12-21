@@ -19,12 +19,15 @@ for(const [id,plan] of Object.entries(plans)){
 }
 for(const r of [...guide.rooms,...guide.pending]){
   assert.ok(guide.airports[r.code]&&r.terminal&&r.name);
-  const key=[r.code,r.terminal,r.name].join('/');
+  const physical=[r.code,r.terminal,r.name].join('/');
+  // A suspension is per program. Other methods may still serve this room.
+  const key=guide.pending.includes(r)?physical+'/'+r.program:physical;
   assert.ok(!keys.has(key),key);
   keys.add(key);
   for(const id of r.sources||[]) checkSource(id);
   if(guide.pending.includes(r)){
-    assert.ok(r.reason && !r.methods);
+    assert.ok(r.reason && !r.methods && plans[r.program]);
+    assert.ok(!guide.rooms.some(x=>[x.code,x.terminal,x.name].join('/')===physical&&x.methods[r.program]));
     continue;
   }
   assert.ok(r.hours&&r.place&&Object.keys(r.methods).length);
@@ -582,3 +585,34 @@ assert.match(find('LHR','vca','T3','My Lounge')[0].room.methods.vca.rule,/限事
 assert.equal(find('LHR','visa').length,0);
 assert.equal(find('FCO','vca','T1').length,1);
 assert.equal(find('AMS','vca','出發大廳 2')[0].room.methods.vca.window,'06:00–22:00');
+
+// North America: distinguish airport zones, program hours and infant rules.
+for(const [airport,us,dom,intl] of [['YYZ',2,2,1],['YVR',1,2,1],['YYC',1,2,2],['YUL',1,0,1]]){
+  for(const [word,n] of [['赴美',us],['transborder',us],['國內線',dom],['國際線',intl]]){
+    assert.equal(find(airport,'','',word).length,n,airport+' '+word);
+  }
+}
+assert.equal(find('YYZ','dp','T1','國際線').length,0);
+assert.ok(guide.pending.some(r=>r.code==='YYZ'&&r.terminal==='T1'&&r.program==='dp'));
+assert.equal(find('SFO','dp','','Virgin').length,0);
+assert.equal(find('SFO','pp','','Virgin')[0].room.methods.pp.window,'09:00–12:00、17:00–22:30');
+assert.equal(find('SFO','mc','','Virgin')[0].room.methods.mc.window,'09:00–13:30、18:00–22:30');
+assert.equal(find('SFO','dp','','華航').length,1);
+assert.match(find('LAS','pp','D 指廊')[0].room.methods.pp.rule,/未滿 2 歲無法/);
+assert.match(find('LAS','mc','D 指廊')[0].room.methods.mc.rule,/未滿 2 歲免費/);
+assert.equal(find('JFK','dp','T4').length,0);
+assert.match(find('JFK','dp','T1','VIP ONE')[0].room.warning,/安檢前/);
+assert.equal(find('DFW','dp','D 航廈','環亞').length,2);
+assert.equal(find('DFW','pp','D 航廈','環亞').length,0);
+assert.equal(find('ONT','pp','T2')[0].room.hours,'05:00–00:00');
+assert.equal(find('TIJ','mc').length,1);
+assert.equal(find('MTY','pp').length,3);
+const programWindow=vm.runInNewContext(load('cards/cards.js')+';entryWindow',{URL});
+const montreal=find('YUL','dp','','法航')[0].room;
+const windowAt=(id,date)=>programWindow(montreal,montreal.methods[id],new Date(date));
+assert.match(windowAt('dp','2026-12-28T04:59:59Z'),/^04:00.*2026.12.28/);
+assert.match(windowAt('dp','2026-12-28T05:00:00Z'),/^2026.12.28.*07:00–翌日 00:15/);
+assert.match(windowAt('dp','2027-01-05T04:59:59Z'),/00:15/);
+assert.equal(windowAt('dp','2027-01-05T05:00:00Z'),'04:00–22:00');
+assert.equal(windowAt('pp','2026-12-30T14:00:00Z'),'04:00–22:00');
+console.log('PASS North American departure zones, access programs and holiday windows');

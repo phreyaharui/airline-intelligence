@@ -137,6 +137,7 @@ const cardLoungeGuide = {
       "SFO",
       "SJC",
       "ONT",
+      "SAN",
       "SEA",
       "JFK",
       "LGA",
@@ -159,11 +160,13 @@ const cardLoungeGuide = {
     "加拿大": [
       "YVR",
       "YYZ",
-      "YUL"
+      "YUL",
+      "YYC"
     ],
     "拉丁美洲": [
       "MEX",
       "MTY",
+      "TIJ",
       "GRU",
       "EZE"
     ],
@@ -622,6 +625,10 @@ const cardLoungeGuide = {
       "安大略（加州）",
       "美國 USA Ontario California 加州"
     ],
+    "SAN": [
+      "聖地牙哥（加州）",
+      "美國 USA San Diego California"
+    ],
     "SEA": [
       "西雅圖塔科馬",
       "美國 USA Seattle Tacoma SeaTac"
@@ -706,6 +713,10 @@ const cardLoungeGuide = {
       "蒙特婁特魯多",
       "加拿大 Canada Montreal Montréal Trudeau"
     ],
+    "YYC": [
+      "卡加利",
+      "加拿大 Canada Calgary"
+    ],
     "MEX": [
       "墨西哥城",
       "墨西哥 Mexico City"
@@ -713,6 +724,10 @@ const cardLoungeGuide = {
     "MTY": [
       "蒙特雷",
       "墨西哥 Mexico Monterrey 蒙特瑞"
+    ],
+    "TIJ": [
+      "蒂華納",
+      "墨西哥 Mexico Tijuana"
     ],
     "GRU": [
       "聖保羅瓜魯尤斯",
@@ -1498,7 +1513,125 @@ const cardLoungeGuide = {
     "ca.N03530": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N03530&lang=en",
     "ca.N05019": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N05019&lang=en",
     "ca.N03537": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N03537&lang=en",
-    "ca.N01654": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N01654&lang=en"
+    "ca.N01654": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N01654&lang=en",
+    "pp.NAHNL7": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/honolulu-international/hnl7-premier-club",
+    "mc.NAHNL7": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HNL7",
+    "dp.NA10850953": "https://en.dragonpass.com.cn/lounge/10850953",
+    "pp.NAONT": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/ontario-international/ont-aspire-lounge",
+    "mc.NAONT": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ONT",
+    "pp.NASAN10": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/san-diego-international/san10-aspire-lounge",
+    "mc.NASAN10": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAN10",
+    "sfo.ci": "https://www.flysfo.com/passengers/flight-info/airlines-sfo/china-airlines",
+    "pp.NASFO19": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/san-francisco-international/sfo19-china-airlines-lounge",
+    "mc.NASFO19": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SFO19",
+    "dp.NA3555693": "https://en.dragonpass.com.cn/lounge/3555693",
+    "pp.NASFO11": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/san-francisco-international/sfo11-golden-gate-lounge",
+    "mc.NASFO11": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SFO11",
+    "dp.NA338885": "https://en.dragonpass.com.cn/lounge/338885",
+    "dp.NA11096191": "https://en.dragonpass.com.cn/lounge/11096191",
+    "pp.NASFO14": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/san-francisco-international/sfo14-virgin-atlantic-clubhouse",
+    "mc.NASFO14": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SFO14",
+    "sfo.vs": "https://www.flysfo.com/passengers/flight-info/airlines-sfo/virgin-atlantic",
+    "pp.NALAS4": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/harry-reid-international/las4-the-club-las",
+    "mc.NALAS4": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LAS4",
+    "pp.NAJFK25": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk25-vip-one-lounge",
+    "mc.NAJFK25": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=JFK25",
+    "dp.NA502044": "https://en.dragonpass.com.cn/lounge/502044",
+    "pp.NAJFK14": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk14-primeclass-lounge",
+    "mc.NAJFK14": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=JFK14",
+    "dp.NA398594": "https://en.dragonpass.com.cn/lounge/398594",
+    "pp.NAJFK21": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk21-turkish-airlines-lounge",
+    "mc.NAJFK21": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=JFK21",
+    "dp.NA437000": "https://en.dragonpass.com.cn/lounge/437000",
+    "pp.NAJFK16": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk16-lufthansa-business-lounge",
+    "mc.NAJFK16": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=JFK16",
+    "jfk.af": "https://wwws.airfrance.us/information/prepare/salons/jfk",
+    "pp.NAJFK10": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk10-air-france-lounge",
+    "dp.NA338886": "https://en.dragonpass.com.cn/lounge/338886",
+    "pp.NAJFK22": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk22-virgin-atlantic-clubhouse",
+    "mc.NAJFK22": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=JFK22",
+    "pp.NAJFK33": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk33-air-india-lounge",
+    "mc.NAJFK33": "https://airport.mastercard.com/es/lounge-finder/lounge?loungecode=JFK33",
+    "pp.NABOS8": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/logan-international/bos8-air-france-lounge",
+    "mc.NABOS8": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BOS8",
+    "dp.NA338878": "https://en.dragonpass.com.cn/lounge/338878",
+    "pp.NAIAD11": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/washington-dulles-international/iad11-turkish-airlines-lounge-washington",
+    "mc.NAIAD11": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=IAD11",
+    "pp.NAIAD8": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/washington-dulles-international/iad8-virgin-atlantic-clubhouse",
+    "mc.NAIAD8": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=IAD8",
+    "iad.map": "https://www.flydulles.com/travel-information/services-amenities/airport-lounges",
+    "ord.af": "https://wwws.airfrance.us/information/prepare/salons/ord",
+    "pp.NAORD11": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/ohare-international/ord11-air-france-lounge",
+    "mc.NAORD11": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ORD11",
+    "pp.NAORD10": "https://www.prioritypass.com/zh-Hant-TW/lounges/united-states-of-america/ohare-international/ord10-swissport-lounge",
+    "mc.NAORD10": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ORD10",
+    "pp.NAATL24": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/hartsfield-jackson-atlanta-international/atl24-the-club-atl",
+    "mc.NAATL24": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ATL24",
+    "pp.NAMIA15": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/miami-international/mia15-turkish-airlines-lounge",
+    "mc.NAMIA15": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MIA15",
+    "pp.NACLT5": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/charlotte-douglas-international/clt5-the-club-clt",
+    "mc.NACLT5": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CLT5",
+    "pp.NAIAH7": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/george-bush-intercontinental/iah7-air-france-lounge",
+    "mc.NAIAH7": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=IAH7",
+    "dp.NA338882": "https://en.dragonpass.com.cn/lounge/338882",
+    "pp.NADFW14": "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/dallas-fort-worth-international/dfw14-plaza-premium-lounge",
+    "mc.NADFW14": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DFW14",
+    "dp.NA399774": "https://en.dragonpass.com.cn/lounge/399774",
+    "dp.NA10851226": "https://en.dragonpass.com.cn/lounge/10851226",
+    "dfw.first": "https://www.plazapremiumlounge.com/en-uk/find/americas/united-states-of-america/dallas-fort-worth/dfw-international-airport/ppfintdeptd",
+    "dp.NA10851035": "https://en.dragonpass.com.cn/lounge/10851035",
+    "pp.NAYVR9": "https://www.prioritypass.com/en-GB/lounges/canada/vancouver-international/yvr9-plaza-premium-lounge-domestic-departures",
+    "mc.NAYVR9": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=YVR9",
+    "dp.NA101135": "https://en.dragonpass.com.cn/lounge/101135",
+    "pp.NAYVR11": "https://www.prioritypass.com/en-GB/lounges/canada/vancouver-international/yvr11-plaza-premium-lounge-domestic-departures",
+    "mc.NAYVR11": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=YVR11",
+    "pp.NAYVR10": "https://www.prioritypass.com/en-GB/lounges/canada/vancouver-international/yvr10-plaza-premium-lounge-usa-departures",
+    "mc.NAYVR10": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=YVR10",
+    "dp.NA101134": "https://en.dragonpass.com.cn/lounge/101134",
+    "dp.NA101129": "https://en.dragonpass.com.cn/lounge/101129",
+    "pp.NAYYZ3": "https://www.prioritypass.com/en-GB/lounges/canada/toronto-pearson-international/yyz3-plaza-premium-lounge-domestic-departures",
+    "mc.NAYYZ3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=YYZ3",
+    "dp.NA101131": "https://en.dragonpass.com.cn/lounge/101131",
+    "pp.NAYYZ2": "https://www.prioritypass.com/en-GB/lounges/canada/toronto-pearson-international/yyz2-plaza-premium-lounge-usa-transborder",
+    "mc.NAYYZ2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=YYZ2",
+    "dp.NA101127": "https://en.dragonpass.com.cn/lounge/101127",
+    "pp.NAYYZ4": "https://www.prioritypass.com/en-GB/lounges/canada/toronto-pearson-international/yyz4-plaza-premium-lounge-domestic-departures",
+    "mc.NAYYZ4": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=YYZ4",
+    "pp.NAYYZ6": "https://www.prioritypass.com/zh-Hant-TW/lounges/canada/toronto-pearson-international/yyz6-plaza-premium-lounge-usa-departures",
+    "mc.NAYYZ6": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=YYZ6",
+    "dp.NA356970": "https://en.dragonpass.com.cn/lounge/356970",
+    "dp.NA406026": "https://en.dragonpass.com.cn/lounge/406026",
+    "dp.NA3558139": "https://en.dragonpass.com.cn/lounge/3558139",
+    "pp.NAYYC7": "https://www.prioritypass.com/en-GB/lounges/canada/calgary-international/yyc7-aspire-lounge-domestic",
+    "mc.NAYYC7": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=YYC7",
+    "pp.NAYYC6": "https://www.prioritypass.com/en-GB/lounges/canada/calgary-international/yyc6-elevation-lounge",
+    "mc.NAYYC6": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=YYC6",
+    "dp.NA436800": "https://en.dragonpass.com.cn/lounge/436800",
+    "pp.NAYYC4": "https://www.prioritypass.com/en-GB/lounges/canada/calgary-international/yyc4-aspire-lounge-international-departures",
+    "mc.NAYYC4": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=YYC4",
+    "dp.NA346800": "https://en.dragonpass.com.cn/lounge/346800",
+    "pp.NAYYC3": "https://www.prioritypass.com/en-GB/lounges/canada/calgary-international/yyc3-aspire-lounge-transborder-departures",
+    "mc.NAYYC3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=yyc3",
+    "dp.NA101139": "https://en.dragonpass.com.cn/lounge/101139",
+    "pp.NAMEX13": "https://www.prioritypass.com/en-GB/lounges/mexico/mexico-city-international/mex13-the-grand-lounge-elite",
+    "mc.NAMEX13": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MEX13",
+    "pp.NAMEX22": "https://www.prioritypass.com/en-GB/lounges/mexico/mexico-city-international/mex22-viport-lounge",
+    "mc.NAMEX22": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MEX22",
+    "pp.NAMEX45": "https://www.prioritypass.com/en-GB/lounges/mexico/mexico-city-international/mex45-the-harmony-lounge",
+    "mc.NAMEX45": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MEX45",
+    "pp.NAMTY8": "https://www.prioritypass.com/en-GB/lounges/mexico/general-mariano-escobedo-international/mty8-oma-premium-lounge",
+    "mc.NAMTY8": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MTY8",
+    "pp.NAMTY10": "https://www.prioritypass.com/en-GB/lounges/mexico/general-mariano-escobedo-international/mty10-oma-premium-lounge",
+    "mc.NAMTY10": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MTY10",
+    "pp.NAMTY9": "https://www.prioritypass.com/en-GB/lounges/mexico/general-mariano-escobedo-international/mty9-oma-premium-lounge",
+    "mc.NAMTY9": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MTY9",
+    "pp.NATIJ2": "https://www.prioritypass.com/en-GB/lounges/mexico/tijuana-international/tij2-vip-lounge",
+    "mc.NATIJ2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=TIJ2",
+    "dp.dzz.4": "https://en.dragonpass.com.cn/lounge/101126",
+    "dp.dny.3": "https://en.dragonpass.com.cn/lounge/405340",
+    "dp.dpj": "https://en.dragonpass.com.cn/lounge/412133",
+    "dp.dpj.1": "https://en.dragonpass.com.cn/lounge/398595",
+    "dp.dpSFO.4": "https://en.dragonpass.com.cn/lounge/412629"
   },
   pending: [
     {
@@ -1510,6 +1643,61 @@ const cardLoungeGuide = {
       "reason": "此館暫不接受龍騰出行。持航空公司邀請函或星空聯盟會籍者，入場資格另依航空公司規定。",
       "sources": [
         "dp.CDG"
+      ]
+    },
+    {
+      "code": "YYZ",
+      "terminal": "T1",
+      "program": "dp",
+      "name": "Plaza Premium Lounge · 國際線",
+      "status": "龍騰暫停受理",
+      "reason": "E77 對面的國際線館暫不接受龍騰。國內線與赴美線館限各自出發區使用。",
+      "sources": [
+        "dp.dzz.4"
+      ]
+    },
+    {
+      "code": "JFK",
+      "terminal": "T1",
+      "program": "dp",
+      "name": "Lufthansa Business Lounge",
+      "status": "龍騰暫停受理",
+      "reason": "龍騰暫停受理。PP 與 Mastercard 僅於週二、週三傍晚開放。",
+      "sources": [
+        "dp.dny.3"
+      ]
+    },
+    {
+      "code": "JFK",
+      "terminal": "T4",
+      "program": "dp",
+      "name": "Virgin Atlantic Clubhouse",
+      "status": "龍騰暫停受理",
+      "reason": "龍騰暫停受理。其他方案的入場時段另列。",
+      "sources": [
+        "dp.dpj"
+      ]
+    },
+    {
+      "code": "JFK",
+      "terminal": "T4",
+      "program": "dp",
+      "name": "Air India Lounge",
+      "status": "龍騰暫停受理",
+      "reason": "龍騰暫停受理。搭乘航空公司指定航班的旅客請依邀請入場。",
+      "sources": [
+        "dp.dpj.1"
+      ]
+    },
+    {
+      "code": "SFO",
+      "terminal": "國際航廈 A 區",
+      "program": "dp",
+      "name": "Virgin Atlantic Clubhouse",
+      "status": "龍騰暫停受理",
+      "reason": "龍騰暫停受理。PP 與 Mastercard 各有指定時段。",
+      "sources": [
+        "dp.dpSFO.4"
       ]
     }
   ],
@@ -7146,6 +7334,23 @@ const cardLoungeGuide = {
       ]
     },
     {
+      "code": "HNL",
+      "terminal": "T1",
+      "name": "Premier Club",
+      "place": "安檢後登機層，A18 附近",
+      "hours": "週一至五 05:00–22:00，週六、日 06:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.NAHNL7",
+          "rule": "限預定起飛前 3 小時內入場。最多停留 3 小時。未滿 2 歲免費。請穿著整齊休閒服裝，餐飲限館內享用。"
+        },
+        "mc": {
+          "source": "mc.NAHNL7",
+          "rule": "限預定起飛前 3 小時內入場。未滿 2 歲免費。請穿著整齊休閒服裝，餐飲限館內享用。"
+        }
+      }
+    },
+    {
       "code": "LAX",
       "terminal": "B 航廈",
       "name": "The Centurion Lounge",
@@ -7220,6 +7425,24 @@ const cardLoungeGuide = {
       }
     },
     {
+      "code": "LAX",
+      "terminal": "B 航廈",
+      "name": "Air France Lounge",
+      "place": "國際航廈安檢後，循地下通道往西側衛星廊 201–235 號門，搭電梯至 6 樓",
+      "hours": "09:00–23:30",
+      "methods": {
+        "dp": {
+          "source": "dp.NA10850953",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "aliases": [
+        "法航",
+        "法國航空",
+        "West Gates"
+      ]
+    },
+    {
       "code": "SFO",
       "terminal": "T2",
       "name": "The Centurion Lounge",
@@ -7268,6 +7491,106 @@ const cardLoungeGuide = {
       "note": "國際航廈 A 區安檢後可步行前往，淋浴另計費。"
     },
     {
+      "code": "SFO",
+      "terminal": "國際航廈 A 區",
+      "name": "China Airlines Dynasty Lounge 華航貴賓室",
+      "place": "A 區安檢後左轉，上 4 樓，近 A1 登機門",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.NASFO19",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
+          "window": "08:00–20:30"
+        },
+        "mc": {
+          "source": "mc.NASFO19",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
+          "window": "08:00–20:30"
+        },
+        "dp": {
+          "source": "dp.NA3555693",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。18:00 起可能因客滿限制入場。",
+          "window": "09:00–翌日 00:30"
+        }
+      },
+      "warning": "機場另列持卡時段 08:30–18:00，早晚班機請以當日會員 App 及現場安排為準。",
+      "aliases": [
+        "中華航空",
+        "China Airlines Lounge"
+      ],
+      "sources": [
+        "sfo.ci"
+      ]
+    },
+    {
+      "code": "SFO",
+      "terminal": "國際航廈 A 區",
+      "name": "Golden Gate Lounge",
+      "place": "過 A 區安檢後向左，上 4 樓後靠右",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.NASFO11",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
+          "window": "07:00–20:00"
+        },
+        "mc": {
+          "source": "mc.NASFO11",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
+          "window": "07:00–20:00"
+        },
+        "dp": {
+          "source": "dp.NA338885",
+          "rule": "限 A 區出發。最多停留 3 小時。未滿 2 歲免費。11:30–15:30、17:00–23:15 可能限制同行者入場。",
+          "window": "09:00–23:15"
+        }
+      }
+    },
+    {
+      "code": "SFO",
+      "terminal": "國際航廈 A 區",
+      "name": "Air India Maharajah Lounge",
+      "place": "安檢後 4 樓，近 A1 登機門",
+      "hours": "07:00–翌日 00:30",
+      "methods": {
+        "dp": {
+          "source": "dp.NA11096191",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "aliases": [
+        "印度航空",
+        "Maharaja"
+      ]
+    },
+    {
+      "code": "SFO",
+      "terminal": "國際航廈 A 區",
+      "name": "Virgin Atlantic Clubhouse",
+      "place": "A 區安檢後左轉，前往 5 樓",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.NASFO14",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。限預定起飛前 3 小時內入場。最多停留 3 小時。未滿 2 歲免費。請備妥實體或電子會員卡。淋浴每次另收 US$15。",
+          "window": "09:00–12:00、17:00–22:30"
+        },
+        "mc": {
+          "source": "mc.NASFO14",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。限預定起飛前 3 小時內入場。未滿 2 歲免費。請備妥實體或電子會員卡。",
+          "window": "09:00–13:30、18:00–22:30"
+        }
+      },
+      "aliases": [
+        "維珍航空",
+        "維珍大西洋"
+      ],
+      "warning": "機場另列 PP 時段 09:00–13:30、18:00–22:30。若持 PP，建議於 09:00–12:00 或 18:00–22:30 前往。",
+      "sources": [
+        "sfo.vs"
+      ]
+    },
+    {
       "code": "SJC",
       "terminal": "A 航廈",
       "name": "The Club SJC A15",
@@ -7305,6 +7628,41 @@ const cardLoungeGuide = {
         }
       },
       "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "ONT",
+      "terminal": "T2",
+      "name": "Aspire Lounge",
+      "place": "安檢後左轉，2 樓 209 與 210 號登機門之間",
+      "hours": "05:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.NAONT",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.NAONT",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "warning": "20:00 後可能限制入場，實際關門時間隨航班調整。"
+    },
+    {
+      "code": "SAN",
+      "terminal": "T2",
+      "name": "Aspire Lounge",
+      "place": "東側安檢後左轉，往 33 號登機門方向，位於 23 與 33 號門之間",
+      "hours": "05:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.NASAN10",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.NASAN10",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        }
+      }
     },
     {
       "code": "SEA",
@@ -7453,6 +7811,171 @@ const cardLoungeGuide = {
       "amexNetwork": "centurion"
     },
     {
+      "code": "JFK",
+      "terminal": "T1",
+      "name": "VIP ONE Lounge",
+      "place": "國際線出發層，E、F 報到櫃檯後方，TSA 安檢站旁",
+      "hours": "08:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.NAJFK25",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.NAJFK25",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "dp": {
+          "source": "dp.NA502044",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。最多停留 3 小時。未滿 2 歲免費。入館後可與同行者使用專屬快速安檢通道。"
+        }
+      },
+      "warning": "位於安檢前，請預留通關時間。"
+    },
+    {
+      "code": "JFK",
+      "terminal": "T1",
+      "name": "Primeclass Lounge",
+      "place": "國際線安檢後，8 與 9 號登機門旁",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.NAJFK14",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。限預定起飛前 3 小時內入場。最多停留 3 小時。未滿 2 歲免費。調酒另收費。",
+          "window": "週一、三、五、日 09:00–21:00，週二 09:00、週四 08:30、週六 07:30 開始，均至翌日 01:00"
+        },
+        "mc": {
+          "source": "mc.NAJFK14",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。限預定起飛前 3 小時內入場。未滿 2 歲免費。",
+          "window": "週一、三、五、日 09:00–21:00，週二 09:00、週四 08:30、週六 07:30 開始，均至翌日 01:00"
+        },
+        "dp": {
+          "source": "dp.NA398594",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。前兩杯一般酒精飲品免費，高級酒類另收費。",
+          "window": "07:30 起，週二、四、六至翌日 01:00，其餘至 21:00"
+        }
+      }
+    },
+    {
+      "code": "JFK",
+      "terminal": "T1",
+      "name": "Turkish Airlines Lounge",
+      "place": "國際線安檢後，2 與 3 號登機門之間",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.NAJFK21",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。限預定起飛前 3 小時內入場。最多停留 3 小時。未滿 2 歲免費。",
+          "window": "09:00–00:00"
+        },
+        "mc": {
+          "source": "mc.NAJFK21",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。限預定起飛前 3 小時內入場。未滿 2 歲免費。",
+          "window": "09:00–00:00"
+        },
+        "dp": {
+          "source": "dp.NA437000",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
+          "window": "09:00–翌日 00:10"
+        }
+      },
+      "note": "請穿著整齊休閒服裝。",
+      "aliases": [
+        "土耳其航空",
+        "土航"
+      ]
+    },
+    {
+      "code": "JFK",
+      "terminal": "T1",
+      "name": "Lufthansa Business Lounge",
+      "place": "國際線安檢後左側",
+      "hours": "限週二、三 17:30–22:30",
+      "methods": {
+        "pp": {
+          "source": "pp.NAJFK16",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.NAJFK16",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "warning": "週四至次週一不接受 PP 或 Mastercard 方案。",
+      "aliases": [
+        "漢莎航空"
+      ]
+    },
+    {
+      "code": "JFK",
+      "terminal": "T1",
+      "name": "Air France Lounge",
+      "place": "國際線安檢後，1 號登機門旁",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.NAJFK10",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。持卡人須滿 21 歲，兒童須成人陪同。最多停留 3 小時。未滿 2 歲免費。13:00–17:00 可能限流。",
+          "window": "07:00–00:00"
+        },
+        "dp": {
+          "source": "dp.NA338886",
+          "rule": "持卡人須滿 21 歲，兒童須成人陪同。最多停留 2 小時。未滿 2 歲免費。",
+          "window": "07:00–21:00"
+        }
+      },
+      "warning": "週一、三、五、日法航公布 12:00 開館，早班機請留意。",
+      "aliases": [
+        "法航",
+        "法國航空"
+      ],
+      "sources": [
+        "jfk.af"
+      ]
+    },
+    {
+      "code": "JFK",
+      "terminal": "T4",
+      "name": "Virgin Atlantic Clubhouse",
+      "place": "安檢後，A4、A5 登機門上方",
+      "hours": "05:00–13:30",
+      "methods": {
+        "pp": {
+          "source": "pp.NAJFK22",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。限預定起飛前 3 小時內入場。最多停留 3 小時。未滿 2 歲免費。請備妥實體或電子會員卡。淋浴每次另收 US$15。"
+        },
+        "mc": {
+          "source": "mc.NAJFK22",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。限預定起飛前 3 小時內入場。未滿 2 歲免費。請備妥實體或電子會員卡。"
+        }
+      },
+      "aliases": [
+        "維珍航空",
+        "維珍大西洋"
+      ]
+    },
+    {
+      "code": "JFK",
+      "terminal": "T4",
+      "name": "Air India Lounge",
+      "place": "國際線安檢後 4 樓，A5 附近",
+      "hours": "08:00–22:30",
+      "methods": {
+        "pp": {
+          "source": "pp.NAJFK33",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.NAJFK33",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "aliases": [
+        "印度航空",
+        "Maharaja"
+      ]
+    },
+    {
       "code": "LGA",
       "terminal": "B 航廈",
       "name": "The Centurion Lounge",
@@ -7497,10 +8020,35 @@ const cardLoungeGuide = {
       "warning": "40–42 號登機門無法前往。14:30–20:00 可能限制入場。"
     },
     {
+      "code": "BOS",
+      "terminal": "E 航廈",
+      "name": "Air France Lounge",
+      "place": "國際線安檢後右轉，循 E4 指標搭專用電梯或走樓梯前往",
+      "hours": "08:00–13:30",
+      "methods": {
+        "pp": {
+          "source": "pp.NABOS8",
+          "rule": "持卡人須滿 21 歲。最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.NABOS8",
+          "rule": "持卡人須滿 21 歲。最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "dp": {
+          "source": "dp.NA338878",
+          "rule": "限預定起飛前 3 小時內入場。最多停留 2 小時。未滿 21 歲不得入場。法航及荷航旅客優先。"
+        }
+      },
+      "aliases": [
+        "法航",
+        "法國航空"
+      ]
+    },
+    {
       "code": "IAD",
       "terminal": "A 指廊",
       "name": "Air France - KLM Lounge",
-      "place": "安檢後 A22 登機門對面，其他指廊可搭電車前往",
+      "place": "安檢後搭 AeroTrain 往 A 指廊，A19 旁、A22 對面",
       "hours": "07:30–21:00",
       "methods": {
         "pp": {
@@ -7513,7 +8061,56 @@ const cardLoungeGuide = {
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "每日 15:00–20:00 不接受此兩項方案入場，其他時段亦可能限流。"
+      "warning": "每日 15:00–20:00 不接受此兩項方案入場，其他時段亦可能限流。",
+      "sources": [
+        "iad.map"
+      ]
+    },
+    {
+      "code": "IAD",
+      "terminal": "B 指廊",
+      "name": "Turkish Airlines Lounge",
+      "place": "安檢後上樓右轉，B43 登機門附近",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.NAIAD11",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。最多停留 3 小時。未滿 2 歲免費。",
+          "window": "07:15–21:30"
+        },
+        "mc": {
+          "source": "mc.NAIAD11",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。最多停留 3 小時。未滿 2 歲免費。",
+          "window": "07:15–22:00"
+        }
+      },
+      "aliases": [
+        "土耳其航空",
+        "土航"
+      ]
+    },
+    {
+      "code": "IAD",
+      "terminal": "A 指廊",
+      "name": "Virgin Atlantic Clubhouse",
+      "place": "安檢後，A32 登機門對面",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.NAIAD8",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。限預定起飛前 3 小時內入場。最多停留 3 小時。未滿 2 歲免費。請備妥實體或電子會員卡。淋浴每次另收 US$15。",
+          "window": "08:00–15:00、19:00–22:00，週四改為 08:00–16:30、20:30–22:00，週五晚間 19:15 起"
+        },
+        "mc": {
+          "source": "mc.NAIAD8",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。限預定起飛前 3 小時內入場。未滿 2 歲免費。請備妥實體或電子會員卡。",
+          "window": "09:00–18:00"
+        }
+      },
+      "aliases": [
+        "維珍航空",
+        "維珍大西洋"
+      ]
     },
     {
       "code": "DCA",
@@ -7554,6 +8151,51 @@ const cardLoungeGuide = {
         }
       },
       "features": "點心飲料、Wi-Fi"
+    },
+    {
+      "code": "ORD",
+      "terminal": "T5",
+      "name": "Air France Lounge",
+      "place": "安檢及免稅店後左轉，M17 附近右側",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.NAORD11",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。請穿著上衣及鞋子。",
+          "window": "05:00–22:30"
+        },
+        "mc": {
+          "source": "mc.NAORD11",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。請穿著上衣及鞋子。",
+          "window": "05:00–20:00"
+        }
+      },
+      "warning": "法航公布 05:30 開館。12:00–17:00 可能限制持卡入場。",
+      "aliases": [
+        "法航",
+        "法國航空"
+      ],
+      "sources": [
+        "ord.af"
+      ]
+    },
+    {
+      "code": "ORD",
+      "terminal": "T5",
+      "name": "Swissport Lounge",
+      "place": "安檢後右轉，M13 附近，達美貴賓室對面",
+      "hours": "07:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.NAORD10",
+          "rule": "限預定起飛前 3 小時內入場。最多停留 3 小時。請穿著整齊休閒服裝，不可穿涼鞋。"
+        },
+        "mc": {
+          "source": "mc.NAORD10",
+          "rule": "限預定起飛前 3 小時內入場。未滿 4 歲免費，須穿鞋。"
+        }
+      },
+      "warning": "15:00–20:30 可能限制入場。"
     },
     {
       "code": "ATL",
@@ -7597,10 +8239,27 @@ const cardLoungeGuide = {
       "amexNetwork": "centurion"
     },
     {
+      "code": "ATL",
+      "terminal": "F 指廊",
+      "name": "Poppin",
+      "place": "安檢後夾層，The Club ATL 旁",
+      "hours": "11:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.NAATL24",
+          "rule": "限預定起飛前 2.5 小時內入場，最多停留 2.5 小時。未滿 2 歲免費，未滿 18 歲須成人陪同。"
+        },
+        "mc": {
+          "source": "mc.NAATL24",
+          "rule": "限預定起飛前 2.5 小時內入場。未滿 2 歲免費，未滿 18 歲須成人陪同。免費酒類限啤酒及葡萄酒。"
+        }
+      }
+    },
+    {
       "code": "MIA",
       "terminal": "D、E 指廊",
       "name": "Turkish Airlines Lounge",
-      "place": "E 指廊安檢後 2 樓，電扶梯左側。D 指廊可經連通道前往",
+      "place": "北航廈 E 指廊安檢後 2 樓，電扶梯左側。D 指廊可經連通道前往",
       "hours": "05:00–22:00",
       "methods": {
         "pp": {
@@ -7615,7 +8274,11 @@ const cardLoungeGuide = {
           "source": "diners.MIA14"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "aliases": [
+        "土耳其航空",
+        "土航"
+      ]
     },
     {
       "code": "MIA",
@@ -7638,6 +8301,27 @@ const cardLoungeGuide = {
       },
       "features": "餐飲、Wi-Fi、淋浴",
       "amexNetwork": "centurion"
+    },
+    {
+      "code": "MIA",
+      "terminal": "H、J 指廊",
+      "name": "Turkish Airlines Lounge",
+      "place": "南航廈安檢後，在 H 與 J 指廊之間搭電梯至 3 樓",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.NAMIA15",
+          "rule": "限預定起飛前 3 小時內入場。未滿 2 歲免費。請穿著整齊休閒服裝，須穿上衣及鞋子。"
+        },
+        "mc": {
+          "source": "mc.NAMIA15",
+          "rule": "限預定起飛前 3 小時內入場。未滿 2 歲免費。請穿著整齊休閒服裝，須穿上衣及鞋子。"
+        }
+      },
+      "aliases": [
+        "土耳其航空",
+        "土航"
+      ]
     },
     {
       "code": "DFW",
@@ -7684,6 +8368,68 @@ const cardLoungeGuide = {
       "amexNetwork": "centurion"
     },
     {
+      "code": "DFW",
+      "terminal": "E 航廈",
+      "name": "Plaza Premium Lounge",
+      "place": "國內線安檢後，E31 登機門附近",
+      "hours": "06:00–20:00",
+      "methods": {
+        "pp": {
+          "source": "pp.NADFW14",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.NADFW14",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dp": {
+          "source": "dp.NA399774",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "aliases": [
+        "環亞"
+      ]
+    },
+    {
+      "code": "DFW",
+      "terminal": "D 航廈",
+      "name": "Plaza Premium Lounge",
+      "place": "國際線 D18 安檢後搭電扶梯上樓，D15 對面",
+      "hours": "07:00–23:00",
+      "methods": {
+        "dp": {
+          "source": "dp.NA10851226",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。單點餐食及高級酒類另計。"
+        }
+      },
+      "aliases": [
+        "環亞"
+      ]
+    },
+    {
+      "code": "DFW",
+      "terminal": "D 航廈",
+      "name": "Plaza Premium First",
+      "place": "國際線 D18 安檢後搭電扶梯上樓，D15 對面",
+      "hours": "07:00–22:00",
+      "methods": {
+        "dp": {
+          "source": "dp.NA10851035",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。淋浴另收費。"
+        }
+      },
+      "warning": "龍騰列至 23:00，館方公布 22:00 關門。請確認方案包含 First 館。",
+      "aliases": [
+        "環亞",
+        "優逸庭",
+        "環亞"
+      ],
+      "sources": [
+        "dfw.first"
+      ]
+    },
+    {
       "code": "IAH",
       "terminal": "D 航廈",
       "name": "KLM Crown Lounge",
@@ -7727,6 +8473,35 @@ const cardLoungeGuide = {
       "features": "餐飲、Wi-Fi、淋浴",
       "warning": "擴建期間座位及設施有限，可能臨時閉館。",
       "amexNetwork": "centurion"
+    },
+    {
+      "code": "IAH",
+      "terminal": "D 航廈",
+      "name": "Air France Lounge",
+      "place": "國際線安檢後，D18B 登機門對面",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.NAIAH7",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
+          "window": "11:30–16:30"
+        },
+        "mc": {
+          "source": "mc.NAIAH7",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
+          "window": "12:30–17:30"
+        },
+        "dp": {
+          "source": "dp.NA338882",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。酒精飲品限年滿 21 歲，每人最多 3 杯。",
+          "window": "11:30–16:30"
+        }
+      },
+      "warning": "下午保留給航空公司旅客，持卡入場請依各方案時段。",
+      "aliases": [
+        "法航",
+        "法國航空"
+      ]
     },
     {
       "code": "DEN",
@@ -7940,6 +8715,28 @@ const cardLoungeGuide = {
       ]
     },
     {
+      "code": "LAS",
+      "terminal": "D 指廊",
+      "name": "The Club LAS",
+      "place": "D 登機區 2 樓，往 D33 方向。從 T1 搭藍線、T3 搭紅線電車前往",
+      "hours": "05:00–23:30",
+      "methods": {
+        "pp": {
+          "source": "pp.NALAS4",
+          "rule": "限預定起飛前 3 小時內入場。最多停留 3 小時。未滿 2 歲無法入場，未滿 18 歲須成人陪同。"
+        },
+        "mc": {
+          "source": "mc.NALAS4",
+          "rule": "限預定起飛前 3 小時內入場。未滿 2 歲免費。未滿 18 歲須成人陪同。淋浴另收費。"
+        }
+      },
+      "warning": "11:00–16:00 可能限制入場。攜帶未滿 2 歲幼兒時，PP 與 Mastercard 的規定不同。",
+      "aliases": [
+        "T1",
+        "Terminal 1"
+      ]
+    },
+    {
       "code": "CLT",
       "terminal": "D/E 指廊",
       "name": "The Centurion Lounge",
@@ -7965,10 +8762,28 @@ const cardLoungeGuide = {
       ]
     },
     {
+      "code": "CLT",
+      "terminal": "A 指廊",
+      "name": "The Club CLT",
+      "place": "安檢後往 A21–A29 方向，抵達 A22、A21 前左側",
+      "hours": "05:00–21:30",
+      "methods": {
+        "pp": {
+          "source": "pp.NACLT5",
+          "rule": "限預定起飛前 2.5 小時內入場。未滿 2 歲免費，未滿 18 歲須成人陪同。"
+        },
+        "mc": {
+          "source": "mc.NACLT5",
+          "rule": "限預定起飛前 2.5 小時內入場。未滿 2 歲免費，未滿 18 歲須成人陪同。"
+        }
+      },
+      "warning": "14:00–18:30 可能因客滿限制入場。"
+    },
+    {
       "code": "YVR",
       "terminal": "國際線",
       "name": "Plaza Premium Lounge (International Departures)",
-      "place": "國際線出境後 D 指廊 4 樓，D67 與 D68 登機門之間",
+      "place": "國際線出境後 D 指廊 4 樓，D67 與 D68 之間。赴美旅客請往 E 區",
       "hours": "依入場方案而異",
       "methods": {
         "pp": {
@@ -8009,13 +8824,105 @@ const cardLoungeGuide = {
       "sources": [
         "ax.hrYVR",
         "ax.opYVR"
+      ],
+      "departureZones": [
+        "intl"
+      ],
+      "aliases": [
+        "國際線 International"
+      ]
+    },
+    {
+      "code": "YVR",
+      "terminal": "國內線",
+      "name": "Plaza Premium Lounge · 國內線 B15",
+      "place": "國內線安檢後，3 樓，近 B15 登機門",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.NAYVR9",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
+          "window": "05:00–22:00"
+        },
+        "mc": {
+          "source": "mc.NAYVR9",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
+          "window": "05:00–22:00"
+        },
+        "dp": {
+          "source": "dp.NA101135",
+          "rule": "限預定起飛前 3 小時內入場。最多停留 2 小時。未滿 2 歲免費。",
+          "window": "05:00–20:30"
+        }
+      },
+      "aliases": [
+        "環亞",
+        "加拿大國內線 Domestic"
+      ],
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "YVR",
+      "terminal": "國內線",
+      "name": "Plaza Premium Lounge · 國內線 C29",
+      "place": "國內線安檢後，3 樓 C 指廊，近 C29 登機門",
+      "hours": "06:45–20:30",
+      "methods": {
+        "pp": {
+          "source": "pp.NAYVR11",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.NAYVR11",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "aliases": [
+        "環亞",
+        "加拿大國內線 Domestic"
+      ],
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "YVR",
+      "terminal": "赴美線",
+      "name": "Plaza Premium Lounge · 赴美線",
+      "place": "赴美線安檢後，3 樓，E87 對面、E88 附近",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.NAYVR10",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
+          "window": "週一至四 04:45–21:00，週五至日 04:45–22:00"
+        },
+        "mc": {
+          "source": "mc.NAYVR10",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
+          "window": "週一至四 04:45–21:00，週五至日 04:45–22:00"
+        },
+        "dp": {
+          "source": "dp.NA101134",
+          "rule": "限預定起飛前 3 小時內入場。最多停留 2 小時。未滿 2 歲免費。",
+          "window": "05:00–21:00"
+        }
+      },
+      "aliases": [
+        "環亞",
+        "赴美線 美國線 US Transborder 美國預先清關"
+      ],
+      "departureZones": [
+        "us"
       ]
     },
     {
       "code": "YYZ",
       "terminal": "T3",
       "name": "Plaza Premium Lounge (International Departures)",
-      "place": "國際線安檢後於 C32 搭電梯至 AT 轉機層",
+      "place": "國際線安檢後，C32 搭電梯至 AT 轉機層。赴美線請往 A 區",
       "hours": "05:30 起，關門時間依方案",
       "methods": {
         "pp": {
@@ -8048,6 +8955,11 @@ const cardLoungeGuide = {
         "amexblack": {
           "source": "ax.twglobal",
           "rule": "僅限 T3 非美國線國際出發，不含加拿大國內線。從 C32 附近搭電梯至 AT 層。館方營業時間為 05:30–翌日 01:00，黑卡入場時段依館方規定。"
+        },
+        "dp": {
+          "source": "dp.NA101129",
+          "rule": "限預定起飛前 3 小時內入場。最多停留 2 小時。未滿 2 歲免費。限非美國線國際出發。",
+          "window": "05:30–00:00"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -8055,18 +8967,138 @@ const cardLoungeGuide = {
       "sources": [
         "ax.hrYYZ",
         "ax.opYYZ"
+      ],
+      "departureZones": [
+        "intl"
+      ],
+      "aliases": [
+        "國際線 International"
+      ]
+    },
+    {
+      "code": "YYZ",
+      "terminal": "T1",
+      "name": "Plaza Premium Lounge · 國內線",
+      "place": "國內線安檢後，3 樓，D20 附近右轉",
+      "hours": "05:30–00:00",
+      "methods": {
+        "pp": {
+          "source": "pp.NAYYZ3",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.NAYYZ3",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dp": {
+          "source": "dp.NA101131",
+          "rule": "限預定起飛前 3 小時內入場。最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "aliases": [
+        "環亞",
+        "加拿大國內線 Domestic"
+      ],
+      "departureZones": [
+        "dom"
+      ],
+      "warning": "持卡入場限加拿大國內線。持航空公司邀請函者請依報到櫃檯指示。"
+    },
+    {
+      "code": "YYZ",
+      "terminal": "T1",
+      "name": "Plaza Premium Lounge · 赴美線",
+      "place": "赴美線安檢後，F33 至 F55 之間，靠近 F53、F55",
+      "hours": "05:30–21:00",
+      "methods": {
+        "pp": {
+          "source": "pp.NAYYZ2",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.NAYYZ2",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dp": {
+          "source": "dp.NA101127",
+          "rule": "限預定起飛前 3 小時內入場。最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "aliases": [
+        "環亞",
+        "赴美線 美國線 US Transborder 美國預先清關"
+      ],
+      "departureZones": [
+        "us"
+      ]
+    },
+    {
+      "code": "YYZ",
+      "terminal": "T3",
+      "name": "Plaza Premium Lounge · 國內線",
+      "place": "國內線安檢後，B22 與 B24 登機門之間",
+      "hours": "05:30–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.NAYYZ4",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.NAYYZ4",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "aliases": [
+        "環亞",
+        "加拿大國內線 Domestic"
+      ],
+      "departureZones": [
+        "dom"
+      ],
+      "warning": "整修期間照常營業，部分區域可能暫停開放。"
+    },
+    {
+      "code": "YYZ",
+      "terminal": "T3",
+      "name": "Plaza Premium Lounge · 赴美線",
+      "place": "赴美線安檢後，A10 附近，搭電梯至 T 層",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.NAYYZ6",
+          "rule": "最多停留 2 小時。",
+          "window": "05:30–19:00"
+        },
+        "mc": {
+          "source": "mc.NAYYZ6",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
+          "window": "05:30–19:00"
+        },
+        "dp": {
+          "source": "dp.NA356970",
+          "rule": "限預定起飛前 3 小時內入場。最多停留 2 小時。未滿 2 歲免費。",
+          "window": "05:30–19:30"
+        }
+      },
+      "aliases": [
+        "環亞",
+        "赴美線 美國線 US Transborder 美國預先清關"
+      ],
+      "departureZones": [
+        "us"
       ]
     },
     {
       "code": "YUL",
       "terminal": "主航廈",
       "name": "Air France Lounge",
-      "place": "國際線出境後，近 57 號登機門",
-      "hours": "05:00–22:00",
+      "place": "非美國線國際出境區，護照查驗後 1 樓，55 與 57 號登機門之間",
+      "hours": "法航公布 05:00–22:00，持卡時段依方案",
       "methods": {
         "pp": {
           "source": "pp.YUL1",
-          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
+          "window": "04:00–22:00"
         },
         "mc": {
           "source": "mc.YUL1",
@@ -8077,12 +9109,163 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.YUL"
+        },
+        "dp": {
+          "source": "dp.NA406026",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
+          "window": "04:00–22:00",
+          "specialWindow": {
+            "start": "2026-12-28",
+            "end": "2027-01-04",
+            "hours": "07:00–翌日 00:15"
+          }
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "早班機旅客請以 05:00 開門時間安排入場。15:30–18:30 限符合資格的法航、荷航旅客，其他時段兩航旅客優先。",
+      "warning": "15:30–18:30 限符合資格的法航、荷航旅客，其他時段兩航優先。清晨入場請先確認開館時間。",
       "sources": [
         "yul.op"
+      ],
+      "departureZones": [
+        "intl"
+      ],
+      "aliases": [
+        "法航",
+        "法國航空"
+      ],
+      "timeZone": "America/Toronto"
+    },
+    {
+      "code": "YUL",
+      "terminal": "赴美線",
+      "name": "Salon Odyssée Desjardins Plaza Premium Lounge",
+      "place": "赴美預先清關區 2 樓，81 號登機門上方",
+      "hours": "04:00–20:00",
+      "methods": {
+        "dp": {
+          "source": "dp.NA3558139",
+          "rule": "限搭乘 72–89 號登機門出發的赴美航班。限預定起飛前 3 小時內入場。最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "aliases": [
+        "環亞",
+        "赴美線 美國線 US Transborder 美國預先清關"
+      ],
+      "departureZones": [
+        "us"
+      ]
+    },
+    {
+      "code": "YYC",
+      "terminal": "A 指廊",
+      "name": "Aspire Lounge · 國內線",
+      "place": "國內線安檢後右轉，A21 附近",
+      "hours": "05:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.NAYYC7",
+          "rule": "限預定起飛前 3 小時內入場。最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.NAYYC7",
+          "rule": "限預定起飛前 3 小時內入場。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "aliases": [
+        "加拿大國內線 Domestic"
+      ]
+    },
+    {
+      "code": "YYC",
+      "terminal": "B 指廊",
+      "name": "WestJet Elevation Lounge",
+      "place": "國內線航廈 2 樓，A、B、C 指廊及國際線 D 指廊旅客可用",
+      "hours": "05:00–22:15",
+      "methods": {
+        "pp": {
+          "source": "pp.NAYYC6",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。限預定起飛前 3 小時內入場。最多停留 3 小時。未滿 2 歲免費。請穿著整齊。"
+        },
+        "mc": {
+          "source": "mc.NAYYC6",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。限預定起飛前 3 小時內入場。未滿 2 歲免費。請穿著整齊。"
+        },
+        "dp": {
+          "source": "dp.NA436800",
+          "rule": "限預定起飛前 3 小時內入場。最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "warning": "赴美線無法前往。D 區旅客請先於國際航廈託運行李，從 B 或 C 安檢入場，再經 C70–C74 附近通道前往 D 區。",
+      "aliases": [
+        "西捷航空",
+        "加拿大國內線 Domestic",
+        "國際線 International"
+      ],
+      "departureZones": [
+        "dom",
+        "intl"
+      ]
+    },
+    {
+      "code": "YYC",
+      "terminal": "D 指廊",
+      "name": "Aspire Lounge · 國際線",
+      "place": "D 區安檢後依 Lounge 指標至 Chili’s，經接待區搭電梯上樓",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "pp.NAYYC4",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。限預定起飛前 3 小時內入場。未滿 2 歲免費。",
+          "window": "06:30–20:30"
+        },
+        "mc": {
+          "source": "mc.NAYYC4",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。限預定起飛前 3 小時內入場。未滿 2 歲免費。",
+          "window": "06:30–20:30"
+        },
+        "dp": {
+          "source": "dp.NA346800",
+          "rule": "限預定起飛前 3 小時內入場。最多停留 3 小時。未滿 2 歲免費。11:00 前不供酒。",
+          "window": "06:30–20:30，週一、四至 19:30"
+        }
+      },
+      "warning": "僅供 D 區國際線出發。",
+      "departureZones": [
+        "intl"
+      ],
+      "aliases": [
+        "國際線 International"
+      ]
+    },
+    {
+      "code": "YYC",
+      "terminal": "E 指廊",
+      "name": "Aspire Lounge · 赴美線",
+      "place": "E 區安檢後穿過免稅店，左側靠近 E70",
+      "hours": "04:30–19:00",
+      "methods": {
+        "pp": {
+          "source": "pp.NAYYC3",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.NAYYC3",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "dp": {
+          "source": "dp.NA101139",
+          "rule": "限預定起飛前 3 小時內入場。最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "warning": "限從 E 區出發的赴美旅客。",
+      "departureZones": [
+        "us"
+      ],
+      "aliases": [
+        "赴美線 美國線 US Transborder 美國預先清關"
       ]
     },
     {
@@ -8176,6 +9359,57 @@ const cardLoungeGuide = {
       }
     },
     {
+      "code": "MEX",
+      "terminal": "T1",
+      "name": "The Grand Lounge Elite",
+      "place": "由 G 入口通過安檢後右轉，往 H 登機區",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.NAMEX13",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。請穿著整齊休閒服裝。"
+        },
+        "mc": {
+          "source": "mc.NAMEX13",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。請穿著整齊休閒服裝。"
+        }
+      }
+    },
+    {
+      "code": "MEX",
+      "terminal": "T2",
+      "name": "VIPort Lounge",
+      "place": "安檢後左轉，75 號登機門旁",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.NAMEX22",
+          "rule": "最多停留 3 小時。未滿 5 歲免費。客滿時可登記候位，餐飲限館內享用。"
+        },
+        "mc": {
+          "source": "mc.NAMEX22",
+          "rule": "最多停留 3 小時。未滿 5 歲免費。每位成人限 3 杯酒精飲品，餐飲限館內享用。"
+        }
+      }
+    },
+    {
+      "code": "MEX",
+      "terminal": "T2",
+      "name": "The Harmony Lounge",
+      "place": "安檢後搭電梯至 1 樓，出電梯左轉",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.NAMEX45",
+          "rule": "最多停留 4 小時。每位持卡人可免費攜帶 1 名未滿 12 歲兒童。"
+        },
+        "mc": {
+          "source": "mc.NAMEX45",
+          "rule": "最多停留 4 小時。每位持卡人可免費攜帶 1 名未滿 12 歲兒童。"
+        }
+      }
+    },
+    {
       "code": "MTY",
       "terminal": "A 航廈",
       "name": "The Centurion Lounge",
@@ -8210,6 +9444,75 @@ const cardLoungeGuide = {
         }
       },
       "note": "週六可能提前至 21:00 關閉。"
+    },
+    {
+      "code": "MTY",
+      "terminal": "A 航廈",
+      "name": "OMA Premium Lounge",
+      "place": "安檢後搭電扶梯上樓右轉，再搭另一座電扶梯下樓至 12 號登機門",
+      "hours": "05:00–21:30",
+      "methods": {
+        "pp": {
+          "source": "pp.NAMTY8",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。最多停留 3 小時。未滿 5 歲免費，每位成人限 3 杯免費酒精飲品。餐飲限館內享用。"
+        },
+        "mc": {
+          "source": "mc.NAMTY8",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。最多停留 3 小時。未滿 5 歲免費，每位成人限 3 杯免費酒精飲品。餐飲限館內享用。"
+        }
+      }
+    },
+    {
+      "code": "MTY",
+      "terminal": "B 航廈",
+      "name": "OMA Premium Lounge",
+      "place": "安檢後左轉約 50 公尺，左側往 2 樓的樓梯對面",
+      "hours": "05:00–21:30",
+      "methods": {
+        "pp": {
+          "source": "pp.NAMTY10",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。最多停留 3 小時。未滿 5 歲免費，每位成人限 3 杯免費酒精飲品。餐飲限館內享用。"
+        },
+        "mc": {
+          "source": "mc.NAMTY10",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。最多停留 3 小時。未滿 5 歲免費，每位成人限 3 杯免費酒精飲品。餐飲限館內享用。"
+        }
+      }
+    },
+    {
+      "code": "MTY",
+      "terminal": "C 航廈",
+      "name": "OMA Premium Lounge",
+      "place": "限國內線，安檢後右轉至登機區",
+      "hours": "05:00–21:30",
+      "methods": {
+        "pp": {
+          "source": "pp.NAMTY9",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。最多停留 3 小時。未滿 5 歲免費，每位成人限 3 杯免費酒精飲品。餐飲限館內享用。"
+        },
+        "mc": {
+          "source": "mc.NAMTY9",
+          "rule": "本人與同行者須出示已確認的當日出發登機證。最多停留 3 小時。未滿 5 歲免費，每位成人限 3 杯免費酒精飲品。餐飲限館內享用。"
+        }
+      }
+    },
+    {
+      "code": "TIJ",
+      "terminal": "主航廈",
+      "name": "VIP Lounge",
+      "place": "安檢後右側",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.NATIJ2",
+          "rule": "最多停留 3 小時。未滿 7 歲免費。僅有手提行李的旅客可憑會員卡及登機證使用專屬快速安檢。"
+        },
+        "mc": {
+          "source": "mc.NATIJ2",
+          "rule": "最多停留 3 小時。未滿 7 歲免費。僅有手提行李的旅客可憑會員卡及登機證使用專屬快速安檢。"
+        }
+      },
+      "note": "快速安檢入口位於一般安檢前，經 Carl’s Jr. 旁通道上 2 樓。"
     },
     {
       "code": "GRU",

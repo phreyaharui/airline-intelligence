@@ -293,10 +293,12 @@ www.expertflyer.com
 www.finavia.fi
 www.finnair.com
 www.flightradar24.com
+www.fly2houston.com
 www.flyairlink.com
 www.flychicago.com
 www.flydenver.com
 www.flydubai.com
+www.flydulles.com
 www.flyert.com.cn
 www.flyfrontier.com
 www.flyingblue.com
@@ -473,11 +475,13 @@ www.yamaguchiube-airport.jp
 www.yonago-air.com
 www.youfirst.com.tw
 www.yvr.ca
+www.yyc.com
 www.zagreb-airport.hr
 www1.vietjetair.com
 wwws.airfrance.ca
 wwws.airfrance.fr
 wwws.airfrance.us
+yulsatisfaction.admtl.com
 zeimage.eastarjet.com
 zestatic.eastarjet.com
 zh.oneworld.com

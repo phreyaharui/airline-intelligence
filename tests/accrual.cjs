@@ -521,3 +521,21 @@ assert.match(roomHTML('SK','ARN'),/E1.*F26/);
 assert.match(roomHTML('LH','MUC'),/G21.*H21.*K11.*L11/);
 assert.match(roomHTML('LX','ZRH'),/SWISS Arrival Lounge.*06:00–13:00/);
 console.log('PASS Europe carrier-specific lounge cards');
+
+// Contract invitations and ordinary card access have different scopes.
+assert.match(roomHTML('BR','YYZ'),/D 安檢站.*10–15 分鐘/);
+assert.match(roomHTML('BR','LAX'),/長榮鑽石卡.*1 位同班機/);
+assert.match(roomHTML('BR','SEA'),/長榮鑽石卡.*2 位同班機/);
+for(const airport of ['LAX','SFO','SEA','ONT'])assert.match(roomHTML('JX',airport),/AA／JX.*暫不適用/);
+assert.match(roomHTML('AC','YYZ'),/HON Circle.*阿聯酋/);
+assert.doesNotMatch(roomHTML('AC','YVR'),/阿聯酋/);
+assert.match(roomHTML('AC','YUL'),/73 號.*52 號/);
+assert.match(roomHTML('WS','YYC'),/赴美線無法前往.*5 名直系親屬/);
+assert.match(roomHTML('AA','DCA'),/D36 館整修暫停開放/);
+assert.match(roomHTML('AA','JFK'),/Chelsea Lounge.*Greenwich Lounge.*Admirals Club/);
+assert.match(roomHTML('UA','IAD'),/C18 附近.*C17 附近.*E14、E16/);
+assert.match(roomHTML('DL','BOS'),/不接受法航、荷航商務艙/);
+for(const [id,airport,count] of [['AC','YYZ',5],['DL','SEA',3],['DL','ATL',8],['AS','SEA',3],['AA','DFW',5],['AA','PHX',3],['UA','IAD',5]]){
+ assert.equal(run('roomList("'+id+'").filter(r=>r.code==="'+airport+'").length'),count,id+' '+airport);
+}
+console.log('PASS North American contract access, guest rules and separate concourses');
