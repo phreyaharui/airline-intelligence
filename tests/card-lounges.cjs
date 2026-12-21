@@ -4,9 +4,9 @@ const {join}=require('node:path');
 const vm=require('node:vm');
 const assert=require('node:assert/strict');
 const load=name=>readFileSync(join(__dirname,'..',name),'utf8');
-const {guide,plans,findRooms,currentPlan,sourceAddress,amexEntry,entryMethod,amexComparison,amexRelated,axChecks}=vm.runInNewContext(
+const {guide,plans,findRooms,currentPlan,sourceAddress,amexEntry,entryMethod,amexComparison,amexRelated}=vm.runInNewContext(
   ['source-links.js','cards/data.js','cards/cards.js'].map(load).join('\n')+
-  '\n({guide:cardLoungeGuide,plans:accessPlans,findRooms,currentPlan,sourceAddress,amexEntry,entryMethod,amexComparison,amexRelated,axChecks})',{URL});
+  '\n({guide:cardLoungeGuide,plans:accessPlans,findRooms,currentPlan,sourceAddress,amexEntry,entryMethod,amexComparison,amexRelated})',{URL});
 const keys=new Set();
 const checkSource=id=>assert.ok(id && sourceAddress(guide.links[id]),'Missing official link '+id);
 for(const [id,plan] of Object.entries(plans)){
@@ -281,7 +281,7 @@ for(const r of guide.rooms){
 const rules=(code,id,query='')=>amexEntry(find(code,id,'',query)[0].room,id).lines.join('');
 // EVA's co-brand cabin rules do not establish eligibility for a Taiwan Centurion Card.
 const evaComparison=amexComparison.find(row=>row[4].includes('ax.eva'));
-assert.match(evaComparison[1],/Centurion.*不限艙等.*各級貴賓室.*The Garden.*升等票及哩程兌換票不適用.*服務實務/);
+assert.match(evaComparison[1],/Centurion.*不限艙等.*各級貴賓室.*The Garden.*升等票及哩程兌換票不適用/);
 assert.doesNotMatch(evaComparison[1],/商務艙|經濟艙|不可攜伴/);
 assert.match(evaComparison[3],/長榮簽帳白金卡.*經濟艙用 The Club.*豪經艙用 The Star.*商務艙.*The Garden/);
 const tpeBlack=find('TPE','amexblack','T2','長榮');
@@ -289,7 +289,7 @@ assert.deepEqual(Array.from(tpeBlack,row=>row.room.name.split(' · ')[1]),['The 
 for(const {room} of tpeBlack){
   const detail=amexEntry(room,'amexblack');
   assert.equal(room.methods.amexblack.basis,'editorial');
-  assert.match(detail.lines.join(''),/不限艙等.*服務實務/);
+  assert.match(detail.lines.join(''),/不限艙等/);
   assert.doesNotMatch(detail.lines.join(''),/限搭乘|僅限|不可攜伴|I 艙|Z 艙/);
   if(room.name.endsWith('The Garden')){
     assert.match(detail.lines[0],/憑 Centurion 黑卡不限艙等.*升等票及哩程兌換票不適用/);
@@ -335,16 +335,24 @@ for(const r of guide.amexNotices){
   r.sources.forEach(checkSource);
   assert.ok(!keys.has([r.code,r.terminal,r.name].join('/')));
 }
-for(const [,,refs] of Object.values(axChecks)) refs.forEach(checkSource);
+const reviewText=/實務整理|查核|待確認|公開資料推定|未見可公開引用|卡優|須核對直接入場/;
+for(const row of amexComparison) assert.doesNotMatch(row.slice(0,4).join(''),reviewText);
+for(const r of guide.amexNotices)assert.doesNotMatch(r.status+r.reason,reviewText);
+for(const {room} of find('','amexblack')){
+  assert.doesNotMatch(amexEntry(room,'amexblack').lines.join(''),reviewText);
+}
+for(const filters of [['','amexblack'],['','','黑卡 Priority Pass'],['HND','amexblack','Delta'],
+    ['PHX','amexblack','Escape','T3'],['SEA','amexblack','A11'],['','amexeva'],['','','MEX 長白']]){
+  assert.deepEqual(Object.keys(related(...filters)).sort(),['notices','taiwanPP']);
+}
 for(const id of ids){
   for(const q of ['Sidecar','SideCar','Side Car','小型貴賓室','小型館']){
     assert.equal(find('',id,'',q).length,1);
     assert.equal(find('',id,'',q)[0].room.code,'LAS');
-    const {notices,checks}=related('',id,q);
+    const {notices}=related('',id,q);
     assert.equal(notices.length,1);
     assert.equal(notices[0].code,'CLT');
     assert.match(notices[0].reason,/2027/);
-    assert.equal(checks.length,0);
   }
   assert.equal(find('LAS',id).length,2);
   assert.equal(find('CLT',id).length,1);
@@ -359,7 +367,6 @@ assert.equal(find('LAS','amexblack','','小型貴賓室')[0].room.hours,'08:00�
 assert.ok(find('LAS','amex','','Sidecar')[0].room.place.includes('D1'));
 assert.equal(related('','pp','Sidecar').notices.length,0);
 assert.equal(related('','','CLT Sidecar').notices.length,1);
-assert.equal(related('','','TPE 黑卡').checks.length,0);
 const twPP=related('','amexblack').taiwanPP;
 assert.equal(twPP.length,6);
 assert.equal(new Set(twPP).size,6);
@@ -374,7 +381,6 @@ for(const id of ['amex','amexeva','pp','visa',''])assert.equal(related('TPE',id)
 for(const q of ['TPE 黑卡','Centurion 卡 桃園','桃園 Centurion','TPE 黑卡 PP','美運黑卡 TPE']){
   const res=related('','',q);
   assert.equal(res.taiwanPP.length,5,q);
-  assert.equal(res.checks.length,0,q);
   assert.equal(find('','','',q).length,q.includes('PP')?4:8,q);
 }
 assert.equal(related('','','台灣 黑卡').taiwanPP.length,6);
@@ -383,16 +389,10 @@ assert.equal(related('HKG','amexblack').taiwanPP.length,0);
 assert.equal(related('','amexblack','Sidecar').taiwanPP.length,0);
 for(const q of ['東方宇逸','Oriental Club Lounge']){
   const res=related('TPE','amexblack',q);
-  assert.equal(res.checks.length,0);
   assert.equal(res.taiwanPP.length,1);
   assert.equal(res.taiwanPP[0].methods.pp.source,'tp.2');
 }
 ['ax.khhPP','ax.rmqPP'].forEach(checkSource);
-assert.equal(related('','amexblack','TPE','T1').checks.length,0);
-assert.equal(related('','amexblack','環亞').checks.length,0);
-assert.equal(related('','amexblack','Escape').checks.length,2);
-assert.equal(related('HND','amexblack','Delta').checks.length,1);
-assert.equal(related('','amexblack').checks.filter(r=>r.amexNetwork==='delta').length,4);
 for(const [area,operator,pp] of [['C','05:00–19:00','05:00–23:00'],['A1','07:00–19:00','05:00–21:00']]){
   const room=find('TPE','amexblack','',area)[0].room;
   assert.equal(room.hours,operator);
@@ -411,10 +411,10 @@ for(const r of plaza){
   assert.ok(!r.centurionReview&&r.methods.amex&&r.methods.amexeva);
   assert.ok(r.methods.amexblack.rule&&!r.methods.amexblack.sameAs);
   const {lines,sources}=amexEntry(r,'amexblack');
-  assert.match(lines.join(''),/推定.*主卡本人.*無須出示 PP.*附卡.*攜伴.*確認/);
+  assert.match(lines.join(''),/符合資格.*主卡本人.*無須出示 PP.*附卡.*攜伴/);
   assert.doesNotMatch(lines.join(''),/附屬卡及同行親友自費/);
   assert.match(amexEntry(r,'amex').lines.join(''),/附屬卡及同行親友自費/);
-  for(const key of ['ax.twglobal','ax.ppl','at.1','ax.rankTW','ax.reportTW'])assert.ok(sources.includes(key));
+  assert.deepEqual(Array.from(sources),['ax.twglobal','ax.ppl','at.1']);
 }
 const aurora=find('HEL','amexblack')[0].room;
 const lumi=find('HEL','pp','','環亞')[0].room;
@@ -427,13 +427,14 @@ assert.equal(find('HEL','amexblack','','Lumi').length,0);
 assert.equal(find('HEL','pp','','Aurora').length,0);
 assert.equal(find('HEL','amex','','環亞')[0].room,aurora);
 assert.equal(find('HEL','amexeva','','環亞')[0].room,aurora);
-const audit=related('','amexblack').checks;
+// Review notes stay in source data, outside the public directory.
+const audit=guide.rooms.filter(r=>r.centurionReview);
+assert.equal(audit.filter(r=>r.amexNetwork==='delta').length,4);
+assert.equal(audit.filter(r=>r.amexNetwork==='escape').length,2);
+assert.equal(find('PHX','amexblack','T3','PP').length,0);
+assert.ok(find('PHX','pp','T3').some(({room})=>room.amexNetwork==='escape'));
 assert.equal(audit.length,6);
 assert.equal(audit.filter(r=>r.methods.pp).length,1);
-assert.equal(related('','amexblack','PP').checks.length,1);
-assert.equal(related('','','黑卡 Priority Pass').checks.length,1);
-assert.equal(related('PHX','amexblack','PP','T3').checks.length,1);
-assert.equal(related('PHX','amexblack','PP','T4').checks.length,0);
 assert.equal(find('PHX','pp','T4','','2026-12-21').filter(e=>e.room.amexNetwork==='escape').length,0);
 assert.equal(related('','amexblack','PP').notices.length,0);
 assert.equal(find('','amexblack','','PP').length,19);
@@ -452,21 +453,14 @@ for(const r of audit){
   if(r.methods.pp)assert.ok(r.methods.pp.rule);
   assert.equal(amexEntry(r,'amexblack'),null);
   assert.ok(!r.methods.amexblack);
-  assert.ok(related(r.code,'amexblack','',r.terminal).checks.includes(r));
+  assert.ok(!find(r.code,'amexblack',r.terminal).some(({room})=>room===r));
 }
-assert.match(axChecks.delta[1],/美國發行/);
-assert.match(axChecks.escape[1],/美國發行.*訂票/);
-assert.ok(!axChecks.plaza);
 assert.match(plans.amexblack.tip,/1,550.*Priority Pass/);
 assert.match(find('KTI','amexblack')[0].room.methods.pp.rule,/不接受兒童/);
 assert.match(find('YVR','amexblack','','環亞')[0].room.methods.amexblack.rule,/3 小時.*2 小時/);
-assert.match(related('SEA','amexblack','A11').checks[0].centurionReview.note,/Delta One/);
+assert.match(audit.find(r=>r.code==='SEA'&&r.name.includes('A11')).centurionReview.note,/Delta One/);
 console.log('20 Plaza Premium primary-card listings, 6 pending partners, 20 same-room PP routes.');
-assert.equal(related('','amexblack').checks.filter(r=>r.methods.amexblack||r.amexNetwork==='eva').length,0);
-assert.equal(related('TPE','amex').checks.length,0);
-assert.equal(related('TPE','pp').checks.length,0);
-assert.equal(related('','amexeva').checks.length,6);
-assert.equal(related('','','MEX 長白').checks.length,4);
+assert.ok(audit.every(r=>!r.methods.amexblack&&r.amexNetwork!=='eva'));
 assert.equal(find('MEX','amexblack').length,4);
 assert.equal(find('MTY','amex').length,2);
 assert.equal(find('MTY','amexeva').length,0);

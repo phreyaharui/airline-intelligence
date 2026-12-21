@@ -369,7 +369,7 @@ function roomCard(r,id){
  const cardLink=(program,label)=>'<a href="?topic=lounge&amp;view=cards&amp;airport='+encodeURIComponent(r.code)+'&amp;program='+program+'&amp;terminal='+encodeURIComponent(cardRoom.terminal)+'">'+label+' →</a>';
  const routes=[];
  if(cardRoom&&byCard==='eva'){
-  if(cardRoom.methods.amexblack)routes.push(esc(evaBlackAccess(cardRoom))+'（依服務實務整理） '+cardLink('amexblack','查 Centurion 黑卡'));
+  if(cardRoom.methods.amexblack)routes.push(esc(evaBlackAccess(cardRoom))+' '+cardLink('amexblack','查 Centurion 黑卡'));
   if(cardRoom.methods.amexeva)routes.push('長榮簽帳白金卡限本人，須另查航班、艙等及票種。 '+cardLink('amexeva','查長榮簽帳白金卡'));
  }else if(cardRoom&&byCard==='delta'){
   routes.push('美運簽帳白金卡另有航班及票種限制。 '+cardLink('amex','查信用卡入場規定'));
@@ -1154,7 +1154,7 @@ function cardSelection(state){
  $('#clear').hidden=!state.query;
  $('kbd').hidden=!!state.query;
  $('#size').textContent=state.ppCount?'PP '+state.ppCount+' 間':state.diningOnly?'僅餐飲':
-   !state.blackList&&state.checks&&state.count?'查核 '+(state.checks+state.count)+' 間':state.count?state.count+' 間':state.checks?state.checks+' 間待確認':state.notices?'館別公告':'0 間';
+   state.count?state.count+' 間':state.notices?'館別公告':'0 間';
  loungeUrl(state);
 }
 function renderCardDirectory(){

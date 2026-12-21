@@ -1527,8 +1527,8 @@ const cardLoungeGuide = {
       "terminal": "T5",
       "name": "American Express Lounge by Pontus Frithiof",
       "amexNetwork": "pontus",
-      "status": "台灣卡待確認",
-      "reason": "T5 近 E 登機區，La Girafe 對面。館方另訂資格，適用黑卡主、附卡各可帶 2 位，適用一般白金各可帶 1 位。須出示有效 Access Card 與當日登機證。瑞典條款排除聯名卡，台灣長榮卡介紹則列瑞典，請先核對。",
+      "status": "須持 Access Card",
+      "reason": "T5 近 E 登機區，La Girafe 對面。館方另訂資格，適用黑卡主、附卡各可帶 2 位，適用一般白金各可帶 1 位。須出示有效 Access Card 與當日登機證。瑞典條款排除聯名卡。",
       "sources": [
         "ax.pontus",
         "ax.arnLocal",
@@ -1591,7 +1591,7 @@ const cardLoungeGuide = {
       },
       "features": "餐飲、Wi-Fi",
       "note": "環亞稱 C 區為 The Jade。部分信用卡名錄的英文館名與館方不同，請依航廈和分區找館。",
-      "warning": "時間依環亞公告。各方案所列時段不同，請先向館方確認。",
+      "warning": "各方案的入場時段依所持卡別或會籍而異。",
       "sources": [
         "ops.0",
         "ax.jade"
@@ -1764,7 +1764,7 @@ const cardLoungeGuide = {
       },
       "features": "餐飲、Wi-Fi",
       "note": "環亞館名 The Crest。請依 A1 區指標前往，與 A 區分開。",
-      "warning": "時間依環亞公告。各方案所列時段不同，請先向館方確認。",
+      "warning": "各方案的入場時段依所持卡別或會籍而異。",
       "sources": [
         "ops.0",
         "ax.crest"
@@ -2278,7 +2278,7 @@ const cardLoungeGuide = {
         },
         "amexblack": {
           "source": "ax.twglobal",
-          "rule": "國際線出發。美運白金與 PP 公告時段不同，請依實際入場憑證查詢。館方營業時間為 05:00–翌日 02:00，黑卡入場時段請另向館方確認。"
+          "rule": "國際線出發。美運白金與 PP 公告時段不同，請依實際入場憑證查詢。館方營業時間為 05:00–翌日 02:00，黑卡入場時段依館方規定。"
         }
       },
       "features": "兒童遊戲區、付費淋浴",
@@ -5303,7 +5303,7 @@ const cardLoungeGuide = {
         },
         "amexblack": {
           "source": "ax.twglobal",
-          "rule": "限國際線出發，櫃位 L3-174。美運白金與 PP 的開放時段不同。館方營業時間為 07:00–12:00、15:00–翌日 02:00，黑卡入場時段請另向館方確認。"
+          "rule": "限國際線出發，櫃位 L3-174。美運白金與 PP 的開放時段不同。館方營業時間為 07:00–12:00、15:00–翌日 02:00，黑卡入場時段依館方規定。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -7469,7 +7469,7 @@ const cardLoungeGuide = {
         },
         "amexblack": {
           "source": "ax.twglobal",
-          "rule": "限國際線出發，不含赴美航班。美運名錄列合資格卡直接入場最多 3 小時，PP 最多 2 小時。館方營業時間為 06:30–翌日 01:00，黑卡入場時段請另向館方確認。"
+          "rule": "限國際線出發，不含赴美航班。美運名錄列合資格卡直接入場最多 3 小時，PP 最多 2 小時。館方營業時間為 06:30–翌日 01:00，黑卡入場時段依館方規定。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -7515,7 +7515,7 @@ const cardLoungeGuide = {
         },
         "amexblack": {
           "source": "ax.twglobal",
-          "rule": "僅限 T3 非美國線國際出發，不含加拿大國內線。從 C32 附近搭電梯至 AT 層。館方營業時間為 05:30–翌日 01:00，黑卡入場時段請另向館方確認。"
+          "rule": "僅限 T3 非美國線國際出發，不含加拿大國內線。從 C32 附近搭電梯至 AT 層。館方營業時間為 05:30–翌日 01:00，黑卡入場時段依館方規定。"
         }
       },
       "features": "點心飲料、Wi-Fi",
