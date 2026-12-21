@@ -6,7 +6,7 @@ const accessPlans = {
   amexblack: {
     label:'美國運通 Centurion 卡（黑卡）',badge:'Centurion 黑卡',terms:'at.1',
     aliases:'amex american express centurioncard centurion卡 黑卡 美運黑卡 美國運通黑卡 百夫長卡',
-    tip:'美運台灣公布全球逾 1,550 間，適用合作館可免費不限次使用。本站將台灣卡資格待確認的館別分開列出。',
+    tip:'全球逾 1,550 間已包含 Priority Pass（PP）。憑黑卡與憑 PP 的規定分開查詢，請先確認會籍及同行費用。',
     entry:amexProof
   },
   amex: {
@@ -166,8 +166,8 @@ const amexComparison=[
   ['澳洲、印度與阿根廷','雪梨、墨爾本列 2 位賓客及持卡人 17 歲以下子女。德里與布宜諾斯艾利斯請另核攜伴規則。','澳洲館方另列子女規定。台灣卡能否額外攜帶請先確認。德里與布宜諾斯艾利斯請另核攜伴規則。','孟買 T2 國內線館暫停營業。美運公告黑卡改至 Coco Club，白金改至 Adani Lounge。',['ax.australia','ax.bomClosed','ax.directory']],
   ['墨西哥與斯德哥爾摩','墨西哥接受有此權益的海外非聯名卡。斯德哥爾摩須另核 Access Card 資格。','一般白金可查墨西哥館。斯德哥爾摩須另核 Access Card 資格。','長白另行確認。台灣長榮卡介紹列出墨西哥及瑞典，當地條款另有聯名卡限制，兩地均不計入長白直接入場館數。',['ax.evaglobal','ax.mexRules','ax.arnLocal','ax.arnPlat']],
   ['環亞 Plaza Premium','美運台灣將環亞列為合作夥伴。各館直接入場、附卡及攜伴資格請先向黑卡會員服務確認。','直接憑卡限主卡本人免費。附卡、同行者自費，幼兒依館別。不含外帶餐盒。','',['at.1','ax.ppl','ax.twglobal']],
-  ['Priority Pass','請向黑卡會員服務確認是否獲配會籍、可用次數與同行費。',ppTW,'請依所持的入場憑證查館別，同行者上限不等於免費名額。',['ax.platinum','at.1']],
-  ['Delta Sky Club','達美限指定黑卡。台灣卡資格待確認，符合資格者免 3 小時限制，同行者付費。','主、附卡搭當日達美或 Delta Connection 營運航班，基本經濟艙除外。同班機賓客另付費。','美國發行白金卡的 10 次額度不直接套用台灣卡。此權益不含 Delta One Lounge。',['ax.delta','at.1','ax.twglobal']],
+  ['Priority Pass','全球網絡包含 PP，須另行登錄。請向黑卡會員服務確認會籍、次數及同行費。',ppTW,'PP 名錄與美運直接入場名錄有重疊，同一館只計一次。攜伴上限與免費名額分開計算。',['ax.platinum','at.1']],
+  ['Delta Sky Club','達美條款明列美國發行的指定 Centurion 卡。台灣黑卡請先核對資格及入場時間。','主、附卡搭當日達美或 Delta Connection 營運航班，基本經濟艙除外。同班機賓客另付費。','美國發行白金卡的 10 次額度不直接套用台灣卡。此權益不含 Delta One Lounge。',['ax.delta','at.1','ax.twglobal']],
   ['Escape Lounges · 美國','館方列本人與最多 2 位賓客，另有美國發卡購票條件。台灣黑卡請先確認。',escapeCheck,'不適用於澳洲布里斯本 Escape。',['ax.escape','at.1']],
   ['長榮航空自營貴賓室','黑卡未列此聯名卡禮遇。','一般簽帳白金不含此禮遇。','限長榮聯名卡。'+evaOnly+'桃園經濟艙用 The Club、豪經艙用 The Star。購買且搭乘商務艙級別可用 The Garden，排除 I 艙酬賓票、Z 艙升等及非自願升等。高雄另有指定館。',['ax.eva','ax.evatw']]
 ];
@@ -184,7 +184,7 @@ function isAmexWord(word){
     ||amexIds.some(id=>[accessPlans[id].label,...accessPlans[id].aliases.split(' ')].map(simplify).includes(word));
 }
 function roomWords(query){
-  return query.trim().replace(/(centurion|百夫長)\s+卡/ig,'$1卡').replace(/side[\s-]+car/ig,'Sidecar').split(/\s+/).filter(Boolean).map(simplify);
+  return query.trim().replace(/priority\s+pass/ig,'PriorityPass').replace(/(centurion|百夫長)\s+卡/ig,'$1卡').replace(/side[\s-]+car/ig,'Sidecar').split(/\s+/).filter(Boolean).map(simplify);
 }
 function roomMatches(guide,room,words,id){
   const common=[room.code,...guide.airports[room.code],room.terminal,room.name,room.place||'',room.features||'',room.note||''];
@@ -224,9 +224,9 @@ function roomMatches(guide,room,words,id){
   });
 }
 const axChecks={
-  plaza:['環亞 Plaza Premium','環亞接受指定美運卡。請先核對台灣黑卡能否直接入場，以及主附卡與攜伴規則。',['ax.ppl','at.1']],
-  delta:['Delta Sky Club','限指定黑卡。當日搭乘達美、Delta Connection，或搭乘達美掛班號、WestJet 執飛的 006 票號航班，基本經濟艙除外。適用者免 3 小時限制，可帶 2 位賓客或直系家人（配偶／同居伴侶及未滿 21 歲子女），每人須以黑卡支付 US$50。',['ax.delta']],
-  escape:['Escape Lounges','館方列黑卡本人及至多 2 位賓客，同時要求用美國發行的美運卡訂票，請先確認購票方式與卡別。',['ax.escape']],
+  plaza:['環亞 Plaza Premium','環亞的美運合作名錄列有下列館別，限指定卡別。美運台灣未逐館列明黑卡主附卡及攜伴條件，直接出示黑卡前請向會員服務核對。',['ax.ppl','at.1']],
+  delta:['Delta Sky Club','達美細則明列美國發行的指定 Centurion 卡。台灣黑卡能否使用、攜伴費及入場時限，須另向美運確認。請勿套用美國卡的 3 小時豁免。',['ax.delta','at.1']],
+  escape:['Escape Lounges','館方列 Centurion 本人與最多 2 位賓客免費，另要求用美國發行的美運卡訂票。僅持台灣黑卡無法證明符合購票條件。',['ax.escape','ax.phoenix','ax.phxtime']],
   mexico:['墨西哥 Centurion Lounge','台灣長榮卡介紹列墨西哥，當地條款排除海外聯名卡。出發前請先確認這張卡是否有例外。',['ax.mexRules','ax.evaglobal']]
 };
 // A candidate is never an entry method. Do not infer eligibility from another card.
@@ -235,14 +235,17 @@ function amexRelated(guide,{airport,program,terminal,query}){
   const result={checks:[],notices:[]};
   if(program&&!amexIds.includes(program))return result;
   const atLocation=r=>(!airport||r.code===airport)&&(!terminal||r.terminal===terminal);
-  const matches=(r,id)=>atLocation(r)&&(!program||id===program)&&roomMatches(guide,r,words,id);
+  const matches=(r,id,terms=words)=>atLocation(r)&&(!program||id===program)&&roomMatches(guide,r,terms,id);
   const card=program||amexIds.find(id=>words.some(w=>[accessPlans[id].label,...accessPlans[id].aliases.split(' ')].map(simplify).includes(w)&&
     amexIds.every(other=>id===other||!accessPlans[other].aliases.split(' ').map(simplify).includes(w))));
+  const ppWords=words.filter(w=>!['pp','prioritypass','pp卡','新貴通'].includes(w));
+  const ppOnly=card==='amexblack'&&ppWords.length<words.length;
   if(card==='amexblack'||card==='amexeva'){
-    result.checks=guide.rooms.filter(r=>Object.hasOwn(axChecks,r.amexNetwork)&&!r.methods[card]&&
-      (r.amexNetwork==='mexico')===(card==='amexeva')&&matches(r,card));
+    result.checks=guide.rooms.filter(r=>!r.methods[card]&&
+      (card==='amexblack'?r.centurionReview:r.amexNetwork==='mexico')&&
+      (!ppOnly||r.methods.pp)&&matches(r,card,ppOnly?ppWords:words));
   }
-  if(airport||program||words.length) result.notices=guide.amexNotices.filter(r=>amexIds.some(id=>matches(r,id)));
+  if(!ppOnly&&(airport||program||words.length)) result.notices=guide.amexNotices.filter(r=>amexIds.some(id=>matches(r,id)));
   return result;
 }
 function findRooms(guide,filters,day){
@@ -276,6 +279,9 @@ function startGuide(guide, host=null){
     return url?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' <span aria-hidden="true">↗</span></a>':'';
   };
   const sources={
+    'ax.jade':'環亞 C 區','ax.blossom':'環亞 D 區','ax.crest':'環亞 A1 區',
+    'ax.sydArr':'環亞抵達館公告','ax.seaAirport':'達美西雅圖館','ax.laxAirport':'達美洛杉磯館','ax.hndAirport':'達美貴賓室名錄',
+    'ax.phxT3':'Escape T3','ax.phxT4':'Escape T4',
     'ax.twglobal':'美運台灣全球名錄','ax.lhEnd':'漢莎禮遇終止公告','ax.directory':'美運全球名錄與常見問題','ax.growth':'美運展館公告','ax.lasLaunch':'開幕公告','ax.lasInfo':'Sidecar 位置與餐飲',
     'ax.cltTime':'美運營業時間','ax.cltSide':'夏洛特 Sidecar','ax.cltSyear':'預定開幕時間','ax.bomClosed':'孟買替代安排',
     'ax.phlClosed':'費城整修公告','ax.ewr':'紐華克公告','ax.lhr5':'倫敦公告','ax.bos':'波士頓公告','ax.mexRules':'墨西哥館規',
@@ -341,13 +347,15 @@ function startGuide(guide, host=null){
   const countNetwork=(...nets)=>guide.rooms.filter(r=>nets.includes(r.amexNetwork)).length;
   const core=countNetwork('centurion','local','australia'), sideCount=countNetwork('sidecar');
   const coming=guide.amexNotices.filter(r=>r.amexNetwork==='sidecar').length;
-  const partners=countNetwork('plaza','delta','escape');
+  const partners=guide.rooms.filter(r=>r.centurionReview);
+  const dual=partners.filter(r=>r.methods.pp).length;
   const axTotals='<div class="axTotals"><h3>全球權益與本站收錄範圍</h3>'+
-    '<p>台灣美運公布的全球網絡，黑卡與一般簽帳白金均逾 1,550 間，長榮簽帳白金列逾 1,500 間。各卡可用館別與條件仍有差異。</p>'+
+    '<p>台灣美運列黑卡與一般簽帳白金全球逾 1,550 間，長榮簽帳白金逾 1,500 間。<strong>全球館數已包含 Priority Pass（PP）。</strong></p>'+
+    '<p>PP 需另行申請。兩種入場方式可能適用同一間館，本站按實體館別計數，每館只算一次。</p>'+
     '<div class="links">'+axLinks(['ax.twglobal','ax.platinum','ax.evaglobal'])+'</div></div>'+
     '<div class="axTotals"><h3>三張卡共用 '+(core+sideCount)+' 間</h3>'+
     '<p>本站已核對的一般館有 '+core+' 間、Sidecar '+sideCount+' 間。墨西哥另有 '+countNetwork('mexico')+' 間，長白資格待確認。</p>'+
-    '<p>環亞、達美及 Escape 共 '+partners+' 間列入黑卡待確認清單。長白另有 '+countNetwork('eva')+' 間長榮指定館。Priority Pass 依會籍分開查詢。</p>'+
+    '<p>另查核 '+partners.length+' 間合作館，其中 '+dual+' 間另收 PP。請點選黑卡查看各館限制。長白另有 '+countNetwork('eva')+' 間長榮指定館。</p>'+
     '<p>2026.10.01 起，三張卡的漢莎航空貴賓室禮遇均已終止。'+link('ax.lhEnd','美運公告')+'</p></div>';
   const axPanel=document.createElement('section');
   axPanel.className='axPanel';
@@ -392,7 +400,7 @@ function startGuide(guide, host=null){
     if(id==='pp'&&simplify(search.value)==='sidecar')search.value='';
     if(id==='pp'||amexIds.includes(id)){
       // A card-name search should not suppress another card's list after switching.
-      search.value=search.value.trim().replace(/(centurion|百夫長)\s+卡/ig,'$1卡').split(/\s+/).filter(w=>!isAmexWord(simplify(w))&&!['pp','prioritypass','新貴通'].includes(simplify(w))).join(' ');
+      search.value=search.value.trim().replace(/priority\s+pass/ig,'PriorityPass').replace(/(centurion|百夫長)\s+卡/ig,'$1卡').split(/\s+/).filter(w=>!isAmexWord(simplify(w))&&!['pp','prioritypass','新貴通'].includes(simplify(w))).join(' ');
     }
     render();
   };
@@ -437,7 +445,7 @@ function startGuide(guide, host=null){
     }))].join('');
     const notice=!ax.length?'':r.amexNetwork==='escape'?'美運卡請先確認美國發卡購票條件。':
       r.amexNetwork==='delta'?'限符合資格的達美航班及票種。':
-      r.amexNetwork==='plaza'?'美運直接入場限主卡本人免費。':
+      r.amexNetwork==='plaza'?'台灣簽帳白金直接入場限主卡本人免費。':
       r.amexNetwork==='eva'?(r.methods.amexeva.rule?.split('。')[0]||'限長榮實際承運的國際線出發')+'。':
       r.amexNetwork==='sidecar'?(ax.includes('amexblack')&&ax.length===1?'黑卡不適用白金的 90 分鐘限制。':'簽帳白金限起飛前 90 分鐘，含轉機。'):
       r.amexNetwork==='mexico'?'當地條款排除海外聯名卡，長白請先確認。':'';
@@ -452,17 +460,37 @@ function startGuide(guide, host=null){
       (r.sources?'<div class="links">'+external(r.sources)+'</div>':'')+
       amexInfo(r,ax)+standard.map(id=>methodInfo(r,id)).join('')+'</div></details></article>';
   }
+  function checkedRoom(r){
+    const name=r.code+' · '+r.terminal+'　'+r.name;
+    const review=r.centurionReview;
+    if(!review)return '<li>'+link(r.methods.amex.source,name)+'<small>'+esc(r.place)+'</small></li>';
+    const pp=r.methods.pp;
+    const ppTag=pp?'<span class="axPPok">另收 PP</span>':r.amexNetwork==='escape'?
+      '<span class="axPPno">此館不收 PP</span>':'<span class="axPPno">PP 未列此館</span>';
+    const hours=pp?.window||r.hours;
+    const route=pp?'<div class="axAlt"><b>PP 名錄</b> · '+esc(hours)+
+      '<p>'+esc(pp.rule)+'</p>'+link(pp.source,'PP 館別條款')+'</div>':'';
+    const extra=review.source?' '+link(review.source,sources[review.source]):'';
+    return '<li><div class="axCheckedName"><b>'+esc(name)+'</b>'+ppTag+'</div>'+
+      '<small>'+esc(r.place)+(pp?'':' · '+esc(hours))+'</small><p>'+esc(review.note)+'</p>'+
+      (r.warning&&(!r.alertUntil||day<=r.alertUntil)&&!['ax.jade','ax.crest'].includes(review.source)?'<small>'+esc(r.warning)+'</small>':'')+
+      '<div class="links">'+link(r.methods.amex.source,'美運館別位置')+extra+'</div>'+route+'</li>';
+  }
   function checkList(checks,expand){
     if(!checks.length)return '';
-    const label=checks[0].amexNetwork==='mexico'?'長榮簽帳白金':'Centurion 黑卡';
+    const black=!!checks[0].centurionReview;
+    const ppCount=checks.filter(r=>r.methods.pp).length;
+    const label=black?'黑卡合作館查核 · '+checks.length+' 間'+(ppCount?'，其中 '+ppCount+' 間另收 PP':''):
+      '長榮簽帳白金 · '+checks.length+' 間待確認';
     const blocks=Object.entries(axChecks).map(([network,[title,reason,refs]])=>{
       const rooms=checks.filter(r=>r.amexNetwork===network);
       if(!rooms.length)return '';
       return '<section><h4>'+esc(title)+' · '+rooms.length+' 間</h4><p>'+esc(reason)+'</p><div class="links">'+axLinks(refs)+'</div><ul>'+
-        rooms.map(r=>'<li>'+link(r.methods.amex.source,r.code+' · '+r.terminal+'　'+r.name)+'<small>'+esc(r.place)+'</small></li>').join('')+'</ul></section>';
+        rooms.map(checkedRoom).join('')+'</ul></section>';
     }).join('');
-    return '<details class="axChecks"'+(expand?' open':'')+'><summary>'+label+' · '+checks.length+' 間待確認</summary>'+
-      '<p>下列連結供核對館名和位置，台灣發卡資格仍待確認。'+(checks[0].amexNetwork==='mexico'?'':link('ax.twglobal','美運合作網絡'))+'</p>'+blocks+'</details>';
+    const info=black?'台灣黑卡直接入場資格須另核對。標示「另收 PP」的館接受合資格的 PP 會籍，免費次數與攜伴費依個人方案而定。 '+link('ax.twglobal','美運合作網絡'):
+      '下列連結供核對館名與位置，長榮聯名卡資格仍待確認。';
+    return '<details class="axChecks"'+(expand?' open':'')+'><summary>'+label+'</summary><p>'+info+'</p>'+blocks+'</details>';
   }
   function noticeList(notices,expand){
     if(!notices.length)return '';
@@ -519,7 +547,7 @@ function startGuide(guide, host=null){
     });
     const tally=checks.length&&rows.length?'已查核 '+(rows.length+checks.length)+' 間 · '+rows.length+' 間有入場依據':
       rows.length?groups.size+' 座機場 · '+rows.length+' 間貴賓室':'';
-    $('count').textContent=[tally,checks.length?checks.length+' 間待確認':'',notices.length?notices.length+' 則館別公告':'',pending.length?pending.length+' 項暫停或待確認':''].filter(Boolean).join(' · ')||'0 間貴賓室';
+    $('count').textContent=[tally,checks.length?checks.length+(checks[0].centurionReview?' 間須核對直接入場資格':' 間待確認'):'',notices.length?notices.length+' 則館別公告':'',pending.length?pending.length+' 項暫停或待確認':''].filter(Boolean).join(' · ')||'0 間貴賓室';
     $('clear').disabled=!(ap||id||terminal||query);
     const lookup=id==='amexblack'?'此條件下尚無已確認的黑卡館別。請先向黑卡會員服務核對合作館、附屬卡與同行者資格。':expired?'請先核對最新卡別條款，再改選其他入場方案。':visa?'目前條件沒有已核對的 Visa 館別。請核對發卡地與卡別，再到對應方案查詢完整名錄。':ap&&!Object.hasOwn(guide.airports,ap)?'這座機場尚未完成信用卡館別查核，未收錄不代表沒有可用館別。':'此處只列已查核的合作館別。可更換方案或航廈，並向發卡行確認其他可用據點。';
     const empty=ap&&!Object.hasOwn(guide.airports,ap)?esc(ap)+' 尚未收錄信用卡貴賓室':expired?'這期權益目前不適用':'沒有符合條件的館別';

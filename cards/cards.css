@@ -219,3 +219,15 @@ footer .wrap{gap:6px;padding:23px 0;flex-wrap:wrap}
  .axTotals{padding:11px 12px;font-size:.88rem}
  .axActions{display:grid;grid-template-columns:minmax(0,1fr)}
 }
+
+.axCheckedName{display:flex;align-items:baseline;gap:3px 9px;flex-wrap:wrap;color:var(--ink)}
+.axPPok,.axPPno{display:inline-block;border-radius:5px;font-size:.81rem;font-weight:650;padding:2px 7px}
+.axPPok{background:#e2f5ee;color:#095940}
+.axPPno{background:#f1ede2;color:#724c13}
+.axChecks li:has(.axCheckedName){display:flex;flex-direction:column;padding:13px 15px;border:1px solid #e9decb;border-radius:11px;background:white;color:#384f70}
+.axChecks ul:has(.axCheckedName){margin-top:13px;row-gap:12px}
+.axChecks .axCheckedName+small{color:#49617e;margin-top:5px}
+.axChecks li:has(.axCheckedName) .links{margin-bottom:11px}
+.axChecks .axAlt{margin-top:auto;font-size:.87rem;color:#175341;background:#eff9f5;padding:9px 12px;border-radius:8px;line-height:1.55}
+.axAlt a{display:inline-block;margin-top:6px}
+@media(max-width:420px){.axChecks li:has(.axCheckedName){padding:11px 12px}.axChecks .axAlt{padding:9px 10px}}

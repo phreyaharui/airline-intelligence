@@ -320,7 +320,47 @@ assert.equal(related('','amexblack','環亞').checks.length,20);
 assert.equal(related('','amexblack','Escape').checks.length,2);
 assert.equal(related('HND','amexblack','Delta').checks.length,1);
 assert.equal(related('','amexblack').checks.filter(r=>r.amexNetwork==='delta').length,4);
-assert.equal(related('','amexblack').checks.length,26);
+for(const [area,operator,pp] of [['C','05:00–19:00','05:00–23:00'],['A1','07:00–19:00','05:00–21:00']]){
+  const room=related('TPE','amexblack',area).checks[0];
+  assert.equal(room.hours,operator);
+  assert.equal(room.methods.pp.window,pp);
+  assert.ok(room.methods.pp.rule.includes(operator));
+}
+const audit=related('','amexblack').checks;
+assert.equal(audit.length,26);
+assert.equal(audit.filter(r=>r.methods.pp).length,21);
+assert.equal(related('','amexblack','PP').checks.length,21);
+assert.equal(related('','','黑卡 Priority Pass').checks.length,21);
+assert.equal(related('PHX','amexblack','PP','T3').checks.length,1);
+assert.equal(related('PHX','amexblack','PP','T4').checks.length,0);
+assert.equal(find('PHX','pp','T4','','2026-12-21').filter(e=>e.room.amexNetwork==='escape').length,0);
+assert.equal(related('','amexblack','PP').notices.length,0);
+assert.equal(find('','amexblack','','PP').length,0);
+assert.equal(find('SYD','pp','T1','抵達').length,1);
+const sydArr=find('SYD','pp','T1','抵達')[0].room;
+assert.match(guide.links[sydArr.methods.pp.source],/syd19-plaza-premium-lounge-international-arrivals/);
+assert.equal(sydArr.hours,'06:00–20:00');
+assert.equal(sydArr.methods.dp.window,'06:00–18:00');
+assert.equal(find('SYD','pp','T1','Priority Pass').length,2);
+assert.equal(new Set(audit.map(r=>r.methods.amex.source)).size,26);
+assert.equal(new Set(audit.filter(r=>r.methods.pp).map(r=>r.methods.pp.source)).size,21);
+for(const r of audit){
+  assert.ok(r.centurionReview.note&&r.centurionReview.note.length>=10);
+  if(r.centurionReview.source)checkSource(r.centurionReview.source);
+  assert.equal(!!r.methods.pp,r.amexNetwork==='plaza'||(r.code==='PHX'&&r.terminal==='T3'));
+  if(r.methods.pp)assert.ok(r.methods.pp.rule);
+  assert.equal(amexEntry(r,'amexblack'),null);
+  assert.ok(!r.methods.amexblack);
+  assert.ok(related(r.code,'amexblack','',r.terminal).checks.includes(r));
+}
+assert.match(axChecks.delta[1],/美國發行/);
+assert.match(axChecks.escape[1],/美國發行.*訂票/);
+assert.match(axChecks.plaza[1],/限指定卡別/);
+assert.match(plans.amexblack.tip,/1,550.*Priority Pass/);
+assert.match(related('KTI','amexblack').checks[0].methods.pp.rule,/不接受兒童/);
+assert.match(related('YVR','amexblack').checks[0].centurionReview.note,/3 小時.*2 小時/);
+assert.match(related('SEA','amexblack','A11').checks[0].centurionReview.note,/Delta One/);
+console.log('26 Centurion partner reviews, 21 separate PP routes, no inferred card eligibility.');
 assert.equal(related('','amexblack').checks.filter(r=>r.methods.amexblack||r.amexNetwork==='eva').length,0);
 assert.equal(related('TPE','amex').checks.length,0);
 assert.equal(related('TPE','pp').checks.length,0);
