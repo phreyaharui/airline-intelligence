@@ -366,8 +366,15 @@ function roomCard(r,id){
  const byCard=id==='BR'?'eva':id==='DL'&&r.name==='Delta Sky Club'?'delta':'';
  const cardRoom=byCard&&cardLoungeGuide.rooms.find(room=>room.amexNetwork===byCard&&room.code===r.code&&
    (room.name===r.name||room.name==='長榮航空 · '+r.name));
- const cardRoute=cardRoom?'<p class="roomNote">'+(byCard==='eva'?'長榮簽帳白金卡限本人，須另查航班及艙等。':'美運簽帳白金卡另有航班及票種限制。')+
-   ' <a href="?topic=lounge&amp;view=cards&amp;airport='+encodeURIComponent(r.code)+'&amp;program='+(byCard==='eva'?'amexeva':'amex')+'&amp;terminal='+encodeURIComponent(cardRoom.terminal)+'">查信用卡入場規定 →</a></p>':'';
+ const cardLink=(program,label)=>'<a href="?topic=lounge&amp;view=cards&amp;airport='+encodeURIComponent(r.code)+'&amp;program='+program+'&amp;terminal='+encodeURIComponent(cardRoom.terminal)+'">'+label+' →</a>';
+ const routes=[];
+ if(cardRoom&&byCard==='eva'){
+  if(cardRoom.methods.amexblack)routes.push(esc(evaBlackAccess(cardRoom))+'（依服務實務整理） '+cardLink('amexblack','查 Centurion 黑卡'));
+  if(cardRoom.methods.amexeva)routes.push('長榮簽帳白金卡限本人，須另查航班、艙等及票種。 '+cardLink('amexeva','查長榮簽帳白金卡'));
+ }else if(cardRoom&&byCard==='delta'){
+  routes.push('美運簽帳白金卡另有航班及票種限制。 '+cardLink('amex','查信用卡入場規定'));
+ }
+ const cardRoute=routes.map(route=>'<p class="roomNote">'+route+'</p>').join('');
  return '<section class="roomCard"><div class="roomTitle">'+roomHeading(r)+'</div>'+
  (roomArea(r)?'<div class="roomWhere">'+icon('pin')+esc(roomArea(r))+'</div>':'')+
  '<details class="roomAccess"><summary aria-label="'+esc(r.name+'・入場與攜伴規定')+'">入場與攜伴規定'+icon('down')+'</summary>'+

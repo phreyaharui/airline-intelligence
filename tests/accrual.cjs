@@ -310,6 +310,15 @@ const memberTable = id => run('loungeTable(profileById.get("' + id + '"),"member
 const roomHTML = (id, code, kind) => run('roomList("' + id + '").filter(r=>r.code==="' + code +
   '"&&(!"' + (kind || '') + '"||r.kind==="' + (kind || '') + '")).map(r=>roomCard(r,"' + id + '")).join("")');
 assert.equal((roomHTML('BR','TPE').match(/program=amexeva/g)||[]).length,3);
+assert.equal((roomHTML('BR','TPE').match(/program=amexblack/g)||[]).length,4);
+const evaTpeCards=run('roomList("BR").filter(r=>r.code==="TPE").map(r=>[r.name,roomCard(r,"BR")])');
+for(const [name,markup] of evaTpeCards){
+  assert.match(markup,/黑卡不限艙等/);
+  assert.equal(markup.includes('升等票及哩程兌換票不適用'),name==='The Garden');
+  assert.equal(markup.includes('憑會籍入場，不限艙等及票價產品'),name==='The Garden');
+  assert.equal(markup.includes('2021-01-01-americanexpress-promotion-card.html'),name==='The Garden');
+  assert.equal(markup.includes('program=amexeva'),name!=='The Infinity');
+}
 assert.match(roomHTML('BR','KHH'),/program=amexeva/);
 assert.doesNotMatch(roomHTML('BR','BKK'),/program=amexeva/);
 assert.match(roomHTML('DL','HND'),/program=amex&amp;terminal=T3/);

@@ -2674,6 +2674,10 @@ const loungeGuide = {
   [
    "IndiGo · Stretch 與 Stretch+ 票價表",
    "https://www.goindigo.in/indigo-stretch/terms-and-conditions.html"
+  ],
+  [
+   "長榮鑽石卡與聯名卡入場規定（註 2）",
+   "https://www.evaair.com/zh-tw/infinity-mileagelands/member-special-offers/co-brand-cards/2021-01-01-americanexpress-promotion-card.html"
   ]
  ],
  "records": {
@@ -3399,11 +3403,12 @@ const loungeGuide = {
      "area": "T2 · 出境區 4 樓",
      "name": "The Garden",
      "kind": "自營",
-     "access": "無限萬哩遊鑽石卡搭長榮、立榮或星盟航班。",
+     "access": "無限萬哩遊鑽石卡會員搭乘長榮、立榮實際營運的國際線航班或星空聯盟國際線航班，可憑會籍入場，不限艙等及票價產品。",
      "guest": "BR 自營國際線 2 人，另可帶未滿 12 歲孩童，接待區依現場安排",
      "note": "受邀者須同班，館別依現場安排。已具入場資格的銀卡、金卡及鑽石卡搭乘長榮航班，可視空位扣 5,000 哩，另邀 1 位同班旅客使用自營館。桃園 04:30 至 09:30 暫停扣哩攜伴，免費名額依原卡級。",
      "links": [
       29,
+      614,
       21,
       30,
       34,

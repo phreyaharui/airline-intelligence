@@ -1817,14 +1817,42 @@ const cardLoungeGuide = {
       "code": "TPE",
       "terminal": "T2",
       "name": "長榮航空 · The Garden",
+      "note": "另具長榮鑽石卡會籍者，搭乘長榮、立榮實際營運的國際線航班或星空聯盟國際線航班，可憑會籍入場，不限艙等及票價產品。",
       "place": "出境證照查驗後，搭電扶梯至 4 樓",
       "hours": "05:15–23:30",
       "amexNetwork": "eva",
       "methods": {
+        "amexblack": {
+          "basis": "editorial",
+          "excludesUpgradesAndAwards": true
+        },
         "amexeva": {
           "source": "ax.eva",
-          "rule": "限購買並實際搭乘商務艙、桂冠艙或皇璽桂冠艙。I 艙酬賓票、Z 艙升等及非自願升等不適用。I、Z 艙請使用商務艙指定館，其他會籍資格另計。",
+          "rule": "限購買並實際搭乘商務艙、桂冠艙或皇璽桂冠艙。I 艙酬賓票、Z 艙升等及非自願升等不適用。I、Z 艙旅客可使用商務艙指定貴賓室。",
           "terms": "ax.evatw"
+        }
+      },
+      "sources": [
+        "ax.taipei",
+        "ax.eva"
+      ],
+      "aliases": [
+        "長榮航空",
+        "EVA Air",
+        "BR",
+        "長榮貴賓室"
+      ]
+    },
+    {
+      "code": "TPE",
+      "terminal": "T2",
+      "name": "長榮航空 · The Infinity",
+      "place": "出境證照查驗後，搭電扶梯至 4 樓",
+      "hours": "04:30–23:30",
+      "amexNetwork": "eva",
+      "methods": {
+        "amexblack": {
+          "basis": "editorial"
         }
       },
       "sources": [
@@ -1845,6 +1873,9 @@ const cardLoungeGuide = {
       "hours": "04:30–23:30",
       "amexNetwork": "eva",
       "methods": {
+        "amexblack": {
+          "basis": "editorial"
+        },
         "amexeva": {
           "source": "ax.eva",
           "rule": "限搭乘豪華經濟艙。",
@@ -1869,6 +1900,9 @@ const cardLoungeGuide = {
       "hours": "05:30–10:00、16:00–21:30",
       "amexNetwork": "eva",
       "methods": {
+        "amexblack": {
+          "basis": "editorial"
+        },
         "amexeva": {
           "source": "ax.eva",
           "rule": "限搭乘經濟艙。請留意中午休館時段。",
