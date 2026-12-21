@@ -685,3 +685,22 @@ for(const [id,code] of [['JX','SHI'],['CI','KMJ'],['CI','KOJ'],['CI','HIJ'],['VJ
  assert.equal((panel.match(/class="stationNotice"/g)||[]).length,1);
  assert.doesNotMatch(panel,/class="roomCard"/);
 }
+
+// A shared link should reopen the current lounge, not the previous search.
+{
+ const {run}=app();
+ run(`Object.assign(location,{protocol:'https:',pathname:'/atlas/',hash:'#guide'});
+   globalThis.history={replaceState(_state,_title,url){this.last=url}};
+   topic=2;airport='PVG';dlg.open=true;$('#panel2').hidden=false;
+   $('#lounge-airports').hidden=false;$('#chooseStation').value='HND';
+   attachStations('CI','HND')`);
+ assert.equal(run('history.last'),'/atlas/?topic=lounge&airline=CI&airport=HND#guide');
+ assert.equal(run(`$('#chooseStation').value='KMJ';syncLoungeLink();history.last`),
+  '/atlas/?topic=lounge&airline=CI&airport=KMJ#guide');
+ assert.equal(run(`$('#lounge-airports').hidden=true;syncLoungeLink();history.last`),
+  '/atlas/?topic=lounge&airline=CI#guide');
+ assert.equal(run('dlg.open=false;syncLoungeLink();history.last'),'/atlas/?topic=lounge&airport=PVG#guide');
+ assert.equal(run(`cardView=true;loungeUrl({airport:'BKK',program:'pp',terminal:'SAT-1',airline:'CI'});syncLoungeLink();history.last`),
+  '/atlas/?topic=lounge&view=cards&airport=BKK&program=pp&terminal=SAT-1#guide');
+ console.log('PASS lounge links follow the open airline and station, preserving directory and card filters');
+}
