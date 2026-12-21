@@ -160,7 +160,7 @@ assert.equal(find('HND','','','JCB晶緻卡').length,find('HND','jp').length);
 assert.equal(find('','','','JCB極緻卡','2027-04-01').length,0);
 
 // Never infer a card programme from a partner network, airport or lounge brand.
-assert.equal(find('','','','ＶＩＳＡ').length,81);
+assert.equal(find('','','','ＶＩＳＡ').length,84);
 assert.equal(find('TPE','visa','T2').length,2);
 assert.equal(find('TPE','visa','','Zone A').length,0);
 assert.equal(find('TPE','visa','','Zone A1').length,1);
@@ -275,12 +275,12 @@ assert.equal(find('HKG','vca','T2')[0].room.place.includes('安檢前'),true);
 assert.equal(find('CDG','vca','T2C').length,1);
 assert.equal(find('FRA','vca').length,1);
 assert.equal(find('SYD','vca').length,2);
-assert.equal(find('LHR','vca').length,3);
+assert.equal(find('LHR','vca').length,5);
 assert.equal(find('YVR','vca').length,1);
 assert.equal(find('EZE','vac')[0].room.methods.vac.terms,'vipEze');
 assert.equal(find('','dcjp').filter(({room:r})=>r.methods.dcjp.excludesPremierGuest).length,6);
 assert.match(plans.vca.entry,/加拿大.*會員年度.*32/);
-assert.equal(find('','vca').length,79);
+assert.equal(find('','vca').length,82);
 const canadianSources=new Map();
 for(const {room} of find('','vca')){
   const method=room.methods.vca;
@@ -573,3 +573,12 @@ assert.match(find('FRA','mc','T3','法航')[0].room.warning,/20:00/);
 assert.equal(find('CDG','dp','T1').length,0);
 assert.equal(find('ARN','amexblack').length,0);
 console.log('PASS Europe lounge locations, admission methods and airport-local schedules');
+
+const blush=find('LHR','dc','T4')[0].room;
+assert.equal(blush.methods.pp.window,blush.methods.mc.window);
+assert.equal(blush.methods.vca.window,blush.methods.dc.window);
+assert.notEqual(blush.methods.pp.window,blush.methods.dc.window);
+assert.match(find('LHR','vca','T3','My Lounge')[0].room.methods.vca.rule,/限事先預約/);
+assert.equal(find('LHR','visa').length,0);
+assert.equal(find('FCO','vca','T1').length,1);
+assert.equal(find('AMS','vca','出發大廳 2')[0].room.methods.vca.window,'06:00–22:00');

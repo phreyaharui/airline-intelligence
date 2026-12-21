@@ -1486,7 +1486,19 @@ const cardLoungeGuide = {
     "mc.ARN.arne": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ARN10",
     "arn.aspire": "https://www.aspirelounges.com/airport-lounges/stockholm-arlanda-airport-aspire-lounge-non-schengen/",
     "pp.ARN.arnf": "https://www.prioritypass.com/en-GB/lounges/sweden/stockholm-arlanda/arn9-aspire-lounge-non-schengen",
-    "mc.ARN.arnf": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ARN9"
+    "mc.ARN.arnf": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ARN9",
+    "lhr.blush": "https://www.plazapremiumlounge.com/en-uk/find/europe/united-kingdom/london/london-heathrow-airport/blush-departures-terminal-four",
+    "ca.N03497": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N03497&lang=en",
+    "ca.N05369": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N05369&lang=en",
+    "ca.N00128": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N00128&lang=en",
+    "ca.N13122": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N13122&lang=en",
+    "ca.N01394": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N01394&lang=en",
+    "ca.N00347": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N00347&lang=en",
+    "ca.N00348": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N00348&lang=en",
+    "ca.N03530": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N03530&lang=en",
+    "ca.N05019": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N05019&lang=en",
+    "ca.N03537": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N03537&lang=en",
+    "ca.N01654": "https://www.visaairportcompanion.ca/lounge/details?loungeCode=N01654&lang=en"
   },
   pending: [
     {
@@ -6203,27 +6215,37 @@ const cardLoungeGuide = {
       "terminal": "T4",
       "name": "Blush Lounge by Plaza Premium Group",
       "place": "安檢後 2 樓，近 2 號登機門",
-      "hours": "週一至四 07:00–10:30，週五 07:00–22:00，週六 07:00–17:30，週日 07:00–10:30、15:30–17:30",
+      "hours": "依入場方案而異",
       "methods": {
         "lk": {
-          "source": "jcb.0"
+          "source": "jcb.0",
+          "window": "週一至四 07:00–10:30，週五 07:00–22:00，週六 07:00–17:30，週日 07:00–10:30、15:30–17:30"
         },
         "pp": {
           "source": "lh.0",
-          "rule": "最多停留 2 小時。未滿 2 歲免費。猶太潔食單點菜單另收費。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。猶太潔食單點菜單另收費。",
+          "window": "週一至四 07:00–10:30，週五 07:00–22:00，週六 07:00–17:30，週日 07:00–10:30、15:30–17:30"
         },
         "mc": {
           "source": "cmlhr.0",
-          "rule": "最多停留 2 小時。限國際線及轉機旅客。未滿 2 歲免費。猶太潔食單點菜單另收費。"
+          "rule": "最多停留 2 小時。限國際線及轉機旅客。未滿 2 歲免費。猶太潔食單點菜單另收費。",
+          "window": "週一至四 07:00–10:30，週五 07:00–22:00，週六 07:00–17:30，週日 07:00–10:30、15:30–17:30"
         },
         "dc": {
-          "source": "diners.LHR31"
+          "source": "diners.LHR31",
+          "window": "週日至週四 10:30–22:30，週五、六 12:00–22:30",
+          "rule": "最多停留 2 小時，未滿 2 歲免費。時段與館方一般安排不同，請先向櫃檯確認。"
         },
         "vca": {
-          "source": "ca.LHR"
+          "source": "ca.N03497",
+          "rule": "限預定起飛前 3 小時內入場，最多停留 2 小時。未滿 2 歲免費。部分時段可能限制入場，可另查 T4 的 Plaza Premium Lounge。",
+          "window": "週日至週四 10:30–22:30，週五、六 12:00–22:30"
         }
       },
-      "features": "餐飲、Wi-Fi"
+      "features": "餐飲、Wi-Fi",
+      "sources": [
+        "lhr.blush"
+      ]
     },
     {
       "code": "LHR",
@@ -6248,7 +6270,8 @@ const cardLoungeGuide = {
           "source": "diners.LHR25"
         },
         "vca": {
-          "source": "ca.LHR"
+          "source": "ca.N00128",
+          "rule": "限預定起飛前 3 小時內入場，最多停留 3 小時。未滿 2 歲免費。香檳及調酒另收費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -6273,7 +6296,8 @@ const cardLoungeGuide = {
           "source": "diners.LHR35"
         },
         "vca": {
-          "source": "ca.LHR"
+          "source": "ca.N01394",
+          "rule": "限國際線抵達區。最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi、付費淋浴"
@@ -6282,7 +6306,7 @@ const cardLoungeGuide = {
       "code": "LHR",
       "terminal": "T2",
       "name": "No1 Lounge Heathrow",
-      "place": "安檢後穿過免稅區，搭 A18 登機門旁的電梯下至地面層",
+      "place": "通過安檢及免稅區後，從 A18 登機門旁搭電梯下樓",
       "hours": "05:00–21:00",
       "methods": {
         "pp": {
@@ -6292,6 +6316,10 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.LHR.t2",
           "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須由成人陪同，可能限用家庭區。未滿 2 歲免費。"
+        },
+        "vca": {
+          "source": "ca.N05369",
+          "rule": "限預定起飛前 3 小時內入場，最多停留 3 小時。未滿 2 歲免費。香檳另收費。"
         }
       },
       "aliases": [
@@ -6318,6 +6346,10 @@ const cardLoungeGuide = {
         "mc": {
           "source": "mc.LHR.my",
           "rule": "限預定起飛前 3 小時內入場，未滿 12 歲須由成人陪同。請穿著整齊休閒服裝。未滿 2 歲免費。"
+        },
+        "vca": {
+          "source": "ca.N13122",
+          "rule": "限事先預約，不接受現場入場。最多停留 3 小時，未滿 2 歲免費。"
         }
       },
       "features": "安靜區、遊戲室、Wi-Fi",
@@ -6402,14 +6434,15 @@ const cardLoungeGuide = {
       "terminal": "T2C",
       "name": "Salon Paris",
       "place": "安檢與護照查驗後，登機區旁",
-      "hours": "14:00–22:00（龍騰入場時段）",
+      "hours": "14:00–22:00",
       "methods": {
         "dp": {
           "source": "dp.SalonParis",
           "rule": "最多停留 3 小時。未滿 2 歲免費。法航旅客優先，餐飲不得外帶。"
         },
         "vca": {
-          "source": "ca.CDG"
+          "source": "ca.N05019",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。法航旅客優先，餐飲不得外帶。"
         }
       },
       "features": "素食、飲料、Wi-Fi"
@@ -6434,7 +6467,8 @@ const cardLoungeGuide = {
           "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。最多攜伴 3 人。未滿 2 歲免費。"
         },
         "vca": {
-          "source": "ca.AMS"
+          "source": "ca.N00347",
+          "rule": "限預定起飛前 3 小時內入場，最多停留 3 小時。未滿 2 歲免費。最多攜伴 3 人。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -6466,8 +6500,9 @@ const cardLoungeGuide = {
           "window": "06:00–22:00"
         },
         "vca": {
-          "source": "ca.AMS",
-          "rule": "入場時段以 Visa Airport Companion 顯示為準。"
+          "source": "ca.N00348",
+          "rule": "限預定起飛前 3 小時內入場，最多停留 3 小時。未滿 2 歲免費。",
+          "window": "06:00–22:00"
         }
       },
       "features": "點心飲料、Wi-Fi、付費淋浴",
@@ -6526,7 +6561,8 @@ const cardLoungeGuide = {
           "source": "diners.FRA3"
         },
         "vca": {
-          "source": "ca.FRA"
+          "source": "ca.N03530",
+          "rule": "最多停留 3 小時，未滿 2 歲免費。淋浴另收費。"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -6683,7 +6719,7 @@ const cardLoungeGuide = {
       "code": "FCO",
       "terminal": "T3",
       "name": "Plaza Premium Lounge",
-      "place": "非申根出境區，護照查驗後往 E 區上層",
+      "place": "非申根出境區，通過免稅區後在 E1–E4 附近上樓，位於英航貴賓室旁",
       "hours": "05:00–22:30",
       "methods": {
         "pp": {
@@ -6695,8 +6731,8 @@ const cardLoungeGuide = {
           "rule": "最多停留 2 小時。限非申根航班。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。淋浴另收費。"
         },
         "vca": {
-          "source": "ca.FCO",
-          "rule": "限非申根航班。"
+          "source": "ca.N01654",
+          "rule": "限非申根航班，須出示登機證。限起飛前 3 小時內入場。最多停留 2 小時。未滿 2 歲免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -6717,6 +6753,10 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.FCO.rom",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。淋浴另收費。"
+        },
+        "vca": {
+          "source": "ca.N03537",
           "rule": "最多停留 2 小時。未滿 2 歲免費。淋浴另收費。"
         }
       },

@@ -332,7 +332,7 @@ function startGuide(guide, host=null){
     return url?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' <span aria-hidden="true">↗</span></a>':'';
   };
   const sources={
-    'lgw.pp':'PP 蓋威克各館時間','fra.af':'法航營業時間','fco.t3':'環亞營業時間','mxp.t1':'米蘭機場館別',
+    'lhr.blush':'環亞持卡入場時段','lgw.pp':'PP 蓋威克各館時間','fra.af':'法航營業時間','fco.t3':'環亞營業時間','mxp.t1':'米蘭機場館別',
     'ax.arnTime':'美運營業時間','arn.aspire':'Aspire 營業時間',
     'ax.aurora':'赫爾辛基機場・Aurora','ax.lumi':'赫爾辛基機場・Lumi','ax.helHours':'環亞兩館營業時間',
     ...Object.fromEntries(['MFM','CRK','YVR','YYZ'].map(k=>['ax.op'+k,'環亞營業時間'])),
@@ -483,12 +483,16 @@ function startGuide(guide, host=null){
     const schedule=loungeSchedule(r,new Date());
     const ax=amexIds.filter(id=>methods.includes(id));
     const standard=methods.filter(id=>!amexIds.includes(id));
-    const windowRules=[...new Set(methods.map(id=>{
-      const window=entryMethod(r,id).window;
-      if(!window) return '';
+    const windows=new Map();
+    for(const id of methods){
+      const hours=entryMethod(r,id).window;
+      if(!hours) continue;
+      if(!windows.has(hours)) windows.set(hours,new Set());
       const label=amexIds.includes(id)&&ax.length>1?'美運一般及長榮簽帳白金':accessPlans[id].badge;
-      return '<div class="limit">'+label+' 入場時段 '+esc(window)+'</div>';
-    }))].join('');
+      windows.get(hours).add(label);
+    }
+    const windowRules=Array.from(windows,([hours,labels])=>
+      '<div class="limit">'+esc([...labels].join('、'))+' 入場時段 '+esc(hours)+'</div>').join('');
     const notice=!ax.length?'':r.amexNetwork==='escape'?'須以美國發行的美運卡購票。':
       r.amexNetwork==='delta'?'限符合資格的達美航班及票種。':
       r.amexNetwork==='plaza'&&ax.includes('amexblack')?'符合資格的黑卡主卡本人可憑實體卡免費入場。':
