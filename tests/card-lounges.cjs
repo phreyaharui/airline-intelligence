@@ -537,3 +537,39 @@ for(const [word,id] of [['長白','amexeva'],['長榮簽帳白金','amexeva'],['
   assert.ok(list.every(row=>row.methods.join(',')===id),word);
 }
 console.log('Taiwan Amex cards and program-specific room restrictions passed.');
+
+// The airport's local date controls holiday hours, independently of card validity in Taiwan.
+const schedule=vm.runInNewContext(load('cards/cards.js')+';loungeSchedule',{URL});
+const euRooms=guide.rooms.filter(r=>guide.regions['歐洲'].includes(r.code));
+for(const r of euRooms.filter(r=>r.specialHours)){
+  const dates=Object.keys(r.specialHours);
+  for(const date of dates){
+    const now=new Date(date+'T12:00:00Z');
+    const s=schedule(r,now);
+    assert.ok(s.hours.includes(r.specialHours[date]));
+    for(const other of dates)assert.equal(s.upcoming.includes(other.replaceAll('-','.')),other>date);
+  }
+  const last=schedule(r,new Date('2027-01-02T09:00:00Z'));
+  assert.equal(last.hours,r.hours);
+  assert.equal(last.upcoming,'');
+}
+const heathrow=find('LHR','pp','T2')[0].room;
+assert.match(heathrow.place,/A18/);
+assert.equal(schedule(heathrow,new Date('2026-12-24T23:59:00Z')).hours,'05:00–21:00');
+assert.match(schedule(heathrow,new Date('2026-12-25T00:00:00Z')).hours,/06:00–15:00/);
+const cph=find('CPH','pp','T2')[0].room;
+assert.match(schedule(cph,new Date('2026-12-31T23:01:00Z')).hours,/08:00–20:30/);
+assert.equal(find('LGW','pp','南航廈')[0].room.hours,'06:30–14:00');
+assert.equal(find('LGW','mc','北航廈')[0].room.hours,'04:00–20:00');
+assert.equal(find('LHR','pp','T3','My Lounge')[0].room.name,'My Lounge');
+assert.match(find('LHR','pp','T3','抵達')[0].room.methods.pp.rule,/同行者.*當日登機證/);
+assert.deepEqual(Array.from(find('ARN','pp','','申根'),x=>x.room.name),['Aspire Lounge · 申根區']);
+assert.equal(find('ARN','mc','','non-Schengen')[0].room.name,'Aspire Lounge · 非申根區');
+assert.equal(find('FCO','pp','','申根')[0].room.terminal,'T1');
+assert.equal(find('FCO','pp','','非申根')[0].room.terminal,'T3');
+assert.equal(find('VIE','mc','T3')[0].room.name,'SKY Lounge');
+assert.match(find('ZRH','pp','','Centre')[0].room.warning,/轉機旅客無法入場/);
+assert.match(find('FRA','mc','T3','法航')[0].room.warning,/20:00/);
+assert.equal(find('CDG','dp','T1').length,0);
+assert.equal(find('ARN','amexblack').length,0);
+console.log('PASS Europe lounge locations, admission methods and airport-local schedules');

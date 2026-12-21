@@ -1448,7 +1448,45 @@ const cardLoungeGuide = {
     "plazaCEB2": "https://www.plazapremiumlounge.com/en-uk/find/asia/philippines/cebu/mactan-cebu-international-airport/departures-terminal-two",
     "plazaCEB1": "https://www.plazapremiumlounge.com/en-uk/find/asia/philippines/cebu/mactan-cebu-international-airport/domestic-departure-terminal-one",
     "orientalDec": "https://www.orientalclublounge.com/news-detail/ChangeOpeningHours-Dec/",
-    "pp.ICNconcourse": "https://www.prioritypass.com/en-GB/lounges/south-korea/incheon-international/icn10-sky-hub-lounge"
+    "pp.ICNconcourse": "https://www.prioritypass.com/en-GB/lounges/south-korea/incheon-international/icn10-sky-hub-lounge",
+    "lgw.club": "https://www.gatwickairport.com/premium-services/lounge-airport/lounge-club-aspire.html",
+    "lgw.pp": "https://www.prioritypass.com/en-GB/lounges/united-kingdom/gatwick",
+    "ams.site": "https://www.schiphol.nl/en/services/schiphol-lounges/",
+    "vie.t1": "https://viennaairport.com/en/passengers/airport/lounges/vienna_lounge",
+    "fco.t3": "https://www.plazapremiumlounge.com/en-uk/find/europe/italy/rome/leonardo-da-vinci-fiumicino-airport/schengen-area-departures-terminal-three",
+    "mxp.t1": "https://www.milanairports-shop.com/en/vip-lounge",
+    "ax.arnTime": "https://www.americanexpress.com/sv-se/travel/lounges/the-platinum-card/ARN/pontus-in-the-air-american-express-lounge-terminal-5-wuF8H1KrZa",
+    "pp.LHR.t2": "https://www.prioritypass.com/en-GB/lounges/united-kingdom/heathrow/lhr33-no-1-lounge-heathrow-t2",
+    "mc.LHR.t2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LHR33",
+    "lgw.north": "https://www.gatwickairport.com/premium-services/lounge-airport/lounge-no1.html",
+    "pp.LGW.gat": "https://www.prioritypass.com/en-GB/lounges/united-kingdom/gatwick/lgw15-no1-lounge-gatwick",
+    "mc.LGW.gat": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LGW15",
+    "fra.af": "https://wwws.airfrance.us/information/prepare/salons/fra",
+    "pp.FRA.fra": "https://www.prioritypass.com/en-GB/lounges/germany/frankfurt/fra17-air-france-lounge",
+    "mc.FRA.fra": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=FRA17",
+    "pp.ZRH.zra": "https://www.prioritypass.com/en-GB/lounges/switzerland/zurich/zrh4-aspire-lounge",
+    "mc.ZRH.zra": "https://airport.mastercard.com/lounge-finder/lounge?loungecode=ZRH4",
+    "pp.VIE.sky": "https://www.prioritypass.com/en-GB/lounges/austria/vienna-international/vie2-sky-lounge",
+    "mc.VIE.sky": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=vie2",
+    "pp.FCO.rom": "https://www.prioritypass.com/en-GB/lounges/italy/leonardo-da-vinci-fiumicino/fco4-plaza-premium-lounge",
+    "mc.FCO.rom": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=FCO4",
+    "pp.MAD.mad": "https://www.prioritypass.com/en-GB/lounges/spain/adolfo-suarez-madrid-barajas/mad2-neptuno-lounge",
+    "mc.MAD.mad": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MAD2",
+    "pp.ATH.ath": "https://www.prioritypass.com/en-GB/lounges/greece/athens-international-eleftherios-venizelos/ath2-goldair-handling-cip-intra-lounge",
+    "mc.ATH.ath": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ATH2",
+    "pp.CPH.cph": "https://www.prioritypass.com/en-GB/lounges/denmark/copenhagen-kastrup/cop1-carlsberg-aviator-lounge",
+    "mc.CPH.cph": "https://airport.mastercard.com/lounge-finder/lounge?loungecode=COP1",
+    "pp.HEL.hels": "https://www.prioritypass.com/en-GB/lounges/finland/helsinki-vantaa/hel5-aspire-lounge-by-gate-27",
+    "mc.HEL.hels": "https://airport.mastercard.com/lounge-finder/lounge?loungecode=HEL5",
+    "lhr.my": "https://www.heathrow.com/at-the-airport/lounges-hotels-spas/terminal-3/my-lounge",
+    "pp.LHR.my": "https://www.prioritypass.com/en-GB/lounges/united-kingdom/heathrow/lhr16-my-lounge",
+    "mc.LHR.my": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LHR16",
+    "arn.t5": "https://www.swedavia.com/arlanda/service",
+    "pp.ARN.arne": "https://www.prioritypass.com/en-GB/lounges/sweden/stockholm-arlanda/arn10-aspire-lounge-schengen",
+    "mc.ARN.arne": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ARN10",
+    "arn.aspire": "https://www.aspirelounges.com/airport-lounges/stockholm-arlanda-airport-aspire-lounge-non-schengen/",
+    "pp.ARN.arnf": "https://www.prioritypass.com/en-GB/lounges/sweden/stockholm-arlanda/arn9-aspire-lounge-non-schengen",
+    "mc.ARN.arnf": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ARN9"
   },
   pending: [
     {
@@ -1553,12 +1591,13 @@ const cardLoungeGuide = {
       "name": "American Express Lounge by Pontus Frithiof",
       "amexNetwork": "pontus",
       "status": "須持 Access Card",
-      "reason": "T5 近 E 登機區，La Girafe 對面。館方另訂資格，適用黑卡主、附卡各可帶 2 位，適用一般白金各可帶 1 位。須出示有效 Access Card 與當日登機證。瑞典條款排除聯名卡。",
+      "reason": "T5 近 E 登機區，La Girafe 對面，05:00–19:30。限當日出發，須出示有效 Access Card 及同名登機證。符合資格的黑卡主、附卡各可帶 2 位，一般白金主、附卡各可帶 1 位。瑞典條款排除聯名卡。",
       "sources": [
         "ax.pontus",
         "ax.arnLocal",
         "ax.arnPlat",
-        "ax.evaglobal"
+        "ax.evaglobal",
+        "ax.arnTime"
       ],
       "aliases": [
         "Centurion",
@@ -6171,11 +6210,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "lh.0",
-          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+          "rule": "最多停留 2 小時。未滿 2 歲免費。猶太潔食單點菜單另收費。"
         },
         "mc": {
           "source": "cmlhr.0",
-          "rule": "最多停留 2 小時。限國際線及轉機旅客。未滿 2 歲免費。"
+          "rule": "最多停留 2 小時。限國際線及轉機旅客。未滿 2 歲免費。猶太潔食單點菜單另收費。"
         },
         "dc": {
           "source": "diners.LHR31"
@@ -6203,7 +6242,7 @@ const cardLoungeGuide = {
         },
         "dp": {
           "source": "dp.LHR0",
-          "rule": "最多停留 3 小時。香檳、調酒另計費。未滿 2 歲免費。"
+          "rule": "限預定起飛前 3 小時內入場，最多停留 3 小時。香檳、調酒另計費。未滿 2 歲免費。"
         },
         "dc": {
           "source": "diners.LHR25"
@@ -6224,7 +6263,7 @@ const cardLoungeGuide = {
       "methods": {
         "pp": {
           "source": "pp.LHR12",
-          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+          "rule": "最多停留 2 小時。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。"
         },
         "mc": {
           "source": "mc.LHR12",
@@ -6237,14 +6276,65 @@ const cardLoungeGuide = {
           "source": "ca.LHR"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi、付費淋浴"
+    },
+    {
+      "code": "LHR",
+      "terminal": "T2",
+      "name": "No1 Lounge Heathrow",
+      "place": "安檢後穿過免稅區，搭 A18 登機門旁的電梯下至地面層",
+      "hours": "05:00–21:00",
+      "methods": {
+        "pp": {
+          "source": "pp.LHR.t2",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須由成人陪同，可能限用家庭區。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.LHR.t2",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須由成人陪同，可能限用家庭區。未滿 2 歲免費。"
+        }
+      },
+      "aliases": [
+        "No.1 Lounge"
+      ],
+      "features": "自助餐、安靜區、Wi-Fi",
+      "timeZone": "Europe/London",
+      "specialHours": {
+        "2026-12-25": "06:00–15:00",
+        "2026-12-31": "05:00–19:00"
+      }
+    },
+    {
+      "code": "LHR",
+      "terminal": "T3",
+      "name": "My Lounge",
+      "place": "安檢後往 9 號登機門方向，循 Lounge D 指標，入口在右側",
+      "hours": "05:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "pp.LHR.my",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場，未滿 12 歲須由成人陪同。請穿著整齊休閒服裝。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.LHR.my",
+          "rule": "限預定起飛前 3 小時內入場，未滿 12 歲須由成人陪同。請穿著整齊休閒服裝。未滿 2 歲免費。"
+        }
+      },
+      "features": "安靜區、遊戲室、Wi-Fi",
+      "sources": [
+        "lhr.my"
+      ],
+      "timeZone": "Europe/London",
+      "specialHours": {
+        "2026-12-25": "05:00–20:00"
+      }
     },
     {
       "code": "LGW",
       "terminal": "南航廈",
       "name": "Club Aspire Lounge",
-      "place": "安檢後上 1 樓右轉，位於 WHSmith 與 Sunglasses Boutique 之間",
-      "hours": "06:00–19:00",
+      "place": "安檢後依 Airport Lounges 指標上樓，位於 JD Sports 與 InMotion 之間",
+      "hours": "06:30–14:00",
       "methods": {
         "pp": {
           "source": "pp.LGW0",
@@ -6252,16 +6342,47 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.LGW0",
-          "rule": "限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊，勿穿運動服。12 月 25 日休館。未滿 2 歲免費。"
+          "rule": "限預定起飛前 3 小時內入場。兒童須由成人陪同。請穿著整齊，勿穿運動服。未滿 2 歲免費。"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "sources": [
+        "lgw.club",
+        "lgw.pp"
+      ],
+      "warning": "12 月 25 日休館。"
+    },
+    {
+      "code": "LGW",
+      "terminal": "北航廈",
+      "name": "No1 Lounge Gatwick",
+      "place": "安檢後循 Airport Lounges 指標，穿過雙扇玻璃門後直行",
+      "hours": "04:00–20:00",
+      "methods": {
+        "pp": {
+          "source": "pp.LGW.gat",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須由成人陪同，可能限用家庭區。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.LGW.gat",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝。未滿 12 歲須由成人陪同，可能限用家庭區。未滿 2 歲免費。"
+        }
+      },
+      "features": "自助餐、酒吧、Wi-Fi",
+      "sources": [
+        "lgw.north",
+        "lgw.pp"
+      ],
+      "timeZone": "Europe/London",
+      "specialHours": {
+        "2026-12-25": "05:30–15:30"
+      }
     },
     {
       "code": "CDG",
       "terminal": "T2E",
       "name": "YotelAir Paris Charles de Gaulle",
-      "place": "管制區內搭接駁電車往 L 登機區，依 Instant Paris 或 YOTEL 指標前進",
+      "place": "非申根出境區 L 登機廳，依 Instant Paris／YOTEL 指標前進",
       "hours": "24 小時",
       "methods": {
         "pp": {
@@ -6274,7 +6395,7 @@ const cardLoungeGuide = {
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "note": "K、M 登機區旅客請預留往返時間。"
+      "note": "從 K 或 M 登機廳搭接駁電車至 L，請預留回程時間。"
     },
     {
       "code": "CDG",
@@ -6297,7 +6418,7 @@ const cardLoungeGuide = {
       "code": "AMS",
       "terminal": "出發大廳 1",
       "name": "Aspire Lounge (No.26)",
-      "place": "安檢後依 Lounge 26 指標前進",
+      "place": "申根區，安檢後右轉至出發大廳 1 的 2 樓，循 Lounge 26 指標",
       "hours": "06:00–21:00",
       "methods": {
         "pp": {
@@ -6317,13 +6438,16 @@ const cardLoungeGuide = {
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "限申根航班，M 登機區旅客無法使用。"
+      "warning": "M 登機區旅客無法使用。",
+      "sources": [
+        "ams.site"
+      ]
     },
     {
       "code": "AMS",
       "terminal": "出發大廳 2",
       "name": "Aspire Lounge (No.41)",
-      "place": "管制區 3 樓 Panorama Deck，依 Lounge 41 指標前進",
+      "place": "非申根區，E 指廊旁 3 樓 Panorama Deck，循 Lounge 41 指標",
       "hours": "依入場方案而異",
       "methods": {
         "pp": {
@@ -6346,8 +6470,11 @@ const cardLoungeGuide = {
           "rule": "入場時段以 Visa Airport Companion 顯示為準。"
         }
       },
-      "features": "點心飲料、Wi-Fi",
-      "warning": "限非申根航班，M 登機區旅客無法使用。"
+      "features": "點心飲料、Wi-Fi、付費淋浴",
+      "warning": "M 登機區旅客無法使用。",
+      "sources": [
+        "ams.site"
+      ]
     },
     {
       "code": "AMS",
@@ -6374,7 +6501,8 @@ const cardLoungeGuide = {
       ],
       "aliases": [
         "Lounge 50"
-      ]
+      ],
+      "features": "自助餐、咖啡吧、酒吧、安靜工作區"
     },
     {
       "code": "FRA",
@@ -6388,11 +6516,11 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "fr.0",
-          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+          "rule": "最多停留 3 小時。未滿 2 歲免費。未滿 12 歲須由成人陪同，可能僅能使用指定區域。"
         },
         "mc": {
           "source": "cmfra.1",
-          "rule": "最多停留 3 小時。須出示當日出發登機證。未滿 2 歲免費。"
+          "rule": "最多停留 3 小時。須出示當日出發登機證。未滿 2 歲免費。未滿 12 歲須由成人陪同，可能僅能使用指定區域。"
         },
         "dc": {
           "source": "diners.FRA3"
@@ -6402,7 +6530,7 @@ const cardLoungeGuide = {
         }
       },
       "features": "餐飲、Wi-Fi",
-      "note": "轉機旅客需先離開管制區，請確認入境資格並預留再次安檢的時間。"
+      "note": "轉機旅客須先入境、通關，並預留重新安檢的時間。"
     },
     {
       "code": "FRA",
@@ -6423,7 +6551,33 @@ const cardLoungeGuide = {
           "rule": "最多停留 3 小時。限國際線。未滿 2 歲免費。"
         }
       },
-      "features": "餐飲、安靜區"
+      "features": "餐飲、安靜區、躺椅（視空位提供）"
+    },
+    {
+      "code": "FRA",
+      "terminal": "T3",
+      "name": "Air France Lounge",
+      "place": "安檢後申根出境區 5 樓，依貴賓室指標前進",
+      "hours": "05:30–20:30",
+      "methods": {
+        "pp": {
+          "source": "pp.FRA.fra",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.FRA.fra",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "features": "Wi-Fi、工作區、休息區",
+      "sources": [
+        "fra.af"
+      ],
+      "aliases": [
+        "法航",
+        "法國航空"
+      ],
+      "warning": "PP 與 Mastercard 均列 05:00–20:00，法航公布 05:30 開館。建議於 05:30–20:00 之間使用。"
     },
     {
       "code": "MUC",
@@ -6441,13 +6595,13 @@ const cardLoungeGuide = {
           "rule": "限預定起飛前 3 小時內入場。未滿 2 歲免費。"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi、兒童遊戲區、躺椅（視空位提供）"
     },
     {
       "code": "ZRH",
       "terminal": "主航廈",
-      "name": "Aspire Lounge",
-      "place": "非申根 E 登機區安檢後，從 2 樓上至 3 樓，位於 E52 上方",
+      "name": "Aspire Lounge · E 登機區",
+      "place": "非申根區，從出境層上至 3 樓，位於 E52 登機門上方",
       "hours": "06:00–21:00",
       "methods": {
         "pp": {
@@ -6456,7 +6610,7 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.ZRH0",
-          "rule": "限非申根航班，有服裝規定，未滿 6 歲免費。"
+          "rule": "限非申根航班，有服裝規定，未滿 6 歲免費。免費 Wi-Fi 限 60 分鐘。"
         },
         "dc": {
           "source": "diners.ZRH1"
@@ -6465,10 +6619,28 @@ const cardLoungeGuide = {
       "features": "點心飲料、Wi-Fi"
     },
     {
+      "code": "ZRH",
+      "terminal": "主航廈",
+      "name": "Aspire Lounge · Airside Centre",
+      "place": "從 Check-in 1 或 2 通過安檢後左轉往 B 登機區，位於 Airside Centre 3 樓",
+      "hours": "05:15–21:00",
+      "methods": {
+        "pp": {
+          "source": "pp.ZRH.zra",
+          "rule": "未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.ZRH.zra",
+          "rule": "未滿 2 歲免費。免費 Wi-Fi 限 60 分鐘。"
+        }
+      },
+      "warning": "僅供從蘇黎世出發的旅客使用，轉機旅客無法入場。"
+    },
+    {
       "code": "VIE",
       "terminal": "T1",
       "name": "Vienna Lounge",
-      "place": "安檢後、證照查驗前 2 樓，供 C、D 登機區旅客使用",
+      "place": "C、D 登機區，安檢後、證照查驗前 2 樓",
       "hours": "04:30–22:00",
       "methods": {
         "pp": {
@@ -6483,14 +6655,35 @@ const cardLoungeGuide = {
           "source": "diners.VIE7"
         }
       },
-      "features": "點心飲料、Wi-Fi",
-      "note": "申根、非申根及轉機旅客均可。F、G 登機區旅客須預留搭乘接駁車的時間。"
+      "features": "餐飲、Wi-Fi、安靜區、兒童遊戲區、祈禱室",
+      "note": "申根、非申根及轉機旅客均可使用。往 F、G 登機區須預留接駁車程及通關時間。",
+      "sources": [
+        "vie.t1"
+      ]
+    },
+    {
+      "code": "VIE",
+      "terminal": "T3",
+      "name": "SKY Lounge",
+      "place": "F、G 登機區，安檢後左轉上 2 樓，再右轉循 Lounges 指標，位於護照查驗前",
+      "hours": "04:30–23:00",
+      "methods": {
+        "pp": {
+          "source": "pp.VIE.sky",
+          "rule": "最多停留 3 小時。未滿 4 歲免費。"
+        },
+        "mc": {
+          "source": "mc.VIE.sky",
+          "rule": "最多停留 3 小時。未滿 4 歲免費。"
+        }
+      },
+      "note": "申根、非申根及轉機旅客均可使用。前往非申根登機門須預留通關時間。"
     },
     {
       "code": "FCO",
       "terminal": "T3",
       "name": "Plaza Premium Lounge",
-      "place": "出境安檢後 E 區上層",
+      "place": "非申根出境區，護照查驗後往 E 區上層",
       "hours": "05:00–22:30",
       "methods": {
         "pp": {
@@ -6499,20 +6692,43 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.FCO0",
-          "rule": "最多停留 2 小時。限非申根航班。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。週六晚間請以現場營業時間為準。"
+          "rule": "最多停留 2 小時。限非申根航班。本人及同行者均須出示已確認的當日登機證。未滿 2 歲免費。淋浴另收費。"
         },
         "vca": {
           "source": "ca.FCO",
           "rule": "限非申根航班。"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "sources": [
+        "fco.t3"
+      ]
+    },
+    {
+      "code": "FCO",
+      "terminal": "T1",
+      "name": "Plaza Premium Lounge",
+      "place": "安檢後申根出境區夾層",
+      "hours": "04:30–21:30",
+      "methods": {
+        "pp": {
+          "source": "pp.FCO.rom",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.FCO.rom",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。淋浴另收費。"
+        }
+      },
+      "aliases": [
+        "環亞"
+      ]
     },
     {
       "code": "MXP",
       "terminal": "T1",
       "name": "Pergolesi Classic Lounge",
-      "place": "非申根出發區中央衛星廳，近 B 登機區",
+      "place": "非申根出境區，護照查驗後往 B71–B83 登機門方向上至 2 樓",
       "hours": "06:00–22:00",
       "methods": {
         "pp": {
@@ -6527,7 +6743,10 @@ const cardLoungeGuide = {
           "source": "diners.MILP"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "features": "點心飲料、Wi-Fi",
+      "sources": [
+        "mxp.t1"
+      ]
     },
     {
       "code": "MAD",
@@ -6542,16 +6761,37 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.MAD1",
-          "rule": "限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。"
+          "rule": "限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。5 歲以下免費。"
         }
       },
       "features": "點心飲料、Wi-Fi"
     },
     {
+      "code": "MAD",
+      "terminal": "T4S",
+      "name": "Neptuno Lounge",
+      "place": "非申根出境區，衛星航廈 2 樓黃色區域，玻璃門入口",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.MAD.mad",
+          "rule": "最多停留 3 小時。限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。未滿 5 歲免費。"
+        },
+        "mc": {
+          "source": "mc.MAD.mad",
+          "rule": "限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。5 歲以下免費。"
+        }
+      },
+      "aliases": [
+        "T4 Satellite",
+        "Neptuno VIP Lounge"
+      ]
+    },
+    {
       "code": "BCN",
       "terminal": "T1",
       "name": "Sala VIP Pau Casals",
-      "place": "安檢後下樓至 Sky Center 右轉，依 VIP 指標上樓",
+      "place": "申根及國內線，安檢後下樓至 Sky Center 右轉，依 VIP 指標上樓",
       "hours": "04:30 起，關門時間依入場方案",
       "methods": {
         "pp": {
@@ -6561,7 +6801,7 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.BCN0",
-          "rule": "限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。",
+          "rule": "限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。5 歲以下免費。",
           "window": "04:30 至末班機"
         },
         "dc": {
@@ -6569,14 +6809,13 @@ const cardLoungeGuide = {
           "rule": "入場時段請查 Diners Club Travel Tools。"
         }
       },
-      "features": "點心飲料、Wi-Fi",
-      "warning": "限 T1 申根及國內線航班。"
+      "features": "點心飲料、Wi-Fi"
     },
     {
       "code": "BCN",
       "terminal": "T1",
-      "name": "Sala VIP Miro",
-      "place": "安檢與證照查驗後往 D 區，從 Burger King 前樓梯或電梯下樓",
+      "name": "Sala VIP Miró",
+      "place": "限 T1 非申根洲際航班，安檢及證照查驗後左轉往 D 區，從 Burger King 前下樓",
       "hours": "06:00–21:00",
       "methods": {
         "pp": {
@@ -6585,17 +6824,20 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.BCN10",
-          "rule": "限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。"
+          "rule": "限起飛前 3 小時內入場，轉機旅客可提早至 4 小時。每人限攜伴 1 人，須出示同名當日登機證。未滿 18 歲須由成人陪同。5 歲以下免費。"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "限 T1 非申根洲際航班。"
+      "aliases": [
+        "Miro",
+        "Joan Miro"
+      ]
     },
     {
       "code": "LIS",
       "terminal": "T1",
       "name": "ANA Lounge",
-      "place": "安檢後、護照查驗前 6 樓，近 22 號登機門",
+      "place": "安檢後、護照查驗前，Praça Lisboa 上方 6 樓，近 22 號登機門",
       "hours": "04:00–23:00",
       "methods": {
         "pp": {
@@ -6604,20 +6846,20 @@ const cardLoungeGuide = {
         },
         "mc": {
           "source": "mc.LIS0",
-          "rule": "最多停留 3 小時。請穿著整齊休閒服裝。未滿 2 歲免費。"
+          "rule": "最多停留 3 小時。06:00–16:00 可能因客滿限制入場。每位成人限 3 杯酒精飲料。淋浴另收費。有服裝規定，未滿 2 歲免費。"
         },
         "dc": {
           "source": "diners.LIS6"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "note": "申根及非申根旅客均可。"
+      "note": "申根、非申根旅客均可使用。前往非申根登機門須預留通關時間。"
     },
     {
       "code": "ATH",
       "terminal": "A 廳",
       "name": "Skyserv Aristotle Onassis Lounge",
-      "place": "非申根出境安檢後 2 樓，經免稅店往 A7 登機門",
+      "place": "非申根國際線，安檢與護照查驗後 2 樓，經免稅店往 A7 登機門",
       "hours": "05:00–22:00",
       "methods": {
         "pp": {
@@ -6633,7 +6875,24 @@ const cardLoungeGuide = {
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "warning": "限非申根國際線。B 廳及衛星航廈出發旅客無法使用。"
+      "warning": "B 廳及衛星航廈出發旅客無法使用。"
+    },
+    {
+      "code": "ATH",
+      "terminal": "B 廳",
+      "name": "Goldair Handling Lounge Intra",
+      "place": "申根航班，安檢後 1 樓，B13 登機門對面",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.ATH.ath",
+          "rule": "最多停留 3 小時。所有旅客均須持登機證。兒童須由成人陪同，未滿 6 歲免費。"
+        },
+        "mc": {
+          "source": "mc.ATH.ath",
+          "rule": "最多停留 3 小時。所有旅客均須持登機證。兒童須由成人陪同，未滿 6 歲免費。"
+        }
+      }
     },
     {
       "code": "BUD",
@@ -6660,7 +6919,7 @@ const cardLoungeGuide = {
       "code": "CPH",
       "terminal": "T3",
       "name": "Pearl Lounge",
-      "place": "非申根 C 指廊，近 C26 登機門",
+      "place": "通過護照查驗後，非申根 C 指廊 C26 登機門旁",
       "hours": "07:30–20:00",
       "methods": {
         "pp": {
@@ -6674,6 +6933,31 @@ const cardLoungeGuide = {
       },
       "features": "點心飲料、Wi-Fi",
       "note": "12:00–16:00 可能因客滿限制入場。"
+    },
+    {
+      "code": "CPH",
+      "terminal": "T2",
+      "name": "Carlsberg Aviator Lounge",
+      "place": "安檢後右轉，位於 A 與 B 指廊之間",
+      "hours": "週六 05:00–20:00，其餘每日 05:00–20:30",
+      "methods": {
+        "pp": {
+          "source": "pp.CPH.cph",
+          "rule": "最多停留 3 小時。視現場空位受理，未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.CPH.cph",
+          "rule": "最多停留 3 小時。視現場空位受理，未滿 2 歲免費。"
+        }
+      },
+      "timeZone": "Europe/Copenhagen",
+      "specialHours": {
+        "2026-12-24": "05:00–15:30",
+        "2026-12-25": "08:00–18:30",
+        "2026-12-26": "05:00–20:30",
+        "2026-12-31": "05:00–18:00",
+        "2027-01-01": "08:00–20:30"
+      }
     },
     {
       "code": "HEL",
@@ -6706,7 +6990,7 @@ const cardLoungeGuide = {
       "code": "HEL",
       "terminal": "主航廈",
       "name": "Plaza Premium Lounge Lumi",
-      "place": "非申根出境區，近 40 號登機門",
+      "place": "非申根出境區夾層，34 與 40 號登機門之間，靠近 40 號",
       "hours": "週一至六 06:00–00:00，週日 10:00–00:00",
       "methods": {
         "pp": {
@@ -6721,7 +7005,7 @@ const cardLoungeGuide = {
           "source": "diners.HEL7"
         }
       },
-      "features": "點心飲料、Wi-Fi",
+      "features": "點心飲料、Wi-Fi、兒童遊戲區、付費淋浴",
       "aliases": [
         "環亞",
         "環亞機場貴賓室"
@@ -6730,7 +7014,69 @@ const cardLoungeGuide = {
         "ax.lumi",
         "ax.helHours"
       ],
-      "note": "使用 Priority Pass 請至 Lumi，與隔壁的美運合作館分開受理。"
+      "note": "持 Priority Pass 請至 Lumi，與隔壁的美運合作館分開受理。"
+    },
+    {
+      "code": "HEL",
+      "terminal": "主航廈",
+      "name": "Aspire Lounge by Gate 27",
+      "place": "申根區 27 號登機門旁上至 2 樓，輪椅旅客可搭 26 號旁的電梯",
+      "hours": "05:00–21:00",
+      "methods": {
+        "pp": {
+          "source": "pp.HEL.hels",
+          "rule": "限預定起飛前 3 小時內，依空位受理。請穿著整齊休閒服裝。兒童須由成人陪同，未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.HEL.hels",
+          "rule": "限預定起飛前 3 小時內，依空位受理。請穿著整齊休閒服裝。兒童須由成人陪同，未滿 2 歲免費。"
+        }
+      },
+      "note": "從赫爾辛基出發的非申根旅客可在護照查驗前使用，往登機門請另留約 15 分鐘。非申根轉機旅客不適用。"
+    },
+    {
+      "code": "ARN",
+      "terminal": "T5",
+      "name": "Aspire Lounge · 申根區",
+      "place": "安檢後 1 樓，E 指廊 E1 登機門附近",
+      "hours": "04:30–20:00",
+      "methods": {
+        "pp": {
+          "source": "pp.ARN.arne",
+          "rule": "最多停留 3 小時。限預定起飛前 3 小時內入場。請穿著整齊休閒服裝，未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.ARN.arne",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝，未滿 2 歲免費。"
+        }
+      },
+      "sources": [
+        "arn.t5"
+      ],
+      "features": "兒童遊戲區、祈禱室、付費淋浴"
+    },
+    {
+      "code": "ARN",
+      "terminal": "T5",
+      "name": "Aspire Lounge · 非申根區",
+      "place": "通過護照查驗後上樓，位於 F 指廊旁 1 樓",
+      "hours": "06:00–20:00",
+      "methods": {
+        "pp": {
+          "source": "pp.ARN.arnf",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝，未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.ARN.arnf",
+          "rule": "限預定起飛前 3 小時內入場。請穿著整齊休閒服裝，未滿 2 歲免費。"
+        }
+      },
+      "sources": [
+        "arn.t5",
+        "arn.aspire"
+      ],
+      "features": "安靜區、祈禱室、付費淋浴",
+      "note": "部分航班另有延長服務，20:00 後請先向館方確認。"
     },
     {
       "code": "HNL",

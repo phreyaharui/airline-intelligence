@@ -199,6 +199,7 @@ upgrade.plusgrade.com
 upgradedpoints.com
 us.aircalin.com
 us.airtahitinui.com
+viennaairport.com
 visaairportcompanion.ca
 visitusa.org.au
 voyager.flysaa.com
@@ -243,10 +244,12 @@ www.americanexpress.com
 www.ana.co.jp
 www.aomori-airport.co.jp
 www.arabnews.com
+www.aspirelounges.com
 www.australianfrequentflyer.com.au
 www.austrian.com
 www.austrianairlines.ag
 www.avianca.com
+www.avinor.no
 www.baggage-allowance.info
 www.bahrainairport.bh
 www.bambooairways.com
@@ -266,6 +269,7 @@ www.changiairport.com
 www.china-airlines.com
 www.condor.com
 www.copaair.com
+www.cph.dk
 www.croatiaairlines.com
 www.csair.com
 www.csf.com.tw
@@ -308,6 +312,7 @@ www.flytap.com
 www.frankfurt-airport.com
 www.fukuoka-airport.jp
 www.garuda-indonesia.com
+www.gatwickairport.com
 www.goindigo.in
 www.greaterbay-airlines.com
 www.guamairport.com
@@ -368,9 +373,11 @@ www.mea.com.lb
 www.meag.com.lb
 www.mek.oszk.hu
 www.melbourneairport.com.au
+www.milanairports-shop.com
 www.miles-and-more.com
 www.miyazaki-airport.co.jp
 www.mtfuji-shizuokaairport.jp
+www.munich-airport.com
 www.naha-airport.co.jp
 www.narita-airport.jp
 www.nerdwallet.com
@@ -407,6 +414,7 @@ www.samasamahotels.com
 www.sasgroup.net
 www.saudia.com
 www.saudiairlines.co.id
+www.schiphol.nl
 www.sda.cn
 www.sendai-airport.co.jp
 www.shenzhenair.com
@@ -420,6 +428,7 @@ www.srilankan.com
 www.starflyer.jp
 www.starlux-airlines.com
 www.sunphuquocairways.com
+www.swedavia.com
 www.swiss.com
 www.swissport.com
 www.sydneyairport.com.au

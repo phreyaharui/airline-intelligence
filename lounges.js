@@ -2678,6 +2678,118 @@ const loungeGuide = {
   [
    "長榮鑽石卡與聯名卡入場規定（註 2）",
    "https://www.evaair.com/zh-tw/infinity-mileagelands/member-special-offers/co-brand-cards/2021-01-01-americanexpress-promotion-card.html"
+  ],
+  [
+   "史基浦機場位置",
+   "https://www.schiphol.nl/en/services/schiphol-lounges/"
+  ],
+  [
+   "米蘭機場貴賓室",
+   "https://www.milanairports-shop.com/en/vip-lounge"
+  ],
+  [
+   "維也納機場館別與接駁",
+   "https://viennaairport.com/en/passengers/airport/lounges/vienna_lounge"
+  ],
+  [
+   "蓋威克機場位置與時間",
+   "https://www.gatwickairport.com/premium-services/lounge-airport/lounge-no1.html"
+  ],
+  [
+   "阿蘭達機場位置與時間",
+   "https://www.swedavia.com/arlanda/service"
+  ],
+  [
+   "維珍航空 No1 Lounge 入場規則",
+   "https://flywith.virginatlantic.com/us/en/upper-class-cabin-and-seats/clubhouse-airport-lounge/london-heathrow-clubhouse/number-1-lounge.html"
+  ],
+  [
+   "紐航與維珍航空合作條件",
+   "https://www.airnewzealand.com/co-operation-partners-virgin-atlantic-airways"
+  ],
+  [
+   "法航 T2E · K 登機廳 位置與時間",
+   "https://wwws.airfrance.us/information/prepare/salons/cdg2ek"
+  ],
+  [
+   "法航 T2E · L 登機廳 位置與時間",
+   "https://wwws.airfrance.us/information/prepare/salons/cdg2el"
+  ],
+  [
+   "法航 T2E · M 登機廳 位置與時間",
+   "https://wwws.airfrance.us/information/prepare/salons/cdg2em"
+  ],
+  [
+   "法航 T2F 位置與時間",
+   "https://wwws.airfrance.us/information/prepare/salons/cdg2f"
+  ],
+  [
+   "法航 T2G 位置與時間",
+   "https://wwws.airfrance.us/information/prepare/salons/cdg2g"
+  ],
+  [
+   "法航 T3 · 申根區 5 樓 位置與時間",
+   "https://wwws.airfrance.us/information/prepare/salons/fra"
+  ],
+  [
+   "天合聯盟 · Crown Lounge 25",
+   "https://www.skyteamlounges.com/lounge/ams-klm-crown-lounge-25-schengen"
+  ],
+  [
+   "英航希斯洛 T5 各館位置與時間",
+   "https://www.britishairways.com/content/en/information/airport-information/london-heathrow-airport/heathrow-t5"
+  ],
+  [
+   "維珍希斯洛出發館",
+   "https://www.virginatlantic.com/en-us/experience/upper-class/clubhouse-airport-lounges/london-heathrow-clubhouse"
+  ],
+  [
+   "維珍抵達館資格與營業時間",
+   "https://www.virginatlantic.com/experience/upper-class/clubhouse-airport-lounges/london-heathrow-clubhouse/revivals-lounge-at-london-heathrow"
+  ],
+  [
+   "北歐航空各館位置",
+   "https://www.flysas.com/se-en/travel-info/at-the-airport/lounges"
+  ],
+  [
+   "哥本哈根機場位置",
+   "https://www.cph.dk/en/practical/workspaces-og-lounges/sas-lounge"
+  ],
+  [
+   "奧斯陸機場位置",
+   "https://www.avinor.no/en/airport/oslo/info/lounge/"
+  ],
+  [
+   "阿蘭達機場 F26 館",
+   "https://www.swedavia.com/arlanda/service/sas-lounge-by-mastercard"
+  ],
+  [
+   "漢莎頭等貴賓室位置",
+   "https://www.lufthansa.com/pt/en/first-class-lounges"
+  ],
+  [
+   "法蘭克福機場 A 區位置與時間",
+   "https://www.frankfurt-airport.com/en/locations/l/lufthansa-business-lounge/lh-business-lounge-5.html"
+  ],
+  [
+   "法蘭克福機場 B 區位置與時間",
+   "https://www.frankfurt-airport.com/en/locations/l/lufthansa-business-lounge/lh-business-lounge.html"
+  ],
+  [
+   "慕尼黑機場漢莎貴賓室",
+   "https://www.munich-airport.com/lh-lounge-521172"
+  ],
+  [
+   "法蘭克福機場 A 區位置與時間",
+   "https://www.frankfurt-airport.com/en/locations/l/lufthansa-senator-lounge/lh-senator-4.html"
+  ],
+  [
+   "法蘭克福機場 B 區位置與時間",
+   "https://www.frankfurt-airport.com/en/locations/l/lufthansa-senator-lounge/lh-senator.html"
+  ],
+  [
+   "法蘭克福機場 Z 區位置與時間",
+   "https://www.frankfurt-airport.com/en/locations/l/lufthansa-senator-lounge/lh-senator-3.html"
   ]
  ],
  "records": {
@@ -2993,7 +3105,7 @@ const loungeGuide = {
     },
     {
      "code": "LHR",
-     "area": "T2 · 出境安檢後 B 區",
+     "area": "T2B · 1 樓 B46 對面入口上樓",
      "name": "United Club",
      "kind": "自營",
      "access": "持當日合格登機證，按下列資格入場。",
@@ -3023,7 +3135,8 @@ const loungeGuide = {
      "links": [
       11,
       1,
-      8
+      8,
+      43
      ]
     },
     {
@@ -4420,7 +4533,7 @@ const loungeGuide = {
     },
     {
      "code": "AMS",
-     "area": "D、E 登機區之間",
+     "area": "非申根區，D、E 指廊之間搭電梯至 3 樓",
      "name": "Aspire Lounge 41",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4428,12 +4541,14 @@ const loungeGuide = {
      "links": [
       43,
       30,
-      31
-     ]
+      31,
+      615
+     ],
+     "note": "未滿 18 歲須由成人陪同。"
     },
     {
      "code": "MUC",
-     "area": "T2 · H、L 登機區",
+     "area": "T2 主樓 5 樓 H24 對面，或衛星航廈 5 樓 L11 對面",
      "name": "Lufthansa Business Lounge",
      "kind": "夥伴",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4442,11 +4557,12 @@ const loungeGuide = {
       43,
       30,
       31
-     ]
+     ],
+     "note": "未滿 18 歲須由父母或法定監護人陪同。"
     },
     {
      "code": "LHR",
-     "area": "T2 · 5 樓安檢後右轉",
+     "area": "T2 · 5 樓，通過安檢後右轉",
      "name": "Lufthansa Lounge",
      "kind": "夥伴",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4455,11 +4571,12 @@ const loungeGuide = {
       43,
       30,
       31
-     ]
+     ],
+     "note": "05:00–22:00。未滿 18 歲須由成人陪同。"
     },
     {
      "code": "LHR",
-     "area": "T2 · B 區 1 樓",
+     "area": "T2B · 1 樓 B46 對面入口上樓",
      "name": "United Club",
      "kind": "夥伴",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4468,11 +4585,12 @@ const loungeGuide = {
       43,
       30,
       31
-     ]
+     ],
+     "note": "05:00–22:00。未滿 18 歲須由成人陪同。"
     },
     {
      "code": "LHR",
-     "area": "T2 · B 區 1 樓",
+     "area": "T2B · 1 樓 B36 登機門旁",
      "name": "SilverKris Lounge",
      "kind": "夥伴",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4481,11 +4599,12 @@ const loungeGuide = {
       43,
       30,
       31
-     ]
+     ],
+     "note": "05:30–22:00。未滿 18 歲須由成人陪同。"
     },
     {
      "code": "MXP",
-     "area": "T1 · 國際出境區",
+     "area": "T1 · 護照查驗後往 B50–B59 方向，上至 2 樓",
      "name": "Montale Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4493,28 +4612,32 @@ const loungeGuide = {
      "links": [
       43,
       30,
-      31
-     ]
+      31,
+      616
+     ],
+     "note": "12 歲以下須由成人陪同。"
     },
     {
      "code": "MXP",
-     "area": "T1 · 國際出境區",
-     "name": "Pergolesi Lounge",
+     "area": "T1 · 護照查驗後往 B71–B83 方向，上至 2 樓",
+     "name": "Pergolesi Classic Lounge",
      "kind": "合約",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
      "guest": "依長榮當站安排",
      "links": [
       43,
       30,
-      31
-     ]
+      31,
+      616
+     ],
+     "note": "12 歲以下須由成人陪同。"
     },
     {
      "code": "CDG",
-     "area": "T1 · 非申根出境區",
+     "area": "T1 · 非申根區，安檢後往免稅區右轉，沿商店走到底搭電梯上樓",
      "name": "Star Alliance Lounge",
      "kind": "聯盟",
-     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
+     "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。18 歲以下須由成人陪同。",
      "guest": "依長榮當站安排",
      "note": "長榮金卡、鑽石卡均限 1 位同班機旅客，孩童占名額。",
      "links": [
@@ -4525,7 +4648,7 @@ const loungeGuide = {
     },
     {
      "code": "VIE",
-     "area": "T3 · F 區 2 樓",
+     "area": "T3 · 非申根 G 區 3 樓，奧航服務中心對面",
      "name": "Austrian Lounges Non-Schengen",
      "kind": "夥伴",
      "access": "長榮公布的指定館，請依報到時核發的邀請或登機證指示入場。",
@@ -4533,8 +4656,10 @@ const loungeGuide = {
      "links": [
       43,
       30,
-      31
-     ]
+      31,
+      337
+     ],
+     "note": "南航廈施工期間，請從 G 登機區直接進入。05:30–23:00。"
     },
     {
      "code": "HND",
@@ -4548,6 +4673,36 @@ const loungeGuide = {
       512
      ],
      "note": "館方規定每次最多使用 3 小時。僅列持航空公司使用券的入場方式。"
+    },
+    {
+     "code": "VIE",
+     "name": "Vienna Lounge",
+     "area": "T1 · C、D 登機區，安檢後、證照查驗前 2 樓",
+     "kind": "夥伴",
+     "access": "須依長榮報到時指定的館別入場。",
+     "guest": "依長榮當站安排",
+     "note": "前往 G 登機區請預留搭接駁車及護照查驗時間。",
+     "links": [
+      43,
+      617,
+      30,
+      31
+     ]
+    },
+    {
+     "code": "VIE",
+     "name": "Austrian Lounges Schengen",
+     "area": "T3 · 申根 F 區 2 樓，護照查驗前",
+     "kind": "夥伴",
+     "access": "須依長榮報到時指定的館別入場。",
+     "guest": "依長榮當站安排",
+     "note": "前往 G 登機區請預留護照查驗時間。",
+     "links": [
+      43,
+      337,
+      30,
+      31
+     ]
     }
    ]
   },
@@ -6424,7 +6579,7 @@ const loungeGuide = {
     },
     {
      "code": "LHR",
-     "area": "T2B · 出境層",
+     "area": "T2B · 1 樓 B36 登機門旁",
      "name": "SilverKris Lounge",
      "kind": "自營",
      "access": "搭乘新航自營航班，依當日艙等或會籍分區。",
@@ -6445,7 +6600,8 @@ const loungeGuide = {
      ],
      "links": [
       101,
-      103
+      103,
+      43
      ]
     },
     {
@@ -6629,26 +6785,28 @@ const loungeGuide = {
     },
     {
      "code": "AMS",
-     "area": "E 登機區 · Lounge 2 頂樓",
+     "area": "出發大廳 2 · E 指廊旁 3 樓，循 Lounge 41 指標",
      "name": "Swissport Aspire Lounge 41",
      "kind": "合約",
      "access": "限搭乘新航出發的商務艙旅客、PPS Club 或 KrisFlyer 菁英金卡會員。",
      "guest": "單憑商務艙機票限本人。符合該館資格的 PPS Club、KrisFlyer 菁英金卡會員可帶 1 位同班機旅客。",
      "links": [
       473,
-      476
+      476,
+      615
      ]
     },
     {
      "code": "AMS",
-     "area": "E 登機區旁 Holland Boulevard",
-     "name": "Privium Lounge",
+     "area": "E 指廊旁的 Holland Boulevard，Dutch Bar & Kitchen 後方",
+     "name": "Privium ClubLounge West",
      "kind": "合約",
      "access": "限符合資格的 PPS Club 會員。",
      "guest": "可帶 1 位同班機旅客。",
      "links": [
       473,
-      476
+      476,
+      615
      ]
     },
     {
@@ -7131,14 +7289,15 @@ const loungeGuide = {
     },
     {
      "code": "LGW",
-     "area": "北航廈出境層",
+     "area": "北航廈 · 安檢後循 Airport Lounges 指標，穿過雙扇玻璃門後直行",
      "name": "No1 Lounge",
      "kind": "合約",
      "access": "搭乘新航自營航班出發，依當日登機證或報到櫃檯指定入場。他航執飛的共掛航班依承運人規定。",
      "guest": "單憑商務艙機票限本人。符合該館資格的 PPS Club、KrisFlyer 菁英金卡會員可帶 1 位同班機旅客。",
      "links": [
       473,
-      476
+      476,
+      618
      ]
     },
     {
@@ -7215,14 +7374,15 @@ const loungeGuide = {
     },
     {
      "code": "MXP",
-     "area": "T1 · 非申根區北側衛星廊 B",
+     "area": "T1 · 非申根區，往 B50–B59 登機門方向",
      "name": "Montale Lounge",
      "kind": "合約",
      "access": "搭乘新航自營航班出發，依當日登機證或報到櫃檯指定入場。他航執飛的共掛航班依承運人規定。",
      "guest": "單憑商務艙機票限本人。符合該館資格的 PPS Club、KrisFlyer 菁英金卡會員可帶 1 位同班機旅客。",
      "links": [
       473,
-      476
+      476,
+      616
      ]
     },
     {
@@ -9188,12 +9348,13 @@ const loungeGuide = {
      "code": "LHR",
      "name": "SilverKris Lounge 頭等艙區",
      "kind": "夥伴",
-     "area": "T2B · 國際線出境區",
+     "area": "T2B · 1 樓 B36 登機門旁",
      "access": "搭乘全日空自營國際線由本站出發，以下按入場資格分列。",
      "guest": "依入場資格。",
      "links": [
       560,
-      101
+      101,
+      43
      ],
      "rules": [
       [
@@ -9206,12 +9367,13 @@ const loungeGuide = {
      "code": "LHR",
      "name": "SilverKris Lounge 商務艙區",
      "kind": "夥伴",
-     "area": "T2B · 國際線出境區",
+     "area": "T2B · 1 樓 B36 登機門旁",
      "access": "搭乘全日空自營國際線由本站出發，以下按入場資格分列。",
      "guest": "依入場資格。",
      "links": [
       560,
-      101
+      101,
+      43
      ],
      "rules": [
       [
@@ -9236,12 +9398,13 @@ const loungeGuide = {
      "code": "LHR",
      "name": "United Club",
      "kind": "夥伴",
-     "area": "T2 · 出境安檢後 B 區",
+     "area": "T2B · 1 樓 B46 對面入口上樓",
      "access": "搭乘全日空自營國際線由本站出發，以下按入場資格分列。",
      "guest": "依入場資格。",
      "links": [
       560,
-      11
+      11,
+      43
      ],
      "rules": [
       [
@@ -9323,11 +9486,12 @@ const loungeGuide = {
      "code": "VIE",
      "name": "Austrian Lounge",
      "kind": "夥伴",
-     "area": "國際線出境區",
+     "area": "T3 · 非申根 G 區 3 樓，奧航服務中心對面",
      "access": "搭乘全日空自營國際線由本站出發，以下按入場資格分列。",
      "guest": "依入場資格。",
      "links": [
-      563
+      563,
+      337
      ],
      "rules": [
       [
@@ -9342,18 +9506,20 @@ const loungeGuide = {
        "ANA 鑽石、白金、Super Flyers 或星空聯盟金卡",
        "可帶 1 位同班機旅客"
       ]
-     ]
+     ],
+     "note": "南航廈施工期間從 G 登機區進入，05:30–23:00。"
     },
     {
      "code": "MXP",
      "name": "Gae Aulenti Premium Lounge",
      "kind": "合約",
-     "area": "B50 至 B58 登機門附近",
+     "area": "T1 · 非申根區，往 B50–B59 登機門方向",
      "access": "搭乘全日空自營國際線由本站出發，以下按入場資格分列。",
      "guest": "依入場資格。",
      "links": [
       564,
-      286
+      286,
+      616
      ],
      "rules": [
       [
@@ -9370,12 +9536,13 @@ const loungeGuide = {
      "code": "MXP",
      "name": "Pergolesi Classic Lounge",
      "kind": "合約",
-     "area": "T1 · 國際線出境區",
+     "area": "T1 · 非申根區，往 B71–B83 方向上至 2 樓",
      "access": "搭乘全日空自營國際線由本站出發，以下按入場資格分列。",
      "guest": "依入場資格。",
      "links": [
       564,
-      43
+      43,
+      616
      ],
      "rules": [
       [
@@ -9490,11 +9657,12 @@ const loungeGuide = {
      "code": "ARN",
      "name": "Aspire Lounge",
      "kind": "合約",
-     "area": "國際線出境區",
+     "area": "T5 · 非申根 F 指廊，通過護照查驗後上樓",
      "access": "搭乘全日空自營國際線由本站出發，以下按入場資格分列。",
      "guest": "依入場資格。",
      "links": [
-      567
+      567,
+      619
      ],
      "rules": [
       [
@@ -11589,29 +11757,26 @@ const loungeGuide = {
     },
     {
      "code": "LHR",
-     "area": "倫敦希斯洛機場",
-     "name": "Club Aspire",
+     "area": "T3 · 安檢後往 10 號登機門，循 Lounge F 指標，05:00–22:00",
+     "name": "No1 Lounge Heathrow",
      "kind": "夥伴",
-     "access": "限紐航開票的合格出發航班，起飛前 3 小時內使用。兒童計入攜伴名額，Koru Silver 使用券與 Koru Club 額外攜伴加購不適用。",
+     "access": "Koru Gold、Platinum、Black 會員從倫敦搭乘維珍航空執飛的指定航班。可攜 1 位同班機旅客，須一同入場。",
      "guest": "依票種和會籍",
      "links": [
-      156
+      621,
+      620
      ],
      "rules": [
       [
-       "商務艙機票",
-       "限本人"
+       "前往舊金山",
+       "須為 NZ 班號"
       ],
       [
-       "Koru Gold、Platinum、Black",
-       "1 位同班機旅客"
-      ],
-      [
-       "Koru Club 及各類 Nominee",
-       "此項合作禮遇不適用"
+       "前往洛杉磯",
+       "須由紐航開票，並銜接紐航自營航班，可持 VS 班號"
       ]
      ],
-     "note": "限維珍航空執飛。飛舊金山須為 NZ 班號，飛洛杉磯須由紐航開票。"
+     "note": "Koru Club 不適用。搭乘維珍航空執飛的航班無法憑此使用星盟貴賓室。"
     },
     {
      "code": "NOU",
@@ -13599,7 +13764,7 @@ const loungeGuide = {
     },
     {
      "code": "LHR",
-     "area": "5 號登機門旁",
+     "area": "T4 · 5 號登機門旁",
      "name": "Gulf Air Lounge",
      "kind": "夥伴",
      "access": "EY068 的 The Residence 及頭等艙旅客，或 EY062、064、066 享入場權益的旅客。",
@@ -13612,7 +13777,7 @@ const loungeGuide = {
     },
     {
      "code": "LHR",
-     "area": "10 號登機門旁",
+     "area": "T4 · 10 號登機門旁",
      "name": "Plaza Premium Lounge",
      "kind": "合約",
      "access": "EY068 商務艙及符合資格的 Etihad Guest 會員。",
@@ -15471,13 +15636,14 @@ const loungeGuide = {
     },
     {
      "code": "MXP",
-     "area": "B50 至 B58 附近",
+     "area": "T1 · 非申根區，往 B50–B59 登機門方向",
      "name": "Gae Aulenti Premium Lounge",
      "kind": "合約",
      "access": "海航公布的出境合作館。須依當班報到櫃檯核發的邀請入場，服務時間配合航班作業。",
      "guest": "以該站邀請為準，金鵬會員一般攜伴名額不直接套用。",
      "links": [
-      286
+      286,
+      616
      ]
     },
     {
@@ -15488,7 +15654,8 @@ const loungeGuide = {
      "access": "海航公布的出境合作館。須依當班報到櫃檯核發的邀請入場，服務時間配合航班作業。",
      "guest": "以該站邀請為準，金鵬會員一般攜伴名額不直接套用。",
      "links": [
-      286
+      286,
+      617
      ]
     },
     {
@@ -16526,7 +16693,7 @@ const loungeGuide = {
     },
     {
      "code": "CDG",
-     "area": "",
+     "area": "巴黎戴高樂機場 · La Première 專屬接待區",
      "name": "La Première Lounge",
      "kind": "自營",
      "access": "搭乘法航 La Première 頭等艙。",
@@ -16534,6 +16701,181 @@ const loungeGuide = {
      "links": [
       311
      ]
+    },
+    {
+     "code": "CDG",
+     "area": "T2E · K 登機廳，05:30–23:30",
+     "name": "Air France Lounge · T2E K",
+     "kind": "自營",
+     "access": "限出發航廈，請依登機證上的登機廳選館。受邀旅客須搭乘法航、荷航或天合聯盟航班，與會員一同報到，視現場空位入場。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue Ultimate",
+       "最多 8 人"
+      ],
+      [
+       "Flying Blue 白金卡",
+       "1 人及未滿 18 歲子女"
+      ],
+      [
+       "Flying Blue 金卡",
+       "1 人"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "同班機 1 人。起飛前 3 小時內入場，轉機不受此時限。"
+      ]
+     ],
+     "links": [
+      622,
+      307
+     ],
+     "note": "無成人陪同的未成年旅客無法入場。"
+    },
+    {
+     "code": "CDG",
+     "area": "T2E · L 登機廳，05:30–23:30",
+     "name": "Air France Lounge · T2E L",
+     "kind": "自營",
+     "access": "限出發航廈，請依登機證上的登機廳選館。受邀旅客須搭乘法航、荷航或天合聯盟航班，與會員一同報到，視現場空位入場。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue Ultimate",
+       "最多 8 人"
+      ],
+      [
+       "Flying Blue 白金卡",
+       "1 人及未滿 18 歲子女"
+      ],
+      [
+       "Flying Blue 金卡",
+       "1 人"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "同班機 1 人。起飛前 3 小時內入場，轉機不受此時限。"
+      ]
+     ],
+     "links": [
+      623,
+      307
+     ],
+     "note": "無成人陪同的未成年旅客無法入場。"
+    },
+    {
+     "code": "CDG",
+     "area": "T2E · M 登機廳，05:30–17:00",
+     "name": "Air France Lounge · T2E M",
+     "kind": "自營",
+     "access": "限出發航廈，請依登機證上的登機廳選館。受邀旅客須搭乘法航、荷航或天合聯盟航班，與會員一同報到，視現場空位入場。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue Ultimate",
+       "最多 8 人"
+      ],
+      [
+       "Flying Blue 白金卡",
+       "1 人及未滿 18 歲子女"
+      ],
+      [
+       "Flying Blue 金卡",
+       "1 人"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "同班機 1 人。起飛前 3 小時內入場，轉機不受此時限。"
+      ]
+     ],
+     "links": [
+      624,
+      307
+     ],
+     "note": "無成人陪同的未成年旅客無法入場。"
+    },
+    {
+     "code": "CDG",
+     "area": "T2F，05:30–22:00",
+     "name": "Air France Lounge · T2F",
+     "kind": "自營",
+     "access": "限出發航廈，請依登機證上的登機廳選館。受邀旅客須搭乘法航、荷航或天合聯盟航班，與會員一同報到，視現場空位入場。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue Ultimate",
+       "最多 8 人"
+      ],
+      [
+       "Flying Blue 白金卡",
+       "1 人及未滿 18 歲子女"
+      ],
+      [
+       "Flying Blue 金卡",
+       "1 人"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "同班機 1 人。起飛前 3 小時內入場，轉機不受此時限。"
+      ]
+     ],
+     "links": [
+      625,
+      307
+     ],
+     "note": "無成人陪同的未成年旅客無法入場。"
+    },
+    {
+     "code": "CDG",
+     "area": "T2G，05:30–22:00",
+     "name": "Air France Lounge · T2G",
+     "kind": "自營",
+     "access": "限出發航廈，請依登機證上的登機廳選館。受邀旅客須搭乘法航、荷航或天合聯盟航班，與會員一同報到，視現場空位入場。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue Ultimate",
+       "最多 8 人"
+      ],
+      [
+       "Flying Blue 白金卡",
+       "1 人及未滿 18 歲子女"
+      ],
+      [
+       "Flying Blue 金卡",
+       "1 人"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "同班機 1 人。起飛前 3 小時內入場，轉機不受此時限。"
+      ]
+     ],
+     "links": [
+      626,
+      307
+     ],
+     "note": "無成人陪同的未成年旅客無法入場。"
     },
     {
      "code": "SFO",
@@ -16556,6 +16898,41 @@ const loungeGuide = {
      "links": [
       61
      ]
+    },
+    {
+     "code": "FRA",
+     "area": "T3 · 申根區 5 樓，05:30–20:30",
+     "name": "Air France Lounge · T3",
+     "kind": "自營",
+     "access": "限出發航廈，請依登機證上的登機廳選館。受邀旅客須搭乘法航、荷航或天合聯盟航班，與會員一同報到，視現場空位入場。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue Ultimate",
+       "最多 8 人"
+      ],
+      [
+       "Flying Blue 白金卡",
+       "1 人及未滿 18 歲子女"
+      ],
+      [
+       "Flying Blue 金卡",
+       "1 人"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "同班機 1 人。起飛前 3 小時內入場，轉機不受此時限。"
+      ]
+     ],
+     "links": [
+      627,
+      307
+     ],
+     "note": "無成人陪同的未成年旅客無法入場。"
     }
    ]
   },
@@ -16608,23 +16985,63 @@ const loungeGuide = {
     },
     {
      "code": "AMS",
-     "area": "申根出發區",
-     "name": "KLM Crown Lounge",
+     "area": "申根區 · D 指廊對面 2 樓，循 Lounge 25 指標",
+     "name": "KLM Crown Lounge 25",
      "kind": "自營",
-     "access": "當日搭乘合格荷航班號申根航班，依登機證確認。",
+     "access": "當日搭乘荷航營運的航班或天合聯盟國際線，出發或轉機時依登機區選館。",
      "guest": "依下列資格",
      "rules": [
       [
        "商務艙 Standard、Flex",
-       "憑票入場"
+       "憑機票限本人"
       ],
       [
-       "Flying Blue 白金卡、金卡",
-       "同班機 1 人"
+       "Flying Blue Ultimate",
+       "最多 8 位同班機旅客"
+      ],
+      [
+       "Flying Blue 金卡、白金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "1 位同班機旅客，當日轉機須留意起飛前 3 小時的入場限制。"
       ]
      ],
      "links": [
-      315
+      315,
+      628
+     ]
+    },
+    {
+     "code": "AMS",
+     "area": "非申根區 · E、F 指廊之間，循 Lounge 52 指標",
+     "name": "KLM Crown Lounge 52",
+     "kind": "自營",
+     "access": "當日搭乘荷航營運的航班或天合聯盟國際線，出發或轉機時依登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue Ultimate",
+       "最多 8 位同班機旅客"
+      ],
+      [
+       "Flying Blue 金卡、白金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "1 位同班機旅客，當日轉機須留意起飛前 3 小時的入場限制。"
+      ]
+     ],
+     "links": [
+      315,
+      56,
+      615
      ]
     },
     {
@@ -16645,16 +17062,133 @@ const loungeGuide = {
    "stations": [
     {
      "code": "LHR",
-     "area": "T5",
+     "area": "T5A 南側 · 05:00–22:30",
      "name": "Concorde Room",
      "kind": "自營",
      "access": "搭乘英航定期航班頭等艙，或另達 Concorde Room 門檻的金卡會員。",
      "guest": "持英航銀卡、金卡搭頭等艙可攜 1 人",
      "note": "金卡跨艙使用須符合額外年度會籍點數及指定消費條件。",
      "links": [
+      629,
       317,
       318
      ]
+    },
+    {
+     "code": "LHR",
+     "area": "T5A 南側 · 05:00–22:30",
+     "name": "Galleries First Lounge",
+     "kind": "自營",
+     "access": "持當日符合資格的登機證。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "英航頭等艙",
+       "可入場，銀卡或金卡可攜 1 人"
+      ],
+      [
+       "英航金卡、寰宇一家綠寶石",
+       "可攜 1 人"
+      ]
+     ],
+     "links": [
+      629,
+      318
+     ],
+     "note": "從 T5C 登機，請至少在起飛前 40 分鐘離開貴賓室。"
+    },
+    {
+     "code": "LHR",
+     "area": "T5A 北側 · 05:00–22:30",
+     "name": "Galleries Club Lounge · T5A 北側",
+     "kind": "自營",
+     "access": "持當日符合資格的登機證。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "英航頭等艙、Club World、Club Europe",
+       "可憑艙等入場，攜伴依會籍"
+      ],
+      [
+       "英航銀卡、金卡",
+       "可攜 1 人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "可攜 1 人"
+      ],
+      [
+       "AerClub Platinum、Concierge",
+       "符合資格的跨大西洋行程可攜 1 人，加勒比海航線除外"
+      ]
+     ],
+     "links": [
+      629,
+      318
+     ],
+     "note": "從 T5C 登機，請至少在起飛前 40 分鐘離開貴賓室。"
+    },
+    {
+     "code": "LHR",
+     "area": "T5A 南側 · 05:00–22:30",
+     "name": "Galleries Club Lounge · T5A 南側",
+     "kind": "自營",
+     "access": "持當日符合資格的登機證。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "英航頭等艙、Club World、Club Europe",
+       "可憑艙等入場，攜伴依會籍"
+      ],
+      [
+       "英航銀卡、金卡",
+       "可攜 1 人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "可攜 1 人"
+      ],
+      [
+       "AerClub Platinum、Concierge",
+       "符合資格的跨大西洋行程可攜 1 人，加勒比海航線除外"
+      ]
+     ],
+     "links": [
+      629,
+      318
+     ],
+     "note": "從 T5C 登機，請至少在起飛前 40 分鐘離開貴賓室。"
+    },
+    {
+     "code": "LHR",
+     "area": "T5B · 05:30–22:30",
+     "name": "Galleries Club Lounge · T5B",
+     "kind": "自營",
+     "access": "持當日符合資格的登機證。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "英航頭等艙、Club World、Club Europe",
+       "可憑艙等入場，攜伴依會籍"
+      ],
+      [
+       "英航銀卡、金卡",
+       "可攜 1 人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "可攜 1 人"
+      ],
+      [
+       "AerClub Platinum、Concierge",
+       "符合資格的跨大西洋行程可攜 1 人，加勒比海航線除外"
+      ]
+     ],
+     "links": [
+      629,
+      318
+     ],
+     "note": "從 T5C 登機，請至少在起飛前 40 分鐘離開貴賓室。"
     },
     {
      "code": "JFK",
@@ -16788,6 +17322,192 @@ const loungeGuide = {
      ]
     },
     {
+     "code": "FRA",
+     "area": "T1 · A13 登機門旁（申根），或 B22 與 B24 之間（非申根）",
+     "name": "Lufthansa First Class Lounge",
+     "kind": "自營",
+     "access": "限當日符合資格的出發航班。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "中國國際航空頭等艙",
+       "可攜 1 位同班機旅客"
+      ]
+     ],
+     "links": [
+      636,
+      323
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。此處為 T1 內的貴賓室，獨立頭等航廈另有入場限制。"
+    },
+    {
+     "code": "FRA",
+     "area": "T1 · A 區 2 樓，05:00–22:00",
+     "name": "Lufthansa Business Lounge A",
+     "kind": "自營",
+     "access": "持當日漢莎或合格星盟航班出發登機證，依實際登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "其他星盟頭等艙",
+       "同班機 1 人"
+      ],
+      [
+       "Miles & More Senator",
+       "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
+       "星空聯盟金卡",
+       "搭乘星盟航班，可攜 1 位同班機旅客"
+      ],
+      [
+       "商務艙、Miles & More Frequent Traveller",
+       "僅憑此資格限本人"
+      ]
+     ],
+     "links": [
+      637,
+      323
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
+     "code": "FRA",
+     "area": "T1 · B 區 2 樓，06:00–22:00",
+     "name": "Lufthansa Business Lounge B",
+     "kind": "自營",
+     "access": "持當日漢莎或合格星盟航班出發登機證，依實際登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "其他星盟頭等艙",
+       "同班機 1 人"
+      ],
+      [
+       "Miles & More Senator",
+       "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
+       "星空聯盟金卡",
+       "搭乘星盟航班，可攜 1 位同班機旅客"
+      ],
+      [
+       "商務艙、Miles & More Frequent Traveller",
+       "僅憑此資格限本人"
+      ]
+     ],
+     "links": [
+      638,
+      323
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
+     "code": "FRA",
+     "area": "T1 · A 區 2 樓，05:00–22:00",
+     "name": "Lufthansa Senator Lounge A",
+     "kind": "自營",
+     "access": "持當日漢莎或合格星盟航班出發登機證，依實際登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "其他星盟頭等艙",
+       "同班機 1 人"
+      ],
+      [
+       "Miles & More Senator",
+       "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
+       "星空聯盟金卡",
+       "搭乘星盟航班，可攜 1 位同班機旅客"
+      ]
+     ],
+     "links": [
+      640,
+      323
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
+     "code": "FRA",
+     "area": "T1 · B 區 3 樓，06:00–22:00",
+     "name": "Lufthansa Senator Lounge B",
+     "kind": "自營",
+     "access": "持當日漢莎或合格星盟航班出發登機證，依實際登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "其他星盟頭等艙",
+       "同班機 1 人"
+      ],
+      [
+       "Miles & More Senator",
+       "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
+       "星空聯盟金卡",
+       "搭乘星盟航班，可攜 1 位同班機旅客"
+      ]
+     ],
+     "links": [
+      641,
+      323
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
+     "code": "FRA",
+     "area": "T1 · Z 區 3 樓，05:00–22:00",
+     "name": "Lufthansa Senator Lounge Z",
+     "kind": "自營",
+     "access": "持當日漢莎或合格星盟航班出發登機證，依實際登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "其他星盟頭等艙",
+       "同班機 1 人"
+      ],
+      [
+       "Miles & More Senator",
+       "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
+       "星空聯盟金卡",
+       "搭乘星盟航班，可攜 1 位同班機旅客"
+      ]
+     ],
+     "links": [
+      642,
+      323
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
      "code": "EWR",
      "area": "",
      "name": "Lufthansa Lounge",
@@ -16798,6 +17518,95 @@ const loungeGuide = {
       328,
       329
      ]
+    },
+    {
+     "code": "MUC",
+     "area": "T2 主樓 G21、H21 或衛星航廈 K11、L11 旁，按出發區域進入",
+     "name": "Lufthansa First Class Lounge",
+     "kind": "自營",
+     "access": "限當日符合資格的出發航班。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "中國國際航空頭等艙",
+       "可攜 1 位同班機旅客"
+      ]
+     ],
+     "links": [
+      636,
+      323
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
+     "code": "MUC",
+     "area": "T2 · 依登機區前往主樓或衛星航廈 4、5 樓",
+     "name": "Lufthansa Business Lounge",
+     "kind": "自營",
+     "access": "持當日漢莎或合格星盟航班出發登機證，依登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "其他星盟頭等艙",
+       "同班機 1 人"
+      ],
+      [
+       "Miles & More Senator",
+       "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
+       "星空聯盟金卡",
+       "搭乘星盟航班，可攜 1 位同班機旅客"
+      ],
+      [
+       "商務艙、Miles & More Frequent Traveller",
+       "僅憑此資格限本人"
+      ]
+     ],
+     "links": [
+      639,
+      323
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
+     "code": "MUC",
+     "area": "T2 · 依登機區前往主樓或衛星航廈 4、5 樓",
+     "name": "Lufthansa Senator Lounge",
+     "kind": "自營",
+     "access": "持當日漢莎或合格星盟航班出發登機證，依登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "其他星盟頭等艙",
+       "同班機 1 人"
+      ],
+      [
+       "Miles & More Senator",
+       "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
+       "星空聯盟金卡",
+       "搭乘星盟航班，可攜 1 位同班機旅客"
+      ]
+     ],
+     "links": [
+      639,
+      323
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
     }
    ]
   },
@@ -16868,27 +17677,305 @@ const loungeGuide = {
     },
     {
      "code": "ZRH",
-     "area": "A 區",
+     "area": "A 區 · 05:30–22:00",
      "name": "SWISS First Lounge A",
      "kind": "自營",
      "access": "當日搭乘瑞航或漢莎頭等艙的出發與抵達旅客，以及符合資格的 HON Circle 會員。",
-     "guest": "瑞航及漢莎頭等艙可攜同班機 2 人與未滿 18 歲子女",
+     "guest": "依下列資格",
      "links": [
       333,
       334
-     ]
+     ],
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ]
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
     },
     {
      "code": "ZRH",
-     "area": "E 區",
+     "area": "E 區 · 06:00–22:30",
      "name": "SWISS First Lounge E",
      "kind": "自營",
      "access": "當日搭乘瑞航或漢莎頭等艙的出發與抵達旅客，以及符合資格的 HON Circle 會員。",
-     "guest": "瑞航及漢莎頭等艙可攜同班機 2 人與未滿 18 歲子女",
+     "guest": "依下列資格",
      "links": [
       333,
       334
-     ]
+     ],
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ]
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
+     "code": "ZRH",
+     "area": "A 區 · 05:30–22:00",
+     "name": "SWISS Business Lounge A",
+     "kind": "自營",
+     "access": "持當日瑞航或合格星盟航班的出發登機證，請依實際登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "其他星盟頭等艙",
+       "同班機 1 人"
+      ],
+      [
+       "Miles & More Senator",
+       "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
+       "星空聯盟金卡",
+       "搭乘星盟航班，可攜 1 位同班機旅客"
+      ],
+      [
+       "商務艙、Miles & More Frequent Traveller",
+       "僅憑此資格限本人"
+      ]
+     ],
+     "links": [
+      333,
+      334
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
+     "code": "ZRH",
+     "area": "A 區 · 05:30–22:00",
+     "name": "SWISS Senator Lounge A",
+     "kind": "自營",
+     "access": "持當日瑞航或合格星盟航班的出發登機證，請依實際登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "其他星盟頭等艙",
+       "同班機 1 人"
+      ],
+      [
+       "Miles & More Senator",
+       "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
+       "星空聯盟金卡",
+       "搭乘星盟航班，可攜 1 位同班機旅客"
+      ]
+     ],
+     "links": [
+      333,
+      334
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
+     "code": "ZRH",
+     "area": "D 區 · 05:30–22:00",
+     "name": "SWISS Business Lounge D",
+     "kind": "自營",
+     "access": "持當日瑞航或合格星盟航班的出發登機證，請依實際登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "其他星盟頭等艙",
+       "同班機 1 人"
+      ],
+      [
+       "Miles & More Senator",
+       "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
+       "星空聯盟金卡",
+       "搭乘星盟航班，可攜 1 位同班機旅客"
+      ],
+      [
+       "商務艙、Miles & More Frequent Traveller",
+       "僅憑此資格限本人"
+      ]
+     ],
+     "links": [
+      333,
+      334
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
+     "code": "ZRH",
+     "area": "D 區 · 05:30–22:00",
+     "name": "SWISS Senator Lounge D",
+     "kind": "自營",
+     "access": "持當日瑞航或合格星盟航班的出發登機證，請依實際登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "其他星盟頭等艙",
+       "同班機 1 人"
+      ],
+      [
+       "Miles & More Senator",
+       "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
+       "星空聯盟金卡",
+       "搭乘星盟航班，可攜 1 位同班機旅客"
+      ]
+     ],
+     "links": [
+      333,
+      334
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
+     "code": "ZRH",
+     "area": "E 區 · 06:00–22:00",
+     "name": "SWISS Business Lounge E",
+     "kind": "自營",
+     "access": "持當日瑞航或合格星盟航班的出發登機證，請依實際登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "其他星盟頭等艙",
+       "同班機 1 人"
+      ],
+      [
+       "Miles & More Senator",
+       "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
+       "星空聯盟金卡",
+       "搭乘星盟航班，可攜 1 位同班機旅客"
+      ],
+      [
+       "商務艙、Miles & More Frequent Traveller",
+       "僅憑此資格限本人"
+      ]
+     ],
+     "links": [
+      333,
+      334
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
+     "code": "ZRH",
+     "area": "E 區 · 06:00–22:00",
+     "name": "SWISS Senator Lounge E",
+     "kind": "自營",
+     "access": "持當日瑞航或合格星盟航班的出發登機證，請依實際登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "其他星盟頭等艙",
+       "同班機 1 人"
+      ],
+      [
+       "Miles & More Senator",
+       "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
+       "星空聯盟金卡",
+       "搭乘星盟航班，可攜 1 位同班機旅客"
+      ]
+     ],
+     "links": [
+      333,
+      334
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
+     "code": "ZRH",
+     "area": "A 區 · 05:30–18:00",
+     "name": "SWISS Alpine Lounge A",
+     "kind": "自營",
+     "access": "持當日符合資格的出發登機證。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎自營頭等艙、HON Circle",
+       "同班機 2 人及未滿 18 歲子女"
+      ],
+      [
+       "漢莎集團商務艙",
+       "憑機票限本人"
+      ],
+      [
+       "Miles & More Senator",
+       "同班機 1 人及未滿 18 歲子女"
+      ],
+      [
+       "星空聯盟金卡",
+       "搭乘星盟航班，可攜 1 位同班機旅客"
+      ]
+     ],
+     "links": [
+      333,
+      334
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
+    },
+    {
+     "code": "ZRH",
+     "area": "入境大廳 2 · 通關後，亦可由入境大廳 1 前往，06:00–13:00",
+     "name": "SWISS Arrival Lounge",
+     "kind": "自營",
+     "access": "僅供當日抵達旅客，請出示抵達航班登機證。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "瑞航或漢莎頭等艙",
+       "可攜 2 人及未滿 18 歲子女"
+      ],
+      [
+       "瑞航或漢莎商務艙",
+       "限本人"
+      ],
+      [
+       "HON Circle、Senator",
+       "限瑞航、奧航、布魯塞爾航空、雪絨花或歐洲之翼抵達，攜伴依會籍"
+      ],
+      [
+       "Frequent Traveller",
+       "限瑞航、奧航、漢莎或布魯塞爾航空抵達，僅本人"
+      ],
+      [
+       "星空聯盟金卡",
+       "限聯合航空會籍，僅本人"
+      ]
+     ],
+     "links": [
+      333,
+      334
+     ],
+     "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
     }
    ]
   },
@@ -16954,18 +18041,19 @@ const loungeGuide = {
     },
     {
      "code": "VIE",
-     "area": "申根區 2 樓、非申根區 3 樓",
+     "area": "T3 · 申根 F 區 2 樓 05:00–22:30，非申根 G 區 3 樓 05:30–23:00",
      "name": "Austrian HON Circle Lounge",
      "kind": "自營",
      "access": "持當日自維也納出發的奧航或星盟航班登機證及 HON Circle 會員卡，或自維也納直飛銜接當日自德國或瑞士出發的漢莎或瑞航頭等艙。",
      "guest": "同班機 2 人及未滿 18 歲子女",
      "links": [
       337
-     ]
+     ],
+     "note": "南航廈施工期間，G 區入口位於奧航服務中心對面。"
     },
     {
      "code": "VIE",
-     "area": "申根區 F 登機門 2 樓、非申根區 G 登機門 3 樓",
+     "area": "T3 · 申根 F 區 2 樓 05:00–22:30，非申根 G 區 3 樓 05:30–23:00",
      "name": "Austrian Senator Lounge",
      "kind": "自營",
      "access": "持有效會員卡及當日從維也納出發的奧航或星盟航班登機證。同行者須出示同班機登機證。",
@@ -16986,16 +18074,17 @@ const loungeGuide = {
      ],
      "links": [
       337
-     ]
+     ],
+     "note": "南航廈施工期間，G 區入口位於奧航服務中心對面。"
     },
     {
      "code": "VIE",
-     "area": "申根區 F 登機門、非申根區 G 或 D 登機門",
+     "area": "T3 · 申根 F 區 2 樓 05:00–22:30，非申根 G 區 3 樓 05:30–23:00。另有非申根 D 區館 07:30–19:30",
      "name": "Austrian Business Lounge",
      "kind": "自營",
      "access": "維也納當日出發的奧航或星盟商務艙，或持該航班經濟艙登機證的 Miles & More Frequent Traveller。其他旅客持當日出發登機證可視空位現場購券。",
      "guest": "現場購券一人一券，不可轉讓。",
-     "note": "Business Lounge 現場購券 39 歐元起，依航空公司與艙等計價。限信用卡付款，不可退款。",
+     "note": "南航廈施工期間，G 區入口位於奧航服務中心對面。Business Lounge 現場購券 39 歐元起，依航空公司與艙等計價。限信用卡付款，不可退款。",
      "links": [
       337
      ]
@@ -17019,10 +18108,10 @@ const loungeGuide = {
     },
     {
      "code": "HEL",
-     "area": "非申根區",
+     "area": "非申根區 · 52 號登機門旁，10:30–午夜",
      "name": "Finnair Platinum Wing",
      "kind": "自營",
-     "access": "會員及同行者均須當日從非申根區搭乘寰宇一家銷售且執飛的航班。",
+     "access": "當日從非申根區出發，航班須由寰宇一家航空公司銷售並執飛。符合下列資格的芬航會員另可搭 AY 班號的共掛航班。",
      "guest": "依下列資格",
      "rules": [
       [
@@ -17040,16 +18129,17 @@ const loungeGuide = {
      ],
      "links": [
       341
-     ]
+     ],
+     "note": "同行者須搭寰宇一家銷售並執飛的航班，與會員從同一區出發，並一起至櫃檯報到。"
     },
     {
      "code": "HEL",
-     "area": "非申根區 · 52 號登機門旁",
-     "name": "Finnair Business Lounge",
+     "area": "非申根區 · 52 號登機門旁，05:30–午夜",
+     "name": "Finnair Business Lounge · 非申根區",
      "kind": "自營",
-     "access": "當日從非申根區搭乘符合資格的寰宇一家航班。",
+     "access": "當日從非申根區出發，航班須由寰宇一家航空公司銷售並執飛。符合下列資格的芬航會員另可搭 AY 班號的共掛航班。",
      "guest": "依下列資格",
-     "note": "Business Saver 限由日本出發往歐洲的適用行程。",
+     "note": "同行者須搭寰宇一家銷售並執飛的航班，與會員從同一區出發，並一起至櫃檯報到。Business Saver 限日本出發往歐洲的適用行程。",
      "rules": [
       [
        "商務艙 Classic、Flex、Saver",
@@ -17058,6 +18148,66 @@ const loungeGuide = {
       [
        "Finnair Plus 金卡、白金卡",
        "1 人及未滿 18 歲子女"
+      ],
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 人及未滿 18 歲子女"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 人"
+      ]
+     ],
+     "links": [
+      341
+     ]
+    },
+    {
+     "code": "HEL",
+     "area": "申根區 · 21 號登機門旁 3 樓，05:00–23:30",
+     "name": "Finnair Platinum Corner",
+     "kind": "自營",
+     "access": "當日從申根區出發，航班須由寰宇一家航空公司銷售並執飛。符合下列資格的芬航會員另可搭 AY 班號的共掛航班。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Platinum",
+       "1 人及未滿 18 歲子女"
+      ],
+      [
+       "Platinum Lumo",
+       "4 人及未滿 18 歲子女"
+      ],
+      [
+       "寰宇一家綠寶石",
+       "1 人"
+      ]
+     ],
+     "links": [
+      341
+     ],
+     "note": "同行者須搭寰宇一家銷售並執飛的航班，與會員從同一區出發，並一起至櫃檯報到。"
+    },
+    {
+     "code": "HEL",
+     "area": "申根區 · 21 號登機門旁 3 樓，05:00–23:30",
+     "name": "Finnair Business Lounge · 申根區",
+     "kind": "自營",
+     "access": "當日從申根區出發，航班須由寰宇一家航空公司銷售並執飛。符合下列資格的芬航會員另可搭 AY 班號的共掛航班。",
+     "guest": "依下列資格",
+     "note": "同行者須搭寰宇一家銷售並執飛的航班，與會員從同一區出發，並一起至櫃檯報到。Business Saver 限日本出發往歐洲的適用行程。",
+     "rules": [
+      [
+       "商務艙 Classic、Flex、Saver",
+       "僅本人"
+      ],
+      [
+       "Finnair Plus 金卡、白金卡",
+       "1 人及未滿 18 歲子女"
+      ],
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 人及未滿 18 歲子女"
       ],
       [
        "寰宇一家藍寶石、綠寶石",
@@ -17150,6 +18300,91 @@ const loungeGuide = {
      "guest": "同班機 1 人",
      "links": [
       347
+     ]
+    },
+    {
+     "code": "LHR",
+     "area": "T3 · 安檢後 H 區，05:30–22:30 或最後一班航班起飛",
+     "name": "Virgin Atlantic Clubhouse",
+     "kind": "自營",
+     "access": "起飛前 3 小時內入場。轉機須為當日同一行程的國際線。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "維珍 Upper Class、國際線 Delta One",
+       "憑艙等限本人"
+      ],
+      [
+       "Flying Club 金卡",
+       "搭維珍或達美國際線，可帶 1 位同班機旅客"
+      ],
+      [
+       "達美白金、鑽石或 Flying Blue 白金",
+       "搭維珍或達美國際線豪經艙，可帶 1 位同班機旅客"
+      ]
+     ],
+     "links": [
+      630
+     ],
+     "note": "僅憑其他天合聯盟會籍，請依邀請前往 No1 Lounge。"
+    },
+    {
+     "code": "LHR",
+     "area": "T3 · 抵達大廳，出海關後循指標前進，05:00–12:30",
+     "name": "Revivals Lounge",
+     "kind": "自營",
+     "access": "抵達倫敦後使用，所有資格均限本人。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "維珍 Upper Class、Delta One",
+       "憑艙等入場"
+      ],
+      [
+       "Flying Club 金卡",
+       "搭維珍或達美抵達"
+      ],
+      [
+       "達美白金、鑽石",
+       "從美國搭維珍或達美抵達"
+      ],
+      [
+       "Velocity Platinum、The Club",
+       "搭維珍抵達"
+      ]
+     ],
+     "links": [
+      631
+     ]
+    },
+    {
+     "code": "LHR",
+     "area": "T3 · 安檢後往 10 號登機門，循 Lounge F 指標，05:00–22:00",
+     "name": "No1 Lounge Heathrow",
+     "kind": "合約",
+     "access": "限符合下列資格的出發旅客，可帶 1 位同班機旅客，須一同入場。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "天合聯盟 Elite Plus",
+       "依當日航班資格入場"
+      ],
+      [
+       "達美白金、鑽石或 Flying Blue 白金",
+       "維珍或達美的經濟艙、Main Cabin 或 Comfort+"
+      ],
+      [
+       "Velocity Gold、Platinum、Beyond",
+       "搭維珍自營航班"
+      ],
+      [
+       "紐航 Koru Gold、Platinum、Black",
+       "限往舊金山或洛杉磯的指定行程，依紐航開票、班號及轉機條件"
+      ]
+     ],
+     "links": [
+      620,
+      621
      ]
     }
    ]
@@ -17323,6 +18558,146 @@ const loungeGuide = {
      "links": [
       356
      ]
+    },
+    {
+     "code": "CPH",
+     "area": "T3 · 安檢後申根區，往 C 指廊，護照查驗前",
+     "name": "SAS Lounge",
+     "kind": "自營",
+     "access": "持當日從本站出發的北歐航空或天合聯盟航班登機證，依出發區域選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "商務艙",
+       "憑機票入場"
+      ],
+      [
+       "EuroBonus 金卡、鑽石卡",
+       "同班機 1 人，或最多 4 位同班機家人（配偶、伴侶、父母、子女）"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "依適用航班及聯盟攜伴規定"
+      ]
+     ],
+     "links": [
+      356,
+      632,
+      633
+     ],
+     "note": "未滿 18 歲須由成人陪同。北歐航空包機不適用。"
+    },
+    {
+     "code": "OSL",
+     "area": "國內線 · A2 登機門對面",
+     "name": "SAS Domestic Lounge",
+     "kind": "自營",
+     "access": "持當日從本站出發的北歐航空或天合聯盟航班登機證，依出發區域選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "國內線 Premium",
+       "憑機票入場"
+      ],
+      [
+       "EuroBonus 金卡、鑽石卡",
+       "同班機 1 人，或最多 4 位同班機家人（配偶、伴侶、父母、子女）"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "依適用航班及聯盟攜伴規定"
+      ]
+     ],
+     "links": [
+      356,
+      632,
+      634
+     ],
+     "note": "未滿 18 歲須由成人陪同。北歐航空包機不適用。"
+    },
+    {
+     "code": "OSL",
+     "area": "國際線 · 申根區，E2 登機門旁上樓",
+     "name": "SAS Lounge",
+     "kind": "自營",
+     "access": "持當日從本站出發的北歐航空或天合聯盟航班登機證，依出發區域選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "商務艙",
+       "憑機票入場"
+      ],
+      [
+       "EuroBonus 金卡、鑽石卡",
+       "同班機 1 人，或最多 4 位同班機家人（配偶、伴侶、父母、子女）"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "依適用航班及聯盟攜伴規定"
+      ]
+     ],
+     "links": [
+      356,
+      632,
+      634
+     ],
+     "note": "未滿 18 歲須由成人陪同。北歐航空包機不適用。"
+    },
+    {
+     "code": "ARN",
+     "area": "T5 · 申根區，E1 登機門旁",
+     "name": "SAS Lounge",
+     "kind": "自營",
+     "access": "持當日從本站出發的北歐航空或天合聯盟航班登機證，依出發區域選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "商務艙",
+       "憑機票入場"
+      ],
+      [
+       "EuroBonus 金卡、鑽石卡",
+       "同班機 1 人，或最多 4 位同班機家人（配偶、伴侶、父母、子女）"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "依適用航班及聯盟攜伴規定"
+      ]
+     ],
+     "links": [
+      356,
+      632,
+      619
+     ],
+     "note": "未滿 18 歲須由成人陪同。北歐航空包機不適用。"
+    },
+    {
+     "code": "ARN",
+     "area": "T5 · F26 登機門附近",
+     "name": "SAS Lounge by Mastercard",
+     "kind": "自營",
+     "access": "持當日從本站出發的北歐航空或天合聯盟航班登機證，依出發區域選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "商務艙",
+       "憑機票入場"
+      ],
+      [
+       "EuroBonus 金卡、鑽石卡",
+       "同班機 1 人，或最多 4 位同班機家人（配偶、伴侶、父母、子女）"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "依適用航班及聯盟攜伴規定"
+      ]
+     ],
+     "links": [
+      356,
+      632,
+      635
+     ],
+     "note": "未滿 18 歲須由成人陪同。北歐航空包機不適用。館名中的 Mastercard 為合作品牌，請依登機證及航空公司會籍確認資格。"
     }
    ]
   },
@@ -17735,23 +19110,32 @@ const loungeGuide = {
    "stations": [
     {
      "code": "AMS",
-     "area": "申根出發區",
-     "name": "KLM Crown Lounge",
+     "area": "申根區 · D 指廊對面 2 樓，循 Lounge 25 指標",
+     "name": "KLM Crown Lounge 25",
      "kind": "夥伴",
-     "access": "當日搭乘合格荷航班號申根航班，依登機證確認。",
+     "access": "當日搭乘荷航營運的航班或天合聯盟國際線，出發或轉機時依登機區選館。",
      "guest": "依下列資格",
      "rules": [
       [
        "商務艙 Standard、Flex",
-       "憑票入場"
+       "憑機票限本人"
       ],
       [
-       "Flying Blue 白金卡、金卡",
-       "同班機 1 人"
+       "Flying Blue Ultimate",
+       "最多 8 位同班機旅客"
+      ],
+      [
+       "Flying Blue 金卡、白金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "1 位同班機旅客，當日轉機須留意起飛前 3 小時的入場限制。"
       ]
      ],
      "links": [
-      315
+      315,
+      628
      ]
     }
    ]

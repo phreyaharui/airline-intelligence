@@ -234,6 +234,11 @@ function roomMatches(guide,room,words,id){
     }
     if(id==='vac'&&['infinite','無限','無限卡','visa無限卡','visainfinite'].includes(word)) return room.code==='GRU';
     if(id==='vac'&&['signature','御璽','御璽卡','visa御璽卡','visasignature'].includes(word)) return room.code==='EZE';
+    // A Schengen-only query must not match the same word inside 非申根.
+    if(/^(?:非?申根區?|(?:non)?schengen)$/.test(word)){
+      const non=word.startsWith('非')||word.startsWith('non');
+      return terms.some(part=>non?/非申根|nonschengen/.test(part):/申根|schengen/.test(part.replace(/非申根|nonschengen/g,'')));
+    }
     if(word==='jcb') return id==='jp'||id==='lk';
     if(word==='lk'||word==='loungekey') return ['lk','mc','uhk','uprestige'].includes(id);
     if(['visa','威士','visa卡'].includes(word)) return ['visa','vca','vac'].includes(id);
@@ -301,13 +306,24 @@ function findRooms(guide,filters,day){
   }
   return results;
 }
+// Lounge opening days follow the airport clock. Taiwan card expiry still uses Taipei time.
+function loungeSchedule(room,now){
+  if(!room.specialHours) return {hours:room.hours,upcoming:''};
+  const local=new Intl.DateTimeFormat('sv-SE',{timeZone:room.timeZone}).format(now);
+  const upcoming=Object.entries(room.specialHours).filter(([date])=>date>local)
+    .sort(([a],[b])=>a.localeCompare(b)).map(([date,hours])=>date.replaceAll('-','.')+' '+hours).join('、');
+  const hours=room.specialHours[local]?'今日（'+local.replaceAll('-','.')+'）'+room.specialHours[local]:room.hours;
+  return {hours,upcoming};
+}
 function startGuide(guide, host=null){
   const root=host?host.root:document;
   const $=id=>root.getElementById(id);
   const airport=$('airport'), program=$('program'), search=host?host.search:$('search');
   const date=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Taipei'});
   const today=()=>date.format(new Date());
-  let day=today();
+  const clocks=[...new Set(guide.rooms.filter(r=>r.specialHours).map(r=>r.timeZone))].map(timeZone=>new Intl.DateTimeFormat('sv-SE',{timeZone}));
+  const localDays=()=>clocks.map(clock=>clock.format(new Date())).join('/');
+  let day=today(),scheduleDays=localDays();
   const params=new URLSearchParams(location.search);
   const code=host?host.airport:(params.get('airport')||'').toUpperCase();
   const esc=v=>String(v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
@@ -316,6 +332,8 @@ function startGuide(guide, host=null){
     return url?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' <span aria-hidden="true">↗</span></a>':'';
   };
   const sources={
+    'lgw.pp':'PP 蓋威克各館時間','fra.af':'法航營業時間','fco.t3':'環亞營業時間','mxp.t1':'米蘭機場館別',
+    'ax.arnTime':'美運營業時間','arn.aspire':'Aspire 營業時間',
     'ax.aurora':'赫爾辛基機場・Aurora','ax.lumi':'赫爾辛基機場・Lumi','ax.helHours':'環亞兩館營業時間',
     ...Object.fromEntries(['MFM','CRK','YVR','YYZ'].map(k=>['ax.op'+k,'環亞營業時間'])),
     'ax.jade':'環亞 C 區','ax.blossom':'環亞 D 區','ax.crest':'環亞 A1 區',
@@ -376,7 +394,10 @@ function startGuide(guide, host=null){
   selectAirport(code);
   const requested=!host||params.get('view')==='cards'?params.get('program'):null;
   if(Object.hasOwn(accessPlans,requested)) program.value=requested;
-  const terminals=()=>[...new Set([...guide.rooms,...guide.pending,...guide.amexNotices].filter(r=>r.code===airport.value).map(r=>r.terminal))];
+  const terminals=()=>{
+    const labels=[...new Set([...guide.rooms,...guide.pending,...guide.amexNotices].filter(r=>r.code===airport.value).map(r=>r.terminal))];
+    return labels.every(t=>/^T[0-9]+[A-Z]?$/.test(t))?labels.sort((a,b)=>a.localeCompare(b,'en',{numeric:true})):labels;
+  };
   const deepTerminal=!host||params.get('view')==='cards'?params.get('terminal'):null;
   let terminal=terminals().includes(deepTerminal)?deepTerminal:'';
   $('helptext').innerHTML='<p>請先在發卡行 App 或官網查「機場貴賓室」。若權益寫的是 Priority Pass 或龍騰，請用該會籍查詢。僅憑 Visa 或 Mastercard 標誌無法判定入場資格。</p>'+
@@ -459,6 +480,7 @@ function startGuide(guide, host=null){
     return messages.join('');
   }
   function card({room:r,methods}){
+    const schedule=loungeSchedule(r,new Date());
     const ax=amexIds.filter(id=>methods.includes(id));
     const standard=methods.filter(id=>!amexIds.includes(id));
     const windowRules=[...new Set(methods.map(id=>{
@@ -475,7 +497,8 @@ function startGuide(guide, host=null){
       r.amexNetwork==='sidecar'?(ax.includes('amexblack')&&ax.length===1?'黑卡不適用白金的 90 分鐘限制。':'簽帳白金限起飛前 90 分鐘，含轉機。'):
       r.amexNetwork==='mexico'?'當地條款排除海外聯名卡。':'';
     return '<article><div class="name"><span class="terminal">'+esc(r.terminal)+'</span><h3>'+esc(r.name)+'</h3></div>'+
-      '<p class="line">'+pin+esc(r.place)+'</p><p class="line">'+clock+esc(r.hours)+'</p>'+windowRules+
+      '<p class="line">'+pin+esc(r.place)+'</p><p class="line">'+clock+esc(schedule.hours)+'</p>'+windowRules+
+      (schedule.upcoming?'<p class="warning">特殊營業時間（當地時間）<br>'+schedule.upcoming.split('、').map(esc).join('<br>')+'</p>':'')+
       (r.warning&&(!r.alertUntil||day<=r.alertUntil)?'<p class="warning">'+esc(r.warning)+'</p>':'')+
       (notice?'<p class="axNotice">'+esc(notice)+'</p>':'')+
       '<div class="tags">'+[...ax,...standard].map(badge).join('')+'</div>'+
@@ -516,6 +539,7 @@ function startGuide(guide, host=null){
   }
   function render(){
     day=today();
+    scheduleDays=localDays();
     const ap=airport.value, id=program.value, plan=accessPlans[id], query=search.value;
     help.hidden=amexIds.includes(id);
     amexHelp.hidden=!help.hidden;
@@ -616,7 +640,7 @@ function startGuide(guide, host=null){
     render();
     $('facets').querySelector('[aria-pressed="true"]').focus({preventScroll:true});
   });
-  const refresh=()=>{if((!host||host.visible())&&today()!==day) render()};
+  const refresh=()=>{if((!host||host.visible())&&(today()!==day||localDays()!==scheduleDays)) render()};
   document.addEventListener('visibilitychange',refresh);
   window.addEventListener('pageshow',refresh);
   window.setInterval(refresh,60000);

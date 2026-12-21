@@ -504,3 +504,20 @@ console.log('PASS', rules.length, 'directions,', operators.size, 'operators,',
   assert.doesNotMatch(html(), /class="cabinFilter"/);
   console.log('PASS', ids.length, 'ticket profiles,', Object.keys(entries).length, 'with cabin comparisons', totals);
 }
+
+// Check the airline cards as rendered, including access and guest tables.
+assert.match(roomHTML('BR','VIE'),/非申根 G 區 3 樓.*奧航服務中心/);
+assert.match(roomHTML('NH','VIE'),/G 區 3 樓/);
+assert.match(roomHTML('BR','MUC'),/H24.*L11/);
+assert.match(roomHTML('BR','LHR'),/B46.*B36/);
+assert.match(roomHTML('NZ','LHR'),/No1 Lounge Heathrow.*舊金山.*NZ 班號.*洛杉磯.*銜接紐航自營/);
+assert.doesNotMatch(roomHTML('NZ','LHR'),/Club Aspire|My Lounge/);
+assert.match(roomHTML('VS','LHR'),/Clubhouse.*Revivals Lounge.*No1 Lounge/);
+assert.match(roomHTML('KL','AMS'),/Crown Lounge 25.*Crown Lounge 52/);
+assert.match(roomHTML('AF','CDG'),/T2E K.*T2E L.*T2E M.*17:00.*T2F.*T2G/);
+assert.match(roomHTML('BA','LHR'),/Concorde Room.*Galleries First.*T5A 北側.*T5A 南側.*T5B/);
+assert.match(roomHTML('AY','HEL'),/Platinum Wing.*52 號.*Platinum Corner.*21 號/);
+assert.match(roomHTML('SK','ARN'),/E1.*F26/);
+assert.match(roomHTML('LH','MUC'),/G21.*H21.*K11.*L11/);
+assert.match(roomHTML('LX','ZRH'),/SWISS Arrival Lounge.*06:00–13:00/);
+console.log('PASS Europe carrier-specific lounge cards');
