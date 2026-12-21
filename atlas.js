@@ -1147,7 +1147,7 @@ function cardSelection(state){
  $('#clear').hidden=!state.query;
  $('kbd').hidden=!!state.query;
  $('#size').textContent=state.ppCount?'PP '+state.ppCount+' 間':state.diningOnly?'僅餐飲':
-   state.checks&&state.count?'查核 '+(state.checks+state.count)+' 間':state.count?state.count+' 間':state.checks?state.checks+' 間待確認':state.notices?'館別公告':'0 間';
+   !state.blackList&&state.checks&&state.count?'查核 '+(state.checks+state.count)+' 間':state.count?state.count+' 間':state.checks?state.checks+' 間待確認':state.notices?'館別公告':'0 間';
  loungeUrl(state);
 }
 function renderCardDirectory(){

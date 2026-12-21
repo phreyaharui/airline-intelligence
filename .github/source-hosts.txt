@@ -257,6 +257,7 @@ www.brusselsairlines.com
 www.brusselsairport.be
 www.businesstraveller.com
 www.caa.gov.tw
+www.cardu.com.tw
 www.cathaypacific.com
 www.ceair.com
 www.centrair.jp
@@ -284,6 +285,7 @@ www.ethiopianairlines.com
 www.etihad.com
 www.evaair.com
 www.expertflyer.com
+www.finavia.fi
 www.finnair.com
 www.flightradar24.com
 www.flyairlink.com
@@ -393,6 +395,7 @@ www.prod.aucklandairport.co.nz
 www.qantas.com
 www.qantasnewsroom.com.au
 www.qatarairways.com
+www.retonkao.com
 www.riga-airport.com
 www.rj.com
 www.routesonline.com

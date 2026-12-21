@@ -748,6 +748,15 @@ const cardLoungeGuide = {
     "ax.phxT4": "https://escapelounges.com/us/airport-lounges/phoenix/terminal-4/",
     "ax.khhPP": "https://www.prioritypass.com/zh-Hant-TW/lounges/taiwan-region/kaohsiung-international",
     "ax.rmqPP": "https://www.prioritypass.com/zh-Hant-TW/lounges/taiwan-region/taichung-taichung-ching-chuan-kang",
+    "ax.rankTW": "https://www.cardu.com.tw/rank/cardrank.php?19",
+    "ax.reportTW": "https://www.retonkao.com/2024/01/26/latest-annual-benefits-of-taiwan-american-express-black-card-2024/",
+    "ax.aurora": "https://www.finavia.fi/en/airports/helsinki-airport/lounges/plaza-premium-lounge-aurora",
+    "ax.lumi": "https://www.finavia.fi/en/airports/helsinki-airport/lounges/plaza-premium-lounge-lumi",
+    "ax.helHours": "https://www.plazapremiumlounge.com/en-uk/find/europe/finland/helsinki",
+    "ax.opMFM": "https://www.plazapremiumlounge.com/en-uk/find/china-regions/macau/macau",
+    "ax.opCRK": "https://www.plazapremiumlounge.com/en-uk/find/asia/philippines/clark/clark-international-airport/departures-terminal-two",
+    "ax.opYVR": "https://www.plazapremiumlounge.com/en-uk/find/americas/canada/vancouver",
+    "ax.opYYZ": "https://www.plazapremiumlounge.com/en-uk/find/americas/canada/toronto",
     "ax.twglobal": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card",
     "ax.lhEnd": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MUC/Lufthansa-Senator-Lounge-Non-Schengen--Terminal-2-Satellitengeb-ude-OxKAHufGCC/",
     "ax.directory": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network/",
@@ -1574,6 +1583,10 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "ax.2",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "T1 C 區是 The Jade，往 B 登機區。美運的英文館名與環亞、PP 名錄相反，請依分區找館。"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -1587,11 +1600,7 @@ const cardLoungeGuide = {
         "The Jade",
         "Zone C"
       ],
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "T1 C 區是 The Jade，往 B 登機區。美運的英文館名與環亞、PP 名錄相反，請依分區找館。",
-        "source": "ax.jade"
-      }
+      "amexNetwork": "plaza"
     },
     {
       "code": "TPE",
@@ -1632,6 +1641,10 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "ax.1",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "T1 D 區是 The Blossom，往 A 登機區。美運白金名錄限第一航廈出發，排除轉機。請依分區找館。"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -1644,11 +1657,7 @@ const cardLoungeGuide = {
         "The Blossom",
         "Zone D"
       ],
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "T1 D 區是 The Blossom，往 A 登機區。美運白金名錄限第一航廈出發，排除轉機。請依分區找館。",
-        "source": "ax.blossom"
-      }
+      "amexNetwork": "plaza"
     },
     {
       "code": "TPE",
@@ -1690,6 +1699,10 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "ax.3",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "The Terroir 位於 T2 A 區，限第二航廈出發旅客。"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴",
@@ -1701,10 +1714,7 @@ const cardLoungeGuide = {
         "The Terroir",
         "Zone A"
       ],
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "The Terroir 位於 T2 A 區，限第二航廈出發旅客。"
-      }
+      "amexNetwork": "plaza"
     },
     {
       "code": "TPE",
@@ -1746,6 +1756,10 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "ax.4",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "The Crest 位於 T2 A1 區，限出發旅客。請與 A 區的 The Terroir 分開查詢。"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -1759,11 +1773,7 @@ const cardLoungeGuide = {
         "The Crest",
         "Zone A1"
       ],
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "The Crest 位於 T2 A1 區，限出發旅客。請與 A 區的 The Terroir 分開查詢。",
-        "source": "ax.crest"
-      }
+      "amexNetwork": "plaza"
     },
     {
       "code": "TPE",
@@ -1911,6 +1921,10 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "cmtaya.0",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "僅限國際線出發，國內線無法進入。PP 公告的截止時間較機場公告早 30 分鐘。"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -1919,10 +1933,7 @@ const cardLoungeGuide = {
         "tsa",
         "ops.0"
       ],
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "僅限國際線出發，國內線無法進入。PP 公告的截止時間較機場公告早 30 分鐘。"
-      }
+      "amexNetwork": "plaza"
     },
     {
       "code": "KHH",
@@ -2033,13 +2044,14 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "hka.1",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "T1 出境禁區 6 樓，請依 1 號登機門找館。香港發卡的攜伴條款另訂。"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴",
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "T1 出境禁區 6 樓，請依 1 號登機門找館。香港發卡的攜伴條款另訂。"
-      }
+      "amexNetwork": "plaza"
     },
     {
       "code": "HKG",
@@ -2080,16 +2092,17 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "hk3ax.2",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "T1 出境禁區 6 樓，請依 35 號登機門找館。香港發卡的攜伴條款另訂。"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴",
       "sources": [
         "hg35.3"
       ],
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "T1 出境禁區 6 樓，請依 35 號登機門找館。香港發卡的攜伴條款另訂。"
-      }
+      "amexNetwork": "plaza"
     },
     {
       "code": "HKG",
@@ -2131,13 +2144,14 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "hka.0",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "T1 出境禁區 7 樓。這間環亞與對面的 Centurion Lounge 分別受理入場。"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴",
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "T1 出境禁區 7 樓。這間環亞與對面的 Centurion Lounge 分別受理入場。"
-      }
+      "amexNetwork": "plaza"
     },
     {
       "code": "HKG",
@@ -2227,16 +2241,18 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "ax.ppMFM",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "國際線出發。美運白金與 PP 公告時段不同，請依實際入場憑證查詢。館方營業時間為 05:00–翌日 02:00，黑卡入場時段請另向館方確認。"
         }
       },
       "features": "兒童遊戲區、付費淋浴",
       "amexNetwork": "plaza",
       "sources": [
-        "ax.hrMFM"
-      ],
-      "centurionReview": {
-        "note": "國際線出發。美運白金與 PP 公告時段不同，請依實際入場憑證查詢。"
-      }
+        "ax.hrMFM",
+        "ax.opMFM"
+      ]
     },
     {
       "code": "HND",
@@ -4302,13 +4318,14 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "sina.1",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "限 T1 國際線管制區旅客。T4 的 Blossom 是另一間貴賓室。"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴",
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "限 T1 國際線管制區旅客。T4 的 Blossom 是另一間貴賓室。"
-      }
+      "amexNetwork": "plaza"
     },
     {
       "code": "SIN",
@@ -4817,13 +4834,14 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "ax.ppPEN",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "限國際線出發，請與國內線環亞區分。"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "限國際線出發，請與國內線環亞區分。"
-      }
+      "amexNetwork": "plaza"
     },
     {
       "code": "PEN",
@@ -5248,17 +5266,19 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "ax.ppCRK",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "限國際線出發，櫃位 L3-174。美運白金與 PP 的開放時段不同。館方營業時間為 07:00–12:00、15:00–翌日 02:00，黑卡入場時段請另向館方確認。"
         }
       },
       "features": "點心飲料、Wi-Fi",
       "warning": "各方案公告的時段不同，請先核對所持權益。",
       "amexNetwork": "plaza",
       "sources": [
-        "ax.hrCRK"
-      ],
-      "centurionReview": {
-        "note": "限國際線出發，櫃位 L3-174。美運白金與 PP 的開放時段不同。"
-      }
+        "ax.hrCRK",
+        "ax.opCRK"
+      ]
     },
     {
       "code": "CGK",
@@ -5310,13 +5330,14 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "ax.ppCGK",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "限 T3 國際線出發，其他航廈須先確認能否進入管制區。"
         }
       },
       "features": "兒童遊戲區、祈禱室、付費淋浴",
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "限 T3 國際線出發，其他航廈須先確認能否進入管制區。"
-      }
+      "amexNetwork": "plaza"
     },
     {
       "code": "DPS",
@@ -5365,14 +5386,15 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "ax.ppKTI",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "限國際線管制區。轉機請勿先入境。PP 對兒童的規定與白金卡不同。"
         }
       },
       "features": "點心飲料、Wi-Fi",
       "warning": "各方案的兒童入場規定不同，請先確認。",
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "限國際線管制區。轉機請勿先入境。PP 對兒童的規定與白金卡不同。"
-      }
+      "amexNetwork": "plaza"
     },
     {
       "code": "SAI",
@@ -5706,15 +5728,16 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "ax.ppSYD",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "限 T1 國際線出發，安檢後。抵達旅客可另查入境大廳 B 區館。"
         }
       },
       "features": "點心飲料、Wi-Fi",
       "warning": "2026.12.17 至 12.31，每日 06:00–11:00 可能因客滿限制入場。",
       "alertUntil": "2026-12-31",
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "限 T1 國際線出發，安檢後。抵達旅客可另查入境大廳 B 區館。"
-      }
+      "amexNetwork": "plaza"
     },
     {
       "code": "SYD",
@@ -5742,17 +5765,17 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "ax.ppSYD1",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "位於入境後的公共區域，仍在管制區內轉機的旅客須先具備入境資格。淋浴另計費。"
         }
       },
       "features": "餐飲、淋浴（另付費）",
       "amexNetwork": "plaza",
       "sources": [
         "ax.sydArr"
-      ],
-      "centurionReview": {
-        "note": "位於入境後的公共區域，仍在管制區內轉機的旅客須先具備入境資格。淋浴另計費。",
-        "source": "ax.sydArr"
-      }
+      ]
     },
     {
       "code": "SYD",
@@ -6475,8 +6498,35 @@ const cardLoungeGuide = {
     {
       "code": "HEL",
       "terminal": "主航廈",
-      "name": "Plaza Premium Lounge",
-      "place": "非申根出境區夾層，34 與 40 號登機門之間",
+      "name": "Plaza Premium Lounge Aurora",
+      "place": "非申根出境區，近 40 號登機門",
+      "hours": "10:00–20:00",
+      "methods": {
+        "amex": {
+          "source": "ax.ppHEL",
+          "rule": "限非申根航班出發，未滿 18 歲須由成人陪同。未滿 2 歲兒童由成人陪同可免費入場。持 PP 請至隔壁的 Lumi。"
+        },
+        "amexeva": {
+          "source": "ax.ppHEL",
+          "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "赫爾辛基機場明列 Aurora 接受 Centurion，未細分發卡地。持 PP 請至隔壁的 Lumi。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "amexNetwork": "plaza",
+      "sources": [
+        "ax.aurora",
+        "ax.helHours"
+      ]
+    },
+    {
+      "code": "HEL",
+      "terminal": "主航廈",
+      "name": "Plaza Premium Lounge Lumi",
+      "place": "非申根出境區，近 40 號登機門",
       "hours": "週一至六 06:00–00:00，週日 10:00–00:00",
       "methods": {
         "pp": {
@@ -6489,21 +6539,18 @@ const cardLoungeGuide = {
         },
         "dc": {
           "source": "diners.HEL7"
-        },
-        "amex": {
-          "source": "ax.ppHEL",
-          "rule": "限非申根航班出發，未滿 18 歲須由成人陪同。未滿 2 歲兒童由成人陪同可免費入場。"
-        },
-        "amexeva": {
-          "source": "ax.ppHEL",
-          "sameAs": "amex"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "限非申根出發區，申根區旅客請先確認可否通過證照查驗。淋浴可能另收費。"
-      }
+      "aliases": [
+        "環亞",
+        "環亞機場貴賓室"
+      ],
+      "sources": [
+        "ax.lumi",
+        "ax.helHours"
+      ],
+      "note": "使用 Priority Pass 請至 Lumi，與隔壁的美運合作館分開受理。"
     },
     {
       "code": "HNL",
@@ -7385,16 +7432,18 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "ax.ppYVR",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "限國際線出發，不含赴美航班。美運名錄列合資格卡直接入場最多 3 小時，PP 最多 2 小時。館方營業時間為 06:30–翌日 01:00，黑卡入場時段請另向館方確認。"
         }
       },
       "features": "點心飲料、Wi-Fi",
       "amexNetwork": "plaza",
       "sources": [
-        "ax.hrYVR"
-      ],
-      "centurionReview": {
-        "note": "限國際線出發，不含赴美航班。美運名錄列合資格卡直接入場最多 3 小時，PP 最多 2 小時。"
-      }
+        "ax.hrYVR",
+        "ax.opYVR"
+      ]
     },
     {
       "code": "YYZ",
@@ -7429,16 +7478,18 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "ax.ppYYZ",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "僅限 T3 非美國線國際出發，不含加拿大國內線。從 C32 附近搭電梯至 AT 層。館方營業時間為 05:30–翌日 01:00，黑卡入場時段請另向館方確認。"
         }
       },
       "features": "點心飲料、Wi-Fi",
       "amexNetwork": "plaza",
       "sources": [
-        "ax.hrYYZ"
-      ],
-      "centurionReview": {
-        "note": "僅限 T3 非美國線國際出發，不含加拿大國內線。從 C32 附近搭電梯至 AT 層。"
-      }
+        "ax.hrYYZ",
+        "ax.opYYZ"
+      ]
     },
     {
       "code": "YUL",
@@ -7691,13 +7742,14 @@ const cardLoungeGuide = {
         "amexeva": {
           "source": "ax.ppCAI2",
           "sameAs": "amex"
+        },
+        "amexblack": {
+          "source": "ax.twglobal",
+          "rule": "僅限 T3 國際線出發。通過護照查驗後左轉至 E 區走道盡頭，請與 F、S 區館分開查詢。"
         }
       },
       "features": "點心飲料、Wi-Fi",
-      "amexNetwork": "plaza",
-      "centurionReview": {
-        "note": "僅限 T3 國際線出發。通過護照查驗後左轉至 E 區走道盡頭，請與 F、S 區館分開查詢。"
-      }
+      "amexNetwork": "plaza"
     },
     {
       "code": "JNB",
