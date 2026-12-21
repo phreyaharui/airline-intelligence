@@ -746,6 +746,8 @@ const cardLoungeGuide = {
     "ax.hndAirport": "https://www.delta.com/gb/en/delta-sky-club/locations",
     "ax.phxT3": "https://escapelounges.com/us/airport-lounges/phoenix/terminal-3/",
     "ax.phxT4": "https://escapelounges.com/us/airport-lounges/phoenix/terminal-4/",
+    "ax.khhPP": "https://www.prioritypass.com/zh-Hant-TW/lounges/taiwan-region/kaohsiung-international",
+    "ax.rmqPP": "https://www.prioritypass.com/zh-Hant-TW/lounges/taiwan-region/taichung-taichung-ching-chuan-kang",
     "ax.twglobal": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card",
     "ax.lhEnd": "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MUC/Lufthansa-Senator-Lounge-Non-Schengen--Terminal-2-Satellitengeb-ude-OxKAHufGCC/",
     "ax.directory": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network/",

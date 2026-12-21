@@ -6,7 +6,7 @@ const accessPlans = {
   amexblack: {
     label:'美國運通 Centurion 卡（黑卡）',badge:'Centurion 黑卡',terms:'at.1',
     aliases:'amex american express centurioncard centurion卡 黑卡 美運黑卡 美國運通黑卡 百夫長卡',
-    tip:'全球逾 1,550 間已包含 Priority Pass（PP）。憑黑卡與憑 PP 的規定分開查詢，請先確認會籍及同行費用。',
+    tip:'全球逾 1,550 間已包含 Priority Pass（PP）。使用 PP 須先申辦會籍，並確認適用館別、免費次數及同行費用。',
     entry:amexProof
   },
   amex: {
@@ -232,18 +232,28 @@ const axChecks={
 // A candidate is never an entry method. Do not infer eligibility from another card.
 function amexRelated(guide,{airport,program,terminal,query}){
   const words=roomWords(query);
-  const result={checks:[],notices:[]};
+  const result={checks:[],notices:[],taiwanPP:[]};
   if(program&&!amexIds.includes(program))return result;
   const atLocation=r=>(!airport||r.code===airport)&&(!terminal||r.terminal===terminal);
   const matches=(r,id,terms=words)=>atLocation(r)&&(!program||id===program)&&roomMatches(guide,r,terms,id);
-  const card=program||amexIds.find(id=>words.some(w=>[accessPlans[id].label,...accessPlans[id].aliases.split(' ')].map(simplify).includes(w)&&
+  // In Taiwan searches distinguish the cardholder's options from Centurion-branded lounges.
+  const tw=guide.regions['台灣'];
+  const inTaiwan=tw.includes(airport)||(!airport&&words.some(w=>tw.includes(w.toUpperCase())||
+    ['台灣','台北','桃園','松山','高雄','小港','taiwan','taipei','taoyuan','songshan','kaohsiung'].includes(w)));
+  const byName=inTaiwan&&words.some(w=>['centurion','百夫長'].includes(w));
+  const card=program||(byName?'amexblack':'')||amexIds.find(id=>words.some(w=>[accessPlans[id].label,...accessPlans[id].aliases.split(' ')].map(simplify).includes(w)&&
     amexIds.every(other=>id===other||!accessPlans[other].aliases.split(' ').map(simplify).includes(w))));
-  const ppWords=words.filter(w=>!['pp','prioritypass','pp卡','新貴通'].includes(w));
-  const ppOnly=card==='amexblack'&&ppWords.length<words.length;
+  const terms=byName?words.filter(w=>!['centurion','百夫長'].includes(w)):words;
+  const ppWords=terms.filter(w=>!['pp','prioritypass','pp卡','新貴通'].includes(w));
+  const ppOnly=card==='amexblack'&&ppWords.length<terms.length;
+  // A separate PP membership can cover lounges outside Amex's direct network.
+  if(card==='amexblack'){
+    result.taiwanPP=guide.rooms.filter(r=>tw.includes(r.code)&&r.methods.pp&&matches(r,card,ppWords));
+  }
   if(card==='amexblack'||card==='amexeva'){
     result.checks=guide.rooms.filter(r=>!r.methods[card]&&
       (card==='amexblack'?r.centurionReview:r.amexNetwork==='mexico')&&
-      (!ppOnly||r.methods.pp)&&matches(r,card,ppOnly?ppWords:words));
+      (!ppOnly||r.methods.pp)&&matches(r,card,ppOnly?ppWords:terms));
   }
   if(!ppOnly&&(airport||program||words.length)) result.notices=guide.amexNotices.filter(r=>amexIds.some(id=>matches(r,id)));
   return result;
@@ -476,11 +486,31 @@ function startGuide(guide, host=null){
       (r.warning&&(!r.alertUntil||day<=r.alertUntil)&&!['ax.jade','ax.crest'].includes(review.source)?'<small>'+esc(r.warning)+'</small>':'')+
       '<div class="links">'+link(r.methods.amex.source,'美運館別位置')+extra+'</div>'+route+'</li>';
   }
-  function checkList(checks,expand){
+  function taiwanOptions(rooms,expand){
+    if(!rooms.length)return '';
+    const overlap=rooms.filter(r=>r.centurionReview).length;
+    const info=overlap?'上述環亞館別均列入美運合作名單。台灣黑卡直接入場及攜伴條件須另行確認。'+
+      (rooms.length>overlap?'東方宇逸請使用符合資格的 PP 會籍。':''):'本站僅查到此館接受 PP，未確認可直接出示台灣黑卡。';
+    const items=rooms.map(r=>{
+      const pp=r.methods.pp;
+      const label=r.name.replace('環亞機場貴賓室 · ','環亞 ')+(r.aliases?.[0]?' '+r.aliases[0]:'');
+      const alert=r.warning&&(!r.alertUntil||day<=r.alertUntil)?'<p class="axAlert">'+esc(r.warning)+'</p>':'';
+      return '<li><details><summary><span>'+esc(r.code+' '+r.terminal)+'</span>'+esc(label)+'</summary>'+
+        '<div><p>'+esc(r.place)+'</p><p>PP 名錄時段 '+esc(pp.window||r.hours)+'</p><p>'+esc(pp.rule)+'</p>'+
+        (r.note?'<p>'+esc(r.note)+'</p>':'')+alert+link(pp.source,'PP 入場規定')+'</div></details></li>';
+    }).join('');
+    const other=rooms.some(r=>r.code==='TPE')&&rooms.some(r=>r.code==='TSA')?
+      '<p class="axDining">'+link('ax.khhPP','高雄')+'、'+link('ax.rmqPP','台中')+' 的 PP 名錄僅列餐飲，不計入館數。</p>':'';
+    return '<details class="axTaiwan"'+(expand?' open':'')+'><summary>台灣 · Priority Pass 可用館別（'+rooms.length+' 間）</summary>'+
+      '<p>須出示有效 PP 會員證，適用館別、免費次數及攜伴費依個人會籍而定。</p>'+
+      '<ul>'+items+'</ul><p>'+info+'</p><div class="links">'+link('ax.twglobal','台灣美運權益')+
+      (overlap?link('ax.ppl','環亞合作名單'):'')+'</div>'+other+'</details>';
+  }
+  function checkList(checks,expand,twOnly){
     if(!checks.length)return '';
     const black=!!checks[0].centurionReview;
     const ppCount=checks.filter(r=>r.methods.pp).length;
-    const label=black?'黑卡合作館查核 · '+checks.length+' 間'+(ppCount?'，其中 '+ppCount+' 間另收 PP':''):
+    const label=twOnly?'環亞 '+checks.length+' 間 · 黑卡直接入場條件待確認':black?'黑卡直接入場待確認 · '+checks.length+' 間'+(ppCount?'，其中 '+ppCount+' 間另收 PP':''):
       '長榮簽帳白金 · '+checks.length+' 間待確認';
     const blocks=Object.entries(axChecks).map(([network,[title,reason,refs]])=>{
       const rooms=checks.filter(r=>r.amexNetwork===network);
@@ -528,7 +558,9 @@ function startGuide(guide, host=null){
       '<p>僅列已查核的合作館別。時間為機場當地時間。請依所持方案查看免費次數、兒童與攜伴規定，並向發卡行確認資格。</p>');
     const filters={airport:ap,program:id,terminal,query};
     const rows=findRooms(guide,filters,day);
-    const {checks,notices}=amexRelated(guide,filters);
+    const {checks,notices,taiwanPP}=amexRelated(guide,filters);
+    const twOnly=taiwanPP.length>0&&!rows.length&&checks.every(r=>taiwanPP.includes(r));
+    const diningOnly=!rows.length&&['amexblack','pp'].includes(id)&&['KHH','RMQ'].includes(ap);
     const groups=new Map();
     for(const row of rows){
       const key=row.room.code;
@@ -547,12 +579,15 @@ function startGuide(guide, host=null){
     });
     const tally=checks.length&&rows.length?'已查核 '+(rows.length+checks.length)+' 間 · '+rows.length+' 間有入場依據':
       rows.length?groups.size+' 座機場 · '+rows.length+' 間貴賓室':'';
-    $('count').textContent=[tally,checks.length?checks.length+(checks[0].centurionReview?' 間須核對直接入場資格':' 間待確認'):'',notices.length?notices.length+' 則館別公告':'',pending.length?pending.length+' 項暫停或待確認':''].filter(Boolean).join(' · ')||'0 間貴賓室';
+    $('count').textContent=twOnly?'PP 名錄 '+taiwanPP.length+' 間'+(checks.length?' · 其中 '+checks.length+' 間為環亞':''):
+      diningOnly?'PP 僅列餐飲':[tally,checks.length?checks.length+(checks[0].centurionReview?' 間須核對直接入場資格':' 間待確認'):'',notices.length?notices.length+' 則館別公告':'',pending.length?pending.length+' 項暫停或待確認':''].filter(Boolean).join(' · ')||'0 間貴賓室';
     $('clear').disabled=!(ap||id||terminal||query);
-    const lookup=id==='amexblack'?'此條件下尚無已確認的黑卡館別。請先向黑卡會員服務核對合作館、附屬卡與同行者資格。':expired?'請先核對最新卡別條款，再改選其他入場方案。':visa?'目前條件沒有已核對的 Visa 館別。請核對發卡地與卡別，再到對應方案查詢完整名錄。':ap&&!Object.hasOwn(guide.airports,ap)?'這座機場尚未完成信用卡館別查核，未收錄不代表沒有可用館別。':'此處只列已查核的合作館別。可更換方案或航廈，並向發卡行確認其他可用據點。';
-    const empty=ap&&!Object.hasOwn(guide.airports,ap)?esc(ap)+' 尚未收錄信用卡貴賓室':expired?'這期權益目前不適用':'沒有符合條件的館別';
-    let html=rows.length||checks.length||notices.length?'':'<section class="empty"><h2>'+empty+'</h2><p>'+lookup+(visa?' '+link('visa.list','U.First 名錄')+' '+link('vac.ca.list','Visa 加拿大名錄')+' '+link('vac.br','Visa 巴西'):'')+'</p><button id="all" type="button">'+(ap&&Object.hasOwn(guide.airports,ap)?'查看此機場全部館別':'查看全部館別')+'</button></section>';
-    html+=checkList(checks,!!ap||!rows.length||checks.length<=4);
+    const lookup=diningOnly?'Priority Pass 在此機場僅列 homee KITCHEN 餐飲，未列實體貴賓室。'+link(ap==='KHH'?'ax.khhPP':'ax.rmqPP','PP 機場名錄'):
+      id==='amexblack'?'此條件下尚無已確認的黑卡館別。請先向黑卡會員服務核對合作館、附屬卡與同行者資格。':expired?'請先核對最新卡別條款，再改選其他入場方案。':visa?'目前條件沒有已核對的 Visa 館別。請核對發卡地與卡別，再到對應方案查詢完整名錄。':ap&&!Object.hasOwn(guide.airports,ap)?'這座機場尚未完成信用卡館別查核，未收錄不代表沒有可用館別。':'此處只列已查核的合作館別。可更換方案或航廈，並向發卡行確認其他可用據點。';
+    const empty=diningOnly?'此機場的 PP 項目為餐飲服務':ap&&!Object.hasOwn(guide.airports,ap)?esc(ap)+' 尚未收錄信用卡貴賓室':expired?'這期權益目前不適用':'沒有符合條件的館別';
+    let html=rows.length||checks.length||notices.length||taiwanPP.length?'':'<section class="empty"><h2>'+empty+'</h2><p>'+lookup+(visa?' '+link('visa.list','U.First 名錄')+' '+link('vac.ca.list','Visa 加拿大名錄')+' '+link('vac.br','Visa 巴西'):'')+'</p><button id="all" type="button">'+(ap&&Object.hasOwn(guide.airports,ap)?'查看此機場全部館別':'查看全部館別')+'</button></section>';
+    html+=taiwanOptions(taiwanPP,twOnly);
+    html+=checkList(checks,!twOnly&&(!!ap||!rows.length||checks.length<=4),twOnly);
     const updates=noticeList(notices,!!ap||!rows.length||notices.length===1);
     if(notices.length!==1||!rows.length)html+=updates;
     for(const [key,items] of groups){
@@ -563,7 +598,7 @@ function startGuide(guide, host=null){
       html+='<aside><b>'+esc(r.status||'待確認')+'　'+esc(r.code)+' '+esc(r.terminal)+' '+esc(r.name)+'</b><p>'+esc(r.reason)+'</p><div class="links">'+external(r.sources)+'</div></aside>';
     }
     $('list').innerHTML=html;
-    if(host) host.change({airport:ap,program:id,terminal,query,count:rows.length,checks:checks.length,notices:notices.length});
+    if(host) host.change({airport:ap,program:id,terminal,query,count:rows.length,checks:checks.length,notices:notices.length,ppCount:twOnly?taiwanPP.length:0,diningOnly});
     else $('back').setAttribute('href',route+(ap?'&airport='+encodeURIComponent(ap):''));
     if(!host&&/^https?:$/.test(location.protocol)){
       const share=new URLSearchParams();

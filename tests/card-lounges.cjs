@@ -315,6 +315,33 @@ assert.ok(find('LAS','amex','','Sidecar')[0].room.place.includes('D1'));
 assert.equal(related('','pp','Sidecar').notices.length,0);
 assert.equal(related('','','CLT Sidecar').notices.length,1);
 assert.equal(related('','','TPE 黑卡').checks.length,4);
+const twPP=related('','amexblack').taiwanPP;
+assert.equal(twPP.length,6);
+assert.equal(new Set(twPP).size,6);
+assert.ok(twPP.every(r=>r.methods.pp&&!r.methods.amexblack));
+assert.equal(twPP.filter(r=>r.centurionReview).length,5);
+assert.equal(related('TPE','amexblack').taiwanPP.length,5);
+assert.equal(related('TPE','amexblack','','T1').taiwanPP.length,2);
+assert.equal(related('TPE','amexblack','','T2').taiwanPP.length,3);
+assert.equal(related('TSA','amexblack').taiwanPP.length,1);
+assert.equal(related('KHH','amexblack').taiwanPP.length,0);
+for(const id of ['amex','amexeva','pp','visa',''])assert.equal(related('TPE',id).taiwanPP.length,0);
+for(const q of ['TPE 黑卡','Centurion 卡 桃園','桃園 Centurion','TPE 黑卡 PP','美運黑卡 TPE']){
+  const res=related('','',q);
+  assert.equal(res.taiwanPP.length,5,q);
+  assert.equal(res.checks.length,4,q);
+}
+assert.equal(related('','','台灣 黑卡').taiwanPP.length,6);
+assert.equal(related('','amexblack','環亞').taiwanPP.length,5);
+assert.equal(related('HKG','amexblack').taiwanPP.length,0);
+assert.equal(related('','amexblack','Sidecar').taiwanPP.length,0);
+for(const q of ['東方宇逸','Oriental Club Lounge']){
+  const res=related('TPE','amexblack',q);
+  assert.equal(res.checks.length,0);
+  assert.equal(res.taiwanPP.length,1);
+  assert.equal(res.taiwanPP[0].methods.pp.source,'tp.2');
+}
+['ax.khhPP','ax.rmqPP'].forEach(checkSource);
 assert.equal(related('','amexblack','TPE','T1').checks.length,2);
 assert.equal(related('','amexblack','環亞').checks.length,20);
 assert.equal(related('','amexblack','Escape').checks.length,2);

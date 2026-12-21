@@ -231,3 +231,16 @@ footer .wrap{gap:6px;padding:23px 0;flex-wrap:wrap}
 .axChecks .axAlt{margin-top:auto;font-size:.87rem;color:#175341;background:#eff9f5;padding:9px 12px;border-radius:8px;line-height:1.55}
 .axAlt a{display:inline-block;margin-top:6px}
 @media(max-width:420px){.axChecks li:has(.axCheckedName){padding:11px 12px}.axChecks .axAlt{padding:9px 10px}}
+
+.axTaiwan{margin:0 0 16px;padding:0 16px;border-radius:13px;background:#f2fbf8;border:1px solid #b4dfd2;color:#155542;font-size:.93rem;overflow-wrap:anywhere}
+.axTaiwan summary{color:inherit;padding:13px 0;line-height:1.5}
+.axTaiwan ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;list-style:none;padding:0;margin:12px 0}
+.axTaiwan li{border:1px solid #d0e8e0;background:#fff;border-radius:9px;color:var(--ink)}
+.axTaiwan li summary{padding:11px 12px}
+.axTaiwan li summary span{display:inline-block;color:#18684f;font-size:.85rem;width:4.15rem;font-variant-numeric:tabular-nums}
+.axTaiwan li div{padding:0 12px 12px;font-size:.89rem;line-height:1.6}
+.axTaiwan li p{margin:0 0 5px}
+.axTaiwan .axAlert{color:#824315}
+.axTaiwan .links{margin:8px 0 14px}
+@media(max-width:780px){.axTaiwan{padding:0 12px;font-size:.9rem}.axTaiwan ul{grid-template-columns:minmax(0,1fr)}}
+.axTaiwan .axDining{border-top:1px solid #cfebe1;margin:10px 0 12px;padding-top:10px;font-size:.86rem}
