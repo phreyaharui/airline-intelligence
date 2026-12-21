@@ -372,10 +372,8 @@ function startGuide(guide, host=null){
     '<p>美國運通、JCB 以台灣發卡條款為準。大來與銀聯請留意發卡地。這裡只列已核對的館別，未收錄仍可向發卡行查詢。</p>'+
     '<div class="links">'+link('at.1','美國運通')+link('jcb.0','JCB 台灣')+link('m1.0','Mastercard 常見問題')+link('vc6.1','Visa 台灣')+link('visa.tw','Visa 商務卡')+link('vac.ca.list','Visa 加拿大名錄')+link('vac.br','Visa 巴西')+link('diners.global','Diners Club')+link('up.hk','銀聯港澳')+link('up.kr','銀聯韓國')+link('dpgen.0','龍騰常見問題')+'</div>';
   const axLinks=keys=>keys.map(key=>link(key,sources[key]||'館別資訊')).join(' ');
-  const axButtons=[['amexblack','Centurion 黑卡'],['amex','簽帳白金'],['amexeva','長榮白金']];
   const countNetwork=(...nets)=>guide.rooms.filter(r=>nets.includes(r.amexNetwork)).length;
   const core=countNetwork('centurion','local','australia'), sideCount=countNetwork('sidecar');
-  const coming=guide.amexNotices.filter(r=>r.amexNetwork==='sidecar').length;
   const blackTotal=guide.rooms.filter(r=>r.methods.amexblack).length;
   const partners=guide.rooms.filter(r=>r.centurionReview);
   const dual=partners.filter(r=>r.methods.pp).length;
@@ -387,46 +385,24 @@ function startGuide(guide, host=null){
     '<p>一般館 '+core+' 間、Sidecar '+sideCount+' 間、墨西哥 '+countNetwork('mexico')+' 間、環亞 '+countNetwork('plaza')+' 間。環亞資格依公開資料推定，附卡與攜伴待確認。</p>'+
     '<p>另有 '+partners.length+' 間黑卡資格待確認，未計入名單，其中 '+dual+' 間另收 PP。長白另有 '+countNetwork('eva')+' 間長榮指定館，墨西哥資格待確認。</p>'+
     '<p>2026.10.01 起，三張卡的漢莎航空貴賓室禮遇均已終止。'+link('ax.lhEnd','美運公告')+'</p></div>';
-  const axPanel=document.createElement('section');
-  axPanel.className='axPanel';
-  axPanel.setAttribute('aria-label','台灣美國運通卡別與權益');
-  axPanel.innerHTML='<div class="axTop"><span>美國運通 · 台灣發卡</span>'+
-    '<span class="axDate">查核日 '+esc(guide.amexUpdated)+'</span></div>'+
-    '<div class="axButtons" role="group" aria-label="依美國運通卡別查詢">'+axButtons.map(([key,label])=>
-      '<button type="button" data-ax="'+key+'">'+label+'</button>').join('')+'</div>'+
-    '<div class="axActions"><button type="button" class="axToggle" aria-expanded="false" aria-controls="axComparison">比較三張卡的入場與攜伴規定'+chevron+'</button>'+
-    '<button type="button" class="axSide" aria-pressed="false">Sidecar 小型館 · '+sideCount+' 營業中／'+coming+' 籌備中</button>'+
-    '<button type="button" data-ax="pp" class="axPP">查 Priority Pass 館別 →</button></div>'+
-    '<div id="axComparison" hidden>'+axTotals+amexComparison.map(([title,black,white,note,refs])=>{
+  // Use the same help slot for every issuer. The program select is the only card picker.
+  const help=$('helptext').parentElement;
+  const amexHelp=document.createElement('details');
+  amexHelp.className='help axHelp';
+  amexHelp.innerHTML='<summary>美運三卡入場與攜伴規定</summary>'+
+    '<p class="axDate">台灣發卡 · 查核日 '+esc(guide.amexUpdated)+'</p>'+
+    axTotals+amexComparison.map(([title,black,white,note,refs])=>{
       const evaOnly=refs.includes('ax.eva');
       return '<section class="axSection"><h3>'+esc(title)+'</h3>'+
         '<div class="axPair"><div><h4>Centurion 黑卡</h4><p>'+esc(black)+'</p></div>'+
         '<div><h4>'+(evaOnly?'一般簽帳白金':'一般及長榮簽帳白金')+'</h4><p>'+esc(white)+'</p></div></div>'+
         (note?'<p class="'+(evaOnly?'axEva':'axNote')+'">'+esc(note)+'</p>':'')+
         '<div class="links">'+axLinks(refs)+'</div></section>';
-    }).join('')+'</div>';
-  $('guide').before(axPanel);
-  const compareToggle=axPanel.querySelector('.axToggle');
-  compareToggle.addEventListener('click',()=>{
-    const content=$('axComparison');
-    content.hidden=!content.hidden;
-    compareToggle.setAttribute('aria-expanded',String(!content.hidden));
-  });
-  const sideButton=axPanel.querySelector('.axSide');
-  sideButton.addEventListener('click',()=>{
-    const clear=sideButton.getAttribute('aria-pressed')==='true';
-    if(!clear){
-      selectAirport('');
-      terminal='';
-      if(!amexIds.includes(program.value))program.value='';
-      $('axComparison').hidden=true;
-      compareToggle.setAttribute('aria-expanded','false');
-    }
-    search.value=clear?'':'Sidecar';
-    render();
-  });
-  const pickPlan=id=>{
-    program.value=id;
+    }).join('');
+  help.after(amexHelp);
+  const pickPlan=()=>{
+    const id=program.value;
+    amexHelp.open=help.open=false;
     if(id==='pp'&&simplify(search.value)==='sidecar')search.value='';
     if(id==='pp'||amexIds.includes(id)){
       // A card-name search should not suppress another card's list after switching.
@@ -434,9 +410,6 @@ function startGuide(guide, host=null){
     }
     render();
   };
-  for(const btn of axPanel.querySelectorAll('[data-ax]')){
-    btn.addEventListener('click',()=>pickPlan(btn.dataset.ax));
-  }
   function amexInfo(room,ids){
     const lines=[];
     const platinum=ids.filter(id=>id==='amex'||id==='amexeva');
@@ -554,11 +527,8 @@ function startGuide(guide, host=null){
   function render(){
     day=today();
     const ap=airport.value, id=program.value, plan=accessPlans[id], query=search.value;
-    axPanel.hidden=!!id&&!amexIds.includes(id)&&id!=='pp';
-    for(const btn of axPanel.querySelectorAll('.axButtons button')) btn.setAttribute('aria-pressed',String(id===btn.dataset.ax));
-    axPanel.querySelector('.axPP').hidden=id==='pp';
-    sideButton.hidden=id==='pp';
-    sideButton.setAttribute('aria-pressed',String(simplify(query)==='sidecar'&&!ap&&!terminal));
+    help.hidden=amexIds.includes(id);
+    amexHelp.hidden=!help.hidden;
     const visa=['visa','vca','vac'].includes(id)||/visa|威士|ufirst|^vac$/i.test(simplify(query));
     const options=terminals();
     $('facets').hidden=options.length<2;
@@ -640,6 +610,7 @@ function startGuide(guide, host=null){
   function reset(keepAirport=false){
     if(!keepAirport||!Object.hasOwn(guide.airports,airport.value)) selectAirport('');
     program.value=search.value=terminal='';
+    amexHelp.open=help.open=false;
     render();
     program.focus();
   }
@@ -648,7 +619,7 @@ function startGuide(guide, host=null){
     if(word&&Object.entries(guide.airports).some(([id,[name]])=>simplify(id)===word||simplify(name)===word))search.value='';
   }
   airport.addEventListener('change',()=>{terminal='';removeLocationTerm();render()});
-  program.addEventListener('change',()=>pickPlan(program.value));
+  program.addEventListener('change',pickPlan);
   if(!host) search.addEventListener('input',render);
   $('clear').addEventListener('click',()=>reset());
   $('list').addEventListener('click',e=>{if(e.target.id==='all') reset(true)});
