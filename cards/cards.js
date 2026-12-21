@@ -34,7 +34,7 @@ const accessPlans = {
   },
   vac: {
     label:'Visa 專屬館 · 巴西與阿根廷', badge:'Visa 南美專屬館', terms:'vac.br', aliases:'威士 vac visaairportcompanion 南美',
-    tip:'聖保羅 GRU 適用 Visa Infinite，布宜諾斯艾利斯 EZE 適用 Visa Signature。入場方式與費用依發卡地及館別而異。',
+    tip:'聖保羅 GRU 適用 Visa Infinite，布宜諾斯艾利斯 EZE 適用阿根廷發行的 Visa Signature。入場方式與費用依發卡地及館別而異。',
     entry:'請備妥護照、同名登機證及該館要求的信用卡或入場碼。本人及同行者的免費名額、可用次數與費用以發卡行及 App 顯示為準。'
   },
   dc: {
@@ -242,7 +242,10 @@ function roomMatches(guide,room,words,id){
     // Match the accessible departure zone, not a warning directing travellers elsewhere.
     if(room.departureZones){
       if(/^(赴美線?|美國線|美國預先清關|transborder|us|美國航線)$/.test(word))return room.departureZones.includes('us');
-      if(/^(加拿大)?(國內線?|domestic)$/.test(word))return room.departureZones.includes('dom');
+      if(/^(抵達|入境|到達|arrivals?)$/.test(word))return room.departureZones.includes('arrival');
+      if(/^(出發|出境|departures?)$/.test(word))return !room.departureZones.some(z=>z==='arrival'||z==='public')&&(word!=='出境'||room.departureZones.some(z=>z==='intl'||z==='us'));
+      if(/^加拿大國內線?$/.test(word))return guide.regions['加拿大'].includes(room.code)&&room.departureZones.includes('dom');
+      if(/^(國內線?|domestic)$/.test(word))return room.departureZones.includes('dom');
       if(/^(國際線?|international)$/.test(word))return room.departureZones.includes('intl');
     }
     if(word==='jcb') return id==='jp'||id==='lk';
@@ -347,6 +350,8 @@ function startGuide(guide, host=null){
     return url?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' <span aria-hidden="true">↗</span></a>':'';
   };
   const sources={
+    'la.sjo':'聖荷西機場','la.jm':'牙買加館方時間','la.sclA':'The Lounge 位置','la.sclB':'Pacific Club 位置',
+    'la.gol':'GOL 入場方案','la.plG':'環亞抵達館','la.mSAN4':'Mastercard 館別狀態','la.avlocal':'Avianca 館別指引','la.cmcity':'美洲機場館別',
     'sfo.ci':'舊金山機場・華航','sfo.vs':'舊金山機場・維珍','jfk.af':'法航紐約館','ord.af':'法航芝加哥館',
     'iad.map':'杜勒斯機場','dfw.first':'環亞優逸庭',
     'lhr.blush':'環亞持卡入場時段','lgw.pp':'PP 蓋威克各館時間','fra.af':'法航營業時間','fco.t3':'環亞營業時間','mxp.t1':'米蘭機場館別',

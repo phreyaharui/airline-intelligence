@@ -1,5 +1,6 @@
 activity.ceair.com
 aerolineas.com.ar
+aeropuertolasamericas.com
 agencias.iberia.com
 airport.mastercard.com
 airports.hawaii.gov
@@ -158,6 +159,7 @@ ru.airchina.com
 s3.ap-southeast-1.amazonaws.com
 saga-ab.jp
 saleslink.aa.com
+salonesvip.cl
 saudiarabiaairports.com
 selfservice.ceair.com
 seo.vietjetair.com
@@ -422,6 +424,7 @@ www.sendai-airport.co.jp
 www.shenzhenair.com
 www.sichuanair.com
 www.singaporeair.com
+www.sjoairport.com
 www.skyharbor.com
 www.skyteamlounges.com
 www.solaseedair.jp
@@ -456,6 +459,7 @@ www.united.com
 www.velocityfrequentflyer.com
 www.vietjetair.com
 www.vietnamairlines.com
+www.vipattractions.com
 www.viracopos.com
 www.virginatlantic.com
 www.virginaustralia.com

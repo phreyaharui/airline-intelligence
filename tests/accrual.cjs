@@ -539,3 +539,26 @@ for(const [id,airport,count] of [['AC','YYZ',5],['DL','SEA',3],['DL','ATL',8],['
  assert.equal(run('roomList("'+id+'").filter(r=>r.code==="'+airport+'").length'),count,id+' '+airport);
 }
 console.log('PASS North American contract access, guest rules and separate concourses');
+
+// Check distinct access rules even when the operating lounge is shared.
+for(const [id,airport,count] of [['AV','BOG',4],['AV','MDE',2],['CM','PTY',2],['TK','PTY',2],['G3','GRU',2],['G3','GIG',2],['LA','SCL',3],['LA','LIM',2],['DL','LIM',2]]){
+ assert.equal(run('roomList("'+id+'").filter(r=>r.code==="'+airport+'").length'),count,id+' '+airport);
+}
+assert.match(roomHTML('LA','SCL'),/Signature Lounge.*Premium Lounge.*WorldMember Lounge.*附卡不適用/);
+assert.match(roomHTML('LA','LIM'),/04:30.*Premium Economy/);
+assert.doesNotMatch(roomHTML('LA','LIM'),/WorldMember/);
+assert.match(roomHTML('DL','SCL'),/Delta One.*Gold Medallion/);
+assert.match(roomHTML('AV','BOG'),/D1、D2.*國際線.*INSIGNIA/);
+assert.match(roomHTML('AV','MDE'),/3 號門.*Diamond/);
+assert.match(roomHTML('AV','UIO'),/A11/);
+assert.match(roomHTML('CM','PTY'),/擇一.*208 號/);
+assert.match(roomHTML('CM','SDQ'),/B4.*不適用/);
+assert.match(roomHTML('TK','PTY'),/21:30.*21:00/);
+assert.match(roomHTML('G3','GRU'),/東側.*Magno.*西側/);
+assert.match(roomHTML('G3','GIG'),/B36、B37/);
+assert.match(roomHTML('AR','EZE'),/Oro.*40 美元/);
+assert.match(roomHTML('AA','EZE'),/Iberia VIP Lounge/);
+assert.match(roomHTML('IB','EZE'),/Admirals Club/);
+assert.match(roomHTML('QR','GRU'),/QR774/);
+assert.match(roomHTML('QF','SCL'),/起飛前 3 小時/);
+console.log('PASS Latin American and Caribbean airport and carrier eligibility');

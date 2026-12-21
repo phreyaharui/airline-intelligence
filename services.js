@@ -1409,7 +1409,7 @@ const serviceNotes = {
    "1 或 2 件",
    "每件 23 kg，件數依航線。指定南美國內線 Basic 不含託運。"
   ],
-  "access": "聖地牙哥國際線出發，依艙等、LATAM Pass 身分或付費資格分配館別，各區入場條件不同。",
+  "access": "聖地牙哥與利馬依艙等、會籍分配不同館別。波哥大、聖保羅及布宜諾斯艾利斯另有國際線館。憑艙等入場須符合當日出發航段資格。",
   "bagSources": [
    [
     "行李 1 · latamairlines.com",
@@ -1439,8 +1439,8 @@ const serviceNotes = {
    "另付費",
    "一般託運每件 23 kg，額外行李可透過官網加購。"
   ],
-  "access": "Smiles 鑽石會員可使用符合航線的 GOL Smiles Lounge。國內與國際出發區分開，合作卡適用範圍不同。",
-  "guest": "Smiles 鑽石會員可免費帶 1 位。",
+  "access": "聖保羅 GRU 與里約 GIG 各設國內、國際出發館，限持本站出發登機證的合格票價或會員使用。",
+  "guest": "Smiles Diamante 可帶 1 位，Magno 可帶配偶、子女及另 1 位同行者。",
   "bagSources": [
    [
     "行李 · voegol.com.br",

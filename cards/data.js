@@ -163,12 +163,52 @@ const cardLoungeGuide = {
       "YUL",
       "YYC"
     ],
-    "拉丁美洲": [
+    "墨西哥": [
       "MEX",
       "MTY",
-      "TIJ",
+      "TIJ"
+    ],
+    "中美洲": [
+      "PTY",
+      "GUA",
+      "SAL",
+      "SJO",
+      "LIR",
+      "SAP"
+    ],
+    "加勒比海": [
+      "SJU",
+      "PUJ",
+      "SDQ",
+      "MBJ",
+      "KIN",
+      "NAS",
+      "AUA",
+      "CUR",
+      "BGI",
+      "POS"
+    ],
+    "南美洲": [
+      "BOG",
+      "BAQ",
+      "BGA",
+      "MDE",
+      "CTG",
+      "CLO",
+      "UIO",
+      "GYE",
+      "LIM",
+      "CUZ",
+      "SCL",
+      "EZE",
+      "AEP",
+      "MVD",
+      "ASU",
+      "VVI",
       "GRU",
-      "EZE"
+      "GIG",
+      "BSB",
+      "VCP"
     ],
     "非洲": [
       "CAI",
@@ -729,13 +769,149 @@ const cardLoungeGuide = {
       "蒂華納",
       "墨西哥 Mexico Tijuana"
     ],
-    "GRU": [
-      "聖保羅瓜魯尤斯",
-      "巴西 Brazil Sao Paulo São Paulo Guarulhos"
+    "PTY": [
+      "巴拿馬城托庫門",
+      "巴拿馬 Panama City Tocumen Panamá 中美洲"
+    ],
+    "GUA": [
+      "瓜地馬拉市拉奧羅拉",
+      "瓜地馬拉 Guatemala City La Aurora 中美洲"
+    ],
+    "SAL": [
+      "聖薩爾瓦多",
+      "薩爾瓦多 San Salvador El Salvador 中美洲"
+    ],
+    "SJO": [
+      "聖荷西胡安聖瑪麗亞",
+      "哥斯大黎加 San Jose San José Costa Rica Juan Santamaría 中美洲"
+    ],
+    "LIR": [
+      "賴比瑞亞瓜納卡斯特",
+      "哥斯大黎加 Liberia Daniel Oduber Guanacaste Costa Rica 中美洲"
+    ],
+    "SAP": [
+      "聖佩德羅蘇拉",
+      "宏都拉斯 Honduras San Pedro Sula Ramon Villeda Morales 中美洲"
+    ],
+    "SJU": [
+      "聖胡安穆尼奧斯馬林",
+      "波多黎各 Puerto Rico San Juan Luis Muñoz Marín 加勒比海"
+    ],
+    "PUJ": [
+      "蓬塔卡納",
+      "多明尼加共和國 Punta Cana Dominican Republic 加勒比海"
+    ],
+    "SDQ": [
+      "聖多明哥美洲",
+      "多明尼加共和國 Santo Domingo Las Americas Las Américas Dominican Republic 加勒比海"
+    ],
+    "MBJ": [
+      "蒙特哥灣桑斯特",
+      "牙買加 蒙特哥貝 Jamaica Montego Bay Sangster 加勒比海"
+    ],
+    "KIN": [
+      "京斯敦諾曼曼利",
+      "牙買加 金斯頓 Jamaica Kingston Norman Manley 加勒比海"
+    ],
+    "NAS": [
+      "拿騷平德林",
+      "巴哈馬 Nassau Lynden Pindling Bahamas 加勒比海"
+    ],
+    "AUA": [
+      "阿魯巴貝婭特麗克斯女王",
+      "Aruba Queen Beatrix Oranjestad 加勒比海"
+    ],
+    "CUR": [
+      "古拉索哈托",
+      "庫拉索 Curaçao Curacao Willemstad Hato 加勒比海"
+    ],
+    "BGI": [
+      "布里奇敦格蘭特利亞當斯",
+      "巴貝多 Bridgetown Barbados Grantley Adams 加勒比海"
+    ],
+    "POS": [
+      "西班牙港皮亞科",
+      "千里達及托巴哥 Port of Spain Piarco Trinidad Tobago 加勒比海"
+    ],
+    "BOG": [
+      "波哥大埃爾多拉多",
+      "哥倫比亞 Colombia Bogota Bogotá El Dorado 南美洲"
+    ],
+    "BAQ": [
+      "巴蘭幾亞",
+      "哥倫比亞 Colombia Barranquilla Ernesto Cortissoz 南美洲"
+    ],
+    "BGA": [
+      "布卡拉曼加",
+      "哥倫比亞 Colombia Bucaramanga Palonegro 南美洲"
+    ],
+    "MDE": [
+      "麥德林何塞瑪麗亞科爾多瓦",
+      "哥倫比亞 Colombia Medellin Medellín Jose Maria Cordova 南美洲"
+    ],
+    "CTG": [
+      "卡塔赫納拉斐爾努涅斯",
+      "哥倫比亞 Colombia Cartagena Rafael Nuñez 南美洲"
+    ],
+    "CLO": [
+      "卡利阿方索博尼利亞",
+      "哥倫比亞 Colombia Cali Alfonso Bonilla Aragon 南美洲"
+    ],
+    "UIO": [
+      "基多蘇克雷元帥",
+      "厄瓜多 Ecuador Quito Mariscal Sucre 南美洲"
+    ],
+    "GYE": [
+      "瓜亞基爾何塞華金",
+      "厄瓜多 Ecuador Guayaquil Jose Joaquin de Olmedo 南美洲"
+    ],
+    "LIM": [
+      "利馬豪爾赫查維茲",
+      "秘魯 Peru Lima Jorge Chavez Chávez 南美洲"
+    ],
+    "CUZ": [
+      "庫斯科",
+      "秘魯 Peru Cusco Cuzco Alejandro Velasco Astete 南美洲"
+    ],
+    "SCL": [
+      "聖地牙哥（智利）",
+      "智利 Santiago Chile Arturo Merino Benitez 南美洲"
     ],
     "EZE": [
       "布宜諾斯艾利斯埃塞薩",
-      "阿根廷 Argentina Buenos Aires Ezeiza Ministro Pistarini"
+      "阿根廷 Argentina Buenos Aires Ezeiza Ministro Pistarini 南美洲"
+    ],
+    "AEP": [
+      "布宜諾斯艾利斯荷西紐貝瑞",
+      "阿根廷 Argentina Buenos Aires Aeroparque Jorge Newbery 南美洲"
+    ],
+    "MVD": [
+      "蒙特維多卡拉斯科",
+      "烏拉圭 Montevideo Carrasco Uruguay 南美洲"
+    ],
+    "ASU": [
+      "亞松森西爾維奧佩蒂羅西",
+      "巴拉圭 Asuncion Asunción Paraguay Silvio Pettirossi 南美洲"
+    ],
+    "VVI": [
+      "聖克魯斯維魯維魯",
+      "玻利維亞 Santa Cruz Viru Viru Bolivia 南美洲"
+    ],
+    "GRU": [
+      "聖保羅瓜魯尤斯",
+      "巴西 Brazil Sao Paulo São Paulo Guarulhos 南美洲"
+    ],
+    "GIG": [
+      "里約熱內盧加利昂",
+      "巴西 Brazil Rio de Janeiro Galeao Galeão 南美洲"
+    ],
+    "BSB": [
+      "巴西利亞",
+      "巴西 Brazil Brasilia Brasília 南美洲"
+    ],
+    "VCP": [
+      "坎皮納斯維拉科波斯",
+      "巴西 Brazil Sao Paulo Campinas Viracopos 南美洲"
     ],
     "CAI": [
       "開羅",
@@ -1631,7 +1807,215 @@ const cardLoungeGuide = {
     "dp.dny.3": "https://en.dragonpass.com.cn/lounge/405340",
     "dp.dpj": "https://en.dragonpass.com.cn/lounge/412133",
     "dp.dpj.1": "https://en.dragonpass.com.cn/lounge/398595",
-    "dp.dpSFO.4": "https://en.dragonpass.com.cn/lounge/412629"
+    "dp.dpSFO.4": "https://en.dragonpass.com.cn/lounge/412629",
+    "la.pPTY3": "https://www.prioritypass.com/en-GB/lounges/panama/tocumen-international/pty3-copa-club",
+    "la.mPTY3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PTY3",
+    "la.pPTY4": "https://www.prioritypass.com/en-GB/lounges/panama/tocumen-international/pty4-the-lounge-panama-by-global-lounge-network",
+    "la.mPTY4": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PTY4",
+    "la.pPTY5": "https://www.prioritypass.com/en-GB/lounges/panama/tocumen-international/pty5-copa-club",
+    "la.mPTY5": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PTY5",
+    "la.pPTY6": "https://www.prioritypass.com/en-GB/lounges/panama/tocumen-international/pty6-the-lounge",
+    "la.mPTY6": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PTY6",
+    "la.pGUA2": "https://www.prioritypass.com/en-GB/lounges/guatemala/la-aurora-international/gua2-casa-del-ron-aeropuerto",
+    "la.mGUA2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GUA2",
+    "la.pGUA4": "https://www.prioritypass.com/en-GB/lounges/guatemala/la-aurora-international/gua4-copa-club",
+    "la.mGUA4": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GUA4",
+    "la.pSAL1": "https://www.prioritypass.com/en-GB/lounges/el-salvador/el-salvador-international/sal1-aeroconnections-vip-lounge",
+    "la.mSAL1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAL1",
+    "la.pSAL2": "https://www.prioritypass.com/en-GB/lounges/el-salvador/el-salvador-international/sal2-aeroconnections-vip-lounge-2",
+    "la.mSAL2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAL2",
+    "la.pSAL3": "https://www.prioritypass.com/en-GB/lounges/el-salvador/el-salvador-international/sal3-casa-del-ron-aeropuerto",
+    "la.mSAL3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAL3",
+    "la.pSJO4": "https://www.prioritypass.com/en-GB/lounges/costa-rica/juan-santamaria-international/sjo4-vip-santamaria",
+    "la.sjo": "https://www.sjoairport.com/vip-lounges/?lang=en",
+    "la.pSJO5": "https://www.prioritypass.com/en-GB/lounges/costa-rica/juan-santamaria-international/sjo5-vip-lounge-costa-rica",
+    "la.d385035": "https://en.dragonpass.com.cn/lounge/385035",
+    "la.pLIR3": "https://www.prioritypass.com/en-GB/lounges/costa-rica/daniel-oduber-quiros-international/lir3-pura-lounge",
+    "la.pSAP2": "https://www.prioritypass.com/en-GB/lounges/honduras/ramon-villeda-morales-international/sap2-salas-internacionales-vip-club",
+    "la.mSAP2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAP2",
+    "la.pSJU5": "https://www.prioritypass.com/en-GB/lounges/puerto-rico/luis-munoz-marin-international/sju5-the-lounge-san-juan-at-terminal-a",
+    "la.mSJU5": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SJU5",
+    "la.pSJU6": "https://www.prioritypass.com/en-GB/lounges/puerto-rico/luis-munoz-marin-international/sju6-the-lounge-san-juan-at-terminal-b",
+    "la.mSJU6": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SJU6",
+    "la.pSJU4": "https://www.prioritypass.com/en-GB/lounges/puerto-rico/luis-munoz-marin-international/sju4-the-lounge-san-juan-at-terminal-c",
+    "la.mSJU4": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SJU4",
+    "la.mPUJ4": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PUJ4",
+    "la.d340899": "https://en.dragonpass.com.cn/lounge/340899",
+    "la.pPUJ1": "https://www.prioritypass.com/en-GB/lounges/dominican-republic/punta-cana-international/puj1-vip-lounge-punta-cana-departures",
+    "la.mPUJ1": "https://airport.mastercard.com/lounge-finder/lounge?loungecode=PUJ1",
+    "la.pPUJ2": "https://www.prioritypass.com/en-GB/lounges/dominican-republic/punta-cana-international/puj2-vip-lounge-departures",
+    "la.mPUJ2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PUJ2",
+    "la.d340886": "https://en.dragonpass.com.cn/lounge/340886",
+    "la.pPUJ3": "https://www.prioritypass.com/en-GB/lounges/dominican-republic/punta-cana-international/puj3-vip-lounge-punta-cana-departures",
+    "la.mPUJ3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PUJ3",
+    "la.pSDQ3": "https://www.prioritypass.com/es-LA/lounges/dominican-republic/las-americas-international/sdq3-sala-caribe",
+    "la.mSDQ3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SDQ3",
+    "la.pSDQ4": "https://www.prioritypass.com/en-GB/lounges/dominican-republic/las-americas-international/sdq4-copa-club",
+    "la.mSDQ4": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SDQ4",
+    "la.pMBJ": "https://www.prioritypass.com/zh-Hant-TW/lounges/jamaica/sangster-international/mbj-club-mobay",
+    "la.mMBJ": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MBJ",
+    "la.d101205": "https://en.dragonpass.com.cn/lounge/101205",
+    "la.jm": "https://www.vipattractions.com/faqs/",
+    "la.pMBJ2": "https://www.prioritypass.com/en-GB/lounges/jamaica/sangster-international/mbj2-club-mobay-arrivals-lounge",
+    "la.mMBJ2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MBJ2",
+    "la.pKIN": "https://www.prioritypass.com/en-GB/lounges/jamaica/norman-manley-international/kin-club-kingston",
+    "la.mKIN": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=KIN",
+    "la.d101206": "https://en.dragonpass.com.cn/lounge/101206",
+    "la.pNAS2": "https://www.prioritypass.com/en-GB/lounges/bahamas/lynden-pindling-international/nas2-the-lignum-club-at-lpia",
+    "la.mNAS2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=NAS2",
+    "la.pNAS4": "https://www.prioritypass.com/en-GB/lounges/bahamas/lynden-pindling-international/nas4-the-lounge-nassau",
+    "la.pAUA": "https://www.prioritypass.com/en-GB/lounges/aruba/queen-beatrix-international/aua-international-vip-lounge",
+    "la.mAUA": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=AUA",
+    "la.pAUA1": "https://www.prioritypass.com/en-GB/lounges/aruba/queen-beatrix-international/aua1-international-vip-lounge",
+    "la.mAUA1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=AUA1",
+    "la.pCUR": "https://www.prioritypass.com/en-GB/lounges/curacao/curacao-hato-international/cur-vip-lounge",
+    "la.mCUR": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CUR",
+    "la.pBGI": "https://www.prioritypass.com/en-GB/lounges/barbados/grantley-adams-international/bgi-airlines-executive-lounge",
+    "la.mBGI": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BGI",
+    "la.pTRI": "https://www.prioritypass.com/en-GB/lounges/trinidad-and-tobago/piarco-international/tri-v-i-p-flyers-club",
+    "la.mTRI": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=TRI",
+    "la.pBAQ2": "https://www.prioritypass.com/en-GB/lounges/colombia/ernesto-cortissoz-international/baq2-cumbia-lounge",
+    "la.mBAQ2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BAQ2",
+    "la.pBAQ3": "https://www.prioritypass.com/en-GB/lounges/colombia/ernesto-cortissoz-international/baq3-macondo-lounge",
+    "la.mBAQ3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=baq3",
+    "la.pBAQ4": "https://www.prioritypass.com/en-GB/lounges/colombia/ernesto-cortissoz-international/baq4-sala-vip-lounge-las-americas",
+    "la.mBAQ4": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BAQ4",
+    "la.pBGA1": "https://www.prioritypass.com/en-GB/lounges/colombia/palonegro-international/bga1-the-lounge-bucaramanga",
+    "la.mBGA1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BGA1",
+    "la.pBGA2": "https://www.prioritypass.com/es-LA/lounges/colombia/palonegro-international/bga2-harmony-lounge-bucaramanga",
+    "la.mBGA2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BGA2",
+    "la.d410729": "https://en.dragonpass.com.cn/lounge/410729",
+    "la.pBOG9": "https://www.prioritypass.com/en-GB/lounges/colombia/el-dorado-international/bog9-el-dorado-lounge-international-departures",
+    "la.mBOG9": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BOG9",
+    "la.d399518": "https://en.dragonpass.com.cn/lounge/399518",
+    "la.pBOG10": "https://www.prioritypass.com/en-GB/lounges/colombia/el-dorado-international/bog10-copa-club-international-departures",
+    "la.mBOG10": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BOG10",
+    "la.pBOG11": "https://www.prioritypass.com/en-GB/lounges/colombia/el-dorado-international/bog11-the-lounge-bogota-domestic-departures-concourse-d",
+    "la.mBOG11": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=bog11",
+    "la.pBOG15": "https://www.prioritypass.com/en-GB/lounges/colombia/el-dorado-international/bog15-zeppelin-lounge",
+    "la.mBOG15": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BOG15",
+    "la.pBOG14": "https://www.prioritypass.com/en-GB/lounges/colombia/el-dorado-international/bog14-harmony-lounge-bogota",
+    "la.mBOG14": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BOG14",
+    "la.d410725": "https://en.dragonpass.com.cn/lounge/410725",
+    "la.d410726": "https://en.dragonpass.com.cn/lounge/410726",
+    "la.d437163": "https://en.dragonpass.com.cn/lounge/437163",
+    "la.pMDE1": "https://www.prioritypass.com/en-GB/lounges/colombia/jose-maria-cordova-international/mde1-the-lounge-medellin-nacional",
+    "la.mMDE1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MDE1",
+    "la.pMDE5": "https://www.prioritypass.com/en-GB/lounges/colombia/jose-maria-cordova-international/mde5-harmony-lounge-nacional",
+    "la.mMDE5": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MDE5",
+    "la.pMDE2": "https://www.prioritypass.com/en-GB/lounges/colombia/jose-maria-cordova-international/mde2-the-lounge-medellin-international",
+    "la.mMDE2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=mde2",
+    "la.pMDE3": "https://www.prioritypass.com/en-GB/lounges/colombia/jose-maria-cordova-international/mde3-harmony-lounge-internacional",
+    "la.mMDE3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MDE3",
+    "la.pCTG1": "https://www.prioritypass.com/en-GB/lounges/colombia/cartagena-rafael-nunez/ctg1-avianca-sala-vip",
+    "la.mCTG1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CTG1",
+    "la.pCLO1": "https://www.prioritypass.com/en-GB/lounges/colombia/cali-a-bonilla-aragon-intl/clo1-avianca-sala-vip",
+    "la.mCLO1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CLO1",
+    "la.pCTG4": "https://www.prioritypass.com/en-GB/lounges/colombia/cartagena-rafael-nunez/ctg4-heroica-vip-lounge-ctg-intl",
+    "la.mCTG4": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CTG4",
+    "la.pCTG5": "https://www.prioritypass.com/en-GB/lounges/colombia/cartagena-rafael-nunez/ctg5-heroica-vip-lounge-ctg-domestic",
+    "la.mCTG5": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CTG5",
+    "la.pCLO4": "https://www.prioritypass.com/zh-Hant-TW/lounges/colombia/cali-a-bonilla-aragon-intl/clo4-sala-vip-lounge-las-americas",
+    "la.mCLO4": "https://airport.mastercard.com/es/lounge-finder/lounge?loungecode=CLO4",
+    "la.pCLO5": "https://www.prioritypass.com/en-GB/lounges/colombia/cali-a-bonilla-aragon-intl/clo5-elite-lounge",
+    "la.mCLO5": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CLO5",
+    "la.pCLO6": "https://www.prioritypass.com/en-GB/lounges/colombia/cali-a-bonilla-aragon-intl/clo6-elite-air-lounge",
+    "la.pUIO": "https://www.prioritypass.com/en-GB/lounges/ecuador/mariscal-sucre-international/uio-sala-vip-internacional",
+    "la.mUIO": "https://airport.mastercard.com/es/lounge-finder/lounge?loungecode=UIO",
+    "la.pUIO1": "https://www.prioritypass.com/en-GB/lounges/ecuador/mariscal-sucre-international/uio1-sala-vip-domestica",
+    "la.mUIO1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=UIO1",
+    "la.pUIO2": "https://www.prioritypass.com/en-GB/lounges/ecuador/mariscal-sucre-international/uio2-layover-stay",
+    "la.mUIO2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=UIO2",
+    "la.pGYE": "https://www.prioritypass.com/en-GB/lounges/ecuador/jose-joaquin-de-olmedo-international/gye-aeropuertos-vip-club",
+    "la.mGYE": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GYE",
+    "la.pGYE2": "https://www.prioritypass.com/en-GB/lounges/ecuador/jose-joaquin-de-olmedo-international/gye2-aeropuertos-vip-club",
+    "la.mGYE2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GYE2",
+    "la.pLIM11": "https://www.prioritypass.com/en-GB/lounges/peru/jorge-chavez-international/lim11-the-club-lim",
+    "la.mLIM11": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LIM11",
+    "la.pLIM18": "https://www.prioritypass.com/en-GB/lounges/peru/jorge-chavez-international/lim18-the-club-lim-2",
+    "la.mLIM18": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LIM18",
+    "la.pLIM16": "https://www.prioritypass.com/en-GB/lounges/peru/jorge-chavez-international/lim16-the-club-at-lim-domestic",
+    "la.mLIM16": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LIM16",
+    "la.pCUZ2": "https://www.prioritypass.com/en-GB/lounges/peru/cusco-ava-international/cuz2-hanaq-vip-lounge-cusco",
+    "la.mCUZ2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CUZ2",
+    "la.pSCL8": "https://www.prioritypass.com/en-GB/lounges/chile/arturo-merino-benitez-international/scl8-skyteam-lounge",
+    "la.mSCL8": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SCL8",
+    "la.pSCL11": "https://www.prioritypass.com/en-GB/lounges/chile/arturo-merino-benitez-international/scl11-salones-vip-pacific-club",
+    "la.mSCL11": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SCL11",
+    "la.pSAN2": "https://www.prioritypass.com/en-GB/lounges/chile/arturo-merino-benitez-international/san2-salones-vip-pacific-club",
+    "la.sclB": "https://salonesvip.cl/salon-santiago-nacional",
+    "la.pSAN4": "https://www.prioritypass.com/en-GB/lounges/chile/arturo-merino-benitez-international/san4-the-lounge",
+    "la.sclA": "https://salonesvip.cl/eng/salon-the-lounge-nacional",
+    "la.mSAN4": "https://airport.mastercard.com/lounge-finder/lounge?loungecode=SAN4",
+    "la.pEZE3": "https://www.prioritypass.com/en-GB/lounges/argentina/ministro-pistarini-international/eze3-star-alliance-lounge-buenos-aires",
+    "la.mEZE3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=EZE3",
+    "la.pEZE6": "https://www.prioritypass.com/en-GB/lounges/argentina/ministro-pistarini-international/eze6-ezeiza-lounge",
+    "la.mEZE6": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=EZE6",
+    "la.d437246": "https://en.dragonpass.com.cn/lounge/437246",
+    "la.pEZE11": "https://www.prioritypass.com/zh-Hant-TW/lounges/argentina/ministro-pistarini-international/eze11-ezeiza-lounge-cabotaje",
+    "la.mEZE11": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=EZE11",
+    "la.d501142": "https://en.dragonpass.com.cn/lounge/501142",
+    "la.d3588779": "https://en.dragonpass.com.cn/lounge/3588779",
+    "la.pAEP2": "https://www.prioritypass.com/en-GB/lounges/argentina/jorge-newbery-airpark/aep2-amae-lounge-aeroparque",
+    "la.mAEP2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=AEP2",
+    "la.pMVD2": "https://www.prioritypass.com/en-GB/lounges/uruguay/carrasco-gral-cesareo-l-berisso-international/mvd2-aeropuertos-vip-club-partidas",
+    "la.mMVD2": "https://airport.mastercard.com/lounge-finder/lounge?loungecode=MVD2",
+    "la.pASU1": "https://www.prioritypass.com/es-LA/lounges/paraguay/silvio-pettirossi-international/asu1-vip-gold",
+    "la.mASU1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ASU1",
+    "la.pVVI1": "https://www.prioritypass.com/en-GB/lounges/bolivia/viru-viru-international/vvi1-vip-lounge-santa-cruz-de-la-sierra",
+    "la.mVVI1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=VVI1",
+    "la.pVVI2": "https://www.prioritypass.com/en-GB/lounges/bolivia/viru-viru-international/vvi2-the-lounge-vip",
+    "la.mVVI2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=VVI2",
+    "la.pVVI3": "https://www.prioritypass.com/en-GB/lounges/bolivia/viru-viru-international/vvi3-the-lounge-vip",
+    "la.mVVI3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=VVI3",
+    "la.d4192387": "https://en.dragonpass.com.cn/lounge/4192387",
+    "la.pGRU21": "https://www.prioritypass.com/en-GB/lounges/brazil/sao-paulo-guarulhos-governador-andre-franco-montoro-international/gru21-w-lounge-guarulhos",
+    "la.mGRU21": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GRU21",
+    "la.d412815": "https://en.dragonpass.com.cn/lounge/412815",
+    "la.mGRU23": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GRU23",
+    "la.pGRU24": "https://www.prioritypass.com/en-GB/lounges/brazil/sao-paulo-guarulhos-governador-andre-franco-montoro-international/gru24-w-premium-lounge-the-west",
+    "la.mGRU24": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GRU24",
+    "la.pGRU26": "https://www.prioritypass.com/en-GB/lounges/brazil/sao-paulo-guarulhos-governador-andre-franco-montoro-international/gru26-the-lounge-sao-paulo-international",
+    "la.mGRU26": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GRU26",
+    "la.pGRU27": "https://www.prioritypass.com/en-GB/lounges/brazil/sao-paulo-guarulhos-governador-andre-franco-montoro-international/gru27-the-lounge-sao-paulo-domestic",
+    "la.mGRU27": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GRU27",
+    "la.pGRU30": "https://www.prioritypass.com/en-GB/lounges/brazil/sao-paulo-guarulhos-governador-andre-franco-montoro-international/gru30-advantage-vip-lounge",
+    "la.mGRU30": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GRU30",
+    "la.d413204": "https://en.dragonpass.com.cn/lounge/413204",
+    "la.d413461": "https://en.dragonpass.com.cn/lounge/413461",
+    "la.d362619": "https://en.dragonpass.com.cn/lounge/362619",
+    "la.gol": "https://www.voegol.com.br/pt-br/servicos-gol/lounge-gol-smiles",
+    "la.d406023": "https://en.dragonpass.com.cn/lounge/406023",
+    "la.pGIG2": "https://www.prioritypass.com/en-GB/lounges/brazil/rio-de-janeiro-galeao-international/gig2-lounge-gol-smiles-international",
+    "la.pGIG9": "https://www.prioritypass.com/en-GB/lounges/brazil/rio-de-janeiro-galeao-international/gig9-lounge-gol-smiles-domestic",
+    "la.mGIG9": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GIG9",
+    "la.d362621": "https://en.dragonpass.com.cn/lounge/362621",
+    "la.pGIG16": "https://www.prioritypass.com/en-GB/lounges/brazil/rio-de-janeiro-galeao-international/gig16-flybondi-by-global-lounge-network",
+    "la.mGIG16": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GIG16",
+    "la.pGIG7": "https://www.prioritypass.com/en-GB/lounges/brazil/rio-de-janeiro-galeao-international/gig7-plaza-premium-lounge",
+    "la.mGIG7": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GIG7",
+    "la.d8010": "https://en.dragonpass.com.cn/lounge/8010",
+    "la.d8009": "https://en.dragonpass.com.cn/lounge/8009",
+    "la.pGIG8": "https://www.prioritypass.com/en-GB/lounges/brazil/rio-de-janeiro-galeao-international/gig8-plaza-premium-lounge",
+    "la.mGIG8": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GIG8",
+    "la.d8011": "https://en.dragonpass.com.cn/lounge/8011",
+    "la.plG": "https://www.plazapremiumlounge.com/en-uk/find/americas/brazil/rio-de-janeiro/rio-de-janeiro-riogaleao-tom-jobim-international/arrivals-terminal-two",
+    "la.pBSB": "https://www.prioritypass.com/en-GB/lounges/brazil/brasilia-international-presidente-j-kubitschek-intl/bsb-aeroportos-vip-club",
+    "la.mBSB": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BSB",
+    "la.pBSB1": "https://www.prioritypass.com/en-GB/lounges/brazil/brasilia-international-presidente-j-kubitschek-intl/bsb1-aeroportos-vip-club",
+    "la.mBSB1": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BSB1",
+    "la.pBSB2": "https://www.prioritypass.com/en-GB/lounges/brazil/brasilia-international-presidente-j-kubitschek-intl/bsb2-vip-express-club-pier-sul",
+    "la.mBSB2": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BSB2",
+    "la.pBSB3": "https://www.prioritypass.com/en-GB/lounges/brazil/brasilia-international-presidente-j-kubitschek-intl/bsb3-vip-express-club-pier-norte",
+    "la.mBSB3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BSB3",
+    "la.pVCP3": "https://www.prioritypass.com/en-GB/lounges/brazil/viracopos-campinas-international/vcp3-ambaar-club",
+    "la.mVCP3": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=VCP3",
+    "la.pVCP8": "https://www.prioritypass.com/en-GB/lounges/brazil/viracopos-campinas-international/vcp8-the-lounge-viracopos",
+    "la.mVCP8": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=VCP8",
+    "la.pVCP12": "https://www.prioritypass.com/en-GB/lounges/brazil/viracopos-campinas-international/vcp12-advantage-vip-lounge-regular-entrance",
+    "la.mVCP12": "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=VCP12F",
+    "la.avlocal": "https://www.avianca.com/es/experiencia-avianca/en-el-aeropuerto/salas-vip",
+    "la.cmcity": "https://aeropuertolasamericas.com/servicios-premium/salas-vip/"
   },
   pending: [
     {
@@ -1698,6 +2082,17 @@ const cardLoungeGuide = {
       "reason": "龍騰暫停受理。PP 與 Mastercard 各有指定時段。",
       "sources": [
         "dp.dpSFO.4"
+      ]
+    },
+    {
+      "code": "SCL",
+      "terminal": "T1",
+      "program": "mc",
+      "name": "The Lounge · Nacional",
+      "status": "Mastercard 暫停受理",
+      "reason": "暫不接受 Mastercard 入場。持其他會籍請依各方案規定。",
+      "sources": [
+        "la.mSAN4"
       ]
     }
   ],
@@ -9515,40 +9910,1504 @@ const cardLoungeGuide = {
       "note": "快速安檢入口位於一般安檢前，經 Carl’s Jr. 旁通道上 2 樓。"
     },
     {
-      "code": "GRU",
-      "terminal": "T3",
-      "name": "W Premium Lounge - The Pier",
-      "place": "國際線安檢後，指廊末端右側登機門附近",
+      "code": "PTY",
+      "terminal": "T1",
+      "name": "Copa Club",
+      "place": "國際線安檢後 2 樓，130、133 號登機門上方",
+      "hours": "05:30–22:15",
+      "methods": {
+        "pp": {
+          "source": "la.pPTY3",
+          "rule": "須年滿 18 歲，限起飛前 5 小時內入場，最多攜伴 1 人，費用依方案計算。未滿 2 歲免費，兒童須由成人陪同。"
+        },
+        "mc": {
+          "source": "la.mPTY3",
+          "rule": "須年滿 18 歲，限起飛前 5 小時內入場，最多攜伴 1 人，費用依方案計算。未滿 2 歲免費，兒童須由成人陪同。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "aliases": [
+        "巴拿馬航空"
+      ]
+    },
+    {
+      "code": "PTY",
+      "terminal": "T1",
+      "name": "The Lounge Panama by Global Lounge Network",
+      "place": "出境查驗後往 101–115 號登機門，Panama Store 對面",
       "hours": "24 小時",
       "methods": {
         "pp": {
-          "source": "pp.GRU1",
-          "rule": "最多停留 3 小時。限國際線，可能因客滿限制入場。未滿 2 歲免費。"
+          "source": "la.pPTY4",
+          "rule": "限國際線出發及轉機。最多停留 3 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。"
         },
         "mc": {
-          "source": "mc.GRU1",
-          "rule": "最多停留 3 小時。限國際線，可能因客滿限制入場。未滿 2 歲免費。"
-        },
-        "dc": {
-          "source": "diners.GRU28"
+          "source": "la.mPTY4",
+          "rule": "限國際線出發及轉機。最多停留 3 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。"
         }
       },
-      "features": "點心飲料、Wi-Fi"
+      "departureZones": [
+        "intl"
+      ]
     },
     {
-      "code": "GRU",
-      "terminal": "T3",
-      "name": "Visa Infinite Lounge",
-      "place": "國際線出境安檢及護照查驗後，往登機門方向左側",
-      "hours": "24 小時",
-      "features": "餐飲、Wi-Fi、淋浴",
+      "code": "PTY",
+      "terminal": "T2",
+      "name": "Copa Club",
+      "place": "國際線及轉機區，208 號登機門附近搭電扶梯上 3 樓",
+      "hours": "05:30–22:15",
       "methods": {
-        "vac": {
-          "source": "vipVisa",
-          "rule": "限已開通國際交易的 Visa Infinite 正、附卡。限國際線起飛前 4 小時內入場，最多停留 3 小時。一般最多攜伴 3 人，未滿 6 歲由家長或監護人陪同免費。"
+        "pp": {
+          "source": "la.pPTY5",
+          "rule": "須年滿 18 歲，限起飛前 5 小時內入場，最多攜伴 1 人，費用依方案計算。未滿 2 歲免費，兒童須由成人陪同。"
+        },
+        "mc": {
+          "source": "la.mPTY5",
+          "rule": "須年滿 18 歲，限起飛前 5 小時內入場，最多攜伴 1 人，費用依方案計算。未滿 2 歲免費，兒童須由成人陪同。"
         }
       },
-      "note": "拉丁美洲及加勒比海地區發行的卡片（委內瑞拉除外）請在 Visa Airport Companion 取碼。其他地區發卡請洽現場櫃檯核卡、確認費用。T2 國際線旅客請預留往返時間。"
+      "departureZones": [
+        "intl"
+      ],
+      "aliases": [
+        "巴拿馬航空"
+      ]
+    },
+    {
+      "code": "PTY",
+      "terminal": "T2",
+      "name": "The Lounge",
+      "place": "國際線出境查驗後，204 號門搭電扶梯上 3 樓",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pPTY6",
+          "rule": "最多停留 3 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。客滿時限制入場。"
+        },
+        "mc": {
+          "source": "la.mPTY6",
+          "rule": "最多停留 3 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。客滿時限制入場。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "GUA",
+      "terminal": "主航廈",
+      "name": "Casa del Ron Aeropuerto",
+      "place": "北翼出境查驗後約 100 公尺，6 與 7 號登機門之間",
+      "hours": "03:30–21:00",
+      "methods": {
+        "pp": {
+          "source": "la.pGUA2",
+          "rule": "未滿 1 歲免費。每人最多 3 杯免費酒精飲品。"
+        },
+        "mc": {
+          "source": "la.mGUA2",
+          "rule": "未滿 1 歲免費。每人最多 3 杯免費酒精飲品。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ],
+      "warning": "元旦、耶穌受難日及聖誕節休館。"
+    },
+    {
+      "code": "GUA",
+      "terminal": "主航廈",
+      "name": "Copa Club",
+      "place": "安檢後左轉，14 號登機門旁",
+      "hours": "03:30–16:30",
+      "methods": {
+        "pp": {
+          "source": "la.pGUA4",
+          "rule": "持卡人須滿 18 歲。未滿 2 歲免費，兒童須由成人陪同。請穿著整齊休閒服裝。"
+        },
+        "mc": {
+          "source": "la.mGUA4",
+          "rule": "持卡人須滿 18 歲。未滿 2 歲免費，兒童須由成人陪同。請穿著整齊休閒服裝。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ],
+      "aliases": [
+        "巴拿馬航空"
+      ]
+    },
+    {
+      "code": "SAL",
+      "terminal": "主航廈",
+      "name": "Aeroconnections VIP Lounge · 13 號門",
+      "place": "安檢及出境查驗後左轉，13 號登機門旁",
+      "hours": "24 小時，依航班調整",
+      "methods": {
+        "pp": {
+          "source": "la.pSAL1",
+          "rule": "最多停留 5 小時。未滿 5 歲免費。不可穿短褲。"
+        },
+        "mc": {
+          "source": "la.mSAL1",
+          "rule": "最多停留 5 小時。未滿 5 歲免費。不可穿短褲。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ]
+    },
+    {
+      "code": "SAL",
+      "terminal": "主航廈",
+      "name": "Aeroconnections VIP Lounge · 19 號門",
+      "place": "2 樓往 19 號登機門，限國際線及轉機",
+      "hours": "24 小時，依航班調整",
+      "methods": {
+        "pp": {
+          "source": "la.pSAL2",
+          "rule": "最多停留 5 小時。未滿 5 歲免費。不可穿短褲。"
+        },
+        "mc": {
+          "source": "la.mSAL2",
+          "rule": "最多停留 5 小時。未滿 5 歲免費。不可穿短褲。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "SAL",
+      "terminal": "主航廈",
+      "name": "Casa del Ron Aeropuerto",
+      "place": "國際線及轉機區 2 樓，14 與 15 號登機門之間",
+      "hours": "03:30–21:00",
+      "methods": {
+        "pp": {
+          "source": "la.pSAL3",
+          "rule": "未滿 3 歲免費，部分單點餐點另計。"
+        },
+        "mc": {
+          "source": "la.mSAL3",
+          "rule": "未滿 3 歲免費，部分單點餐點另計。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "warning": "元旦及聖誕節休館。"
+    },
+    {
+      "code": "SJO",
+      "terminal": "主航廈",
+      "name": "VIP Santamaria · VIP VISA",
+      "place": "安檢後 3 樓，5 號登機門附近",
+      "hours": "04:30–20:00",
+      "methods": {
+        "pp": {
+          "source": "la.pSJO4",
+          "rule": "限起飛前 3 小時內入場。最多攜伴 2 人，未滿 10 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ],
+      "warning": "請出示 PP 會員憑證，不能直接刷信用卡入場。",
+      "sources": [
+        "la.sjo"
+      ]
+    },
+    {
+      "code": "SJO",
+      "terminal": "主航廈",
+      "name": "VIP Lounge Costa Rica · VIP MasterCard",
+      "place": "安檢後，19 號登機門附近上層",
+      "hours": "04:00–20:00",
+      "methods": {
+        "pp": {
+          "source": "la.pSJO5",
+          "rule": "限起飛前 3 小時內入場。未滿 10 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ],
+      "sources": [
+        "la.sjo"
+      ]
+    },
+    {
+      "code": "SJO",
+      "terminal": "主航廈",
+      "name": "BAC Credomatic",
+      "place": "國際線安檢後 3 樓，依機場指標往 19 號登機門附近上層",
+      "hours": "04:30–20:00",
+      "methods": {
+        "dp": {
+          "source": "la.d385035",
+          "rule": "最多停留 3 小時，未滿 7 歲免費。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "note": "龍騰指引標示在 17 號門附近，請認明 BAC Credomatic 招牌。",
+      "sources": [
+        "la.sjo"
+      ]
+    },
+    {
+      "code": "LIR",
+      "terminal": "主航廈",
+      "name": "Pura Lounge",
+      "place": "安檢後 8 號登機門對面",
+      "hours": "09:00–17:00",
+      "methods": {
+        "pp": {
+          "source": "la.pLIR3",
+          "rule": "最多停留 3 小時，未滿 10 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ]
+    },
+    {
+      "code": "SAP",
+      "terminal": "主航廈",
+      "name": "Salas Internacionales VIP Club",
+      "place": "安檢後從登機區走樓梯上 3 樓",
+      "hours": "04:00–翌日 01:00，依航班調整",
+      "methods": {
+        "pp": {
+          "source": "la.pSAP2",
+          "rule": "未滿 12 歲免費。每人最多 4 杯酒精飲品，餐飲限館內享用。"
+        },
+        "mc": {
+          "source": "la.mSAP2",
+          "rule": "未滿 12 歲免費。每人最多 4 杯酒精飲品，餐飲限館內享用。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ]
+    },
+    {
+      "code": "SJU",
+      "terminal": "A 航廈",
+      "name": "The Lounge San Juan · A",
+      "place": "安檢後左轉，穿過免稅店，在右手邊",
+      "hours": "06:00–20:00",
+      "methods": {
+        "pp": {
+          "source": "la.pSJU5",
+          "rule": "限起飛前 3 小時內入場。每位持卡人可免費帶 1 名未滿 12 歲兒童。須穿上衣及鞋子，客滿時限制入場。"
+        },
+        "mc": {
+          "source": "la.mSJU5",
+          "rule": "限起飛前 3 小時內入場。每位持卡人可免費帶 1 名未滿 12 歲兒童。須穿上衣及鞋子，客滿時限制入場。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ]
+    },
+    {
+      "code": "SJU",
+      "terminal": "B 航廈",
+      "name": "The Lounge San Juan · B",
+      "place": "國際線安檢後在免稅店右轉，直走即達",
+      "hours": "06:00–20:00",
+      "methods": {
+        "pp": {
+          "source": "la.pSJU6",
+          "rule": "限起飛前 3 小時內入場。每位持卡人可免費帶 1 名未滿 12 歲兒童。須穿上衣及鞋子，客滿時限制入場。"
+        },
+        "mc": {
+          "source": "la.mSJU6",
+          "rule": "限起飛前 3 小時內入場。每位持卡人可免費帶 1 名未滿 12 歲兒童。須穿上衣及鞋子，客滿時限制入場。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "SJU",
+      "terminal": "C 航廈",
+      "name": "The Lounge San Juan · C",
+      "place": "從 B 安檢站左轉往 C 航廈，依 The Lounge 指標搭電梯按 3R",
+      "hours": "06:00–20:00",
+      "methods": {
+        "pp": {
+          "source": "la.pSJU4",
+          "rule": "限起飛前 3 小時內入場。每位持卡人可免費帶 1 名未滿 12 歲兒童。須穿上衣及鞋子，客滿時限制入場。"
+        },
+        "mc": {
+          "source": "la.mSJU4",
+          "rule": "限起飛前 3 小時內入場。每位持卡人可免費帶 1 名未滿 12 歲兒童。須穿上衣及鞋子，客滿時限制入場。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ]
+    },
+    {
+      "code": "PUJ",
+      "terminal": "A 航廈",
+      "name": "VIP Lounge · A5/6",
+      "place": "國際線出境查驗後，美食街前方，5 與 6 號登機門對面",
+      "hours": "11:00–18:30",
+      "methods": {
+        "mc": {
+          "source": "la.mPUJ4",
+          "rule": "請出示實體卡或電子卡及從 PUJ 出發的登機證。最多停留 2 小時。"
+        },
+        "dp": {
+          "source": "la.d340899",
+          "rule": "請出示實體卡或電子卡及從 PUJ 出發的登機證。最多停留 2 小時。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "warning": "限成人入場，不接待兒童。"
+    },
+    {
+      "code": "PUJ",
+      "terminal": "A 航廈",
+      "name": "VIP Lounge Punta Cana · A16",
+      "place": "國際線出境查驗後，16 號登機門附近",
+      "hours": "08:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "la.pPUJ1",
+          "rule": "請出示實體卡或電子卡及從 PUJ 出發的登機證。最多停留 2 小時。未滿 2 歲免費，兒童須由成人陪同。"
+        },
+        "mc": {
+          "source": "la.mPUJ1",
+          "rule": "請出示實體卡或電子卡及從 PUJ 出發的登機證。最多停留 2 小時。未滿 2 歲免費，兒童須由成人陪同。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "PUJ",
+      "terminal": "B 航廈",
+      "name": "VIP Lounge Punta Cana · B24",
+      "place": "國際線出境查驗後，美食街後，24 號登機門旁",
+      "hours": "08:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "la.pPUJ2",
+          "rule": "請出示實體卡或電子卡及從 PUJ 出發的登機證。限起飛前 2 小時內入場。未滿 2 歲免費，兒童須由成人陪同。"
+        },
+        "mc": {
+          "source": "la.mPUJ2",
+          "rule": "請出示實體卡或電子卡及從 PUJ 出發的登機證。限起飛前 2 小時內入場。未滿 2 歲免費，兒童須由成人陪同。"
+        },
+        "dp": {
+          "source": "la.d340886",
+          "rule": "請出示實體卡或電子卡及從 PUJ 出發的登機證。限起飛前 2 小時內入場。未滿 2 歲免費，兒童須由成人陪同。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "note": "PP 及 Mastercard 指引為 3 樓，龍騰標示 2 樓，請依 B24 旁的 VIP 指標前往。"
+    },
+    {
+      "code": "PUJ",
+      "terminal": "B 航廈",
+      "name": "VIP Lounge Punta Cana · B29",
+      "place": "國際線出境查驗後，美食街後，2 樓 29 號登機門左側",
+      "hours": "08:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "la.pPUJ3",
+          "rule": "請出示實體卡或電子卡及從 PUJ 出發的登機證。最多停留 2 小時。未滿 2 歲免費，兒童須由成人陪同。"
+        },
+        "mc": {
+          "source": "la.mPUJ3",
+          "rule": "請出示實體卡或電子卡及從 PUJ 出發的登機證。最多停留 2 小時。未滿 2 歲免費，兒童須由成人陪同。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "SDQ",
+      "terminal": "A 航廈",
+      "name": "Sala Caribe",
+      "place": "國際線安檢後右轉往 A 區，穿過商店約 25 公尺，右轉循 VIP 指標",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pSDQ3",
+          "rule": "最多停留 3 小時，未滿 3 歲免費。兒童須由成人陪同。"
+        },
+        "mc": {
+          "source": "la.mSDQ3",
+          "rule": "最多停留 3 小時，未滿 3 歲免費。兒童須由成人陪同。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "SDQ",
+      "terminal": "B 航廈",
+      "name": "Copa Club",
+      "place": "B 航廈 2 樓北指廊，B4 對面",
+      "hours": "05:00–17:00",
+      "methods": {
+        "pp": {
+          "source": "la.pSDQ4",
+          "rule": "未滿 2 歲免費。須穿著整齊休閒服裝。"
+        },
+        "mc": {
+          "source": "la.mSDQ4",
+          "rule": "未滿 2 歲免費。須穿著整齊休閒服裝。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "warning": "限搭乘 Copa 或合資格的星空聯盟聯營航班。聯營旅客請先向 Copa 確認。",
+      "aliases": [
+        "巴拿馬航空"
+      ],
+      "sources": [
+        "la.cmcity"
+      ]
+    },
+    {
+      "code": "MBJ",
+      "terminal": "出境",
+      "name": "Club Mobay · 出境館",
+      "place": "出境安檢後上夾層，右轉往 8、9 號門，入口在 12 號門對面",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "la.pMBJ",
+          "rule": "未滿 2 歲免費。客滿時限制入場。",
+          "window": "06:00–22:00"
+        },
+        "mc": {
+          "source": "la.mMBJ",
+          "rule": "未滿 2 歲免費。客滿時限制入場。",
+          "window": "06:00–22:00"
+        },
+        "dp": {
+          "source": "la.d101205",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。",
+          "window": "04:00–22:00"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "note": "出境航廈 1 樓一般安檢區設有快速通道，使用條件依入場方案及現場容量而定。",
+      "sources": [
+        "la.jm"
+      ]
+    },
+    {
+      "code": "MBJ",
+      "terminal": "入境",
+      "name": "Club Mobay · 抵達館",
+      "place": "通過移民查驗及海關後，進入地面交通大廳直行",
+      "hours": "06:00–20:00",
+      "methods": {
+        "pp": {
+          "source": "la.pMBJ2",
+          "rule": "本人及同行者均須出示已確認的當日登機證。最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "la.mMBJ2",
+          "rule": "本人及同行者均須出示已確認的當日登機證。最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "arrival"
+      ],
+      "warning": "限抵達旅客。入館資格不含專人接機。",
+      "sources": [
+        "la.jm"
+      ]
+    },
+    {
+      "code": "KIN",
+      "terminal": "出境",
+      "name": "Club Kingston · 出境館",
+      "place": "安檢後上樓往西端，經美食街後搭電梯或電扶梯下至夾層",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "la.pKIN",
+          "rule": "未滿 2 歲免費。",
+          "window": "05:00–21:00"
+        },
+        "mc": {
+          "source": "la.mKIN",
+          "rule": "未滿 2 歲免費。",
+          "window": "05:00–21:00"
+        },
+        "dp": {
+          "source": "la.d101206",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。",
+          "window": "04:00–21:00"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "warning": "營運商公告出境館為 05:00–20:00，清晨與晚間請先確認。入境館僅供預約接機服務旅客使用。",
+      "sources": [
+        "la.jm"
+      ]
+    },
+    {
+      "code": "NAS",
+      "terminal": "國內及國際線",
+      "name": "The Lignum Club at LPIA",
+      "place": "安檢後 2 樓，電扶梯與美食街之間",
+      "hours": "10:00–21:30",
+      "methods": {
+        "pp": {
+          "source": "la.pNAS2",
+          "rule": "持卡人須年滿 18 歲。最多停留 3 小時。未滿 2 歲免費。兒童須由成人陪同，禁止穿著短褲或泳裝。"
+        },
+        "mc": {
+          "source": "la.mNAS2",
+          "rule": "持卡人須年滿 18 歲。最多停留 3 小時。未滿 2 歲免費。兒童須由成人陪同，禁止穿著短褲或泳裝。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ],
+      "warning": "限國內線和非美國目的地的國際線旅客。"
+    },
+    {
+      "code": "NAS",
+      "terminal": "赴美線",
+      "name": "The Lounge Nassau",
+      "place": "美國出發區 2 樓，C41 附近",
+      "hours": "06:30–18:30",
+      "methods": {
+        "pp": {
+          "source": "la.pNAS4",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。禁止穿著短褲或泳裝。"
+        }
+      },
+      "departureZones": [
+        "us"
+      ],
+      "warning": "限赴美旅客。"
+    },
+    {
+      "code": "AUA",
+      "terminal": "主航廈",
+      "name": "International VIP Lounge · 2 號門",
+      "place": "安檢後搭電梯或電扶梯上 1 樓，左轉往 2 號門",
+      "hours": "11:00–19:00",
+      "methods": {
+        "pp": {
+          "source": "la.pAUA",
+          "rule": "未滿 12 歲無法入場。"
+        },
+        "mc": {
+          "source": "la.mAUA",
+          "rule": "未滿 12 歲無法入場。"
+        }
+      },
+      "departureZones": [
+        "intl",
+        "us"
+      ],
+      "warning": "週六僅開放赴美旅客入場。"
+    },
+    {
+      "code": "AUA",
+      "terminal": "主航廈",
+      "name": "International VIP Lounge · 8 號門",
+      "place": "護照查驗後依指標往 8 號門",
+      "hours": "10:00–17:00",
+      "methods": {
+        "pp": {
+          "source": "la.pAUA1",
+          "rule": "未滿 12 歲無法入場。每位成人最多 3 杯免費酒精飲品。"
+        },
+        "mc": {
+          "source": "la.mAUA1",
+          "rule": "未滿 12 歲無法入場。每位成人最多 3 杯免費酒精飲品。"
+        }
+      },
+      "departureZones": [
+        "us"
+      ],
+      "warning": "每日限赴美旅客。"
+    },
+    {
+      "code": "CUR",
+      "terminal": "主航廈",
+      "name": "VIP Lounge",
+      "place": "護照查驗及安檢後左轉，穿過免稅店往西側，4 號門對面",
+      "hours": "08:30–20:30",
+      "methods": {
+        "pp": {
+          "source": "la.pCUR",
+          "rule": "須出示實體卡或電子卡。最多停留 3 小時，未滿 3 歲免費。"
+        },
+        "mc": {
+          "source": "la.mCUR",
+          "rule": "須出示實體卡或電子卡。最多停留 3 小時，未滿 3 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ]
+    },
+    {
+      "code": "BGI",
+      "terminal": "出境航廈",
+      "name": "Airlines Executive Lounge",
+      "place": "安檢及出境查驗後，12 與 13 號門之間，搭電梯或走樓梯",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "la.pBGI",
+          "rule": "未滿 12 歲免費，請穿著整齊。",
+          "window": "11:30–20:30"
+        },
+        "mc": {
+          "source": "la.mBGI",
+          "rule": "未滿 12 歲免費，請穿著整齊。",
+          "window": "11:00–20:00，聖誕節休館"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ]
+    },
+    {
+      "code": "POS",
+      "terminal": "主航廈",
+      "name": "V.I.P. Flyers’ Club",
+      "place": "通過免稅區後，從安檢站右側、1 號門前的樓梯或電扶梯上樓",
+      "hours": "05:00–23:30，週六至 19:00",
+      "methods": {
+        "pp": {
+          "source": "la.pTRI",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "la.mTRI",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ],
+      "warning": "聖誕節休館。"
+    },
+    {
+      "code": "BOG",
+      "terminal": "T1",
+      "name": "El Dorado Lounge",
+      "place": "國際線出境 A8 對面",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pBOG9",
+          "rule": "最多停留 6 小時，未滿 12 歲免費。"
+        },
+        "mc": {
+          "source": "la.mBOG9",
+          "rule": "最多停留 6 小時，未滿 12 歲免費。"
+        },
+        "dp": {
+          "source": "la.d399518",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "warning": "自助餐另收費。"
+    },
+    {
+      "code": "BOG",
+      "terminal": "T1",
+      "name": "Copa Club",
+      "place": "國際線安檢後 A6 附近",
+      "hours": "03:00–21:30",
+      "methods": {
+        "pp": {
+          "source": "la.pBOG10",
+          "rule": "持卡人須年滿 18 歲。未滿 2 歲免費，兒童須由成人陪同。"
+        },
+        "mc": {
+          "source": "la.mBOG10",
+          "rule": "持卡人須年滿 18 歲。未滿 2 歲免費，兒童須由成人陪同。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "aliases": [
+        "巴拿馬航空"
+      ]
+    },
+    {
+      "code": "BOG",
+      "terminal": "T1",
+      "name": "The Lounge Bogota",
+      "place": "國內線 D 指廊，南側安檢後 1 樓穿過免稅店右轉",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pBOG11",
+          "rule": "最多停留 4 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。可供國內線轉機旅客使用。"
+        },
+        "mc": {
+          "source": "la.mBOG11",
+          "rule": "最多停留 4 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。可供國內線轉機旅客使用。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "BOG",
+      "terminal": "T1",
+      "name": "Zeppelin Lounge",
+      "place": "國內線 C 指廊，安檢後 2 樓",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pBOG15",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "la.mBOG15",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "BOG",
+      "terminal": "T2",
+      "name": "Harmony Lounge Bogota",
+      "place": "國內線安檢後直走至走廊盡頭",
+      "hours": "週一至五 05:30–21:20，週六 05:30–20:20，週日 06:00–21:10",
+      "methods": {
+        "pp": {
+          "source": "la.pBOG14",
+          "rule": "最多停留 4 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。須穿上衣及鞋子。"
+        },
+        "mc": {
+          "source": "la.mBOG14",
+          "rule": "最多停留 4 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。須穿上衣及鞋子。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "BOG",
+      "terminal": "T1",
+      "name": "Avianca VIP Lounge · 國際線",
+      "place": "國際線安檢及出境查驗後，從 B1 附近電梯前往",
+      "hours": "03:30–00:00",
+      "methods": {
+        "dp": {
+          "source": "la.d410725",
+          "rule": "請出示龍騰會員憑證，不能直接刷信用卡入場。最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "warning": "限搭乘 Avianca、GOL、星空聯盟成員或 Avianca 合作航空公司的適用航班。"
+    },
+    {
+      "code": "BOG",
+      "terminal": "T1",
+      "name": "Avianca VIP Lounge · 國內線",
+      "place": "國內線 D1 附近 2 樓",
+      "hours": "04:00–22:30",
+      "methods": {
+        "dp": {
+          "source": "la.d410726",
+          "rule": "請出示龍騰會員憑證，不能直接刷信用卡入場。最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "warning": "限搭乘 Avianca、GOL、星空聯盟成員或 Avianca 合作航空公司的適用航班。"
+    },
+    {
+      "code": "BOG",
+      "terminal": "T1",
+      "name": "LATAM Lounge Bogotá",
+      "place": "國際線出境 A1 對面 3 樓",
+      "hours": "24 小時",
+      "methods": {
+        "dp": {
+          "source": "la.d437163",
+          "rule": "限起飛前 3 小時內入場。最多停留 3 小時。未滿 2 歲免費。不得併用其他優惠。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "warning": "每日 18:00–22:00 限制龍騰入場。"
+    },
+    {
+      "code": "BAQ",
+      "terminal": "主航廈",
+      "name": "Cumbia Lounge",
+      "place": "國際線安檢後右側，Dulcerna 店旁",
+      "hours": "05:00–18:00",
+      "methods": {
+        "pp": {
+          "source": "la.pBAQ2",
+          "rule": "本人與同行者請備妥當日登機證。最多停留 3 小時，每卡可免費帶 1 名未滿 7 歲兒童。"
+        },
+        "mc": {
+          "source": "la.mBAQ2",
+          "rule": "本人與同行者請備妥當日登機證。最多停留 3 小時，每卡可免費帶 1 名未滿 7 歲兒童。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "BAQ",
+      "terminal": "主航廈",
+      "name": "Macondo Lounge",
+      "place": "國內線安檢後右側，8 號登機門前",
+      "hours": "03:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "la.pBAQ3",
+          "rule": "本人與同行者請備妥當日登機證。最多停留 3 小時，每卡可免費帶 1 名未滿 7 歲兒童。"
+        },
+        "mc": {
+          "source": "la.mBAQ3",
+          "rule": "本人與同行者請備妥當日登機證。最多停留 3 小時，每卡可免費帶 1 名未滿 7 歲兒童。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "BAQ",
+      "terminal": "主航廈",
+      "name": "Sala VIP Lounge Las Americas",
+      "place": "國內線通過安檢後即達",
+      "hours": "03:00–23:00",
+      "methods": {
+        "pp": {
+          "source": "la.pBAQ4",
+          "rule": "最多停留 3 小時，未滿 5 歲免費，兒童須由成人陪同。"
+        },
+        "mc": {
+          "source": "la.mBAQ4",
+          "rule": "最多停留 3 小時，未滿 5 歲免費，兒童須由成人陪同。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "warning": "除扣抵使用次數外，持卡人及同行者每人須在入口另付 10 美元。"
+    },
+    {
+      "code": "BGA",
+      "terminal": "主航廈",
+      "name": "The Lounge Bucaramanga",
+      "place": "國內線安檢後 1 樓，5 號登機門旁",
+      "hours": "05:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "la.pBGA1",
+          "rule": "最多停留 4 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。須穿上衣及鞋子。"
+        },
+        "mc": {
+          "source": "la.mBGA1",
+          "rule": "最多停留 4 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。須穿上衣及鞋子。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "BGA",
+      "terminal": "主航廈",
+      "name": "Harmony Lounge",
+      "place": "國內線 1 樓，安檢後左轉",
+      "hours": "05:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "la.pBGA2",
+          "rule": "最多停留 4 小時。須穿上衣及鞋子。"
+        },
+        "mc": {
+          "source": "la.mBGA2",
+          "rule": "最多停留 4 小時。須穿上衣及鞋子。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "warning": "未滿 12 歲無法入場。"
+    },
+    {
+      "code": "BGA",
+      "terminal": "主航廈",
+      "name": "Avianca VIP Lounge",
+      "place": "國內線安檢後 2 樓，5 號門附近",
+      "hours": "05:00–21:00",
+      "methods": {
+        "dp": {
+          "source": "la.d410729",
+          "rule": "請出示龍騰會員憑證，不能直接刷信用卡入場。最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "warning": "限搭乘 Avianca、GOL、星空聯盟成員或 Avianca 合作航空公司的適用航班。"
+    },
+    {
+      "code": "MDE",
+      "terminal": "國內線",
+      "name": "The Lounge Medellín · 國內線",
+      "place": "安檢後往 1 號門，搭左側電梯上 3 樓",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pMDE1",
+          "rule": "最多停留 4 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。須穿上衣及鞋子。"
+        },
+        "mc": {
+          "source": "la.mMDE1",
+          "rule": "最多停留 4 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。須穿上衣及鞋子。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "MDE",
+      "terminal": "國內線",
+      "name": "Harmony Lounge · 國內線",
+      "place": "安檢後往 1 號門，搭左側電梯上 3 樓",
+      "hours": "06:00–21:00",
+      "methods": {
+        "pp": {
+          "source": "la.pMDE5",
+          "rule": "最多停留 4 小時。不可穿短褲、夾腳拖或背心。"
+        },
+        "mc": {
+          "source": "la.mMDE5",
+          "rule": "最多停留 4 小時。不可穿短褲、夾腳拖或背心。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "warning": "未滿 12 歲無法入場。"
+    },
+    {
+      "code": "MDE",
+      "terminal": "國際線",
+      "name": "The Lounge Medellín · 國際線",
+      "place": "出境查驗及免稅店後右轉，從 10 與 11 號門間搭電梯上 2 樓",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pMDE2",
+          "rule": "最多停留 4 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。須穿上衣及鞋子。"
+        },
+        "mc": {
+          "source": "la.mMDE2",
+          "rule": "最多停留 4 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。須穿上衣及鞋子。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "MDE",
+      "terminal": "國際線",
+      "name": "Harmony Lounge · 國際線",
+      "place": "出境查驗及免稅店後右轉，從 10 與 11 號門間搭電梯上 2 樓",
+      "hours": "06:00–21:00",
+      "methods": {
+        "pp": {
+          "source": "la.pMDE3",
+          "rule": "最多停留 4 小時。須穿上衣及鞋子。"
+        },
+        "mc": {
+          "source": "la.mMDE3",
+          "rule": "最多停留 4 小時。須穿上衣及鞋子。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "warning": "未滿 12 歲無法入場。"
+    },
+    {
+      "code": "CTG",
+      "terminal": "國內線",
+      "name": "Avianca Sala VIP",
+      "place": "國內線安檢後 2 樓電梯旁",
+      "hours": "04:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "la.pCTG1",
+          "rule": "未滿 2 歲免費。餐飲限館內享用，16:00 起供應酒精飲品。"
+        },
+        "mc": {
+          "source": "la.mCTG1",
+          "rule": "未滿 2 歲免費。餐飲限館內享用，16:00 起供應酒精飲品。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "warning": "限搭乘 Avianca、GOL、星空聯盟成員或 Avianca 合作航空公司的適用航班。",
+      "sources": [
+        "la.avlocal"
+      ]
+    },
+    {
+      "code": "CTG",
+      "terminal": "國際線",
+      "name": "Heroica VIP Lounge · 國際線",
+      "place": "安檢後 1 樓，9 號門附近",
+      "hours": "04:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "la.pCTG4",
+          "rule": "最多停留 3 小時，未滿 7 歲免費。"
+        },
+        "mc": {
+          "source": "la.mCTG4",
+          "rule": "最多停留 3 小時，未滿 7 歲免費。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "CTG",
+      "terminal": "國內線",
+      "name": "Heroica VIP Lounge · 國內線",
+      "place": "安檢後 2 樓",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "la.pCTG5",
+          "rule": "最多停留 3 小時，不接待兒童。",
+          "window": "週一至六 04:00–00:00，週日不開放"
+        },
+        "mc": {
+          "source": "la.mCTG5",
+          "rule": "最多停留 3 小時，未滿 7 歲免費。",
+          "window": "每日 04:00–00:00"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "warning": "週日及兒童入場規定依方案而異。"
+    },
+    {
+      "code": "CLO",
+      "terminal": "T1",
+      "name": "Avianca Sala VIP",
+      "place": "國內線安檢後，A、B 指廊 2 樓，依 Avianca 標示前往",
+      "hours": "05:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "la.pCLO1",
+          "rule": "未滿 2 歲免費。餐飲限館內享用，16:00 起供應酒精飲品。"
+        },
+        "mc": {
+          "source": "la.mCLO1",
+          "rule": "未滿 2 歲免費。餐飲限館內享用，16:00 起供應酒精飲品。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "warning": "限搭乘 Avianca、GOL、星空聯盟成員或 Avianca 合作航空公司的適用航班。",
+      "sources": [
+        "la.avlocal"
+      ],
+      "note": "館方公告一般開放 04:15–22:30。PP 和 Mastercard 列明持卡入場時段為 05:00–22:00。"
+    },
+    {
+      "code": "CLO",
+      "terminal": "T2",
+      "name": "Sala VIP Lounge Las Americas",
+      "place": "國際線安檢後 2 樓右側",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pCLO4",
+          "rule": "最多停留 3 小時，每人最多 2 杯免費酒精飲品。"
+        },
+        "mc": {
+          "source": "la.mCLO4",
+          "rule": "最多停留 3 小時，未滿 5 歲免費。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "CLO",
+      "terminal": "T1",
+      "name": "Elite Lounge",
+      "place": "國內線安檢後左側，可供國內線轉機使用",
+      "hours": "04:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "la.pCLO5",
+          "rule": "最多停留 3 小時，未滿 8 歲免費。"
+        },
+        "mc": {
+          "source": "la.mCLO5",
+          "rule": "最多停留 3 小時，未滿 8 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "CLO",
+      "terminal": "T1",
+      "name": "Elite Air Lounge",
+      "place": "國內線安檢後左轉，入口即在左側",
+      "hours": "03:30–22:30",
+      "methods": {
+        "pp": {
+          "source": "la.pCLO6",
+          "rule": "最多停留 3 小時，未滿 8 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "UIO",
+      "terminal": "國際線",
+      "name": "Sala VIP Internacional",
+      "place": "出境查驗後，免稅店對面",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pUIO",
+          "rule": "最多停留 3 小時，未滿 4 歲免費。"
+        },
+        "mc": {
+          "source": "la.mUIO",
+          "rule": "最多停留 3 小時，未滿 4 歲免費。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "UIO",
+      "terminal": "國內線",
+      "name": "Sala VIP Doméstica",
+      "place": "安檢後，經 2 樓通往候機區的主走廊",
+      "hours": "04:00–22:00",
+      "methods": {
+        "pp": {
+          "source": "la.pUIO1",
+          "rule": "最多停留 3 小時，未滿 4 歲免費。"
+        },
+        "mc": {
+          "source": "la.mUIO1",
+          "rule": "最多停留 3 小時，未滿 4 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "UIO",
+      "terminal": "航廈外",
+      "name": "Layover Stay",
+      "place": "從主航廈經有遮棚的通道，至 Quito Airport Center 2 樓，抵達出口對面",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pUIO2",
+          "rule": "最多停留 4 小時，未滿 3 歲免費。"
+        },
+        "mc": {
+          "source": "la.mUIO2",
+          "rule": "最多停留 4 小時，未滿 3 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl",
+        "public"
+      ],
+      "warning": "位於安檢外。國際轉機旅客須能入境厄瓜多，並預留重新安檢時間。"
+    },
+    {
+      "code": "GYE",
+      "terminal": "國內線",
+      "name": "Aeropuertos VIP Club · 國內線",
+      "place": "安檢後 Aerogal 與 Icaro 貴賓室之間",
+      "hours": "04:00–23:00",
+      "methods": {
+        "pp": {
+          "source": "la.pGYE",
+          "rule": "最多停留 3 小時，未滿 5 歲免費。請穿著整齊。"
+        },
+        "mc": {
+          "source": "la.mGYE",
+          "rule": "最多停留 3 小時，未滿 5 歲免費。請穿著整齊。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "GYE",
+      "terminal": "國際線",
+      "name": "Aeropuertos VIP Club · 國際線",
+      "place": "出境查驗及免稅區後，依 Aeropuertos VIP Club 指標前往",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pGYE2",
+          "rule": "最多停留 3 小時，未滿 5 歲免費。請穿著整齊。"
+        },
+        "mc": {
+          "source": "la.mGYE2",
+          "rule": "最多停留 3 小時，未滿 5 歲免費。請穿著整齊。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "note": "PP 和 Mastercard 標示 8 號門斜對面，Avianca 邀請指引為 10 號門斜對面。",
+      "sources": [
+        "la.avlocal"
+      ]
+    },
+    {
+      "code": "LIM",
+      "terminal": "國際線",
+      "name": "The Club LIM · 國際線主館",
+      "place": "主安檢站後靠右往 Airport Lounges，搭電扶梯上夾層並穿過走廊",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pLIM11",
+          "rule": "限起飛前 3 小時內入場。未滿 2 歲免費，未滿 18 歲須有成人陪同。"
+        },
+        "mc": {
+          "source": "la.mLIM11",
+          "rule": "限起飛前 3 小時內入場。未滿 2 歲免費，未滿 18 歲須有成人陪同。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "LIM",
+      "terminal": "國際線",
+      "name": "The Club LIM · D 區",
+      "place": "出境查驗後依 D 區登機門指標前往夾層，可供國際轉機使用",
+      "hours": "09:00–翌日 01:00",
+      "methods": {
+        "pp": {
+          "source": "la.pLIM18",
+          "rule": "限起飛前 3 小時內入場。未滿 2 歲免費，未滿 18 歲須有成人陪同。"
+        },
+        "mc": {
+          "source": "la.mLIM18",
+          "rule": "限起飛前 3 小時內入場。未滿 2 歲免費，未滿 18 歲須有成人陪同。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "LIM",
+      "terminal": "國內線",
+      "name": "The Club LIM · 國內線",
+      "place": "安檢及免稅區後搭電梯或電扶梯上夾層",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pLIM16",
+          "rule": "限起飛前 3 小時內入場。未滿 2 歲免費，未滿 18 歲須有成人陪同。"
+        },
+        "mc": {
+          "source": "la.mLIM16",
+          "rule": "限起飛前 3 小時內入場。未滿 2 歲免費，未滿 18 歲須有成人陪同。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "CUZ",
+      "terminal": "國內線",
+      "name": "Hanaq VIP Lounge Cusco",
+      "place": "安檢後走樓梯至 1 樓，前行約 10 公尺右側",
+      "hours": "05:30–22:00",
+      "methods": {
+        "pp": {
+          "source": "la.pCUZ2",
+          "rule": "限起飛前 3 小時內入場。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "la.mCUZ2",
+          "rule": "限起飛前 3 小時內入場。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "SCL",
+      "terminal": "T2",
+      "name": "SkyTeam Lounge",
+      "place": "國際線 E 指廊，從 3 樓搭電梯至 1 樓",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pSCL8",
+          "rule": "最多停留 4 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。"
+        },
+        "mc": {
+          "source": "la.mSCL8",
+          "rule": "最多停留 4 小時。每位持卡人可免費帶 1 名未滿 12 歲兒童。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "warning": "限天合聯盟航班或其聯營航班。",
+      "aliases": [
+        "天合聯盟"
+      ]
+    },
+    {
+      "code": "SCL",
+      "terminal": "T1",
+      "name": "Salones VIP Pacific Club · A 區",
+      "place": "國內線 A08 至 A17 之間",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pSCL11",
+          "rule": "最多停留 6 小時，未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "la.mSCL11",
+          "rule": "最多停留 6 小時，未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "SCL",
+      "terminal": "T1",
+      "name": "Salones VIP Pacific Club · B 區",
+      "place": "國內線 3 樓安檢後搭電扶梯下至 2 樓，B05 右側",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pSAN2",
+          "rule": "未滿 2 歲免費。PP 公布的停留上限有 2 小時與 6 小時兩種，請於入場時確認離館時間。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "sources": [
+        "la.sclB"
+      ]
+    },
+    {
+      "code": "SCL",
+      "terminal": "T1",
+      "name": "The Lounge · Nacional",
+      "place": "國內線安檢後，依營運商指引至 A02 和 A03 間",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pSAN4",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "warning": "PP 仍標示 20A，請依航廈內 The Lounge 指標前往。",
+      "sources": [
+        "la.sclA"
+      ]
     },
     {
       "code": "EZE",
@@ -9561,16 +11420,19 @@ const cardLoungeGuide = {
         "vac": {
           "source": "vipEze",
           "terms": "vipEze",
-          "rule": "依阿根廷 Visa 公告，限合資格 Visa Signature 於起飛前 24 小時內使用。請提前 24 小時透過 App 預約，未預約者視現場名額入場。"
+          "rule": "限阿根廷發行的合資格 Visa Signature，於國際線起飛前 24 小時內使用。請至少提前 24 小時透過 App 預約，每筆含本人最多 6 人，費用依 App 顯示。未預約者依現場空位受理。"
         }
-      }
+      },
+      "departureZones": [
+        "intl"
+      ]
     },
     {
       "code": "EZE",
       "terminal": "B 航廈",
       "name": "The Centurion Lounge",
       "place": "國際線出境區，從 15 號登機門附近的樓梯上 2 樓",
-      "hours": "09:00–00:00（週四可能提前至 20:00 關閉）",
+      "hours": "09:00–00:00",
       "amexNetwork": "local",
       "methods": {
         "amex": {
@@ -9585,7 +11447,769 @@ const cardLoungeGuide = {
           "terms": "ax.directory"
         }
       },
-      "features": "自助餐、酒吧、家庭室"
+      "features": "自助餐、酒吧、家庭室",
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "EZE",
+      "terminal": "國際線",
+      "name": "Star Alliance Lounge Buenos Aires",
+      "place": "安檢及護照查驗後搭電梯或走樓梯上 2 樓，9 號登機門對面",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pEZE3",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。每卡最多攜伴 3 人，未滿 18 歲須由超過 21 歲的成人全程陪同。客滿可登記候位。"
+        },
+        "mc": {
+          "source": "la.mEZE3",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。每卡最多攜伴 3 人，未滿 18 歲須由超過 21 歲的成人全程陪同。客滿可登記候位。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "aliases": [
+        "星空聯盟",
+        "星盟"
+      ]
+    },
+    {
+      "code": "EZE",
+      "terminal": "國際線",
+      "name": "Ezeiza Lounge",
+      "place": "出境查驗後 2 樓，23 號登機門附近",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pEZE6",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。國際線出發及轉國際線旅客可用。"
+        },
+        "mc": {
+          "source": "la.mEZE6",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。國際線出發及轉國際線旅客可用。"
+        },
+        "dp": {
+          "source": "la.d437246",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。未滿 18 歲須有成人陪同，客滿可排候補。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "EZE",
+      "terminal": "國內線",
+      "name": "AMAE Lounge Doméstico",
+      "place": "國內線安檢後地面層",
+      "hours": "03:30–18:30",
+      "methods": {
+        "pp": {
+          "source": "la.pEZE11",
+          "rule": "最多停留 3 小時。"
+        },
+        "mc": {
+          "source": "la.mEZE11",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "EZE",
+      "terminal": "國際線",
+      "name": "LATAM Lounge",
+      "place": "出境查驗後 2 樓，9 號登機門對面",
+      "hours": "00:00–12:00、15:00–22:30",
+      "methods": {
+        "dp": {
+          "source": "la.d501142",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。依現場空位受理。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "warning": "若未搭乘 LATAM、達美、墨西哥航空或卡達航空，須為 LATAM Pass 會員，可在櫃檯掃碼加入。"
+    },
+    {
+      "code": "EZE",
+      "terminal": "國際線",
+      "name": "BBVA Lounge",
+      "place": "出境查驗後 1 樓，8 號登機門旁",
+      "hours": "00:00–19:00、22:00–24:00",
+      "methods": {
+        "dp": {
+          "source": "la.d3588779",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。未滿 18 歲須由成人陪同，客滿可候位。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "warning": "19:00–22:00 不接受龍騰。"
+    },
+    {
+      "code": "AEP",
+      "terminal": "國內線",
+      "name": "AMAE Lounge Aeroparque",
+      "place": "管制區內 1 樓，1 號登機門附近",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pAEP2",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。限國內線出發或轉機旅客。"
+        },
+        "mc": {
+          "source": "la.mAEP2",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。限國內線出發或轉機旅客。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "MVD",
+      "terminal": "主航廈",
+      "name": "Aeropuertos VIP Club Partidas · 臨時館",
+      "place": "出發管制區，7 與 8 號登機門對面的 VIP Lounge",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pMVD2",
+          "rule": "最多停留 3 小時，未滿 12 歲免費。"
+        },
+        "mc": {
+          "source": "la.mMVD2",
+          "rule": "最多停留 3 小時，未滿 12 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ],
+      "warning": "原館整修期間改用臨時館，無淋浴、安靜區及兒童遊戲區。"
+    },
+    {
+      "code": "ASU",
+      "terminal": "主航廈",
+      "name": "VIP Gold",
+      "place": "安檢及證照查驗後，3 與 4 號門之間",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pASU1",
+          "rule": "最多停留 3 小時，未滿 6 歲免費。不可穿涼鞋、短褲或背心。"
+        },
+        "mc": {
+          "source": "la.mASU1",
+          "rule": "最多停留 3 小時，未滿 6 歲免費。不可穿涼鞋、短褲或背心。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ]
+    },
+    {
+      "code": "VVI",
+      "terminal": "國際線",
+      "name": "VIP Lounge Santa Cruz de la Sierra",
+      "place": "國際線預候機區末端，6 號門附近",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pVVI1",
+          "rule": "最多停留 4 小時，未滿 10 歲免費。"
+        },
+        "mc": {
+          "source": "la.mVVI1",
+          "rule": "最多停留 4 小時，未滿 10 歲免費。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "VVI",
+      "terminal": "國際線",
+      "name": "The Lounge VIP · 國際線",
+      "place": "國際線候機區末端，登機門附近右側",
+      "hours": "依航班時間開放",
+      "methods": {
+        "pp": {
+          "source": "la.pVVI2",
+          "rule": "最多停留 4 小時，未滿 12 歲免費。"
+        },
+        "mc": {
+          "source": "la.mVVI2",
+          "rule": "最多停留 4 小時，12 歲以下免費。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "VVI",
+      "terminal": "國內線",
+      "name": "The Lounge VIP · 國內線",
+      "place": "國內線候機區 2 樓，3 號側門旁",
+      "hours": "06:15–21:45",
+      "methods": {
+        "pp": {
+          "source": "la.pVVI3",
+          "rule": "最多停留 4 小時，未滿 12 歲免費。"
+        },
+        "mc": {
+          "source": "la.mVVI3",
+          "rule": "最多停留 4 小時，12 歲以下免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "GRU",
+      "terminal": "T3",
+      "name": "W Premium Lounge - The Pier",
+      "place": "國際線出境查驗後，指廊末端右側 328 號門旁",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "pp.GRU1",
+          "rule": "最多停留 3 小時。限國際線，可能因客滿限制入場。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "mc.GRU1",
+          "rule": "最多停留 3 小時。限國際線，可能因客滿限制入場。未滿 2 歲免費。"
+        },
+        "dc": {
+          "source": "diners.GRU28"
+        },
+        "dp": {
+          "source": "la.d4192387",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "features": "點心飲料、Wi-Fi",
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "GRU",
+      "terminal": "T3",
+      "name": "Visa Infinite Lounge",
+      "place": "國際線出境安檢及護照查驗後，往登機門方向左側",
+      "hours": "24 小時",
+      "features": "餐飲、Wi-Fi、淋浴",
+      "methods": {
+        "vac": {
+          "source": "vipVisa",
+          "rule": "限已開通國際交易的 Visa Infinite 正、附卡。限國際線起飛前 4 小時內入場，最多停留 3 小時。一般最多攜伴 3 人，未滿 6 歲由家長或監護人陪同免費。"
+        }
+      },
+      "note": "拉丁美洲及加勒比海地區發行的卡片（委內瑞拉除外）請在 Visa Airport Companion 取碼。其他地區發卡請洽現場櫃檯核卡、確認費用。T2 國際線旅客請預留往返時間。",
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "GRU",
+      "terminal": "T1",
+      "name": "W Lounge Guarulhos",
+      "place": "國內線安檢後，夾層左側",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pGRU21",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "la.mGRU21",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "dp": {
+          "source": "la.d412815",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。含快速通關的方案須在 Fast Pass 區出示會員憑證。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "GRU",
+      "terminal": "T2",
+      "name": "Urban Cowork Airport Lounge",
+      "place": "安檢前 E 報到區，靠近 LATAM 櫃檯，搭電扶梯上 2 樓右轉至轉角",
+      "hours": "24 小時",
+      "methods": {
+        "mc": {
+          "source": "la.mGRU23",
+          "rule": "本人與同行者均須出示當日已確認的登機證。最多停留 3 小時，未滿 5 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom",
+        "intl"
+      ],
+      "warning": "在安檢外，請預留通關時間。"
+    },
+    {
+      "code": "GRU",
+      "terminal": "T2",
+      "name": "W Premium Lounge · The West",
+      "place": "國內線安檢後右轉，免稅店附近，靠近 201–205 號門",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pGRU24",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "la.mGRU24",
+          "rule": "最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "warning": "整修期間無法使用館內洗手間及淋浴間。"
+    },
+    {
+      "code": "GRU",
+      "terminal": "T2",
+      "name": "The Lounge São Paulo · 國際線",
+      "place": "出境查驗後，搭左側電扶梯至 2 樓夾層",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pGRU26",
+          "rule": "限國際線及轉機。每位成人可免費帶 1 名未滿 12 歲兒童。"
+        },
+        "mc": {
+          "source": "la.mGRU26",
+          "rule": "限國際線及轉機。每位成人可免費帶 1 名未滿 12 歲兒童。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "GRU",
+      "terminal": "T2",
+      "name": "The Lounge São Paulo · 國內線",
+      "place": "安檢後右轉上夾層，位於 Bradesco 與 GOL 之間",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pGRU27",
+          "rule": "限國內線及轉機。每位成人可免費帶 1 名未滿 12 歲兒童。"
+        },
+        "mc": {
+          "source": "la.mGRU27",
+          "rule": "限國內線及轉機。每位成人可免費帶 1 名未滿 12 歲兒童。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "GRU",
+      "terminal": "T2",
+      "name": "Advantage VIP Lounge",
+      "place": "國內線安檢後右轉，走廊盡頭再右轉，上一層至電扶梯旁",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pGRU30",
+          "rule": "本人與同行者須持當日已確認的登機證。最多停留 3 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "la.mGRU30",
+          "rule": "本人與同行者須持當日已確認的登機證。最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "GRU",
+      "terminal": "T2",
+      "name": "Plaza Premium Lounge · 國內線出發館",
+      "place": "國內線安檢後夾層，201–250 號門區域",
+      "hours": "05:00–23:00",
+      "methods": {
+        "dp": {
+          "source": "la.d413204",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "aliases": [
+        "環亞"
+      ]
+    },
+    {
+      "code": "GRU",
+      "terminal": "T2",
+      "name": "Plaza Premium Lounge · 抵達館",
+      "place": "國內線抵達公共區，靠近 D 報到區",
+      "hours": "06:00–22:00",
+      "methods": {
+        "dp": {
+          "source": "la.d413461",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "arrival"
+      ],
+      "warning": "安檢外，供國內線抵達旅客使用。",
+      "aliases": [
+        "環亞"
+      ]
+    },
+    {
+      "code": "GRU",
+      "terminal": "T2",
+      "name": "Lounge GOL Smiles · 國際線",
+      "place": "國際線出境東側，安檢後左轉搭電扶梯上一層，入口在左側",
+      "hours": "05:00–翌日 01:00",
+      "methods": {
+        "dp": {
+          "source": "la.d362619",
+          "rule": "最多停留 4 小時，未滿 2 歲免費。尖峰時段可能限搭乘 GOL 的旅客。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "sources": [
+        "la.gol"
+      ]
+    },
+    {
+      "code": "GRU",
+      "terminal": "T3",
+      "name": "LATAM VIP Lounge",
+      "place": "國際線安檢及出境查驗後 3 樓",
+      "hours": "22:30–翌日 15:00",
+      "methods": {
+        "dp": {
+          "source": "la.d406023",
+          "rule": "限起飛前 3 小時內入場。最多停留 3 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "warning": "每日 15:00–22:30 不受理龍騰入場。"
+    },
+    {
+      "code": "GIG",
+      "terminal": "T2",
+      "name": "Lounge GOL Smiles · 國際線",
+      "place": "國際線免稅店後，南指廊 3 樓",
+      "hours": "05:00–23:00",
+      "methods": {
+        "pp": {
+          "source": "la.pGIG2",
+          "rule": "最多停留 4 小時。未滿 2 歲免費，兒童須由成人陪同。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "warning": "限 GOL 或其合資格合作航空公司旅客，依承運航空確認。",
+      "sources": [
+        "la.gol"
+      ]
+    },
+    {
+      "code": "GIG",
+      "terminal": "T2",
+      "name": "Lounge GOL Smiles · 國內線",
+      "place": "國內線安檢後 2 樓，B36、B37 對面",
+      "hours": "06:00–22:00，週三、五至 23:00",
+      "methods": {
+        "pp": {
+          "source": "la.pGIG9",
+          "rule": "限 GOL 或其合資格合作航空公司旅客，依承運航空確認。最多停留 4 小時。未滿 2 歲免費，兒童須由成人陪同。"
+        },
+        "mc": {
+          "source": "la.mGIG9",
+          "rule": "限 GOL 或其合資格合作航空公司旅客，依承運航空確認。最多停留 4 小時。未滿 2 歲免費，兒童須由成人陪同。"
+        },
+        "dp": {
+          "source": "la.d362621",
+          "rule": "限搭乘 GOL。最多停留 4 小時，未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "warning": "龍騰限 GOL 旅客，PP 和 Mastercard 另接受部分夥伴航班。",
+      "sources": [
+        "la.gol"
+      ]
+    },
+    {
+      "code": "GIG",
+      "terminal": "T2",
+      "name": "FlyBondi by Global Lounge Network",
+      "place": "國際線南指廊 3 樓",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pGIG16",
+          "rule": "最多停留 3 小時。每位成人可免費帶 1 名未滿 12 歲兒童。"
+        },
+        "mc": {
+          "source": "la.mGIG16",
+          "rule": "最多停留 3 小時。每位成人可免費帶 1 名未滿 12 歲兒童。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "GIG",
+      "terminal": "T2",
+      "name": "Plaza Premium Lounge · 國內線",
+      "place": "國內線安檢後南指廊 1 樓，B27、B28 附近",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pGIG7",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "la.mGIG7",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dp": {
+          "source": "la.d8010",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "aliases": [
+        "環亞"
+      ]
+    },
+    {
+      "code": "GIG",
+      "terminal": "T2",
+      "name": "Plaza Premium Lounge · 國際線",
+      "place": "國際線出境安檢後，南指廊 3 樓",
+      "hours": "24 小時",
+      "methods": {
+        "dp": {
+          "source": "la.d8009",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ],
+      "aliases": [
+        "環亞"
+      ]
+    },
+    {
+      "code": "GIG",
+      "terminal": "T2",
+      "name": "Plaza Premium Lounge · 抵達館",
+      "place": "安檢外，停車場大樓 2 樓，依環亞指標前往",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pGIG8",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "la.mGIG8",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        },
+        "dp": {
+          "source": "la.d8011",
+          "rule": "最多停留 2 小時。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "arrival"
+      ],
+      "warning": "位於公共區，國際轉機旅客須能入境巴西。",
+      "sources": [
+        "la.plG"
+      ],
+      "aliases": [
+        "環亞"
+      ]
+    },
+    {
+      "code": "BSB",
+      "terminal": "主航廈",
+      "name": "Aeroportos VIP Club · 國內線",
+      "place": "國內線安檢後，搭第一座電梯或電扶梯上 2 樓，走至盡頭左側",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pBSB",
+          "rule": "未滿 4 歲免費。"
+        },
+        "mc": {
+          "source": "la.mBSB",
+          "rule": "未滿 4 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "BSB",
+      "terminal": "主航廈",
+      "name": "Aeroportos VIP Club · 國際線",
+      "place": "國際線候機區，搭電梯或電扶梯至地面層",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pBSB1",
+          "rule": "未滿 4 歲免費。"
+        },
+        "mc": {
+          "source": "la.mBSB1",
+          "rule": "未滿 4 歲免費。"
+        }
+      },
+      "departureZones": [
+        "intl"
+      ]
+    },
+    {
+      "code": "BSB",
+      "terminal": "主航廈",
+      "name": "VIP Express Club Pier Sul",
+      "place": "國內線安檢後在 Dufry 內右轉往 41 號門，南指廊夾層",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "la.pBSB2",
+          "rule": "未滿 4 歲免費。",
+          "window": "06:00–00:00"
+        },
+        "mc": {
+          "source": "la.mBSB2",
+          "rule": "未滿 4 歲免費。",
+          "window": "06:00–22:00"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "BSB",
+      "terminal": "主航廈",
+      "name": "VIP Express Club Pier Norte",
+      "place": "國內線安檢後經 Dufry 左轉往 10 號門，北指廊夾層",
+      "hours": "06:00–00:00",
+      "methods": {
+        "pp": {
+          "source": "la.pBSB3",
+          "rule": "未滿 4 歲免費。"
+        },
+        "mc": {
+          "source": "la.mBSB3",
+          "rule": "未滿 4 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "VCP",
+      "terminal": "T1",
+      "name": "Ambaar Club",
+      "place": "國內線管制區 1 樓，美食街附近，可供國內線轉機使用",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pVCP3",
+          "rule": "最多停留 4 小時，尖峰時段限起飛前 4 小時內入場。未滿 2 歲免費。"
+        },
+        "mc": {
+          "source": "la.mVCP3",
+          "rule": "最多停留 4 小時，尖峰時段限起飛前 4 小時內入場。未滿 2 歲免費。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "VCP",
+      "terminal": "T1",
+      "name": "The Lounge Viracopos",
+      "place": "國內線安檢後搭電梯至 1 樓",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "la.pVCP8",
+          "rule": "每位成人可免費帶 1 名未滿 12 歲兒童。"
+        },
+        "mc": {
+          "source": "la.mVCP8",
+          "rule": "每位成人可免費帶 1 名未滿 12 歲兒童。"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ]
+    },
+    {
+      "code": "VCP",
+      "terminal": "T1",
+      "name": "Advantage VIP Lounge",
+      "place": "國內線出發區 1 樓，安檢前國內線入口旁",
+      "hours": "依入場方案而異",
+      "methods": {
+        "pp": {
+          "source": "la.pVCP12",
+          "rule": "最多停留 3 小時，未滿 3 歲免費。",
+          "window": "24 小時"
+        },
+        "mc": {
+          "source": "la.mVCP12",
+          "rule": "最多停留 3 小時，未滿 3 歲免費。",
+          "window": "一般入口 04:00–22:00"
+        }
+      },
+      "departureZones": [
+        "dom"
+      ],
+      "warning": "Mastercard 一般入口時段以外，請改走安檢後入口，不含快速通關。"
     },
     {
       "code": "CAI",

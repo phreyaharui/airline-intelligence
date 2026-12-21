@@ -226,7 +226,18 @@ const loungeGuide = {
   "ANC": "安克拉治",
   "PDX": "波特蘭（奧勒岡州）",
   "MSP": "明尼阿波利斯聖保羅",
-  "DTW": "底特律都會"
+  "DTW": "底特律都會",
+  "BAQ": "巴蘭幾亞",
+  "BGA": "布卡拉曼加",
+  "CLO": "卡利",
+  "CTG": "卡塔赫納",
+  "MDE": "麥德林",
+  "SJO": "聖荷西（哥斯大黎加）",
+  "SDQ": "聖多明哥美洲",
+  "UIO": "基多",
+  "GYE": "瓜亞基爾",
+  "HAV": "哈瓦那何塞馬蒂",
+  "LIM": "利馬豪爾赫查維茲"
  },
  "links": [
   [
@@ -3024,6 +3035,78 @@ const loungeGuide = {
   [
    "D16 附近位置",
    "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/george-bush-intercontinental/iah6-klm-crown-lounge"
+  ],
+  [
+   "Avianca 各館位置及時間",
+   "https://www.avianca.com/es/experiencia-avianca/en-el-aeropuerto/salas-vip"
+  ],
+  [
+   "Avianca 單次入場方案",
+   "https://ayuda.avianca.com/hc/es/articles/37716298495515--Cu%C3%A1les-son-los-precios-de-entrada-a-las-Salas-VIP-Avianca"
+  ],
+  [
+   "Copa Club 單次券及嬰兒規定",
+   "https://www.copaair.com/assets/Launching-of-Copa-Club-Digital-Passes-through-the-Mobile-App.pdf/#page=1"
+  ],
+  [
+   "聖多明哥機場官方位置",
+   "https://aeropuertolasamericas.com/servicios-premium/salas-vip/"
+  ],
+  [
+   "PP 館別位置與出發航班限制",
+   "https://www.prioritypass.com/en-GB/lounges/dominican-republic/las-americas-international/sdq4-copa-club"
+  ],
+  [
+   "Azul Fidelidade 會員權益",
+   "https://www.voeazul.com.br/us/en/your-trip/azul-app.html"
+  ],
+  [
+   "LATAM 利馬館別與資格",
+   "https://www.latamairlines.com/uy/en/experience/airport/lounges-and-facilities/lima"
+  ],
+  [
+   "LATAM 波哥大館別與資格",
+   "https://www.latamairlines.com/br/pt/experiencia/aeroporto/lounges-e-salas/bogota"
+  ],
+  [
+   "LATAM 聖保羅館別與資格",
+   "https://www.latamairlines.com/pe/es/experiencia/aeropuerto/lounges-y-salones/lounge-sao-paulo"
+  ],
+  [
+   "LATAM 布宜諾斯艾利斯館別與資格",
+   "https://www.latamairlines.com/ar/es/experiencia/aeropuerto/lounges-y-salones/lounge-buenos-aires"
+  ],
+  [
+   "澳航聖地牙哥機場",
+   "https://www.qantas.com/en-us/at-the-airport/lounges/locations/santiago-partner"
+  ],
+  [
+   "澳航合作館入場條件",
+   "https://www.qantas.com/en-tw/at-the-airport/lounges/access"
+  ],
+  [
+   "美航與伊比利航空共用館",
+   "https://www.aa.com/web/i18n/travelInformation/airportAmenities/eze-club.html"
+  ],
+  [
+   "美航 GRU 館別時間",
+   "https://www.aa.com/web/i18n/travelInformation/airportAmenities/gru-club.html"
+  ],
+  [
+   "美航 GIG 館別時間",
+   "https://www.aa.com/pubcontent/en_US/travelInformation/airportAmenities/gig-club.html"
+  ],
+  [
+   "土航海外合約館攜伴規則",
+   "https://www.turkishairlines.com/en-gr/any-questions/lounge/terms-and-conditions/"
+  ],
+  [
+   "星盟館位置",
+   "https://www.prioritypass.com/en-GB/lounges/argentina/ministro-pistarini-international/eze3-star-alliance-lounge-buenos-aires"
+  ],
+  [
+   "土航各機場合約館與入場時段",
+   "https://www.turkishairlines.com/ja-int/flights/fly-different/contracted-lounges/"
   ]
  ],
  "records": {
@@ -10891,6 +10974,28 @@ const loungeGuide = {
       124,
       450
      ]
+    },
+    {
+     "code": "GRU",
+     "area": "T3 國際線 · 出境查驗後搭免稅店對面電扶梯上夾層 · 24 小時",
+     "name": "LATAM Lounge",
+     "kind": "夥伴",
+     "access": "限日本航空銷售、LATAM 自營的合格航班，須具日航寰宇一家綠寶石或藍寶石資格。",
+     "guest": "可帶 1 位。",
+     "links": [
+      707
+     ]
+    },
+    {
+     "code": "SCL",
+     "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 24 小時",
+     "name": "LATAM Premium Lounge",
+     "kind": "夥伴",
+     "access": "日航寰宇一家綠寶石、藍寶石會員搭乘合格 LATAM 航班。",
+     "guest": "依當日邀請資格。",
+     "links": [
+      439
+     ]
     }
    ]
   },
@@ -14480,6 +14585,145 @@ const loungeGuide = {
        "合格國際行程可帶 1 位同班機旅客"
       ]
      ]
+    },
+    {
+     "code": "SCL",
+     "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 標準時間 05:00–00:00，日光節約時間 05:00–翌日 01:00",
+     "name": "LATAM Signature Lounge",
+     "kind": "夥伴",
+     "access": "持當日達美或 LATAM 合格國際線登機證，依達美艙等或會籍入場。",
+     "guest": "依下列資格",
+     "links": [
+      439
+     ],
+     "rules": [
+      [
+       "Delta One",
+       "限當日該航段，轉機後搭經濟艙不適用"
+      ],
+      [
+       "SkyMiles Diamond、Platinum Medallion",
+       "可帶 1 位"
+      ]
+     ]
+    },
+    {
+     "code": "SCL",
+     "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 24 小時",
+     "name": "LATAM Premium Lounge",
+     "kind": "夥伴",
+     "access": "持當日達美或 LATAM 合格國際線登機證，依達美艙等或會籍入場。",
+     "guest": "依下列資格",
+     "links": [
+      439
+     ],
+     "rules": [
+      [
+       "SkyMiles Gold Medallion",
+       "可帶 1 位，須出示有效會籍證明"
+      ]
+     ]
+    },
+    {
+     "code": "LIM",
+     "area": "國際線 · 安檢後右轉經免稅區上 4 樓，走廊盡頭右側 · 04:30–00:00",
+     "name": "LATAM Signature Lounge",
+     "kind": "夥伴",
+     "access": "持當日達美或 LATAM 合格國際線登機證，依達美艙等或會籍入場。",
+     "guest": "依下列資格",
+     "links": [
+      705
+     ],
+     "rules": [
+      [
+       "Delta One",
+       "限當日該航段，轉機後搭經濟艙不適用"
+      ],
+      [
+       "SkyMiles Diamond、Platinum Medallion",
+       "可帶 1 位"
+      ]
+     ]
+    },
+    {
+     "code": "LIM",
+     "area": "國際線 · 安檢後右轉經免稅區上 4 樓，走廊盡頭右側 · 24 小時",
+     "name": "LATAM Premium Lounge",
+     "kind": "夥伴",
+     "access": "持當日達美或 LATAM 合格國際線登機證，依達美艙等或會籍入場。",
+     "guest": "依下列資格",
+     "links": [
+      705
+     ],
+     "rules": [
+      [
+       "SkyMiles Gold Medallion",
+       "可帶 1 位，須出示有效會籍證明"
+      ]
+     ]
+    },
+    {
+     "code": "BOG",
+     "area": "國際線 A1 對面 3 樓 · 24 小時",
+     "name": "LATAM Lounge",
+     "kind": "夥伴",
+     "access": "須持當日達美或 LATAM 合格國際線登機證。",
+     "guest": "依下列資格",
+     "links": [
+      706
+     ],
+     "rules": [
+      [
+       "Delta One",
+       "憑當日適用航段登機證，限本人"
+      ],
+      [
+       "SkyMiles Diamond、Platinum、Gold Medallion",
+       "可帶 1 位，須出示有效會籍證明"
+      ]
+     ]
+    },
+    {
+     "code": "GRU",
+     "area": "T3 國際線 · 出境查驗後搭免稅店對面電扶梯上夾層 · 24 小時",
+     "name": "LATAM Lounge",
+     "kind": "夥伴",
+     "access": "須持當日達美或 LATAM 合格國際線登機證。",
+     "guest": "依下列資格",
+     "links": [
+      707
+     ],
+     "rules": [
+      [
+       "Delta One",
+       "憑當日適用航段登機證，限本人"
+      ],
+      [
+       "SkyMiles Diamond、Platinum、Gold Medallion",
+       "可帶 1 位，須出示有效會籍證明"
+      ]
+     ]
+    },
+    {
+     "code": "EZE",
+     "area": "B 航廈國際線 · 9 號門對面 2 樓 · 配合 LATAM 及達美國際航班",
+     "name": "LATAM Lounge",
+     "kind": "夥伴",
+     "access": "須持當日達美或 LATAM 合格國際線登機證。",
+     "guest": "依下列資格",
+     "links": [
+      708
+     ],
+     "rules": [
+      [
+       "Delta One",
+       "憑當日適用航段登機證，限本人"
+      ],
+      [
+       "SkyMiles Diamond、Platinum、Gold Medallion",
+       "可帶 1 位，須出示有效會籍證明"
+      ]
+     ]
     }
    ]
   },
@@ -15902,6 +16146,120 @@ const loungeGuide = {
       ]
      ],
      "note": "與日本航空共用，以上為美航使用時段。"
+    },
+    {
+     "code": "EZE",
+     "area": "B 航廈國際線，9 號門對面上層 · 07:00–23:00",
+     "name": "Admirals Club / Iberia VIP Lounge",
+     "kind": "自營",
+     "access": "會員須持當日美航、寰宇一家或愛爾蘭航空銷售或執飛的合格登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      711,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "GRU",
+     "area": "T3 免稅區上方，3 樓夾層 · 11:00–23:35",
+     "name": "Admirals Club",
+     "kind": "自營",
+     "access": "會員須持當日美航、寰宇一家或愛爾蘭航空銷售或執飛的合格登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      712,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "GIG",
+     "area": "南指廊 3 樓 · 14:00–23:30",
+     "name": "Admirals Club",
+     "kind": "自營",
+     "access": "會員須持當日美航、寰宇一家或愛爾蘭航空銷售或執飛的合格登機證。憑艙等入場限指定航線。",
+     "guest": "依下列資格",
+     "links": [
+      713,
+      173
+     ],
+     "rules": [
+      [
+       "Admirals Club 會員",
+       "可帶配偶或伴侶及未滿 18 歲子女，或最多 2 名賓客。賓客須持當日美航或寰宇一家登機證"
+      ],
+      [
+       "合格國際線頭等艙",
+       "可帶 1 位持合格寰宇一家登機證的旅客"
+      ],
+      [
+       "合格商務艙或其他合格頭等艙",
+       "憑機票限本人"
+      ],
+      [
+       "AAdvantage 白金、白金 Pro、行政白金",
+       "合格國際線可帶 1 位"
+      ],
+      [
+       "其他寰宇一家綠寶石、藍寶石",
+       "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
+      ]
+     ]
+    },
+    {
+     "code": "SCL",
+     "area": "安檢後 C 指廊，11 號門對面",
+     "name": "Primeclass Pacífico Lounge",
+     "kind": "夥伴",
+     "access": "限持 Admirals Club 會員證，或符合資格的 Citi AAdvantage Executive 主卡及當日美航自營出發登機證。",
+     "guest": "會員可帶配偶或伴侶及未滿 18 歲子女，或最多 2 位同行者，依現場容量受理。",
+     "links": [
+      171
+     ],
+     "note": "單日券及上述聯名卡的附卡不適用。"
     }
    ]
   },
@@ -15993,6 +16351,28 @@ const loungeGuide = {
       512
      ],
      "note": "館方規定每次最多使用 3 小時。僅列持航空公司使用券的入場方式。"
+    },
+    {
+     "code": "SCL",
+     "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 澳航自營班機起飛前 3 小時開放",
+     "name": "LATAM Lounge",
+     "kind": "夥伴",
+     "access": "依澳航合格國際線班號、艙等及會員資格，由合作館安排入場。",
+     "guest": "依下列資格",
+     "links": [
+      709,
+      710
+     ],
+     "rules": [
+      [
+       "澳航商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "寰宇一家綠寶石、藍寶石",
+       "可帶 1 位搭乘寰宇一家班號的合格旅客"
+      ]
+     ]
     }
    ]
   },
@@ -16399,18 +16779,6 @@ const loungeGuide = {
      ]
     },
     {
-     "code": "BOG",
-     "area": "國際線 · 出境查驗後走廊末端 3 樓",
-     "name": "Avianca Diamond Lounge",
-     "kind": "自營",
-     "access": "INSIGNIA 商務艙，或持 LifeMiles Magno、Diamond 的合格旅客。",
-     "guest": "依當站確認",
-     "links": [
-      193,
-      194
-     ]
-    },
-    {
      "code": "MIA",
      "area": "J 區 3 樓 · J4 登機門對面",
      "name": "Avianca VIP Lounge",
@@ -16424,29 +16792,413 @@ const loungeGuide = {
      ]
     },
     {
-     "code": "SAL",
-     "area": "10 號登機門對面",
-     "name": "Avianca VIP Lounge",
+     "code": "BOG",
+     "area": "T1 國內線 2 樓，D1、D2 對面 · 04:00–22:30",
+     "name": "Avianca Gold Lounge · 國內線",
      "kind": "自營",
-     "access": "搭 Avianca 美洲線商務艙，或具合格 LifeMiles 菁英、星空聯盟金卡資格。",
-     "guest": "依資格",
-     "note": "LifeMiles 會員每位同行人扣 1 次可用入場額度。Gold、Diamond 另可免費帶最多 2 名未滿 18 歲兒童。",
+     "access": "須持當日從本站出發的合格 Avianca 集團或星盟航班登機證及附照片證件。",
+     "guest": "依下列資格",
      "links": [
+      699,
       193,
-      194
-     ]
+      194,
+      700
+     ],
+     "rules": [
+      [
+       "Business Class Americas",
+       "憑合格商務艙登機證入場"
+      ],
+      [
+       "LifeMiles Magno",
+       "最多 4 位，含最多 2 名未成年同行者"
+      ],
+      [
+       "LifeMiles Diamond、Gold",
+       "最多 2 名未滿 18 歲兒童免費"
+      ],
+      [
+       "LifeMiles Silver、Red Plus",
+       "須有有效會籍及可用額度"
+      ],
+      [
+       "星空聯盟金卡或合格商務艙",
+       "依星盟資格使用指定館別"
+      ]
+     ],
+     "note": "LifeMiles 會員每位同行者扣 1 次可用額度。未滿 2 歲嬰兒免費，同行者須符合出發機場、日期及航空公司條件。"
     },
     {
      "code": "BOG",
-     "area": "國際線 · 出境查驗後走廊末端",
-     "name": "Avianca Gold Lounge",
+     "area": "T1 國內線 2 樓，D1、D2 對面 · 04:00–22:30",
+     "name": "Avianca Diamond Lounge · 國內線",
      "kind": "自營",
-     "access": "搭 Avianca 美洲線商務艙，或具合格 LifeMiles 菁英、星空聯盟金卡資格。",
-     "guest": "依資格",
-     "note": "LifeMiles 會員每位同行人扣 1 次可用入場額度。Gold、Diamond 另可免費帶最多 2 名未滿 18 歲兒童。",
+     "access": "須持當日從本站出發的合格 Avianca 集團或星盟航班登機證及附照片證件。限符合 Diamond 館入場資格的會員。",
+     "guest": "依下列資格",
      "links": [
+      699,
       193,
       194
+     ],
+     "rules": [
+      [
+       "LifeMiles Diamond",
+       "最多 2 名未滿 18 歲兒童免費"
+      ]
+     ],
+     "note": "LifeMiles 會員每位同行者扣 1 次可用額度。未滿 2 歲嬰兒免費，同行者須符合出發機場、日期及航空公司條件。"
+    },
+    {
+     "code": "MDE",
+     "area": "國內線安檢後 2 樓，3 號門對面 · 04:15–23:00",
+     "name": "Avianca VIP Lounge · 國內線",
+     "kind": "自營",
+     "access": "須持當日從本站出發的合格 Avianca 集團或星盟航班登機證及附照片證件。",
+     "guest": "依下列資格",
+     "links": [
+      699,
+      193,
+      194,
+      700
+     ],
+     "rules": [
+      [
+       "Business Class Americas",
+       "憑合格商務艙登機證入場"
+      ],
+      [
+       "LifeMiles Magno",
+       "最多 4 位，含最多 2 名未成年同行者"
+      ],
+      [
+       "LifeMiles Diamond、Gold",
+       "最多 2 名未滿 18 歲兒童免費"
+      ],
+      [
+       "LifeMiles Silver、Red Plus",
+       "須有有效會籍及可用額度"
+      ],
+      [
+       "星空聯盟金卡或合格商務艙",
+       "依星盟資格使用指定館別"
+      ]
+     ],
+     "note": "LifeMiles 會員每位同行者扣 1 次可用額度。未滿 2 歲嬰兒免費，同行者須符合出發機場、日期及航空公司條件。"
+    },
+    {
+     "code": "MDE",
+     "area": "國內線安檢後 2 樓，3 號門對面 · 04:15–23:00",
+     "name": "Avianca Diamond Lounge · 國內線",
+     "kind": "自營",
+     "access": "須持當日從本站出發的合格 Avianca 集團或星盟航班登機證及附照片證件。限符合 Diamond 館入場資格的會員。",
+     "guest": "依下列資格",
+     "links": [
+      699,
+      193,
+      194
+     ],
+     "rules": [
+      [
+       "LifeMiles Diamond",
+       "最多 2 名未滿 18 歲兒童免費"
+      ]
+     ],
+     "note": "LifeMiles 會員每位同行者扣 1 次可用額度。未滿 2 歲嬰兒免費，同行者須符合出發機場、日期及航空公司條件。"
+    },
+    {
+     "code": "CLO",
+     "area": "國內線 A、B 指廊，安檢後 2 樓右側 · 04:15–22:30",
+     "name": "Avianca VIP Lounge · 國內線",
+     "kind": "自營",
+     "access": "須持當日從本站出發的合格 Avianca 集團或星盟航班登機證及附照片證件。",
+     "guest": "依下列資格",
+     "links": [
+      699,
+      193,
+      194,
+      700
+     ],
+     "rules": [
+      [
+       "Business Class Americas",
+       "憑合格商務艙登機證入場"
+      ],
+      [
+       "LifeMiles Magno",
+       "最多 4 位，含最多 2 名未成年同行者"
+      ],
+      [
+       "LifeMiles Diamond、Gold",
+       "最多 2 名未滿 18 歲兒童免費"
+      ],
+      [
+       "LifeMiles Silver、Red Plus",
+       "須有有效會籍及可用額度"
+      ],
+      [
+       "星空聯盟金卡或合格商務艙",
+       "依星盟資格使用指定館別"
+      ]
+     ],
+     "note": "LifeMiles 會員每位同行者扣 1 次可用額度。未滿 2 歲嬰兒免費，同行者須符合出發機場、日期及航空公司條件。"
+    },
+    {
+     "code": "CTG",
+     "area": "國內線安檢後 2 樓，電梯旁 · 04:00–22:00",
+     "name": "Avianca VIP Lounge · 國內線",
+     "kind": "自營",
+     "access": "須持當日從本站出發的合格 Avianca 集團或星盟航班登機證及附照片證件。",
+     "guest": "依下列資格",
+     "links": [
+      699,
+      193,
+      194,
+      700
+     ],
+     "rules": [
+      [
+       "Business Class Americas",
+       "憑合格商務艙登機證入場"
+      ],
+      [
+       "LifeMiles Magno",
+       "最多 4 位，含最多 2 名未成年同行者"
+      ],
+      [
+       "LifeMiles Diamond、Gold",
+       "最多 2 名未滿 18 歲兒童免費"
+      ],
+      [
+       "LifeMiles Silver、Red Plus",
+       "須有有效會籍及可用額度"
+      ],
+      [
+       "星空聯盟金卡或合格商務艙",
+       "依星盟資格使用指定館別"
+      ]
+     ],
+     "note": "LifeMiles 會員每位同行者扣 1 次可用額度。未滿 2 歲嬰兒免費，同行者須符合出發機場、日期及航空公司條件。"
+    },
+    {
+     "code": "BAQ",
+     "area": "國內線 11 號門斜對面 · 05:00–22:00",
+     "name": "Avianca VIP Lounge · 國內線",
+     "kind": "自營",
+     "access": "須持當日從本站出發的合格 Avianca 集團或星盟航班登機證及附照片證件。",
+     "guest": "依下列資格",
+     "links": [
+      699,
+      193,
+      194,
+      700
+     ],
+     "rules": [
+      [
+       "Business Class Americas",
+       "憑合格商務艙登機證入場"
+      ],
+      [
+       "LifeMiles Magno",
+       "最多 4 位，含最多 2 名未成年同行者"
+      ],
+      [
+       "LifeMiles Diamond、Gold",
+       "最多 2 名未滿 18 歲兒童免費"
+      ],
+      [
+       "LifeMiles Silver、Red Plus",
+       "須有有效會籍及可用額度"
+      ],
+      [
+       "星空聯盟金卡或合格商務艙",
+       "依星盟資格使用指定館別"
+      ]
+     ],
+     "note": "LifeMiles 會員每位同行者扣 1 次可用額度。未滿 2 歲嬰兒免費，同行者須符合出發機場、日期及航空公司條件。"
+    },
+    {
+     "code": "BGA",
+     "area": "國內線安檢後 2 樓，5 號門斜對面 · 05:00–21:00",
+     "name": "Avianca VIP Lounge · 國內線",
+     "kind": "自營",
+     "access": "須持當日從本站出發的合格 Avianca 集團或星盟航班登機證及附照片證件。",
+     "guest": "依下列資格",
+     "links": [
+      699,
+      193,
+      194,
+      700
+     ],
+     "rules": [
+      [
+       "Business Class Americas",
+       "憑合格商務艙登機證入場"
+      ],
+      [
+       "LifeMiles Magno",
+       "最多 4 位，含最多 2 名未成年同行者"
+      ],
+      [
+       "LifeMiles Diamond、Gold",
+       "最多 2 名未滿 18 歲兒童免費"
+      ],
+      [
+       "LifeMiles Silver、Red Plus",
+       "須有有效會籍及可用額度"
+      ],
+      [
+       "星空聯盟金卡或合格商務艙",
+       "依星盟資格使用指定館別"
+      ]
+     ],
+     "note": "LifeMiles 會員每位同行者扣 1 次可用額度。未滿 2 歲嬰兒免費，同行者須符合出發機場、日期及航空公司條件。"
+    },
+    {
+     "code": "BOG",
+     "area": "T1 出境查驗後走廊末端 3 樓 · 03:30–00:00",
+     "name": "Avianca Diamond Lounge · 國際線",
+     "kind": "自營",
+     "access": "須持當日從本站出發的合格 Avianca 集團或星盟航班登機證及附照片證件。",
+     "guest": "依下列資格",
+     "links": [
+      699,
+      193,
+      194
+     ],
+     "rules": [
+      [
+       "Business Class INSIGNIA",
+       "憑當日合格商務艙登機證入場"
+      ],
+      [
+       "LifeMiles Magno",
+       "最多 4 位，含最多 2 名未成年同行者"
+      ],
+      [
+       "LifeMiles Diamond",
+       "最多 2 名未滿 18 歲兒童免費"
+      ]
+     ],
+     "note": "LifeMiles 會員每位同行者扣 1 次可用額度。未滿 2 歲嬰兒免費，同行者須符合出發機場、日期及航空公司條件。"
+    },
+    {
+     "code": "BOG",
+     "area": "T1 出境查驗後走廊末端 · 03:30–00:00",
+     "name": "Avianca Gold Lounge · 國際線",
+     "kind": "自營",
+     "access": "須持當日從本站出發的合格 Avianca 集團或星盟航班登機證及附照片證件。",
+     "guest": "依下列資格",
+     "links": [
+      699,
+      193,
+      194
+     ],
+     "rules": [
+      [
+       "Business Class Americas",
+       "憑合格商務艙登機證入場"
+      ],
+      [
+       "LifeMiles Magno",
+       "最多 4 位，含最多 2 名未成年同行者"
+      ],
+      [
+       "LifeMiles Diamond、Gold",
+       "最多 2 名未滿 18 歲兒童免費"
+      ],
+      [
+       "LifeMiles Silver、Red Plus",
+       "須有有效會籍及可用額度"
+      ],
+      [
+       "星空聯盟金卡或合格商務艙",
+       "依星盟資格使用指定館別"
+      ]
+     ],
+     "note": "LifeMiles 會員每位同行者扣 1 次可用額度。未滿 2 歲嬰兒免費，同行者須符合出發機場、日期及航空公司條件。"
+    },
+    {
+     "code": "SAL",
+     "area": "國際線 10 號門對面 · 05:00–22:00，週二、四、六至 22:30",
+     "name": "Avianca VIP Lounge",
+     "kind": "自營",
+     "access": "須持當日從本站出發的合格 Avianca 集團或星盟航班登機證及附照片證件。",
+     "guest": "依下列資格",
+     "links": [
+      699,
+      193,
+      194
+     ],
+     "rules": [
+      [
+       "Business Class Americas",
+       "憑合格商務艙登機證入場"
+      ],
+      [
+       "LifeMiles Magno",
+       "最多 4 位，含最多 2 名未成年同行者"
+      ],
+      [
+       "LifeMiles Diamond、Gold",
+       "最多 2 名未滿 18 歲兒童免費"
+      ],
+      [
+       "LifeMiles Silver、Red Plus",
+       "須有有效會籍及可用額度"
+      ],
+      [
+       "星空聯盟金卡或合格商務艙",
+       "依星盟資格使用指定館別"
+      ]
+     ],
+     "note": "LifeMiles 會員每位同行者扣 1 次可用額度。未滿 2 歲嬰兒免費，同行者須符合出發機場、日期及航空公司條件。"
+    },
+    {
+     "code": "UIO",
+     "area": "國際線候機區，A11 對面 · 24 小時",
+     "name": "Sala VIP Internacional",
+     "kind": "合約",
+     "access": "限搭乘 Avianca 自營國際航班的商務艙或 LifeMiles Magno、Diamond、Gold 會員。",
+     "guest": "依當站邀請，請於報到時確認。",
+     "links": [
+      193,
+      699
+     ]
+    },
+    {
+     "code": "GYE",
+     "area": "國際線出境候機區，依 Avianca 邀請指引往 10 號門斜對面 · 24 小時",
+     "name": "Aeropuertos VIP Club",
+     "kind": "合約",
+     "access": "限搭乘 Avianca 自營國際航班的商務艙或 LifeMiles Magno、Diamond、Gold 會員。",
+     "guest": "依當站邀請，請於報到時確認。",
+     "links": [
+      193,
+      699
+     ]
+    },
+    {
+     "code": "LIM",
+     "area": "國際線主安檢站後，4 樓 · 24 小時",
+     "name": "The Club LIM",
+     "kind": "合約",
+     "access": "限搭乘 Avianca 自營國際航班的商務艙或 LifeMiles Magno、Diamond、Gold 會員。",
+     "guest": "依當站邀請，請於報到時確認。",
+     "links": [
+      193,
+      699
+     ]
+    },
+    {
+     "code": "SCL",
+     "area": "國際線安檢後 E 指廊 · 24 小時",
+     "name": "Salón Lagos",
+     "kind": "合約",
+     "access": "限搭乘 Avianca 自營國際航班的商務艙或 LifeMiles Magno、Diamond、Gold 會員。",
+     "guest": "依當站邀請，請於報到時確認。",
+     "links": [
+      193,
+      699
      ]
     }
    ]
@@ -16456,53 +17208,128 @@ const loungeGuide = {
    "stations": [
     {
      "code": "BOG",
-     "area": "國際區夾層 · A6 附近下手扶梯",
+     "area": "國際線夾層 · A6 附近搭電扶梯下樓 · 03:00–21:30",
      "name": "Copa Club Bogotá",
      "kind": "自營",
-     "access": "持 230 票號、搭 Copa 自營航班且有空位時可購單次券。",
-     "guest": "一券一人",
-     "note": "4 小時內每位 40 美元，另計當地稅費。",
+     "access": "單次券限 230 開頭機票、搭 Copa 自營航班且館內有空位時購買。",
+     "guest": "依下列資格",
      "links": [
       195,
-      196
-     ]
+      196,
+      701
+     ],
+     "rules": [
+      [
+       "單次入場券",
+       "一券一人，可帶未滿 2 歲嬰兒。未滿 18 歲須由成人陪同。"
+      ],
+      [
+       "Priority Pass",
+       "依持有的會籍、入場時段及各館規定"
+      ]
+     ],
+     "note": "單次券每人 4 小時內 40 美元、4 至 8 小時 50 美元、8 至 12 小時 80 美元，另加當地稅。"
     },
     {
      "code": "GUA",
-     "area": "國際北區 · 14 號登機門旁",
+     "area": "國際線北區 14 號門旁 · 03:30–16:30",
      "name": "Copa Club Guatemala",
      "kind": "自營",
-     "access": "持 230 票號、搭 Copa 自營航班且有空位時可購單次券。",
-     "guest": "一券一人",
-     "note": "4 小時內每位 40 美元，另計當地稅費。",
+     "access": "單次券限 230 開頭機票、搭 Copa 自營航班且館內有空位時購買。",
+     "guest": "依下列資格",
      "links": [
       195,
-      196
-     ]
+      196,
+      701
+     ],
+     "rules": [
+      [
+       "單次入場券",
+       "一券一人，可帶未滿 2 歲嬰兒。未滿 18 歲須由成人陪同。"
+      ],
+      [
+       "Priority Pass",
+       "依持有的會籍、入場時段及各館規定"
+      ]
+     ],
+     "note": "單次券每人 4 小時內 40 美元、4 至 8 小時 50 美元、8 至 12 小時 80 美元，另加當地稅。"
     },
     {
      "code": "PTY",
-     "area": "T1 · 130 號登機門附近",
+     "area": "T1 · 130 與 133 號門上方 2 樓 · 05:30–22:15",
      "name": "Copa Club T1",
      "kind": "自營",
-     "access": "持 230 票號、搭 Copa 自營航班且有空位時可購單次券。",
-     "guest": "一券一人",
-     "note": "4 小時內每位 40 美元，另計當地稅費。",
+     "access": "單次券限 230 開頭機票、搭 Copa 自營航班且館內有空位時購買。",
+     "guest": "依下列資格",
+     "links": [
+      195,
+      196,
+      701
+     ],
+     "rules": [
+      [
+       "單次入場券",
+       "一券一人，可帶未滿 2 歲嬰兒。未滿 18 歲須由成人陪同。"
+      ],
+      [
+       "Priority Pass",
+       "依持有的會籍、入場時段及各館規定"
+      ]
+     ],
+     "note": "單次券每人 4 小時內 40 美元、4 至 8 小時 50 美元、8 至 12 小時 80 美元，另加當地稅。巴拿馬 T1、T2 只能擇一使用。"
+    },
+    {
+     "code": "PTY",
+     "area": "T2 · 208 號門旁搭電梯或電扶梯上 3 樓 · 05:30–22:15",
+     "name": "Copa Club T2",
+     "kind": "自營",
+     "access": "單次券限 230 開頭機票、搭 Copa 自營航班且館內有空位時購買。",
+     "guest": "依下列資格",
+     "links": [
+      195,
+      196,
+      701,
+      197
+     ],
+     "rules": [
+      [
+       "合格商務艙、PreferMember 及星空聯盟金卡",
+       "依當日航班、會籍與邀請入場"
+      ],
+      [
+       "單次入場券",
+       "一券一人，可帶未滿 2 歲嬰兒。未滿 18 歲須由成人陪同。"
+      ],
+      [
+       "Priority Pass",
+       "依持有的會籍、入場時段及各館規定"
+      ]
+     ],
+     "note": "單次券每人 4 小時內 40 美元、4 至 8 小時 50 美元、8 至 12 小時 80 美元，另加當地稅。巴拿馬 T1、T2 只能擇一使用。"
+    },
+    {
+     "code": "SJO",
+     "area": "國際線 17 號登機門旁上層 · 04:30–20:00",
+     "name": "Copa Club San José",
+     "kind": "自營",
+     "access": "依 Copa 當日合格航班及邀請入場。本站不在 Copa 單次券適用機場內。",
+     "guest": "依邀請資格",
      "links": [
       195,
       196
      ]
     },
     {
-     "code": "PTY",
-     "area": "T2 · 208 號登機門附近搭電梯上樓",
-     "name": "Copa Club T2",
+     "code": "SDQ",
+     "area": "國際線 B 航廈 2 樓北指廊，B4 對面",
+     "name": "Copa Club Santo Domingo",
      "kind": "自營",
-     "access": "合格 Copa 商務艙旅客及星空聯盟金卡會員。",
-     "guest": "依當站確認",
+     "access": "請持 Copa 當日合格航班登機證向航空公司確認入場。本站不適用 Copa 單次券。",
+     "guest": "依邀請資格",
      "links": [
-      195,
-      197
+      702,
+      703,
+      196
      ]
     }
    ]
@@ -16515,25 +17342,38 @@ const loungeGuide = {
      "area": "國際出發區",
      "name": "Salón Cóndor",
      "kind": "自營",
-     "access": "阿根廷航空國際線或區域線商務艙、豪華經濟艙及合格會員。",
-     "guest": "依會籍",
+     "access": "搭乘阿根廷航空國際或區域航班，或符合天合聯盟資格。",
+     "guest": "依下列資格",
+     "links": [
+      198
+     ],
      "rules": [
       [
+       "阿根廷航空商務艙或豪華經濟艙",
+       "符合條件的本人免費"
+      ],
+      [
        "Aerolíneas Plus Platino",
-       "1 人"
+       "最多 1 位"
       ],
       [
        "Aerolíneas Plus Diamante",
-       "3 人"
+       "最多 3 位"
+      ],
+      [
+       "天合聯盟商務艙",
+       "合格商務艙旅客免費"
       ],
       [
        "天合聯盟 Elite Plus",
-       "1 人"
+       "最多 1 位"
+      ],
+      [
+       "Aerolíneas Plus Oro",
+       "本人及同筆訂位最多 2 位同行者，每人 40 美元"
       ]
      ],
-     "links": [
-      198
-     ]
+     "note": "Oro 會員可於起飛至少 4 小時前透過客服購買，或在櫃檯依空位購買。"
     }
    ]
   },
@@ -16561,6 +17401,17 @@ const loungeGuide = {
      "guest": "依會員計畫及當站邀請確認",
      "links": [
       60
+     ]
+    },
+    {
+     "code": "BOG",
+     "area": "國際線 A1 對面 3 樓 · 24 小時",
+     "name": "LATAM Lounge",
+     "kind": "夥伴",
+     "access": "憑墨西哥航空合格商務艙登機證使用。",
+     "guest": "憑艙等限本人。",
+     "links": [
+      706
      ]
     }
    ]
@@ -16697,6 +17548,27 @@ const loungeGuide = {
      "guest": "依當站確認",
      "links": [
       216
+     ]
+    },
+    {
+     "code": "GRU",
+     "area": "T3 國際線 · 出境查驗後搭免稅店對面電扶梯上夾層 · 24 小時",
+     "name": "LATAM Lounge",
+     "kind": "夥伴",
+     "access": "以下會籍權益限搭乘卡達航空 QR774。",
+     "guest": "依下列資格",
+     "links": [
+      707
+     ],
+     "rules": [
+      [
+       "寰宇一家綠寶石、藍寶石",
+       "可帶 1 位"
+      ],
+      [
+       "Privilege Club Silver",
+       "限本人"
+      ]
      ]
     }
    ]
@@ -17192,6 +18064,172 @@ const loungeGuide = {
      "links": [
       231
      ]
+    },
+    {
+     "code": "GRU",
+     "area": "T3 · 23:00–翌日 02:00",
+     "name": "Espaço Banco Safra Lounge",
+     "kind": "合約",
+     "access": "僅適用土耳其航空當日合格國際線，由報到櫃檯指定館別。",
+     "guest": "依下列資格",
+     "links": [
+      716,
+      714
+     ],
+     "rules": [
+      [
+       "土航商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "Miles&Smiles Elite、Elite Plus 或星空聯盟金卡",
+       "可帶 1 位符合條件的同行者"
+      ]
+     ],
+     "note": "此為土航公告的使用時段。"
+    },
+    {
+     "code": "EZE",
+     "area": "國際線 2 樓，9 號門對面 · 24 小時",
+     "name": "Star Alliance Lounge",
+     "kind": "合約",
+     "access": "僅適用土耳其航空當日合格國際線，由報到櫃檯指定館別。",
+     "guest": "依下列資格",
+     "links": [
+      716,
+      714,
+      715
+     ],
+     "rules": [
+      [
+       "土航商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "Miles&Smiles Elite、Elite Plus 或星空聯盟金卡",
+       "可帶 1 位符合條件的同行者"
+      ]
+     ],
+     "note": "此為土航公告的使用時段。"
+    },
+    {
+     "code": "BOG",
+     "area": "國際線 · 04:00–23:00",
+     "name": "Avianca VIP Lounge",
+     "kind": "合約",
+     "access": "僅適用土耳其航空當日合格國際線，由報到櫃檯指定館別。",
+     "guest": "依下列資格",
+     "links": [
+      716,
+      714,
+      699
+     ],
+     "rules": [
+      [
+       "土航商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "Miles&Smiles Elite、Elite Plus 或星空聯盟金卡",
+       "可帶 1 位符合條件的同行者"
+      ]
+     ],
+     "note": "此為土航公告的使用時段。"
+    },
+    {
+     "code": "BOG",
+     "area": "國際線 T1 · A6 附近夾層 · 03:00–21:00",
+     "name": "Copa Club Bogotá",
+     "kind": "合約",
+     "access": "僅適用土耳其航空當日合格國際線，由報到櫃檯指定館別。",
+     "guest": "依下列資格",
+     "links": [
+      716,
+      714,
+      195
+     ],
+     "rules": [
+      [
+       "土航商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "Miles&Smiles Elite、Elite Plus 或星空聯盟金卡",
+       "可帶 1 位符合條件的同行者"
+      ]
+     ],
+     "note": "此為土航公告的使用時段。"
+    },
+    {
+     "code": "PTY",
+     "area": "T1 · 130 號門附近 · 05:30–21:30",
+     "name": "Copa Club T1",
+     "kind": "合約",
+     "access": "僅適用土耳其航空當日合格國際線，由報到櫃檯指定館別。",
+     "guest": "依下列資格",
+     "links": [
+      716,
+      714,
+      195
+     ],
+     "rules": [
+      [
+       "土航商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "Miles&Smiles Elite、Elite Plus 或星空聯盟金卡",
+       "可帶 1 位符合條件的同行者"
+      ]
+     ],
+     "note": "此為土航公告的使用時段。"
+    },
+    {
+     "code": "PTY",
+     "area": "T2 · 208 號門附近 · 05:30–21:00",
+     "name": "Copa Club T2",
+     "kind": "合約",
+     "access": "僅適用土耳其航空當日合格國際線，由報到櫃檯指定館別。",
+     "guest": "依下列資格",
+     "links": [
+      716,
+      714,
+      195
+     ],
+     "rules": [
+      [
+       "土航商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "Miles&Smiles Elite、Elite Plus 或星空聯盟金卡",
+       "可帶 1 位符合條件的同行者"
+      ]
+     ],
+     "note": "此為土航公告的使用時段。"
+    },
+    {
+     "code": "HAV",
+     "area": "T3 · 24 小時",
+     "name": "Salón CIP",
+     "kind": "合約",
+     "access": "僅適用土耳其航空當日合格國際線，由報到櫃檯指定館別。",
+     "guest": "依下列資格",
+     "links": [
+      716,
+      714
+     ],
+     "rules": [
+      [
+       "土航商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "Miles&Smiles Elite、Elite Plus 或星空聯盟金卡",
+       "可帶 1 位符合條件的同行者"
+      ]
+     ],
+     "note": "此為土航公告的使用時段。"
     }
    ]
   },
@@ -21837,16 +22875,79 @@ const loungeGuide = {
      ]
     },
     {
+     "code": "GRU",
+     "area": "T3 國際線 · 出境查驗後搭免稅店對面電扶梯上夾層 · 24 小時",
+     "name": "LATAM Lounge",
+     "kind": "夥伴",
+     "access": "依伊比利航空艙等、班號、承運航空與會籍適用。",
+     "guest": "依下列資格",
+     "links": [
+      707
+     ],
+     "rules": [
+      [
+       "伊比利航空自營商務艙",
+       "憑艙等限本人"
+      ],
+      [
+       "寰宇一家綠寶石、藍寶石",
+       "搭伊比利航空自營航班可帶 1 位"
+      ],
+      [
+       "Iberia Club Oro、Platino、Platino Prime、Infinita、Infinita Prime 或 Singular",
+       "搭伊比利執飛或銷售的合格航班可帶 1 位。Infinita Prime 搭伊比利自營最多 4 位"
+      ],
+      [
+       "伊比利航空綠寶石、藍寶石會員",
+       "另可於 LATAM 執飛 GRU–MAD 或合格 LATAM 執飛聯營班機時攜伴 1 位"
+      ]
+     ]
+    },
+    {
+     "code": "BOG",
+     "area": "國際線 A1 對面 3 樓 · 24 小時",
+     "name": "LATAM Lounge",
+     "kind": "夥伴",
+     "access": "憑商務艙或指定會籍與登機證入場。",
+     "guest": "依下列資格",
+     "links": [
+      706
+     ],
+     "rules": [
+      [
+       "伊比利航空商務艙",
+       "限本人"
+      ],
+      [
+       "伊比利航空綠寶石、藍寶石會員",
+       "搭 LATAM 可帶 1 位，須提供會員證明"
+      ]
+     ]
+    },
+    {
+     "code": "SCL",
+     "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 24 小時",
+     "name": "LATAM Premium Lounge",
+     "kind": "夥伴",
+     "access": "伊比利航空綠寶石、藍寶石會員搭乘 LATAM 執飛的 SCL–MAD 航班。",
+     "guest": "依當日邀請資格。",
+     "links": [
+      439
+     ]
+    },
+    {
      "code": "EZE",
-     "area": "安檢後 · 9 與 10 號門旁",
-     "name": "Iberia Buenos Aires Ezeiza Lounge",
+     "area": "B 航廈國際線 · 9 號門對面，9 與 10 號門附近上層",
+     "name": "Admirals Club / Iberia VIP Lounge",
      "kind": "自營",
      "access": "依伊比利航空登機證標示的艙等或會員入場資格。",
-     "guest": "依當站確認",
+     "guest": "依票種及會籍",
      "links": [
       350,
-      351
-     ]
+      351,
+      711
+     ],
+     "note": "與美國航空共用，請依當日邀請確認入場時段。"
     }
    ]
   },
@@ -23421,15 +24522,199 @@ const loungeGuide = {
    "stations": [
     {
      "code": "SCL",
-     "area": "第二航廈國際線 4 樓",
-     "name": "LATAM Lounge",
+     "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 標準時間 05:00–00:00，日光節約時間 05:00–翌日 01:00",
+     "name": "LATAM Signature Lounge",
      "kind": "自營",
-     "access": "聖地牙哥國際線出發，依艙等、LATAM Pass 身分或付費資格分配館別，各區入場條件不同。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
+     "guest": "依下列資格",
      "links": [
-      438,
+      439,
+      438
+     ],
+     "rules": [
+      [
+       "LATAM Premium Business",
+       "限本人"
+      ],
+      [
+       "LATAM Pass Black Signature",
+       "可帶 1 位同行者及符合規定的直系家人"
+      ],
+      [
+       "LATAM Pass Black",
+       "可帶 1 位"
+      ]
+     ],
+     "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
+    },
+    {
+     "code": "SCL",
+     "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 24 小時",
+     "name": "LATAM Premium Lounge",
+     "kind": "自營",
+     "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
+     "guest": "依下列資格",
+     "links": [
+      439,
+      438
+     ],
+     "rules": [
+      [
+       "LATAM Premium Economy",
+       "限本人"
+      ],
+      [
+       "LATAM Pass Platinum",
+       "可帶 1 位"
+      ]
+     ],
+     "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
+    },
+    {
+     "code": "LIM",
+     "area": "國際線 · 安檢後右轉經免稅區上 4 樓，走廊盡頭右側 · 04:30–00:00",
+     "name": "LATAM Signature Lounge",
+     "kind": "自營",
+     "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
+     "guest": "依下列資格",
+     "links": [
+      705,
+      438
+     ],
+     "rules": [
+      [
+       "LATAM Premium Business",
+       "限本人"
+      ],
+      [
+       "LATAM Pass Black Signature",
+       "可帶 1 位同行者及符合規定的直系家人"
+      ],
+      [
+       "LATAM Pass Black",
+       "可帶 1 位"
+      ]
+     ],
+     "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
+    },
+    {
+     "code": "LIM",
+     "area": "國際線 · 安檢後右轉經免稅區上 4 樓，走廊盡頭右側 · 24 小時",
+     "name": "LATAM Premium Lounge",
+     "kind": "自營",
+     "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。利馬 Platinum 另適用於 LATAM 未營運航線的合格夥伴航班。",
+     "guest": "依下列資格",
+     "links": [
+      705,
+      438
+     ],
+     "rules": [
+      [
+       "LATAM Premium Economy",
+       "限本人"
+      ],
+      [
+       "LATAM Pass Platinum",
+       "可帶 1 位"
+      ]
+     ],
+     "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
+    },
+    {
+     "code": "SCL",
+     "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 標準時間 05:00–00:00，日光節約時間 05:00–翌日 01:00",
+     "name": "LATAM WorldMember Lounge",
+     "kind": "自營",
+     "access": "限 Santander WorldMember、WorldMember Limited 主卡，搭乘 LATAM 或透過 LATAM 購買的合格夥伴航班。",
+     "guest": "可帶 1 位，附卡不適用。",
+     "links": [
       439
      ]
+    },
+    {
+     "code": "BOG",
+     "area": "國際線 A1 對面 3 樓 · 24 小時",
+     "name": "LATAM Lounge",
+     "kind": "自營",
+     "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
+     "guest": "依下列資格",
+     "links": [
+      706,
+      438
+     ],
+     "rules": [
+      [
+       "LATAM Premium Business、Premium Economy",
+       "限本人"
+      ],
+      [
+       "LATAM Pass Black Signature",
+       "可帶 1 位同行者及符合規定的直系家人"
+      ],
+      [
+       "LATAM Pass Black、Platinum",
+       "可帶 1 位"
+      ]
+     ],
+     "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
+    },
+    {
+     "code": "GRU",
+     "area": "T3 國際線 · 出境查驗後搭免稅店對面電扶梯上夾層 · 24 小時",
+     "name": "LATAM Lounge",
+     "kind": "自營",
+     "access": "依 LATAM 當日國際線艙等或會籍使用。",
+     "guest": "依下列資格",
+     "links": [
+      707,
+      438
+     ],
+     "rules": [
+      [
+       "LATAM Premium Business、Premium Economy",
+       "限本人"
+      ],
+      [
+       "LATAM Pass Black Signature",
+       "搭 LATAM 自營航班可帶 1 位同行者及符合規定的直系家人"
+      ],
+      [
+       "LATAM Pass Black、Platinum",
+       "可帶 1 位"
+      ],
+      [
+       "Black Signature、Black、Platinum 搭指定夥伴航班",
+       "搭達美、卡達、伊比利或透過 LATAM 購買的適用夥伴航班，限 1 位同班機旅客"
+      ]
+     ],
+     "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
+    },
+    {
+     "code": "EZE",
+     "area": "B 航廈國際線 · 9 號門對面 2 樓 · 配合 LATAM 及達美國際航班",
+     "name": "LATAM Lounge",
+     "kind": "自營",
+     "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
+     "guest": "依下列資格",
+     "links": [
+      708,
+      438
+     ],
+     "rules": [
+      [
+       "LATAM Premium Business、Premium Economy",
+       "限本人"
+      ],
+      [
+       "LATAM Pass Black Signature",
+       "可帶 1 位同行者及符合規定的直系家人"
+      ],
+      [
+       "LATAM Pass Black、Platinum",
+       "可帶 1 位"
+      ]
+     ],
+     "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
     }
    ]
   },
@@ -23438,24 +24723,102 @@ const loungeGuide = {
    "stations": [
     {
      "code": "GRU",
-     "area": "聖保羅，按出發區選館",
-     "name": "GOL Smiles Lounge",
+     "area": "T2 出發層東側 · 05:00–翌日 01:00",
+     "name": "Lounge GOL Smiles · 國際線",
      "kind": "自營",
-     "access": "Smiles 鑽石會員可使用符合航線的 GOL Smiles Lounge。國內與國際出發區分開，合作卡適用範圍不同。",
-     "guest": "Smiles 鑽石會員可免費帶 1 位。",
+     "access": "須持本站國際線出發登機證，抵達旅客不能入場。",
+     "guest": "依下列資格",
      "links": [
       440
+     ],
+     "rules": [
+      [
+       "Premium Economy、GOL Premium、Business INSIGNIA",
+       "合格票價可免費入場"
+      ],
+      [
+       "Smiles Diamante",
+       "可免費攜伴 1 位"
+      ],
+      [
+       "Smiles Magno",
+       "可帶配偶、子女及另 1 位同行者，子女須出示有效證件"
+      ]
+     ]
+    },
+    {
+     "code": "GRU",
+     "area": "T2 出發層西側 · 06:00–00:00",
+     "name": "Lounge GOL Smiles · 國內線",
+     "kind": "自營",
+     "access": "須持本站國內線出發登機證，抵達旅客不能入場。",
+     "guest": "依下列資格",
+     "links": [
+      440
+     ],
+     "rules": [
+      [
+       "Premium Economy、GOL Premium、Business INSIGNIA",
+       "合格票價可免費入場"
+      ],
+      [
+       "Smiles Diamante",
+       "可免費攜伴 1 位"
+      ],
+      [
+       "Smiles Magno",
+       "可帶配偶、子女及另 1 位同行者，子女須出示有效證件"
+      ]
      ]
     },
     {
      "code": "GIG",
-     "area": "里約熱內盧，按出發區選館",
-     "name": "GOL Smiles Lounge",
+     "area": "T2 南指廊 3 樓 · 05:00–23:00",
+     "name": "Lounge GOL Smiles · 國際線",
      "kind": "自營",
-     "access": "Smiles 鑽石會員可使用符合航線的 GOL Smiles Lounge。國內與國際出發區分開，合作卡適用範圍不同。",
-     "guest": "Smiles 鑽石會員可免費帶 1 位。",
+     "access": "須持本站國際線出發登機證，抵達旅客不能入場。",
+     "guest": "依下列資格",
      "links": [
       440
+     ],
+     "rules": [
+      [
+       "Premium Economy、GOL Premium、Business INSIGNIA",
+       "合格票價可免費入場"
+      ],
+      [
+       "Smiles Diamante",
+       "可免費攜伴 1 位"
+      ],
+      [
+       "Smiles Magno",
+       "可帶配偶、子女及另 1 位同行者，子女須出示有效證件"
+      ]
+     ]
+    },
+    {
+     "code": "GIG",
+     "area": "T2 · B36、B37 對面 · 06:00–22:00，週三、五至 23:00",
+     "name": "Lounge GOL Smiles · 國內線",
+     "kind": "自營",
+     "access": "須持本站國內線出發登機證，抵達旅客不能入場。",
+     "guest": "依下列資格",
+     "links": [
+      440
+     ],
+     "rules": [
+      [
+       "Premium Economy、GOL Premium、Business INSIGNIA",
+       "合格票價可免費入場"
+      ],
+      [
+       "Smiles Diamante",
+       "可免費攜伴 1 位"
+      ],
+      [
+       "Smiles Magno",
+       "可帶配偶、子女及另 1 位同行者，子女須出示有效證件"
+      ]
      ]
     }
    ]
@@ -23465,13 +24828,14 @@ const loungeGuide = {
    "stations": [
     {
      "code": "VCP",
-     "area": "坎皮納斯 · 國際線出境區",
+     "area": "坎皮納斯維拉科波斯 · 國際線出境區",
      "name": "Azul Lounge",
      "kind": "自營",
-     "access": "坎皮納斯機場列有 Azul 貴賓室，依航班、會員或合作方案核對入場資格。另有付費通行證。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "Azul Fidelidade 依會員權益提供免費入場。請先在 Azul App 確認適用資格，另可依現場名額購買單次券。",
+     "guest": "攜伴及收費依當日適用方案。",
      "links": [
-      441
+      441,
+      704
      ]
     }
    ]
