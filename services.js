@@ -462,6 +462,7 @@ const serviceNotes = {
    "依票種與航段調整。商務艙一般額度為 40 kg。"
   ],
   "access": "商務艙和 Royal Skies 金卡可用指定館。銀卡的免費禮遇限汶萊機場 Sky Lounge。",
+  "guest": "Royal Skies 金卡可帶 1 位同行者。",
   "bagSources": [
    [
     "行李 1 · flyroyalbrunei.com",
@@ -474,11 +475,15 @@ const serviceNotes = {
   ],
   "loungeSources": [
    [
-    "貴賓室 1 · flyroyalbrunei.com",
-    "https://www.flyroyalbrunei.com/brunei/en/information/international-airport-lounges/"
+    "汶萊皇家航空 · 各機場指定館",
+    "https://www.flyroyalbrunei.com/taipei/en/information/international-airport-lounges/"
    ],
    [
-    "貴賓室 2 · flyroyalbrunei.com",
+    "Royal Skies · 會員權益",
+    "https://www.flyroyalbrunei.com/brunei/en/royal-skies/membership-tier/compare-the-tiers/"
+   ],
+   [
+    "汶萊機場 · Sky Lounge",
     "https://www.flyroyalbrunei.com/singapore/en/experience/sky-lounge/"
    ]
   ]

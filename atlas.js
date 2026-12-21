@@ -191,7 +191,7 @@ document.addEventListener('error',e=>{
 function sketch(a){return '<span class="tail" aria-hidden="true"><svg viewBox="0 0 62 48"><path fill="#'+esc(a.hues[0])+'" d="M2 41c7-.8 11-5 17-13L35 6q2.3-3 5.3-3h13q2.1 0 1.5 2l-6.3 33c2.4 0 8 2 11 4H2z"/><path d="M12 36Q27 19 53.2 14l-1.9 10Q33 21 8 40Z" fill="#'+esc(a.hues[1])+'"/><path d="M6 40q24-16 45.2-14.5l-.8 4.7Q30 27 6 40Z" fill="#fff" opacity=".96"/><path d="M2 42h57" stroke="#132c54" stroke-width="1.6" opacity=".16"/></svg></span>'}
 
 // The selected view changes the list summary and the initial tab of each profile.
-const shortNames={BR:'長榮',CI:'華航',JX:'星宇',IT:'台灣虎航 虎航',AE:'華信',B7:'立榮',JL:'日航',NH:'全日空',SQ:'新航',CX:'國泰',KE:'大韓',TG:'泰航',PR:'菲航',VN:'越航',UA:'聯航',DL:'達美',AC:'加航',AF:'法航',KL:'荷航',QF:'澳航',NZ:'紐航',BA:'英航',UO:'香港快運',MM:'樂桃',TR:'酷航',MH:'馬航',EK:'阿聯酋 阿聯酋航空',EY:'阿提哈德 阿提哈德航空',HO:'吉祥 吉祥航空',PG:'曼谷航空',QR:'卡達航空',CA:'國航',MU:'東航',CZ:'南航',MF:'廈航',HU:'海航',ZH:'深航',AY:'芬航',VJ:'越捷',GJ:'長龍',RF:'可依','6E':'靛藍',BT:'波羅的海',AA:'美航',AS:'阿拉斯加 阿拉斯加航空',JQ:'捷星'};
+const shortNames={BR:'長榮',CI:'華航',JX:'星宇',IT:'台灣虎航 虎航',AE:'華信',B7:'立榮',JL:'日航',NH:'全日空',SQ:'新航',CX:'國泰',KE:'大韓',TG:'泰航',PR:'菲航',BI:'汶航 汶萊皇家',VN:'越航',UA:'聯航',DL:'達美',AC:'加航',AF:'法航',KL:'荷航',QF:'澳航',NZ:'紐航',BA:'英航',UO:'香港快運',MM:'樂桃',TR:'酷航',MH:'馬航',EK:'阿聯酋 阿聯酋航空',EY:'阿提哈德 阿提哈德航空',HO:'吉祥 吉祥航空',PG:'曼谷航空',QR:'卡達航空',CA:'國航',MU:'東航',CZ:'南航',MF:'廈航',HU:'海航',ZH:'深航',AY:'芬航',VJ:'越捷',GJ:'長龍',RF:'可依','6E':'靛藍',BT:'波羅的海',AA:'美航',AS:'阿拉斯加 阿拉斯加航空',JQ:'捷星'};
 function upgradeTerms(grid){
  if(!grid)return [];
  return [grid.period,grid.label,...grid.columns,...grid.rows.flat(),grid.note,...upgradeTerms(grid.supplement)];
@@ -250,7 +250,9 @@ const roomTerms=r=>terms([r.code,airports[r.code],r.name,r.kind,roomArea(r),
 const airportRank=['TPE','TSA','KHH','RMQ','HKG','NRT','HND','KIX','ICN','SIN','BKK','LAX','SFO','LHR'];
 const sortAirport=(a,b)=>(airportRank.indexOf(a)+1||100)-(airportRank.indexOf(b)+1||100)||a.localeCompare(b);
 const airportCodes=Object.keys(airports).filter(code=>loungeCarriers.some(a=>stationCodes(a.id).includes(code)||stationAdvisories[a.id]?.[code])).sort(sortAirport);
-const airportShortNames={桃園:'TPE',台灣桃園:'TPE',台北桃園:'TPE',松山:'TSA',台北松山:'TSA',台灣松山:'TSA',台灣台北松山:'TSA',日本松山:'MYJ',高雄:'KHH',小港:'KHH',台中:'RMQ',台南:'TNN',虹橋:'SHA',浦東:'PVG',歸仁:'UIH',大叻:'DLI',昆明:'KMG',金浦:'GMP',甘迺迪:'JFK',名古屋:'NGO',河內:'HAN',胡志明:'SGN',胡志明市:'SGN',新山一:'SGN',芽莊:'CXR',杭州:'HGH',青島:'TAO',大連:'DLC',武漢:'WUH',瀋陽:'SHE',斯德哥爾摩:'ARN',關西:'KIX',成田:'NRT',羽田:'HND',仁川:'ICN',新千歲:'CTS',樟宜:'SIN',曼谷:'BKK',希斯洛:'LHR',紐華克:'EWR',歐海爾:'ORD',雅加達:'CGK',戴高樂:'CDG'};
+const airportShortNames={桃園:'TPE',台灣桃園:'TPE',台北桃園:'TPE',松山:'TSA',台北松山:'TSA',台灣松山:'TSA',台灣台北松山:'TSA',日本松山:'MYJ',高雄:'KHH',小港:'KHH',台中:'RMQ',台南:'TNN',虹橋:'SHA',浦東:'PVG',歸仁:'UIH',大叻:'DLI',昆明:'KMG',金浦:'GMP',甘迺迪:'JFK',名古屋:'NGO',河內:'HAN',胡志明:'SGN',胡志明市:'SGN',新山一:'SGN',芽莊:'CXR',杭州:'HGH',青島:'TAO',大連:'DLC',武漢:'WUH',瀋陽:'SHE',斯德哥爾摩:'ARN',關西:'KIX',成田:'NRT',羽田:'HND',仁川:'ICN',新千歲:'CTS',樟宜:'SIN',曼谷:'BKK',希斯洛:'LHR',紐華克:'EWR',歐海爾:'ORD',雅加達:'CGK',戴高樂:'CDG',
+ 北京首都:'PEK',大興:'PKX',天府:'TFU',雙流:'CTU',深圳:'SZX',廣州:'CAN',南寧:'NNG',長沙:'CSX',福州:'FOC',廈門:'XMN',海口:'HAK',南京:'NKG',長春:'CGQ',
+ 呼和浩特:'HET',盛樂:'HET',三亞:'SYX',哈爾濱:'HRB',新山:'JHB',珠海:'ZUH',溫州:'WNZ',重慶:'CKG',烏魯木齊:'URC',貴陽:'KWE',拉薩:'LXA',鄭州:'CGO',天津:'TSN',太原:'TYN',揭陽:'SWA'};
 const airportByName=new Map(airportCodes.map(code=>[terms(airports[code]),code]));
 const airportFromQuery=q=>{
  q=q.replace(/(?:國際)?機場$/,'').trim();

@@ -281,6 +281,8 @@ for (const [q, station, carrier] of [
   ['BRSHA', 'SHA', 'BR'], ['臺灣桃園國際機場長榮', 'TPE', 'BR'],
   ['東航浦東','PVG','MU'],['上航浦東','PVG','FM'],['越竹河內','HAN','QH'],['川航昆明','KMG','3U'],
   ['QantasLink ASP','ASP','QF'],['ASP Qantas Link','ASP','QF'],['澳航區域航空愛麗斯泉','ASP','QF'],
+  ['南航大興','PKX','CZ'], ['國航天府','TFU','CA'], ['廈航福州','FOC','MF'], ['馬航亞庇','BKI','MH'],
+  ['海航海口','HAK','HU'], ['汶萊皇家桃園','TPE','BI'], ['國航盛樂','HET','CA'], ['南航長沙','CSX','CZ'],
   ['華航關西','KIX','CI'], ['JX PUS','PUS','JX'], ['JL GMP','GMP','JL'], ['大韓航空濟州','CJU','KE'],
   ['CI TPE', 'TPE', 'CI'], ['HND ANA', 'HND', 'NH'], ['ANA HND', 'HND', 'NH']
 ]) {
@@ -353,6 +355,7 @@ for(const id of ['JL','NH']){
 }
 // A notice alone must never be counted as an invitation to a named lounge.
 for(const [id,code,title] of [
+ ['PR','GES','Mabuhay Lounge 暫停開放'],['MH','CAN','馬航廣州航班使用 T2'],
  ['6E','LHR','Stretch+ 票價含入場'],['BT','AMS','暫停提供貴賓室'],['VJ','HIJ','整修暫停開放'],['VJ','DEL','報到航廈與入場邀請'],['VJ','KIX','國際線貴賓室位置'],
  ['5J','TPE','機場另購'],['VJ','TPE','報到時詢問指定館別'],['VJ','TNN','未提供貴賓室'],
  ['SQ','CNS','永久關閉'],['QF','EMD','區域貴賓室暫停開放'],['QF','HBA','整修暫停開放'],
@@ -704,3 +707,38 @@ for(const [id,code] of [['JX','SHI'],['CI','KMJ'],['CI','KOJ'],['CI','HIJ'],['VJ
   '/atlas/?topic=lounge&view=cards&airport=BKK&program=pp&terminal=SAT-1#guide');
  console.log('PASS lounge links follow the open airline and station, preserving directory and card filters');
 }
+
+// Keep arrivals, cabin-only rooms and member lounges distinct at a shared airport.
+for(const [id,code,n] of [
+ ['CA','PEK',11],['CA','TFU',2],['CZ','PKX',4],['MF','FOC',2],['HU','PEK',3],['HU','HAK',2],
+ ['MU','SHA',6],['FM','SHA',2],['VN','SGN',3],['PR','MNL',3],['PR','CEB',2],['MH','NRT',2]
+])assert.equal(run('roomList("'+id+'").filter(r=>r.code==="'+code+'").length'),n,id+' '+code);
+assert.match(roomByName('CA','PEK','國際抵達'),/行李提領.*國航實際承運/);
+assert.doesNotMatch(roomByName('CA','PEK','國際抵達')+roomByName('CA','PEK','國際頭等'),/3,000 公里|鳳凰知音銀卡/);
+assert.match(roomByName('CA','TFU','國內線頭等'),/2 樓/);
+assert.match(roomByName('CA','TFU','紫宸國內線貴賓室'),/4 樓.*3,000 公里/);
+assert.match(roomByName('CZ','CSX','V2'),/1 位同班旅客/);
+assert.match(roomByName('MF','FOC','國際'),/T2.*120 公尺/);
+assert.doesNotMatch(roomHTML('MF','FOC'),/31 號登機門/);
+assert.match(roomByName('HU','HAK','金鵬閣'),/47 號.*銀卡/);
+assert.match(roomByName('VN','SGN','Premier'),/13 號.*百萬哩.*3 位/);
+assert.match(roomByName('VN','SGN','Lotus Lounge（國內線）'),/10 號/);
+assert.match(roomHTML('BI','SIN'),/Ambassador Transit/);
+assert.match(roomByName('MH','NRT','Sakura'),/3 樓.*藍寶石/);
+assert.match(roomByName('MH','NRT','First Class'),/4 樓.*綠寶石/);
+for(const [time,current,old] of [
+ ['2026-12-31T15:59:59Z','PAGSS Lounge','First Meridian Lounge'],
+ ['2026-12-31T16:00:00Z','First Meridian Lounge','PAGSS Lounge']
+]){
+ const {run}=app(time);
+ const room='roomList("BI").find(r=>r.code==="MNL")';
+ assert.equal(run(room+'.name'),current);
+ assert.equal(run('roomTerms('+room+').includes(terms("'+old+'"))'),false);
+ assert.equal(run('roomTerms('+room+').includes(terms("'+current+'"))'),true);
+ const panel=run('airportBody("BI","MNL")');
+ if(current.startsWith('First')){
+  assert.match(panel,/國際線安檢後 4 樓/);
+  assert.doesNotMatch(panel,/PAGSS/);
+ }else assert.match(panel,/2027 年 1 月 1 日起改用/);
+}
+console.log('PASS China and Southeast Asia lounge eligibility, notices and Manila local date rollover');

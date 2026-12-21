@@ -1,6 +1,15 @@
 'use strict';
 // Apply the same Taipei date to lounge offers and earning rules.
 const localToday=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Taipei'}).format(new Date());
+// Manila follows the same UTC+8 calendar as Taipei. Apply a scheduled
+// replacement before building the station lists, search index and room cards.
+for(const {stations} of Object.values(loungeGuide.records)){
+ for(const room of stations){
+  if(!room.change||localToday<room.change.fromDate)continue;
+  const {name,area,note}=room.change;
+  Object.assign(room,{name,area,note});
+ }
+}
 // All members of an alliance share this exact policy. A lounge's operator
 // and the carrier issuing an invitation are independent of alliance status.
 const networkLoungePolicies = {
@@ -103,7 +112,7 @@ const allianceExceptions={
 };
 const firstLoungeTitles={
  B7:'長榮合作貴賓室',AE:'華航合作貴賓室',HD:'共掛航班貴賓室','6J':'共掛航班貴賓室',EN:'漢莎合作貴賓室',WA:'荷航合作貴賓室',
- JC:'日航集團貴賓室',HC:'日航集團貴賓室',QL:'澳航集團貴賓室',CZ:'自營與合作貴賓室',HU:'合約貴賓室',
+ JC:'日航集團貴賓室',HC:'日航集團貴賓室',QL:'澳航集團貴賓室',CZ:'自營與合作貴賓室',HU:'自營與合作貴賓室',MH:'Golden Lounge 與合作貴賓室',
  IT:'票價與入場資格',MM:'票價與航廈限制',UO:'航班延誤保障',AK:'航班延誤保障',TR:'票價與付費入場','5J':'機場另購',NZ:'自營與合作貴賓室',
  '7C':'票價與合作使用券',VJ:'指定貴賓室',FR:'票價與付費入場',U2:'合約貴賓室',WN:'自營貴賓室計畫',JQ:'套票與合作貴賓室',
  FJ:'自營與合作貴賓室',OU:'合約貴賓室',UX:'指定貴賓室',RO:'合約貴賓室',SV:'指定貴賓室'
@@ -126,7 +135,8 @@ function buildLoungeSections(a){
   codes:own.length?own:codes('夥伴','合約','付費')
  };
  if(v.loungeReviewed)primary.reviewed=v.loungeReviewed;
- if(id==='HU')primary.reviewed='2026-12-19';
+ const reviewed=loungeGuide.records[id].reviewed;
+ if(reviewed&&(!primary.reviewed||reviewed>primary.reviewed))primary.reviewed=reviewed;
  if(id==='7C'&&localToday>v.loungeOfferUntil){
   primary.rows=carrierRows.filter(([who])=>who!=='THE LOUNGE 合作使用券');
   primary.note='THE LOUNGE 原公告期間已過，續約及使用券效期請查濟州航空最新公告。';
@@ -213,9 +223,29 @@ function buildLoungeSections(a){
    primary.sources=first.links.map(i=>loungeGuide.links[i]);
   }
  }
+ if(id==='MH'){
+  primary.scope='吉隆坡自營館與外站指定館';
+  setCarrierGroups(primary,[
+   {label:'吉隆坡 · Golden Lounge',rows:carrierRows},
+   {label:'馬航指定合作館',rows:[['商務艙、商務套房、Enrich 金卡及白金卡','按出發地及當班邀請使用，部分館另有限制','依當班邀請及會籍']]}
+  ]);
+  primary.note+=' 吉隆坡的單次券不適用於外站合作館。';
+ }
  if(id==='HU'){
-  primary.note='金鵬俱樂部一般規定為白金卡可帶 2 位、金卡 1 位同行程旅客。桃園合約館適用卡級及攜伴名額以海航當班邀請為準。';
+  primary.scope='海航自營、冠名及外站合作館';
+  setCarrierGroups(primary,[
+   {label:'自營與冠名館',rows:[
+    ['商務艙','依當班指定館別','限本人'],
+    ['金鵬白金卡','搭海航航班，依當班指定館別','2 人，同班機'],
+    ['金鵬金卡','依當班指定館別','1 人，同班機'],
+    ['金鵬銀卡','限接受銀卡的指定館別','限本人']
+   ]},
+   {label:'桃園 · 第 2 航廈',rows:carrierRows}
+  ]);
+  primary.note='部分機場將艙等館與會員館分開。桃園合約館適用卡級及攜伴名額以海航當班邀請為準。';
   primary.sources=[['金鵬會員手冊 · 卡級通則','https://ffp.hnair.com/FFPClub/cn/jpjh/hysc/201809/P020260807583597344901.pdf#page=28']];
+  const club=rooms.find(r=>r.code==='URC');
+  if(club)primary.sources.push(...club.links.map(i=>loungeGuide.links[i]));
  }
  if(id==='JQ'){
   primary.rows=[...v.loungeRows,...rooms.filter(r=>r.kind==='聯盟').map(r=>['商務艙 Max 套票','仁川 '+r.name+'，限 JQ 或 QF 班號國際線出發',r.guest])];
