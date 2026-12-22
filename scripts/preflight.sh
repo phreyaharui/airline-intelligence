@@ -12,3 +12,6 @@ node tests/card-lounges.cjs
 node --check awards/awards.js
 node tests/accrual.cjs
 node tests/award-tickets.cjs
+node scripts/test-review.cjs
+node scripts/test-review-items.cjs
+node scripts/review.cjs check
