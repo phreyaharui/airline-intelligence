@@ -654,3 +654,9 @@ body:has(#upgradeSheet[open]){overflow:hidden}
  .nhZones :is(#nhSwap,#marketSwap) span{transform:rotate(90deg)}
  .nhTotal.w4 :is(td,th){font-size:clamp(.76rem,4.3cqi,.9rem);padding-inline:1px}
 }
+
+/* The mobile mileage tool shares the directory's compact masthead. */
+@media(max-width:660px){
+ .sky .banner{height:64px}
+ .sky .scene{height:84px;top:-12px}
+}

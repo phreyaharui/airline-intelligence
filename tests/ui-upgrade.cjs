@@ -1,0 +1,136 @@
+'use strict';
+// Run with Playwright installed: node tests/ui-upgrade.cjs
+const assert=require('node:assert/strict');
+const path=require('node:path');
+const engines=require('playwright');
+const engine=process.env.ATLAS_ENGINE||'chromium';
+(async()=>{
+ const browser=await engines[engine].launch({executablePath:engine==='chromium'?(process.env.CHROMIUM_PATH||undefined):undefined});
+ try {
+  const base=process.env.ATLAS_PUBLIC_BASE||'https://atlas.test/',root=path.resolve(__dirname,'..');
+  for(const [width,height] of [[320,700],[390,844],[1366,850]]){
+   const page=await browser.newPage({viewport:{width,height},isMobile:width<660,hasTouch:width<660,locale:'zh-TW',reducedMotion:'reduce'});
+   const errors=[];page.on('pageerror',err=>errors.push(err.message));
+   if(!process.env.ATLAS_PUBLIC_BASE)await page.route('**/*',route=>{
+    const url=new URL(route.request().url()),file=path.join(root,url.pathname.replace(/\/$/,'/index.html'));
+    return url.origin+'/'===base&&file.startsWith(root+path.sep)?route.fulfill({path:file}):route.abort();
+   });
+   const labels=['品牌圖鑑','會員制度','行李額度','貴賓室','哩程兌換'];
+   async function primary(){
+    const tabs=page.locator('.siteNav > :is(button,a)');
+    assert.deepEqual(await tabs.allTextContents(),labels);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    const boxes=await Promise.all((await tabs.all()).map(el=>el.boundingBox()));
+    assert.ok(boxes.every(b=>b&&b.height>=44&&b.y===boxes[0].y));
+    assert.ok(Math.max(...boxes.map(b=>b.width))-Math.min(...boxes.map(b=>b.width))<=1);
+   }
+   await page.goto(base);
+   await primary();
+   assert.equal(await page.locator('.siteNav [aria-pressed=true]').textContent(),labels[0]);
+   await page.click('#compareOpen');
+   assert.ok(await page.locator('#comparison').isVisible());
+   assert.deepEqual(await page.locator('.compareCard').evaluateAll(els=>els.map(el=>el.dataset.compareAirline)),['BR','CI','JX']);
+   const br=page.locator('[data-compare-airline=BR]');
+   if(process.env.ATLAS_SCREENSHOTS&&width!==320)await page.screenshot({path:path.join(process.env.ATLAS_SCREENSHOTS,'compare-'+width+'.png')});
+   assert.match(await br.innerText(),/30,000 哩且 4 段[\s\S]*40,000 哩/);
+   assert.match(await page.locator('[data-compare-airline=CI]').innerText(),/華夏/);
+   assert.match(await page.locator('[data-compare-airline=JX]').innerText(),/COSMILE/);
+   assert.ok(await page.locator('#compareAirline2 option[value=BR]').isDisabled());
+   assert.ok(await page.locator('#compareAirline1 option[value=CI]').isDisabled());
+   const cards=await Promise.all((await page.locator('.compareCard').all()).map(el=>el.boundingBox()));
+   if(width>=900)assert.ok(cards.every(c=>c.y===cards[0].y)&&cards[0].x<cards[1].x);
+   else assert.ok(cards.every(c=>Math.abs(c.x-cards[0].x)<1)&&cards[0].y<cards[1].y&&cards[1].y<cards[2].y);
+   await page.click('[data-compare=baggage]');
+   assert.match(await br.innerText(),/手提行李[\s\S]*免費託運/);
+   await page.selectOption('#compareBagScope','premium');
+   assert.match(await br.innerText(),/豪華經濟艙/);
+   await page.selectOption('#compareBagScope','member');
+   assert.match(await br.innerText(),/會員行李額度/);
+   await page.click('[data-compare=lounge]');
+   assert.match(await br.innerText(),/攜伴/);
+   assert.match(await br.innerText(),/星空聯盟/);
+   await page.selectOption('#compareAirline3','');
+   assert.equal(await page.locator('.compareCard').count(),2);
+   await page.selectOption('#compareAirline2','IT');
+   assert.equal(await page.locator('[data-compare-airline=IT]').count(),1);
+   assert.ok(await page.locator('#comparison').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+   await page.click('#compareClose');
+   assert.ok(!await page.locator('#comparison').isVisible());
+   // Reopening preserves selection; switching comparison never resets directory.
+   await page.click('#compareOpen');
+   assert.equal(await page.inputValue('#compareAirline2'),'IT');
+   await page.click('#compareClose');
+
+   if(width<660)assert.ok((await page.locator('.banner').boundingBox()).height<=115);
+   await page.fill('#search','BR');
+   await page.click('#topics [data-topic="0"]');
+   assert.equal(await page.inputValue('#search'),'BR');
+   assert.equal(await page.locator('.siteNav [aria-pressed=true]').textContent(),labels[1]);
+   await page.click('.awardNav');
+   await page.waitForURL('**/awards/?airline=BR');
+   await primary();
+   assert.equal(await page.locator('.siteNav [aria-current=page]').textContent(),labels[4]);
+   if(process.env.ATLAS_SCREENSHOTS&&width===390)await page.screenshot({path:path.join(process.env.ATLAS_SCREENSHOTS,'awards-390.png')});
+   assert.match(await page.innerText('#chosen'),/長榮航空/);
+   if(width<660)assert.ok((await page.locator('.banner').boundingBox()).height<=70);
+   await page.click('[data-mode=t]');
+   assert.ok(await page.locator('[data-mode=t][aria-pressed=true]').isVisible());
+   await page.click('[data-directory-topic=membership]');
+   await page.waitForURL('**/?topic=membership&airline=BR');
+   assert.equal(await page.innerText('#modalTitle'),'長榮航空');
+   assert.ok(await page.locator('#panel0').isVisible());
+   const evaCards=page.locator('.tierSet[data-card-brand=BR] .tier');
+   assert.equal(await evaCards.count(),4);
+   if(process.env.ATLAS_SCREENSHOTS&&width!==320)await page.screenshot({path:path.join(process.env.ATLAS_SCREENSHOTS,'card-'+width+'.png')});
+   assert.deepEqual(await evaCards.locator('.tierAlliance').allTextContents(),['星空聯盟金卡','星空聯盟金卡']);
+   assert.equal(await evaCards.locator('.tierMotif').count(),4);
+   assert.equal(await evaCards.locator('.wing').count(),0);
+   const evaMotif=await evaCards.first().locator('.tierMotif').innerHTML();
+   assert.ok(await page.locator('#detail').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+   await page.click('.tierSet .tier[data-grade="2"]');
+   assert.equal(await evaCards.nth(2).getAttribute('aria-pressed'),'true');
+   assert.ok(await page.locator('[data-upgrade-grade="2"][aria-current=true]').isVisible());
+   await page.goto(base+'?topic=membership&airline=CI');
+   const ciCards=page.locator('.tierSet[data-card-brand=CI] .tier');
+   assert.equal(await ciCards.count(),4);
+   const ciMotif=await ciCards.first().locator('.tierMotif').innerHTML();
+   assert.notEqual(ciMotif,evaMotif);
+   assert.deepEqual(await ciCards.locator('.tierAlliance').allTextContents(),['天合聯盟 · Elite','天合聯盟 · Elite Plus','天合聯盟 · Elite Plus']);
+   await page.goto(base+'?topic=membership&airline=JX');
+   const jxCards=page.locator('.tierSet[data-card-brand=JX] .tier');
+   assert.equal(await jxCards.count(),4);
+   const jxMotif=await jxCards.first().locator('.tierMotif').innerHTML();
+   assert.notEqual(jxMotif,ciMotif);
+   assert.notEqual(jxMotif,evaMotif);
+   assert.equal(await jxCards.locator('.tierAlliance').count(),0);
+   if(width===1366){
+    const arts=await page.evaluate(()=>directoryBrands.filter(a=>a.program?.tiers?.includes('→')&&!introOnly(a)).map(a=>({id:a.id,art:tierArt(a),colors:tierScheme(a).cards.map(c=>c.tone)})));
+    assert.equal(new Set(arts.map(a=>a.art)).size,arts.length,'distinct membership illustrations across carriers');
+    assert.ok(arts.every(a=>a.colors.length>1&&!a.colors.includes(undefined)));
+    console.log('PASS',arts.length,'distinct membership card illustrations');
+   }
+
+   assert.deepEqual(errors,[]);
+   if(width===1366){
+    // Every active carrier's compare view must handle sparse or absent data.
+    const failures=await page.evaluate(()=>{
+     const bad=[];
+     for(const a of directoryBrands){
+      for(const [mode,fn] of Object.entries({membership:compareMembership,baggage:compareBag,lounge:compareLounge})){
+       const scopes=mode==='baggage'?['all','premium','business','first','special','member']:['all'];
+       for(const scope of scopes)try{
+        compareBagScope=scope;
+        const html=fn(a);
+        if(!html||html.includes('undefined'))bad.push(a.id+':'+mode+':'+scope+':undefined');
+       }catch(e){bad.push(a.id+':'+mode+':'+scope+':'+e.message)}
+      }
+     }
+     return bad;
+    });
+    assert.deepEqual(failures,[]);
+   }
+   console.log('PASS primary navigation, comparison, membership illustrations, and BR context',engine,width);
+   await page.close();
+  }
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});

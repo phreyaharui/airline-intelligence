@@ -889,6 +889,7 @@ function draw(){
  $('#chosen').innerHTML='<div class="airName">'+tail(a)+'<h2>'+esc(a.zh)+'</h2><small>'+esc(a.code)+'</small></div><p>'+(network==='own'?'':'<span class="planRole">哩程計畫</span>')+esc(a.program.name)+'</p>';
  $('#brand').src='../marks/logo/'+a.id+'.png';
  $('#profile').href='../?airline='+a.id;
+ for(const link of document.querySelectorAll('[data-directory-topic]'))link.href='../?topic='+link.dataset.directoryTopic+'&airline='+encodeURIComponent(a.id);
  $('#profile').innerHTML=ic('book')+esc(a.zh)+'的會員制度與旅行資訊';
  const groups=optionsFor(a.id),other=network!=='own';
  const networks=$('#network');

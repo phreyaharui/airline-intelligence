@@ -1230,7 +1230,7 @@ $('#topics').addEventListener('click',e=>{
 });
 function syncMobileSearch(rows,query,current,award){
  const single=query&&rows.length===1?rows[0]:null;
- const primaryMatch=compact?.matches&&single&&serviceCarriers.includes(single)&&!creditMode();
+ const primaryMatch=single&&serviceCarriers.includes(single)&&!creditMode();
  const nav=$('.awardNav');
  nav.href=primaryMatch?'awards/?airline='+encodeURIComponent(single.id)+(award?'&view='+award:''):'awards/';
  nav.ariaLabel=primaryMatch?single.zh+'哩程兌換':'哩程兌換';
@@ -1526,15 +1526,130 @@ function tierScheme(a){
  });
  return {cards,extra};
 }
-function tierArt(){
- // Fine curved engraving, a flight path and a plane, all decorative.
- const lines=Array.from({length:18},(_,i)=>'<path d="M'+(39+i*4)+' -8 C '+(124+i*2)+' '+(13+i*1.4)+' '+(99+i*2.9)+' '+(62+i*.75)+' '+(191+i*1.5)+' '+(79+i*1.4)+'"/>').join('');
+// Original line drawings inspired by the existing brand-tail descriptions.
+// Not reproductions of the carriers' printed membership cards or trademarks.
+const motifShapes={
+ BR:'<circle cx="24" cy="24" r="16"/><ellipse cx="24" cy="24" rx="8" ry="16"/><path d="M8 24h32M24 8v32M12 16q12 8 24 0M12 32q12-8 24 0"/><path d="M24 2l3 15 7-7-4 11 16 3-16 3 4 11-7-7-3 15-3-15-7 7 4-11-16-3 16-3-4-11 7 7z" fill="currentColor" fill-opacity=".15"/>',
+ CI:'<g>'+Array.from({length:5},(_,i)=>'<ellipse cx="24" cy="13.5" rx="7.5" ry="11" transform="rotate('+(72*i)+' 24 24)"/>').join('')+'</g><circle cx="24" cy="24" r="4"/><path d="M24 18v12M18 24h12"/>',
+ JX:'<ellipse cx="24" cy="24" rx="21" ry="10" transform="rotate(-29 24 24)"/><ellipse cx="24" cy="24" rx="19" ry="7" transform="rotate(34 24 24)"/><path d="M25 3l3 15 13 7-14 3-6 15-2-15L4 22l15-3z" fill="currentColor" fill-opacity=".25"/><path d="M10 8l1 4 4 1-4 1-1 4-1-4-4-1 4-1zM40 8l1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/>',
+ NH:'<path d="M9 38 23 5h11L20 38zM21 38 35 5h4L25 38zM8 42h34"/>',
+ SQ:'<path d="M4 35c12-1 13-18 20-22l7-7M8 39c12-1 16-16 21-21L40 8M13 43c11-1 17-13 22-17l10-8M22 34l10-1 10 6"/>',
+ TG:'<path d="M24 40C8 37 5 24 13 17q-1-10 11-13 12 3 11 13c8 7 5 20-11 23Z"/><path d="M24 39q-15-12-4-24 7-4 4-11M24 39q15-12 4-24"/><circle cx="24" cy="24" r="5"/>',
+ UA:'<circle cx="24" cy="24" r="19"/><ellipse cx="24" cy="24" rx="9" ry="19"/><path d="M5 24h38M9 13q15 10 30 0M9 35q15-10 30 0M24 5v38"/>',
+ AF:'<path d="M8 43Q30 26 40 4M14 43Q34 26 44 4M3 43Q25 26 35 4M29 43Q38 33 45 23"/>',
+ KL:'<path d="M6 15l8 12 10-18 10 18 8-12-5 19H11zM10 39h28M24 3v7M20 6h8"/><circle cx="6" cy="14" r="2"/><circle cx="42" cy="14" r="2"/>',
+ DL:'<path d="M24 5 44 41l-20-8L4 41zM24 5v28M4 41h40"/><path d="M10 43h28"/>',
+ VN:'<path d="M24 39C8 28 15 11 24 4c9 7 16 24 0 35ZM24 39C1 37 3 16 7 10q13 15 17 29ZM24 39c23-2 21-23 17-29q-13 15-17 29ZM24 39q-13 3-20-7M24 39q13 3 20-7"/>',
+ CX:'<path d="M4 35c24-3 7-21 30-28-7 9-8 18-15 26l23-8C31 40 14 42 4 35Z"/><path d="M7 39c12 4 24-1 32-6M16 31c9-6 10-13 15-19"/>',
+ JL:'<path d="M5 26q0-17 19-17t19 17q0 15-19 17T5 26ZM24 34q-5-13 4-19l10-4M24 34q-12-8-12-20M24 34q-17-3-18-12M24 33q12-6 16-9"/>',
+ BA:'<path d="M4 12C22-2 31 32 44 15M4 19C22 5 31 39 44 22M4 27C22 13 31 47 44 30M4 34C22 20 31 54 44 37"/>',
+ QR:'<path d="M9 38q10-4 14-17l7-4 7 9-7 10-10 2-6 6M24 21C14 15 15 7 11 3M28 19C22 12 24 7 21 2M31 28h1"/><path d="M8 42h32"/>',
+ QF:'<path d="M4 38q20 2 24-16l7-8-1-8 6 7 4 2-3 3-6 1-3 12 5 7 7 3M31 31l-8 4-4 7M4 38q13 3 21-1"/>',
+ EK:'<path d="M5 9q17 19 38 4M5 17q17 19 38 4M5 25q17 19 38 4M5 33q17 19 38 4M5 4v40"/>',
+ EY:'<path d="M4 10 16 4l12 6 12-6 4 12-16 12 16 12-12 4-12-8-16 8V28l12-12ZM4 10l16 26 8-26v18L4 28M16 4l12 24 12-24"/>',
+ PR:'<circle cx="24" cy="24" r="8"/>'+Array.from({length:12},(_,i)=>'<path d="M24 13v-9" transform="rotate('+(i*30)+' 24 24)"/>').join(''),
+ PG:'<path d="M7 42Q34 31 34 5M13 42Q38 28 38 8M19 42Q43 24 42 11M5 36q21-11 19-27"/>',
+ IT:'<path d="M5 4q18 9 26 17L5 13M5 19q23 8 30 17L5 30M43 4Q24 9 15 17L43 14M43 20Q26 25 15 36L43 30M5 44l18-8 9 8"/>',
+ TR:'<circle cx="24" cy="24" r="18" stroke-dasharray="5 3"/><path d="M12 14h24M12 24h17M12 34h24M32 21l7 3-7 3"/>',
+ A3:'<path d="M5 23Q16 7 24 24Q32 7 43 23M5 31Q16 15 24 32Q32 15 43 31M12 15q12-9 24 0"/>',
+ AC:'<path d="M24 4l5 10 7-5-2 9 8 2-10 8 3 7-9-2v10h-4V33l-9 2 3-7-10-8 8-2-2-9 7 5Z"/><circle cx="24" cy="24" r="21"/>',
+ CA:'<path d="M5 42Q20 20 39 7l-5 10 10-1-14 9-2 10q-5-11-16-6M7 37q22 2 30-10M4 29q18-8 23-21"/>',
+ AI:'<path d="M5 39V13l19-9 19 9v26M10 39V16l14-7 14 7v23M16 39V21l8-5 8 5v18M4 43h40"/>',
+ NZ:'<path d="M8 42C10 15 42 3 42 24c0 13-19 16-19 3 0-8 11-8 11-1M8 42L28 21M13 34l-5-10M19 28l-5-10M26 21l-4-10M32 15l-2-8"/>',
+ OS:'<path d="M5 13h21L18 5l26 20-26 17 8-13H5zM5 20h27M5 25h32"/>',
+ AV:'<path d="M4 41Q36 34 43 5M9 43Q37 37 44 15M4 32Q30 18 32 4M5 24Q19 14 21 4"/>',
+ SN:'<g fill="currentColor" fill-opacity=".35"><circle cx="11" cy="8" r="3"/><circle cx="18" cy="13" r="4"/><circle cx="26" cy="20" r="5"/><circle cx="35" cy="29" r="6"/><circle cx="42" cy="39" r="4"/><circle cx="11" cy="24" r="4"/><circle cx="19" cy="31" r="5"/><circle cx="27" cy="40" r="4"/></g>',
+ CM:'<path d="M7 42A38 38 0 0 1 42 7M13 42A32 32 0 0 1 42 13M19 42A26 26 0 0 1 42 19M25 42A20 20 0 0 1 42 25M8 42 42 8M16 4Q11 26 43 33M4 16Q26 11 33 43"/>',
+ OU:'<g>'+Array.from({length:16},(_,i)=>'<rect x="'+(7+i%4*8.5)+'" y="'+(7+Math.floor(i/4)*8.5)+'" width="8.5" height="8.5"'+((i+Math.floor(i/4))%2?' fill="currentColor" fill-opacity=".24"':'')+'/>').join('')+'</g>',
+ MS:'<path d="M8 39q6-7 6-19l8-12 18 8-8 5-5 14-11 4M22 20h3M3 35q18 8 35-1M3 40q18 5 38-4"/>',
+ ET:'<path d="M4 10q17 22 39 28M9 4q13 22 35 27M18 4q8 16 26 21M5 20q11 17 30 24"/>',
+ AZ:'<path d="M9 4v40M15 4v40M21 4v40M31 4l-9 40M38 4l-9 40M44 4l-9 40"/>',
+ LO:'<circle cx="24" cy="24" r="20"/><path d="M4 24h12l10-10 11 10 7-2M7 30l14-2 9 8 8-6"/>',
+ LH:'<circle cx="24" cy="24" r="19"/><path d="M5 32q11-2 18-12l7-8 6-2-4 5 10 1-12 3-6 12-12 5M20 25l15 5"/>',
+ ZH:'<path d="M3 33q11-2 22-13l13-7-8 12 15 3-23 9M9 35l7-7M30 11q7-6 14-5"/>',
+ SA:'<path d="M5 8 20 22 44 22M5 40l15-14h24M5 17l12 7L5 31M4 4l20 14h20M4 44l20-14h20"/>',
+ LX:'<path d="M19 5h10v14h14v10H29v14H19V29H5V19h14z" fill="currentColor" fill-opacity=".15"/><rect x="3" y="3" width="42" height="42" rx="4"/>',
+ TP:'<path d="M4 9h22v7h-8v25h-7V16H4zM26 9h10q9 0 9 10t-9 10h-3v12h-7zM33 16h3q3 0 3 3t-3 3h-3z"/>',
+ TK:'<circle cx="24" cy="24" r="19"/><path d="M8 34q15-4 19-18l6-9-2 12 9-2-13 12q-7 10-19 5Z"/>',
+ AR:'<path d="M3 30q17-1 26-14l15-7-6 11-16 11-19 4M8 39q16-2 25-8M17 42l10-3"/>',
+ AM:'<path d="M9 38V24l5-12 24-5-8 9 9 8-8 9-10 1-5 10M15 17l13-5M15 23l9 2M30 31l9 8M11 42h27"/>',
+ UX:'<path d="M7 31q0-12 10-12t10 10v7M27 29q0-10 10-10 9 0 9 9H28M7 31q0 9 10 9 8 0 10-11"/>',
+ MU:'<path d="M5 29q16-21 25-18l13 2-14 5-4 10q-4 10-20 10l11-10M10 32l22-5 9 5"/>',
+ GA:'<path d="M4 43 14 5M12 43 22 5M20 43 30 5M28 43 38 5M36 43 46 5M4 43h32" transform="skewY(-8)"/>',
+ KQ:'<circle cx="24" cy="24" r="19"/><path d="M16 12v25m0-11 17-14M16 26l19 14M4 39q20 12 40-1"/>',
+ KE:'<circle cx="24" cy="24" r="20"/><path d="M4 24c9-14 15-6 20 0s11 14 20 0M4 28c9-14 15-6 20 0s11 14 20 0"/><path d="M28 9a13 13 0 0 1 8 4"/>',
+ ME:'<path d="M24 3v40M24 4l-9 11h6L8 25h13L3 36h18v7h6v-7h18L28 25h12L27 15h6z"/>',
+ SK:'<path d="M7 12h14l-2 7H9l-1 6h12l-3 11H4M27 12h8l9 24h-7l-2-8h-9l-4 8h-7zM29 20l-2 5h7z" transform="skewX(-5)"/>',
+ SV:'<path d="M24 6v29M24 7Q13 4 6 15q12-7 18-2Q35 4 42 15q-12-7-18-2M24 14Q10 14 9 25q9-9 15-6Q38 14 39 25q-9-9-15-6M9 36l29 8M38 36 9 44"/>',
+ RO:'<circle cx="24" cy="24" r="19"/><path d="m6 32 16-16 18-5-13 11 12 8-16 2-7 6z"/>',
+ VS:'<path d="M5 8 20 35 42 8M10 8l11 17L37 8M8 41l33-7"/>',
+ MF:'<path d="M4 16q12 4 20 13 8-9 20-13L34 30l9 2-16 4-3 7-3-7-16-4 9-2zM24 29l4-10"/>',
+ AS:'<path d="M6 38 18 14 24 24 32 8 43 38zM16 38l8-12 8 12M6 43h37"/><path d="M10 8q8-7 16 0"/>',
+ AA:'<path d="M4 8h28l10 7H4M4 21h20l10 7H4M4 34h12l10 7H4M36 9 8 42"/>',
+ FJ:'<rect x="5" y="5" width="38" height="38"/><path d="m24 5 19 19-19 19L5 24zM24 13l11 11-11 11-11-11zM5 5l38 38M43 5 5 43"/><circle cx="24" cy="24" r="5"/>',
+ AY:'<path d="M6 9h37l-6 8H17l-4 7h20l-5 8H9l-3 8H1zM5 43h38"/>',
+ HA:'<g>'+Array.from({length:5},(_,i)=>'<path d="M24 24Q4 10 15 5q13-5 9 19Z" transform="rotate('+(i*72)+' 24 24)"/>').join('')+'</g><circle cx="24" cy="24" r="3"/><path d="M6 42q21 3 36-9"/>',
+ IB:'<path d="M4 7q24 10 40 35M4 16q18 6 40 26M4 27q12 3 28 15M4 39h28M12 4q18 7 32 26"/>',
+ MH:'<path d="M24 4 41 19 24 38 7 19zM24 4v39M7 19q17-13 34 0M12 25q12 8 24 0M12 15l12 4 12-4"/>',
+ WY:'<path d="M5 37C21 34 18 11 44 6M9 42c22-7 20-24 35-29M20 42c16-10 18-19 24-22M5 29q14 0 21-13"/>',
+ AT:'<path d="m24 10 4 11h12l-10 7 4 12-10-8-10 8 4-12-10-7h12z"/><path d="M43 17A20 20 0 1 1 13 7M45 23A23 23 0 0 1 6 40"/>',
+ RJ:'<path d="M5 18l8 10 8-11 3 11 3-11 8 11 8-10-5 18H10zM10 41h28M24 4v9M20 8h8"/><circle cx="5" cy="16" r="2"/><circle cx="43" cy="16" r="2"/>',
+ UL:'<path d="M24 38q-5-15-20-25 17-2 20 15Q25 4 39 5q-8 12-7 23 6-9 12-9-3 13-20 19Z"/><path d="M24 38l-7 6M25 38l8 6"/><circle cx="32" cy="16" r="2"/>',
+ CZ:'<g>'+Array.from({length:5},(_,i)=>'<path d="M24 25C6 4 26-4 33 9q1 7-9 16Z" transform="rotate('+(i*72)+' 24 25)"/>').join('')+'</g><circle cx="24" cy="25" r="5"/>',
+ HU:'<circle cx="24" cy="9" r="6"/><path d="M24 39C7 34 2 22 9 17q3 15 15 14 12 1 15-14c7 5 2 17-15 22ZM24 31v-12"/>',
+ AK:'<path d="M6 31 19 9l11 29M11 26h15M32 33q10-13 14-26M28 39q13-7 18-4"/>',
+ '7C':'<g fill="currentColor" fill-opacity=".24"><circle cx="11" cy="11" r="6"/><circle cx="30" cy="10" r="4"/><circle cx="41" cy="21" r="4"/><circle cx="21" cy="24" r="7"/><circle cx="9" cy="37" r="4"/><circle cx="34" cy="39" r="6"/></g>',
+ VJ:'<path d="M3 40 15 8l9 24L37 8l8 32M3 43h42M12 40 5 25M41 39l-5-11"/>',
+ WN:'<path d="M5 43 17 5h8L13 43zM18 43 30 5h8L26 43zM31 43 43 5h4L35 43z"/>'
+};
+function tierArt(a){
+ const seed=[...a.id].reduce((n,c)=>n*37+c.charCodeAt(0),0)>>>0;
+ const hue=(a.hues||[]).filter(x=>/^[0-9a-f]{6}$/i.test(x));
+ const guide=Array.from({length:8},(_,i)=>{
+  const vary=(seed%23)-11;
+  return '<path d="M'+(82+i*7)+' -6 Q'+(134+vary+i*7)+' '+(23+i*2)+' '+(183+i*6)+' '+(92-i*8)+'"/>';
+ }).join('');
+ const original=motifShapes[a.id]||'<circle cx="24" cy="24" r="18"/><path d="M5 24h38M24 5v38M10 10l28 28M38 10 10 38"/><circle cx="24" cy="24" r="'+(7+seed%7)+'"/>';
+ // The actual IATA brand ID plus its existing palette are retained even on
+ // shared frequent-flyer programmes. No uniform aeroplane appears on every card.
+ const colors=hue.slice(0,2).map((hex,i)=>'<rect x="'+(i*11+8)+'" y="91" width="9" height="3" rx="1" fill="#'+hex+'"/>').join('');
  return '<svg class="engraving" aria-hidden="true" viewBox="0 0 180 100" preserveAspectRatio="none" fill="none">'+
-  '<g stroke="currentColor" stroke-width=".54" opacity=".37">'+lines+'</g>'+
-  '<path d="M-8 65 Q55 20 142 28" stroke="currentColor" stroke-width=".95" stroke-dasharray="2 3.1" opacity=".69"/></svg>'+
-  '<svg class="wing" viewBox="0 0 32 32" aria-hidden="true"><path d="M29.9 16c0-1.3-2.1-2.1-4.2-2.1l-7.4-.2L11.1 2.2H8.5l3.6 11.6-6.6.6-2.7-3.8H1.2L2.5 16l-1.3 5.4h1.6l2.7-3.8 6.6.6-3.6 11.6h2.6l7.2-11.5 7.4-.2c2.1 0 4.2-.8 4.2-2.1Z" fill="currentColor"/></svg>';
+  '<g stroke="currentColor" stroke-width=".52" opacity=".3">'+guide+'</g>'+colors+'</svg>'+
+  '<svg class="tierMotif" aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">'+original+'</svg>';
 }
-const tierDecoration=tierArt();
+// Map only correspondences explicitly stated in this site's existing programme
+// source summaries. Shared programme entries use the same exact ladder; an
+// airline without a confirmed mapping does not display an inferred status.
+const allianceTierNames={
+ BR:{金卡:'星空聯盟金卡',鑽石卡:'星空聯盟金卡'},
+ NH:{Platinum:'星空聯盟金卡',Diamond:'星空聯盟金卡'},
+ SQ:{'Elite Gold':'星空聯盟金卡'},
+ UA:{Gold:'星空聯盟金卡',Platinum:'星空聯盟金卡','1K':'星空聯盟金卡'},
+ CI:{金卡:'天合聯盟 · Elite',翡翠卡:'天合聯盟 · Elite Plus',晶鑽卡:'天合聯盟 · Elite Plus'},
+ AF:{Silver:'天合聯盟 · Elite',Gold:'天合聯盟 · Elite Plus',Platinum:'天合聯盟 · Elite Plus',Ultimate:'天合聯盟 · Elite Plus'},
+ DL:{Gold:'天合聯盟 · Elite Plus',Platinum:'天合聯盟 · Elite Plus','Diamond Medallion':'天合聯盟 · Elite Plus'},
+ CX:{銀卡:'寰宇一家 · Ruby',金卡:'寰宇一家 · Sapphire',鑽石卡:'寰宇一家 · Emerald'},
+ BA:{Bronze:'寰宇一家 · Ruby',Silver:'寰宇一家 · Sapphire',Gold:'寰宇一家 · Emerald'},
+ NZ:{Gold:'星空聯盟金卡',Platinum:'星空聯盟金卡',Black:'星空聯盟金卡'},
+ CM:{Gold:'星空聯盟金卡',Platinum:'星空聯盟金卡',Presidential:'星空聯盟金卡'},
+ TK:{Elite:'星空聯盟金卡','Elite Plus':'星空聯盟金卡'},
+ AR:{Oro:'天合聯盟 · Elite',Platino:'天合聯盟 · Elite Plus',Diamante:'天合聯盟 · Elite Plus'},
+ UX:{Silver:'天合聯盟 · Elite',Gold:'天合聯盟 · Elite Plus',Platinum:'天合聯盟 · Elite Plus'},
+ SV:{Silver:'天合聯盟 · Elite',Gold:'天合聯盟 · Elite Plus'},
+ VS:{Silver:'天合聯盟 · Elite',Gold:'天合聯盟 · Elite Plus'},
+ MF:{銀卡:'天合聯盟 · Elite',金卡:'天合聯盟 · Elite',白金卡:'天合聯盟 · Elite Plus',黑鑽卡:'天合聯盟 · Elite Plus'},
+ AS:{Silver:'寰宇一家 · Ruby',Gold:'寰宇一家 · Sapphire',Platinum:'寰宇一家 · Emerald',Titanium:'寰宇一家 · Emerald'},
+ AA:{'Platinum Pro':'寰宇一家 · Emerald','Executive Platinum':'寰宇一家 · Emerald'},
+ AY:{Platinum:'寰宇一家 · Emerald','Platinum Lumo':'寰宇一家 · Emerald'},
+ WY:{Silver:'寰宇一家 · Ruby',Gold:'寰宇一家 · Sapphire'},
+ AT:{Silver:'寰宇一家 · Ruby',Gold:'寰宇一家 · Sapphire',Platinum:'寰宇一家 · Emerald'}
+};
+const sharedTierOwners={KL:'AF',RO:'AF',HA:'AS',FJ:'AA'};
+function tierAlliance(a,name){
+ const owner=sharedTierOwners[a.id]&&profileById.get(sharedTierOwners[a.id]);
+ const share=owner&&a.program.name===owner.program.name&&a.program.tiers===owner.program.tiers&&a.alliance===owner.alliance;
+ return a.alliance?(allianceTierNames[share?owner.id:a.id]?.[name]||''):'';
+}
 function membershipViews(){
  const tab=(key,label)=>'<button type="button" data-memberview="'+key+'" aria-pressed="'+(memberView===key)+'">'+label+'</button>';
  return topicControls('<div class="bagSwitch memberSwitch" role="group" aria-label="會員制度顯示方式">'+
@@ -1587,14 +1702,15 @@ function membershipLevels(a,scheme){
   const marks=cards.map((_,idx)=>'<i'+(idx<=i?' class="filled"':'')+'></i>').join('');
   const label=a.id==='IT'?name.split(' ').map(esc).join('<br>'):esc(name);
   return '<li><button type="button" class="tier '+tone+'" data-grade="'+i+'" aria-pressed="'+(i===1)+'" aria-controls="upgradeLine">'+
-   tierDecoration+'<span class="tierMarks" aria-hidden="true">'+marks+'</span>'+
-   '<span class="tierName'+(a.id==='JX'?' caps':'')+'">'+label+'</span></button></li>';
+   tierArt(a)+'<span class="tierBrandCode" aria-hidden="true">'+esc(a.id)+'</span><span class="tierMarks" aria-hidden="true">'+marks+'</span>'+
+   '<span class="tierText"><span class="tierName'+(a.id==='JX'?' caps':'')+'">'+label+'</span>'+
+   (tierAlliance(a,name)?'<span class="tierAlliance">'+esc(tierAlliance(a,name))+'</span>':'')+'</span></button></li>';
  });
  return '<section class="levelSection"><div class="levelHeading"><h4>會員級別</h4><span>點選卡片，標示升等條件與行李額度</span></div>'+
-  '<ol role="list" class="tierSet count'+cards.length+'" aria-label="會員級別，由低至高">'+items.join('')+'</ol>'+
+  '<ol role="list" class="tierSet count'+cards.length+'" data-card-brand="'+esc(a.id)+'" aria-label="會員級別，由低至高">'+items.join('')+'</ol>'+
   '<div id="upgradeLine"><div class="entryStatus" hidden><b>'+esc(cards[0].name)+'</b>　'+
    (a.id==='SA'?'需 3 筆合格的基礎哩程交易。':'此為入門會籍。')+'</div>'+upgradeTable(a,scheme,true)+'</div>'+
-  (extra?'<p class="levelExtra">'+esc(extra)+'。</p>':'')+'</section>';
+  (extra?'<p class="levelExtra">'+esc(extra)+'。</p>':'')+'<p class="tierDisclaimer">卡面為圖鑑示意設計；未標示聯盟級別不代表不具資格。</p></section>';
 }
 function memberAccess(a){
  return '<details class="memberAccess"><summary>貴賓室與攜伴資格'+icon('down')+'</summary>'+
@@ -1753,13 +1869,119 @@ dlg.addEventListener('click',ev=>{
  syncLoungeLink();
  dlg.scrollTop=0
 });
-$('#help').onclick=()=>popup('<h2 id="modalTitle">圖鑑使用說明 · 1.0</h2><p class="lead">目前收錄 '+directoryBrands.length+' 筆現役航空公司與營運品牌，另有 '+archivedBrands.length+' 筆停航與歷史資料。收錄筆數會隨查詢主題改變。</p><article><p>出發前請用票面航線、訂位艙等和實際承運航空公司核對最新規定。</p><h3>分類和計數</h3><p>四個主題都依聯盟與航空類型分類，預設收合。點分類標題即可展開。「名單速覽」可左右滑動，點航空公司就能查看目前主題的資料。點右側「全部」可查看該分類的完整名單。搜尋或選擇國家時會自動展開符合的分類。圖鑑選列國際客運航空與各國主要區域航空。單純接駁或只服務少數地方的業者不另列品牌。查詢 KLM Cityhopper、QantasLink 或日本空中通勤，可在所屬航空公司的「基本資料」確認承運關係。</p><p>「簡介」品牌不另列完整會員制度，仍可查行李與貴賓室。機票行李依代表航線或票種列示，會員行李只列已整理卡級額度的品牌。標示「機場另購」的貴賓室須另付費，其他館別依當班入場資格辦理。寰宇一家將阿拉斯加與夏威夷航空合列為一個成員，圖鑑分列兩個品牌。</p><h3>機尾與標誌</h3><p>已有圖源的品牌以尾翼圖顯示代表塗裝，其餘在速覽列顯示代碼，展開分類後使用分類圖示。不同年代、機型和彩繪機可能有別。點開「基本資料」可查看辨識特徵與圖源。各品牌標誌僅供辨識，權利歸原權利人所有。圖鑑與航空公司無隸屬或贊助關係。 <a href="marks/credits.html" target="_blank" rel="noopener noreferrer">圖繪與來源</a></p><h3>行李與貴賓室</h3><p>切換到「行李額度」，可選「機票行李」比較經濟艙票價，或選「會員行李」對照各卡級的禮遇。「+」是額外增加的額度，「共」已包含原票行李。點選航空公司，可按艙等、票種或航線查閱詳細表格、會員禮遇和來源。行李採各家代表航線與常見票種，計件時每件分別限重，計重時以可託運的總重量為準。「貴賓室」第一張表列出航空公司的卡別、艙等及指定外站禮遇。聯盟成員另有第二張表，同一聯盟共用相同的入場與攜伴規則，例外另列。自營館也可能接受聯盟會籍，指定外站也可能使用聯盟館，請依實際入場資格查閱。貴賓室表格預設收合。點標題可分別展開，再點一次即可收合。點機場代碼可查看當站規定。選擇出發機場可查各航空的指定館別，點進「各地貴賓室」可核對位置、資格及來源。自營、夥伴、聯盟、合約與付費館分開列示。未列出的館別仍可洽航空公司確認。攜伴人數不含會員本人，未列明的人數請向航空公司確認。</p><h3>會員制度</h3><p>選「升等門檻」可按航空公司對照各卡級的升等條件，也可以搜尋「長榮升等」。表中「—」代表該項不適用。點開航空公司後，選擇目標卡級即可標示對應的升等與行李額度。展開「會員行李額度」可對照各卡級的額度，展開「貴賓室與攜伴資格」可查入場條件。卡面與配色為圖鑑示意設計。搜尋 Flying Blue 或鳳凰知音可找出共用計畫的航空公司。各頁列出主要晉級途徑，續卡、貴賓室與行李規則依承運人、票價和會員所在地而異。購票前可從頁末來源查閱最新條款。</p><h3>夥伴哩程累積</h3><p>在「品牌圖鑑」或「會員計畫」找到搭乘的航空公司，點計畫名稱可在原處查看航線、班號及艙等限制。每一航段限選一個計畫。「跨聯盟」指兩家航空分屬不同聯盟。「航空夥伴」也包含獨立航空的合作。「共用計畫」代表共用一個會員帳戶。持有會員卡想反查時，展開「哪些航班能累積到…」。要比較多家航空可切換到「夥伴累積」，也能搜尋「星宇 夥伴」或「跨聯盟」。輸入「GA → SQ」或「GA SQ」，第一個代碼是執飛航空，第二個是要累積的會員計畫所屬航空。未列出的組合請向會員計畫確認。</p><h3>哩程兌換</h3><p>從頁首進入「哩程兌換」，選擇航空公司後，切換「座艙升等」或「免費票兌換」。可按原票子艙等篩選升等方式，酬賓票代碼另列在兌換頁。也可以搜尋「長榮升艙」或「華航免費票」。</p><h3>怎麼查</h3><p>可輸入中英文名稱、代碼、國家或代表機場。搜尋「韓亞」可查歷史資料，再連到大韓航空，輸入舊代碼 HA 也能查到夏威夷航空。也可以輸入「梅花」、「虎紋」或「鶴丸」辨識機尾。還可以搜尋「長榮 行李」、「新航 會員行李」、「國泰 貴賓室」或貴賓室名稱。查詢信用卡權益時，在「貴賓室」切換至「信用卡貴賓室」，已選機場會保留。</p></article>');
+$('#help').onclick=()=>popup('<h2 id="modalTitle">圖鑑使用說明 · 1.0</h2><p class="lead">目前收錄 '+directoryBrands.length+' 筆現役航空公司與營運品牌，另有 '+archivedBrands.length+' 筆停航與歷史資料。收錄筆數會隨查詢主題改變。</p><article><p>出發前請用票面航線、訂位艙等和實際承運航空公司核對最新規定。</p><h3>分類和計數</h3><p>四個主題都依聯盟與航空類型分類，預設收合。點分類標題即可展開。「名單速覽」可左右滑動，點航空公司就能查看目前主題的資料。點右側「全部」可查看該分類的完整名單。搜尋或選擇國家時會自動展開符合的分類。圖鑑選列國際客運航空與各國主要區域航空。單純接駁或只服務少數地方的業者不另列品牌。查詢 KLM Cityhopper、QantasLink 或日本空中通勤，可在所屬航空公司的「基本資料」確認承運關係。</p><p>「簡介」品牌不另列完整會員制度，仍可查行李與貴賓室。機票行李依代表航線或票種列示，會員行李只列已整理卡級額度的品牌。標示「機場另購」的貴賓室須另付費，其他館別依當班入場資格辦理。寰宇一家將阿拉斯加與夏威夷航空合列為一個成員，圖鑑分列兩個品牌。</p><h3>機尾與標誌</h3><p>已有圖源的品牌以尾翼圖顯示代表塗裝，其餘在速覽列顯示代碼，展開分類後使用分類圖示。不同年代、機型和彩繪機可能有別。點開「基本資料」可查看辨識特徵與圖源。各品牌標誌僅供辨識，權利歸原權利人所有。圖鑑與航空公司無隸屬或贊助關係。 <a href="marks/credits.html" target="_blank" rel="noopener noreferrer">圖繪與來源</a></p><h3>行李與貴賓室</h3><p>切換到「行李額度」，可選「機票行李」比較經濟艙票價，或選「會員行李」對照各卡級的禮遇。「+」是額外增加的額度，「共」已包含原票行李。點選航空公司，可按艙等、票種或航線查閱詳細表格、會員禮遇和來源。行李採各家代表航線與常見票種，計件時每件分別限重，計重時以可託運的總重量為準。「貴賓室」第一張表列出航空公司的卡別、艙等及指定外站禮遇。聯盟成員另有第二張表，同一聯盟共用相同的入場與攜伴規則，例外另列。自營館也可能接受聯盟會籍，指定外站也可能使用聯盟館，請依實際入場資格查閱。貴賓室表格預設收合。點標題可分別展開，再點一次即可收合。點機場代碼可查看當站規定。選擇出發機場可查各航空的指定館別，點進「各地貴賓室」可核對位置、資格及來源。自營、夥伴、聯盟、合約與付費館分開列示。未列出的館別仍可洽航空公司確認。攜伴人數不含會員本人，未列明的人數請向航空公司確認。</p><h3>航空公司比較</h3><p>點「比較航空」，選擇兩家或三家航空，對照會籍門檻、各艙等／會員行李以及貴賓室資格。各航空計算方式、票價及航線條件並不相同，請查看範圍和來源；未收錄的資料不代表沒有該權益。</p><h3>會員制度</h3><p>選「升等門檻」可按航空公司對照各卡級的升等條件，也可以搜尋「長榮升等」。表中「—」代表該項不適用。點開航空公司後，選擇目標卡級即可標示對應的升等與行李額度。展開「會員行李額度」可對照各卡級的額度，展開「貴賓室與攜伴資格」可查入場條件。卡面與配色為圖鑑示意設計。搜尋 Flying Blue 或鳳凰知音可找出共用計畫的航空公司。各頁列出主要晉級途徑，續卡、貴賓室與行李規則依承運人、票價和會員所在地而異。購票前可從頁末來源查閱最新條款。</p><h3>夥伴哩程累積</h3><p>在「品牌圖鑑」或「會員計畫」找到搭乘的航空公司，點計畫名稱可在原處查看航線、班號及艙等限制。每一航段限選一個計畫。「跨聯盟」指兩家航空分屬不同聯盟。「航空夥伴」也包含獨立航空的合作。「共用計畫」代表共用一個會員帳戶。持有會員卡想反查時，展開「哪些航班能累積到…」。要比較多家航空可切換到「夥伴累積」，也能搜尋「星宇 夥伴」或「跨聯盟」。輸入「GA → SQ」或「GA SQ」，第一個代碼是執飛航空，第二個是要累積的會員計畫所屬航空。未列出的組合請向會員計畫確認。</p><h3>哩程兌換</h3><p>從主要功能列進入「哩程兌換」，選擇航空公司後，切換「座艙升等」或「免費票兌換」。可按原票子艙等篩選升等方式，酬賓票代碼另列在兌換頁。也可以搜尋「長榮升艙」或「華航免費票」。</p><h3>怎麼查</h3><p>可輸入中英文名稱、代碼、國家或代表機場。搜尋「韓亞」可查歷史資料，再連到大韓航空，輸入舊代碼 HA 也能查到夏威夷航空。也可以輸入「梅花」、「虎紋」或「鶴丸」辨識機尾。還可以搜尋「長榮 行李」、「新航 會員行李」、「國泰 貴賓室」或貴賓室名稱。查詢信用卡權益時，在「貴賓室」切換至「信用卡貴賓室」，已選機場會保留。</p></article>');
 $('#close').onclick=()=>dlg.close();
 dlg.addEventListener('close',()=>{
  document.body.classList.remove('locked');
  syncLoungeLink();
 });
 dlg.addEventListener('click',e=>{if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()}});
+// Independent comparison state; the directory's filters, search and modal remain intact.
+const compareDialog=$('#comparison');
+const compareChoices=['BR','CI','JX'];
+let compareTopic='membership', compareBagScope='all';
+const compareMissing='本站尚未收錄此項詳細資料，請向航空公司確認。';
+const compareHintText={
+ membership:'各計畫的門檻、計算期間及適用航段不同；點數、哩程與航段不可直接換算。',
+ baggage:'依所列航線及代表票種比較；件數 × 每件限重、計重及會員加額不可直接相加。',
+ lounge:'航空公司、聯盟及指定館規則分列；攜伴不含本人，需依實際承運航空、票種、航廈與機場確認。'
+};
+function compareOptionMarkup(index){
+ const blank=index===2?'<option value="">不比較第三家</option>':'';
+ const available=groups.slice(1).map(g=>{
+  const list=directoryBrands.filter(a=>matchGroup(a,g.id));
+  return list.length?'<optgroup label="'+esc(g.name)+'">'+list.map(a=>'<option value="'+esc(a.id)+'"'+
+   (compareChoices[index]===a.id?' selected':'')+
+   (compareChoices.some((id,i)=>i!==index&&id===a.id)?' disabled':'')+
+   '>'+esc(a.zh+' · '+a.code)+'</option>').join('')+'</optgroup>':'';
+ }).join('');
+ return blank+available;
+}
+function compareSelectors(){
+ compareChoices.forEach((id,i)=>{
+  const select=$('#compareAirline'+(i+1));
+  select.innerHTML=compareOptionMarkup(i);
+  select.value=id;
+ });
+}
+function compareSources(links,label='資料來源'){
+ return links?.length?'<details class="compareSources"><summary>'+esc(label)+'</summary>'+refs(links,label)+'</details>':'';
+}
+function compareLabeled(label,value){
+ return '<div class="compareLabel"><span>'+esc(label)+'</span><strong>'+esc(value).replaceAll('\n','<br>')+'</strong></div>';
+}
+function compareMembership(a){
+ const p=a.program;
+ if(!p||introOnly(a))return '<p class="compareMissing">'+compareMissing+'</p>';
+ function grid(g){
+  return '<section class="compareSection"><h4>'+esc(g.label||(g.columns.some(c=>c.includes('續卡'))?'升等與續卡':'升等門檻'))+'</h4>'+
+   (g.period?'<p class="compareScope">'+esc(g.period)+'</p>':'')+(g.logic?'<p class="compareScope">'+esc(g.logic)+'</p>':'')+
+   '<div class="compareRows">'+g.rows.map(([name,...values])=>'<div class="compareRow"><b>'+esc(name)+'</b>'+
+   values.map((v,i)=>compareLabeled(g.columns[i],v)).join('')+'</div>').join('')+'</div>'+
+   (g.note?'<p class="compareFine">'+esc(g.note)+'</p>':'')+(g.review?'<p class="compareFine">'+esc(g.review)+'</p>':'')+'</section>';
+ }
+ return '<p class="compareProgram">'+esc(p.name)+'</p><p class="compareScope">'+esc(p.type||'')+'</p>'+
+  (p.upgrades?grid(p.upgrades)+(p.upgrades.supplement?grid(p.upgrades.supplement):''):
+   '<section class="compareSection"><h4>會籍取得方式</h4><p>'+esc(p.accountRule||p.qual||compareMissing)+'</p></section>')+
+  (p.extra?'<p class="compareFine">'+esc(p.extra)+'</p>':'')+compareSources(p.links,'會員制度來源');
+}
+function compareBag(a){
+ const v=travel[a.id]||serviceNotes[a.id];
+ const member=memberBagsFor(a.id);
+ if(!v)return '<p class="compareMissing">'+compareMissing+'</p>';
+ const sourceLinks=[...(v.bagSources||[]),...(cabinBagSources[a.id]||[]),...(member?.sources||[])].map(x=>x[1]);
+ if(compareBagScope==='member'){
+  return member?'<section class="compareSection"><h4>會員行李額度</h4>'+memberBagTable(a)+'</section>'+
+   '<p class="compareFine">'+memberBagGuide+'</p>'+compareSources(sourceLinks):
+   '<p class="compareMissing">'+compareMissing+'</p>'+compareSources(sourceLinks);
+ }
+ const selected=cabinBags[a.id]?.[compareBagScope];
+ if(compareBagScope!=='all'&&!selected)return '<p class="compareMissing">'+esc(bagCabins[compareBagScope])+'：'+compareMissing+'</p>'+compareSources(sourceLinks);
+ const [scope,hand,handInfo,hold,holdInfo]=selected?[bagCabins[compareBagScope]+' · '+selected[0],selected[1],'',selected[2],'']:v.summary;
+ return '<p class="compareScope">'+esc(scope)+'</p>'+
+  '<section class="compareSection"><h4>手提行李</h4><p class="compareAmount">'+bagText(hand)+'</p>'+(handInfo?'<p class="compareFine">'+bagText(handInfo)+'</p>':'')+'</section>'+
+  '<section class="compareSection"><h4>免費託運</h4><p class="compareAmount">'+bagText(hold)+'</p>'+(holdInfo?'<p class="compareFine">'+bagText(holdInfo)+'</p>':'')+'</section>'+
+  (selected?.[3]?'<p class="compareFine">'+esc(selected[3])+'</p>':'')+(v.warning?'<p class="compareFine">'+esc(v.warning)+'</p>':'')+
+  '<p class="compareFine">會員加額另計；請依票面航線與實際票種核對。</p>'+compareSources(sourceLinks,'行李額度來源');
+}
+function compareLounge(a){
+ const note=serviceNotes[a.id],parts=loungeSections.get(a.id);
+ if(note?.access)return '<section class="compareSection"><h4>'+esc(note.label||'入場條件')+'</h4><p>'+esc(note.access)+'</p>'+
+  (note.guest?'<p class="compareFine">'+esc(note.guest)+'</p>':'')+'</section>'+compareSources((note.loungeSources||[]).map(x=>x[1]),'貴賓室來源');
+ if(!parts?.length)return '<p class="compareMissing">'+compareMissing+'</p>';
+ function rows(items){return '<div class="compareRows">'+items.map(([who,where,guest])=>'<div class="compareRow"><b>'+esc(who)+'</b>'+
+  '<p>'+esc(where)+'</p>'+compareLabeled('攜伴',guest==='未列明'?'洽航空公司':guest)+'</div>').join('')+'</div>'}
+ const sources=[...(travel[a.id]?.loungeSources||[]),...parts.flatMap(p=>p.sources||[])].map(x=>x[1]);
+ return parts.map(part=>'<section class="compareSection"><h4>'+esc(part.title)+'</h4><p class="compareScope">'+esc(part.scope)+'</p>'+
+  (part.groups?part.groups.map(g=>'<p class="comparePolicyLabel">'+esc(g.label)+'</p>'+rows(g.rows)).join(''):rows(part.rows))+
+  (part.note?'<p class="compareFine">'+esc(part.note)+'</p>':'')+
+  (part.exception?'<p class="compareFine"><b>適用例外：</b>'+esc(part.exception)+'</p>':'')+'</section>').join('')+
+  compareSources(sources,'貴賓室來源');
+}
+function renderCompare(){
+ const selected=compareChoices.filter(Boolean).map(id=>profileById.get(id)).filter(Boolean);
+ $('#compareGrid').dataset.columns=selected.length;
+ $('#compareBagControl').hidden=compareTopic!=='baggage';
+ $('#compareHint').textContent=compareHintText[compareTopic];
+ for(const b of compareDialog.querySelectorAll('[data-compare]'))b.setAttribute('aria-pressed',String(b.dataset.compare===compareTopic));
+ const content={membership:compareMembership,baggage:compareBag,lounge:compareLounge}[compareTopic];
+ $('#compareGrid').innerHTML=selected.map(a=>'<article class="compareCard" data-compare-airline="'+esc(a.id)+'">'+
+  '<header class="compareAir">'+tail(a,true)+'<div><h3>'+esc(a.zh)+' <span>'+esc(a.code)+'</span></h3><p>'+esc(findGroup(primary(a))?.name||'')+'</p></div></header>'+
+  '<div class="compareContent">'+content(a)+'</div>'+
+  '<a class="compareDetailLink" href="?topic='+compareTopic+'&amp;airline='+encodeURIComponent(a.id)+'" target="_blank" rel="noopener noreferrer">查看完整資料（新分頁）</a></article>').join('');
+}
+$('#compareOpen').onclick=()=>{compareSelectors();renderCompare();compareDialog.showModal();compareDialog.scrollTop=0};
+$('#compareClose').onclick=()=>compareDialog.close();
+$('#compareSelectors').addEventListener('change',e=>{
+ const index=['compareAirline1','compareAirline2','compareAirline3'].indexOf(e.target.id);
+ if(index<0||(!e.target.value&&index!==2)||compareChoices.some((id,i)=>id&&id===e.target.value&&i!==index))return;
+ compareChoices[index]=e.target.value;compareSelectors();renderCompare();
+});
+$('#compareTabs').addEventListener('click',e=>{
+ const b=e.target.closest('[data-compare]');if(!b||!Object.hasOwn(compareHintText,b.dataset.compare))return;
+ compareTopic=b.dataset.compare;renderCompare();
+});
+$('#compareBagScope').addEventListener('change',e=>{compareBagScope=e.target.value;renderCompare()});
 options();render();
 
 // Optional direct link to the selected topic and airline.

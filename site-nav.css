@@ -1,0 +1,10 @@
+/* Common primary navigation for directory and mileage tools. */
+.navBand{background:white;border-bottom:1px solid #dce7f4}
+.navBand :is(#topics,.siteNav){display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:0;border-radius:0;padding:0;gap:0;background:none;margin:0;width:100%;align-items:stretch}
+.navBand :is(#topics,.siteNav)>:is(button,a){display:flex;align-items:center;justify-content:center;min-height:52px;padding:8px 4px;border:0;border-bottom:3px solid transparent;border-radius:0;margin:0;background:transparent;box-shadow:none;font-size:.98rem;line-height:1.2;letter-spacing:0;text-decoration:none;white-space:nowrap;color:#415d80;font-weight:650;cursor:pointer}
+.navBand :is(#topics,.siteNav)>:is(button,a):hover{background:#f2f7fe;color:#104ebf;text-decoration:none}
+.navBand :is(#topics,.siteNav)>:is(button[aria-pressed=true],a[aria-current=page]){border-color:#1456cd;color:#1456cd;background:#f2f7ff;box-shadow:none}
+.navBand :is(#topics,.siteNav)>:is(button,a):focus-visible{outline:2px solid #487ce4;outline-offset:-3px;z-index:1}
+@media(max-width:660px){
+ .navBand :is(#topics,.siteNav)>:is(button,a){font-size:clamp(.76rem,3.35vw,.875rem);min-height:44px;padding:7px 1px 5px;border-bottom-width:3px}
+}

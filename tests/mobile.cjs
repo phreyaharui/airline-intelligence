@@ -8,13 +8,13 @@ const {chromium} = require('playwright');
 async function test() {
   const browser = await chromium.launch({executablePath:process.env.CHROMIUM_PATH || undefined});
   try {
-    const base = 'https://atlas.test/';
+    const base = process.env.ATLAS_PUBLIC_BASE || 'https://atlas.test/';
     const root = path.resolve(__dirname, '..');
     const errors = [];
     const page = await browser.newPage({isMobile:true, hasTouch:true, locale:'zh-TW', reducedMotion:'reduce'});
     page.setDefaultTimeout(3500);
     page.on('pageerror', err => errors.push(err.message));
-    await page.route('**/*', route => {
+    if(!process.env.ATLAS_PUBLIC_BASE)await page.route('**/*', route => {
       const url = new URL(route.request().url());
       const name = url.pathname.replace(/\/$/, '/index.html');
       const file = path.join(root, name);
@@ -109,7 +109,9 @@ async function test() {
     await tap('#close');
     await page.fill('#search','VJ TPE');
     assert.equal(await page.locator('#groups .airportRow').count(),0);
-    assert.match(await page.innerText('#groups .stationNotice'),/Tiger Lounge/);
+    assert.match(await page.innerText('#groups .stationNotice'),/報到時詢問指定館別/);
+    assert.match(await page.innerText('#groups .stationNotice'),/第一航廈越捷報到櫃檯詢問當班指定館別/);
+    assert.doesNotMatch(await page.innerText('#groups .stationNotice'),/Tiger Lounge/);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     await tap('#groups .stationNotice summary');
     assert.equal(await page.locator('#groups .stationNotice[open]').count(),0);
@@ -136,9 +138,11 @@ async function test() {
     assert.match(await page.innerText('#panel1'),/Bamboo Club/);
     await page.goto(base+'?topic=lounge&airline=NZ&airport=HBA');
     assert.match(await page.innerText('#panel2'),/整修暫停開放/);
-    assert.equal(await page.locator('#airportContent:visible').count(),0);
+    assert.ok(await page.locator('#airportContent .stationNotice').isVisible());
+    assert.equal(await page.locator('#airportContent .roomCard').count(),0);
     await page.goto(base+'?topic=lounge&airline=RF');
-    assert.match(await page.innerText('#panel2'),/尚待確認/);
+    assert.match(await page.innerText('#panel2'),/入場資格請洽航空公司/);
+    assert.match(await page.innerText('#panel2'),/指定館別與免費入場資格請洽可依航空。桃園第一航廈服務電話/);
     assert.equal(await page.locator('#chooseStation').count(),0);
     console.log('PASS Taipei Songshan, Matsuyama and additional service profiles');
     for (const [width,height] of [[320,640],[360,800],[375,667],[390,844],[430,932]]) {
@@ -179,9 +183,12 @@ async function test() {
       await tap('.awardNav');
       await page.waitForURL('**/awards/?airline=NH');
       await tap('[data-mode=t]');
-      assert.ok(!await el('.sample small').isVisible());
-      await tap('.sample summary');
-      assert.ok(await el('.sample small').isVisible());
+      // ANA now has a dedicated zone/season and date lookup; verify its guide disclosure.
+      assert.ok(await el('#nhFrom').isVisible());
+      assert.ok(await el('#nhTo').isVisible());
+      assert.ok(!await el('.nhGuide section').isVisible());
+      await tap('.nhGuide summary');
+      assert.ok(await el('.nhGuide section').isVisible());
       await page.evaluate(() => window.scrollTo(0,490));
       assert.ok(Math.abs(await top('.awardDock'))<1);
       await tap('[data-network=same]');
@@ -267,8 +274,8 @@ async function test() {
     await page.selectOption('#routes',{label:'歐洲'});
     await page.click('[data-origin="premium"]');
     await page.click('[data-code="K"]');
-    assert.match(await page.innerText('.upCards'),/31,500/);
-    assert.equal(await page.locator('.upCard').count(),1);
+    assert.match(await page.innerText('.upgradeGrid'),/31,500/);
+    assert.equal(await page.locator('#panel .upgradeGrid tbody tr').count(),1);
     await page.click('[data-up-help]');
     assert.match(await page.innerText('#sheetBody'),/Booking class/);
     await page.keyboard.press('Escape');
@@ -278,12 +285,13 @@ async function test() {
     await page.keyboard.press('Escape');
     await page.reload();
     assert.equal(await page.getAttribute('[data-origin][aria-pressed=true]','data-origin'),'premium');
-    assert.match(await page.innerText('.upCards'),/31,500/);
+    assert.match(await page.innerText('.upgradeGrid'),/31,500/);
     await page.click('#airList [data-id="JX"]');
     assert.ok(!await el('[data-code]').isVisible());
-    assert.match(await page.innerText('.upCards'),/10,000[\s\S]*18,000/);
+    assert.match(await page.locator('.upgradeGrid tbody tr').filter({hasText:'豪經艙'}).innerText(),/10,000/);
+    assert.match(await page.locator('.upgradeGrid tbody tr').filter({hasText:'商務艙'}).innerText(),/18,000/);
     await page.click('[data-origin=business]');
-    assert.match(await page.innerText('.upCards'),/25,000/);
+    assert.match(await page.innerText('.upgradeGrid'),/25,000/);
     await page.goto(base+'awards/?airline=NH&partner=BR');
     await page.click('[data-origin=premium]');
     await page.click('[data-up-table]');
@@ -291,10 +299,10 @@ async function test() {
     await page.keyboard.press('Escape');
     await page.goto(base+'awards/?airline=UA&cabin=economy&rbd=N');
     assert.match(await page.innerText('.upRestriction'),/不適用/);
-    assert.equal(await page.locator('.upCard').count(),0);
+    assert.equal(await page.locator('#panel .upgradeGrid').count(),0);
     await page.goto(base+'awards/?airline=SQ');
     await page.click('#sqSwap');
-    assert.match(await page.innerText('.upGrid'),/Saver/);
+    assert.match(await page.innerText('.compareGrid.splitUpgrade'),/Saver/);
     await page.click('[data-mode=t]');
     assert.ok(await el('#matrix .compareGrid').isVisible());
     assert.deepEqual(errors,[]);
