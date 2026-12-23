@@ -38,7 +38,7 @@ async function test() {
         return !codes.length || codes.join() !== preview.join();
       }).map(group => group.dataset.id));
       assert.deepEqual(mismatched,[]);
-      assert.ok(await el('.rosterSwitch').evaluate(el=>el.parentElement.offsetHeight<55));
+      if(topic!==3)assert.ok(await el('#groups .rosterSwitch').evaluate(el=>el.parentElement.offsetHeight<55));
       await tap('.glanceItem[data-preview-air="BR"]');
       assert.equal(await page.innerText('#modalTitle'),'長榮航空');
       assert.ok(await el('#panel'+panel).isVisible());
@@ -52,9 +52,11 @@ async function test() {
       assert.ok(await el('#roster').isVisible());
       await tap('#rosterClose');
       assert.equal(await page.locator('.family[open]').count(),0);
-      await tap('.rosterSwitch');
+      if(topic===3){await tap('#filterButton');await tap('#filterRoster');await tap('#showResults')}
+      else await tap('#groups .rosterSwitch');
       assert.equal(await page.locator('.glance:visible').count(),0);
-      await tap('.rosterSwitch');
+      if(topic===3){await tap('#filterButton');await tap('#filterRoster');await tap('#showResults')}
+      else await tap('#groups .rosterSwitch');
       assert.ok(await el('.glance').isVisible());
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
       console.log('PASS directory preview',page.viewportSize().width,topic);
@@ -232,8 +234,20 @@ async function test() {
     await page.setViewportSize({width:1366,height:850});
     await page.goto(base);
     assert.ok(await el('#menu').isVisible());
+    assert.ok(!await el('#country').isVisible());
+    assert.ok(await el('#filterButton').isVisible());
+    await page.fill('#search','BR');
+    await page.click('#filterButton');
     assert.ok(await el('#country').isVisible());
-    assert.ok(!await el('#filterButton').isVisible());
+    await page.selectOption('#country','台灣');
+    await page.click('[data-group="star"]');
+    assert.match(await page.innerText('#showResults'),/1 筆/);
+    await page.click('#showResults');
+    assert.equal(await page.inputValue('#search'),'BR');
+    assert.equal(await page.inputValue('#country'),'台灣');
+    await page.click('#clearConditions');
+    assert.equal(await page.inputValue('#search'),'BR');
+    await page.fill('#search','');
     await checkRoster();
     await checkTopics();
     // Partner previews start closed on desktop too. Opening one must not

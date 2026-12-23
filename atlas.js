@@ -850,11 +850,13 @@ function topicControls(controls,hint='',className='bagSwitcher catalogSwitch'){
 }
 
 function brandViews(){
- if(section!=='all')return '';
- const tab=(key,label)=>'<button type="button" data-catalog="'+key+'" aria-pressed="'+(brandView===key)+'">'+label+'</button>';
- return topicControls('<div class="bagSwitch" role="group" aria-label="品牌範圍">'+
-  tab('live','現役品牌')+tab('past','停航與歷史')+'</div>',
-  brandScope()?'另列停航、合併與暫停客運的品牌。':'');
+ return brandScope()?'<p class="topicHint">另列停航、合併與暫停客運的品牌。</p>':'';
+}
+function syncBrandFilters(){
+ $('#filterBrandView').hidden=topic!==3;
+ for(const b of document.querySelectorAll('[data-filter-catalog]'))b.setAttribute('aria-pressed',String(b.dataset.filterCatalog===brandView));
+ $('#filterRoster').ariaChecked=String(showRoster);
+ $('#filterRoster').disabled=brandScope();
 }
 function indexMark(a){
  if(!a.category)return tail(a);
@@ -1240,15 +1242,13 @@ function syncMobileSearch(rows,query,current,award){
   if(section!=='all'||sel.value)$('#heading').textContent='篩選結果';
   else if(quick&&single)$('#heading').textContent=findGroup(primary(single))?.name||'搜尋結果';
  }
- const count=Number(section!=='all')+Number(!!sel.value);
+ const count=Number(section!=='all')+Number(!!sel.value)+Number(brandScope());
  $('#filterCount').hidden=!count;
  $('#filterCount').textContent=count;
  $('#showResults').textContent='查看 '+rows.length+' 筆結果';
- if(compact?.matches){
-  const filters=[section!=='all'?current.name:'',sel.value].filter(Boolean);
-  $('#active').hidden=!filters.length;
-  $('#active').innerHTML='<span>'+filters.map(esc).join(' · ')+'</span><button type="button" id="clearConditions">清除篩選</button>';
- }
+ const filters=[section!=='all'?current.name:'',sel.value,brandScope()?'停航與歷史':''].filter(Boolean);
+ $('#active').hidden=!filters.length;
+ $('#active').innerHTML='<span>'+filters.map(esc).join(' · ')+'</span><button type="button" id="clearConditions">清除篩選</button>';
 }
 function groupIntro(group){
  if(section==='all')return '';
@@ -1257,6 +1257,7 @@ function groupIntro(group){
  return compact?.matches?'<details class="groupNote"><summary>關於'+group.name+icon('down')+'</summary>'+intro+'</details>':intro;
 }
 function render(){
+ syncBrandFilters();
  $('#homeQuick').hidden=topic!==3||section!=='all'||!!input.value.trim()||!!sel.value||brandScope();
  $('#loungeViews').hidden=topic!==2;
  $('#cardPanel').hidden=!cardView;
@@ -1285,8 +1286,6 @@ function render(){
  $('#clear').hidden=!query;$('kbd').hidden=query;
  $('#heading').textContent=query?'搜尋結果':brandScope()?'停航與歷史':creditMode()&&section==='all'?'執飛航空':current.name;
  $('#size').textContent=rows.length+(creditMode()?' 家':' 筆');
- $('#active').hidden=!(query||sel.value);
- $('#active').innerHTML='<span>'+[section==='all'?'全部分類':current.name,sel.value,query?'「'+esc(input.value.trim())+'」':''].filter(Boolean).join(' · ')+'</span><button type="button" id="reset">清除篩選</button>';
  syncMobileSearch(rows,query,current,award);
  const show=brandScope()?[archiveGroup]:section==='all'?groups.slice(1):[current];
  let content=show.map(g=>{
@@ -1327,11 +1326,11 @@ $('#groups').addEventListener('change',e=>{
  render();loungeUrl({airport});$('#airportFilter').focus({preventScroll:true});
 });
 function choose(id){section=id;brandView='live';selectedAirport='';closed.clear();expandedGroups.clear();if(id==='all')creditTarget='';input.value='';sel.value='';options();render()}
-// Reuse the live controls in the mobile sheet so that counts and selections cannot diverge.
+// Reuse the live controls in the unified filter sheet so that counts and selections cannot diverge.
 function setConditions(group,resetCountry=false){
  section=group;
  if(group!=='all')brandView='live';
- if(resetCountry)sel.value='';
+ if(resetCountry){sel.value='';brandView='live'}
  closed.clear();expandedGroups.clear();
  render();
 }
@@ -1343,17 +1342,29 @@ $('#menu').addEventListener('click',e=>{
  if($('.controls').getBoundingClientRect().top<0)$('main').scrollIntoView({block:'start'});
 });
 $('#filterButton').onclick=()=>{
- $('#filterFields').append($('#menu'),sel.closest('label'));
+ $('#filterFields').prepend($('#menu'));
  filterSheet.showModal();
+};
+$('#filterBrandView').onclick=e=>{
+ const b=e.target.closest('[data-filter-catalog]');
+ if(b){
+  brandView=b.dataset.filterCatalog;
+  section='all';closed.clear();expandedGroups.clear();
+  render();b.focus({preventScroll:true});
+  return;
+ }
+ if(e.target.closest('#filterRoster')&&!brandScope()){
+  showRoster=!showRoster;render();$('#filterRoster').focus({preventScroll:true});
+ }
 };
 $('#resetFilter').onclick=()=>setConditions('all',true);
 $('#showResults').onclick=$('#dismissFilter').onclick=()=>filterSheet.close();
 filterSheet.onclick=e=>{
- if(e.target===filterSheet&&e.clientY<filterSheet.getBoundingClientRect().top)filterSheet.close();
+ if(e.target===filterSheet){const r=filterSheet.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)filterSheet.close()}
 };
 filterSheet.onclose=()=>{
  $('.directory').before($('#menu'));
- $('#filterButton').before(sel.closest('label'));
+ $('#filterButton').focus({preventScroll:true});
 };
 compact?.addEventListener('change',()=>{
  if(filterSheet.open)filterSheet.close();

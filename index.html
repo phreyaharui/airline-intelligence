@@ -8,13 +8,13 @@
 <title>航空公司圖鑑 · Airline Atlas</title>
 <meta name="description" content="查詢國際客運航空與各國主要區域航空的航網、沿革、會員計畫、行李、貴賓室、跨聯盟與獨立航空夥伴哩程累積及兌換。">
 <meta name="theme-color" content="#f8faff"><link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="atlas.css?v=20261223ui02">
+<link rel="stylesheet" href="atlas.css?v=20261223ui03">
 <link rel="stylesheet" href="site-nav.css?v=20261223ui02">
 <link rel="stylesheet" href="browser-memory.css?v=20261223ui02">
 <link rel="stylesheet" href="site-credit.css?v=4564edd189">
 <script src="browser-memory.js?v=20261223ui02" defer></script>
 <script src="source-links.js?v=sec1" defer></script>
-<script src="airlines.js" defer></script><script src="catalog.js?v=20261219b" defer></script><script src="travel.js?v=8bfece832780" defer></script><script src="lounges.js?v=6410d59613d4" defer></script><script src="lounge-rules.js?v=b85ba9d6df3b" defer></script><script src="earning.js?v=20261219c" defer></script><script src="services.js?v=6d8b13da2ad4" defer></script><script src="cards/data.js?v=d1352bef0100" defer></script><script src="cards/cards.js?v=1ade608bb207" defer></script><script src="atlas.js?v=20261223ui02" defer></script>
+<script src="airlines.js" defer></script><script src="catalog.js?v=20261219b" defer></script><script src="travel.js?v=8bfece832780" defer></script><script src="lounges.js?v=6410d59613d4" defer></script><script src="lounge-rules.js?v=b85ba9d6df3b" defer></script><script src="earning.js?v=20261219c" defer></script><script src="services.js?v=6d8b13da2ad4" defer></script><script src="cards/data.js?v=d1352bef0100" defer></script><script src="cards/cards.js?v=1ade608bb207" defer></script><script src="atlas.js?v=20261223ui03" defer></script>
 </head>
 <body>
 <header><div class="wrap top"><a class="word" href="./" aria-label="航空公司圖鑑首頁"><img src="mark.svg" width="39" height="39" alt="">Airline Atlas</a>
@@ -42,15 +42,15 @@
 <nav aria-label="航空分類" id="menu"></nav>
 <section class="directory" aria-labelledby="heading">
 <section id="homeQuick" aria-label="首頁快速資訊" hidden>
- <details id="recentUpdate" class="homeUpdate"><summary><span class="updateTitle"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>最近更新 <time datetime="2026-12-23">2026.12.23</time></span><span class="updateHeadline">更新資訊、哩程反查與收藏</span><svg class="ic updateArrow" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
- <ul><li>首頁新增最近更新，查看網站功能異動。</li><li>哩程反查獨立入口，依想搭的航空公司查詢已收錄計畫。</li><li>新增航空收藏與最近查詢，各瀏覽器獨立儲存，不需登入。</li></ul>
+ <details id="recentUpdate" class="homeUpdate"><summary><span class="updateTitle"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>最近更新 <time datetime="2026-12-23">2026.12.23</time></span><span class="updateHeadline">首頁操作精簡</span><svg class="ic updateArrow" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+ <ul><li>統一篩選入口，聯盟、國家／地區、品牌範圍及名單速覽集中管理。</li><li>最近更新、哩程反查、收藏與最近查詢整合成精簡首頁資訊區。</li></ul>
  <p>本次更新為介面調整，並非航空資料重新查核。</p></details>
- <a class="homeReverse" href="awards/?reverse=1"><span><b>想搭哪家航空？</b><small>反查可使用的哩程計畫</small></span><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+ <a class="homeReverse" href="awards/?reverse=1" aria-label="依執飛航空反查可用哩程計畫"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><b>哩程反查</b><small>依執飛航空查詢</small></a>
  <div id="homeMemory" class="homeMemory" aria-label="常用航空快速查詢" hidden></div>
 </section>
 <div class="controls"><div class="heading"><h2 id="heading">全部航空公司</h2><span id="size" role="status" aria-live="polite"></span></div>
 
-<label class="filter"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 4 5 14 0 18-5-4-5-14 0-18"/></svg><select aria-label="依國家或地區篩選" id="country"></select><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+
 <button type="button" id="compareOpen" aria-haspopup="dialog" aria-controls="comparison"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h8v14H3zM13 3h8v17h-8zM5.5 10h3m7-3h3m-13 7h3m7-3h3"/></svg>比較航空</button>
 <button type="button" id="filterButton" aria-haspopup="dialog" aria-controls="filterSheet">
  <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h5m4 0h9M3 17h9m4 0h5"/><circle cx="10" cy="7" r="2"/><circle cx="14" cy="17" r="2"/></svg>
@@ -96,7 +96,11 @@
 </dialog>
 <dialog id="filterSheet" aria-labelledby="filterTitle">
  <div class="sheetTitle"><h2 id="filterTitle">篩選航空公司</h2><button type="button" id="dismissFilter" aria-label="關閉篩選" autofocus>×</button></div>
- <div id="filterFields"></div>
+ <div id="filterFields"><div class="countryField"><span id="countryLabel">國家／地區</span><label class="filter"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 4 5 14 0 18-5-4-5-14 0-18"/></svg><select aria-label="依國家或地區篩選" id="country"></select><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label></div>
+ <section id="filterBrandView" aria-label="品牌顯示選項" hidden>
+  <div class="filterBrandFields"><span>品牌範圍</span><div class="bagSwitch" role="group" aria-label="品牌範圍"><button type="button" data-filter-catalog="live" aria-pressed="true">現役品牌</button><button type="button" data-filter-catalog="past" aria-pressed="false">停航與歷史</button></div></div>
+  <div class="filterBrandFields"><span>顯示方式</span><button id="filterRoster" class="rosterSwitch" type="button" role="switch" aria-checked="true">名單速覽<span aria-hidden="true"></span></button></div>
+ </section></div>
  <div class="sheetActions"><button type="button" id="resetFilter">重設條件</button><button type="button" id="showResults" aria-live="polite">查看結果</button></div>
 </dialog>
 <dialog id="roster" aria-labelledby="rosterTitle"><div class="rosterTop"><h2 id="rosterTitle"></h2><button type="button" aria-label="關閉名單" id="rosterClose" autofocus>×</button></div><div id="rosterGrid"></div><p id="rosterNote"></p></dialog>

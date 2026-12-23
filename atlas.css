@@ -1328,3 +1328,55 @@ body:has(#comparison[open]){overflow:hidden}
 .quickMemoryChip small{font-size:.72rem;color:#65809c}
 .quickMemoryChip:hover{background:#edf4ff}
 @media(max-width:850px){.homeMemory{margin-top:6px;padding-bottom:3px}}
+
+/* Same filter entry and same live selectors on desktop and phone. */
+#filterButton{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:7px 12px;border:1px solid #bcd1ed;border-radius:9px;background:#f3f7ff;color:#1555ad;font-size:.92rem;font-weight:650;white-space:nowrap}
+#filterButton:hover{background:#e5efff}
+#filterButton .ic{width:18px;height:18px}
+#filterCount{display:inline-grid;place-items:center;background:#1751a9;color:#fff;font-size:.76rem;border-radius:12px;min-width:20px;height:20px}
+.controls .heading{flex:1;min-width:0}
+#filterSheet .countryField{display:grid;gap:6px;margin:12px 0 0;color:#405b7a;font-size:.9rem;font-weight:650}
+#filterSheet .filter{min-width:0}
+#filterSheet #menu{position:static}
+#filterSheet #menu button[aria-pressed=true]{background:#e4eeff;border-color:#9dbdec}
+#filterSheet #country{max-width:none;width:100%}
+@media(min-width:851px){
+ main.wrap:not([data-card-view=true])>.directory{grid-column:2;grid-row:1}
+ #filterSheet{inset:0;margin:auto;width:min(680px,calc(100% - 40px));max-width:calc(100% - 40px);padding:20px 24px;border-radius:18px}
+ #filterSheet #menu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ #filterSheet #menu h3{grid-column:1/-1;padding:9px 0 3px}
+ #filterSheet #menu button{border:1px solid var(--line);margin:0;padding:8px;gap:6px;min-height:48px}
+ #filterSheet #menu button:first-child{grid-column:1/-1}
+ #filterSheet #menu .navlabel small{display:none}
+ #filterSheet #menu .navlabel b{font-size:.87rem}
+ #filterSheet #menu .count{font-size:.75rem}
+}
+@media(max-width:660px){#filterButton{padding:7px 8px;min-width:58px;font-size:.86rem;gap:4px}}
+/* One small quick-information strip, with an optional horizontally scrollable
+   local-memory row; the update disclosure is the only expandable area. */
+#homeQuick{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:0;margin:0 0 12px;padding:0;background:#fff;border:1px solid #d9e5f1;border-radius:10px;min-width:0}
+#homeQuick .homeUpdate{border:0;border-radius:0;background:none;min-width:0}
+#homeQuick .homeUpdate summary{min-height:44px;height:44px;padding:4px 10px;gap:7px;border:0;border-radius:9px;background:none}
+#homeQuick .updateTitle{gap:6px;min-width:0;font-size:.86rem}
+#homeQuick .updateTitle .ic{width:17px;height:17px}
+#homeQuick .updateTitle time{font-size:.78rem}
+#homeQuick .updateHeadline{font-size:.8rem;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#homeQuick .updateArrow{width:15px;height:15px;margin-left:auto}
+#homeQuick .homeReverse{border:0;border-left:1px solid #d9e5f1;box-shadow:none;border-radius:0;min-height:44px;margin:0;padding:4px 10px;gap:6px;justify-content:center;white-space:nowrap;color:#245892;background:transparent}
+#homeQuick .homeReverse:hover{background:#edf4ff}
+#homeQuick .homeReverse b{font-size:.85rem}
+#homeQuick .homeReverse small{font-size:.78rem}
+#homeQuick .homeReverse .ic{width:17px;height:17px}
+#homeQuick .homeMemory{grid-column:1/-1;border-top:1px solid #e1e9f3;padding:2px 7px 4px;margin:0;min-width:0}
+#homeQuick .quickMemoryChip{min-height:35px;background:#f7faff}
+@media(max-width:850px){#homeQuick .homeReverse small{display:none}#homeQuick .updateHeadline{display:none}#homeQuick .updateTitle .ic{display:none}}
+@media(max-width:350px){#homeQuick .homeUpdate summary{padding:4px 7px;gap:5px}#homeQuick .homeReverse{padding-inline:8px}#homeQuick .updateTitle{font-size:.8rem;gap:4px}#homeQuick .updateTitle time{font-size:.72rem}}
+
+#filterBrandView{margin-top:12px;padding-top:11px;border-top:1px solid var(--line);display:grid;gap:7px}
+#filterBrandView .filterBrandFields{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px}
+#filterBrandView .filterBrandFields>span{color:#405b7a;font-size:.86rem;font-weight:650;white-space:nowrap}
+#filterBrandView .bagSwitch{margin:0;flex:none}
+#filterBrandView .bagSwitch button{min-height:43px;padding:6px 11px;font-size:.83rem}
+#filterBrandView .rosterSwitch{min-height:44px;padding:5px 4px}
+#filterRoster:disabled{opacity:.5;cursor:default}
+@media(max-width:350px){#filterBrandView .bagSwitch button{padding-inline:8px;font-size:.78rem}}
