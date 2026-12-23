@@ -5,7 +5,7 @@ const {resolve}=require('node:path');
 const {createHash}=require('node:crypto');
 const base='https://phreyaharui.github.io/airline-intelligence/';
 const files=[
-  'index.html','atlas.js','atlas.css','site-nav.css','site-credit.css','source-links.js',
+  'index.html','atlas.js','atlas.css','site-nav.css','site-credit.css','source-links.js','browser-memory.js','browser-memory.css',
   'airlines.js','catalog.js','travel.js','lounges.js','lounge-rules.js','earning.js','services.js',
   'cards/index.html','cards/data.js','cards/cards.js','cards/cards.css',
   'awards/index.html','awards/awards.css','awards/awards.js','awards/data.js',

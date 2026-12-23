@@ -12,6 +12,7 @@ APPROVED = ROOT / '.github' / 'source-hosts.txt'
 PAGES = {
     "cards/index.html": ["source-links.js", "cards/data.js", "cards/cards.js"],
     "awards/index.html": [
+        "browser-memory.js",
         "source-links.js",
         "airlines.js",
         "catalog.js",
@@ -22,6 +23,7 @@ PAGES = {
         "awards/awards.js"
     ],
     "index.html": [
+        "browser-memory.js",
         "source-links.js",
         "airlines.js",
         "catalog.js",

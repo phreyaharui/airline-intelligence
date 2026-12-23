@@ -660,3 +660,19 @@ body:has(#upgradeSheet[open]){overflow:hidden}
  .sky .banner{height:64px}
  .sky .scene{height:84px;top:-12px}
 }
+
+#tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+#tabs.reverseOnly{grid-template-columns:1fr}
+#tabs [hidden]{display:none}
+#reverseOpen{color:#1358ae!important;background:#f1f6ff;border:1px solid #c8daf1}
+#reverseOpen:hover{background:#e3efff}
+#reverse{position:fixed;inset:0;margin:auto;width:min(700px,calc(100% - 32px));max-height:90dvh;overflow:auto;border:0;border-radius:18px;padding:0 22px 16px;color:var(--ink);background:white;box-shadow:0 14px 50px #132e5266}
+#reverse::backdrop{background:#0a213e77;backdrop-filter:blur(3px)}
+#reverse .sheetTop{position:sticky;top:0;background:white;z-index:2;padding:14px 0;border-bottom:1px solid var(--line)}
+#reverse>p{margin:14px 0;color:#46627e}
+#reverseList .reverseRelation{display:inline-block;padding:1px 7px;border-radius:5px;background:#e8f1ff;color:#285a97;font-size:.75rem;font-weight:650;margin-top:4px}
+#reverseList .reverseEmpty{padding:15px;background:#f1f6fd;border-radius:9px;font-size:.94rem;line-height:1.55}
+@media(max-width:760px){#reverse{width:100%;max-width:100%;max-height:90dvh;margin:auto 0 0;border-radius:18px 18px 0 0;padding:0 15px max(16px,env(safe-area-inset-bottom))}.awardDock #tabs button{font-size:.81rem;gap:4px}.awardDock #tabs .icon{width:17px;height:17px}}
+@media(max-width:350px){.awardDock #tabs .icon{display:none}.awardDock #tabs button{font-size:.80rem}}
+#reverseClose{display:grid;place-items:center;width:44px;height:44px;min-height:44px;flex:none;border-radius:50%;background:#edf3fb;color:#264c7a;font-size:1.35rem}
+#reverseClose:hover{background:#dceafd}

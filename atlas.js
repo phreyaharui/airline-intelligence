@@ -882,7 +882,7 @@ function profileUpdated(id){
 }
 function directoryProfile(a,place){
  const b=regionalIntroductions[a.id],simple=introOnly(a),group=findGroup(primary(a))||archiveGroup;
- const title='<div class="profile"><div class="brandName"><h2 id="modalTitle">'+esc(a.zh)+'</h2><p lang="en">'+esc(a.en)+'</p></div>'+
+ const title='<div class="profile"><div class="brandName"><div class="memoryBrand"><h2 id="modalTitle">'+esc(a.zh)+'</h2>'+AtlasMemory.button(a)+'</div><p lang="en">'+esc(a.en)+'</p></div>'+
   (a.category?indexMark(a):brandMark(a))+'</div>';
  const geography=[a.country,a.status||group.name,a.code&&a.id!=='QL'?a.code:'',a.icao&&a.id!=='QL'?a.icao:''].filter(Boolean);
  const info='<div class="geoLine">'+geography.map(s=>'<span>'+esc(s)+'</span>').join('')+'</div>'+
@@ -1257,6 +1257,7 @@ function groupIntro(group){
  return compact?.matches?'<details class="groupNote"><summary>關於'+group.name+icon('down')+'</summary>'+intro+'</details>':intro;
 }
 function render(){
+ $('#homeQuick').hidden=topic!==3||section!=='all'||!!input.value.trim()||!!sel.value||brandScope();
  $('#loungeViews').hidden=topic!==2;
  $('#cardPanel').hidden=!cardView;
  $('#groups').hidden=cardView;
@@ -1818,9 +1819,10 @@ function lounges(id){
 }
 function openAirline(id,place=''){
  const a=profileById.get(id);if(!a)return;
+ AtlasMemory.record(a.id);
  if(needsDirectoryProfile(a))return directoryProfile(a,place);
  const p=a.program;
- const title='<div class="profile"><div class="brandName"><h2 id="modalTitle">'+esc(a.zh)+'</h2><p lang="en">'+esc(a.en)+'</p></div>'+brandMark(a)+'</div>';
+ const title='<div class="profile"><div class="brandName"><div class="memoryBrand"><h2 id="modalTitle">'+esc(a.zh)+'</h2>'+AtlasMemory.button(a)+'</div><p lang="en">'+esc(a.en)+'</p></div>'+brandMark(a)+'</div>';
  const facts=[['國家／地區',a.country],['三大聯盟',a.relation||(a.alliance?findGroup(a.alliance).name:'未加入')],[a.id==='QL'||a.id==='HA'?'訂位班號':'IATA 代碼',a.code],['ICAO 代碼',a.icao],['代表機場',a.port+' · '+a.airport],['分類',a.regional?(a.id==='QL'?'區域營運品牌':'區域航空'):a.lcc?'低成本航空':a.alliance?'聯盟成員':'獨立航空']];
  if(a.parent)facts.push(['所屬集團',a.parent]);
  const note=({HA:'舊代碼 HA、HAL 供歷史查詢。現使用 AS 班號，由阿拉斯加航空營運並保留原品牌。',KE:'原韓亞航空（OZ）已併入大韓航空。會員資料請參閱 SKYPASS。'})[id];
@@ -1982,6 +1984,7 @@ $('#compareTabs').addEventListener('click',e=>{
  compareTopic=b.dataset.compare;renderCompare();
 });
 $('#compareBagScope').addEventListener('change',e=>{compareBagScope=e.target.value;renderCompare()});
+AtlasMemory.init({lookup:id=>profileById.get(id),open:id=>openAirline(id)});
 options();render();
 
 // Optional direct link to the selected topic and airline.

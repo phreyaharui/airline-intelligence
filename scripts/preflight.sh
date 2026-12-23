@@ -5,6 +5,7 @@ python3 -B scripts/site_guard.py
 python3 -B scripts/test_guard.py
 node --check source-links.js
 node scripts/test-sources.cjs
+node --check browser-memory.js
 node --check atlas.js
 node --check cards/data.js
 node --check cards/cards.js

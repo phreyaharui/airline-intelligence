@@ -1286,3 +1286,45 @@ body:has(#comparison[open]){overflow:hidden}
  .tierSet:is(.count3,.count5) li:last-child .tierBrandCode,.tierSet:is(.count3,.count5) li:last-child .tierMarks{left:4%}
  .tierMotif{max-width:48px}
 }
+
+/* Homepage updates are distinct from the official-data review date. */
+#homeQuick { margin:12px 0 14px; }
+.homeUpdate{border:1px solid #d8e5f4;background:#f4f8ff;border-radius:12px;color:#24476d}
+.homeUpdate summary{list-style:none;display:flex;align-items:center;min-height:45px;padding:8px 12px;gap:12px;cursor:pointer}
+.homeUpdate summary::-webkit-details-marker{display:none}
+.updateTitle{display:flex;align-items:center;gap:7px;font-weight:700;white-space:nowrap;font-size:.92rem}
+.updateTitle .ic{width:17px;height:17px;flex:none}
+.updateTitle time{font-size:.81rem;font-variant-numeric:tabular-nums;font-weight:600;color:#637b96}
+.updateHeadline{font-size:.88rem;flex:1;text-align:right;min-width:0;color:#526e8c}
+.updateArrow{width:18px;height:18px;flex:none}.homeUpdate[open] .updateArrow{transform:rotate(180deg)}
+.homeUpdate ul{padding:0 18px 0 35px;line-height:1.7;margin:2px 0 7px;font-size:.88rem}
+.homeUpdate>p{padding:0 15px 10px;margin:0;font-size:.8rem;color:#546d89}
+@media(max-width:600px){#homeQuick{margin:10px 0}.homeUpdate summary{gap:5px;padding:8px 9px}.updateTitle{gap:5px;font-size:.84rem}.updateTitle time{font-size:.74rem}.updateHeadline{font-size:.77rem}.updateArrow{width:14px;height:14px}}
+@media(max-width:350px){.updateTitle .ic{display:none}.updateHeadline{font-size:.72rem}}
+
+.homeReverse{display:flex;align-items:center;justify-content:space-between;min-height:46px;padding:8px 12px;border:1px solid #d8e5f4;background:#fff;border-radius:10px;margin-top:7px;color:#245892;text-decoration:none;gap:12px}
+.homeReverse span{display:flex;align-items:baseline;gap:10px}.homeReverse b{font-size:.9rem}.homeReverse small{font-size:.82rem;color:#55728f}.homeReverse .ic{width:16px;height:16px;flex:none}
+.homeReverse:hover{background:#f1f6ff}
+@media(max-width:400px){.homeReverse{padding:6px 10px;gap:5px}.homeReverse span{gap:6px}.homeReverse b{font-size:.83rem}.homeReverse small{font-size:.76rem}}
+
+/* Keep the brand directory and its left navigation in their original grid columns.
+   The quick information belongs inside the directory, not as a third grid child. */
+@media(min-width:851px){
+ #homeQuick{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:start;gap:10px;margin:0 0 17px}
+ #homeQuick .homeReverse{margin:0;min-height:47px}
+ #homeQuick .homeUpdate summary{gap:8px;min-height:45px}
+ #homeQuick .updateHeadline{overflow-wrap:normal;word-break:normal}
+ #homeQuick .homeReverse span{flex-wrap:wrap;gap:3px 9px}
+}
+@media(min-width:851px) and (max-width:1100px){
+ #homeQuick{grid-template-columns:minmax(0,1fr)}
+ #homeQuick .homeReverse{margin:0}
+}
+
+.homeMemory{display:flex;align-items:center;gap:6px;min-width:0;overflow-x:auto;padding:2px 0 5px;scrollbar-width:thin;grid-column:1/-1}
+.quickMemoryLabel{font-size:.76rem;font-weight:700;color:#52708e;flex:none;margin-right:2px}
+.quickMemoryLabel:not(:first-child){margin-left:6px}
+.quickMemoryChip{display:inline-flex;gap:5px;align-items:center;min-height:36px;white-space:nowrap;flex:none;padding:4px 9px;background:#fff;border:1px solid #d8e5f1;border-radius:9px;font-size:.83rem;color:#27568c;font-weight:650}
+.quickMemoryChip small{font-size:.72rem;color:#65809c}
+.quickMemoryChip:hover{background:#edf4ff}
+@media(max-width:850px){.homeMemory{margin-top:6px;padding-bottom:3px}}

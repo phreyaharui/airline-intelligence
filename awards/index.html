@@ -10,9 +10,11 @@
 <title>哩程兌換 · 航空公司圖鑑</title>
 <meta name="description" content="查詢各航空公司哩程升艙與酬賓機票的適用艙等、所需哩程及申請方式。">
 <link rel="icon" href="../mark.svg">
-<link rel="stylesheet" href="awards.css?v=20261223ui01">
-<link rel="stylesheet" href="../site-nav.css?v=20261223ui01">
+<link rel="stylesheet" href="awards.css?v=20261223ui02">
+<link rel="stylesheet" href="../site-nav.css?v=20261223ui02">
+<link rel="stylesheet" href="../browser-memory.css?v=20261223ui02">
 <link rel="stylesheet" href="../site-credit.css?v=4564edd189">
+<script src="../browser-memory.js?v=20261223ui02" defer></script>
 <script src="../source-links.js?v=sec1" defer></script>
 <script src="../airlines.js" defer></script>
 <script src="../catalog.js" defer></script>
@@ -20,7 +22,7 @@
 <script src="krisflyer.js?v=6e82217cf2" defer></script>
 <script src="partners.js?v=1caba48e4f38" defer></script>
 <script src="upgrade.js?v=01b54985e19a" defer></script>
-<script src="awards.js?v=20261223ui01" defer></script>
+<script src="awards.js?v=20261223ui02" defer></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -33,7 +35,7 @@
 <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.2"/></symbol>
 </svg>
 <header>
- <div class="wide top"><a class="word" href="../"><img src="../mark.svg" width="39" height="39" alt="">Airline Atlas</a>
+ <div class="wide top"><a class="word" href="../"><img src="../mark.svg" width="39" height="39" alt="">Airline Atlas</a><button class="memoryOpen" type="button" data-memory-open aria-haspopup="dialog" aria-controls="memoryDialog">☆ 收藏／最近</button>
 </div>
 </header>
 <div class="sky"><div class="wide banner"><div class="scene"></div>
@@ -97,20 +99,21 @@
   <div id="tabs" role="group" aria-label="兌換方式">
    <button type="button" data-mode="u" aria-pressed="true" aria-controls="panel"><svg class="icon" aria-hidden="true"><use href="#seat"/></svg>座艙升等</button>
    <button type="button" data-mode="t" aria-pressed="false" aria-controls="panel"><svg class="icon" aria-hidden="true"><use href="#ticket"/></svg>免費票兌換</button>
+   <button id="reverseOpen" type="button" aria-haspopup="dialog" aria-controls="reverse"><svg class="icon" aria-hidden="true"><use href="#magnify"/></svg>哩程反查</button>
   </div>
   </div>
   <section id="panel" aria-label="兌換標準"></section>
   <div id="alert" class="sr" role="status"></div>
-  <details id="reverse">
-   <summary>反查可用哩程計畫<svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
-   <p>選擇想搭的航空公司，查看哪些夥伴的哩程可以使用。</p>
-   <div id="opFilter"></div>
-   <div id="reverseList" aria-live="polite"></div>
-  </details>
   <a class="profile" id="profile" href="../"></a>
  </div>
  <noscript>請開啟 JavaScript 以查閱各家航空公司的兌換規則。</noscript>
 </main>
+<dialog id="reverse" aria-labelledby="reverseTitle">
+ <div class="sheetTop"><h2 id="reverseTitle">反查可用哩程計畫</h2><button type="button" id="reverseClose" aria-label="關閉哩程反查" autofocus>×</button></div>
+ <p>選擇想搭的執飛航空公司，查詢本站已收錄的自家與夥伴哩程計畫。升等、換票各有不同適用規定，未列出不代表不能使用；機位與資格以計畫官方確認為準。</p>
+ <div id="opFilter"></div>
+ <div id="reverseList" aria-live="polite"></div>
+</dialog>
 <dialog id="mobilePicker" aria-labelledby="pickTitle"></dialog>
 <dialog id="upgradeSheet" aria-labelledby="sheetTitle">
  <div class="sheetTop"><h2 id="sheetTitle"></h2><button type="button" id="closeSheet" aria-label="關閉">×</button></div>

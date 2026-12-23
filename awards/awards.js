@@ -269,6 +269,7 @@ function choose(id){
   network=group;preference=kind;operator='';
  }else if(selected.id!==id){network='own';operator=''}
  selected=byId.get(id);positions();
+ AtlasMemory.record(id);
  const dir=planFilter.value.split('-')[2];
  if(dir&&network==='own'){booking='';setDirection(dir)}
  else if(dir){
@@ -856,37 +857,67 @@ $('#network').onclick=e=>{
  if(!b||b.dataset.network===network)return;
  network=b.dataset.network;operator='';positions();draw();remember();revealSelection();
 };
+// Only explicitly verified own mileage products qualify. Do not infer from an
+// alliance or treat paid upgrades, vouchers, PlusPoints or a cash offset as miles.
+function reverseOwnKinds(id){
+ const a=byId.get(id),v=awards[id];
+ if(!a||!v||a.awardMode==='info')return [];
+ const own=[];
+ const noUpgrade=new Set(['會員服務','付費升等','付費變更票種','機場付費升等','依航班確認','依航班查詢','點數升等券','PlusPoints 升等','點數或刷卡競標']);
+ const noTicket=new Set(['未查得','回饋金折抵','點數折抵','夥伴兌換']);
+ if(!a.awardMode&&!v.u.pending&&!noUpgrade.has(v.u.type)&&v.u.links?.length&&(v.u.chart||v.u.rbd))own.push('u');
+ if(!v.t.pending&&!noTicket.has(v.t.type)&&v.t.links?.length&&(v.t.chart||v.t.rbd||v.t.rows?.length))own.push('t');
+ return own;
+}
 function reverseFor(to){
- const plans=reverseIndex.get(to);
- const ordered=[...plans.keys()].sort(byRank);
- const items=ordered.map(id=>{
-  const buttons=plans.get(id).map(kind=>{
-   const path='?airline='+id+'&amp;network='+relation(id,to)+'&amp;partner='+to+'&amp;view='+(kind==='u'?'upgrade':'ticket');
+ const plans=new Map(reverseIndex.get(to)||[]);
+ const own=reverseOwnKinds(to);
+ const ids=[...(own.length?[to]:[]),...[...plans.keys()].filter(id=>id!==to).sort(byRank)];
+ const items=ids.map(id=>{
+  const isOwn=id===to;
+  const kinds=isOwn?own:[...new Set(plans.get(id))];
+  const buttons=kinds.map(kind=>{
+   const path='?airline='+encodeURIComponent(id)+(isOwn?'':'&amp;network='+relation(id,to)+'&amp;partner='+encodeURIComponent(to))+'&amp;view='+(kind==='u'?'upgrade':'ticket');
    const label=kind==='u'?'升等':'換票';
    return '<a href="'+path+'" aria-label="用'+esc(carrierName(id))+'哩程'+label+'搭乘'+esc(carrierName(to))+'">'+label+'</a>';
   }).join('');
-  return '<li>'+tail(byId.get(id))+'<div><b>'+esc(carrierTag(id))+'</b><small>'+esc(byId.get(id).program.name)+'</small></div>'+buttons+'</li>';
+  return '<li data-reverse-plan="'+esc(id)+'">'+tail(byId.get(id))+'<div><b>'+esc(carrierTag(id))+'</b><small>'+esc(byId.get(id).program.name)+'</small><span class="reverseRelation">'+(isOwn?'自家計畫':titles[relation(id,to)])+'</span></div>'+buttons+'</li>';
  }).join('');
- $('#reverseList').innerHTML='<p class="opCount">已收錄 '+plans.size+' 個夥伴計畫</p><ul>'+items+'</ul>';
+ $('#reverseList').innerHTML='<p class="opCount">已收錄 '+(own.length?'1 個自家計畫、':'')+ids.filter(id=>id!==to).length+' 個夥伴計畫</p>'+(items?'<ul>'+items+'</ul>':'<p class="reverseEmpty">本站尚未收錄適用的計畫，請直接向航空公司確認。</p>');
 }
+let reverseOperator='';
 function setReverse(to){
- const ids=[...reverseIndex.keys()].sort(byRank);
- if(!to)ids.unshift('');
- $('#opFilter').innerHTML=carrierPicker(ids,'reverseOp',to,'想搭的航空公司');
- if(to)reverseFor(to);else $('#reverseList').innerHTML='';
+ const ids=[...new Set([...reverseIndex.keys(),...ordered.map(a=>a.id)])].sort(byRank);
+ reverseOperator=ids.includes(to)?to:'';
+ ids.unshift('');
+ $('#opFilter').innerHTML=carrierPicker(ids,'reverseOp',reverseOperator,'想搭的航空公司');
+ if(reverseOperator)reverseFor(reverseOperator);else $('#reverseList').innerHTML='';
 }
-$('#reverse').ontoggle=e=>{if(e.target.open){
+function reverseURL(open){
+ const url=new URL(location.href);
+ if(open){url.searchParams.set('reverse','1');if(reverseOperator)url.searchParams.set('operator',reverseOperator);else url.searchParams.delete('operator')}
+ else{url.searchParams.delete('reverse');url.searchParams.delete('operator')}
+ history.replaceState(null,'',url);
+}
+function openReverse(force){
+ // Persist the underlying selection as the return target, independent of the dialog.
+ remember();
  const current=network==='own'?selected.id:operator;
- setReverse(reverseIndex.has(current)?current:'');
-}};
-$('#opFilter').onchange=e=>{setReverse(e.target.value);$('#reverseOp').focus({preventScroll:true})};
+ setReverse(force??(reverseOperator||current));
+ $('#reverse').showModal();
+ reverseURL(true);
+}
+$('#reverseOpen').onclick=()=>openReverse();
+$('#reverseClose').onclick=()=>$('#reverse').close();
+$('#reverse').addEventListener('close',()=>reverseURL(false));
+$('#opFilter').onchange=e=>{setReverse(e.target.value);reverseURL(true);$('#reverseOp').focus({preventScroll:true})};
 
 function draw(){
  $('#panel').classList.toggle('upgradePanel',mode==='u');
  const a=selected,p=content();
 
  document.title=a.zh+'・'+(a.awardMode==='info'?'會員服務說明':a.awardMode==='ticket'?'機票兌換方式':names[mode])+'｜航空公司圖鑑';
- $('#chosen').innerHTML='<div class="airName">'+tail(a)+'<h2>'+esc(a.zh)+'</h2><small>'+esc(a.code)+'</small></div><p>'+(network==='own'?'':'<span class="planRole">哩程計畫</span>')+esc(a.program.name)+'</p>';
+ $('#chosen').innerHTML='<div class="airName">'+tail(a)+'<h2>'+esc(a.zh)+'</h2><small>'+esc(a.code)+'</small>'+AtlasMemory.button(a)+'</div><p>'+(network==='own'?'':'<span class="planRole">哩程計畫</span>')+esc(a.program.name)+'</p>';
  $('#brand').src='../marks/logo/'+a.id+'.png';
  $('#profile').href='../?airline='+a.id;
  for(const link of document.querySelectorAll('[data-directory-topic]'))link.href='../?topic='+link.dataset.directoryTopic+'&airline='+encodeURIComponent(a.id);
@@ -897,10 +928,9 @@ function draw(){
  const focused=networks.contains(document.activeElement);
  networks.innerHTML=Object.entries(titles).filter(([key])=>groups[key]).map(([key,label])=>'<button type="button" data-network="'+key+'" aria-controls="panel" aria-pressed="'+(key===network)+'">'+label+'</button>').join('');
  if(focused)networks.querySelector('[aria-pressed=true]').focus({preventScroll:true});
- $('#tabs').hidden=other?!(groups[network].u.length&&groups[network].t.length):!!a.awardMode;
- const rev=$('#reverse');
- rev.open=false;
- rev.hidden=false;
+ const hideModes=other?!(groups[network].u.length&&groups[network].t.length):!!a.awardMode;
+ for(const b of document.querySelectorAll('#tabs [data-mode]'))b.hidden=hideModes;
+ $('#tabs').classList.toggle('reverseOnly',hideModes);
  if(other)document.title=a.zh+' → '+carrierName(operator)+'・'+names[mode]+'｜航空公司圖鑑';
  for(const b of document.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',String(b.dataset.mode===mode));
  if(other){
@@ -1010,6 +1040,12 @@ $('#panel').onclick=e=>{
  draw();remember();
  $('#panel '+focus+'[aria-pressed="true"]')?.focus({preventScroll:true});
 };
+AtlasMemory.init({lookup:id=>profileById.get(id),open:id=>{
+ if(ordered.some(a=>a.id===id)){planFilter.value='';query.value='';choose(id);renderList(true)}
+ else location.href='../?topic=brand&airline='+encodeURIComponent(id);
+}});
 positions(true);
+if(requestedBrand&&!params.has('reverse')&&selected.id===requestedBrand.id)AtlasMemory.record(selected.id);
 renderList(true);draw();
 saveSelection();
+if(params.get('reverse')==='1')openReverse(params.get('operator')?.toUpperCase()??'');

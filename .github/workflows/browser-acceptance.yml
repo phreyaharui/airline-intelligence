@@ -33,9 +33,13 @@ jobs:
           node tests/mobile.cjs
           node tests/ui-upgrade.cjs
           ATLAS_ENGINE=webkit node tests/ui-upgrade.cjs
+          node tests/ui-followup.cjs
+          ATLAS_ENGINE=webkit node tests/ui-followup.cjs
       - name: Test review checkout without publishing
         if: github.ref != 'refs/heads/main'
         run: |
           node tests/mobile.cjs
           node tests/ui-upgrade.cjs
           ATLAS_ENGINE=webkit node tests/ui-upgrade.cjs
+          node tests/ui-followup.cjs
+          ATLAS_ENGINE=webkit node tests/ui-followup.cjs

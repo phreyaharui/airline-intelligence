@@ -33,6 +33,11 @@ alerts 只讀取專案根目錄的 `source-review.json`，取自每週 Actions �
 4. 先把候選版本推到工作分支，在 Actions 確認 Site preflight 通過，並驗證手機、電腦主要操作。確認 main 沒有新變更再合併。GitHub Pages 從 main 自動發版，只有在 GitHub 設為必要檢查時，平台才會阻止不合格的合併。
 5. 確認 Pages 建置成功，比對公開 HTML、程式與資料檔，抽查導覽、搜尋及來源。檢查外部連結與回復點時，勿把密鑰或個資放入公開儲存庫或執行報告。
 
+## 首頁最近更新
+首頁 `index.html` 的 `#recentUpdate` 為介面／功能異動摘要；每次正式發布後更新其日期、摘要與條列，並明確區分功能更新與資料查核。沒有重新核對來源時，絕不可更動 Last update date、資料更新日或逐筆 reviewed 欄位。此區只在無搜尋／篩選的品牌圖鑑首頁顯示。
+
+哩程反查使用 awards 頁已收錄的自家與夥伴的既有單向兌換規則索引，結果只代表已有適用規則，不代表即時機位。收藏／最近查詢使用此站專屬的 `airline-atlas.memory.v1` localStorage 欄位，僅寫入品牌 ID，不寫搜尋文字、不傳送至外部；不可清除其他網站使用的 localStorage 欄位。新增資料時保留所有品牌 ID 與既有深連結。
+
 ## 定期檢查
 
 每週離線檢查全部來源格式及基準網域，對穩定的網址清單分四週輪查 HTTPS。每個連結只送 HEAD，不自動造訪轉址目的地。可從 GitHub Actions 的 Site security 下載 source-review 報告。先查 blocked_destination、tls_review、changed_host、missing。拒絕 HEAD、流量限制與逾時需另查，不直接刪除。新增或重排資料可能改變分批結果。
