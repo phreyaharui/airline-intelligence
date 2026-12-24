@@ -1,6 +1,144 @@
 // Birthday perks: only source-backed offers, not a claim about programmes absent from this list.
 // Booking channel is distinct from the carrier/fare, registration or redemption channel.
 const birthdayBenefitsData = {
+ A3:{
+ "label": "生日贈哩／折扣",
+ "date": "2026-12-24",
+ "rows": [
+  [
+   "Blue",
+   "下次航班 10% 折扣"
+  ],
+  [
+   "Silver",
+   "1,000 獎勵哩程"
+  ],
+  [
+   "Gold",
+   "2,000 獎勵哩程"
+  ],
+  [
+   "Platinum",
+   "3,000 獎勵哩程"
+  ]
+ ],
+ "conditions": [
+  [
+   "生日資格與次數",
+   "會員登記出生日期，每年一次；Silver、Gold、Platinum 在生日當天獲得固定獎勵哩程，非定級哩程。Blue 自 2026/10/14 起享生日折扣，須在 Blue 會籍期間至少搭過一次愛琴海航空或 Olympic Air。"
+  ],
+  [
+   "訂票／使用通路",
+   "高階生日贈哩條款不要求購票或搭乘；Blue 折扣的公開卡級條文未明示兌換通路、有效期、適用票價或航班細節，以實際生日折扣條款為準，勿推定旅行社可用。"
+  ],
+  [
+   "其他限制",
+   "Blue 為機票折扣，不是贈哩；Silver 及 Gold 贈哩自 2026/10/14 起，Platinum 依 2026/11/05 新級別條款。未明示生日贈哩專屬失效期。"
+  ]
+ ],
+ "sources": [
+  [
+   "Miles+Bonus Blue 官方禮遇",
+   "https://en.aegeanair.com/milesandbonus/about-the-program/blue/"
+  ],
+  [
+   "Silver 官方禮遇",
+   "https://en.aegeanair.com/milesandbonus/about-the-program/silver/"
+  ],
+  [
+   "Gold 官方禮遇",
+   "https://en.aegeanair.com/milesandbonus/about-the-program/gold/"
+  ],
+  [
+   "Platinum 官方禮遇",
+   "https://en.aegeanair.com/milesandbonus/about-the-program/platinum/"
+  ]
+ ]
+},
+"9G":{
+ "label": "Sun Signature 生日點數",
+ "date": "2026-12-24",
+ "rows": [
+  [
+   "Member／Silver",
+   "未列生日贈點"
+  ],
+  [
+   "Gold",
+   "100 獎勵點數"
+  ],
+  [
+   "Platinum",
+   "300 獎勵點數"
+  ],
+  [
+   "Infinity",
+   "500 獎勵點數"
+  ]
+ ],
+ "conditions": [
+  [
+   "適用會員與日期",
+   "Sun Signature 為跨產業集團計畫，航空屬正式會員生態及兌換服務；官方卡級表列生日贈點，未明示精確發放日、次數或要求搭機。"
+  ],
+  [
+   "訂票／兌換通路",
+   "生日贈點無明文購票通路或票種限制；Sun Signature 會員可於計畫官網或太陽富國航空 App 註冊，獎勵點可兌換航空獎勵票或附加服務。"
+  ],
+  [
+   "點數性質與期限",
+   "2026/11/1 生效的正式條款將生日禮物列為 Reward Points，不計定級。正式條款列點數自累積起 24 個月；官網 FAQ 另列 24 個月內有交易可維持點數，兩者不一致，依正式條款及帳戶顯示為準。"
+  ]
+ ],
+ "sources": [
+  [
+   "Sun Signature 官方卡級及生日贈點",
+   "https://sunsignature.vn/en/"
+  ],
+  [
+   "2026/11/1 生效官方條款",
+   "https://sunsignature.vn/en/terms-conditions/"
+  ],
+  [
+   "航空點數與獎勵兌換",
+   "https://sunsignature.vn/en/he-sinh-thai/sun-phuquoc-airways/"
+  ]
+ ]
+},
+ FZ:{
+ "label": "個別生日優惠（共享計畫）",
+ "date": "2026-12-24",
+ "rows": [
+  [
+   "活躍 Skywards 會員",
+   "生日月份依個人收到的優惠，非固定哩程"
+  ]
+ ],
+ "conditions": [
+  [
+   "適用計畫",
+   "2026/11/11 官方公告明確 Skywards 為 Emirates 與 flydubai 共用計畫，活躍會員生日月份可享特別優惠。"
+  ],
+  [
+   "訂票通路與航班",
+   "公告提及可能有航班贈哩、購物或活動禮遇，未公布 FZ 航班生日贈哩通用資格、通路、票種、額度或次數；須依實際優惠條件，勿將 EK 航班權益直接套用 FZ。"
+  ],
+  [
+   "入帳與限制",
+   "無公開統一生日贈哩額度、定級積分規則或發放日期；Skywards Exclusives 活動優惠是獨立邀請，不保證每位會員可用。"
+  ]
+ ],
+ "sources": [
+  [
+   "共享 Skywards 生日禮遇官方公告",
+   "https://www.emirates.com/media-centre/emirates-skywards-launches-miles-more-rewarding-with-rewards-for-every-family-member/"
+  ],
+  [
+   "flydubai Skywards FAQ",
+   "https://www.flydubai.com/en/skywards/faq/"
+  ]
+ ]
+},
  UL:{
  "label": "生日贈哩",
  "date": "2026-12-24",

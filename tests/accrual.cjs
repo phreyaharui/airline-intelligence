@@ -82,6 +82,9 @@ assert.equal(run("birthdayBenefitRecord(profileById.get('JL'))===birthdayBenefit
 assert.match(birthday('UL'),/1,000 哩/);
 assert.match(birthday('BX'),/5 枚迷你章/);
 assert.match(birthday('QH'),/500 點[\s\S]*1,000 點[\s\S]*1,500 點/);
+assert.match(birthday('A3'),/10% 折扣[\s\S]*1,000 獎勵哩程[\s\S]*2,000 獎勵哩程[\s\S]*3,000 獎勵哩程/);
+assert.match(birthday('9G'),/100 獎勵點數[\s\S]*300 獎勵點數[\s\S]*500 獎勵點數/);
+assert.match(birthday('FZ'),/勿將 EK 航班權益直接套用 FZ/);
 console.log('PASS birthday audit scope and dated official records');
 // Alliance membership grades must refer to the exact active profile ladder.
 const tierAudit = Array.from(run('directoryBrands.filter(a=>a.alliance).map(a=>({id:a.id,alliance:a.alliance,cards:tierScheme(a).cards.map(c=>c.name),record:tierAllianceRecord(a),labels:tierScheme(a).cards.map(c=>tierAlliance(a,c.name))}))'));
