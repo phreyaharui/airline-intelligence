@@ -1522,7 +1522,7 @@ function tierScheme(a){
   COSMILE:['pearl','marine','bronze','onyx'],
   'Miles & More':['pearl','silver','gold','onyx'],
   'KrisFlyer':['midnight','silver','gold'],
-  'SKYPASS':['pearl','ocean','marine','midnight'],
+  'SKYPASS':['pearl','ocean','titanium','marine','midnight'],
   'Royal Club':['bronze','silver','gold','titanium'],
   'tigerclub':['pearl','onyx'],
   'EGYPTAIR Plus':['ocean','silver','gold','titanium','platinum'],
@@ -1629,38 +1629,886 @@ function tierArt(a){
   '<g stroke="currentColor" stroke-width=".52" opacity=".3">'+guide+'</g>'+colors+'</svg>'+
   '<svg class="tierMotif" aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">'+original+'</svg>';
 }
-// Map only correspondences explicitly stated in this site's existing programme
-// source summaries. Shared programme entries use the same exact ladder; an
-// airline without a confirmed mapping does not display an inferred status.
-const allianceTierNames={
- BR:{金卡:'星空聯盟金卡',鑽石卡:'星空聯盟金卡'},
- NH:{Platinum:'星空聯盟金卡',Diamond:'星空聯盟金卡'},
- SQ:{'Elite Gold':'星空聯盟金卡'},
- UA:{Gold:'星空聯盟金卡',Platinum:'星空聯盟金卡','1K':'星空聯盟金卡'},
- CI:{金卡:'天合聯盟 · Elite',翡翠卡:'天合聯盟 · Elite Plus',晶鑽卡:'天合聯盟 · Elite Plus'},
- AF:{Silver:'天合聯盟 · Elite',Gold:'天合聯盟 · Elite Plus',Platinum:'天合聯盟 · Elite Plus',Ultimate:'天合聯盟 · Elite Plus'},
- DL:{Gold:'天合聯盟 · Elite Plus',Platinum:'天合聯盟 · Elite Plus','Diamond Medallion':'天合聯盟 · Elite Plus'},
- CX:{銀卡:'寰宇一家 · Ruby',金卡:'寰宇一家 · Sapphire',鑽石卡:'寰宇一家 · Emerald'},
- BA:{Bronze:'寰宇一家 · Ruby',Silver:'寰宇一家 · Sapphire',Gold:'寰宇一家 · Emerald'},
- NZ:{Gold:'星空聯盟金卡',Platinum:'星空聯盟金卡',Black:'星空聯盟金卡'},
- CM:{Gold:'星空聯盟金卡',Platinum:'星空聯盟金卡',Presidential:'星空聯盟金卡'},
- TK:{Elite:'星空聯盟金卡','Elite Plus':'星空聯盟金卡'},
- AR:{Oro:'天合聯盟 · Elite',Platino:'天合聯盟 · Elite Plus',Diamante:'天合聯盟 · Elite Plus'},
- UX:{Silver:'天合聯盟 · Elite',Gold:'天合聯盟 · Elite Plus',Platinum:'天合聯盟 · Elite Plus'},
- SV:{Silver:'天合聯盟 · Elite',Gold:'天合聯盟 · Elite Plus'},
- VS:{Silver:'天合聯盟 · Elite',Gold:'天合聯盟 · Elite Plus'},
- MF:{銀卡:'天合聯盟 · Elite',金卡:'天合聯盟 · Elite',白金卡:'天合聯盟 · Elite Plus',黑鑽卡:'天合聯盟 · Elite Plus'},
- AS:{Silver:'寰宇一家 · Ruby',Gold:'寰宇一家 · Sapphire',Platinum:'寰宇一家 · Emerald',Titanium:'寰宇一家 · Emerald'},
- AA:{'Platinum Pro':'寰宇一家 · Emerald','Executive Platinum':'寰宇一家 · Emerald'},
- AY:{Platinum:'寰宇一家 · Emerald','Platinum Lumo':'寰宇一家 · Emerald'},
- WY:{Silver:'寰宇一家 · Ruby',Gold:'寰宇一家 · Sapphire'},
- AT:{Silver:'寰宇一家 · Ruby',Gold:'寰宇一家 · Sapphire',Platinum:'寰宇一家 · Emerald'}
+// Source-backed alliance status audit. Null is explicitly no alliance tier;
+// absent labels are not asserted. Alliance recognition is not a guarantee of
+// carrier-specific lounge or baggage benefits.
+const allianceTierData={
+ "BR": {
+  "alliance": "star",
+  "tiers": {
+   "綠卡": null,
+   "銀卡": "Silver",
+   "金卡": "Gold",
+   "鑽石卡": "Gold"
+  },
+  "sources": [
+   "https://www.evaair.com/en-global/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/benefit-when-flying-with-star-alliance-members-partners/"
+  ]
+ },
+ "NH": {
+  "alliance": "star",
+  "tiers": {
+   "一般": null,
+   "Bronze": "Silver",
+   "Platinum": "Gold",
+   "Diamond": "Gold"
+  },
+  "sources": [
+   "https://cad.www.ana.co.jp/en/jp/guide/plan/airinfo/staralliance/",
+   "https://cad.www.ana.co.jp/en/tw/promotion/sfc/update-2026-revised/",
+   "https://www.ana.co.jp/amc/premium/sfc/pdf/en_terms_sfc.pdf",
+   "https://cad.www.ana.co.jp/ja/jp/promotion/sfc/update-2026-revised/"
+  ],
+  "note": "另設 Super Flyers Card（SFC），現行對應星空聯盟金卡至 2028/3/31；2028/4/1 起 SFC PLUS 為星盟金卡（ANA Card／ANA Pay 年度適用消費 300 萬日圓以上，或 ANA 終身哩程達 100 萬），SFC LITE 為星盟銀卡。首期評定 2026/12/16–2027/12/15；在新制生效前仍依現行制度。"
+ },
+ "SQ": {
+  "alliance": "star",
+  "tiers": {
+   "KrisFlyer": null,
+   "Elite Silver": "Silver",
+   "Elite Gold": "Gold"
+  },
+  "sources": [
+   "https://www.singaporeair.com/en_UK/se/ppsclub-krisflyer/krisflyer/krisflyer-privileges/",
+   "https://www.singaporeair.com/en_UK/us/ppsclub-krisflyer/krisflyer/krisflyer-elite-gold/",
+   "https://www.singaporeair.com/en_UK/de/ppsclub-krisflyer/ppsclub/ppsclub-privileges/"
+  ],
+  "note": "另設 PPS Club 與 Solitaire PPS Club（含 Solitaire PPS Club 附卡），均有星空聯盟金卡資格；依 PPS Value 評定，與 KrisFlyer Elite 哩程不同。"
+ },
+ "TG": {
+  "alliance": "star",
+  "tiers": {
+   "Silk": null,
+   "Silver": "Silver",
+   "Gold": "Gold",
+   "Platinum": "Gold"
+  },
+  "sources": [
+   "https://www.thaiairways.com/zh-tw/content/status-and-benefits/",
+   "https://www.thaiairways.com/en-th/content/status-and-benefits/",
+   "https://sawasdee.thaiairways.com/wp-content/uploads/2025/12/SAWASDEE-January-February-2026-ISSUE.pdf#page=92",
+   "https://portal.staralliance.com/stardesk/publications/reference_guide_2012.pdf#page=20"
+  ],
+  "note": "基本級現稱 Silk（原 Basic）；原訂 2026/8/5 生效的新晉級規則已延期，原門檻維持。"
+ },
+ "UA": {
+  "alliance": "star",
+  "tiers": {
+   "一般": null,
+   "Premier Silver": "Silver",
+   "Gold": "Gold",
+   "Platinum": "Gold",
+   "1K": "Gold"
+  },
+  "sources": [
+   "https://portal.staralliance.com/stardesk/publications/reference_guide_2012.pdf#page=20",
+   "https://unitedperksplus.united.com/chart.aspx"
+  ],
+  "note": "Global Services 為另設邀請制，星盟官方參考表列星空聯盟金卡；並非一般可公開達標的會籍。"
+ },
+ "A3": {
+  "alliance": "star",
+  "tiers": {
+   "Blue": null,
+   "Silver": "Silver",
+   "Gold": "Gold",
+   "Platinum": "Gold"
+  },
+  "sources": [
+   "https://en.aegeanair.com/milesandbonus/about-the-program/silver/",
+   "https://en.aegeanair.com/milesandbonus/about-the-program/gold/",
+   "https://en.aegeanair.com/milesandbonus/about-the-program/platinum/"
+  ],
+  "note": "2026/11/5 起新增 Platinum，仍對應星盟金卡。"
+ },
+ "AC": {
+  "alliance": "star",
+  "tiers": {
+   "一般": null,
+   "25K": "Silver",
+   "35K": "Silver",
+   "50K": "Gold",
+   "75K": "Gold",
+   "Super Elite": "Gold"
+  },
+  "sources": [
+   "https://www.aircanada.com/tw/en/aco/home/aeroplan/status/benefits.html",
+   "https://www.aircanada.com/us/en/aco/home/aeroplan/status.html"
+  ]
+ },
+ "CA": {
+  "alliance": "star",
+  "tiers": {
+   "普通卡": null,
+   "銀卡": "Silver",
+   "金卡": "Gold",
+   "白金卡": "Gold"
+  },
+  "sources": [
+   "https://ffp.airchina.com.cn/cms/handbook?language=cn&type=ORDINARY_MEMBER#page=9"
+  ],
+  "note": "終身白金卡與年度卓越終身白金卡同為星空聯盟金卡，屬另外的終身會籍。"
+ },
+ "ZH": {
+  "alliance": "star",
+  "tiers": {
+   "普通卡": null,
+   "銀卡": "Silver",
+   "金卡": "Gold",
+   "白金卡": "Gold"
+  },
+  "sources": [
+   "https://ffp.airchina.com.cn/cms/handbook?language=cn&type=ORDINARY_MEMBER#page=9"
+  ],
+  "note": "終身白金卡與年度卓越終身白金卡同為星空聯盟金卡，屬另外的終身會籍。"
+ },
+ "AI": {
+  "alliance": "star",
+  "tiers": {
+   "Red": null,
+   "Silver": "Silver",
+   "Gold": "Gold",
+   "Platinum": "Gold"
+  },
+  "sources": [
+   "https://www.airindia.com/content/air-india/in/en/destinations/alliances-and-partnerships.html"
+  ]
+ },
+ "NZ": {
+  "alliance": "star",
+  "tiers": {
+   "Bronze": null,
+   "Silver": "Silver",
+   "Gold": "Gold",
+   "Platinum": "Gold",
+   "Black": "Gold"
+  },
+  "sources": [
+   "https://www.airnewzealand.com/koru/tiers/koru-silver",
+   "https://www.airnewzealand.com/koru/tiers/koru-gold",
+   "https://www.airnewzealand.com/koru/tiers/koru-platinum",
+   "https://www.airnewzealand.com/koru/tiers/koru-black"
+  ]
+ },
+ "OS": {
+  "alliance": "star",
+  "tiers": {
+   "一般": null,
+   "Frequent Traveller": "Silver",
+   "Senator": "Gold",
+   "HON Circle": "Gold"
+  },
+  "sources": [
+   "https://www.miles-and-more.com/row/en/program/status-benefits/frequent-traveller-status.html",
+   "https://www.miles-and-more.com/be/en/program/status-benefits/status-level-senator.html",
+   "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-hon-circle.html"
+  ]
+ },
+ "AV": {
+  "alliance": "star",
+  "tiers": {
+   "一般": null,
+   "Red Plus": "Silver",
+   "Silver": "Silver",
+   "Gold": "Gold",
+   "Diamond": "Gold",
+   "Magno": "Gold"
+  },
+  "sources": [
+   "https://ayuda.avianca.com/hc/en-us/articles/19639392960923-What-is-Star-Alliance",
+   "https://www.avianca.com/es/sobre-nosotros/noticias-corporativas/2026/junio-3",
+   "https://www.lifemiles.com/landing/partners/airline/AV-elite?cuid=2fbaafdf235d64d5ca88b6c4f86bd057"
+  ],
+  "note": "Red Plus 與 Silver 均為星盟銀卡。2026/6/10 起新增 Magno，享星空聯盟金卡禮遇，入場仍須符合航空及聯盟條件。"
+ },
+ "SN": {
+  "alliance": "star",
+  "tiers": {
+   "一般": null,
+   "Frequent Traveller": "Silver",
+   "Senator": "Gold",
+   "HON Circle": "Gold"
+  },
+  "sources": [
+   "https://www.miles-and-more.com/row/en/program/status-benefits/frequent-traveller-status.html",
+   "https://www.miles-and-more.com/be/en/program/status-benefits/status-level-senator.html",
+   "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-hon-circle.html"
+  ]
+ },
+ "CM": {
+  "alliance": "star",
+  "tiers": {
+   "一般": null,
+   "PreferMember Silver": "Silver",
+   "Gold": "Gold",
+   "Platinum": "Gold",
+   "Presidential": "Gold"
+  },
+  "sources": [
+   "https://www.copaair.com/fr-us/connectmiles/preferprogram/mise-a-jour-du-programme"
+  ]
+ },
+ "OU": {
+  "alliance": "star",
+  "tiers": {
+   "一般": null,
+   "Frequent Traveller": "Silver",
+   "Senator": "Gold",
+   "HON Circle": "Gold"
+  },
+  "sources": [
+   "https://www.miles-and-more.com/row/en/program/status-benefits/frequent-traveller-status.html",
+   "https://www.miles-and-more.com/be/en/program/status-benefits/status-level-senator.html",
+   "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-hon-circle.html"
+  ]
+ },
+ "MS": {
+  "alliance": "star",
+  "tiers": {
+   "Blue": null,
+   "Silver": "Silver",
+   "Gold": "Gold",
+   "Platinum": "Gold",
+   "Elite": "Gold"
+  },
+  "sources": [
+   "https://portal.staralliance.com/stardesk/publications/reference_guide_2012.pdf#page=19",
+   "https://www.egyptair.com/en/contact-us/faqs/Pages/faq-details.aspx?QuestionId=544",
+   "https://www.egyptair.com/en/about-egyptair/Pages/egyptair-group.aspx",
+   "https://www.egyptair.com/en/about-egyptair/Documents/EGYPTAIR%20Annual%20Report%202019-2020.pdf#page=56",
+   "https://x.com/EGYPTAIR/status/1786320490589520295"
+  ],
+  "note": "Elite 位於 Gold 與 Platinum 之間，同為星空聯盟金卡。"
+ },
+ "ET": {
+  "alliance": "star",
+  "tiers": {
+   "一般": null,
+   "Blue": null,
+   "Silver": "Silver",
+   "Gold": "Gold",
+   "Platinum": "Gold"
+  },
+  "sources": [
+   "https://shebamiles.ethiopianairlines.com/status-and-benefits/sheba-miles-silver",
+   "https://shebamiles.ethiopianairlines.com/status-and-benefits/shebamiles-gold",
+   "https://shebamiles.ethiopianairlines.com/status-and-benefits/shebamiles-platinum",
+   "https://shebamiles.ethiopianairlines.com/status-and-benefits"
+  ]
+ },
+ "AZ": {
+  "alliance": "star",
+  "tiers": {
+   "一般": null,
+   "Frequent Traveller": "Silver",
+   "Senator": "Gold",
+   "HON Circle": "Gold"
+  },
+  "sources": [
+   "https://www.miles-and-more.com/row/en/program/status-benefits/frequent-traveller-status.html",
+   "https://www.miles-and-more.com/be/en/program/status-benefits/status-level-senator.html",
+   "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-hon-circle.html",
+   "https://www.miles-and-more.com/it/en/program/flight-benefits/itaairways.html",
+   "https://www.miles-and-more.com/be/en/program/news/global_ita_award_flight_programme_press_2603.html"
+  ],
+  "note": "Volare 計畫已於 2026/3/30 結束；ITA 現加入 Miles & More 與星盟。"
+ },
+ "LO": {
+  "alliance": "star",
+  "tiers": {
+   "一般": null,
+   "Frequent Traveller": "Silver",
+   "Senator": "Gold",
+   "HON Circle": "Gold"
+  },
+  "sources": [
+   "https://www.miles-and-more.com/row/en/program/status-benefits/frequent-traveller-status.html",
+   "https://www.miles-and-more.com/be/en/program/status-benefits/status-level-senator.html",
+   "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-hon-circle.html"
+  ]
+ },
+ "LH": {
+  "alliance": "star",
+  "tiers": {
+   "一般": null,
+   "Frequent Traveller": "Silver",
+   "Senator": "Gold",
+   "HON Circle": "Gold"
+  },
+  "sources": [
+   "https://www.miles-and-more.com/row/en/program/status-benefits/frequent-traveller-status.html",
+   "https://www.miles-and-more.com/be/en/program/status-benefits/status-level-senator.html",
+   "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-hon-circle.html"
+  ]
+ },
+ "SA": {
+  "alliance": "star",
+  "tiers": {
+   "Blue": null,
+   "Silver": "Silver",
+   "Gold": "Gold",
+   "Platinum": "Gold",
+   "Lifetime Platinum": "Gold"
+  },
+  "sources": [
+   "https://voyager.flysaa.com/star-alliance-award",
+   "https://voyager.flysaa.com/web/voyager/tier-status-and-benefits"
+  ]
+ },
+ "LX": {
+  "alliance": "star",
+  "tiers": {
+   "一般": null,
+   "Frequent Traveller": "Silver",
+   "Senator": "Gold",
+   "HON Circle": "Gold"
+  },
+  "sources": [
+   "https://www.miles-and-more.com/row/en/program/status-benefits/frequent-traveller-status.html",
+   "https://www.miles-and-more.com/be/en/program/status-benefits/status-level-senator.html",
+   "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-hon-circle.html"
+  ]
+ },
+ "TP": {
+  "alliance": "star",
+  "tiers": {
+   "一般": null,
+   "Silver": "Silver",
+   "Gold": "Gold",
+   "Navigator": "Gold"
+  },
+  "sources": [
+   "https://www.flytap.com/en-il/miles-and-go/statuses",
+   "https://portal.staralliance.com/stardesk/publications/reference_guide_2012.pdf#page=20"
+  ],
+  "note": "Navigator 含 Gold 全部權益。"
+ },
+ "TK": {
+  "alliance": "star",
+  "tiers": {
+   "Classic": null,
+   "Classic Plus": "Silver",
+   "Elite": "Gold",
+   "Elite Plus": "Gold"
+  },
+  "sources": [
+   "https://www.turkishairlines.com/zh-tw/miles-and-smiles/miles-features/benefits-and-privileges/"
+  ]
+ },
+ "CI": {
+  "alliance": "sky",
+  "tiers": {
+   "華夏卡": null,
+   "金卡": "Elite",
+   "翡翠卡": "Elite Plus",
+   "晶鑽卡": "Elite Plus"
+  },
+  "sources": [
+   "https://www.china-airlines.com/uk/en/member/planning/partners.html",
+   "https://www.china-airlines.com/jp/en/member/planning/introduction/member-tiers"
+  ],
+  "note": "華航翡翠卡（Emerald）是華航自身卡名，不是寰宇一家會籍。"
+ },
+ "AF": {
+  "alliance": "sky",
+  "tiers": {
+   "Explorer": null,
+   "Silver": "Elite",
+   "Gold": "Elite Plus",
+   "Platinum": "Elite Plus",
+   "Ultimate": "Elite Plus"
+  },
+  "sources": [
+   "https://www.flyingblue.com/en/programme/more-info/tier-benefits",
+   "https://www.flyingblue.com/en/news/elite-lounge-access",
+   "https://www.flyingblue.com/en/programme/more-info/status"
+  ],
+  "note": "Ultimate 的額外禮遇主要為法航／荷航專屬；聯盟等級仍是 Elite Plus。"
+ },
+ "KL": {
+  "alliance": "sky",
+  "tiers": {
+   "Explorer": null,
+   "Silver": "Elite",
+   "Gold": "Elite Plus",
+   "Platinum": "Elite Plus",
+   "Ultimate": "Elite Plus"
+  },
+  "sources": [
+   "https://www.flyingblue.com/en/programme/more-info/tier-benefits",
+   "https://www.flyingblue.com/en/news/elite-lounge-access",
+   "https://www.flyingblue.com/en/programme/more-info/status"
+  ],
+  "note": "Ultimate 的額外禮遇主要為法航／荷航專屬；聯盟等級仍是 Elite Plus。"
+ },
+ "RO": {
+  "alliance": "sky",
+  "tiers": {
+   "Explorer": null,
+   "Silver": "Elite",
+   "Gold": "Elite Plus",
+   "Platinum": "Elite Plus",
+   "Ultimate": "Elite Plus"
+  },
+  "sources": [
+   "https://www.flyingblue.com/en/programme/more-info/tier-benefits",
+   "https://www.flyingblue.com/en/news/elite-lounge-access",
+   "https://www.flyingblue.com/en/programme/more-info/status",
+   "https://www.tarom.ro/en/skyteam",
+   "https://www.tarom.ro/en/about-sky-priority/"
+  ],
+  "note": "TAROM 共用 Flying Blue 會籍階梯，Ultimate 的額外禮遇並非所有天合成員皆有。"
+ },
+ "DL": {
+  "alliance": "sky",
+  "tiers": {
+   "一般": null,
+   "Silver": "Elite",
+   "Gold": "Elite Plus",
+   "Platinum": "Elite Plus",
+   "Diamond Medallion": "Elite Plus"
+  },
+  "sources": [
+   "https://www.delta.com/us/en/skymiles/medallion-program/international-partner-skyteam-benefits",
+   "https://www.delta.com/us/en/skymiles/medallion-program/medallion-benefits",
+   "https://www.delta.com/us/en/skymiles/medallion-program/diamond-medallion-status"
+  ],
+  "note": "Delta 360° 為獨立邀請制，聯盟等級依實際 Medallion 會籍。"
+ },
+ "VN": {
+  "alliance": "sky",
+  "tiers": {
+   "入會": null,
+   "Silver": null,
+   "Titanium": "Elite",
+   "Gold": "Elite",
+   "Platinum": "Elite Plus",
+   "Million Miler": "Elite Plus"
+  },
+  "sources": [
+   "https://www.vietnamairlines.com/jp/ja/lotusmiles/member-benefits/terms-and-conditions",
+   "https://www.vietnamairlines.com/be/en/lotusmiles/member-benefits/tier-benefits-eligibility",
+   "https://www.vietnamairlines.com/hk/en/lotusmiles/member-benefits/tier-benefits-eligibility/Million-miler"
+  ],
+  "note": "Million Miler 為終身飛行會籍，與一般年度升等分開。"
+ },
+ "AR": {
+  "alliance": "sky",
+  "tiers": {
+   "一般": null,
+   "Oro": "Elite",
+   "Platino": "Elite Plus",
+   "Diamante": "Elite Plus"
+  },
+  "sources": [
+   "https://www.aerolineas.com.ar/skypriority",
+   "https://www.aerolineas.com.ar/Images/Conocenos/Informes/Documentos/informe_gestion2012_final.compressed_20140630114307.pdf#page=61"
+  ]
+ },
+ "AM": {
+  "alliance": "sky",
+  "tiers": {
+   "Clásico": null,
+   "Plata": "Elite",
+   "Oro": "Elite",
+   "Platino": "Elite Plus",
+   "Titanio": "Elite Plus"
+  },
+  "sources": [
+   "https://www.aeromexico.com/es-mx/aeromexico-rewards/conoce"
+  ],
+  "note": "Plata 與 Oro 都是 Elite；Platino、Titanio 才是 Elite Plus。"
+ },
+ "UX": {
+  "alliance": "sky",
+  "tiers": {
+   "SUMA": null,
+   "Silver": "Elite",
+   "Gold": "Elite Plus",
+   "Platinum": "Elite Plus"
+  },
+  "sources": [
+   "https://www.aireuropa.com/es/en/aea/suma/our-program/cards-and-benefits/suma-silver.html",
+   "https://www.aireuropa.com/es/en/aea/suma/nuestro-programa/tarjetas-y-beneficios/suma-platinum.html"
+  ]
+ },
+ "MU": {
+  "alliance": "sky",
+  "tiers": {
+   "一般與星級會員": null,
+   "銀卡": "Elite",
+   "金卡": "Elite Plus",
+   "白金卡": "Elite Plus"
+  },
+  "sources": [
+   "https://easternmiles.ceair.com/member/huiyuanshouce/app/zlxz/vipRight2.html",
+   "https://ecresource.ceair.com/oss-addservices/addserviceadmin/2025/2/11/24f9b68a7b194377ae401bd6c36a3313.pdf#page=2",
+   "https://ecactivity.ceair.com/UI/ADDSRE1166/app/details.html?id=805"
+  ],
+  "note": "另有尊享銀（Elite）、尊享金、成就白金及自 2026/6/1 起的終身白金（皆 Elite Plus），為特殊取得途徑，不混同一般年度等級。"
+ },
+ "GA": {
+  "alliance": "sky",
+  "tiers": {
+   "Blue": null,
+   "Silver": null,
+   "Gold": "Elite",
+   "Platinum": "Elite Plus"
+  },
+  "sources": [
+   "https://www.garuda-indonesia.com/static/en/garudamiles/tentang-garudamiles/garudamiles-regular.html?lang=en&loc=au&v=c82f5281-14a5-4c9c-a5ab-1c0666b2bd24",
+   "https://www.garuda-indonesia.com/static/en/garudamiles/tentang-garudamiles/goldprivilege.html",
+   "https://www.garuda-indonesia.com/static/en/garudamiles/tentang-garudamiles/benefit-comparison.html?lang=en&loc=garuda&v=590d3082-5a6f-4375-af6a-2d25d0eceb83"
+  ],
+  "note": "Silver 的自家優先禮遇不等同天合 Elite；另售 Gold Privilege 方案為 Elite。"
+ },
+ "KQ": {
+  "alliance": "sky",
+  "tiers": {
+   "Ruby": null,
+   "Silver": "Elite",
+   "Gold": "Elite Plus",
+   "Platinum": "Elite Plus"
+  },
+  "sources": [
+   "https://asante.kenya-airways.com/",
+   "https://corporate.kenya-airways.com/globalassets/corporate/news--press-releases/2023/december/kenya-airways-and-serena-hotels-unveil-partnership-to-enrich-members-travel-experiences.pdf#page=1"
+  ],
+  "note": "基本 Ruby 是肯亞航空自身卡名，不是寰宇一家 Ruby。"
+ },
+ "KE": {
+  "alliance": "sky",
+  "tiers": {
+   "一般": null,
+   "Morning Calm": "Elite",
+   "Morning Calm Select": "Elite Plus",
+   "Morning Calm Premium": "Elite Plus",
+   "Million Miler": "Elite Plus"
+  },
+  "sources": [
+   "https://www.koreanair.com/contents/skypass/benefits/skyteam-benefits?hl=zh-cn",
+   "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2609-morning-calm-select-club",
+   "https://www.koreanair.com/contents/skypass/benefits/tier/morning-calm-select?hl=en",
+   "https://www.koreanair.com/contents/skypass/benefits/tier/morning-calm-premium?hl=en",
+   "https://www.koreanair.com/contents/skypass/benefits/tier/million-miler?hl=en",
+   "https://www.koreanair.com/contents/skypass/benefits/tier/morning-calm?hl=en",
+   "https://oneskypass.koreanair.com/contents/merger?hl=en"
+  ],
+  "note": "Morning Calm Select 為 2026/10/28 起新增卡級；原韓亞會員依整合後 SKYPASS 實際取得的新會籍對標。"
+ },
+ "ME": {
+  "alliance": "sky",
+  "tiers": {
+   "Blue": null,
+   "Silver": "Elite",
+   "Gold": "Elite Plus",
+   "Platinum": "Elite Plus"
+  },
+  "sources": [
+   "https://www.mea.com.lb/english/cedar-miles-pages/about-cedar-miles",
+   "https://cedarmiles.mea.com.lb/english/cedar-miles/benefits/top-tier-privileges"
+  ]
+ },
+ "SK": {
+  "alliance": "sky",
+  "tiers": {
+   "Member": null,
+   "Silver": "Elite",
+   "Gold": "Elite Plus",
+   "Diamond": "Elite Plus"
+  },
+  "sources": [
+   "https://www.flysas.com/it-en/travel-info/at-the-airport/skypriority",
+   "https://www.sasgroup.net/newsroom/press-releases/2024/sas-to-join-sky-team-alliance/"
+  ],
+  "note": "Pandion 為邀請制，未另列獨立聯盟卡籍。"
+ },
+ "SV": {
+  "alliance": "sky",
+  "tiers": {
+   "一般": null,
+   "Silver": "Elite",
+   "Gold": "Elite Plus"
+  },
+  "sources": [
+   "https://www.saudia.com/loyalty/about-alfursan-program/membership-tiers-benefits/membership-tiers"
+  ]
+ },
+ "VS": {
+  "alliance": "sky",
+  "tiers": {
+   "Red": null,
+   "Silver": "Elite",
+   "Gold": "Elite Plus"
+  },
+  "sources": [
+   "https://www.virginatlantic.com/en-US/flying-club/membership-tiers",
+   "https://flywith.virginatlantic.com/us/en/partner-hub/news/Joining_SkyTeam.html"
+  ]
+ },
+ "MF": {
+  "alliance": "sky",
+  "tiers": {
+   "白鷺會員": null,
+   "銀卡": "Elite",
+   "金卡": "Elite",
+   "白金卡": "Elite Plus",
+   "黑鑽卡": "Elite Plus"
+  },
+  "sources": [
+   "https://www.xiamenair.com/cmsresource/upload/files/2026/5/a1c50195caaf4c6e.pdf#page=23"
+  ],
+  "note": "銀卡及金卡均為 Elite；白金卡與黑鑽卡才是 Elite Plus。"
+ },
+ "CX": {
+  "alliance": "one",
+  "tiers": {
+   "綠卡": null,
+   "銀卡": "Ruby",
+   "金卡": "Sapphire",
+   "鑽石卡": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/cathay-pacific",
+   "https://www.cathaypacific.com/cx/zh_TW/faqs/cathay-membership-programme/programme-updates-in-2027/diamond-exec/what-will-diamond-exec-be-equivalent-to-in-oneworld-status.html",
+   "https://www.cathaypacific.com/cx/en_TW/membership/programme-update/smoother-simpler-better-programme-2027.html"
+  ],
+  "note": "2027/1/1 起新增鑽石行政卡（Diamond Exec），同為 Emerald；邀請制鑽石尊尚卡無獨立聯盟對標公告，不另推定。"
+ },
+ "JL": {
+  "alliance": "one",
+  "tiers": {
+   "JMB": null,
+   "Crystal": "Ruby",
+   "Sapphire": "Sapphire",
+   "JGC Premier": "Emerald",
+   "Diamond": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/japan-airlines",
+   "https://www.jal.co.jp/jp/en/oneworld/jmb_benefit.html",
+   "https://www.jal.co.jp/jp/en/jalmile/flyon/status_conditions.html"
+  ],
+  "note": "Crystal 的 Ruby 限非 JGC；JGC Crystal 及 JAL Global Club 一般會籍為 Sapphire。Diamond Metal 為 Diamond 附加禮遇，並非另一聯盟級別。"
+ },
+ "BA": {
+  "alliance": "one",
+  "tiers": {
+   "Blue": null,
+   "Bronze": "Ruby",
+   "Silver": "Sapphire",
+   "Gold": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/british-airways",
+   "https://www.britishairways.com/content/en/bh/information/checking-in-and-boarding/boarding"
+  ]
+ },
+ "QR": {
+  "alliance": "one",
+  "tiers": {
+   "Burgundy": null,
+   "Silver": "Ruby",
+   "Gold": "Sapphire",
+   "Platinum": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/qatar-airways",
+   "https://www.qatarairways.com/en/Privilege-Club/terms-and-conditions.html"
+  ]
+ },
+ "QF": {
+  "alliance": "one",
+  "tiers": {
+   "Bronze": null,
+   "Silver": "Ruby",
+   "Gold": "Sapphire",
+   "Platinum": "Emerald",
+   "Platinum One": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/qantas",
+   "https://www.qantas.com/en-tw/where-we-fly/partner-airlines/oneworld",
+   "https://www.qantas.com/en-us/frequent-flyer/status-tiers"
+  ]
+ },
+ "AS": {
+  "alliance": "one",
+  "tiers": {
+   "一般": null,
+   "Silver": "Ruby",
+   "Gold": "Sapphire",
+   "Platinum": "Emerald",
+   "Titanium": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/alaska-airlines",
+   "https://news.alaskaair.com/loyalty/atmos-rewards-2026-expanded-status-earning-bew-partnerships-and-exclusive-perks-announced/",
+   "https://www.alaskaair.com/atmosrewards/content/partners/oneworld"
+  ]
+ },
+ "AA": {
+  "alliance": "one",
+  "tiers": {
+   "一般": null,
+   "Gold": "Ruby",
+   "Platinum": "Sapphire",
+   "Platinum Pro": "Emerald",
+   "Executive Platinum": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/american-airlines",
+   "https://www.aa.com/pubcontent/en_EU/aadvantage-program/discover/member-statuses.html"
+  ]
+ },
+ "FJ": {
+  "alliance": "one",
+  "tiers": {
+   "一般": null,
+   "Gold": "Ruby",
+   "Platinum": "Sapphire",
+   "Platinum Pro": "Emerald",
+   "Executive Platinum": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/fiji-airways",
+   "https://www.aa.com/pubcontent/en_EU/aadvantage-program/discover/member-statuses.html"
+  ],
+  "note": "共用 AAdvantage 會員階梯，另有 Tabua Club 付費方案，不因此取得聯盟卡籍。"
+ },
+ "AY": {
+  "alliance": "one",
+  "tiers": {
+   "Basic": null,
+   "Silver": "Ruby",
+   "Gold": "Sapphire",
+   "Platinum": "Emerald",
+   "Platinum Lumo": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/finnair",
+   "https://www.finnair.com/en/finnair-plus/finnair-plus-membership-tiers-and-benefits"
+  ]
+ },
+ "HA": {
+  "alliance": "one",
+  "tiers": {
+   "一般": null,
+   "Silver": "Ruby",
+   "Gold": "Sapphire",
+   "Platinum": "Emerald",
+   "Titanium": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/alaska-airlines",
+   "https://www.oneworld.com/news/oneworld-welcomes-hawaiian-airlines",
+   "https://www.oneworld.com/news/its-a-wrap-oneworld-recaps-a-year-of-growth-innovation-and-industry-recognition",
+   "https://news.alaskaair.com/loyalty/atmos-rewards-2026-expanded-status-earning-bew-partnerships-and-exclusive-perks-announced/"
+  ],
+  "note": "2026/4/23 加入，現與阿拉斯加航空共用 AS 班號及 Atmos 會籍；聯盟官方最新以 Alaska/Hawaiian 合計一個成員單位。"
+ },
+ "IB": {
+  "alliance": "one",
+  "tiers": {
+   "Clásica": null,
+   "Plata": "Ruby",
+   "Oro": "Sapphire",
+   "Platino": "Emerald",
+   "Platino Prime": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/iberia",
+   "https://www.iberia.com/us/en/iberia-club/platino-prime/",
+   "https://grupo.iberia.com/news/12022025/iberia-plus-becomes-club-iberia-plus"
+  ],
+  "note": "Infinita、Infinita Prime 及 Iberia Singular 另為 Emerald；不混同年度升等。"
+ },
+ "MH": {
+  "alliance": "one",
+  "tiers": {
+   "Blue": null,
+   "Silver": "Ruby",
+   "Gold": "Sapphire",
+   "Platinum": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/malaysia-airlines",
+   "https://enrich.malaysiaairlines.com/en/enrich-membership.html"
+  ]
+ },
+ "WY": {
+  "alliance": "one",
+  "tiers": {
+   "Blue": null,
+   "Silver": "Ruby",
+   "Gold": "Sapphire"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/oman-air",
+   "https://sindbad.omanair.com/omanair-oneworld"
+  ],
+  "note": "Sindbad 現無對應 Emerald 的會籍級別。"
+ },
+ "AT": {
+  "alliance": "one",
+  "tiers": {
+   "Blue": null,
+   "Silver": "Ruby",
+   "Gold": "Sapphire",
+   "Platinum": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/royal-air-maroc",
+   "https://www.royalairmaroc.com/se-en/safar-flyer/card-status",
+   "https://www.royalairmaroc.com/cn-en/safar-flyer/terms-and-conditions"
+  ],
+  "note": "Safar Flyer 另有 Ambassador 對應 Sapphire；公開升等階梯未列取得條件，不推定門檻。"
+ },
+ "RJ": {
+  "alliance": "one",
+  "tiers": {
+   "Bronze Sunbird": null,
+   "Silver Jay": "Ruby",
+   "Gold Sparrow": "Sapphire",
+   "Platinum Hawk": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/royal-jordanian",
+   "https://rjprod-cd.rj.com/en/royal-club/welcome-to-royal-club/benefits-at-glance",
+   "https://www.oneworld.com/travel-benefits"
+  ],
+  "note": "2027/1/4 起，僅英國航空對 Gold Sparrow 的互認降為 Ruby；其餘寰宇一家仍為 Sapphire。"
+ },
+ "UL": {
+  "alliance": "one",
+  "tiers": {
+   "Blue": null,
+   "Classic": "Ruby",
+   "Gold": "Sapphire",
+   "Platinum": "Emerald"
+  },
+  "sources": [
+   "https://www.oneworld.com/members/srilankan-airlines",
+   "https://ffpmobile.srilankan.com/si_lk/corporate/news-details/579",
+   "https://www.srilankan.com/download/tender/TN-Invitationforsubmiss-20201219222807780.pdf#page=47"
+  ],
+  "note": "Silver 為聯名信用卡專屬級別，並無 Ruby／Sapphire／Emerald 聯盟卡籍。"
+ }
 };
-const sharedTierOwners={KL:'AF',RO:'AF',HA:'AS',FJ:'AA'};
+const allianceStatusLabels={
+ star:{Silver:'星空聯盟銀卡',Gold:'星空聯盟金卡'},
+ sky:{Elite:'天合聯盟 · Elite','Elite Plus':'天合聯盟 · Elite Plus'},
+ one:{Ruby:'寰宇一家 · Ruby',Sapphire:'寰宇一家 · Sapphire',Emerald:'寰宇一家 · Emerald'}
+};
+function tierAllianceRecord(a){
+ const r=allianceTierData[a.id];
+ return a.alliance&&r?.alliance===a.alliance?r:null;
+}
 function tierAlliance(a,name){
- const owner=sharedTierOwners[a.id]&&profileById.get(sharedTierOwners[a.id]);
- const share=owner&&a.program.name===owner.program.name&&a.program.tiers===owner.program.tiers&&a.alliance===owner.alliance;
- return a.alliance?(allianceTierNames[share?owner.id:a.id]?.[name]||''):'';
+ const r=tierAllianceRecord(a);
+ if(!r||!Object.hasOwn(r.tiers,name))return '';
+ const grade=r.tiers[name];
+ return grade===null?'無聯盟會籍':(allianceStatusLabels[a.alliance]?.[grade]||'');
 }
 function membershipViews(){
  const tab=(key,label)=>'<button type="button" data-memberview="'+key+'" aria-pressed="'+(memberView===key)+'">'+label+'</button>';
@@ -1713,16 +2561,17 @@ function membershipLevels(a,scheme){
  const items=cards.map(({name,tone},i)=>{
   const marks=cards.map((_,idx)=>'<i'+(idx<=i?' class="filled"':'')+'></i>').join('');
   const label=a.id==='IT'?name.split(' ').map(esc).join('<br>'):esc(name);
+  const allianceLabel=tierAlliance(a,name);
   return '<li><button type="button" class="tier '+tone+'" data-grade="'+i+'" aria-pressed="'+(i===1)+'" aria-controls="upgradeLine">'+
    tierArt(a)+'<span class="tierBrandCode" aria-hidden="true">'+esc(a.id)+'</span><span class="tierMarks" aria-hidden="true">'+marks+'</span>'+
    '<span class="tierText"><span class="tierName'+(a.id==='JX'?' caps':'')+'">'+label+'</span>'+
-   (tierAlliance(a,name)?'<span class="tierAlliance">'+esc(tierAlliance(a,name))+'</span>':'')+'</span></button></li>';
+   (allianceLabel?'<span class="tierAlliance'+(allianceLabel==='無聯盟會籍'?' tierAllianceNone':'')+'">'+esc(allianceLabel)+'</span>':'')+'</span></button></li>';
  });
  return '<section class="levelSection"><div class="levelHeading"><h4>會員級別</h4><span>點選卡片，標示升等條件與行李額度</span></div>'+
   '<ol role="list" class="tierSet count'+cards.length+'" data-card-brand="'+esc(a.id)+'" aria-label="會員級別，由低至高">'+items.join('')+'</ol>'+
   '<div id="upgradeLine"><div class="entryStatus" hidden><b>'+esc(cards[0].name)+'</b>　'+
    (a.id==='SA'?'需 3 筆合格的基礎哩程交易。':'此為入門會籍。')+'</div>'+upgradeTable(a,scheme,true)+'</div>'+
-  (extra?'<p class="levelExtra">'+esc(extra)+'。</p>':'')+'<p class="tierDisclaimer">卡面為圖鑑示意設計；未標示聯盟級別不代表不具資格。</p></section>';
+  (extra?'<p class="levelExtra">'+esc(extra)+'。</p>':'')+(tierAllianceRecord(a)?.note?'<p class="levelExtra allianceTierNote">'+esc(tierAllianceRecord(a).note)+'</p>':'')+'<p class="tierDisclaimer">卡面為圖鑑示意設計。'+(a.alliance?'「無聯盟會籍」表示該卡級無聯盟對標；未標示不代表不具資格。各航空實際禮遇與例外依官方規則。':'')+'</p></section>';
 }
 function memberAccess(a){
  return '<details class="memberAccess"><summary>貴賓室與攜伴資格'+icon('down')+'</summary>'+
@@ -1737,7 +2586,7 @@ function membership(a,remark,sharedCount){
  return '<article class="loyalty"><div class="program"><h3>'+esc(p.name)+'</h3><small>'+esc(kind)+'</small></div>'+
   creditDetails(a,creditMode())+membershipLevels(a,scheme)+memberBagDetails(a)+memberAccess(a)+
   (scheme.cards.length?'':'<details class="qualificationDetail"><summary>帳戶與使用條件'+icon('down')+'</summary><p>'+esc(p.qual)+'</p></details>')+
-  details('累積與使用',p.earn)+awardLinks(a)+details('搭機提醒',remark)+shared+'</article>'+refs(p.links,'會員制度來源');
+  details('累積與使用',p.earn)+awardLinks(a)+details('搭機提醒',remark)+shared+'</article>'+refs(p.links,'會員制度來源')+(tierAllianceRecord(a)?.sources?.length?refs(tierAllianceRecord(a).sources,'聯盟會籍對標來源'):'');
 }
 const refNames=[
  [/flyon\/status_conditions/,'FLY ON 會籍資格'],[/emirates-skywards-programme-rules/,'會籍條款'],

@@ -6005,6 +6005,11 @@ const travel = {
           "美洲線經濟艙除外"
         ],
         [
+          "Morning Calm Select",
+          "+20 kg",
+          "+1 件"
+        ],
+        [
           "Morning Calm Premium",
           "+20 kg",
           "+1 件"
@@ -6015,12 +6020,16 @@ const travel = {
           "+1 件"
         ]
       ],
-      "pieceNote": "Morning Calm、Morning Calm Premium 依艙等，經濟艙每件 23 kg、商務艙及頭等艙 32 kg。Million Miler 各艙等均為 32 kg。",
+      "pieceNote": "Morning Calm、Morning Calm Select、Morning Calm Premium 依艙等，經濟艙每件 23 kg、商務艙及頭等艙 32 kg。Million Miler 各艙等均為 32 kg。",
       "note": "Morning Calm 搭乘往返美洲的經濟艙不享額外一件。",
       "sources": [
         [
           "Morning Calm 託運",
           "https://www.koreanair.com/contents/skypass/benefits/tier/morning-calm"
+        ],
+        [
+          "Morning Calm Select 託運",
+          "https://www.koreanair.com/contents/skypass/benefits/tier/morning-calm-select"
         ],
         [
           "Morning Calm Premium 託運",
@@ -6064,6 +6073,10 @@ const travel = {
       [
         "貴賓室與攜伴",
         "https://www.koreanair.com/contents/plan-your-travel/at-the-airport/lounge?hl=en"
+      ],
+      [
+        "Morning Calm Select",
+        "https://www.koreanair.com/contents/skypass/benefits/tier/morning-calm-select"
       ],
       [
         "Morning Calm Premium",

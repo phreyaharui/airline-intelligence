@@ -47,6 +47,36 @@ function app(now = '2026-12-19T02:00:00Z') {
 
 const key = rule => rule.fly + '>' + rule.to;
 const { run, search, html } = app();
+// Alliance membership grades must refer to the exact active profile ladder.
+const tierAudit = Array.from(run('directoryBrands.filter(a=>a.alliance).map(a=>({id:a.id,alliance:a.alliance,cards:tierScheme(a).cards.map(c=>c.name),record:tierAllianceRecord(a),labels:tierScheme(a).cards.map(c=>tierAlliance(a,c.name))}))'));
+assert.equal(tierAudit.length,59);
+assert.equal(tierAudit.flatMap(a=>a.cards).length,259);
+assert.equal(tierAudit.flatMap(a=>a.labels).filter(x=>x&&x!=='無聯盟會籍').length,197);
+assert.equal(tierAudit.flatMap(a=>a.labels).filter(x=>x==='無聯盟會籍').length,62);
+assert.deepEqual(Object.fromEntries(['star','sky','one'].map(g=>[g,tierAudit.filter(a=>a.alliance===g).length])),{star:25,sky:18,one:16});
+for(const a of tierAudit){
+  assert.ok(a.record&&a.record.sources.length,a.id+' must have official evidence');
+  assert.ok(a.record.sources.every(url=>run('sourceAddress('+JSON.stringify(url)+')')),a.id+' source');
+  for(const [name,value] of Object.entries(a.record.tiers)){
+    assert.ok(a.cards.includes(name),a.id+' unknown card '+name);
+    const allowed={star:['Silver','Gold'],sky:['Elite','Elite Plus'],one:['Ruby','Sapphire','Emerald']}[a.alliance];
+    assert.ok(value===null||allowed.includes(value),a.id+' invalid alliance grade');
+    assert.equal(a.labels[a.cards.indexOf(name)],value===null?'無聯盟會籍':({star:{Silver:'星空聯盟銀卡',Gold:'星空聯盟金卡'},sky:{Elite:'天合聯盟 · Elite','Elite Plus':'天合聯盟 · Elite Plus'},one:{Ruby:'寰宇一家 · Ruby',Sapphire:'寰宇一家 · Sapphire',Emerald:'寰宇一家 · Emerald'}}[a.alliance][value]));
+  }
+  for(const name of a.cards.filter(name=>!Object.hasOwn(a.record.tiers,name)))assert.equal(a.labels[a.cards.indexOf(name)],'');
+}
+for(const id of ['JX','AE','B7','HO']){
+ assert.equal(run('tierAlliance(profileById.get('+JSON.stringify(id)+'),"Gold")'),'',id+' cannot inherit an alliance badge merely through a partner or shared programme');
+}
+assert.deepEqual(Array.from(run("tierScheme(profileById.get('BR')).cards.map(c=>tierAlliance(profileById.get('BR'),c.name))")),['無聯盟會籍','星空聯盟銀卡','星空聯盟金卡','星空聯盟金卡']);
+assert.deepEqual(Array.from(run("tierScheme(profileById.get('KE')).cards.map(c=>tierAlliance(profileById.get('KE'),c.name))")),['無聯盟會籍','天合聯盟 · Elite','天合聯盟 · Elite Plus','天合聯盟 · Elite Plus','天合聯盟 · Elite Plus']);
+assert.equal(run("tierAlliance(profileById.get('VN'),'Gold')"),'天合聯盟 · Elite');
+assert.equal(run("tierAlliance(profileById.get('VN'),'Million Miler')"),'天合聯盟 · Elite Plus');
+assert.equal(run("tierAlliance(profileById.get('JL'),'Crystal')"),'寰宇一家 · Ruby');
+assert.match(run("tierAllianceRecord(profileById.get('JL')).note"),/JGC Crystal/);
+assert.equal(run("tierAlliance(profileById.get('RJ'),'Gold Sparrow')"),'寰宇一家 · Sapphire');
+console.log('PASS alliance status mapping for '+tierAudit.length+' active profiles');
+
 const rules = Array.from(run('earningRules'));
 const operators = new Set(rules.map(r => r.fly));
 const programs = new Set(rules.map(r => r.to));

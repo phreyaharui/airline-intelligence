@@ -1275,6 +1275,7 @@ body:has(#comparison[open]){overflow:hidden}
 .tierSet .tierName,.tierSet.count4 .tierName{padding:0;font-size:clamp(.88rem,9cqi,1.13rem);line-height:1.2;text-wrap:balance;overflow-wrap:anywhere}
 .tierSet .tierName.caps,.tierSet.count4 .caps{font-size:clamp(.79rem,8.3cqi,1rem);letter-spacing:.018em}
 .tierAlliance{font-size:clamp(.67rem,6.5cqi,.79rem);line-height:1.35;color:var(--tierText);opacity:.94;text-wrap:balance;overflow-wrap:anywhere;font-weight:620}
+.tierAllianceNone{font-weight:500;opacity:.88}
 .tierDisclaimer{color:#536b85;font-size:.81rem;line-height:1.55;margin:11px 0 0}
 .tierSet .tier{min-height:116px;align-items:flex-end}
 @media(min-width:661px){

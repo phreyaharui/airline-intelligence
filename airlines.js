@@ -288,7 +288,7 @@ const airlines = [
     "program": {
       "name": "皇家風蘭 Royal Orchid Plus",
       "type": "自有",
-      "tiers": "Basic → Silver → Gold → Platinum",
+      "tiers": "Silk → Silver → Gold → Platinum",
       "qual": "銀卡需 12 個月 10,000 或 24 個月 15,000 有效哩程。金卡需 12 個月 50,000 或 24 個月 80,000 哩，另有 12 個月 40 個指定國際航段的途徑。",
       "earn": "泰航與星空聯盟合格付費航班可累積有效哩程。獎勵哩程可換酬賓機票。",
       "extra": "促銷、非飛行夥伴贈哩不計升等。升白金需連續兩個 12 個月期間，每期在泰航頭等或商務艙累積 80,000 合格哩程。",
@@ -814,13 +814,14 @@ const airlines = [
     "program": {
       "name": "Lotusmiles 蓮花會員",
       "type": "自有",
-      "tiers": "入會 → Silver → Titanium → Gold → Platinum",
+      "tiers": "入會 → Silver → Titanium → Gold → Platinum → Million Miler",
       "qual": "銀卡需至少 1 個合格哩程。2026 年 7 月起，12 個月內升 Titanium、Gold、Platinum 分別為 15,000、30,000、50,000 定級哩程，或 20、30、50 個定級航段。",
       "earn": "越航與適用的合作航空可累積獎勵哩程，用於兌換機票、升艙。",
-      "extra": "定級航段要符合訂位艙等規定。另設 Million Miler，依長期飛行紀錄認定。",
+      "extra": "定級航段要符合訂位艙等規定。Million Miler 為長期累積資格，非年度升級門檻。",
       "links": [
         "https://enews.vietnamairlines.com/2026/01/lotusmiles-regulations-update-2026/",
-        "https://www.vietnamairlines.com/tw/zh-tw/lotusmiles/member-benefits/tier-benefits-eligibility"
+        "https://www.vietnamairlines.com/tw/zh-tw/lotusmiles/member-benefits/tier-benefits-eligibility",
+        "https://www.vietnamairlines.com/hk/en/lotusmiles/member-benefits/tier-benefits-eligibility/Million-miler"
       ],
       "upgrades": {
         "period": "2026 年 7 月起",
@@ -851,7 +852,13 @@ const airlines = [
           ]
         ],
         "logic": "擇一達成",
-        "note": "Silver 須累積至少 1 個合格哩程。Titanium 以上按 12 個月內的哩程或航段核算。"
+        "note": "Silver 須累積至少 1 個合格哩程。Titanium、Gold、Platinum 按 12 個月內的哩程或航段核算。",
+        "supplement": {
+          "label": "終身會籍",
+          "columns": ["合格飛行哩程"],
+          "rows": [["Million Miler", "1,000,000 哩"]],
+          "note": "限越航班號且越航執飛；國際 Economy Classic 以上、國內 Economy Flex 以上，不含促銷哩程。"
+        }
       }
     }
   },
@@ -4138,7 +4145,7 @@ const airlines = [
     "program": {
       "name": "Asante Rewards",
       "type": "自有",
-      "tiers": "一般 → Silver → Gold → Platinum",
+      "tiers": "Ruby → Silver → Gold → Platinum",
       "qual": "銀、金、白金分別需 20,000、40,000、65,000 Tier Points，或搭乘 15、30、60 個合格航段。",
       "earn": "肯亞航空或適用天合航班可計資格，獎勵點數可換票。",
       "extra": "金卡有指定額外行李待遇，白金卡設專屬服務。應於訂位時選定要累積的會員帳戶。",
@@ -4222,12 +4229,14 @@ const airlines = [
     "program": {
       "name": "SKYPASS",
       "type": "自有",
-      "tiers": "一般 → Morning Calm → Morning Calm Premium → Million Miler",
-      "qual": "Morning Calm 可累積 50,000 合格哩程且含大韓航空至少 30,000 哩，或搭大韓航空累積 80 搭乘點數。",
+      "tiers": "一般 → Morning Calm → Morning Calm Select → Morning Calm Premium → Million Miler",
+      "qual": "Morning Calm 可累積 50,000 合格哩程且含大韓航空至少 30,000 哩，或搭大韓航空累積 80 搭乘點數。Morning Calm 會籍有效期內累積 100,000 合格飛行哩程或 140 大韓搭乘點數可晉升 Select；會籍 2 年，保級條件相同。",
       "earn": "哩程可兌換獎勵機票與升艙。原韓亞 Asiana Club 哩程自 2026 年 12 月 17 日起納入同一帳戶管理。",
-      "extra": "原韓亞哩程另有獨立保留與轉換條款，轉換前請先查官網。Morning Calm 使用指定貴賓室有次數限制。",
+      "extra": "原韓亞哩程另有獨立保留與轉換條款，轉換前請先查官網。Morning Calm 使用指定貴賓室有次數限制；2026/10/28 起新增 Morning Calm Select。",
       "links": [
         "https://oneskypass.koreanair.com/contents/merger?hl=en",
+        "https://www.koreanair.com/contents/skypass/benefits/tier/morning-calm-select?hl=en",
+        "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2609-morning-calm-select-club?hl=en",
         "https://www.koreanair.com/contents/skypass/benefits/tier/morning-calm-premium",
         "https://morningcalm.koreanair.com/media/pages/archive/jan-feb-2026/feafec6cd6-1768377316/morningcalm-2026-1-ol-low-3.pdf#page=71",
         "https://www.koreanair.com/contents/skypass/benefits/tier/million-miler"
@@ -4244,6 +4253,11 @@ const airlines = [
             "或大韓航空 80 點"
           ],
           [
+            "Morning Calm Select",
+            "100,000 哩\nMorning Calm 有效期內",
+            "或大韓航空 140 點"
+          ],
+          [
             "Morning Calm Premium",
             "500,000 哩",
             "—"
@@ -4254,7 +4268,7 @@ const airlines = [
             "—"
           ]
         ],
-        "note": "Morning Calm 可選哩程或搭乘點數。更高兩級的累積哩程可計入符合條件的天合聯盟成員航班。"
+        "note": "Morning Calm 與 Select 可選哩程或搭乘點數。Select 晉級及續卡均須在原會籍有效期間內達標。Select、Premium 及 Million Miler 可計符合條件的大韓及天合聯盟飛行哩程；非天合夥伴、信用卡與促銷哩程不計。搭乘點數限大韓班號合格艙等，韓國國內 1 點、國際 2 點。"
       }
     }
   },

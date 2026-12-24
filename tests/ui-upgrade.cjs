@@ -82,7 +82,7 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
    const evaCards=page.locator('.tierSet[data-card-brand=BR] .tier');
    assert.equal(await evaCards.count(),4);
    if(process.env.ATLAS_SCREENSHOTS&&width!==320)await page.screenshot({path:path.join(process.env.ATLAS_SCREENSHOTS,'card-'+width+'.png')});
-   assert.deepEqual(await evaCards.locator('.tierAlliance').allTextContents(),['星空聯盟金卡','星空聯盟金卡']);
+   assert.deepEqual(await evaCards.locator('.tierAlliance').allTextContents(),['無聯盟會籍','星空聯盟銀卡','星空聯盟金卡','星空聯盟金卡']);
    assert.equal(await evaCards.locator('.tierMotif').count(),4);
    assert.equal(await evaCards.locator('.wing').count(),0);
    const evaMotif=await evaCards.first().locator('.tierMotif').innerHTML();
@@ -95,7 +95,7 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
    assert.equal(await ciCards.count(),4);
    const ciMotif=await ciCards.first().locator('.tierMotif').innerHTML();
    assert.notEqual(ciMotif,evaMotif);
-   assert.deepEqual(await ciCards.locator('.tierAlliance').allTextContents(),['天合聯盟 · Elite','天合聯盟 · Elite Plus','天合聯盟 · Elite Plus']);
+   assert.deepEqual(await ciCards.locator('.tierAlliance').allTextContents(),['無聯盟會籍','天合聯盟 · Elite','天合聯盟 · Elite Plus','天合聯盟 · Elite Plus']);
    await page.goto(base+'?topic=membership&airline=JX');
    const jxCards=page.locator('.tierSet[data-card-brand=JX] .tier');
    assert.equal(await jxCards.count(),4);
@@ -103,6 +103,22 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
    assert.notEqual(jxMotif,ciMotif);
    assert.notEqual(jxMotif,evaMotif);
    assert.equal(await jxCards.locator('.tierAlliance').count(),0);
+   for(const [id,expected] of [
+    ['KE',['無聯盟會籍','天合聯盟 · Elite','天合聯盟 · Elite Plus','天合聯盟 · Elite Plus','天合聯盟 · Elite Plus']],
+    ['VN',['無聯盟會籍','無聯盟會籍','天合聯盟 · Elite','天合聯盟 · Elite','天合聯盟 · Elite Plus','天合聯盟 · Elite Plus']],
+    ['JL',['無聯盟會籍','寰宇一家 · Ruby','寰宇一家 · Sapphire','寰宇一家 · Emerald','寰宇一家 · Emerald']]
+   ]){
+    await page.goto(base+'?topic=membership&airline='+id);
+    const mapped=page.locator('.tierSet[data-card-brand='+id+'] .tierAlliance');
+    assert.deepEqual(await mapped.allTextContents(),expected,id);
+    assert.ok(await page.locator('#detail').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+    if(id==='KE'){
+     assert.match(await page.locator('.tierSet[data-card-brand=KE]').innerText(),/Morning Calm Select/);
+     await page.click('.tierSet[data-card-brand=KE] .tier[data-grade="2"]');
+     assert.equal(await page.locator('.tierSet[data-card-brand=KE] .tier[data-grade="2"]').getAttribute('aria-pressed'),'true');
+    }
+    if(id==='JL')assert.match(await page.locator('.allianceTierNote').innerText(),/JGC Crystal/);
+   }
    if(width===1366){
     const arts=await page.evaluate(()=>directoryBrands.filter(a=>a.program?.tiers?.includes('→')&&!introOnly(a)).map(a=>({id:a.id,art:tierArt(a),colors:tierScheme(a).cards.map(c=>c.tone)})));
     assert.equal(new Set(arts.map(a=>a.art)).size,arts.length,'distinct membership illustrations across carriers');

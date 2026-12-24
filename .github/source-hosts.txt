@@ -51,6 +51,8 @@ donmueang.airportthai.co.th
 dubaipoints.ae
 easternmiles.ceair.com
 eb.ceair.com
+ecactivity.ceair.com
+ecresource.ceair.com
 en.about.aegeanair.com
 en.aegeanair.com
 en.dragonpass.com.cn
@@ -66,6 +68,7 @@ faq.starflyer.jp
 ffp.airchina.com.cn
 ffp.hnair.com
 ffp.xiamenair.com
+ffpmobile.srilankan.com
 files.jetstar.com
 files.jinair.com
 finance.sina.com.cn
@@ -153,17 +156,20 @@ oneskypass.koreanair.com
 pages.c-ctrip.com
 philippineairlines.statusmatch.com
 plus.trinityairways.com
+portal.staralliance.com
 premium.unionpayintl.com
 press.brusselsairlines.com
 press.jal.co.jp
 pro.delta.com
 publish-p133109-e1368204.adobeaemcloud.com
+rjprod-cd.rj.com
 ru.airchina.com
 s3.ap-southeast-1.amazonaws.com
 saga-ab.jp
 saleslink.aa.com
 salonesvip.cl
 saudiarabiaairports.com
+sawasdee.thaiairways.com
 selfservice.ceair.com
 seo.vietjetair.com
 serviceapp.sichuanair.com
@@ -497,6 +503,7 @@ www1.vietjetair.com
 wwws.airfrance.ca
 wwws.airfrance.fr
 wwws.airfrance.us
+x.com
 yulsatisfaction.admtl.com
 zeimage.eastarjet.com
 zestatic.eastarjet.com
