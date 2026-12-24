@@ -223,6 +223,16 @@ function buildLoungeSections(a){
    primary.sources=first.links.map(i=>loungeGuide.links[i]);
   }
  }
+ if(id==='CX'){
+  const nextRule='搭乘國泰航班可攜兩位同行者；搭乘其他寰宇一家航空公司航班的聯盟禮遇為一位。依國泰自營館會籍條款，符合國泰銷售或執飛、或寰宇一家成員銷售且執飛的合資格航班可攜兩位，仍以館別與同行規定為準。';
+  primary.note+=' '+(localToday<'2027-01-01'?'2027/1/1 起新增鑽石行政卡（Diamond Exec）：':'鑽石行政卡（Diamond Exec）自 2027/1/1 生效：')+nextRule;
+  if(localToday>='2027-01-01'){
+   primary.rows=[...carrierRows,['國泰鑽石行政卡（Diamond Exec）','頭等或商務館，國泰自營館依會籍條款、聯盟館另依聯盟規則','國泰館 2 人；其他聯盟航司館依聯盟資格 1 人']];
+  }
+  primary.sources=[...v.loungeSources,
+    ['2027 鑽石行政卡禮遇 · 國泰','https://www.cathaypacific.com/cx/zh_TW/faqs/cathay-membership-programme/programme-updates-in-2027/diamond-exec/what-are-the-benefits-of-diamond-exec-status.html'],
+    ['2027 國泰會籍條款第 13 節','https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-conditions-of-use-2027-enWW.pdf']];
+ }
  if(id==='MH'){
   primary.scope='吉隆坡自營館與外站指定館';
   setCarrierGroups(primary,[

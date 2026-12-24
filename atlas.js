@@ -359,7 +359,7 @@ function roomCard(r,id){
  const rules=rows?.length?'<table class="guestRows" aria-label="'+esc(r.name)+'入場與攜伴"><thead><tr><th scope="col">'+memberLabel+'</th><th scope="col">攜伴與限制</th></tr></thead><tbody>'+
  rows.map(([label,v])=>'<tr><th scope="row">'+esc(label)+'</th><td>'+esc(v)+'</td></tr>').join('')+'</tbody></table>':
  '<table class="guestRows singleRule" aria-label="'+esc(r.name)+'入場與攜伴"><tbody><tr><th scope="row">入場條件</th><td>'+esc(r.access)+'</td></tr><tr><th scope="row">攜伴</th><td>'+esc(r.guest)+'</td></tr></tbody></table>';
- const note=id==='BR'&&r.kind==='聯盟'&&rows?.length?'':r.note;
+ const note=id==='BR'&&r.kind==='聯盟'&&rows?.length&&r.code!=='ICN'?'':r.note;
  const links=r.links.map(i=>loungeRefs[i]);
  if(network){
   const more=[...network.sources,...(id==='BR'?travel[id].loungeSources.filter(([n])=>n.includes('銀卡')):[])];

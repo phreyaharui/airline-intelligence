@@ -145,7 +145,35 @@ const storageKey='airline-atlas.memory.v1';
    await p.click('#airportContent .stationNotice summary');assert.match(await p.locator('#airportContent .stationNotice').innerText(),/與安檢後 4 樓 Lotus Lounge/);
    assert.equal(await p.locator('#airportContent .roomCard').filter({hasText:'Check-in Lounge'}).count(),0);
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
-   assert.deepEqual(errors,[]);await p.close();console.log('PASS updates, favorites AS/HA, reverse CX/JX/BR, storage isolation, HND and SGN advisories',engine,width);
+   // Shared ICN lounge is a real alliance room; retain SQ's own lounge and BR's own status-specific invitation.
+   await p.goto(base+'?topic=lounge&airline=SQ&airport=ICN');
+   assert.equal(await p.locator('#airportContent .roomCard').count(),2);
+   const starRoom=p.locator('#airportContent .roomCard').filter({hasText:'Star Alliance Lounge'});
+   assert.match(await starRoom.innerText(),/42 號登機門/);await starRoom.locator('.roomAccess summary').click();
+   assert.match(await starRoom.innerText(),/星空聯盟金卡/);assert.match(await starRoom.innerText(),/國際線商務艙/);
+   await p.goto(base+'?topic=lounge&airline=BR&airport=ICN');
+   await p.click('#airportContent .roomAccess summary');assert.match(await p.locator('#airportContent .roomCard').innerText(),/長榮鑽石卡/);
+   await p.goto(base+'?topic=lounge&airline=MH&airport=KUL');
+   assert.equal(await p.locator('#airportContent .roomCard').count(),3);
+   for(const room of await p.locator('#airportContent .roomCard').all()){
+    await room.locator('.roomAccess summary').click();
+    const txt=await room.innerText();assert.match(txt,/2026\/1\/1 起限本人，不可攜伴/);assert.match(txt,/同班機、同日/);assert.match(txt,/未滿 2 歲/);
+   }
+   await p.goto(base+'?topic=lounge&airline=CX&airport=NRT');
+   assert.equal(await p.locator('#airportContent .roomCard').count(),2);
+   assert.match(await p.locator('#airportContent .roomCard').filter({hasText:'日本航空櫻花貴賓室'}).innerText(),/3 樓/);
+   assert.match(await p.locator('#airportContent .roomCard').filter({hasText:'日本航空頭等貴賓室'}).innerText(),/4 樓/);
+   await p.click('#airportContent .stationNotice summary');assert.match(await p.locator('#airportContent .stationNotice').innerText(),/預計 2027 年重開/);
+   await p.goto(base+'?topic=lounge&airline=CX&airport=HKG');
+   await p.click('#airportContent .stationNotice summary');assert.match(await p.locator('#airportContent .stationNotice').innerText(),/2027\/1\/1 起新增鑽石行政卡/);
+   await p.goto(base+'?topic=lounge&airline=SQ&airport=SIN');
+   await p.click('#airportContent .stationNotice summary');assert.match(await p.locator('#airportContent .stationNotice').innerText(),/葡文官網則稱暫停開放/);
+   await p.clock.setFixedTime(new Date('2026-12-31T16:00:00Z'));
+   await p.goto(base+'?topic=lounge&airline=CX&airport=HKG');
+   assert.match(await p.locator('#airportContent .stationNotice summary').innerText(),/鑽石行政卡新制/);
+   await p.click('#airportContent .stationNotice summary');assert.match(await p.locator('#airportContent .stationNotice').innerText(),/聯盟禮遇為一位/);
+   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+   assert.deepEqual(errors,[]);await p.close();console.log('PASS updates, favorites AS/HA, reverse CX/JX/BR, storage isolation, HND, SGN, ICN, KUL, NRT, SIN and dated HKG advisories',engine,width);
   }
   const blocked=await pageFor(390,true);const errors=[];blocked.on('pageerror',e=>errors.push(e.message));
   await blocked.goto(base+'?topic=brand&airline=BR');await blocked.click('[data-favorite=BR]');assert.equal(await blocked.locator('[data-favorite=BR]').getAttribute('aria-pressed'),'true');

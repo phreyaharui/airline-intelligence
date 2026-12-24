@@ -38,5 +38,196 @@
       "https://www.jal.co.jp/jp/en/dom/service/lounge/okj/"
     ],
     "hash": "29ea18b6300da2660dbab0e8ca75228537152efa4a543f8d2f69312747ffff1f"
+  },
+  "AC": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "sources": [
+      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+    ],
+    "hash": "602db6798f5b57b9cb52e5f2774ce98d22f275de3a33a74d5c607284652a69ca"
+  },
+  "CA": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "sources": [
+      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+    ],
+    "hash": "d358efdfd1ad962af1fa93f2fb3b53954527b8cc32f590eb09a52a8adec86f80"
+  },
+  "AI": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "sources": [
+      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+    ],
+    "hash": "f3e88a3f57be1d297c755f893189c6dc6065854a98752259a1ea438d56c067b0"
+  },
+  "BR": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "sources": [
+      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+    ],
+    "hash": "3d78fcb3ee569bfd4c03b0e795ba3756513653c6a36cca4ee6660dbd7e604d2a"
+  },
+  "ET": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "sources": [
+      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+    ],
+    "hash": "6e40c24d228e70c7870474ed3d0544e78e4ba68dea07b16a97274c10a0e7fcf3"
+  },
+  "LH": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "sources": [
+      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+    ],
+    "hash": "cc9add8c3dcf98ed54333420c4e67de6e5b97755ea72f9ee418b20d9b64bd57a"
+  },
+  "LO": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "sources": [
+      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+    ],
+    "hash": "d3b8183798e44aeb8ff8c8432fd4e502bbe5d23981c6611a35fd88a732bd40a3"
+  },
+  "LX": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "sources": [
+      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+    ],
+    "hash": "68fd19a8d6e2fa2133cb45b876fe89f8edd7bbaa84fd3338880a00104642025e"
+  },
+  "SQ": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。 樟宜 T2 商務與金卡館整修，金卡館各語系頁面營運資訊有出入。",
+    "sources": [
+      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+    ],
+    "hash": "c5f0e1694daa29d91b421aef6d594b44e5ec43b3960e2aff0e748c972c0c2261"
+  },
+  "ZH": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "sources": [
+      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+    ],
+    "hash": "4c2e0445751597d14d76ee3a71ade4bf8de868152b5344f255b1551f89e7f373"
+  },
+  "TG": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "sources": [
+      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+    ],
+    "hash": "946efc35d4e836ce11a6757c15f21d8492f3feadec99529cb44a7861059efbde"
+  },
+  "TK": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "sources": [
+      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+    ],
+    "hash": "0c01e3743f117df0d1e8486a73e84d1d496921f40101096b984bebffd227443f"
+  },
+  "UA": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "sources": [
+      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+    ],
+    "hash": "86e87f2809addd881d53cfca7d78cb030df65bf1bcd9c7fea0570219374b36c7"
+  },
+  "MH": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "吉隆坡三館主白金卡、金卡及提名白金卡攜伴資格已覆核，其他外站未重新逐館覆核。",
+    "sources": [
+      "https://enrich.malaysiaairlines.com/EnrichUpdates2026.html",
+      "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html",
+      "https://www.malaysiaairlines.com/tw/zh_tw/experience/lounge.html"
+    ],
+    "hash": "45539def9879149108a21f3631e36e3ef276fa3c693f955ce37131a54e8d0185"
+  },
+  "CX": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "香港寰宇堂商務館與成田替代館查證，新會籍 2027/1/1 生效；其他站及新制各站映射未全面覆核。",
+    "sources": [
+      "https://news.cathaypacific.com/cathay-pacific-unveils-aria-studio-redefining-the-customer-experience-as-part-of-its-continued-investment-in-the-future-vajmi8",
+      "https://www.cathaypacific.com/cx/zh_TW/destinations/lounges/tokyo-nrt/japan-airlines-sakura-lounge.html",
+      "https://www.cathaypacific.com/cx/zh_TW/destinations/lounges/tokyo-nrt/japan-airlines-first-class-lounge.html"
+    ],
+    "hash": "fa30a698f34b2acc223b90da072253ca228abb4abfbb3c536c49f57379ef8da6"
+  },
+  "CX.HKG": {
+    "state": "done",
+    "date": "2026-12-24",
+    "due": "2027-01-04",
+    "note": "寰宇堂商務館仍閉館，預計 2027 年重開；新會籍 1/1 起生效，實際館別限制仍須確認。",
+    "sources": [
+      "https://www.cathaypacific.com/cx/en_IN/destinations/lounges/hong-kong-hkg/the-wing.html",
+      "https://news.cathaypacific.com/cathay-pacific-unveils-aria-studio-redefining-the-customer-experience-as-part-of-its-continued-investment-in-the-future-vajmi8",
+      "https://www.cathaypacific.com/cx/zh_TW/faqs/cathay-membership-programme/programme-updates-in-2027/diamond-exec/what-are-the-benefits-of-diamond-exec-status.html",
+      "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-conditions-of-use-2027-enWW.pdf"
+    ],
+    "hash": "a6fbbdb6561805de1dd997e2dd1023bc8ebbbd3a4d19d2ae369151e3c9b98e02"
+  },
+  "CX.NRT": {
+    "state": "done",
+    "date": "2026-12-24",
+    "due": "2027-01-04",
+    "note": "國泰自營館依最新公告仍整修，2027 年計畫重開；兩個日航替代館的時間、樓層、資格已校對。",
+    "sources": [
+      "https://www.cathaypacific.com/cx/zh_TW/destinations/lounges/tokyo-nrt/cathay-pacific-lounge.html",
+      "https://news.cathaypacific.com/cathay-pacific-unveils-aria-studio-redefining-the-customer-experience-as-part-of-its-continued-investment-in-the-future-vajmi8",
+      "https://www.cathaypacific.com/cx/zh_TW/destinations/lounges/tokyo-nrt/japan-airlines-first-class-lounge.html",
+      "https://www.cathaypacific.com/cx/zh_TW/destinations/lounges/tokyo-nrt/japan-airlines-sakura-lounge.html"
+    ],
+    "hash": "f72a78de2d99b5fafca205d3674751fa0a2f15c12942f74093fc799bcd3247f5"
+  },
+  "SQ.SIN": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-04",
+    "note": "T2 金卡館英文頁與葡文頁有出入，未確認實際每日營運；商務館預計 2027 年中全面開放。",
+    "sources": [
+      "https://silverkris.singaporeair.com/exclusives/journey-with-sia/singapore-airlines/singapore-airlines-in-2026-new-routes-better-lounges-and-more/",
+      "https://www.singaporeair.com/en_UK/sg/flying-withus/before-the-flight/lounges/krisflyergold/",
+      "https://www.singaporeair.com/pt_BR/br/flying-withus/before-the-flight/lounges/krisflyergold/",
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/singapore-airlines-lounges.html"
+    ],
+    "hash": "bae031d7ff3bcd5ba8129c50e12071afbb8e544542d4cd061b767fbc5178b12b"
   }
 }
