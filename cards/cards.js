@@ -212,7 +212,7 @@ function isAmexWord(word){
     ||amexIds.some(id=>[accessPlans[id].label,...accessPlans[id].aliases.split(' ')].map(simplify).includes(word));
 }
 function roomWords(query){
-  return query.trim().replace(/priority\s+pass/ig,'PriorityPass').replace(/(centurion|百夫長)\s+卡/ig,'$1卡').replace(/side[\s-]+car/ig,'Sidecar').split(/\s+/).filter(Boolean).map(simplify);
+  return query.trim().replace(/\blounge\s+us\b/ig,'LoungeUs').replace(/priority\s+pass/ig,'PriorityPass').replace(/(centurion|百夫長)\s+卡/ig,'$1卡').replace(/side[\s-]+car/ig,'Sidecar').split(/\s+/).filter(Boolean).map(simplify);
 }
 function roomMatches(guide,room,words,id){
   const common=[room.code,...guide.airports[room.code],room.terminal,room.name,room.place||'',room.features||'',room.note||''];

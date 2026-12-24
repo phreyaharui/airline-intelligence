@@ -1232,7 +1232,7 @@ const cardLoungeGuide = {
     ]
   },
   links: {
-    "hnd.ppPremium": "https://www.prioritypass.com/zh-Hant-TW/lounges/japan/haneda/hnd20-power-lounge-premium",
+    "hnd.ppPremium": "https://www.prioritypass.com/en-GB/lounges/japan/haneda/hnd20-power-lounge-premium",
     "hnd.ppNodoka": "https://www.prioritypass.com/zh-Hant-TW/lounges/japan/haneda/hnd22-airport-cafe-lounge-nodoka",
     "hnd.nodokaOps": "https://aprecio.jp/hanedanodoka/",
     "ax.jade": "https://www.plazapremiumlounge.com/en-uk/find/china-regions/taiwan/taipei/taiwan-taoyuan-international-airport/international-departures-terminal-one-zone-c",
@@ -4409,7 +4409,7 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "hnd.ppPremium",
-          "rule": "最多停留 3 小時。PP 最多攜伴 2 位（視容量），費用依所持方案；幼兒條件請以會員當日顯示確認。"
+          "rule": "最多停留 3 小時。PP 最多攜伴 2 位（視容量），費用依所持方案；PP 英文館頁註明未滿 4 歲免費；其餘同行孩童依成人費計，仍按會員當日條件。"
         }
       },
       "departureZones": [

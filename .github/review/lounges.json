@@ -3,13 +3,13 @@
     "state": "done",
     "date": "2026-12-24",
     "due": "2027-01-04",
-    "note": "確認北翼 10/8 重開、南翼整修及收費櫻花館暫停；2027 重新核對營業時間。",
+    "note": "確認北翼 10/8 重開、南翼整修及收費櫻花館暫停；券或扣哩可能因擁擠暫停，該類入場者不具替代券資格，2027 重新核對營業時間。",
     "sources": [
       "https://www.jal.co.jp/jp/en/dom/service/lounge/hnd-renovation/",
       "https://press.jal.co.jp/en/release/202610/009751.html",
       "https://www.jal.co.jp/jp/en/info/2020/dom/200420/"
     ],
-    "hash": "6ae7964c04e9376b018202b38608dff3179817b9a7a50aebdce0fae061260935"
+    "hash": "c54aa24e4a411fe335dac9792b8f982529eb9399609e9962cc5e2bab968a2633"
   },
   "VN.SGN": {
     "state": "done",
@@ -37,6 +37,6 @@
       "https://www.jal.co.jp/jp/en/dom/service/lounge/hij/",
       "https://www.jal.co.jp/jp/en/dom/service/lounge/okj/"
     ],
-    "hash": "5c9646f1910251a8b0f2b63bc5d41a43b502a00ab7221fe4fcebfffeefb4db7a"
+    "hash": "29ea18b6300da2660dbab0e8ca75228537152efa4a543f8d2f69312747ffff1f"
   }
 }
