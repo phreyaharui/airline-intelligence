@@ -162,6 +162,7 @@ press.brusselsairlines.com
 press.jal.co.jp
 pro.delta.com
 publish-p133109-e1368204.adobeaemcloud.com
+rescms.xiamenair.cn
 rjprod-cd.rj.com
 ru.airchina.com
 s3.ap-southeast-1.amazonaws.com

@@ -90,12 +90,37 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
    await page.click('.tierSet .tier[data-grade="2"]');
    assert.equal(await evaCards.nth(2).getAttribute('aria-pressed'),'true');
    assert.ok(await page.locator('[data-upgrade-grade="2"][aria-current=true]').isVisible());
+   const alliancePanel=page.locator('#allianceBenefitsContent');
+   assert.match(await alliancePanel.innerText(),/星空聯盟金卡[\s\S]*20 kg[\s\S]*Gold Track/);
+   assert.equal(await alliancePanel.locator('dt').count(),6);
+   assert.ok(await alliancePanel.evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+   await page.click('.tierSet .tier[data-grade="1"]');
+   assert.match(await alliancePanel.innerText(),/星空聯盟銀卡[\s\S]*無聯盟共通額外額度/);
+   await page.click('.tierSet .tier[data-grade="0"]');
+   assert.match(await alliancePanel.innerText(),/無聯盟會籍[\s\S]*沒有聯盟共通會籍禮遇/);
+   assert.equal(await alliancePanel.locator('dt').count(),0);
+
    await page.goto(base+'?topic=membership&airline=CI');
    const ciCards=page.locator('.tierSet[data-card-brand=CI] .tier');
    assert.equal(await ciCards.count(),4);
    const ciMotif=await ciCards.first().locator('.tierMotif').innerHTML();
    assert.notEqual(ciMotif,evaMotif);
    assert.deepEqual(await ciCards.locator('.tierAlliance').allTextContents(),['無聯盟會籍','天合聯盟 · Elite','天合聯盟 · Elite Plus','天合聯盟 · Elite Plus']);
+   await ciCards.nth(1).click();assert.match(await alliancePanel.innerText(),/Elite[\s\S]*10 kg/);
+   await ciCards.nth(2).click();assert.match(await alliancePanel.innerText(),/Elite Plus[\s\S]*20 kg[\s\S]*24 小時/);
+   assert.ok(await alliancePanel.evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+   await page.goto(base+'?topic=membership&airline=CX');
+   const cxCards=page.locator('.tierSet[data-card-brand=CX] .tier');
+   await cxCards.filter({has:page.locator('.tierAlliance',{hasText:'Ruby'})}).first().click();
+   assert.match(await alliancePanel.innerText(),/Ruby[\s\S]*無共通優先登機/);
+   await cxCards.filter({has:page.locator('.tierAlliance',{hasText:'Sapphire'})}).first().click();
+   assert.match(await alliancePanel.innerText(),/Sapphire[\s\S]*15 kg[\s\S]*會員號碼/);
+   await cxCards.filter({has:page.locator('.tierAlliance',{hasText:'Emerald'})}).first().click();
+   assert.match(await alliancePanel.innerText(),/Emerald[\s\S]*20 kg[\s\S]*會員號碼/);
+   assert.ok(await alliancePanel.evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+   assert.ok(await page.locator('#detail').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+   if(process.env.ATLAS_SCREENSHOTS)await alliancePanel.screenshot({path:path.join(process.env.ATLAS_SCREENSHOTS,'alliance-benefits-'+width+'.png')});
+
    await page.goto(base+'?topic=membership&airline=JX');
    const jxCards=page.locator('.tierSet[data-card-brand=JX] .tier');
    assert.equal(await jxCards.count(),4);
@@ -103,6 +128,7 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
    assert.notEqual(jxMotif,ciMotif);
    assert.notEqual(jxMotif,evaMotif);
    assert.equal(await jxCards.locator('.tierAlliance').count(),0);
+   assert.equal(await page.locator('.allianceBenefits').count(),0);
    for(const [id,expected] of [
     ['KE',['無聯盟會籍','天合聯盟 · Elite','天合聯盟 · Elite Plus','天合聯盟 · Elite Plus','天合聯盟 · Elite Plus']],
     ['VN',['無聯盟會籍','無聯盟會籍','天合聯盟 · Elite','天合聯盟 · Elite','天合聯盟 · Elite Plus','天合聯盟 · Elite Plus']],

@@ -2510,6 +2510,67 @@ function tierAlliance(a,name){
  const grade=r.tiers[name];
  return grade===null?'無聯盟會籍':(allianceStatusLabels[a.alliance]?.[grade]||'');
 }
+// Common alliance entitlements are separate from the carrier's own benefits.
+// Only an explicit, verified status mapping grants a common-status row.
+const allianceBenefitPolicies={
+ star:{
+  sources:[
+   ['星空聯盟銀卡／金卡禮遇 · Miles & More','https://www.miles-and-more.com/ch/en/program/status-benefits/star-alliance-silver-gold.html'],
+   ['星盟金卡攜伴規定 · 加拿大航空','https://www.aircanada.com/us/en/ado/home/aeroplan/news/star-alliance-lounges.html'],
+   ['星盟會籍權益 · 新加坡航空','https://www.singaporeair.com/en_UK/id/plan-travel/partner-airlines/star-alliance/']
+  ],
+  scope:'適用合格星空聯盟航班；機場、票種及承運航空例外仍須核對。優先候補及現場候位不適用星盟酬賓機票；部分美國境內貴賓室對本國會員有限制。',
+  tiers:{
+   Silver:['無此聯盟會籍的貴賓室權益','無聯盟共通優先報到／登機','無聯盟共通額外額度','無聯盟共通優先行李','優先訂位候補、機場現場候位（依法規及航司規定）','無聯盟共通快速通關'],
+   Gold:['指定星盟金卡貴賓室，1 位同班機同行者','優先報到、優先登機','計重 +20 kg；計件 +1 件（限合格票種）','優先行李處理','優先訂位候補、機場現場候位（依法規及航司規定）','指定機場 Gold Track 快速通關']
+  }
+ },
+ sky:{
+  sources:[
+   ['天合聯盟共同禮遇 · 華航','https://www.china-airlines.com/us/en/member/planning/partners'],
+   ['天合聯盟共同禮遇 · 大韓航空','https://www.koreanair.com/contents/skypass/benefits/skyteam-benefits?hl=en'],
+   ['天合聯盟行李與候補條款 · 廈航會員手冊','https://rescms.xiamenair.cn/cmsresource/upload/files/2026/11/Egret_Miles_Membership_Guide_-November_27%2C_2026.pdf#page=32'],
+   ['2025/4/1 貴賓室新制 · 越航','https://enews.vietnamairlines.com/2025/03/changes-to-skyteam-lounge-access-policy/']
+  ],
+  scope:'合格天合聯盟成員銷售且執飛的航班；部分國內線、特殊票種、選位及機場服務有限制。貴賓室從 2025/4/1 起攜伴限同班機，國內線只限指定館；部分出發館限起飛前 3 小時，當日或 24 小時內合格轉機另依規定；特定達美／法荷航會籍或票種另有限制。',
+  tiers:{
+   Elite:['無此聯盟會籍的貴賓室權益','優先報到、優先登機','計重 +10 kg；計件 +1 件（航司及航線例外）','無聯盟共通優先行李','優先訂位候補、機場候位、指定座位（依航司及航線）','無聯盟共通快速通關'],
+   'Elite Plus':['合格國際線／銜接航班，或指定國內線館；1 位同班機同行者','優先報到、優先登機（SkyPriority）','計重 +20 kg；計件 +1 件（航司及航線例外）','優先行李處理','優先候補、機場候位、指定座位；合格全價經濟艙提前至少 24 小時保證訂位（限指定航線等條件）','提供 SkyPriority 的機場／服務點，依各站規定']
+  }
+ },
+ one:{
+  sources:[
+   ['寰宇一家 Ruby／Sapphire／Emerald 禮遇','https://www.oneworld.com/travel-benefits'],
+   ['寰宇一家貴賓室入場條款','https://www.oneworld.com/airport-lounges'],
+   ['會員號碼與貴賓室入場提醒 · 美國航空','https://www.aa.com/pubcontent/en_US/aadvantage-program/aadvantage-program-updates.html']
+  ],
+  scope:'適用寰宇一家成員銷售且執飛的合格航班。'+worldStatusBookingNote+'英航 Hand Baggage Only／Basic 票不適用聯盟額外行李；英航執飛航班目前不提供聯盟優先行李。美航、Atmos 會員部分北美行程及特定館另有限制。',
+  tiers:{
+   Ruby:['無此聯盟會籍的貴賓室權益','商務艙優先報到；無共通優先登機','無聯盟共通額外額度','無聯盟共通優先行李','優先訂位候補、機場候位、指定座位（依航司）','無聯盟共通快速通關'],
+   Sapphire:['指定商務艙／會員貴賓室，1 位合格聯盟航班同行者；澳航國內商務館除外','商務艙優先報到、優先登機','計重：經濟艙 +15 kg；含國際段計件：+1 件（每件最多 23 kg、總計最多 2 件）；純國內計件無原票額度時保證 1 件 23 kg','優先行李處理（英航除外）','優先訂位候補、機場候位、指定座位（依航司）','無聯盟共通快速通關'],
+   Emerald:['指定頭等艙／商務艙／會員貴賓室，1 位合格聯盟航班同行者','頭等艙優先報到、優先登機','計重 +20 kg；計件 +1 件','優先行李處理（英航除外）','優先訂位候補、機場候位、指定座位（依航司）','指定機場快速安檢／優先通道']
+  }
+ }
+};
+const allianceBenefitFields=['貴賓室與攜伴','報到與登機','額外託運行李','優先行李處理','候補、選位及訂位','快速通關'];
+function allianceBenefitsContent(a,name){
+ const record=tierAllianceRecord(a),policy=allianceBenefitPolicies[a.alliance];
+ if(!record||!policy)return '';
+ const known=Object.hasOwn(record.tiers,name);
+ const grade=known?record.tiers[name]:undefined;
+ const label=tierAlliance(a,name)||'未確認聯盟對標';
+ const head='<div class="allianceBenefitsHead"><strong>'+esc(name)+'</strong><span>'+esc(label)+'</span></div>';
+ if(grade===null||!known)return head+'<p class="allianceBenefitEmpty">'+(known?'此卡級沒有聯盟共通會籍禮遇；自家航空、艙等或其他入場資格另依規則。':'尚未確認此卡級的聯盟對標，不能據此認定有或沒有聯盟禮遇。')+'</p>';
+ const rows=policy.tiers[grade];
+ if(!rows)return head;
+ return head+'<dl class="allianceBenefitGrid">'+rows.map((value,index)=>'<div><dt>'+esc(allianceBenefitFields[index])+'</dt><dd>'+esc(value)+'</dd></div>').join('')+'</dl>'+
+  '<p class="allianceBenefitScope">'+esc(policy.scope)+'</p>'+travelLinks(policy.sources);
+}
+function allianceBenefits(a,scheme){
+ if(!tierAllianceRecord(a)||!scheme.cards.length)return '';
+ const selected=scheme.cards[requestedGrade(scheme)]||scheme.cards[1]||scheme.cards[0];
+ return '<section class="allianceBenefits" aria-labelledby="allianceBenefitsTitle"><h4 id="allianceBenefitsTitle">聯盟會籍禮遇</h4><p class="allianceBenefitIntro">依所選卡級顯示聯盟共通禮遇，非航空公司自家專屬權益。</p><div id="allianceBenefitsContent" aria-live="polite" aria-atomic="true">'+allianceBenefitsContent(a,selected.name)+'</div></section>';
+}
 function membershipViews(){
  const tab=(key,label)=>'<button type="button" data-memberview="'+key+'" aria-pressed="'+(memberView===key)+'">'+label+'</button>';
  return topicControls('<div class="bagSwitch memberSwitch" role="group" aria-label="會員制度顯示方式">'+
@@ -2562,12 +2623,12 @@ function membershipLevels(a,scheme){
   const marks=cards.map((_,idx)=>'<i'+(idx<=i?' class="filled"':'')+'></i>').join('');
   const label=a.id==='IT'?name.split(' ').map(esc).join('<br>'):esc(name);
   const allianceLabel=tierAlliance(a,name);
-  return '<li><button type="button" class="tier '+tone+'" data-grade="'+i+'" aria-pressed="'+(i===1)+'" aria-controls="upgradeLine">'+
+  return '<li><button type="button" class="tier '+tone+'" data-grade="'+i+'" aria-pressed="'+(i===1)+'" aria-controls="upgradeLine'+(tierAllianceRecord(a)?' allianceBenefitsContent':'')+'">'+
    tierArt(a)+'<span class="tierBrandCode" aria-hidden="true">'+esc(a.id)+'</span><span class="tierMarks" aria-hidden="true">'+marks+'</span>'+
    '<span class="tierText"><span class="tierName'+(a.id==='JX'?' caps':'')+'">'+label+'</span>'+
    (allianceLabel?'<span class="tierAlliance'+(allianceLabel==='無聯盟會籍'?' tierAllianceNone':'')+'">'+esc(allianceLabel)+'</span>':'')+'</span></button></li>';
  });
- return '<section class="levelSection"><div class="levelHeading"><h4>會員級別</h4><span>點選卡片，標示升等條件與行李額度</span></div>'+
+ return '<section class="levelSection"><div class="levelHeading"><h4>會員級別</h4><span>點選卡片，查看升等、聯盟禮遇與行李額度</span></div>'+
   '<ol role="list" class="tierSet count'+cards.length+'" data-card-brand="'+esc(a.id)+'" aria-label="會員級別，由低至高">'+items.join('')+'</ol>'+
   '<div id="upgradeLine"><div class="entryStatus" hidden><b>'+esc(cards[0].name)+'</b>　'+
    (a.id==='SA'?'需 3 筆合格的基礎哩程交易。':'此為入門會籍。')+'</div>'+upgradeTable(a,scheme,true)+'</div>'+
@@ -2584,7 +2645,7 @@ function membership(a,remark,sharedCount){
  const details=(heading,content)=>'<section class="memberNote"><h4>'+heading+'</h4><p>'+esc(content)+'</p></section>';
  const shared=sharedCount>1?'<button type="button" class="related">查看同一計畫的 '+sharedCount+' 筆資料</button>':'';
  return '<article class="loyalty"><div class="program"><h3>'+esc(p.name)+'</h3><small>'+esc(kind)+'</small></div>'+
-  creditDetails(a,creditMode())+membershipLevels(a,scheme)+memberBagDetails(a)+memberAccess(a)+
+  creditDetails(a,creditMode())+membershipLevels(a,scheme)+allianceBenefits(a,scheme)+memberBagDetails(a)+memberAccess(a)+
   (scheme.cards.length?'':'<details class="qualificationDetail"><summary>帳戶與使用條件'+icon('down')+'</summary><p>'+esc(p.qual)+'</p></details>')+
   details('累積與使用',p.earn)+awardLinks(a)+details('搭機提醒',remark)+shared+'</article>'+refs(p.links,'會員制度來源')+(tierAllianceRecord(a)?.sources?.length?refs(tierAllianceRecord(a).sources,'聯盟會籍對標來源'):'');
 }
@@ -2705,6 +2766,9 @@ function openAirline(id,place=''){
  function selectGrade(button){
   for(const other of levelButtons)other.setAttribute('aria-pressed',String(button===other));
   $('#upgradeLine .entryStatus').hidden=button.dataset.grade!=='0';
+  const benefits=dlg.querySelector('#allianceBenefitsContent');
+  const selectedCard=tierScheme(a).cards[Number(button.dataset.grade)];
+  if(benefits&&selectedCard)benefits.innerHTML=allianceBenefitsContent(a,selectedCard.name);
   for(const node of dlg.querySelectorAll('[data-upgrade-grade],[data-bag-grade]')){
    if((node.dataset.upgradeGrade??node.dataset.bagGrade)===button.dataset.grade)node.setAttribute('aria-current','true');
    else node.removeAttribute('aria-current');
@@ -2731,7 +2795,7 @@ dlg.addEventListener('click',ev=>{
  syncLoungeLink();
  dlg.scrollTop=0
 });
-$('#help').onclick=()=>popup('<h2 id="modalTitle">圖鑑使用說明 · 1.0</h2><p class="lead">目前收錄 '+directoryBrands.length+' 筆現役航空公司與營運品牌，另有 '+archivedBrands.length+' 筆停航與歷史資料。收錄筆數會隨查詢主題改變。</p><article><p>出發前請用票面航線、訂位艙等和實際承運航空公司核對最新規定。</p><h3>分類和計數</h3><p>四個主題都依聯盟與航空類型分類，預設收合。點分類標題即可展開。「名單速覽」可左右滑動，點航空公司就能查看目前主題的資料。點右側「全部」可查看該分類的完整名單。搜尋或選擇國家時會自動展開符合的分類。圖鑑選列國際客運航空與各國主要區域航空。單純接駁或只服務少數地方的業者不另列品牌。查詢 KLM Cityhopper、QantasLink 或日本空中通勤，可在所屬航空公司的「基本資料」確認承運關係。</p><p>「簡介」品牌不另列完整會員制度，仍可查行李與貴賓室。機票行李依代表航線或票種列示，會員行李只列已整理卡級額度的品牌。標示「機場另購」的貴賓室須另付費，其他館別依當班入場資格辦理。寰宇一家將阿拉斯加與夏威夷航空合列為一個成員，圖鑑分列兩個品牌。</p><h3>機尾與標誌</h3><p>已有圖源的品牌以尾翼圖顯示代表塗裝，其餘在速覽列顯示代碼，展開分類後使用分類圖示。不同年代、機型和彩繪機可能有別。點開「基本資料」可查看辨識特徵與圖源。各品牌標誌僅供辨識，權利歸原權利人所有。圖鑑與航空公司無隸屬或贊助關係。 <a href="marks/credits.html" target="_blank" rel="noopener noreferrer">圖繪與來源</a></p><h3>行李與貴賓室</h3><p>切換到「行李額度」，可選「機票行李」比較經濟艙票價，或選「會員行李」對照各卡級的禮遇。「+」是額外增加的額度，「共」已包含原票行李。點選航空公司，可按艙等、票種或航線查閱詳細表格、會員禮遇和來源。行李採各家代表航線與常見票種，計件時每件分別限重，計重時以可託運的總重量為準。「貴賓室」第一張表列出航空公司的卡別、艙等及指定外站禮遇。聯盟成員另有第二張表，同一聯盟共用相同的入場與攜伴規則，例外另列。自營館也可能接受聯盟會籍，指定外站也可能使用聯盟館，請依實際入場資格查閱。貴賓室表格預設收合。點標題可分別展開，再點一次即可收合。點機場代碼可查看當站規定。選擇出發機場可查各航空的指定館別，點進「各地貴賓室」可核對位置、資格及來源。自營、夥伴、聯盟、合約與付費館分開列示。未列出的館別仍可洽航空公司確認。攜伴人數不含會員本人，未列明的人數請向航空公司確認。</p><h3>航空公司比較</h3><p>點「比較航空」，選擇兩家或三家航空，對照會籍門檻、各艙等／會員行李以及貴賓室資格。各航空計算方式、票價及航線條件並不相同，請查看範圍和來源；未收錄的資料不代表沒有該權益。</p><h3>會員制度</h3><p>選「升等門檻」可按航空公司對照各卡級的升等條件，也可以搜尋「長榮升等」。表中「—」代表該項不適用。點開航空公司後，選擇目標卡級即可標示對應的升等與行李額度。展開「會員行李額度」可對照各卡級的額度，展開「貴賓室與攜伴資格」可查入場條件。卡面與配色為圖鑑示意設計。搜尋 Flying Blue 或鳳凰知音可找出共用計畫的航空公司。各頁列出主要晉級途徑，續卡、貴賓室與行李規則依承運人、票價和會員所在地而異。購票前可從頁末來源查閱最新條款。</p><h3>夥伴哩程累積</h3><p>在「品牌圖鑑」或「會員計畫」找到搭乘的航空公司，點計畫名稱可在原處查看航線、班號及艙等限制。每一航段限選一個計畫。「跨聯盟」指兩家航空分屬不同聯盟。「航空夥伴」也包含獨立航空的合作。「共用計畫」代表共用一個會員帳戶。持有會員卡想反查時，展開「哪些航班能累積到…」。要比較多家航空可切換到「夥伴累積」，也能搜尋「星宇 夥伴」或「跨聯盟」。輸入「GA → SQ」或「GA SQ」，第一個代碼是執飛航空，第二個是要累積的會員計畫所屬航空。未列出的組合請向會員計畫確認。</p><h3>哩程兌換</h3><p>從主要功能列進入「哩程兌換」，選擇航空公司後，切換「座艙升等」或「免費票兌換」。可按原票子艙等篩選升等方式，酬賓票代碼另列在兌換頁。也可以搜尋「長榮升艙」或「華航免費票」。</p><h3>怎麼查</h3><p>可輸入中英文名稱、代碼、國家或代表機場。搜尋「韓亞」可查歷史資料，再連到大韓航空，輸入舊代碼 HA 也能查到夏威夷航空。也可以輸入「梅花」、「虎紋」或「鶴丸」辨識機尾。還可以搜尋「長榮 行李」、「新航 會員行李」、「國泰 貴賓室」或貴賓室名稱。查詢信用卡權益時，在「貴賓室」切換至「信用卡貴賓室」，已選機場會保留。</p></article>');
+$('#help').onclick=()=>popup('<h2 id="modalTitle">圖鑑使用說明 · 1.0</h2><p class="lead">目前收錄 '+directoryBrands.length+' 筆現役航空公司與營運品牌，另有 '+archivedBrands.length+' 筆停航與歷史資料。收錄筆數會隨查詢主題改變。</p><article><p>出發前請用票面航線、訂位艙等和實際承運航空公司核對最新規定。</p><h3>分類和計數</h3><p>四個主題都依聯盟與航空類型分類，預設收合。點分類標題即可展開。「名單速覽」可左右滑動，點航空公司就能查看目前主題的資料。點右側「全部」可查看該分類的完整名單。搜尋或選擇國家時會自動展開符合的分類。圖鑑選列國際客運航空與各國主要區域航空。單純接駁或只服務少數地方的業者不另列品牌。查詢 KLM Cityhopper、QantasLink 或日本空中通勤，可在所屬航空公司的「基本資料」確認承運關係。</p><p>「簡介」品牌不另列完整會員制度，仍可查行李與貴賓室。機票行李依代表航線或票種列示，會員行李只列已整理卡級額度的品牌。標示「機場另購」的貴賓室須另付費，其他館別依當班入場資格辦理。寰宇一家將阿拉斯加與夏威夷航空合列為一個成員，圖鑑分列兩個品牌。</p><h3>機尾與標誌</h3><p>已有圖源的品牌以尾翼圖顯示代表塗裝，其餘在速覽列顯示代碼，展開分類後使用分類圖示。不同年代、機型和彩繪機可能有別。點開「基本資料」可查看辨識特徵與圖源。各品牌標誌僅供辨識，權利歸原權利人所有。圖鑑與航空公司無隸屬或贊助關係。 <a href="marks/credits.html" target="_blank" rel="noopener noreferrer">圖繪與來源</a></p><h3>行李與貴賓室</h3><p>切換到「行李額度」，可選「機票行李」比較經濟艙票價，或選「會員行李」對照各卡級的禮遇。「+」是額外增加的額度，「共」已包含原票行李。點選航空公司，可按艙等、票種或航線查閱詳細表格、會員禮遇和來源。行李採各家代表航線與常見票種，計件時每件分別限重，計重時以可託運的總重量為準。「貴賓室」第一張表列出航空公司的卡別、艙等及指定外站禮遇。聯盟成員另有第二張表，同一聯盟共用相同的入場與攜伴規則，例外另列。自營館也可能接受聯盟會籍，指定外站也可能使用聯盟館，請依實際入場資格查閱。貴賓室表格預設收合。點標題可分別展開，再點一次即可收合。點機場代碼可查看當站規定。選擇出發機場可查各航空的指定館別，點進「各地貴賓室」可核對位置、資格及來源。自營、夥伴、聯盟、合約與付費館分開列示。未列出的館別仍可洽航空公司確認。攜伴人數不含會員本人，未列明的人數請向航空公司確認。</p><h3>航空公司比較</h3><p>點「比較航空」，選擇兩家或三家航空，對照會籍門檻、各艙等／會員行李以及貴賓室資格。各航空計算方式、票價及航線條件並不相同，請查看範圍和來源；未收錄的資料不代表沒有該權益。</p><h3>會員制度</h3><p>選「升等門檻」可按航空公司對照各卡級的升等條件，也可以搜尋「長榮升等」。表中「—」代表該項不適用。點開航空公司後，選擇目標卡級即可標示對應的升等與行李額度，聯盟成員另顯示所選卡級的聯盟會籍禮遇。展開「會員行李額度」可對照各卡級的額度，展開「貴賓室與攜伴資格」可查入場條件。卡面與配色為圖鑑示意設計。搜尋 Flying Blue 或鳳凰知音可找出共用計畫的航空公司。各頁列出主要晉級途徑，續卡、貴賓室與行李規則依承運人、票價和會員所在地而異。購票前可從頁末來源查閱最新條款。</p><h3>夥伴哩程累積</h3><p>在「品牌圖鑑」或「會員計畫」找到搭乘的航空公司，點計畫名稱可在原處查看航線、班號及艙等限制。每一航段限選一個計畫。「跨聯盟」指兩家航空分屬不同聯盟。「航空夥伴」也包含獨立航空的合作。「共用計畫」代表共用一個會員帳戶。持有會員卡想反查時，展開「哪些航班能累積到…」。要比較多家航空可切換到「夥伴累積」，也能搜尋「星宇 夥伴」或「跨聯盟」。輸入「GA → SQ」或「GA SQ」，第一個代碼是執飛航空，第二個是要累積的會員計畫所屬航空。未列出的組合請向會員計畫確認。</p><h3>哩程兌換</h3><p>從主要功能列進入「哩程兌換」，選擇航空公司後，切換「座艙升等」或「免費票兌換」。可按原票子艙等篩選升等方式，酬賓票代碼另列在兌換頁。也可以搜尋「長榮升艙」或「華航免費票」。</p><h3>怎麼查</h3><p>可輸入中英文名稱、代碼、國家或代表機場。搜尋「韓亞」可查歷史資料，再連到大韓航空，輸入舊代碼 HA 也能查到夏威夷航空。也可以輸入「梅花」、「虎紋」或「鶴丸」辨識機尾。還可以搜尋「長榮 行李」、「新航 會員行李」、「國泰 貴賓室」或貴賓室名稱。查詢信用卡權益時，在「貴賓室」切換至「信用卡貴賓室」，已選機場會保留。</p></article>');
 $('#close').onclick=()=>dlg.close();
 dlg.addEventListener('close',()=>{
  document.body.classList.remove('locked');

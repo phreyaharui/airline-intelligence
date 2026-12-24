@@ -1376,3 +1376,19 @@ body:has(#comparison[open]){overflow:hidden}
 #filterBrandView .rosterSwitch{min-height:44px;padding:5px 4px}
 #filterRoster:disabled{opacity:.5;cursor:default}
 @media(max-width:350px){#filterBrandView .bagSwitch button{padding-inline:8px;font-size:.78rem}}
+
+/* Selected membership tier: shared alliance privileges, not carrier-only benefits. */
+.loyalty .allianceBenefits{background:#f3f6fa;border:1px solid #d6e0ea;border-radius:12px;padding:14px 16px;margin:18px 0 0;min-width:0}
+.loyalty .allianceBenefits h4{margin:0 0 4px;font-weight:700}
+.allianceBenefits .allianceBenefitIntro{margin:0 0 12px;color:#526a85;font-size:.84rem;line-height:1.5}
+.allianceBenefitsHead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 8px;margin:0 0 9px;color:#193553}
+.allianceBenefitsHead strong{font-size:1rem;overflow-wrap:anywhere}
+.allianceBenefitsHead span{border:1px solid #c6d3e1;background:#fff;padding:4px 8px;border-radius:6px;font-size:.82rem;font-weight:600}
+#detail .allianceBenefitGrid{display:grid;grid-template-columns:minmax(0,1fr);gap:1px;margin:0;padding:0;background:#dce4ed;border:1px solid #dce4ed;border-radius:8px;overflow:hidden}
+#detail .allianceBenefitGrid>div{display:block;min-width:0;padding:9px 10px;background:#fff;border:0}
+#detail .allianceBenefitGrid dt{font-size:.8rem;color:#536b85;margin:0 0 3px;font-weight:500}
+#detail .allianceBenefitGrid dd{margin:0;font-size:.92rem;font-weight:600;line-height:1.55;color:#193553;overflow-wrap:anywhere}
+.allianceBenefits .allianceBenefitScope,.allianceBenefits .allianceBenefitEmpty{font-size:.85rem;margin:10px 0 0;line-height:1.6;color:#405773}
+.allianceBenefits .sources{margin-top:8px}
+@container (min-width:470px){#detail .allianceBenefitGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:370px){.loyalty .allianceBenefits{padding:12px}}

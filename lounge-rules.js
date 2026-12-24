@@ -12,6 +12,7 @@ for(const {stations} of Object.values(loungeGuide.records)){
 }
 // All members of an alliance share this exact policy. A lounge's operator
 // and the carrier issuing an invitation are independent of alliance status.
+const worldStatusBookingNote='憑聯盟會籍使用禮遇時，訂位紀錄（PNR）及登機證應使用具合格會籍的會員號碼；卡面與訂位或登機證不符時，航司可拒絕入場，亦可限制訂位／報到後變更會員號碼。同一航班不得假設可用一個計畫累哩並憑另一計畫卡籍入場。合格艙等、付費會員及信用卡入場資格另依各自條款。';
 const networkLoungePolicies = {
  star:{
   name:'星空聯盟',
@@ -41,14 +42,14 @@ const networkLoungePolicies = {
  },
  one:{
   name:'寰宇一家',
-  scope:'本人與同行者均須搭乘寰宇一家成員銷售且執飛的合格航班，通則未限定同班機。',
+  scope:'本人與同行者均須搭乘寰宇一家成員銷售且執飛的合格航班，通則未限定同班機。'+worldStatusBookingNote,
   rows:[
    ['綠寶石 Emerald','指定頭等艙、商務艙或會員貴賓室','1 人'],
    ['藍寶石 Sapphire','指定商務艙或會員貴賓室，澳航國內線商務艙館除外','1 人'],
    ['頭等艙','憑合格機票使用頭等艙館，未設置時可用商務艙或會員館','1 人'],
    ['商務艙','憑合格機票使用指定商務艙館','限本人']
   ],
-  sources:[['寰宇一家入場與例外條款','https://www.oneworld.com/airport-lounges']]
+  sources:[['寰宇一家入場與例外條款','https://www.oneworld.com/airport-lounges'],['美航會員號碼與入場提醒','https://www.aa.com/pubcontent/en_US/aadvantage-program/aadvantage-program-updates.html']]
  }
 };
 for(const policy of Object.values(networkLoungePolicies)){

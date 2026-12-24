@@ -76,6 +76,29 @@ assert.equal(run("tierAlliance(profileById.get('JL'),'Crystal')"),'寰宇一家 
 assert.match(run("tierAllianceRecord(profileById.get('JL')).note"),/JGC Crystal/);
 assert.equal(run("tierAlliance(profileById.get('RJ'),'Gold Sparrow')"),'寰宇一家 · Sapphire');
 console.log('PASS alliance status mapping for '+tierAudit.length+' active profiles');
+// All 259 cards use the exact same source-backed tier resolver, including
+// explicitly no-status vs unknown and never inheriting partner status.
+for(const a of tierAudit){
+ const id=JSON.stringify(a.id);
+ for(const name of a.cards){
+  const markup=run('allianceBenefitsContent(profileById.get('+id+'),'+JSON.stringify(name)+')');
+  const grade=a.record.tiers[name];
+  assert.ok(!markup.includes('undefined'),a.id+' '+name);
+  if(grade===null){assert.match(markup,/沒有聯盟共通會籍禮遇/);assert.ok(!markup.includes('allianceBenefitGrid'));}
+  else if(grade===undefined){assert.match(markup,/尚未確認/);assert.ok(!markup.includes('allianceBenefitGrid'));}
+  else{assert.ok(markup.includes('allianceBenefitGrid'));assert.equal((markup.match(/<dt>/g)||[]).length,6);assert.ok(markup.includes(a.labels[a.cards.indexOf(name)]));}
+ }
+}
+assert.equal(run("allianceBenefits(profileById.get('JX'),tierScheme(profileById.get('JX')))"),'');
+assert.match(run("allianceBenefitsContent(profileById.get('BR'),'not a known tier')"),/尚未確認/);
+assert.match(run("allianceBenefitsContent(profileById.get('BR'),'金卡')"),/20 kg[\s\S]*Gold Track/);
+assert.match(run("allianceBenefitsContent(profileById.get('CI'),'翡翠卡')"),/20 kg[\s\S]*同班機/);
+assert.match(run("allianceBenefitsContent(profileById.get('JL'),'Sapphire')"),/15 kg[\s\S]*會員號碼/);
+assert.match(run('networkLoungePolicies.one.scope'),/會員號碼/);
+assert.doesNotMatch(run('networkLoungePolicies.star.scope'),/會員號碼/);
+assert.doesNotMatch(run('networkLoungePolicies.sky.scope'),/會員號碼/);
+console.log('PASS seven alliance benefit profiles, 259 cards, explicit no-status and unknown');
+
 
 const rules = Array.from(run('earningRules'));
 const operators = new Set(rules.map(r => r.fly));
