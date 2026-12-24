@@ -1232,6 +1232,9 @@ const cardLoungeGuide = {
     ]
   },
   links: {
+    "hnd.ppPremium": "https://www.prioritypass.com/zh-Hant-TW/lounges/japan/haneda/hnd20-power-lounge-premium",
+    "hnd.ppNodoka": "https://www.prioritypass.com/zh-Hant-TW/lounges/japan/haneda/hnd22-airport-cafe-lounge-nodoka",
+    "hnd.nodokaOps": "https://aprecio.jp/hanedanodoka/",
     "ax.jade": "https://www.plazapremiumlounge.com/en-uk/find/china-regions/taiwan/taipei/taiwan-taoyuan-international-airport/international-departures-terminal-one-zone-c",
     "ax.blossom": "https://www.plazapremiumlounge.com/en-uk/find/china-regions/taiwan/taipei/taiwan-taoyuan-international-airport/international-departures-terminal-one-zone-d",
     "ax.crest": "https://www.plazapremiumlounge.com/en-uk/find/china-regions/taiwan/taipei/taiwan-taoyuan-international-airport/international-departures-terminal-two-zone-a-one",
@@ -3211,6 +3214,28 @@ const cardLoungeGuide = {
   ],
   rooms: [
     {
+      "code": "HND",
+      "terminal": "羽田機場花園",
+      "name": "Airport Café Lounge NODOKA",
+      "place": "T3 相連的羽田機場花園 2 樓公共區，安檢及出境查驗前",
+      "hours": "24 小時",
+      "methods": {
+        "pp": {
+          "source": "hnd.ppNodoka",
+          "rule": "限持卡人及同行者出示 12 小時內出發的登機證；不適用單純抵達。3 小時內可選指定餐點、每位成人 2 罐啤酒、40 分鐘淋浴（浴巾另收）三選二；停留超過 3 小時至最多 12 小時，可選自費總價折抵 ¥3,400，須在入場時選方案，淋浴另收。未滿 6 歲依 PP 規定免費。"
+        }
+      },
+      "features": "飲料、休憩、淋浴（依方案）",
+      "note": "館方公告 24 小時營業。轉機旅客須可進入日本公共區；需預留出境及返回航廈的時間。並非 T3 管制區貴賓室。",
+      "sources": [
+        "hnd.nodokaOps"
+      ],
+      "departureZones": [
+        "public",
+        "dep"
+      ]
+    },
+    {
       "code": "TPE",
       "terminal": "T1",
       "name": "環亞機場貴賓室 · C 區",
@@ -4191,7 +4216,7 @@ const cardLoungeGuide = {
         },
         "pp": {
           "source": "h2pp.0",
-          "rule": "最多停留 3 小時。日本當地機構發行的 Priority Pass 會籍不適用。實際入場時段依當日館方安排。未滿 4 歲免費。"
+          "rule": "最多停留 3 小時。日本當地機構發行的 PP 會籍不適用。英文 PP 館頁列 06:00–21:30，部分地區頁仍保留舊館時段／位置；請在入場前查會員 App 的有效時段。未滿 4 歲條件依會籍。"
         },
         "vca": {
           "source": "ca.HND"
@@ -4203,7 +4228,8 @@ const cardLoungeGuide = {
       ],
       "departureZones": [
         "dom"
-      ]
+      ],
+      "note": "2026/10/1 新館正式營業；機場原南館已於 9/30 停業。實際館址為 T2 國內線安檢後 4 樓北側，勿前往舊南館。"
     },
     {
       "code": "HND",
@@ -4370,7 +4396,7 @@ const cardLoungeGuide = {
       "code": "HND",
       "terminal": "T2",
       "name": "POWER LOUNGE PREMIUM",
-      "place": "國際線出境管制區",
+      "place": "國際線出境管制區 3 樓，出境查驗區附近",
       "hours": "06:30–翌日 01:30",
       "features": "餐飲、淋浴",
       "sources": [
@@ -4380,11 +4406,16 @@ const cardLoungeGuide = {
         "vca": {
           "source": "ca.HND",
           "rule": "最多停留 3 小時。"
+        },
+        "pp": {
+          "source": "hnd.ppPremium",
+          "rule": "最多停留 3 小時。PP 最多攜伴 2 位（視容量），費用依所持方案；幼兒條件請以會員當日顯示確認。"
         }
       },
       "departureZones": [
         "intl"
-      ]
+      ],
+      "note": "持符合資格的 PP 會員，入場依當日會籍及容量安排。"
     },
     {
       "code": "HND",
