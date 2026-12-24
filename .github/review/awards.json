@@ -84,5 +84,39 @@
       "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
     ],
     "hash": "9eee9a4742b30347f59b247ebe5026dbdac0f9af15e959a39b460d9ddfc99fc6"
+  },
+  "TG": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "Smart Miles Pay Lite 生效日及 11 組航點、雙倍里程與獎勵票有效期核實；未重查全部升等及轉機矩陣。",
+    "sources": [
+      "https://www.thaiairways.com/en-th/content/spend-miles/air-awards/",
+      "https://www.thaiairways.com/en-th/content/spend-miles/rop-smart-miles-pay-lite/"
+    ],
+    "hash": "4d4973e1095d1d572eea6877b15efa8dcbf3051fc7926b09136cd7fd31a2c3ab"
+  },
+  "JL": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核實機場升等酬賓票例外與 PLUS 上限語義，亞洲表列價格未變；未重查所有其他航線。",
+    "sources": [
+      "https://www.jal.co.jp/jp/en/jalmile/use/jal/upgrade/miles.html",
+      "https://www.jal.co.jp/jp/en/jalmile/use/jal/upgrade/",
+      "https://www.jal.co.jp/jp/en/jalmile/use/jal/inter/jal_up_today.html",
+      "https://www.jal.co.jp/jp/en/jalmile/use/jal/inter/routemiles.html"
+    ],
+    "hash": "24e75612f23a61b8f722d07c065b9c2b2ca5c7e221ce1de86c5d274cb6f3de59"
+  },
+  "NH": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核實 2026/5/19 國內段升等及 2027/3/31 點數終止、限 FY2027 鑽石贈里；未重查國際酬賓矩陣。",
+    "sources": [
+      "https://www.ana.co.jp/en/jp/guide/amc/upgrade/international/usage/",
+      "https://cad.www.ana.co.jp/en/jp/guide/amc/upgrade/domestic/terms/",
+      "https://cad.www.ana.co.jp/en/jp/guide/reservation/advance-upgrade/",
+      "https://cad.www.ana.co.jp/en/jp/notice/2025/2510_upgrade-point/"
+    ],
+    "hash": "9c65e1032b73f887e5304c6f20a6b6f057f6f64d2d3f9e7e70effd8ca493f8fd"
   }
 }

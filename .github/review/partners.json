@@ -31,5 +31,14 @@
       "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
     ],
     "hash": "2f142e72bbccee744a4b85f4ba4a1b2f17cc1b8c9e16f51e832e0d3c3235199f"
+  },
+  "TG": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "確認韓亞獎勵票 2026/12/17 起無效，未重查其餘夥伴矩陣，既有官網/PDF 數字疑點仍保留。",
+    "sources": [
+      "https://www.thaiairways.com/en-th/content/spend-miles/air-awards/"
+    ],
+    "hash": "08792b44b256c71f77d9567917a72cf415b6799f37732fec8d8124785ac226c1"
   }
 }
