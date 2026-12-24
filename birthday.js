@@ -1,6 +1,144 @@
 // Birthday perks: only source-backed offers, not a claim about programmes absent from this list.
 // Booking channel is distinct from the carrier/fare, registration or redemption channel.
 const birthdayBenefitsData = {
+ UL:{
+ "label": "生日贈哩",
+ "date": "2026-12-24",
+ "rows": [
+  [
+   "FlySmiLes 會員",
+   "1,000 哩"
+  ]
+ ],
+ "conditions": [
+  [
+   "搭乘期間與次數",
+   "官方會員手冊第17頁列生日一個月內搭乘可獲生日贈哩；具體起訖及多次搭乘是否重複未明文說明，勿推定逐段加贈。"
+  ],
+  [
+   "訂票通路",
+   "生日贈哩條款未明文限制購票通路；一般累哩條款排除旅行社優惠票、業界票、免費與酬賓票等，並非一律排除旅行社正常票價。"
+  ],
+  [
+   "航班與票種",
+   "一般合格里程規則涵蓋斯里蘭卡航空與夥伴，但生日條句未明確指定適用承運方、艙等或票種，勿將一般夥伴累哩直接套用。"
+  ],
+  [
+   "入帳與限制",
+   "列於 FlySmiLes Miles 獎勵哩程章節，而非定級哩程；未公布生日專屬入帳期限與補登程序。"
+  ]
+ ],
+ "sources": [
+  [
+   "FlySmiLes 官方會員手冊第17頁",
+   "https://www.flysmiles.com/assets/pdf/FlySmiLesMemberGuide.pdf#page=17"
+  ],
+  [
+   "FlySmiLes 現行累哩規則",
+   "https://flysmiles.com/flysmiles/earning-miles"
+  ]
+ ]
+},
+ BX:{
+ "label": "生日迷你集章",
+ "date": "2026-12-24",
+ "rows": [
+  [
+   "FLY & STAMP 會員",
+   "5 枚迷你章"
+  ]
+ ],
+ "conditions": [
+  [
+   "領取與次數",
+   "依會員資料生日當天贈送 5 枚迷你章；不同於搭機一般印章，未明文要求生日搭乘。"
+  ],
+  [
+   "訂票與兌換通路",
+   "生日迷你章條款無購票通路限制；一般飛行集章僅航空官網／手機端購票，訂位中心、機場、旅行社及 OTA 不累積。兌換需在「我的集章」操作。"
+  ],
+  [
+   "效期與限制",
+   "迷你章 10 枚換 1 枚普通章，迷你章自發放起 6 個月、換成普通章自兌換日起 1 年；迷你章不可轉讓，轉換不可逆。"
+  ],
+  [
+   "整合提醒",
+   "釜山航空／真航空整合仍在程序中，勿將現行生日迷你章推定為整合後制度。"
+  ]
+ ],
+ "sources": [
+  [
+   "FLY & STAMP 官方計畫",
+   "https://www.airbusan.com/content/common/service/flynstamp"
+  ],
+  [
+   "迷你章官方規則",
+   "https://www.airbusan.com/content/corporation/flynstamp/miniStamp"
+  ],
+  [
+   "一般集章購票規則",
+   "https://www.airbusan.com/content/corporation/flynstamp/rule"
+  ],
+  [
+   "整合官方 FAQ",
+   "https://www.airbusan.com/content/common/Investor/FaqList"
+  ]
+ ]
+},
+ QH:{
+ "label": "生日獎勵點數",
+ "date": "2026-12-24",
+ "rows": [
+  [
+   "Emerald",
+   "未列生日贈點"
+  ],
+  [
+   "Gold",
+   "500 點"
+  ],
+  [
+   "Diamond",
+   "1,000 點"
+  ],
+  [
+   "First",
+   "1,500 點"
+  ]
+ ],
+ "conditions": [
+  [
+   "領取期間與次數",
+   "官方卡級權益列會員生日獎勵點數，未明文要求搭乘或每航段；額度依會員卡級。"
+  ],
+  [
+   "訂票通路",
+   "生日權益未明文要求購票或指定通路；一般飛行累積另有符合航班及票種規則，不混用。"
+  ],
+  [
+   "點數性質",
+   "屬 Bonus Points，可兌換獎勵，不是直接定級點數；一般點數轉定級為另一項獨立規則。"
+  ],
+  [
+   "入帳與限制",
+   "生日條款未列確切入帳時間、額外活動上限或專屬效期，以會員帳戶實際入帳為準。"
+  ]
+ ],
+ "sources": [
+  [
+   "Bamboo Club 台灣官方會員條款",
+   "https://www.bambooairways.com/tw/en/bamboo-club/discover-bamboo-club/introduction/terms-and-conditions"
+  ],
+  [
+   "Bamboo Club 官方卡級禮遇",
+   "https://www.bambooairways.com/en/bamboo-club/discover/bamboo-club/member-privileges"
+  ],
+  [
+   "獎勵轉定級獨立規則",
+   "https://bambooairways.com/tw/en/bamboo-club/use-points/bamboo-airways/convert-bonus-points-to-qualifying-points"
+  ]
+ ]
+},
  BR:{
   label:"生日贈哩",date:"2026-12-24",
   rows:[["綠卡","無"],["銀卡","加贈 25%"],["金卡","加贈 50%"],["鑽石卡","加贈 100%"]],
