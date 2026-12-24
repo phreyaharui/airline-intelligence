@@ -2624,7 +2624,7 @@ function membershipLevels(a,scheme){
   const label=a.id==='IT'?name.split(' ').map(esc).join('<br>'):esc(name);
   const allianceLabel=tierAlliance(a,name);
   return '<li><button type="button" class="tier '+tone+'" data-grade="'+i+'" aria-pressed="'+(i===1)+'" aria-controls="upgradeLine'+(tierAllianceRecord(a)?' allianceBenefitsContent':'')+'">'+
-   tierArt(a)+'<span class="tierBrandCode" aria-hidden="true">'+esc(a.id)+'</span><span class="tierMarks" aria-hidden="true">'+marks+'</span>'+
+   tierArt(a)+'<span class="tierMarks" aria-hidden="true">'+marks+'</span>'+
    '<span class="tierText"><span class="tierName'+(a.id==='JX'?' caps':'')+'">'+label+'</span>'+
    (allianceLabel?'<span class="tierAlliance'+(allianceLabel==='無聯盟會籍'?' tierAllianceNone':'')+'">'+esc(allianceLabel)+'</span>':'')+'</span></button></li>';
  });

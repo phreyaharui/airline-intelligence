@@ -81,6 +81,9 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
    assert.ok(await page.locator('#panel0').isVisible());
    const evaCards=page.locator('.tierSet[data-card-brand=BR] .tier');
    assert.equal(await evaCards.count(),4);
+   assert.equal(await evaCards.locator('.tierBrandCode').count(),0);
+   assert.deepEqual(await evaCards.locator('.tierName').allTextContents(),['綠卡','銀卡','金卡','鑽石卡']);
+   assert.equal(await evaCards.locator('.tierMarks').count(),4);
    if(process.env.ATLAS_SCREENSHOTS&&width!==320)await page.screenshot({path:path.join(process.env.ATLAS_SCREENSHOTS,'card-'+width+'.png')});
    assert.deepEqual(await evaCards.locator('.tierAlliance').allTextContents(),['無聯盟會籍','星空聯盟銀卡','星空聯盟金卡','星空聯盟金卡']);
    assert.equal(await evaCards.locator('.tierMotif').count(),4);
@@ -149,6 +152,8 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
     const arts=await page.evaluate(()=>directoryBrands.filter(a=>a.program?.tiers?.includes('→')&&!introOnly(a)).map(a=>({id:a.id,art:tierArt(a),colors:tierScheme(a).cards.map(c=>c.tone)})));
     assert.equal(new Set(arts.map(a=>a.art)).size,arts.length,'distinct membership illustrations across carriers');
     assert.ok(arts.every(a=>a.colors.length>1&&!a.colors.includes(undefined)));
+    const allCardsOmitRedundantCode=await page.evaluate(()=>directoryBrands.filter(a=>a.program?.tiers?.includes('→')&&!introOnly(a)).every(a=>!membershipLevels(a,tierScheme(a)).includes('tierBrandCode')));
+    assert.ok(allCardsOmitRedundantCode,'no redundant airport/airline code on any membership card');
     console.log('PASS',arts.length,'distinct membership card illustrations');
    }
 
