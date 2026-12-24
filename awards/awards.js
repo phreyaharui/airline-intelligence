@@ -72,7 +72,9 @@ awards.BR.u.scope='每人每段，依當班實際銷售的艙等計算。';
 awards.BR.u.rows.push(['哩程直升商務艙',brOptions[7][2]]);
 groupCabinRoutes('JX','航線區間','region',[
  ['亞洲區內',[0,1],['兩艙等','四艙等'],''],
- ['亞洲與美洲、歐洲',[2],null,'適用於四艙等航班。']
+ ['亞洲與美洲、歐洲',[2],null,'適用於四艙等航班。'],
+ ['澳洲與紐西蘭',[3]],
+ ['亞洲與大洋洲',[4]]
 ]);
 awards.JX.u.scope='每人每段限升一級，依當班座艙配置為準。';
 const dlOptions=awards.DL.u.chart.options;

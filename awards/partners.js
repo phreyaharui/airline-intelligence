@@ -25,7 +25,7 @@ const partnerData = {
        "頭等艙"
       ]
      ],
-     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -38,6 +38,10 @@ const partnerData = {
       [
        "原票艙等對照",
        "https://www.evaair.com/zh-hk/infinity-mileagelands/mileage-award-program/earning-mileage/star-alliance-airline-partners/mileage-table/ana.html"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -64,7 +68,7 @@ const partnerData = {
        "頭等艙"
       ]
      ],
-     "note": "經濟艙直升商務艙限未設優選經濟艙的航班。台北－新加坡提供經濟艙及商務艙，可查經濟艙升商務艙。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "經濟艙直升商務艙限未設優選經濟艙的航班。台北－新加坡提供經濟艙及商務艙，可查經濟艙升商務艙。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。不適用新航豪華套房 Suites。",
      "links": [
       [
        "星盟升等哩程表",
@@ -81,6 +85,10 @@ const partnerData = {
       [
        "原票艙等對照",
        "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/local/tw/tw-ticketsample-jun26.pdf#page=7"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -103,7 +111,7 @@ const partnerData = {
        "頭等艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -112,6 +120,10 @@ const partnerData = {
       [
        "長榮申請方式",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -134,7 +146,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -147,6 +159,10 @@ const partnerData = {
       [
        "原票艙等對照",
        "https://cad.www.ana.co.jp/en/us/amc/partner-airlines/united-airlines/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -165,7 +181,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -174,6 +190,10 @@ const partnerData = {
       [
        "長榮申請方式",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -196,7 +216,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -209,6 +229,10 @@ const partnerData = {
       [
        "原票艙等對照",
        "https://www.aircanada.com/tw/en/aco/home/aeroplan/status/eupgrades/requirements.html"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -235,7 +259,7 @@ const partnerData = {
        "頭等艙"
       ]
      ],
-     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -248,6 +272,10 @@ const partnerData = {
       [
        "原票艙等對照",
        "https://www.evaair.com/zh-hk/infinity-mileagelands/mileage-award-program/earning-mileage/star-alliance-airline-partners/mileage-table/air-china.html"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -270,7 +298,7 @@ const partnerData = {
        "頭等艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -279,6 +307,10 @@ const partnerData = {
       [
        "長榮申請方式",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -301,7 +333,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -314,6 +346,10 @@ const partnerData = {
       [
        "原票艙等對照",
        "https://www.airnewzealand.com/what-is-my-booking-class"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -336,7 +372,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -349,6 +385,10 @@ const partnerData = {
       [
        "原票艙等對照",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/earning-mileage/star-alliance-airline-partners/mileage-table/austrian.html"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -367,7 +407,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -376,6 +416,10 @@ const partnerData = {
       [
        "長榮申請方式",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -394,7 +438,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -403,6 +447,10 @@ const partnerData = {
       [
        "長榮申請方式",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -421,7 +469,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -430,6 +478,10 @@ const partnerData = {
       [
        "長榮申請方式",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -448,7 +500,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -457,6 +509,10 @@ const partnerData = {
       [
        "長榮申請方式",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -475,7 +531,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -484,6 +540,10 @@ const partnerData = {
       [
        "長榮申請方式",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -502,7 +562,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -511,6 +571,10 @@ const partnerData = {
       [
        "長榮申請方式",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -529,7 +593,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -538,6 +602,10 @@ const partnerData = {
       [
        "長榮申請方式",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -556,7 +624,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -565,6 +633,10 @@ const partnerData = {
       [
        "長榮申請方式",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -591,7 +663,7 @@ const partnerData = {
        "頭等艙"
       ]
      ],
-     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -604,6 +676,10 @@ const partnerData = {
       [
        "原票艙等對照",
        "https://www.evaair.com/zh-hk/infinity-mileagelands/mileage-award-program/earning-mileage/star-alliance-airline-partners/mileage-table/lufthansa.html"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -626,7 +702,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "請先核對原票艙別及當班升等機位。每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -639,6 +715,10 @@ const partnerData = {
       [
        "原票艙等對照",
        "https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/BookingServices/MileageAnnouncement/MileageAnnouncement_zh?language_id=105"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -661,7 +741,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -670,6 +750,10 @@ const partnerData = {
       [
        "長榮申請方式",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -696,7 +780,7 @@ const partnerData = {
        "頭等艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -709,6 +793,10 @@ const partnerData = {
       [
        "原票艙等對照",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/earning-mileage/star-alliance-airline-partners/mileage-table/swiss.html"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -727,7 +815,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -736,6 +824,10 @@ const partnerData = {
       [
        "長榮申請方式",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -754,7 +846,7 @@ const partnerData = {
        "商務艙"
       ]
      ],
-     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位，並使用個人帳戶哩程。",
+     "note": "每段按起訖區域及升等艙別扣哩，請查長榮星盟升等表。須有可立即確認的機位；使用個人帳戶內自有或受贈哩程，不得使用共享帳戶或電子升等憑證。",
      "links": [
       [
        "星盟升等哩程表",
@@ -763,6 +855,10 @@ const partnerData = {
       [
        "長榮申請方式",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     }
@@ -804,7 +900,7 @@ const partnerData = {
        "I"
       ]
      ],
-     "note": "使用個人帳戶，限夥伴自營班號。單程最多 3 段，不可中停。來回最多 6 段，去回各可中停一次。含中停請洽長榮客服。",
+     "note": "限夥伴自營班號，不可含立榮航段；不可使用共享帳戶（即使含長榮航段）。單程最多 3 段且不可中停，來回最多 6 段、去回各限一次中停；含中停洽長榮客服。混艙取全程最高艙。",
      "links": [
       [
        "星盟酬賓票哩程表",
@@ -813,6 +909,10 @@ const partnerData = {
       [
        "長榮兌換規則",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     },
@@ -844,7 +944,7 @@ const partnerData = {
        "O"
       ]
      ],
-     "note": "使用個人帳戶，限夥伴自營班號。單程最多 3 段，不可中停。來回最多 6 段，去回各可中停一次。含中停請洽長榮客服。",
+     "note": "限夥伴自營班號，不可含立榮航段；不可使用共享帳戶（即使含長榮航段）。單程最多 3 段且不可中停，來回最多 6 段、去回各限一次中停；含中停洽長榮客服。混艙取全程最高艙。新航 Suites 不可兌換。",
      "links": [
       [
        "星盟酬賓票哩程表",
@@ -853,6 +953,10 @@ const partnerData = {
       [
        "長榮兌換規則",
        "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/star-alliance/"
+      ],
+      [
+       "長榮共享帳戶條款",
+       "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
       ]
      ]
     }
@@ -1686,18 +1790,26 @@ const partnerData = {
      "to": [
       "AS"
      ],
-     "scope": "限 AS 班號，由阿拉斯加航空、SkyWest 或 Horizon Air 執飛。依直飛航段距離（TPM）計算單程哩程。",
+     "scope": "限美國國內線（AS 班號、阿拉斯加航空或 OO／QX 執飛），依單一直飛航段距離（TPM）計算。",
      "bands": [
       "1–1,000 哩",
       "1,001–2,000 哩",
       "2,001–3,000 哩",
       "3,001–4,000 哩"
      ],
-     "note": "登入星宇官網或 App，以哩程計算器查兩城市間的航段哩程（TPM），再按距離級距選艙等。限直飛，來回為單程兩倍。",
+     "note": "只可單程或同點來回，不可轉機、中停、開口、混艙或混搭星宇航段。限星宇官網／App 兌換，2026/7/1 起開／改票收不可退訂位服務費。不接受候補及補差額升等；改日期時間免手續費，退未用航段收 USD 50，不能改航點或艙等。",
      "links": [
       [
        "星宇兌換阿拉斯加航空",
        "https://www.starlux-airlines.com/zh-TW/cosmile/cosmile-plan/airline-alliance"
+      ],
+      [
+       "現行 COSMILE 方案 AS 航距表與資格",
+       "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=20"
+      ],
+      [
+       "AS 兌換變更限制",
+       "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=21"
       ]
      ],
      "routeLabel": "直飛航距（TPM）",
@@ -1769,11 +1881,15 @@ const partnerData = {
       "3,001–4,500 哩",
       "超過 4,501 哩"
      ],
-     "note": "登入星宇官網或 App，以哩程計算器查兩城市間的航段哩程（TPM），再按距離級距選艙等。限直飛，來回為單程兩倍。官表末級標為超過 4,501 哩，若剛好是 4,501 哩請洽星宇。",
+     "note": "登入星宇官網或 App，以哩程計算器查兩城市間的航段哩程（TPM），再按距離級距選艙等。限直飛，來回為單程兩倍。官表末級標為超過 4,501 哩，若剛好是 4,501 哩請洽星宇。不得混搭星宇航段、多艙等、轉機、中停及開口；限單程或同點來回。頭等獎勵票僅提供機上服務及機場貴賓室，其他專屬地面禮遇不適用；不可候補或補差額升等。",
      "links": [
       [
        "星宇兌換阿提哈德航空",
        "https://www.starlux-airlines.com/zh-TW/cosmile/cosmile-plan/airline-alliance/airline-alliance-EY"
+      ],
+      [
+       "現行 COSMILE 方案 EY 兌換表與資格",
+       "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=22"
       ]
      ],
      "routeLabel": "直飛航距（TPM）",

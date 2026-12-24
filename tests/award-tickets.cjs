@@ -302,11 +302,19 @@ assert.match(panel('JL&route=3'), /158,000/);
 }
 assert.match(panel('JX&route=2'), /130,000/);
 assert.match(panel('JX&route=3'), /奧克蘭/);
+assert.match(panel('JX&route=4'), /90,000/);
+assert.match(panel('JX&route=4'), /2027\/3\/23/);
+assert.deepEqual(Array.from(records.JX.t.chart.options[4][1],r=>r[0]),['經濟艙','商務艙']);
+assert.deepEqual(Array.from(records.JX.t.chart.options[3][1],r=>r[0]),['經濟艙','商務艙']);
+assert.match(panel('BR'), /共享帳戶/);
+assert.match(panel('BR&partner=NH'), /不可使用共享帳戶/);
 assert.match(panel('AF'), /Light、Standard 和 Flex/);
 assert.match(panel('KL'), /Light、Standard 和 Flex/);
 assert.doesNotMatch(panel('RO'), /Light、Standard 和 Flex/);
 assert.match(panel('EY&partner=JX'), /75,000／140,000／200,000/);
 assert.match(panel('JX&partner=EY&route=4'), /520,000/);
+assert.match(panel('JX&partner=EY'), /其他專屬地面禮遇不適用/);
+assert.match(panel('JX&partner=AS'), /限美國國內線/);
 assert.match(panel('AT&partner=CX&route=4'), /80,000/);
 assert.match(panel('EK&partner=A3'), /級距重疊/);
 assert.match(panel('EY&partner=NH'), /級距重疊/);
@@ -374,6 +382,13 @@ assert.match(upgrade('BR&route=4&direction=business&rbd=Q','東南亞'),/15,000.
 assert.doesNotMatch(upgrade('BR&route=12','德里'),/25,000|豪經艙 U/);
 assert.match(upgrade('BR&route=3&direction=business&rbd=Q','中國大陸'),/15,000.*18,000/);
 assert.match(upgrade('JX&route=1&rbd=L','亞洲區內'),/四艙等.*10,000.*兩艙等.*18,000/);
+assert.match(upgrade('JX&route=3&rbd=L','澳洲與紐西蘭'),/18,000/);
+assert.match(upgrade('JX&route=4&rbd=L','亞洲與大洋洲'),/60,000/);
+for (const [index, amount] of [[3,'18,000'],[4,'60,000']]) {
+ const desktop=app('?view=upgrade&airline=JX&route='+index+'&rbd=L');
+ assert.match(desktop("$('#panel').innerHTML"),new RegExp(amount));
+ assert.match(desktop("$('#panel').innerHTML"),/2027\/3\/23/);
+}
 assert.match(upgrade('DL&route=2&direction=business','升等券 · Delta One 航班'),/無豪經艙/);
 assert.match(upgrade('DL&route=1&direction=into','升等券 · Delta One 航班'),/全球升等券/);
 for(const id of ['AF','KL']) assert.match(upgrade(id+'&route=0','洲際線'),/設有豪經艙/);
