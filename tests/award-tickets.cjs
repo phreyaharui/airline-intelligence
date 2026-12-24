@@ -317,6 +317,24 @@ assert.match(panel('TG&route=74'),/僅曼谷出發/);
 assert.match(panel('TG&route=74'),/ticketCode">T<.*ticketCode">Z</);
 assert.match(panel('TG&route=0'),/17,500.*30,000/);
 assert.match(panel('TG&partner=NH'),/2026\/12\/17 起不再有效/);
+// The retained Asiana balance must never be presented as standard SKYPASS rates.
+assert.match(panel('KE'),/原韓亞哩程.*2026\/12\/17/);
+assert.match(panel('KE'),/商務 22,500／33,750/);
+assert.match(panel('KE'),/100(?: |&nbsp;)哩轉 82 SKYPASS 哩/);
+assert.match(panel('KE'),/不可部分轉換或撤回/);
+assert.match(panel('KE&partner=AF'),/僅限 SKYPASS 哩程；原韓亞獨立哩程不可兌換夥伴機票或升等/);
+assert([...plans.KE.t,...plans.KE.u].every(r=>r.note.includes('原韓亞獨立哩程不可兌換夥伴')));
+for(const mobile of [false,true]){
+ const ke=app('?view=upgrade&airline=KE');
+ assert.match(ke('mobile.matches='+mobile+';draw();$("#panel").innerHTML'),/10,000／15,000(?: |&nbsp;)哩/);
+ assert.match(ke('$("#panel").innerHTML'),/不可升豪經艙或頭等艙/);
+ const mh=app('?view=upgrade&airline=MH');
+ assert.match(mh('mobile.matches='+mobile+';draw();$("#panel").innerHTML'),/2026\/12\/15/);
+ assert.match(mh('$("#panel").innerHTML'),/5,000(?: |&nbsp;)點起/);
+ assert.match(mh('$("#panel").innerHTML'),/酬賓票不得使用/);
+ assert.match(mh('$("#panel").innerHTML'),/須親臨 KLIA 報到櫃台/);
+}
+
 assert(!plans.TG.t.some(r=>r.to.includes('OZ')));
 for(const mobile of [false,true]){
  const view=app('?view=upgrade&airline=NH');

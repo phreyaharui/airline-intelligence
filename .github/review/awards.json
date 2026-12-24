@@ -118,5 +118,27 @@
       "https://cad.www.ana.co.jp/en/jp/notice/2025/2510_upgrade-point/"
     ],
     "hash": "9c65e1032b73f887e5304c6f20a6b6f057f6f64d2d3f9e7e70effd8ca493f8fd"
+  },
+  "KE": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核實原韓亞哩程整合後保留10年、KE自營兑換與轉換限制；韓國往返參考費率新增，SKYPASS全表及海外跨區未全面重查。",
+    "sources": [
+      "https://www.koreanair.com/contents/skypass/asiana-mileage/use-miles/guide",
+      "https://oneskypass.koreanair.com/contents/merger/asiana-miles",
+      "https://oneskypass.koreanair.com/contents/merger/conversion/miles?hl=en",
+      "https://www.koreanair.com/contents/skypass/asiana-mileage/guide"
+    ],
+    "hash": "c2b51ddc9d9e44a8603972a90c34a5c337aa2030ddc26801388ecef577394d57"
+  },
+  "MH": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核實2026/12/15起KLIA臨櫃LMU、5000點起及付費票/全點數/代他人規則；原一般升等與換票全部費率未全面重查。",
+    "sources": [
+      "https://enrich.malaysiaairlines.com/en/partners/airlines/malaysia-airlines.html",
+      "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html"
+    ],
+    "hash": "445f2e47390dcc95e778f3c3ba34800635ac8a992332c72e941bd715fa45c837"
   }
 }

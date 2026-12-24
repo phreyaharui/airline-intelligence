@@ -40,5 +40,14 @@
       "https://www.thaiairways.com/en-th/content/spend-miles/air-awards/"
     ],
     "hash": "08792b44b256c71f77d9567917a72cf415b6799f37732fec8d8124785ac226c1"
+  },
+  "KE": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核實原韓亞獨立哩程不可用於夥伴票及升等，11組新增SKYPASS限定；各夥伴原費率尚未全面重查。",
+    "sources": [
+      "https://oneskypass.koreanair.com/contents/merger/asiana-miles"
+    ],
+    "hash": "03fb6170aad8ece20638ca7e87f070b083bfb5f6e2c3b6bb6bfc71c3cc7ea519"
   }
 }
