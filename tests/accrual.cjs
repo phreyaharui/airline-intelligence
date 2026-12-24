@@ -87,6 +87,10 @@ assert.match(birthday('9G'),/100 獎勵點數[\s\S]*300 獎勵點數[\s\S]*500 �
 assert.match(birthday('FZ'),/勿將 EK 航班權益直接套用 FZ/);
 assert.match(birthday('VS'),/2,000 Virgin Points/);
 assert.match(birthday('VS'),/非 Tier Points/);
+assert.match(birthday('CA'),/CNY 200[\s\S]*CNY 300[\s\S]*90天/);
+assert.match(birthday('NX'),/NX 掛碼且澳門航空執飛/);
+assert.match(birthday('NX'),/不適用 NX 執飛/);
+assert.ok(birthdayLedger.rows.every(r=>r.status!=='pending'));
 console.log('PASS birthday audit scope and dated official records');
 // Alliance membership grades must refer to the exact active profile ladder.
 const tierAudit = Array.from(run('directoryBrands.filter(a=>a.alliance).map(a=>({id:a.id,alliance:a.alliance,cards:tierScheme(a).cards.map(c=>c.name),record:tierAllianceRecord(a),labels:tierScheme(a).cards.map(c=>tierAlliance(a,c.name))}))'));

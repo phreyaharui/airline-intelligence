@@ -12,6 +12,7 @@ armenia.airfrance.com
 asante-apps.kenya-airways.com
 asante.kenya-airways.com
 assets.ctfassets.net
+atp-market-center.airchina.com.cn
 aviationweek.com
 aviator.aero
 awardwallet.com
@@ -234,6 +235,7 @@ www.airbusan.com
 www.aircalin.com
 www.aircanada.com
 www.airchathams.co.nz
+www.airchina.com.cn
 www.airchina.com.tw
 www.airdo.jp
 www.airdolomiti.eu
