@@ -1,0 +1,88 @@
+{
+  "BR": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "核對自營升等及國際酬賓表，補共享帳戶資格、混艙與現行費用。",
+    "sources": [
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/eva-uni-air/",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/"
+    ],
+    "hash": "3d8b0ce6900d9d146efa5cd95309b0294c58d606d36191f08469e21fcc103df5"
+  },
+  "B7": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "核對立榮國內酬賓 6750/13500 及國際升等共用表，共享限國際線。",
+    "sources": [
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/eva-uni-air/",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/"
+    ],
+    "hash": "856c76c9070ecf93103947fb3739a21d2f561ce1f684e4b5b3bb963fa6c46a8f"
+  },
+  "CI": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核對升等標準、三級換票表與新制改退票；亞洲航點分類表為互動內容，具體例子仍僅有非官方來源。",
+    "sources": [
+      "https://www.china-airlines.com/tw/zh/member/miles/redeem/cabin-upgrade",
+      "https://www.china-airlines.com/tw/zh/member/miles/redeem/reward-ticket.html"
+    ],
+    "hash": "2655e25240cfd4b9512e564aa6e89396f43b74c9f63936a8b01cce1eefa4d8a7"
+  },
+  "AE": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "核對華信國際升等共用表、國內酬賓 7500/15000 及開票、退票規範。",
+    "sources": [
+      "https://www.china-airlines.com/tw/zh/member/miles/redeem/cabin-upgrade",
+      "https://www.china-airlines.com/tw/zh/member/miles/redeem/reward-ticket.html"
+    ],
+    "hash": "ae34b71e12526ffb6faa408a19e75b747d271bbfca17b60c0d82b7b85115e3bd"
+  },
+  "JX": {
+    "state": "done",
+    "date": "2026-12-24",
+    "note": "新手冊大洋洲升等表與官網亞洲兩四艙等表交叉核對；兩艙等新增航線預計2027/3/23，未確認機位。",
+    "sources": [
+      "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=24",
+      "https://www.starlux-airlines.com/en-AU/cosmile/cosmile-plan/redeem-upgrade-award",
+      "https://www.starlux-airlines.com/zh-Global/cosmile/cosmile-plan/redeem-upgrade-award/redeem-upgrade-award-Asia-Oceania",
+      "https://latestnews.starlux-airlines.com/en-US/about-us/travel-advisories/advisories/latest-news/oceania-sale",
+      "https://www.starlux-airlines.com/en-Global/experience/walk-into-starlux/our-fleet/a330neo",
+      "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=16"
+    ],
+    "hash": "41b30991edb96d2ed9edf8600ce8127dfc783824d9830659a5857c38a8acc0eb"
+  },
+  "SQ": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核對2026/12/1人工費用及2027/1/1 PPS獎勵，未重查完整航區矩陣；酷航新價待公布。",
+    "sources": [
+      "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/programme-updates-2027/",
+      "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/forms-and-fees/service-fees/",
+      "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/ppsclub/ppsrewards/"
+    ],
+    "hash": "044636c069f01e727184ef1e0f3a0597eb8f716bcefb2aa1bfaa6731f8322cb2"
+  },
+  "TR": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核對2027年酷航ScootPlus兌換預告；日期與里程尚未公布，原經濟艙矩陣未重查。",
+    "sources": [
+      "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/programme-updates-2027/"
+    ],
+    "hash": "5fc047317db8a526edb49974b2e51cc5391980f560c28e6a6ab0b2cc7a534403"
+  },
+  "CX": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核對2027/1/5同行獎勵及夥伴獎勵過渡規則；未重查完整航區矩陣。",
+    "sources": [
+      "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-conditions-of-use-2027-enTW.pdf#page=14",
+      "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
+    ],
+    "hash": "9eee9a4742b30347f59b247ebe5026dbdac0f9af15e959a39b460d9ddfc99fc6"
+  }
+}

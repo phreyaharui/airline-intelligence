@@ -1,0 +1,16 @@
+{
+  "HND": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-04",
+    "note": "新增 NODOKA、補 PP Premium；Lounge Us 會員頁與機場營業時間和位置資訊不同，其他信用卡方案尚未全數複查。",
+    "sources": [
+      "https://aprecio.jp/hanedanodoka/",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/japan/haneda/hnd22-airport-cafe-lounge-nodoka",
+      "https://tokyo-haneda.com/zh-CHT/service/facilities/lounge.html",
+      "https://www.prioritypass.com/en-GB/lounges/japan/haneda/hnd13-lounge-us",
+      "https://www.prioritypass.com/en-GB/lounges/japan/haneda/hnd20-power-lounge-premium"
+    ],
+    "hash": "adea34e10b9f2fd58dc0b877602146f9f0733a72f2fa026431bc73f10945c64a"
+  }
+}

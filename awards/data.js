@@ -18,6 +18,14 @@ const awards = {
         [
           "電子升等憑證",
           "每張限單一航段升一級。提供豪經艙的班次，經濟艙可用一張憑證升豪經艙。"
+        ],
+        [
+          "共享帳戶",
+          "有兌換權限且已生效的共享獎勵哩程可辦理長榮／立榮自營國際線升等，限會員本人；星盟升等及聯營由他航執飛的班次不適用。"
+        ],
+        [
+          "升等後累積",
+          "依原購票艙等，只能累積至無限萬哩遊。出發前須確認升等，機場不受理兌換；稅費另付。"
         ]
       ],
       "note": "777-300ER 與部分 787-9 設有豪經艙。請確認當班是否以豪經艙銷售，升等以實際開放的機位為準。",
@@ -29,6 +37,10 @@ const awards = {
         [
           "長榮豪經艙機型",
           "https://www.evaair.com/zh-tw/fly-prepare/flying-with-eva/cabin-classes/premium-economy-class/"
+        ],
+        [
+          "長榮共享帳戶條款",
+          "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
         ]
       ],
       "chart": {
@@ -340,7 +352,7 @@ const awards = {
       "rows": [
         [
           "適用航班",
-          "長榮、立榮國際線。商務艙包含桂冠艙與皇璽桂冠艙。"
+          "長榮、立榮自營國際線；排除包機及其他航空實際執飛的聯營航班。商務艙包含桂冠艙與皇璽桂冠艙。"
         ],
         [
           "轉機與停留",
@@ -356,11 +368,31 @@ const awards = {
         ],
         [
           "開口行程",
-          "來回票在出發地與折返點各可有一次開口，兩端須在同一區域。台灣出發時，回程開口限台灣地區。"
+          "來回票可在出發地與折返點各作一次同區開口；亞洲再分台灣、港澳大陸、東北亞、東南亞（含德里）。台灣出發時回程開口限台灣。"
         ],
         [
           "機票效期",
           "自開票日起一年，不能延長。"
+        ],
+        [
+          "共享帳戶",
+          "有兌換權限的成員可使用已生效的共享獎勵哩程為本人兌換長榮／立榮國際線。不可用於立榮國內線、星盟酬賓票（含長榮航段）或哩數加現金。"
+        ],
+        [
+          "混搭的兩段來回",
+          "只有兩個航段的來回票，可各依單程與實際艙等扣哩。三段以上適用較高標準。"
+        ],
+        [
+          "訂位服務費",
+          "2026/8/1 起開／改票：行程從香港以外出發、含長榮或立榮國際線時，每張 USD 33，不退費。"
+        ],
+        [
+          "未登機費",
+          "未於起飛前取消且未搭乘，改／退票時按 2026/3/1 起開／改票規則，長程 USD 170、短程（港澳除外）USD 110、港澳 USD 40。"
+        ],
+        [
+          "改退票",
+          "同航線日期或航班可改。全未用行程或艙別變更，綠卡 USD 50，其餘會籍本人可免；部分使用不可改行程或艙別。符合官網線上退票資格免退票費；退回仍有效的哩程。"
         ]
       ],
       "note": "只列有兌換標準的艙等。實際提供的座艙依執飛機型而定。",
@@ -372,6 +404,10 @@ const awards = {
         [
           "國際線與立榮國內線訂位代碼",
           "https://www.evaair.com/en-tw/infinity-mileageLands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/"
+        ],
+        [
+          "長榮共享帳戶條款",
+          "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
         ]
       ],
       "chart": {
@@ -533,6 +569,10 @@ const awards = {
         [
           "轉機行程",
           "各航段分開扣哩。持旅行社開立的機票需候補升等時，請洽長榮訂位人員。"
+        ],
+        [
+          "共享帳戶",
+          "有兌換權限且已生效的共享獎勵哩程可為本人兌換合格立榮國際航段；不適用國內線。"
         ]
       ],
       "note": "長榮與立榮共用的國際線標準。請核對當班機型與實際承運人。",
@@ -540,6 +580,10 @@ const awards = {
         [
           "長榮與立榮升等規則",
           "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/eva-uni-air/"
+        ],
+        [
+          "長榮共享帳戶條款",
+          "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
         ]
       ],
       "chart": {
@@ -579,6 +623,10 @@ const awards = {
         [
           "開票",
           "請洽長榮航空非機場票務櫃檯。以英文姓名開票，搭機請攜帶英文姓名相符的政府核發附照片證件。"
+        ],
+        [
+          "共享帳戶",
+          "限個人帳戶內同一會員的有效哩程；長榮共享帳戶不適用國內線酬賓票。"
         ]
       ],
       "note": "表列立榮自營國內定期航班，單程為來回的一半。自開票日起六個月內有效，國際線另查長榮標準。",
@@ -590,6 +638,10 @@ const awards = {
         [
           "國際線與立榮國內線訂位代碼",
           "https://www.evaair.com/en-tw/infinity-mileageLands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/"
+        ],
+        [
+          "長榮共享帳戶條款",
+          "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
         ]
       ],
       "chart": {
@@ -641,6 +693,18 @@ const awards = {
         [
           "座艙配置",
           "華航 777-300ER、A350 等機型設有豪經艙。實際銷售艙等依航班而定，機型異動時仍依原航線標準計算。"
+        ],
+        [
+          "即時扣哩",
+          "已取消核獎號碼機制；機位確認後即扣除有效哩程或升等券。原未使用獎項的轉換依官方過渡規則。"
+        ],
+        [
+          "升等後累積",
+          "按原票艙等，只能累積至華夏計畫，無法累積至其他航空。"
+        ],
+        [
+          "機場候補",
+          "未先確認升等者須等報到程序完成、升等艙仍有機位才辦理；機場及網站不受理升等取消或更改，退款只退當日有效哩程。"
         ]
       ],
       "note": "豪經艙升等機位代碼是 P，商務艙是 I。請按原票訂位代碼查詢。",
@@ -932,14 +996,34 @@ const awards = {
         ],
         [
           "臨櫃開票",
-          "透過華航各地分公司開票，須按「稀少／候補」級別兌換。除香港出發外，含華航或華信國際線的行程另收不可退的訂位服務費。"
+          "各地分公司開票按稀少／候補級別。行程從香港以外出發、含華航或華信國際線時另收訂位服務費；官網全未用票 7 日內退票例外。"
         ],
         [
           "關島行程",
           "無法開立關島經台北往返美國的酬賓行程。"
+        ],
+        [
+          "兌換資格與艙碼",
+          "會員需有有效哩程，可用親友轉讓哩程。酬賓經濟／豪經／商務的訂位代碼為 X／Z／O。"
+        ],
+        [
+          "國際線退票",
+          "會員專區全未用或部分未用均免退票手續費，只退有效哩程。開票後 7 日內完成官網全未用退票可退訂位服務費；各地分公司退票收新台幣 1,500 元或等值貨幣。"
+        ],
+        [
+          "國際線變更",
+          "全未用可退回仍有效哩程並依新日期的供需級別重新開票；已部分使用不可改航點或艙等。分公司只能改同級或較高兌換級別，每次新台幣 1,500 元或等值貨幣。"
+        ],
+        [
+          "未登機費",
+          "未於起飛前取消且未搭乘，改／退票時須付長程 USD 100 或短程 USD 50；行程含長程航段按長程計。"
+        ],
+        [
+          "開票限制",
+          "不得與付費機票合開一本；酬賓票不提供補差額升等或免費轉機住宿。"
         ]
       ],
-      "note": "表中列出部分航點。出發前請在華航「酬賓空位查詢」確認班次適用級別及機位。",
+      "note": "表中亞洲航點例子僅為非官方分區參考；兌換哩程、供需級別取自華航，實際航點分類與機位請查官方酬賓空位查詢。",
       "links": [
         [
           "華航與華信酬賓機票",
@@ -1390,6 +1474,10 @@ const awards = {
         [
           "辦理方式",
           "起飛 72 小時前可登入華夏會員專區申請。72 小時內請洽華航客服或分公司。"
+        ],
+        [
+          "即時扣哩",
+          "已取消核獎號碼機制。已確認升等機位時扣除有效哩程或升等券；升等後里程仍按原票累積至華夏。"
         ]
       ],
       "note": "華航與華信共用的國際線標準。請核對當班機型與實際承運人。",
@@ -1528,6 +1616,14 @@ const awards = {
         [
           "機型範例",
           "A350-900 及 A350-1000 設有豪經艙，訂位時請確認當班提供的艙等。"
+        ],
+        [
+          "逐段扣哩",
+          "每一航段單獨計算。例如東京經台北到洛杉磯，兩段分別適用亞洲內及亞洲至美洲標準。"
+        ],
+        [
+          "升等後權益",
+          "行李、Wi-Fi、預選座位依升等後艙等的全額票；改退票及未登機費沿用原票。哩程仍依原票，限累積 COSMILE。"
         ]
       ],
       "links": [
@@ -1550,6 +1646,30 @@ const awards = {
         [
           "A350-1000 座艙配置",
           "https://www.starlux-airlines.com/zh-Global/about-us/media-center/news/2026/20260210"
+        ],
+        [
+          "現行 COSMILE 會員方案（升等表）",
+          "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=24"
+        ],
+        [
+          "亞洲兩／四艙等升等標準",
+          "https://www.starlux-airlines.com/en-AU/cosmile/cosmile-plan/redeem-upgrade-award"
+        ],
+        [
+          "澳洲至紐西蘭升等",
+          "https://www.starlux-airlines.com/zh-TW/cosmile/cosmile-plan/redeem-upgrade-award/redeem-upgrade-award-Australia-NewZealand"
+        ],
+        [
+          "亞洲至大洋洲升等",
+          "https://www.starlux-airlines.com/zh-Global/cosmile/cosmile-plan/redeem-upgrade-award/redeem-upgrade-award-Asia-Oceania"
+        ],
+        [
+          "預計開航公告",
+          "https://latestnews.starlux-airlines.com/en-US/about-us/travel-advisories/advisories/latest-news/oceania-sale"
+        ],
+        [
+          "A330neo 兩艙等座位圖",
+          "https://www.starlux-airlines.com/en-Global/experience/walk-into-starlux/our-fleet/a330neo"
         ]
       ],
       "chart": {
@@ -1612,6 +1732,28 @@ const awards = {
               ]
             ],
             "四艙等航班每次限升一級。升頭等艙須持商務艙基本票 C 或全額票 J。"
+          ],
+          [
+            "澳洲與紐西蘭 · 兩艙等",
+            [
+              [
+                "經濟艙 L/M/K/H/B/Y",
+                "商務艙",
+                18000
+              ]
+            ],
+            "官方已公布航段升等價。台北－雪梨－奧克蘭航線預計 2027/3/23 啟航（雪梨至奧克蘭班表為當地次日起）；尚未確認升等機位。"
+          ],
+          [
+            "亞洲與大洋洲 · 兩艙等",
+            [
+              [
+                "經濟艙 L/M/K/H/B/Y",
+                "商務艙",
+                60000
+              ]
+            ],
+            "官方已公布航段升等價。台北經雪梨至奧克蘭預計 2027/3/23 開航；實際升等須有合格機位。"
           ]
         ]
       },
@@ -1639,6 +1781,14 @@ const awards = {
         [
           "開票與效期",
           "開票後一年內有效。2026 年 7 月 1 日起開票或改票，另收不可退的訂位服務費，行程自香港出發者除外。"
+        ],
+        [
+          "兌換後累積",
+          "酬賓機票不累積獎勵及卡級哩程或有效航段；既有會籍禮遇仍依官網條款。"
+        ],
+        [
+          "多段或開口",
+          "無法於線上選出的開口、中停或混艙行程，須洽星宇客服。酬賓票不可補差額升等。"
         ]
       ],
       "note": "表列星宇自營航班，實際開放艙等依機型及酬賓機位而定。",
@@ -1654,6 +1804,10 @@ const awards = {
         [
           "大洋洲開航公告",
           "https://latestnews.starlux-airlines.com/en-US/about-us/travel-advisories/advisories/latest-news/oceania-sale"
+        ],
+        [
+          "A330neo 兩艙等座位圖",
+          "https://www.starlux-airlines.com/en-Global/experience/walk-into-starlux/our-fleet/a330neo"
         ]
       ],
       "chart": {
@@ -1712,7 +1866,7 @@ const awards = {
             ""
           ],
           [
-            "亞洲與美洲、歐洲或大洋洲",
+            "亞洲與美洲、歐洲",
             [
               [
                 "經濟艙",
@@ -1735,7 +1889,7 @@ const awards = {
                 260000
               ]
             ],
-            "頭等艙依 2026 年 10 月 1 日起開票標準。台北經雪梨至奧克蘭預計 2027 年 3 月 23 日開航。"
+            "頭等艙依 2026/10/1 起開票標準；澳洲和紐西蘭另列兩艙等航線。"
           ],
           [
             "澳洲與紐西蘭",
@@ -1746,22 +1900,28 @@ const awards = {
                 35000
               ],
               [
-                "豪華經濟艙",
-                20000,
-                40000
-              ],
-              [
                 "商務艙",
                 30000,
                 60000
-              ],
-              [
-                "頭等艙",
-                60000,
-                120000
               ]
             ],
-            "雪梨至奧克蘭預計 2027 年 3 月 23 日開航。以下為航區標準，實際可換艙等依機型與機位而定。"
+            "台北－雪梨－奧克蘭航線預計 2027/3/23 啟航，A330neo 為經濟與商務兩艙等；官方公布的同區豪經與頭等哩程標準不代表開航班次提供該艙。"
+          ],
+          [
+            "亞洲與大洋洲",
+            [
+              [
+                "經濟艙",
+                50000,
+                100000
+              ],
+              [
+                "商務艙",
+                90000,
+                180000
+              ]
+            ],
+            "台北－雪梨－奧克蘭航線預計 2027/3/23 啟航。依官方航區表及預定 A330neo 兩艙等顯示，實際酬賓機位另查。"
           ]
         ]
       },
@@ -3612,6 +3772,18 @@ const awards = {
         [
           "不適用",
           "獎勵機票、其他航空公司執飛的共掛航班，以及不符合兌換條件的票價。mySQupgrade 另按當次報價。"
+        ],
+        [
+          "人工辦理服務費",
+          "2026/12/1 起，新航客服或營業處辦理可線上處理的哩程升等，另收 USD 50 或 5,000 哩；無法線上辦理的交易及 PPS Club 主／附卡會員免此附加費。"
+        ],
+        [
+          "PPS Advance Upgrade 獎勵",
+          "2027/1/1 00:00（新加坡時間）起，當時仍有效未用的升等獎勵可單向轉為兩張各折抵 50,000 哩的券。未轉換且到期未用會自動轉換；新券自轉換起 12 個月，可供本人或已指定的兌換受益人換票／升等。非直接入帳 100,000 哩。"
+        ],
+        [
+          "2027 PPS 里程碑",
+          "Solitaire PPS Club 自 2027/1/1 起達 70,000 PPS Value 時獲兩張各折抵 50,000 哩券；達 100,000 PPS Value 時獲 Advance Upgrade，依規則可轉成兩券。此前已獲獎勵依原期限及條款。"
         ]
       ],
       "note": "經濟艙 K、V、N、Q，優選經濟艙 R 及商務艙 D 不適用哩程升等。符合條件的經濟艙可直接升至商務艙，須有升等機位。稅費另計。",
@@ -3651,6 +3823,18 @@ const awards = {
         [
           "新航套房與 A380 航班",
           "https://www.singaporeair.com/en_UK/us/flying-withus/cabins/suites-and-first-class/suites/"
+        ],
+        [
+          "2027 年 PPS 與 KrisFlyer 更新",
+          "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/programme-updates-2027/"
+        ],
+        [
+          "人工辦理與兌換服務費",
+          "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/forms-and-fees/service-fees/"
+        ],
+        [
+          "2026／2027 年 PPS 里程碑獎勵",
+          "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/ppsclub/ppsrewards/"
         ]
       ],
       "scope": "按出發地、目的地與原票子艙等查單程升等哩程。Saver 和 Advantage 各有機位限制。",
@@ -3795,6 +3979,22 @@ const awards = {
         [
           "中停如何扣哩",
           "預訂免費中停且全程同一獎勵類型時，系統比較分段加總與整趟行程所需的哩程，採較低者。"
+        ],
+        [
+          "人工辦理服務費",
+          "2026/12/1 起，選定可線上處理的人工兌換或票務變更另收 USD 50 或 5,000 哩。不支援線上辦理的交易與 PPS Club 主／附卡會員免附加費；其他改退票費仍照規則。"
+        ],
+        [
+          "改票及退票",
+          "自營 Saver 改日期 USD 25、Advantage／Access 免費；自營改航線／艙等／獎勵類別或加中停皆 USD 25。全程未用且票與哩程仍有效時，Saver 退哩 USD 75、Advantage／Access USD 50；新行程耗哩較低不退差額。"
+        ],
+        [
+          "未登機",
+          "經濟、豪經、商務、頭等分別 USD 100／200／300／300，另加其他適用手續費。"
+        ],
+        [
+          "酷航 ScootPlus（預告）",
+          "新航公告 2027 年初將開放酷航 ScootPlus 酬賓兌換；尚無正式哩程表與確切日期。現行酷航經濟艙仍用獨立固定表，在酷航官網／App 兌換。"
         ]
       ],
       "note": "表內字母是獎勵票的訂位代碼。獎勵票不能再用哩程升等。",
@@ -3826,6 +4026,14 @@ const awards = {
         [
           "Access 兌換條款",
           "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub_krisflyer/others/AccessRedemptionTC.pdf"
+        ],
+        [
+          "2027 年 PPS 與 KrisFlyer 更新",
+          "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/programme-updates-2027/"
+        ],
+        [
+          "人工辦理與兌換服務費",
+          "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/forms-and-fees/service-fees/"
         ]
       ],
       "scope": "每人單程。查轉機行程請選起訖航區，最後以訂位頁顯示的總哩程為準。",
@@ -9051,18 +9259,53 @@ const awards = {
     "t": {
       "type": "固定哩程",
       "rows": [
-        ["表格範圍", "自 2026 年 4 月 1 日起。僅列可兌換航區組合，實際航班與轉機請查酷航。吉達及 ScootPlus 暫不適用。"],
-        ["馬來西亞", "第 3 區為古晉、美里、亞庇、詩巫，其餘為第 2 區。"],
-        ["印尼", "雅加達、北干巴魯、克塔加蒂、巴東、勿里洞屬第 4 區。拉布安巴佐屬第 7 區，其餘屬第 5 區。"],
-        ["泰國", "清邁、蘇梅、清萊屬第 7 區，其餘為第 6 區。"],
-        ["中國", "海口、南寧、廣州與台灣、港澳同屬第 10 區，其他中國航點為第 11 區。"],
-        ["預訂方式", "登入 KrisFlyer，於酷航官網或 App 搜尋時選「兌換航班」"],
-        ["適用範圍", "酷航經濟艙有獨立兌換表，請勿套用新加坡航空自營航班的級距。"]
+        [
+          "表格範圍",
+          "自 2026 年 4 月 1 日起。僅列可兌換航區組合，實際航班與轉機請查酷航。吉達及 ScootPlus 暫不適用。"
+        ],
+        [
+          "馬來西亞",
+          "第 3 區為古晉、美里、亞庇、詩巫，其餘為第 2 區。"
+        ],
+        [
+          "印尼",
+          "雅加達、北干巴魯、克塔加蒂、巴東、勿里洞屬第 4 區。拉布安巴佐屬第 7 區，其餘屬第 5 區。"
+        ],
+        [
+          "泰國",
+          "清邁、蘇梅、清萊屬第 7 區，其餘為第 6 區。"
+        ],
+        [
+          "中國",
+          "海口、南寧、廣州與台灣、港澳同屬第 10 區，其他中國航點為第 11 區。"
+        ],
+        [
+          "預訂方式",
+          "登入 KrisFlyer，於酷航官網或 App 搜尋時選「兌換航班」"
+        ],
+        [
+          "適用範圍",
+          "酷航經濟艙有獨立兌換表，請勿套用新加坡航空自營航班的級距。"
+        ],
+        [
+          "ScootPlus（預告）",
+          "KrisFlyer 公告 2027 年初將新增 ScootPlus 酬賓機票。正式哩程額與確切生效日尚待公布，現行經濟艙表不可套用 ScootPlus。"
+        ]
       ],
       "note": "每人單程基本票價，稅費及加購另付。不可候補或升至 ScootPlus。",
       "links": [
-        ["酷航單程表", "https://cdn.flyscoot.com/prod/docs/default-source/scoot-award-chart/scoot-award-chart-pdf.pdf"],
-        ["兌換流程", "https://www.flyscoot.com/zhtw/krisflyer/redeem-krisflyer-miles"]
+        [
+          "酷航單程表",
+          "https://cdn.flyscoot.com/prod/docs/default-source/scoot-award-chart/scoot-award-chart-pdf.pdf"
+        ],
+        [
+          "兌換流程",
+          "https://www.flyscoot.com/zhtw/krisflyer/redeem-krisflyer-miles"
+        ],
+        [
+          "2027 年 KrisFlyer 兌換更新",
+          "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/programme-updates-2027/"
+        ]
       ],
       "distanceGuide": ["先分直飛和轉機", "全程限酷航自營經濟艙。台灣直飛日本或南韓適用第 17 區，請勿套用第 10 與 13 區的轉機價格。"],
       "chart": {
@@ -17240,6 +17483,14 @@ const awards = {
         [
           "不同艙等",
           "同一單程若混搭艙等，依各航段占該單程飛行距離的比例，分別計算各艙等所需哩程。"
+        ],
+        [
+          "同行貴賓機票獎勵（2027/1/5 停止）",
+          "2027/1/5 00:00（香港時間）起停止新兌換，即使此前購買合格付費票亦不例外。此前已簽發的同行獎勵票仍有效，可按機位及費用更改日期或取消退票，但不可重新開票。"
+        ],
+        [
+          "夥伴飛行獎勵新制",
+          "2027/1/5 起新開票的合作航空獎勵里數依航線／艙等調整；1/5 之前已開票者，其後只改航班日期仍可沿用舊里數，其他變更用新標準。國泰自家標準獎勵、升等及寰宇一家多家航空獎勵不調整。"
         ]
       ],
       "note": "",
@@ -17255,6 +17506,14 @@ const awards = {
         [
           "標準獎勵條款",
           "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=20"
+        ],
+        [
+          "同行貴賓機票獎勵停止（條款第 26 節）",
+          "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-conditions-of-use-2027-enTW.pdf#page=14"
+        ],
+        [
+          "2027/1/5 航空夥伴兌換調整公告",
+          "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
         ]
       ],
       "distanceGuide": [

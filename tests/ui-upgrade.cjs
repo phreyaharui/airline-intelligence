@@ -129,6 +129,19 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
     });
     assert.deepEqual(failures,[]);
    }
+   // Future Oceania route rates are published, but availability remains unconfirmed.
+   for(const [index,amount] of [[3,'18,000'],[4,'60,000']]){
+    await page.goto(base+'awards/?view=upgrade&airline=JX&route='+index+'&rbd=L');
+    assert.match(await page.innerText('#panel'),new RegExp(amount));
+    assert.match(await page.innerText('#panel'),/2027\/3\/23/);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+   }
+   await page.goto(base+'awards/?view=ticket&airline=JX&route=4');
+   assert.match(await page.innerText('#panel'),/90,000/);
+   assert.match(await page.innerText('#panel'),/兩艙等/);
+   await page.goto(base+'awards/?view=ticket&airline=BR&partner=NH');
+   assert.match(await page.innerText('#panel'),/不可使用共享帳戶/);
+   assert.deepEqual(errors,[]);
    console.log('PASS primary navigation, comparison, membership illustrations, and BR context',engine,width);
    await page.close();
   }

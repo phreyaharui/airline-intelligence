@@ -1,0 +1,35 @@
+{
+  "BR": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核對共享排除與星盟航段限制；正式下載頁面未公開呈現哩程矩陣，暫不填數字。各夥伴艙等仍須依航班核對。",
+    "sources": [
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/star-alliance/",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/star-alliance/"
+    ],
+    "hash": "2593fb7db38b93a064f65b09ee31254d0d1462b245c5c93d7c028194bbddbfc2"
+  },
+  "JX": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "新手冊第20至22頁全數核對AS與EY票表及限制；EY恰4501哩仍未明列。",
+    "sources": [
+      "https://www.starlux-airlines.com/zh-TW/cosmile/cosmile-plan/airline-alliance",
+      "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=20",
+      "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=21",
+      "https://www.starlux-airlines.com/zh-TW/cosmile/cosmile-plan/airline-alliance/airline-alliance-EY",
+      "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=22"
+    ],
+    "hash": "64c25bb807c880b379c3bfe853733b8925cf10fe46f673db182706b72490d711"
+  },
+  "CX": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核對2027/1/5前開票的夥伴獎勵日期變更保護；未重查完整夥伴航區矩陣。",
+    "sources": [
+      "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
+    ],
+    "hash": "2f142e72bbccee744a4b85f4ba4a1b2f17cc1b8c9e16f51e832e0d3c3235199f"
+  }
+}
