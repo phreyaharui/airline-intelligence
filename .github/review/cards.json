@@ -12,5 +12,16 @@
       "https://www.prioritypass.com/en-GB/lounges/japan/haneda/hnd20-power-lounge-premium"
     ],
     "hash": "adea34e10b9f2fd58dc0b877602146f9f0733a72f2fa026431bc73f10945c64a"
+  },
+  "TPE": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-04",
+    "note": "東方宇逸 2027 年 1 月夜間維護 4 次，跨日營業時間及台灣 PP 附表已更新；其他館及入場方案未逐項複查。",
+    "sources": [
+      "https://www.orientalclublounge.com/news-detail/ChangeOpeningHours-Dec/",
+      "https://www.orientalclublounge.com/news-detail/ChangeOpeningHours-Jan2027/"
+    ],
+    "hash": "974a9be5d58ec65c4103c8a7c1cf63062e7d1e8bef8e0c157baf18b2a4ba3ba0"
   }
 }

@@ -724,6 +724,11 @@ assert.match(roomByName('HU','HAK','金鵬閣'),/47 號.*銀卡/);
 assert.match(roomByName('VN','SGN','Premier'),/13 號.*百萬哩.*3 位/);
 assert.match(roomByName('VN','SGN','Lotus Lounge（國內線）'),/10 號/);
 assert.match(roomHTML('BI','SIN'),/Ambassador Transit/);
+assert.match(roomByName('PR','MNL','北翼'),/Million Miler.*Premier Elite/);
+assert.doesNotMatch(roomByName('PR','MNL','北翼'),/Comfort Class/);
+assert.match(roomByName('PR','MNL','南翼'),/Elite.*Comfort Class/);
+assert.match(roomByName('PR','MNL','南翼'),/PHP 1,750/);
+assert.doesNotMatch(roomByName('PR','MNL','南翼'),/<th scope="row">(?:Premier Elite|Million Miler)/);
 assert.match(roomByName('MH','NRT','Sakura'),/3 樓.*藍寶石/);
 assert.match(roomByName('MH','NRT','First Class'),/4 樓.*綠寶石/);
 for(const [time,current,old] of [

@@ -15167,19 +15167,17 @@ const loungeGuide = {
      "area": "T2 · 北翼 7 號登機門附近",
      "name": "Mabuhay Lounge（國內線北翼）",
      "kind": "自營",
-     "access": "菲航國內線 Comfort Class 及符合資格的 Mabuhay Miles 會員，須持當日登機證。",
-     "guest": "依卡級及同行航班",
+     "access": "菲航指定北翼供商務艙、Mabuhay Miles Million Miler／Premier Elite 及符合資格同行者使用，須持當日登機證。",
+     "guest": "依卡級，同班機",
      "links": [
       386,
       131,
       132,
-      387
+      387,
+      807,
+      466
      ],
      "rules": [
-      [
-       "Mabuhay Miles Elite",
-       "限本人"
-      ],
       [
        "Premier Elite",
        "可帶 1 位同班旅客"
@@ -15187,23 +15185,28 @@ const loungeGuide = {
       [
        "Million Miler",
        "可帶 2 位同班旅客"
+      ],
+      [
+       "商務艙同行者",
+       "未含於本人艙等或會籍者須另取得入場資格"
       ]
      ],
-     "note": "週一、四、六全天。週二、日 00:00–22:00，週三 01:30–23:59，週五 00:00–21:00。"
+     "note": "週一、四、六全天。週二、日 00:00–22:00，週三 01:30–23:59，週五 00:00–21:00。依菲航指定館別及當班名額使用。"
     },
     {
      "code": "MNL",
      "area": "T2 · 南翼 10 號登機門附近",
      "name": "Mabuhay Lounge（國內線南翼）",
      "kind": "自營",
-     "access": "菲航國內線 Comfort Class 及符合資格的 Mabuhay Miles 會員，須持當日登機證。",
-     "guest": "依卡級及同行航班",
+     "access": "菲航指定南翼供 Mabuhay Miles Elite、Comfort Class、符合資格的非營收旅客、特殊服務及合作航空旅客與付費使用者，須持當日登機證。",
+     "guest": "Elite 限本人；其他同行者依自身資格或付費入場",
      "links": [
       386,
       131,
       132,
       387,
-      130
+      807,
+      466
      ],
      "rules": [
       [
@@ -15211,12 +15214,8 @@ const loungeGuide = {
        "限本人"
       ],
       [
-       "Premier Elite",
-       "可帶 1 位同班旅客"
-      ],
-      [
-       "Million Miler",
-       "可帶 2 位同班旅客"
+       "myPAL Lounge",
+       "標準付費方案 PHP 1,750／人，最早預計起飛前 3 小時入場，依當班資格及名額"
       ]
      ],
      "note": "週二、日全天。週一 00:00–21:00，週三、四、六 00:00–22:00，週五 01:30–23:59。另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。"
