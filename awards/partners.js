@@ -7574,7 +7574,7 @@ const partnerData = {
        [11, 11, 17500, 22500, 27500, 35000]
       ]
      },
-     "note": "台灣屬第 2 區。若同一格有兩個數字，代表泰航官網與 PDF 不一致，請先洽 Royal Orchid Plus 核對。",
+     "note": "台灣屬第 2 區。若同一格有兩個數字，代表泰航官網與 PDF 不一致，請先洽 Royal Orchid Plus 核對。韓亞航空 OZ 獎勵票須於 2026/12/16 前（含當日）完成旅行；自 2026/12/17 起不再有效，故不可兌換。此為泰航 ROP 的適用期限。線上兌換星盟票僅限曼谷出發，其他出發地可透過泰航票務處；出票後不可改執飛航空。",
      "links": [
       ["泰航星盟單程表", "https://www.thaiairways.com/content/dam/thaiairways/pdf/THAI%20and%20Star%20Alliance%20Award%20Chart_One%20way_Updated_24MAR2026.pdf"],
       ["訂位與行程規定", "https://www.thaiairways.com/en-th/content/spend-miles/air-awards/"]

@@ -269,7 +269,7 @@ assert.match(panel('JL&route=1'), /121,000/);
 assert.match(panel('JL&route=3'), /158,000/);
 // Published single-direction networks must never invent a reverse trip.
 {
- for(const [id,n] of Object.entries({JL:42,MH:55,TG:73,TR:233,KQ:979,VJ:107,CZ:45,MF:15,MU:10,QF:10,JQ:10,AY:8,UX:7})){
+ for(const [id,n] of Object.entries({JL:42,MH:55,TG:84,TR:233,KQ:979,VJ:107,CZ:45,MF:15,MU:10,QF:10,JQ:10,AY:8,UX:7})){
   const c=records[id].t.chart;
   assert.equal(c.options.length,n,id);
   assert.equal(new Set(c.options.map(([name,,,group])=>JSON.stringify([group,name]))).size,n,id);
@@ -306,6 +306,28 @@ assert.match(panel('JX&route=4'), /90,000/);
 assert.match(panel('JX&route=4'), /2027\/3\/23/);
 assert.deepEqual(Array.from(records.JX.t.chart.options[4][1],r=>r[0]),['經濟艙','商務艙']);
 assert.deepEqual(Array.from(records.JX.t.chart.options[3][1],r=>r[0]),['經濟艙','商務艙']);
+// ROP Smart Miles Pay Lite is BKK-origin only and never an upgrade rate.
+const lite=records.TG.t.chart.options.slice(73);
+assert.equal(lite.length,11);
+assert.deepEqual(Array.from(lite[1][1],r=>Array.from(r)),[['經濟艙（Lite）',35000],['商務艙（Lite）',60000]]);
+assert(lite.every(o=>o[3]==='曼谷出發直飛 · Smart Miles Pay Lite'&&o[1].length===2&&o[2].includes('僅曼谷出發')));
+assert(!lite.some(o=>/廈門|峴港/.test(o[2])));
+assert.match(panel('TG&route=74'),/35,000.*60,000/);
+assert.match(panel('TG&route=74'),/僅曼谷出發/);
+assert.match(panel('TG&route=74'),/ticketCode">T<.*ticketCode">Z</);
+assert.match(panel('TG&route=0'),/17,500.*30,000/);
+assert.match(panel('TG&partner=NH'),/2026\/12\/17 起不再有效/);
+assert(!plans.TG.t.some(r=>r.to.includes('OZ')));
+for(const mobile of [false,true]){
+ const view=app('?view=upgrade&airline=NH');
+ assert.match(view('mobile.matches='+mobile+';draw();$("#panel").innerHTML'),/2026\/5\/19 起/);
+ assert.match(view('$("#panel").innerHTML'),/2027\/3\/31/);
+ assert.match(view('$("#panel").innerHTML'),/50,000/);
+ const jl=app('?view=upgrade&airline=JL');
+ assert.match(jl('mobile.matches='+mobile+';draw();$("#panel").innerHTML'),/出發當日機場臨櫃升等/);
+}
+assert.match(panel('JL'),/PLUS 依預估剩餘機位浮動/);
+assert.match(panel('JL'),/出發當天的機場臨櫃/);
 assert.match(panel('BR'), /共享帳戶/);
 assert.match(panel('CX'), /2027\/1\/5 00:00/);
 assert.match(panel('CX&partner=JL'), /僅改航班日期仍沿用舊哩程/);

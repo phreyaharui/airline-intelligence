@@ -7437,9 +7437,19 @@ const travel = {
         "未列明"
       ],
       [
-        "Enrich 白金卡、金卡",
+        "Enrich 主白金卡、金卡",
         "符合資格的航班可使用指定 Golden Lounge",
-        "依會籍及航班"
+        "1 人，同班機、同日並共同登記"
+      ],
+      [
+        "Enrich Platinum Companion 提名白金卡",
+        "2026/1/1 起，限持卡人使用合資格馬航館",
+        "限本人"
+      ],
+      [
+        "寰宇一家綠寶石、藍寶石",
+        "依聯盟資格使用指定 Golden Lounge",
+        "1 人，須搭聯盟合格航班，不限同班機"
       ],
       [
         "單次入場券",
@@ -7463,6 +7473,14 @@ const travel = {
       [
         "馬航 · 吉隆坡國內線館",
         "https://www.malaysiaairlines.com/my/en/experience/lounge.html?id=35"
+      ],
+      [
+        "Enrich 2026 白金提名同行卡條款",
+        "https://enrich.malaysiaairlines.com/EnrichUpdates2026.html"
+      ],
+      [
+        "Enrich 正式會員條款",
+        "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html"
       ]
     ],
     "loungeNote": "一般限預定起飛前 3 小時入場，轉機看下一班航班。商務套房旅客及 Enrich 白金會員轉機不受此時限，抵達時可短暫使用一次。現場購券時，2 至 12 歲兒童半價，未滿 2 歲由合格成人陪同免費。",
