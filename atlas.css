@@ -1296,7 +1296,7 @@ body:has(#comparison[open]){overflow:hidden}
 .updateTitle{display:flex;align-items:center;gap:7px;font-weight:700;white-space:nowrap;font-size:.92rem}
 .updateTitle .ic{width:17px;height:17px;flex:none}
 .updateTitle time{font-size:.81rem;font-variant-numeric:tabular-nums;font-weight:600;color:#637b96}
-.updateHeadline{font-size:.88rem;min-width:0;color:#526e8c}
+.updateHeadline{font-size:.88rem;flex:1;min-width:0;color:#526e8c}
 .updateDisclosure{margin-left:auto;color:#245892;font-size:1.1rem;line-height:1;flex:none}
 .updateDisclosure::before{content:"＋"}
 .homeUpdate[open] .updateDisclosure::before{content:"−"}
@@ -1343,7 +1343,7 @@ body:has(#comparison[open]){overflow:hidden}
    The date/headline stay readable at phone widths, with one disclosure control. */
 #homeQuick{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:0;margin:8px auto 0;padding:0;background:#fff;border:1px solid #d9e5f1;border-radius:10px;min-width:0}
 #homeQuick .homeUpdate{border:0;border-radius:0;background:#fff}
-#homeQuick .homeReverse{border-left:1px solid #d9e5f1;align-self:stretch;border-radius:0 9px 9px 0;background:#fff}
+#homeQuick .homeReverse{border-left:1px solid #d9e5f1;align-self:start;border-radius:0 9px 9px 0;background:#fff}
 #homeQuick .homeReverse:hover{background:#edf4ff}
 #homeQuick .homeMemory{grid-column:1/-1;border-top:1px solid #e1e9f3;padding:2px 7px 4px;margin:0;min-width:0}
 #homeQuick .quickMemoryChip{min-height:35px;background:#f7faff}
@@ -1352,7 +1352,7 @@ body:has(#comparison[open]){overflow:hidden}
  .site-notice+#homeQuick+main.wrap{padding-top:9px;min-height:0}
  #homeQuick{margin-top:6px}
  #homeQuick .homeReverse small{display:none}
- #homeQuick .homeReverse{padding-inline:8px;gap:5px}
+ #homeQuick .homeReverse{padding-inline:8px;gap:5px;min-height:48px}
  .homeUpdate summary{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:center;gap:2px 5px;padding:5px 9px;min-height:48px}
  .updateTitle{font-size:.82rem;gap:5px}
  .updateTitle .ic{display:none}
