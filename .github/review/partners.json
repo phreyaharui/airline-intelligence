@@ -22,5 +22,14 @@
       "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=22"
     ],
     "hash": "64c25bb807c880b379c3bfe853733b8925cf10fe46f673db182706b72490d711"
+  },
+  "CX": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核對2027/1/5前開票的夥伴獎勵日期變更保護；未重查完整夥伴航區矩陣。",
+    "sources": [
+      "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
+    ],
+    "hash": "2f142e72bbccee744a4b85f4ba4a1b2f17cc1b8c9e16f51e832e0d3c3235199f"
   }
 }

@@ -3772,6 +3772,18 @@ const awards = {
         [
           "不適用",
           "獎勵機票、其他航空公司執飛的共掛航班，以及不符合兌換條件的票價。mySQupgrade 另按當次報價。"
+        ],
+        [
+          "人工辦理服務費",
+          "2026/12/1 起，新航客服或營業處辦理可線上處理的哩程升等，另收 USD 50 或 5,000 哩；無法線上辦理的交易及 PPS Club 主／附卡會員免此附加費。"
+        ],
+        [
+          "PPS Advance Upgrade 獎勵",
+          "2027/1/1 00:00（新加坡時間）起，當時仍有效未用的升等獎勵可單向轉為兩張各折抵 50,000 哩的券。未轉換且到期未用會自動轉換；新券自轉換起 12 個月，可供本人或已指定的兌換受益人換票／升等。非直接入帳 100,000 哩。"
+        ],
+        [
+          "2027 PPS 里程碑",
+          "Solitaire PPS Club 自 2027/1/1 起達 70,000 PPS Value 時獲兩張各折抵 50,000 哩券；達 100,000 PPS Value 時獲 Advance Upgrade，依規則可轉成兩券。此前已獲獎勵依原期限及條款。"
         ]
       ],
       "note": "經濟艙 K、V、N、Q，優選經濟艙 R 及商務艙 D 不適用哩程升等。符合條件的經濟艙可直接升至商務艙，須有升等機位。稅費另計。",
@@ -3811,6 +3823,18 @@ const awards = {
         [
           "新航套房與 A380 航班",
           "https://www.singaporeair.com/en_UK/us/flying-withus/cabins/suites-and-first-class/suites/"
+        ],
+        [
+          "2027 年 PPS 與 KrisFlyer 更新",
+          "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/programme-updates-2027/"
+        ],
+        [
+          "人工辦理與兌換服務費",
+          "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/forms-and-fees/service-fees/"
+        ],
+        [
+          "2026／2027 年 PPS 里程碑獎勵",
+          "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/ppsclub/ppsrewards/"
         ]
       ],
       "scope": "按出發地、目的地與原票子艙等查單程升等哩程。Saver 和 Advantage 各有機位限制。",
@@ -3955,6 +3979,22 @@ const awards = {
         [
           "中停如何扣哩",
           "預訂免費中停且全程同一獎勵類型時，系統比較分段加總與整趟行程所需的哩程，採較低者。"
+        ],
+        [
+          "人工辦理服務費",
+          "2026/12/1 起，選定可線上處理的人工兌換或票務變更另收 USD 50 或 5,000 哩。不支援線上辦理的交易與 PPS Club 主／附卡會員免附加費；其他改退票費仍照規則。"
+        ],
+        [
+          "改票及退票",
+          "自營 Saver 改日期 USD 25、Advantage／Access 免費；自營改航線／艙等／獎勵類別或加中停皆 USD 25。全程未用且票與哩程仍有效時，Saver 退哩 USD 75、Advantage／Access USD 50；新行程耗哩較低不退差額。"
+        ],
+        [
+          "未登機",
+          "經濟、豪經、商務、頭等分別 USD 100／200／300／300，另加其他適用手續費。"
+        ],
+        [
+          "酷航 ScootPlus（預告）",
+          "新航公告 2027 年初將開放酷航 ScootPlus 酬賓兌換；尚無正式哩程表與確切日期。現行酷航經濟艙仍用獨立固定表，在酷航官網／App 兌換。"
         ]
       ],
       "note": "表內字母是獎勵票的訂位代碼。獎勵票不能再用哩程升等。",
@@ -3986,6 +4026,14 @@ const awards = {
         [
           "Access 兌換條款",
           "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub_krisflyer/others/AccessRedemptionTC.pdf"
+        ],
+        [
+          "2027 年 PPS 與 KrisFlyer 更新",
+          "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/programme-updates-2027/"
+        ],
+        [
+          "人工辦理與兌換服務費",
+          "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/forms-and-fees/service-fees/"
         ]
       ],
       "scope": "每人單程。查轉機行程請選起訖航區，最後以訂位頁顯示的總哩程為準。",
@@ -9211,18 +9259,53 @@ const awards = {
     "t": {
       "type": "固定哩程",
       "rows": [
-        ["表格範圍", "自 2026 年 4 月 1 日起。僅列可兌換航區組合，實際航班與轉機請查酷航。吉達及 ScootPlus 暫不適用。"],
-        ["馬來西亞", "第 3 區為古晉、美里、亞庇、詩巫，其餘為第 2 區。"],
-        ["印尼", "雅加達、北干巴魯、克塔加蒂、巴東、勿里洞屬第 4 區。拉布安巴佐屬第 7 區，其餘屬第 5 區。"],
-        ["泰國", "清邁、蘇梅、清萊屬第 7 區，其餘為第 6 區。"],
-        ["中國", "海口、南寧、廣州與台灣、港澳同屬第 10 區，其他中國航點為第 11 區。"],
-        ["預訂方式", "登入 KrisFlyer，於酷航官網或 App 搜尋時選「兌換航班」"],
-        ["適用範圍", "酷航經濟艙有獨立兌換表，請勿套用新加坡航空自營航班的級距。"]
+        [
+          "表格範圍",
+          "自 2026 年 4 月 1 日起。僅列可兌換航區組合，實際航班與轉機請查酷航。吉達及 ScootPlus 暫不適用。"
+        ],
+        [
+          "馬來西亞",
+          "第 3 區為古晉、美里、亞庇、詩巫，其餘為第 2 區。"
+        ],
+        [
+          "印尼",
+          "雅加達、北干巴魯、克塔加蒂、巴東、勿里洞屬第 4 區。拉布安巴佐屬第 7 區，其餘屬第 5 區。"
+        ],
+        [
+          "泰國",
+          "清邁、蘇梅、清萊屬第 7 區，其餘為第 6 區。"
+        ],
+        [
+          "中國",
+          "海口、南寧、廣州與台灣、港澳同屬第 10 區，其他中國航點為第 11 區。"
+        ],
+        [
+          "預訂方式",
+          "登入 KrisFlyer，於酷航官網或 App 搜尋時選「兌換航班」"
+        ],
+        [
+          "適用範圍",
+          "酷航經濟艙有獨立兌換表，請勿套用新加坡航空自營航班的級距。"
+        ],
+        [
+          "ScootPlus（預告）",
+          "KrisFlyer 公告 2027 年初將新增 ScootPlus 酬賓機票。正式哩程額與確切生效日尚待公布，現行經濟艙表不可套用 ScootPlus。"
+        ]
       ],
       "note": "每人單程基本票價，稅費及加購另付。不可候補或升至 ScootPlus。",
       "links": [
-        ["酷航單程表", "https://cdn.flyscoot.com/prod/docs/default-source/scoot-award-chart/scoot-award-chart-pdf.pdf"],
-        ["兌換流程", "https://www.flyscoot.com/zhtw/krisflyer/redeem-krisflyer-miles"]
+        [
+          "酷航單程表",
+          "https://cdn.flyscoot.com/prod/docs/default-source/scoot-award-chart/scoot-award-chart-pdf.pdf"
+        ],
+        [
+          "兌換流程",
+          "https://www.flyscoot.com/zhtw/krisflyer/redeem-krisflyer-miles"
+        ],
+        [
+          "2027 年 KrisFlyer 兌換更新",
+          "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/programme-updates-2027/"
+        ]
       ],
       "distanceGuide": ["先分直飛和轉機", "全程限酷航自營經濟艙。台灣直飛日本或南韓適用第 17 區，請勿套用第 10 與 13 區的轉機價格。"],
       "chart": {
@@ -17400,6 +17483,14 @@ const awards = {
         [
           "不同艙等",
           "同一單程若混搭艙等，依各航段占該單程飛行距離的比例，分別計算各艙等所需哩程。"
+        ],
+        [
+          "同行貴賓機票獎勵（2027/1/5 停止）",
+          "2027/1/5 00:00（香港時間）起停止新兌換，即使此前購買合格付費票亦不例外。此前已簽發的同行獎勵票仍有效，可按機位及費用更改日期或取消退票，但不可重新開票。"
+        ],
+        [
+          "夥伴飛行獎勵新制",
+          "2027/1/5 起新開票的合作航空獎勵里數依航線／艙等調整；1/5 之前已開票者，其後只改航班日期仍可沿用舊里數，其他變更用新標準。國泰自家標準獎勵、升等及寰宇一家多家航空獎勵不調整。"
         ]
       ],
       "note": "",
@@ -17415,6 +17506,14 @@ const awards = {
         [
           "標準獎勵條款",
           "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=20"
+        ],
+        [
+          "同行貴賓機票獎勵停止（條款第 26 節）",
+          "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-conditions-of-use-2027-enTW.pdf#page=14"
+        ],
+        [
+          "2027/1/5 航空夥伴兌換調整公告",
+          "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
         ]
       ],
       "distanceGuide": [

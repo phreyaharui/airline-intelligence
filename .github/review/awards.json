@@ -54,5 +54,35 @@
       "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=16"
     ],
     "hash": "41b30991edb96d2ed9edf8600ce8127dfc783824d9830659a5857c38a8acc0eb"
+  },
+  "SQ": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核對2026/12/1人工費用及2027/1/1 PPS獎勵，未重查完整航區矩陣；酷航新價待公布。",
+    "sources": [
+      "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/programme-updates-2027/",
+      "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/forms-and-fees/service-fees/",
+      "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/ppsclub/ppsrewards/"
+    ],
+    "hash": "044636c069f01e727184ef1e0f3a0597eb8f716bcefb2aa1bfaa6731f8322cb2"
+  },
+  "TR": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核對2027年酷航ScootPlus兌換預告；日期與里程尚未公布，原經濟艙矩陣未重查。",
+    "sources": [
+      "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/programme-updates-2027/"
+    ],
+    "hash": "5fc047317db8a526edb49974b2e51cc5391980f560c28e6a6ab0b2cc7a534403"
+  },
+  "CX": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "note": "核對2027/1/5同行獎勵及夥伴獎勵過渡規則；未重查完整航區矩陣。",
+    "sources": [
+      "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-conditions-of-use-2027-enTW.pdf#page=14",
+      "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
+    ],
+    "hash": "9eee9a4742b30347f59b247ebe5026dbdac0f9af15e959a39b460d9ddfc99fc6"
   }
 }

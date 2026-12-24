@@ -10001,7 +10001,7 @@ const partnerData = {
        "多家航空獎勵全程最多 50,000 飛行哩，可中停 5 次、轉機 2 次及開口 2 次"
       ]
      ],
-     "note": "夥伴機票自 2027 年 1 月 5 日起開票調高部分兌換額，寰宇一家多家航空獎勵維持原標準。",
+     "note": "夥伴機票自 2027 年 1 月 5 日起開票調高部分兌換額，寰宇一家多家航空獎勵維持原標準。2027/1/5 前已開票者，其後僅改航班日期仍沿用舊哩程；其他變更依新標準，須視機位及手續費。",
      "links": [
       [
        "網上即時兌換",
@@ -10045,7 +10045,7 @@ const partnerData = {
        "多家航空獎勵全程最多 50,000 飛行哩，可中停 5 次、轉機 2 次及開口 2 次"
       ]
      ],
-     "note": "夥伴機票自 2027 年 1 月 5 日起開票調高部分兌換額，寰宇一家多家航空獎勵維持原標準。",
+     "note": "夥伴機票自 2027 年 1 月 5 日起開票調高部分兌換額，寰宇一家多家航空獎勵維持原標準。2027/1/5 前已開票者，其後僅改航班日期仍沿用舊哩程；其他變更依新標準，須視機位及手續費。",
      "links": [
       [
        "適用成員",
@@ -10081,7 +10081,7 @@ const partnerData = {
        "依可兌換航班及確認時顯示的哩程計算"
       ]
      ],
-     "note": "部分夥伴機票自 2027 年 1 月 5 日起開票調高兌換額。",
+     "note": "部分夥伴機票自 2027 年 1 月 5 日起開票調高兌換額。2027/1/5 前已開票者，其後僅改航班日期仍沿用舊哩程；其他變更依新標準，須視機位及手續費。",
      "links": [
       [
        "網上即時兌換",
@@ -10112,7 +10112,7 @@ const partnerData = {
        "向國泰客服提交日期與起訖地，確認適用班次、艙等及所需哩程"
       ]
      ],
-     "note": "航線範圍依原合作公告，請先確認所選航班仍開放兌換。",
+     "note": "航線範圍依原合作公告，請先確認所選航班仍開放兌換。2027/1/5 前已開票者，其後僅改航班日期仍沿用舊哩程；其他變更依新標準，須視機位及手續費。",
      "links": [
       [
        "合作兌換公告",
@@ -10129,6 +10129,10 @@ const partnerData = {
       [
        "國泰單程距離規則",
        "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
+      ],
+      [
+       "2027/1/5 夥伴兌換調整公告",
+       "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
       ]
      ]
     },
@@ -10147,7 +10151,7 @@ const partnerData = {
        "向國泰客服提交日期與起訖地，確認適用班次、艙等及所需哩程"
       ]
      ],
-     "note": "航線範圍依原合作公告，請先確認所選航班仍開放兌換。",
+     "note": "航線範圍依原合作公告，請先確認所選航班仍開放兌換。2027/1/5 前已開票者，其後僅改航班日期仍沿用舊哩程；其他變更依新標準，須視機位及手續費。",
      "links": [
       [
        "合作兌換公告",
@@ -10164,6 +10168,10 @@ const partnerData = {
       [
        "國泰單程距離規則",
        "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
+      ],
+      [
+       "2027/1/5 夥伴兌換調整公告",
+       "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
       ]
      ]
     },
@@ -10182,7 +10190,7 @@ const partnerData = {
        "向國泰客服提交日期與起訖地，確認適用班次、艙等及所需哩程"
       ]
      ],
-     "note": "航線範圍依原合作公告，請先確認所選航班仍開放兌換。",
+     "note": "航線範圍依原合作公告，請先確認所選航班仍開放兌換。2027/1/5 前已開票者，其後僅改航班日期仍沿用舊哩程；其他變更依新標準，須視機位及手續費。",
      "links": [
       [
        "合作兌換公告",
@@ -10199,6 +10207,10 @@ const partnerData = {
       [
        "國泰單程距離規則",
        "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
+      ],
+      [
+       "2027/1/5 夥伴兌換調整公告",
+       "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
       ]
      ]
     },
@@ -10217,7 +10229,7 @@ const partnerData = {
        "向國泰客服提交日期與起訖地，確認適用班次、艙等及所需哩程"
       ]
      ],
-     "note": "航線範圍依原合作公告，請先確認所選航班仍開放兌換。",
+     "note": "航線範圍依原合作公告，請先確認所選航班仍開放兌換。2027/1/5 前已開票者，其後僅改航班日期仍沿用舊哩程；其他變更依新標準，須視機位及手續費。",
      "links": [
       [
        "合作兌換公告",
@@ -10234,6 +10246,10 @@ const partnerData = {
       [
        "國泰單程距離規則",
        "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
+      ],
+      [
+       "2027/1/5 夥伴兌換調整公告",
+       "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
       ]
      ]
     },
@@ -10252,7 +10268,7 @@ const partnerData = {
        "向國泰客服提交日期與起訖地，確認適用班次、艙等及所需哩程"
       ]
      ],
-     "note": "航線範圍依原合作公告，請先確認所選航班仍開放兌換。",
+     "note": "航線範圍依原合作公告，請先確認所選航班仍開放兌換。2027/1/5 前已開票者，其後僅改航班日期仍沿用舊哩程；其他變更依新標準，須視機位及手續費。",
      "links": [
       [
        "合作兌換公告",
@@ -10269,6 +10285,10 @@ const partnerData = {
       [
        "國泰單程距離規則",
        "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
+      ],
+      [
+       "2027/1/5 夥伴兌換調整公告",
+       "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
       ]
      ]
     },
@@ -10287,7 +10307,7 @@ const partnerData = {
        "向國泰客服提交日期與起訖地，確認適用班次、艙等及所需哩程"
       ]
      ],
-     "note": "航線範圍依原合作公告，請先確認所選航班仍開放兌換。",
+     "note": "航線範圍依原合作公告，請先確認所選航班仍開放兌換。2027/1/5 前已開票者，其後僅改航班日期仍沿用舊哩程；其他變更依新標準，須視機位及手續費。",
      "links": [
       [
        "合作兌換公告",
@@ -10304,6 +10324,10 @@ const partnerData = {
       [
        "國泰單程距離規則",
        "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
+      ],
+      [
+       "2027/1/5 夥伴兌換調整公告",
+       "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
       ]
      ]
     },
@@ -10318,7 +10342,7 @@ const partnerData = {
        "向國泰客服提交日期與起訖地，確認適用班次、艙等及所需哩程"
       ]
      ],
-     "note": "航線範圍依原合作公告，請先確認所選航班仍開放兌換。",
+     "note": "航線範圍依原合作公告，請先確認所選航班仍開放兌換。2027/1/5 前已開票者，其後僅改航班日期仍沿用舊哩程；其他變更依新標準，須視機位及手續費。",
      "links": [
       [
        "合作兌換公告",
@@ -10335,6 +10359,10 @@ const partnerData = {
       [
        "國泰單程距離規則",
        "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-terms-and-conditions-2026-zhTW.pdf#page=19"
+      ],
+      [
+       "2027/1/5 夥伴兌換調整公告",
+       "https://www.cathaypacific.com/cx/zh_TW/latest-news/other-news/upcoming-changes-to-airline-partner-awards-redemptions.html"
       ]
      ]
     },
