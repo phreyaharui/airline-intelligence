@@ -114,7 +114,7 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
    if(process.env.ATLAS_SCREENSHOTS)await birthdayPanel.screenshot({path:path.join(process.env.ATLAS_SCREENSHOTS,'birthday-'+width+'.png')});
    await birthdayDetails.locator(':scope > summary').click();
 
-   for(const [id,expect] of [['HU',/定級積分 100%/],['HX',/Club Autus/],['3U',/雙倍飛行里程/],['VJ',/2,500 SkyPoints/],['B7',/US\$100/],['AE',/2,000 哩/],['NU',/300 哩/],['UL',/1,000 哩/],['BX',/5 枚迷你章/],['QH',/1,500 點/],['A3',/3,000 獎勵哩程/],['9G',/500 獎勵點數/],['FZ',/勿將 EK 航班權益直接套用 FZ/]]){
+   for(const [id,expect] of [['HU',/定級積分 100%/],['HX',/Club Autus/],['3U',/雙倍飛行里程/],['VJ',/2,500 SkyPoints/],['B7',/US\$100/],['AE',/2,000 哩/],['NU',/300 哩/],['UL',/1,000 哩/],['BX',/5 枚迷你章/],['QH',/1,500 點/],['A3',/3,000 獎勵哩程/],['9G',/500 獎勵點數/],['FZ',/勿將 EK 航班權益直接套用 FZ/],['VS',/2,000 Virgin Points/]]){
     await page.goto(base+'?topic=membership&airline='+id);
     const details=page.locator('.birthdayBenefits');
     assert.equal(await details.count(),1,id+' birthday panel');

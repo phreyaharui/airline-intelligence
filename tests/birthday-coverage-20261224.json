@@ -81,17 +81,28 @@
       "id": "AF",
       "zh": "法國航空",
       "program": "Flying Blue",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.flyingblue.com/en/programme/more-info/tier-benefits",
+        "https://armenia.airfrance.com/information/flyingblue/statuts-et-xp",
+        "https://wwws.airfrance.fr/subscription/subscribe"
+      ],
+      "note": "Flying Blue 公開卡級及法文生日活動搜尋；法航 newsletter 聲明可能寄個人生日優惠，但非固定會員級別禮遇，未公布哩程、通路與額度。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "KL",
       "zh": "荷蘭皇家航空",
       "program": "Flying Blue",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.flyingblue.com/en/programme/more-info/tier-benefits",
+        "https://www.klm.com/information/flying-blue/program",
+        "https://www.klm.com/information/legal/privacy-policy",
+        "https://www.klm.com/subscription/subscribe"
+      ],
+      "note": "Flying Blue 公開等級及 KLM 一般會員計畫；隱私政策提及訂閱者個人生日優惠，並非 Flying Blue 固定權益；航空公司 107 週年促銷非會員生日。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "DL",
@@ -142,9 +153,13 @@
       "id": "BA",
       "zh": "英國航空",
       "program": "The British Airways Club",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.britishairways.com/content/the-british-airways-club/about-the-club/tiers-and-benefits/compare-the-tiers",
+        "https://www.britishairways.com/content/the-british-airways-club/about-the-club/terms-and-conditions?gslink=searchresults"
+      ],
+      "note": "British Airways Club 公開級別、條款及生日贈 Avios 搜尋未查得現行固定會員生日禮遇。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "QR",
@@ -351,9 +366,13 @@
       "id": "OS",
       "zh": "奧地利航空",
       "program": "Miles & More",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.austrian.com/ge/en/miles-and-more.html",
+        "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-comparison.html"
+      ],
+      "note": "奧航現行 Miles & More 計畫及共享等級比較、生日搜尋；未核實一般會員生日專屬贈哩，不以共同計畫類推航空公司優惠。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "AV",
@@ -367,9 +386,14 @@
       "id": "SN",
       "zh": "布魯塞爾航空",
       "program": "Miles & More",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.brusselsairlines.com/us/en/profile/travel-id",
+        "https://www.brusselsairlines.com/br/en/profile/travel-id/travel-id-data-protection",
+        "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-comparison.html"
+      ],
+      "note": "Travel ID 隱私條文可聯絡會員生日等個人場合，並未公布固定贈哩或專屬生日禮遇；Miles & More 共享卡級比較核對。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "CM",
@@ -383,9 +407,14 @@
       "id": "OU",
       "zh": "克羅埃西亞航空",
       "program": "Miles & More",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.croatiaairlines.com/Miles-and-More",
+        "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-comparison.html",
+        "https://www.croatiaairlines.com/resources/dokumenti/MM-pravila-uvjeti.pdf#page=1"
+      ],
+      "note": "克羅埃西亞航空及 Miles & More 共享卡級、官方生日活動搜尋未見現行固定生日贈點；聯名卡不當作一般會員。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "MS",
@@ -416,25 +445,40 @@
       "id": "AZ",
       "zh": "義大利航空",
       "program": "Miles & More",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.ita-airways.com/ch/en/support/support-faq/miles-and-more-faq",
+        "https://www.ita-airways.com/in/en/profile/miles-and-more.html",
+        "https://www.ita-airways.com/de/en/profile/travel-id/travel-id-privacy-policy",
+        "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-comparison.html"
+      ],
+      "note": "ITA 新制 Miles & More 及 Travel ID 隱私聲明僅提生日聯絡，未列現行固定生日贈點；舊計畫不套用新制。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "LO",
       "zh": "波蘭航空",
       "program": "Miles & More",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.lot.com/pl/en/explore/loyality-programms/miles-and-more",
+        "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-comparison.html"
+      ],
+      "note": "LOT 計畫及共享會員權益；生日搜尋出現兒童點數到 18 歲生日前保護，不屬生日贈點。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "LH",
       "zh": "德國漢莎航空",
       "program": "Miles & More",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-comparison.html",
+        "https://www.miles-and-more.com/row/en/program/status-benefits/points-system.html",
+        "https://www.miles-and-more.com/it/en/program/news/global_m_m_rebranding_press_2607.html"
+      ],
+      "note": "2026 Lufthansa Group Miles & More 新品牌及卡級比較、德英生日優惠搜尋；兒童生日效期及信用卡促銷不視為一般生日贈哩。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "ZH",
@@ -466,9 +510,13 @@
       "id": "LX",
       "zh": "瑞士國際航空",
       "program": "Miles & More",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.swiss.com/xx/en/book-and-manage/offers/miles-and-more",
+        "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-comparison.html"
+      ],
+      "note": "SWISS 官方常客計畫及 Miles & More 公開等級、生日活動搜尋；未查得現行固定生日贈哩。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "TP",
@@ -515,9 +563,14 @@
       "id": "UX",
       "zh": "歐洲航空",
       "program": "Air Europa SUMA",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.aireuropa.com/es/es/aea/suma/nuestro-programa.html",
+        "https://www.aireuropa.com/es/en/aea/suma/our-program/terms-and-conditions.html",
+        "https://www.aireuropa.com/us/es/aea/suma/nuestro-programa/nuestros-partners/ocio-y-compras/compra-regala-millas-suma.html"
+      ],
+      "note": "SUMA 公開等級及條款、西語生日搜尋未見固定生日贈哩；購買／贈送哩程非航空公司贈點。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "MU",
@@ -584,9 +637,14 @@
       "id": "SK",
       "zh": "北歐航空",
       "program": "EuroBonus",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.flysas.com/us-en/legal-info/eurobonus-conditions",
+        "https://www.sas.se/eurobonus",
+        "https://www.sas.se/juridisk-information/integritetspolicy"
+      ],
+      "note": "EuroBonus 公開計畫及條款，瑞典語及英文生日搜尋；隱私資料用於年齡與行銷資格，不代表生日點數。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "SV",
@@ -603,17 +661,28 @@
       "id": "RO",
       "zh": "羅馬尼亞航空",
       "program": "Flying Blue",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.flyingblue.com/en/earn/partners/airline-tarom",
+        "https://www.tarom.ro/en/skyteam",
+        "https://www.flyingblue.com/en/programme/more-info/tier-benefits"
+      ],
+      "note": "TAROM 與 Flying Blue 正式合作範圍、共享卡級及生日活動搜尋，未見 TAROM 現行生日會員贈哩，AF/KL 訂閱優惠不類推。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "VS",
       "zh": "維珍航空",
       "program": "Flying Club",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "published_candidate",
+      "sources": [
+        "https://www.virginatlantic.com/en-US/flying-club/membership-tiers/gold-benefits",
+        "https://www.virginatlantic.com/en-US/flying-club/membership-tiers",
+        "https://www.virginatlantic.com/en-US/policies/virgin-atlantic-flying-club-terms-and-conditions"
+      ],
+      "note": "官方 Gold 生日 2,000 Virgin Points，非定級點數，未明文要求購票或搭乘；Silver 續卡 2,000 不屬生日禮。",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "VS"
     },
     {
       "id": "MF",
@@ -656,9 +725,14 @@
       "id": "AY",
       "zh": "芬蘭航空",
       "program": "Finnair Plus",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.finnair.com/en/finnair-plus",
+        "https://www.finnair.com/en/finnair-plus/finnair-plus-rules",
+        "https://www.finnair.com/fi-fi/finnair-plus/finnair-plus--s%C3%A4%C3%A4nn%C3%B6t"
+      ],
+      "note": "Finnair Plus 公開會員規定及芬蘭語、英語生日優惠搜尋未見一般會員生日贈 Avios。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "HA",
@@ -672,9 +746,14 @@
       "id": "IB",
       "zh": "西班牙國家航空",
       "program": "Iberia Club",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.iberia.com/es/iberia-club/advantages/",
+        "https://www.iberia.com/es/iberia-club/buy-gift-avios/",
+        "https://www.iberia.com/es/faqs/iberia-club/Avios/"
+      ],
+      "note": "Iberia Club 卡級權益與西語生日活動搜尋；官方「生日送 Avios」是付費購買點數送他人，非會員生日贈點。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "MH",
@@ -797,9 +876,13 @@
       "id": "EN",
       "zh": "多洛米蒂航空",
       "program": "Miles & More",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.airdolomiti.eu/miles-and-more",
+        "https://www.miles-and-more.com/row/en/program/status-benefits/status-level-comparison.html"
+      ],
+      "note": "Air Dolomiti 官方合作與 Miles & More 卡級及生日活動搜尋未查得現行公開會員生日規則。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "CZ",
@@ -880,17 +963,27 @@
       "id": "FR",
       "zh": "瑞安航空",
       "program": "myRyanair",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://help.ryanair.com/hc/en-gb/articles/12893714507665-How-do-I-log-in-to-myRyanair-account",
+        "https://help.ryanair.com/hc/en-gb/sections/33595173440401-Ryanair-Prime-Benefits",
+        "https://corporate.ryanair.com/news/ryanair-closes-prime-membership-trial-from-28-nov/"
+      ],
+      "note": "myRyanair 及 Prime 試行計畫權益、生日活動搜尋；官方生日賀券為客人購買送禮，非生日會員贈券。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "U2",
       "zh": "易捷航空",
       "program": "easyJet Plus ／ Flight Club",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.easyjet.com/en/help/booking-and-check-in/our-routes-fares-and-products",
+        "https://plus.easyjet.com/en/terms",
+        "https://www.easyjet.com/en/terms-and-conditions/flight-club"
+      ],
+      "note": "easyJet Plus 與 Flight Club 會員條款（後者暫停新會員）及生日搜尋未見固定會員生日禮遇。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "WN",
@@ -1292,17 +1385,26 @@
       "id": "EI",
       "zh": "愛爾蘭航空",
       "program": "AerClub",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.aerlingus.com/localized/en/modals/aerclub-terms-and-conditions.html",
+        "https://mediacentre.aerlingus.com/factsheet/choose-rewards-with-aerclub",
+        "https://mediacentre.aerlingus.com/news/17062026/cross-the-atlantic-with-avios-aer-lingus-celebrates-10-years-of-aerclub-with-its-first-transatlantic-avios-only-flight"
+      ],
+      "note": "AerClub 會員條款、Choose Rewards 及生日搜尋；AerClub 10 週年活動不是會員個人生日。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "FI",
       "zh": "冰島航空",
       "program": "Saga Club",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.icelandair.com/frequent-flyer/",
+        "https://www.icelandair.com/support/terms-and-conditions/conditions-of-saga-club-membership/"
+      ],
+      "note": "Saga Club 現行會員計畫、條款及生日贈點搜尋未查得固定會員生日規則。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "BT",
@@ -1322,17 +1424,27 @@
       "id": "DE",
       "zh": "神鷹航空",
       "program": "Etihad Guest 合作",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.condor.com/en-gb/information-services/flight-extras/loyalty-program/",
+        "https://www.etihad.com/en-be/etihadguest/our-partners/airlines/condor",
+        "https://shop.condor.com/en/pages/newsletter"
+      ],
+      "note": "Condor 與 Etihad Guest 合作及生日搜尋；Condor Shop newsletter 明示填出生日期收個人生日禮，屬商城訂閱，非航空飛行會籍贈哩；不可套用於機票。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "VY",
       "zh": "伏林航空",
       "program": "Vueling Club",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://help.vueling.com/hc/en-gb/articles/19798798803985-Vueling-Club-tiers",
+        "https://help.vueling.com/hc/en-gb/articles/19798837008657-What-s-Vueling-Club",
+        "https://help.vueling.com/hc/en-gb/articles/19798837592593-Avios-and-how-to-use-them"
+      ],
+      "note": "Vueling Club 會員級別及 Avios 服務、西語生日活動搜尋，未查得固定會員生日贈點。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "GF",
@@ -1460,9 +1572,14 @@
       "id": "SB",
       "zh": "喀里多尼亞航空",
       "program": "Flying Blue",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.aircalin.com/fr/flying-blue",
+        "https://us.aircalin.com/en/flying-blue?rd=1",
+        "https://www.flyingblue.com/en/programme/more-info/tier-benefits"
+      ],
+      "note": "Aircalin 官方合作、Flying Blue 公開卡級及英法生日活動搜尋未查得 SB 固定生日贈哩，不類推法航荷航訂閱優惠。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "MK",
@@ -1500,9 +1617,14 @@
       "id": "LM",
       "zh": "洛根航空",
       "program": "Loganair Loyalty",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.loganair.co.uk/loyalty/avios/",
+        "https://www.loganair.co.uk/loyalty/loganair-loyalty-terms-conditions/",
+        "https://www.loganair.co.uk/loyalty/faqs/"
+      ],
+      "note": "Loganair 改為 Avios 後之會員條款與 FAQ、生日活動搜尋未見固定生日贈點；不沿用 Clan Points 舊活動。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "3C",

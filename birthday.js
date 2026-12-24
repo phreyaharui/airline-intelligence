@@ -1,6 +1,48 @@
 // Birthday perks: only source-backed offers, not a claim about programmes absent from this list.
 // Booking channel is distinct from the carrier/fare, registration or redemption channel.
 const birthdayBenefitsData = {
+ VS:{
+ "label": "金卡生日贈點",
+ "date": "2026-12-24",
+ "rows": [
+  [
+   "Red／Silver",
+   "未列生日贈點"
+  ],
+  [
+   "Gold（含終身 Gold）",
+   "2,000 Virgin Points"
+  ]
+ ],
+ "conditions": [
+  [
+   "領取與次數",
+   "Flying Club Gold 於生日當天享固定 2,000 Virgin Points；生日禮與 Silver 續卡贈點、飛行定級獎勵分開。"
+  ],
+  [
+   "訂票通路與航班",
+   "生日贈點官方卡級頁未明文要求購票、搭乘或指定通路，不能套用其他搭機累積規則。"
+  ],
+  [
+   "入帳與限制",
+   "屬 Virgin Points 獎勵點數，非 Tier Points；一般 Virgin Points 在合規維持會員資格時無指定兌換期限。官方未明示生日專屬補登程序。"
+  ]
+ ],
+ "sources": [
+  [
+   "Flying Club Gold 官方生日禮",
+   "https://www.virginatlantic.com/en-US/flying-club/membership-tiers/gold-benefits"
+  ],
+  [
+   "Flying Club 官方三級比較",
+   "https://www.virginatlantic.com/en-US/flying-club/membership-tiers"
+  ],
+  [
+   "Flying Club 一般條款及點數效期",
+   "https://www.virginatlantic.com/en-US/policies/virgin-atlantic-flying-club-terms-and-conditions"
+  ]
+ ]
+},
  A3:{
  "label": "生日贈哩／折扣",
  "date": "2026-12-24",
