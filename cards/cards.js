@@ -391,7 +391,7 @@ function startGuide(guide, host=null){
     'ax.taipei':'長榮桃園各館時間','ax.kaohsiung':'長榮高雄館時間','ax.phoenix':'鳳凰城機場','ax.phxtime':'美運館別公告',
     'ax.sydtime':'美運雪梨館','ax.amstime':'美運開館公告','ax.lasTime':'Sidecar 時間',
     ...Object.fromEntries(['hndDLtime','laxDLtime','sea1DLtime','sea11DLtime','hrMFM','hrCRK','hrYVR','hrYYZ'].map(k=>['ax.'+k,'美運公告時段'])),
-    'kyra23':'Kyra 23 號閘口','kyra40':'Kyra 40 號閘口','orientalDec':'東方宇逸營業公告',
+    'kyra23':'Kyra 23 號閘口','kyra40':'Kyra 40 號閘口','orientalDec':'東方宇逸 12 月營業公告','orientalJan':'東方宇逸 1 月營業公告',
     'plazaCEB1':'環亞國內線館公告','plazaCEB2':'環亞國際線館公告',
     'hkg.rhythms':'環亞官網','hkg.autus':'香港航空','sk.icn':'環亞官網','mat.gold':'Walkerhill 官網','jewelSG':'星耀樟宜',
     'jp69':'IASS 官網','ckczs.1':'館別位置（Orico）','hg35.3':'環亞官網','ops.0':'環亞官網','ax.3':'美國運通','nar.0':'IASS 官網','klp.0':'飯店官網',
@@ -567,9 +567,11 @@ function startGuide(guide, host=null){
     const items=rooms.map(r=>{
       const pp=r.methods.pp;
       const label=r.name.replace('環亞機場貴賓室 · ','環亞 ')+(r.aliases?.[0]?' '+r.aliases[0]:'');
-      const alert=r.warning&&(!r.alertUntil||day<=r.alertUntil)?'<p class="axAlert">'+esc(r.warning)+'</p>':'';
+      const schedule=loungeSchedule(r,new Date());
+      const alert=(schedule.upcoming?'<p class="axAlert">特殊營業時間（當地時間）<br>'+schedule.upcoming.split('、').map(esc).join('<br>')+'</p>':'')+
+        (r.warning&&(!r.alertUntil||day<=r.alertUntil)?'<p class="axAlert">'+esc(r.warning)+'</p>':'');
       return '<li><details><summary><span>'+esc(r.code+' '+r.terminal)+'</span>'+esc(label)+'</summary>'+
-        '<div><p>'+esc(r.place)+'</p><p>PP 入場時段 '+esc(pp.window||r.hours)+'</p><p>'+esc(pp.rule)+'</p>'+
+        '<div><p>'+esc(r.place)+'</p><p>PP 入場時段 '+esc(pp.window||schedule.hours)+'</p><p>'+esc(pp.rule)+'</p>'+
         (r.note?'<p>'+esc(r.note)+'</p>':'')+alert+link(pp.source,'PP 入場規定')+'</div></details></li>';
     }).join('');
     const other=rooms.some(r=>r.code==='TPE')&&rooms.some(r=>r.code==='TSA')?

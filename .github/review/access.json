@@ -9,5 +9,16 @@
       "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html"
     ],
     "hash": "5a4bc29c6f70c0c6e449e1176c0dcf42077ee4fc5ae244f2495a38f86eb75ded"
+  },
+  "PR": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-04",
+    "note": "MNL T2 分流及入場資格已查，其他站仍待複查。",
+    "sources": [
+      "https://www.philippineairlines.com/us/en/before-you-fly/at-the-airport/domestic-lounge.html",
+      "https://www.philippineairlines.com/id/en/mypal-travel-boost/mypal-lounge.html"
+    ],
+    "hash": "acef6797cd7d6de1f72470572d0fadbe5c71daf97e00f5ad387a491d59a29c2e"
   }
 }

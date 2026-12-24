@@ -9555,12 +9555,16 @@ const partnerData = {
        "90,000／135,000 哩"
       ]
      ],
-     "note": "有直飛航線時須搭直飛。無直飛航線才可轉機，每方向最多轉機兩次。全程最多一次中停，計入轉機次數，繞道可能須另開票。",
+     "note": "僅限 SKYPASS 哩程；原韓亞獨立哩程不可兌換夥伴機票或升等，需先轉換為 SKYPASS。有直飛航線時須搭直飛。無直飛航線才可轉機，每方向最多轉機兩次。全程最多一次中停，計入轉機次數，繞道可能須另開票。",
      "head": [
       "台灣出發至",
       "往返經濟艙／商務艙"
      ],
      "links": [
+      [
+       "韓亞哩程獨立規則",
+       "https://oneskypass.koreanair.com/contents/merger/asiana-miles"
+      ],
       [
        "天合聯盟機票",
        "https://www.koreanair.com/contents/skypass/use-miles/partner-airlines/skyteam-award/guide"
@@ -9604,12 +9608,16 @@ const partnerData = {
        "90,000／135,000 哩"
       ]
      ],
-     "note": "有直飛航線時須搭直飛。無直飛航線才可轉機，每方向最多轉機兩次。全程最多一次中停，計入轉機次數，繞道可能須另開票。",
+     "note": "僅限 SKYPASS 哩程；原韓亞獨立哩程不可兌換夥伴機票或升等，需先轉換為 SKYPASS。有直飛航線時須搭直飛。無直飛航線才可轉機，每方向最多轉機兩次。全程最多一次中停，計入轉機次數，繞道可能須另開票。",
      "head": [
       "台灣出發至",
       "往返經濟艙／商務艙"
      ],
      "links": [
+      [
+       "韓亞哩程獨立規則",
+       "https://oneskypass.koreanair.com/contents/merger/asiana-miles"
+      ],
       [
        "天合聯盟機票",
        "https://www.koreanair.com/contents/skypass/use-miles/partner-airlines/skyteam-award/guide"
@@ -9652,12 +9660,16 @@ const partnerData = {
        "90,000／135,000 哩"
       ]
      ],
-     "note": "有直飛航線時須搭直飛。無直飛航線才可轉機，每方向最多轉機兩次。全程最多一次中停，計入轉機次數，繞道可能須另開票。",
+     "note": "僅限 SKYPASS 哩程；原韓亞獨立哩程不可兌換夥伴機票或升等，需先轉換為 SKYPASS。有直飛航線時須搭直飛。無直飛航線才可轉機，每方向最多轉機兩次。全程最多一次中停，計入轉機次數，繞道可能須另開票。",
      "head": [
       "台灣出發至",
       "往返經濟艙／商務艙"
      ],
      "links": [
+      [
+       "韓亞哩程獨立規則",
+       "https://oneskypass.koreanair.com/contents/merger/asiana-miles"
+      ],
       [
        "天合聯盟機票",
        "https://www.koreanair.com/contents/skypass/use-miles/partner-airlines/skyteam-award/guide"
@@ -9683,12 +9695,16 @@ const partnerData = {
        "45,000 哩"
       ]
      ],
-     "note": "限同一家夥伴自營，向大韓航空客服或分公司訂位。單程也按往返扣哩。",
+     "note": "僅限 SKYPASS 哩程；原韓亞獨立哩程不可兌換夥伴機票或升等，需先轉換為 SKYPASS。限同一家夥伴自營，向大韓航空客服或分公司訂位。單程也按往返扣哩。",
      "head": [
       "兌換艙等",
       "往返哩程"
      ],
      "links": [
+      [
+       "韓亞哩程獨立規則",
+       "https://oneskypass.koreanair.com/contents/merger/asiana-miles"
+      ],
       [
        "其他夥伴機票",
        "https://www.koreanair.com/contents/skypass/use-miles/partner-airlines/others-award/guide"
@@ -9722,12 +9738,16 @@ const partnerData = {
        "75,000／115,000 哩"
       ]
      ],
-     "note": "限同一家夥伴自營，向大韓航空客服或分公司訂位。單程也按往返扣哩。",
+     "note": "僅限 SKYPASS 哩程；原韓亞獨立哩程不可兌換夥伴機票或升等，需先轉換為 SKYPASS。限同一家夥伴自營，向大韓航空客服或分公司訂位。單程也按往返扣哩。",
      "head": [
       "行程範例",
       "往返經濟艙／商務艙"
      ],
      "links": [
+      [
+       "韓亞哩程獨立規則",
+       "https://oneskypass.koreanair.com/contents/merger/asiana-miles"
+      ],
       [
        "其他夥伴機票",
        "https://www.koreanair.com/contents/skypass/use-miles/partner-airlines/others-award/guide"
@@ -9757,12 +9777,16 @@ const partnerData = {
        "10,000／20,000 哩"
       ]
      ],
-     "note": "限同一家夥伴自營，向大韓航空客服或分公司訂位。單程也按往返扣哩。",
+     "note": "僅限 SKYPASS 哩程；原韓亞獨立哩程不可兌換夥伴機票或升等，需先轉換為 SKYPASS。限同一家夥伴自營，向大韓航空客服或分公司訂位。單程也按往返扣哩。",
      "head": [
       "行程範例",
       "往返經濟艙／商務艙"
      ],
      "links": [
+      [
+       "韓亞哩程獨立規則",
+       "https://oneskypass.koreanair.com/contents/merger/asiana-miles"
+      ],
       [
        "其他夥伴機票",
        "https://www.koreanair.com/contents/skypass/use-miles/partner-airlines/others-award/guide"
@@ -9796,12 +9820,16 @@ const partnerData = {
        "40,000／80,000 哩"
       ]
      ],
-     "note": "限同一家夥伴自營，向大韓航空客服或分公司訂位。單程也按往返扣哩。",
+     "note": "僅限 SKYPASS 哩程；原韓亞獨立哩程不可兌換夥伴機票或升等，需先轉換為 SKYPASS。限同一家夥伴自營，向大韓航空客服或分公司訂位。單程也按往返扣哩。",
      "head": [
       "行程範例",
       "往返經濟艙／商務艙"
      ],
      "links": [
+      [
+       "韓亞哩程獨立規則",
+       "https://oneskypass.koreanair.com/contents/merger/asiana-miles"
+      ],
       [
        "其他夥伴機票",
        "https://www.koreanair.com/contents/skypass/use-miles/partner-airlines/others-award/guide"
@@ -9831,12 +9859,16 @@ const partnerData = {
        "50,000／110,000 哩"
       ]
      ],
-     "note": "限同一家夥伴自營，向大韓航空客服或分公司訂位。單程也按往返扣哩。",
+     "note": "僅限 SKYPASS 哩程；原韓亞獨立哩程不可兌換夥伴機票或升等，需先轉換為 SKYPASS。限同一家夥伴自營，向大韓航空客服或分公司訂位。單程也按往返扣哩。",
      "head": [
       "行程範例",
       "往返經濟艙／舒適經濟艙"
      ],
      "links": [
+      [
+       "韓亞哩程獨立規則",
+       "https://oneskypass.koreanair.com/contents/merger/asiana-miles"
+      ],
       [
        "其他夥伴機票",
        "https://www.koreanair.com/contents/skypass/use-miles/partner-airlines/others-award/guide"
@@ -9876,12 +9908,16 @@ const partnerData = {
        "150,000 哩"
       ]
      ],
-     "note": "限天合聯盟開出的自營定期航班電子票，至少含一段國際線。全程訂妥後請於出發至少 3 天前向客服確認升等並重開票。",
+     "note": "僅限 SKYPASS 哩程；原韓亞獨立哩程不可兌換夥伴機票或升等，需先轉換為 SKYPASS。限天合聯盟開出的自營定期航班電子票，至少含一段國際線。全程訂妥後請於出發至少 3 天前向客服確認升等並重開票。",
      "head": [
       "行程範例",
       "往返升等哩程"
      ],
      "links": [
+      [
+       "韓亞哩程獨立規則",
+       "https://oneskypass.koreanair.com/contents/merger/asiana-miles"
+      ],
       [
        "天合聯盟升等",
        "https://www.koreanair.com/contents/skypass/use-miles/partner-airlines/skyteam-upgrade/guide"
@@ -9919,12 +9955,16 @@ const partnerData = {
        "150,000 哩"
       ]
      ],
-     "note": "限天合聯盟開出的自營定期航班電子票，至少含一段國際線。全程訂妥後請於出發至少 3 天前向客服確認升等並重開票。",
+     "note": "僅限 SKYPASS 哩程；原韓亞獨立哩程不可兌換夥伴機票或升等，需先轉換為 SKYPASS。限天合聯盟開出的自營定期航班電子票，至少含一段國際線。全程訂妥後請於出發至少 3 天前向客服確認升等並重開票。",
      "head": [
       "行程範例",
       "往返升等哩程"
      ],
      "links": [
+      [
+       "韓亞哩程獨立規則",
+       "https://oneskypass.koreanair.com/contents/merger/asiana-miles"
+      ],
       [
        "天合聯盟升等",
        "https://www.koreanair.com/contents/skypass/use-miles/partner-airlines/skyteam-upgrade/guide"
@@ -9950,8 +9990,12 @@ const partnerData = {
        "台北、台中、台南或高雄至中國大陸，須先確認適用班次"
       ]
      ],
-     "note": "限天合聯盟開出的自營定期航班電子票，至少含一段國際線。全程訂妥後請於出發至少 3 天前向客服確認升等並重開票。",
+     "note": "僅限 SKYPASS 哩程；原韓亞獨立哩程不可兌換夥伴機票或升等，需先轉換為 SKYPASS。限天合聯盟開出的自營定期航班電子票，至少含一段國際線。全程訂妥後請於出發至少 3 天前向客服確認升等並重開票。",
      "links": [
+      [
+       "韓亞哩程獨立規則",
+       "https://oneskypass.koreanair.com/contents/merger/asiana-miles"
+      ],
       [
        "天合聯盟升等",
        "https://www.koreanair.com/contents/skypass/use-miles/partner-airlines/skyteam-upgrade/guide"

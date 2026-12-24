@@ -1947,6 +1947,7 @@ const cardLoungeGuide = {
     "plazaCEB2": "https://www.plazapremiumlounge.com/en-uk/find/asia/philippines/cebu/mactan-cebu-international-airport/departures-terminal-two",
     "plazaCEB1": "https://www.plazapremiumlounge.com/en-uk/find/asia/philippines/cebu/mactan-cebu-international-airport/domestic-departure-terminal-one",
     "orientalDec": "https://www.orientalclublounge.com/news-detail/ChangeOpeningHours-Dec/",
+    "orientalJan": "https://www.orientalclublounge.com/news-detail/ChangeOpeningHours-Jan2027/",
     "pp.ICNconcourse": "https://www.prioritypass.com/en-GB/lounges/south-korea/incheon-international/icn10-sky-hub-lounge",
     "lgw.club": "https://www.gatwickairport.com/premium-services/lounge-airport/lounge-club-aspire.html",
     "lgw.pp": "https://www.prioritypass.com/en-GB/lounges/united-kingdom/gatwick",
@@ -3516,8 +3517,22 @@ const cardLoungeGuide = {
       "note": "Oriental Club Lounge。23:00–翌日 05:00 座位和餐飲有限，暫停淋浴服務。",
       "warning": "2026 年 12 月 25 日 23:00 至 26 日 05:00 清潔閉館。",
       "alertUntil": "2026-12-26",
+      "timeZone": "Asia/Taipei",
+      "specialHours": {
+        "2026-12-25": "00:00–23:00",
+        "2026-12-26": "05:00–24:00",
+        "2027-01-01": "00:00–23:00",
+        "2027-01-02": "05:00–24:00",
+        "2027-01-09": "00:00–23:00",
+        "2027-01-10": "05:00–24:00",
+        "2027-01-12": "00:00–23:00",
+        "2027-01-13": "05:00–24:00",
+        "2027-01-26": "00:00–23:00",
+        "2027-01-27": "05:00–24:00"
+      },
       "sources": [
-        "orientalDec"
+        "orientalDec",
+        "orientalJan"
       ],
       "departureZones": [
         "intl"

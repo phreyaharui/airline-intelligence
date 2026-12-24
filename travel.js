@@ -2605,9 +2605,13 @@ const travel = {
       [
         "百萬哩會員與共掛限制",
         "https://www.philippineairlines.com/ca/en/be-a-member/million-miler.html"
+      ],
+      [
+        "馬尼拉國內線北翼及南翼分流",
+        "https://www.philippineairlines.com/id/en/mypal-travel-boost/mypal-lounge.html"
       ]
     ],
-    "loungeNote": "共掛航班另依夥伴規定。百萬哩會員使用廈航指定合作館時，僅可帶 1 人。",
+    "loungeNote": "MNL T2 北翼為商務艙、Million Miler／Premier Elite 及符合資格同行者；南翼為 Elite、Comfort Class、符合資格的其他旅客及付費使用者。共掛航班另依夥伴規定。百萬哩會員使用廈航指定合作館時，僅可帶 1 人。",
     "loungeReviewed": "2026-12-20"
   },
   "PG": {

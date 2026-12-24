@@ -8411,9 +8411,12 @@ const awards = {
       "type": "點數升等",
       "rows": [
         ["商務套房", "馬航將 Business Suite 與一般商務艙分列。請先查當班是否有商務套房和升等機位。"],
-        ["申請方式", "持馬航開立、銷售且執飛的合格付費票，洽馬航客服確認升等。"]
+        ["申請方式", "持馬航開立（票號 232）、銷售且執飛的合格付費票，洽馬航客服或票務櫃台確認一般 Enrich Upgrade。"],
+        ["Last Minute Upgrade（LMU）", "自 2026/12/15 起，吉隆坡國際機場（KLIA）馬航報到櫃台可用 Enrich 點數臨櫃升等，僅限合格 232 付費票、MH 自營航班及下一級座艙；酬賓票不得使用。每次僅能以全額點數支付升等，相關稅費與差價另付。"],
+        ["LMU 所需點數", "5,000 點起，依航線及座艙、原票資格與現場機位而定。非上表一般 Enrich Upgrade 點數，官網未公布逐航線 LMU 固定表，不可據此推算。"],
+        ["LMU 代他人升等", "點數帳戶持有人須親臨 KLIA 報到櫃台確認扣點，可以不同行。升等部分不累積 Enrich 點數或 Elite Points，原票仍依原票規定；確認電郵有效 4 小時，且須符合報到及登機期限。"]
       ],
-      "note": "商務套房限原持合格商務艙票。馬來西亞境外開票可能依當日匯率調整。",
+      "note": "商務套房限原持合格商務艙票。馬來西亞境外開票可能依當日匯率調整。2026/12/15 起新增 KLIA 臨櫃 LMU，5,000 點起；與一般升等表不同，請展開適用票種與申請方式。",
       "links": [
         ["馬航航線與訂位艙等", "https://enrich.malaysiaairlines.com/en/partners/airlines/malaysia-airlines.html"],
         ["Enrich 條款", "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html"],
@@ -20647,13 +20650,19 @@ const awards = {
       "type": "哩程升等",
       "rows": [
         ["韓國國內線", "Y 可申請，M 僅限韓國國內轉機專用航班"],
-        ["國際線", "須有相應座艙與升等名額。北美出發和其他國際線的旺季日期不同。"]
+        ["國際線", "須有相應座艙與升等名額。北美出發和其他國際線的旺季日期不同。"],
+        ["原韓亞哩程（Asiana Mileage）", "自 2026/12/17 起併入 SKYPASS 帳戶但保留獨立餘額及原有效期，10 年內可依韓亞既有表兌換大韓自營經濟艙升商務艙；不可升豪經艙或頭等艙。請從大韓航空韓亞哩程專區申請，不得與 SKYPASS 混合支付。"],
+        ["原韓亞哩程 · 韓國往返淡季／旺季單程", "韓國國內 1,500／2,250 哩；日本／中國／東北亞（含台灣）10,000／15,000 哩；東南亞／關島及西南亞 12,500／18,750 哩；歐洲／北美／大洋洲／中東 40,000／60,000 哩。僅指經濟艙升商務艙，非上方 SKYPASS 表；跨海外區與機位請依官網。"],
+        ["原韓亞哩程轉換", "搭機累積 100 哩轉 100 SKYPASS 哩、夥伴累積 100 哩轉 82 SKYPASS 哩。可隨時申請全部轉換，不可部分轉換或撤回；滿 10 年仍剩餘且有效的哩程將自動轉換。"]
       ],
-      "note": "限票價高於全額五成且允許哩程升等的機票。設有豪華經濟艙時，經濟艙仍可直升商務艙。",
+      "note": "限票價高於全額五成且允許哩程升等的機票。設有豪華經濟艙時，經濟艙仍可直升商務艙。此表為 SKYPASS 哩程；舊韓亞哩程獨立兌換，請展開適用票種與申請方式。",
       "links": [
         ["適用訂位艙等", "https://www.koreanair.com/contents/skypass/use-miles/upgrade/guide"],
         ["座艙升等哩程表", "https://www.koreanair.com/contents/skypass/use-miles/upgrade/redemption"],
-        ["大韓頭等艙服務", "https://www.koreanair.com/contents/plan-your-travel/service-by-class"]
+        ["大韓頭等艙服務", "https://www.koreanair.com/contents/plan-your-travel/service-by-class"],
+        ["原韓亞哩程使用規則", "https://www.koreanair.com/contents/skypass/asiana-mileage/use-miles/guide"],
+        ["原韓亞哩程扣哩參考表", "https://oneskypass.koreanair.com/contents/merger/asiana-miles"],
+        ["哩程轉換比率", "https://oneskypass.koreanair.com/contents/merger/conversion/miles?hl=en"]
       ],
       "scope": "單程按出發地與搭乘日期計算。洲際轉機請依大韓航空開放的行程查詢，韓國國內線另計。",
       "chart": {
@@ -20838,9 +20847,13 @@ const awards = {
         [
           "航區",
           "北美含美國、加拿大。歐洲／中東含杜拜、伊斯坦堡。大洋洲含雪梨、布里斯本、奧克蘭。"
-        ]
+        ],
+        ["原韓亞哩程（Asiana Mileage）", "自 2026/12/17 起併入 SKYPASS 帳戶但保留獨立餘額及原有效期。10 年內可用於大韓自營經濟艙／商務艙酬賓票（不含豪經／頭等艙），其後新增哩程皆累積至 SKYPASS。原韓亞哩程不可兌換星空聯盟、天合聯盟或其他夥伴，也不可與 SKYPASS 混合支付；須從大韓官網韓亞哩程專區申請。"],
+        ["原韓亞哩程 · 韓國往返的單程兌換參考", "以下各艙等為淡季／旺季哩程，非上方 SKYPASS 表。國內：經濟 5,000／7,500；商務 6,000／9,000。日本／中國／東北亞（含台灣）：經濟 15,000／22,500；商務 22,500／33,750。東南亞／關島：經濟 20,000／30,000；商務 30,000／45,000。西南亞：經濟 25,000／37,500；商務 37,500／56,250。歐洲／北美／大洋洲：經濟 35,000／52,500；商務 62,500／93,750。中東及海外區間請使用官方出發地與目的地查詢器。"],
+        ["原韓亞哩程 · 訂位規則", "沿用大韓的旺季日期、改退票費用與燃油附加費規則，國內接駁另計；非目的地僅允許 24 小時內轉機，不得中停。經韓國轉機的美洲－關島不適用；佔位幼兒及國內 2–12 歲或國際 2–11 歲孩童扣成人 75%，不佔位嬰兒國際線 10%、韓國國內線免費，獨自旅行孩童同成人。"],
+        ["原韓亞哩程轉換", "搭機累積 100 哩轉 100 SKYPASS 哩、夥伴累積 100 哩轉 82 SKYPASS 哩。可隨時申請全部轉換，不可部分轉換或撤回；滿 10 年仍剩餘且有效的哩程將自動轉換。"]
       ],
-      "note": "每人單程，以實際航線、機型和獎勵機位為準。2026、2027 年適用三份旺季表，依韓國國內線、美洲出發或其他國際線區分。",
+      "note": "每人單程，以實際航線、機型和獎勵機位為準。2026、2027 年適用三份旺季表，依韓國國內線、美洲出發或其他國際線區分。此表為 SKYPASS 哩程；舊韓亞哩程獨立兌換，請展開訂位與開票規則。",
       "links": [
         [
           "獎勵機票哩程表",
@@ -20849,7 +20862,11 @@ const awards = {
         [
           "哩程訂位教學",
           "https://www.koreanair.com/contents/booking/reservation-guide/how-to-book/mileage-booking-guide/award-ticket?hl=en"
-        ]
+        ],
+        ["原韓亞哩程獨立使用", "https://www.koreanair.com/contents/skypass/asiana-mileage/guide"],
+        ["原韓亞哩程使用規則", "https://www.koreanair.com/contents/skypass/asiana-mileage/use-miles/guide"],
+        ["原韓亞哩程扣哩參考表", "https://oneskypass.koreanair.com/contents/merger/asiana-miles"],
+        ["哩程轉換比率", "https://oneskypass.koreanair.com/contents/merger/conversion/miles?hl=en"]
       ],
       "rbd": [
         [

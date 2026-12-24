@@ -556,6 +556,15 @@ console.log('Taiwan Amex cards and program-specific room restrictions passed.');
 
 // The airport's local date controls holiday hours, independently of card validity in Taiwan.
 const schedule=vm.runInNewContext(load('cards/cards.js')+';loungeSchedule',{URL});
+const oriental=find('TPE','pp','','Oriental')[0].room;
+assert.equal(oriental.timeZone,'Asia/Taipei');
+for(const [start,next] of [['2026-12-25','2026-12-26'],['2027-01-01','2027-01-02'],['2027-01-09','2027-01-10'],['2027-01-12','2027-01-13'],['2027-01-26','2027-01-27']]){
+  assert.match(schedule(oriental,new Date(start+'T23:01:00+08:00')).hours,/00:00–23:00/);
+  assert.match(schedule(oriental,new Date(next+'T00:01:00+08:00')).hours,/05:00–24:00/);
+  assert.match(schedule(oriental,new Date(next+'T05:01:00+08:00')).hours,/05:00–24:00/);
+}
+assert.equal(schedule(oriental,new Date('2027-01-28T00:01:00+08:00')).hours,'24 小時');
+assert.equal(schedule(oriental,new Date('2027-01-28T00:01:00+08:00')).upcoming,'');
 const euRooms=guide.rooms.filter(r=>guide.regions['歐洲'].includes(r.code));
 for(const r of euRooms.filter(r=>r.specialHours)){
   const dates=Object.keys(r.specialHours);

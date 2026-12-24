@@ -1,0 +1,7 @@
+# 2026/12/24 第三批：大韓原韓亞哩程與馬航臨櫃升等
+
+- [大韓韓亞哩程獨立使用](https://www.koreanair.com/contents/skypass/asiana-mileage/guide) 及 [使用規則](https://www.koreanair.com/contents/skypass/asiana-mileage/use-miles/guide)：2026/12/17 整合後獨立保留原韓亞餘額與有效期，最長 10 年；新增累積僅 SKYPASS。原韓亞可兌大韓自營經濟艙／商務艙獎勵票及經濟→商務升等，不可兌豪經／頭等或夥伴；不得混合兩類哩程同筆兌換。透過新韓亞哩程專區辦理，現行旺季、改退票規則依大韓，國內接駁另計、只允許 24 小時內轉機。經韓國轉機的美洲—關島不適用。保留兒童及嬰兒扣哩差異。
+- [原韓亞獨立兌換參考表](https://oneskypass.koreanair.com/contents/merger/asiana-miles) 公布韓國起訖單程淡旺季參考，包含日／中／東北亞 15,000／22,500（經濟）和 22,500／33,750（商務），10,000／15,000（升等）；舊韓亞 [區域表](https://m.flyasiana.com/C/TW/ZH/contents/mileage-tickets) 歷史地區分類確認臺北、高雄屬東北亞。以整合後公布的數字而非舊韓亞網頁價格為準。原 SKYPASS 路線及季節表不修改；新增獨立規則明確分隔，未重查所有跨海外區間。中東商務旺季官方靜態表寫 92,500，與同頁長程群組差異未予納入，交由官方互動查詢，不自行推測。
+- [原韓亞哩程轉換](https://oneskypass.koreanair.com/contents/merger/conversion/miles?hl=en) 航空搭乘累積 100:100、夥伴累積 100:82，實作不四捨五入推算使用者個人餘額；[完整轉換規則](https://www.koreanair.com/contents/skypass/asiana-mileage/conversion/guide) 確認不可部分轉換或撤回，10 年期結束後自動轉換有效餘額。KE 11 組夥伴規則加醒目 SKYPASS-only 限制與獨立使用官方來源，不改夥伴費率或宣稱重新驗證所有夥伴。
+- [Enrich Malaysia Airlines](https://enrich.malaysiaairlines.com/en/partners/airlines/malaysia-airlines.html) 與[最新條款 Last Minute Upgrade §1–14](https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html)：2026/12/15 起接受 KLIA 報到櫃台全點數 LMU，5,000 點起，僅限 MH 自營航班與 232 合格付費票，酬賓票不適用。必須有鄰接更高艙等及機位，不跨艙；真正點數依現場，稅費與差價另付，不套用一般 Enrich Upgrade 航線費率。代他人兌換需帳戶持有人在場授權、可不同行；升等部分不累積資格或兌換點數，原票依原規。確認電郵有效 4 小時且受報到登機期限限制。原預先升等表未整體重查。
+- 本次屬兩筆自家與一筆夥伴定向精查，不宣稱整筆完整或即時機位。瀏覽器驗收覆蓋 KE legacy 折疊規則、夥伴註記與 MH LMU。

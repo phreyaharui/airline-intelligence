@@ -229,5 +229,17 @@
       "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/singapore-airlines-lounges.html"
     ],
     "hash": "bae031d7ff3bcd5ba8129c50e12071afbb8e544542d4cd061b767fbc5178b12b"
+  },
+  "PR": {
+    "state": "issue",
+    "date": "2026-12-24",
+    "due": "2027-01-04",
+    "note": "MNL T2 國內線南北翼分流、同班攜伴及南翼付費規則已查；其他站未全面複查。",
+    "sources": [
+      "https://www.philippineairlines.com/th/en/mypal-travel-boost/mypal-lounge.html",
+      "https://www.philippineairlines.com/us/en/before-you-fly/at-the-airport/domestic-lounge.html",
+      "https://www.philippineairlines.com/id/en/mypal-travel-boost/mypal-lounge.html"
+    ],
+    "hash": "8a1ae3773a0d89597001f014340450fc05a913a486a8bcff2ec2dda1891911f4"
   }
 }
