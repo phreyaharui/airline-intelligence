@@ -8,7 +8,7 @@ const birthdayBenefitsData = {
    ["搭乘期間與次數","生日當月；僅取當月符合規定且卡籍哩程最高的一個 BR 航段，不是每航段加贈。"],
    ["訂票通路","會員公開條款未明文限定直接訂票；旅行社／第三方票須符合原本累哩與班號條件，不保證所有票種。"],
    ["航班及票種","搭乘長榮班機且合格累積卡籍哩程；贈哩按購票艙等卡籍哩程計算，非共用班號或伙伴飛行的普遍權益。"],
-   ["入帳及限制","次月 10 日自動入帳。僅獎勵哩程，不計升卡／續卡；與聯名信用卡生日搭機贈哩擇一。鑽石卡另有生日月 US$100 免稅品預購電子抵用券（效期一年、本人使用；非贈哩）。"]
+   ["入帳及限制","次月 10 日自動入帳。僅獎勵哩程，不計升卡／續卡；與聯名信用卡生日搭機贈哩擇一。鑽石卡另有生日月 US$100 長榮／立榮國際航班免稅品預購電子抵用券（EVA SKY SHOP 預購、效期一年、本人使用；非贈哩）。"]
   ],
   sources:[["銀卡官方生日贈哩","https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/silver-card/"],["金卡官方生日贈哩","https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/gold-card/"],["鑽石卡官方生日贈哩","https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/diamond-card/"],["官方會員常見問答","https://www.evaair.com/zh-tw/customer-services/faq/detail.html?FaqCategories=member-new-benefits-faq"]]
  },
@@ -103,11 +103,11 @@ const birthdayBenefitsData = {
   rows:[["JMB 日本地區會員（各級）","300 哩（期間首次合格搭乘）"]],
   conditions:[
    ["搭乘期間與次數","生日當月及次月首次合格國內線搭乘。官網目前明列至 2027 年 7 月生日會員（可搭乘至 8 月 31 日）；並非全年永久權益。"],
-   ["訂票通路","活動條款未明文限定官網購票；需符合 JAL 集團日本國內線可累積飛行哩程的運價。"],
+   ["訂票通路","活動條款未明文限定官網購票；需符合 JAL 集團日本國內線（含日本越洋航空 JTA）可累積飛行哩程的運價。"],
    ["登錄及會員地區","僅日本地區 JMB 帳戶；需在適用搭乘期間結束前登入登錄活動，登錄可先於或晚於搭乘。"],
    ["入帳及限制","完成登錄與合格搭乘後，翌月上旬入帳；不適用非日本地區帳戶或國際線。"]
   ],
-  sources:[["JAL 日本地區生日哩程活動","https://www.jal.co.jp/jp/ja/121campaign/2025/birthday-mile/"]]
+  sources:[["JAL 日本地區生日哩程活動","https://www.jal.co.jp/jp/ja/121campaign/2025/birthday-mile/"],["JAL 集團航空成員定義","https://www.jal.co.jp/jp/ja/jalmile/flyon/guide.html"]]
  },
  GA:{
   label:"白金會員生日贈哩",date:"2026-12-24",
@@ -118,6 +118,60 @@ const birthdayBenefitsData = {
    ["其他限制","不可將聯名金融卡 bluRoyal 生日活動視為每位 GarudaMiles 會員的通用權益。"]
   ],
   sources:[["GarudaMiles 官方會員權益比較","https://www.garuda-indonesia.com/static/en/garudamiles/tentang-garudamiles/benefit-comparison.html"],["2024 年度報告 PDF 第257頁","https://www.garuda-indonesia.com/static/content/dam/garuda/hubungan-investor/AR-GARUDA-2024-02052025.pdf#page=257"]]
+ },
+ HU:{
+  label:"12 月定級積分／升艙券",date:"2026-12-24",until:"2026-12-31",
+  rows:[["金鵬卡","額外定級積分 50%"],["飛行卡","額外定級積分 80%"],["銀卡","額外定級積分 100%；升艙券 1 張"],["金卡","額外定級積分 100%；升艙券 2 張"],["白金卡","額外定級積分 100%；升艙券 3 張"]],
+  conditions:[
+   ["期間與次數","本次公告僅適用 2026 年 12 月生日會員。11 月或 12 月可預先登錄；登錄後於生日當月合格搭乘，可逐航班累積，沒有總上限。升艙券僅可領取一次。"],
+   ["訂票與登錄通路","生日活動必須經金鵬官網或海南航空 App 登錄，升艙券亦在該頁領取；未明文要求定級積分相關票券從指定購票通路開立。"],
+   ["航班及票種","定級積分適用金鵬成員實際承運且可累積定級積分的國內、國際及地區艙等；指定不參與路線、免費票、酬賓票、團體票、特殊促銷產品、金鹿卡除外。"],
+   ["入帳及限制","依搭乘時卡級，另贈的是定級積分，可計入升保級；同航班其他定級加贈不疊加，取最高。每張定額升艙券需支付 2,026 積分，限 HU/CN 實際執飛國內線本人使用，領取後六個月有效，受座位限制。"]
+  ],
+  sources:[["金鵬 2026 年 12 月生日活動","https://ffp.hnair.com/FFPClub/cn/hdzq/cxhd/202611/t20261130_90362.html"]]
+ },
+ HX:{
+  label:"香港出發生日禮遇／定級積分",date:"2026-12-24",
+  rows:[["年滿 3 歲旅客","優先報到／登機、生日卡、Club Autus 本人＋1 位、杯子蛋糕"],["年滿 12 歲旅客","商務艙付費升等買一送一"],["3–11 歲及 60 歲以上","另有生日禮品"],["金鵬會員（2026 年 12 月）","金鵬卡 +50%、飛行卡 +80%、銀／金／白金 +100% 定級積分（合格航班）"]],
+  conditions:[
+   ["搭乘期間","六項機場／機上禮遇限香港時間生日當日、香港出發，官方公告至另行通知；3 歲以上適用，個別禮遇另有年齡限制。"],
+   ["訂票及兌換通路","機場禮遇未明文限定購票通路；須親至香港航空機場櫃檯以護照核實生日。買一送一升等不得預售，起飛前最遲兩小時於報到櫃檯購買，視空位。"],
+   ["航班及票種","六項禮遇限香港航空銷售且實際承運航班，不含接駁、包機、特殊航班與共用班號。禮品與蛋糕數量有限，貴賓室僅免費加帶一人。"],
+   ["另有金鵬限時生日定級積分","12 月生日會員須於 11 或 12 月經金鵬官網／海南航空 App 登錄後搭乘，至 2026/12/31。香港航空屬金鵬成員；實際航線、定級合格艙等及排除票種依活動條款，不保證所有 HX 航班。不限總加贈量，其他定級加贈擇高。HU/CN 生日升艙券不適用 HX。"]
+  ],
+  sources:[["香港航空六項生日禮遇官方條款","https://content.hongkongairlines.com/en_HK/Exclusive_Offers/birthdayoffer"],["金鵬 12 月生日定級積分","https://ffp.hnair.com/FFPClub/cn/hdzq/cxhd/202611/t20261130_90362.html"],["金鵬現行成員航司（第18條）","https://ffp.hnair.com/FFPClub/cn/hdzq/cxhd/202512/t20251225_82150.html"]]
+ },
+ "3U":{
+  label:"生日雙倍飛行里程／券包",date:"2026-12-24",
+  rows:[["普卡","生日當月優惠券包"],["銀卡、金卡、白金卡、終身白金卡","生日當月優惠券包；生日當天雙倍飛行里程"]],
+  conditions:[
+   ["日期","雙倍飛行里程自 2026/4/15 搭乘日起適用，必須是航班起飛地當地日期與註冊生日一致；券包可於生日月領取。"],
+   ["訂票與領券通路","生日雙倍里程條款未明文指定購票通路；券包限四川航空 App 或微信小程式優惠券中心領取，券面規則依年度實際查詢。"],
+   ["航班與票種","川航銷售及實際承運的國內、國際及地區航班；訂位艙等基礎累積率為 0 不贈。"],
+   ["入帳與限制","額外贈哩＝航距 × 艙等基礎累積率，非定級里程；效期 12 個月。公開條款未明列同日多航段上限或入帳日期。"]
+  ],
+  sources:[["川航高端會員權益第4、5條","https://serviceapp.sichuanair.com/views/staticinfo/static9290868cd7f2440980f64bdc8ed50d79.html"],["川航高端會員官方網頁","https://www.sichuanair.com/goldenpandaclub/member-advancedMembers.html"]]
+ },
+ VJ:{
+  label:"生日搭機 SkyPoint",date:"2026-12-24",
+  rows:[["Red","500 SkyPoints"],["Silver","1,000 SkyPoints"],["Gold","2,000 SkyPoints"],["Diamond","2,500 SkyPoints"]],
+  conditions:[
+   ["搭乘日期與次數","生日當天搭乘，固定卡級贈點；官方比較表未明示同日多航段是否重複贈點，不假定逐段加贈。"],
+   ["訂票通路及會員資料","公開會員權益未明文要求官網購票；訂位或起飛前透過管理訂位／網路報到填入正確 SkyJoy ID，出生日期亦須一致。"],
+   ["航班及票種","越捷航空實際營運，非泰越捷（VZ）。一般定級僅認定期商業航班；生日條款未明列個別票種排除。"],
+   ["其他限制","公開卡級權益列獎勵 SkyPoint，定級以合格航班次數計算；非額外定級航段。"]
+  ],
+  sources:[["SkyJoy 官方越捷會員卡級權益","https://skyjoy.vietjetair.com/en/vietjet-ffp/"]]
+ },
+ B7:{
+  label:"鑽石卡免稅品預購券",date:"2026-12-24",
+  rows:[["無限萬哩遊鑽石卡","生日月 US$100 長榮／立榮免稅品預購券"],["綠卡、銀卡、金卡","未列立榮搭機生日贈哩"]],
+  conditions:[
+   ["適用範圍","生日加贈飛行哩程僅 BR 航段；不能將長榮贈哩套用 B7 航段。鑽石卡另有生日月免稅品預購券，適用長榮或立榮實際執飛國際航班。"],
+   ["訂票與兌換通路","免稅品券條款未明文限制訂票通路；使用 EVA SKY SHOP 預購網折抵，限本人、不找零。"],
+   ["期限","卡級效期內每年生日當月發放至會員帳戶；券效期一年，非贈哩。"]
+  ],
+  sources:[["長榮鑽石卡 BR/B7 生日券及 BR 搭機贈哩","https://www.evaair.com/zh-hk/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/diamond-card/"],["長榮會員常見問答","https://www.evaair.com/zh-tw/customer-services/faq/detail.html?FaqCategories=member-new-benefits-faq"]]
  },
  TK:{
   label:"生日機上蛋糕",date:"2026-12-24",
@@ -131,6 +185,6 @@ const birthdayBenefitsData = {
   sources:[["Miles&Smiles 官方慶祝蛋糕條款","https://www.turkishairlines.com/en-ca/miles-and-smiles/miles-features/celebration-cake/"],["土航會員禮遇","https://www.turkishairlines.com/en-int/miles-and-smiles/miles-features/benefits-and-privileges"]]
  }
 };
-// KrisFlyer explicitly covers Scoot-operated qualifying flights. This does not extend the
-// reward to all partners merely sharing the programme.
-const birthdayBenefitsAliases={TR:"SQ"};
+// Aliases only where official terms expressly identify the applicable shared carriers.
+// Do not assume any partner is covered merely by sharing the programme.
+const birthdayBenefitsAliases={TR:"SQ",AE:"CI",NU:"JL"};

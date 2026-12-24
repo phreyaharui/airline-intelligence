@@ -70,6 +70,15 @@ assert.match(birthday('CI'),/未明文說明同月多次/);
 assert.equal(run("birthdayBenefitRecord(profileById.get('SQ'))===birthdayBenefitRecord(profileById.get('TR'))"),true);
 assert.match(birthday('PG'),/2026-12-31/);
 assert.match(app('2027-01-01T04:00:00Z').run("birthdayBenefit(profileById.get('PG'))"),/活動已截止/);
+assert.match(birthday('HU'),/50%[\s\S]*80%[\s\S]*100%/);
+assert.match(birthday('HU'),/沒有總上限/);
+assert.match(birthday('HX'),/香港時間生日當日/);
+assert.match(birthday('HX'),/HU\/CN 生日升艙券不適用 HX/);
+assert.match(birthday('3U'),/效期 12 個月/);
+assert.match(birthday('VJ'),/500 SkyPoints[\s\S]*1,000 SkyPoints[\s\S]*2,000 SkyPoints[\s\S]*2,500 SkyPoints/);
+assert.match(birthday('B7'),/生日加贈飛行哩程僅 BR 航段/);
+assert.equal(run("birthdayBenefitRecord(profileById.get('CI'))===birthdayBenefitRecord(profileById.get('AE'))"),true);
+assert.equal(run("birthdayBenefitRecord(profileById.get('JL'))===birthdayBenefitRecord(profileById.get('NU'))"),true);
 console.log('PASS birthday audit scope and dated official records');
 // Alliance membership grades must refer to the exact active profile ladder.
 const tierAudit = Array.from(run('directoryBrands.filter(a=>a.alliance).map(a=>({id:a.id,alliance:a.alliance,cards:tierScheme(a).cards.map(c=>c.name),record:tierAllianceRecord(a),labels:tierScheme(a).cards.map(c=>tierAlliance(a,c.name))}))'));

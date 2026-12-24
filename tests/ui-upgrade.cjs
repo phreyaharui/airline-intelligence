@@ -114,6 +114,18 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
    if(process.env.ATLAS_SCREENSHOTS)await birthdayPanel.screenshot({path:path.join(process.env.ATLAS_SCREENSHOTS,'birthday-'+width+'.png')});
    await birthdayDetails.locator(':scope > summary').click();
 
+   for(const [id,expect] of [['HU',/定級積分 100%/],['HX',/Club Autus/],['3U',/雙倍飛行里程/],['VJ',/2,500 SkyPoints/],['B7',/US\$100/],['AE',/2,000 哩/],['NU',/300 哩/]]){
+    await page.goto(base+'?topic=membership&airline='+id);
+    const details=page.locator('.birthdayBenefits');
+    assert.equal(await details.count(),1,id+' birthday panel');
+    await details.locator(':scope > summary').click();
+    const panel=details.locator('.birthdayPanel');
+    assert.ok(await panel.isVisible(),id);
+    assert.match(await panel.innerText(),expect,id);
+    assert.ok(await panel.evaluate(el=>el.scrollWidth<=el.clientWidth+1),id+' overflow');
+    assert.ok(await panel.locator('a').count()>0,id+' sources');
+   }
+
    await page.goto(base+'?topic=membership&airline=CI');
    const ciCards=page.locator('.tierSet[data-card-brand=CI] .tier');
    assert.equal(await ciCards.count(),4);

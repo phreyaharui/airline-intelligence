@@ -21,12 +21,13 @@
       "id": "NH",
       "zh": "全日空",
       "program": "ANA Mileage Club",
-      "status": "partial_followup",
+      "status": "official_no_public_birthday_rule",
       "reviewed": "2026-12-24",
       "sources": [
-        "https://www.ana.co.jp/ja/jp/amc/"
+        "https://www.ana.co.jp/ja/jp/amc/premium/overview/service-comparison/",
+        "https://cad.www.ana.co.jp/ja/jp/shoppingandlife/point/tameru_life/"
       ],
-      "note": "已針對官方生日與哩程關鍵字初查；尚未完成會籍權益逐級核對。"
+      "note": "官方高端權益比較及生日相關搜尋未公布 ANA 搭機生日贈哩；LIFE 卡生日消費積分屬外部卡方案。"
     },
     {
       "id": "SQ",
@@ -44,12 +45,14 @@
       "id": "TG",
       "zh": "泰國國際航空",
       "program": "皇家風蘭 Royal Orchid Plus",
-      "status": "partial_followup",
+      "status": "official_no_public_birthday_rule",
       "reviewed": "2026-12-24",
       "sources": [
-        "https://www.thaiairways.com/frequent-flyer/Rop-newsletter/Greeting-gold-en.html"
+        "https://www.thaiairways.com/en-cn/content/status-and-benefits/",
+        "https://www.thaiairways.com/frequent-flyer/Rop-newsletter/Greeting-gold-en.html",
+        "https://www.thaiairways.com/en-th/content/offers-Promotions/royal-orchid-plus/Bumrungrad-offers-special-privileges/"
       ],
-      "note": "查到 2017 年半價生日酬賓票舊活動，不能視為 2026 現行。仍須核查現行 ROP 卡級條款。"
+      "note": "現行權益表及官方生日活動搜尋；50% birthday award 僅見 2017 年頁與 2025 年醫院健康檢查禮物，非目前有效規則。"
     },
     {
       "id": "UA",
@@ -114,12 +117,14 @@
       "id": "CX",
       "zh": "國泰航空",
       "program": "國泰 Cathay",
-      "status": "partial_followup",
+      "status": "official_no_public_birthday_rule",
       "reviewed": "2026-12-24",
       "sources": [
-        "https://pay.cathaypacific.com/zh_TW.html"
+        "https://www.cathaypacific.com/content/dam/cx/membership/tncs/cathay-membership-programme-tncs-20260817_en.pdf",
+        "https://pay.cathaypacific.com/en_TW.html",
+        "https://www.cathaypacific.com/cx/en_HK/membership/campaigns/rewards-in-the-air.html"
       ],
-      "note": "可核對聯名信用卡生日回饋，但尚未取得所有航空會員統一生日贈哩規則。"
+      "note": "2026 會籍條款及官方促銷搜尋；2025 航司週年活動與聯名卡生日消費或折扣不是一般會員生日搭機哩程；個別生日活動仍可能存在。"
     },
     {
       "id": "JL",
@@ -145,12 +150,13 @@
       "id": "QR",
       "zh": "卡達航空",
       "program": "Privilege Club",
-      "status": "partial_followup",
+      "status": "official_no_public_birthday_rule",
       "reviewed": "2026-12-24",
       "sources": [
-        "https://www.qatarairways.com/en-ng/press-releases/2005/May/aboutus_news_15may05.html"
+        "https://www.qatarairways.com/en/Privilege-Club/member_benefits.html",
+        "https://www.qatarairways.com/ko-kr/offers/sample-offer.html"
       ],
-      "note": "2005 週年活動不是現行會員生日；尚待查現行 Privilege Club。"
+      "note": "會員卡級比較及生日活動搜尋；歐洲生日月20%折扣範本為2022年已過期、2005年計畫紀念日非個人生日。"
     },
     {
       "id": "QF",
@@ -164,12 +170,14 @@
       "id": "JX",
       "zh": "星宇航空",
       "program": "COSMILE",
-      "status": "partial_followup",
+      "status": "official_no_public_birthday_rule",
       "reviewed": "2026-12-24",
       "sources": [
-        "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf"
+        "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=15",
+        "https://www.starlux-airlines.com/zh-TW/cosmile/my-cosmile/mileage-accrual",
+        "https://www.starlux-airlines.com/zh-TW/cosmile/co-brand-card"
       ],
-      "note": "最新手冊已取得，公開檢索未見固定生日贈哩；仍應逐欄閱讀條款，不能判定無。"
+      "note": "現行手冊卡級加贈為飛行卡級而非生日；官方聯名金融卡生日月國外實體消費雙倍為卡片特定權益。未找到 COSMILE 公開生日搭機加贈。"
     },
     {
       "id": "EK",
@@ -188,23 +196,25 @@
       "id": "EY",
       "zh": "阿提哈德航空",
       "program": "Etihad Guest",
-      "status": "partial_followup",
+      "status": "official_no_public_birthday_rule",
       "reviewed": "2026-12-24",
       "sources": [
-        "https://www.etihad.com/en-us/legal/terms-and-conditions"
+        "https://www.etihad.com/en-us/etihadguest/tiers-and-benefits",
+        "https://www.etihad.com/en/legal/terms-and-conditions"
       ],
-      "note": "已查公開 Etihad Guest 一般條款搜尋結果，尚待個別生日優惠證據。"
+      "note": "卡級含 Custom/Beyond Benefits 及現行會員條款搜尋，未核實公開通用生日贈點。"
     },
     {
       "id": "PR",
       "zh": "菲律賓航空",
       "program": "Mabuhay Miles",
-      "status": "partial_followup",
+      "status": "official_no_public_birthday_rule",
       "reviewed": "2026-12-24",
       "sources": [
-        "https://www.philippineairlines.com/"
+        "https://www.philippineairlines.com/ph/en/be-a-member/million-miler.html",
+        "https://staging-aem.philippineairlines.com/us/en/mabuhay/promotions/mabuhay-miles-x-nustar-hotel-and-resorts-tier-matching.html"
       ],
-      "note": "初查未取得現行 Mabuhay Miles 通用飛行生日贈哩條文。"
+      "note": "會員權益與活動搜尋僅見 NUSTAR 聯名匹配後合作方生日禮遇，非航空會員直接生日贈哩；未確認固定搭機規則。"
     },
     {
       "id": "PG",
@@ -223,17 +233,24 @@
       "id": "IT",
       "zh": "台灣虎航",
       "program": "tigerclub",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.tigerairtw.com/zh-TW/support/tigerclub"
+      ],
+      "note": "官方 tigerclub 會員權益與生日搜尋，生日資料僅身份欄位；會員一般回饋官網限定且旅行社不計，非生日禮遇。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "MM",
       "zh": "樂桃航空",
       "program": "Peach 帳戶與 Peach 點數",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.flypeach.com/lm/fares/peach_point",
+        "https://www.flypeach.com/um/specials/peach_card"
+      ],
+      "note": "官方點數取得規則及 Peach Card/活動搜尋，未核實 Peach 帳戶通用生日點數。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "TR",
@@ -251,9 +268,12 @@
       "id": "UO",
       "zh": "香港快運",
       "program": "MyUO × 國泰會員",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.hkexpress.com/en/legal-and-privacy/terms-conditions"
+      ],
+      "note": "MyUO 公開會員條款和生日搜尋，未公布生日贈哩／固定生日券；一般會員價與生日優惠分開。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "JQ",
@@ -278,9 +298,11 @@
       "status": "partial_followup",
       "reviewed": "2026-12-24",
       "sources": [
-        "https://www.aircanada.com/us/en/aco/home/aeroplan/birthday-perks.html"
+        "https://www.aircanada.com/tw/en/aco/home/aeroplan/birthday-perks.html",
+        "https://www.aircanada.com/ca/en/aco/home/aeroplan/legal/terms-and-conditions.html",
+        "https://www.aircanada.com/tw/en/aco/home/aeroplan/status/benefits.html"
       ],
-      "note": "找到官方生日禮領取頁但未取得固定現行資格、贈點內容或通路。"
+      "note": "官方存在生日禮物選擇完成頁，但未公布固定額度、門檻與通路；保留個別優惠待確認。"
     },
     {
       "id": "CA",
@@ -289,9 +311,10 @@
       "status": "partial_followup",
       "reviewed": "2026-12-24",
       "sources": [
-        "https://m.airchina.com/"
+        "https://www.airchina.com.cn/",
+        "https://webresource.airchina.com.cn/zh-CN/content/marketing/yxhdymjh/2025srh/"
       ],
-      "note": "初查有 2025 年生日活動歷史，未確認 2026 現行完整條款；勿沿用舊通路與價格。"
+      "note": "官網 2026 活動主視覺確認免費生日禮券；2026 完整金額、有效期、通路未擷取到，2025 版不可套用。"
     },
     {
       "id": "AI",
@@ -401,12 +424,14 @@
       "id": "SA",
       "zh": "南非航空",
       "program": "SAA Voyager",
-      "status": "partial_followup",
+      "status": "official_no_public_birthday_rule",
       "reviewed": "2026-12-24",
       "sources": [
-        "https://voyager.flysaa.com/customer-support/contact-us"
+        "https://voyager.flysaa.com/web/voyager/silver-membership-benefits",
+        "https://voyager.flysaa.com/web/voyager/platinum-membership-benefits",
+        "https://voyager.flysaa.com/terms-conditions"
       ],
-      "note": "生日關鍵字初查未找到固定福利；需進一步查 Voyager 會員權益。"
+      "note": "Voyager 官方級別權益、條款和生日關鍵字搜尋中未確認公開生日額外哩程。"
     },
     {
       "id": "LX",
@@ -469,9 +494,14 @@
       "id": "MU",
       "zh": "中國東方航空",
       "program": "東方萬里行 Eastern Miles",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://easternmiles.ceair.com/member/huiyuanshouce/app/zlxz/vipRight2.html",
+        "https://activity.ceair.com/UI/31380/app/index.html",
+        "https://global.ceair.com/global/static/Announcement/AnnouncementMessage/notices/202604/t20260429_29865.html"
+      ],
+      "note": "現行等級、章程與2026年五週年公告及生日搜尋，未核實公開個人生日飛行積分，計畫週年非生日。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "GA",
@@ -607,12 +637,13 @@
       "id": "MH",
       "zh": "馬來西亞航空",
       "program": "Enrich",
-      "status": "partial_followup",
+      "status": "official_no_public_birthday_rule",
       "reviewed": "2026-12-24",
       "sources": [
+        "https://enrich.malaysiaairlines.com/en/about-enrich.html",
         "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html"
       ],
-      "note": "查到特定零售合作生日折扣，非飛行贈哩；尚待會員禮遇完整核對。"
+      "note": "官方卡級及條款搜尋中 500 點為入會後首搭，不是生日；零售優惠並非通用搭機生日點數。"
     },
     {
       "id": "WY",
@@ -650,17 +681,28 @@
       "id": "B7",
       "zh": "立榮航空",
       "program": "無限萬哩遊 Infinity MileageLands",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "published_candidate",
+      "sources": [
+        "https://www.evaair.com/zh-hk/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/diamond-card/",
+        "https://www.evaair.com/zh-tw/customer-services/faq/detail.html?FaqCategories=member-new-benefits-faq"
+      ],
+      "note": "生日贈哩僅BR，鑽石生日月US$100免稅品預購券限BR/B7實際執飛國際航班。",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "B7"
     },
     {
       "id": "AE",
       "zh": "華信航空",
       "program": "華夏會員 Dynasty Flyer",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "published_candidate",
+      "sources": [
+        "https://www.china-airlines.com/us/zh/member/planning/introduction/membership-benefits/gold",
+        "https://www.china-airlines.com/us/zh/member/planning/introduction/membership-benefits/emerald",
+        "https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits/paragon.html"
+      ],
+      "note": "官方明示華信自營國際航班，對應華夏 CI；非國內線。",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "CI"
     },
     {
       "id": "HD",
@@ -690,34 +732,39 @@
       "id": "CZ",
       "zh": "中國南方航空",
       "program": "南航明珠俱樂部 Sky Pearl Club",
-      "status": "partial_followup",
+      "status": "official_no_public_birthday_rule",
       "reviewed": "2026-12-24",
       "sources": [
-        "https://www.csair.com/cts-products/group1/M00/0E/DD/rBtJFWeJ_I2AHOSdAJJqOOdHIRo090.pdf"
+        "https://skypearl.csair.com/cn/about/member2.html",
+        "https://skypearl.csair.com/cn/tools/cn.pdf?v=2.7",
+        "https://www.csair.com/cn/touchad/2017/20170227_1/20170224.html",
+        "https://www.csair.com/cn/czadscale/2020/20200107_0/"
       ],
-      "note": "取得 2025/1 官方會員手冊，初查生日涉及小明珠年齡效期，未完成 2026 最新權益。"
+      "note": "卡級手冊與活動搜尋僅見 2017/2020 年生日券及聯名卡，不當成 2026 有效。"
     },
     {
       "id": "HU",
       "zh": "海南航空",
       "program": "金鵬俱樂部 Fortune Wings Club",
-      "status": "partial_followup",
+      "status": "published_candidate",
       "reviewed": "2026-12-24",
       "sources": [
-        "https://www.hainanairlines.com/"
+        "https://ffp.hnair.com/FFPClub/cn/hdzq/cxhd/202611/t20261130_90362.html"
       ],
-      "note": "針對 Fortune Wings Club 生日贈哩初查尚無可確認的現行官方條文。"
+      "note": "確認12月生日月註冊後定級積分有50/80/100%且無上限；HU/CN升艙券1/2/3張不同，限時2026/12/31。",
+      "benefitRecord": "HU"
     },
     {
       "id": "AK",
       "zh": "亞洲航空（馬來西亞）",
       "program": "AirAsia rewards",
-      "status": "partial_followup",
+      "status": "official_no_public_birthday_rule",
       "reviewed": "2026-12-24",
       "sources": [
+        "https://support.airasia.com/s/article/Rewards-Malaysia-airasia-Rewards-Membership?language=zh_TW",
         "https://www.airasia.com/aa/rewards/en/gb/terms-and-conditions.html"
       ],
-      "note": "官網活動條款列 2024 舊生日活動，需核對現行活動與共享計畫；不能推定仍有效。"
+      "note": "馬來西亞會員FAQ與公開活動條款查核，生日活動清單僅見2024年6月過期；未確認現行通用生日飛行積分。"
     },
     {
       "id": "5J",
@@ -739,9 +786,13 @@
       "id": "VJ",
       "zh": "越捷航空",
       "program": "Vietjet SkyJoy",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "published_candidate",
+      "sources": [
+        "https://skyjoy.vietjetair.com/en/vietjet-ffp/"
+      ],
+      "note": "Red/Silver/Gold/Diamond 生日當日 500/1000/2000/2500 點，生日與 ID 正確，排除 VZ，未明示逐段次數與通路。",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "VJ"
     },
     {
       "id": "FR",
@@ -779,9 +830,15 @@
       "id": "HX",
       "zh": "香港航空",
       "program": "金鵬俱樂部 Fortune Wings Club",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "published_candidate",
+      "sources": [
+        "https://content.hongkongairlines.com/en_HK/Exclusive_Offers/birthdayoffer",
+        "https://ffp.hnair.com/FFPClub/cn/hdzq/cxhd/202611/t20261130_90362.html",
+        "https://ffp.hnair.com/FFPClub/cn/hdzq/cxhd/202512/t20251225_82150.html"
+      ],
+      "note": "確認香港出發生日當日六項禮遇及金鵬12月定級積分，金鵬成員明列HX；個別航線排除、HU/CN升艙券不可用HX。",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "HX"
     },
     {
       "id": "HB",
@@ -811,9 +868,14 @@
       "id": "NU",
       "zh": "日本越洋航空",
       "program": "JAL Mileage Bank",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "published_candidate",
+      "sources": [
+        "https://www.jal.co.jp/jp/ja/121campaign/2025/birthday-mile/",
+        "https://www.jal.co.jp/jp/ja/jalmile/flyon/guide.html"
+      ],
+      "note": "JAL 集團日本國內航班明確包括 JTA，限日本地區JMB與合格運價；活動至2027/8/31。",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "JL"
     },
     {
       "id": "ZE",
@@ -947,9 +1009,14 @@
       "id": "3U",
       "zh": "四川航空",
       "program": "金熊貓會員俱樂部",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "published_candidate",
+      "sources": [
+        "https://serviceapp.sichuanair.com/views/staticinfo/static9290868cd7f2440980f64bdc8ed50d79.html",
+        "https://www.sichuanair.com/goldenpandaclub/member-advancedMembers.html"
+      ],
+      "note": "2026/4/15 起銀以上生日當日雙倍非定級里程、效期12月；各級生日月券包。",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "3U"
     },
     {
       "id": "9C",
@@ -963,9 +1030,14 @@
       "id": "HO",
       "zh": "吉祥航空",
       "program": "如意俱樂部",
-      "status": "pending",
-      "sources": [],
-      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+      "status": "official_no_public_birthday_rule",
+      "sources": [
+        "https://www.juneyaoair.com/membersArea/clubIndex",
+        "https://www.juneyaoair.com/membersArea/clubVipIndex",
+        "https://www.juneyaoair.com/membersArea/clubTakeFlightIndex"
+      ],
+      "note": "會員、貴賓權益、飛行累積及生日活動搜尋未列固定生日贈點。",
+      "reviewed": "2026-12-24"
     },
     {
       "id": "GJ",

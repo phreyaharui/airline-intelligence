@@ -891,11 +891,12 @@ function directoryProfile(a,place){
   '<div class="portLine">'+icon('pin')+esc(mainPort(a))+'</div>';
  const intro=brandIntro('<p class="storyText">'+esc(b?.story||a.story)+'</p>');
  const allowances=a.program&&!simple&&memberBagsFor(a.id)?'<div class="loyalty">'+memberBagDetails(a)+'</div>':'';
- const plan=a.program&&!simple?'<section class="programIntro"><span>會員制度</span><h3>'+esc(a.program.name)+'</h3><p>'+esc(a.program.note)+'</p></section>'+(birthdayBenefitRecord(a)?'<div class="loyalty">'+birthdayBenefit(a)+'</div>':'')+allowances:'';
+ const plan=a.program&&!simple?'<section class="programIntro"><span>會員制度</span><h3>'+esc(a.program.name)+'</h3><p>'+esc(a.program.note)+'</p></section>'+allowances:'';
+ const birthday=birthdayBenefitRecord(a)?'<div class="loyalty">'+birthdayBenefit(a)+'</div>':'';
  const service=a.service&&!simple?'<section class="programIntro"><h3>'+esc(a.service[0])+'</h3><p>'+esc(a.service[1])+'</p></section>':'';
  const history=a.history?'<ol class="timeline">'+a.history.map(([year,line])=>'<li><time>'+esc(year)+'</time><p>'+esc(line)+'</p></li>').join('')+'</ol>':'';
  const follow=a.id==='OZ'?'<a class="nextBrand" href="?topic=brand&amp;airline=KE">查看大韓航空 →</a>':'';
- const overview=info+(topic===0?plan+intro:intro+plan)+creditDetails(a,creditMode())+service+follow+history+
+ const overview=info+(topic===0?plan+birthday+intro:intro+plan+birthday)+creditDetails(a,creditMode())+service+follow+history+
   refs([...(b?.sources||[]),...a.sources],'資料來源');
  const date='<p class="asof">資料更新　'+profileUpdated(a.id)+'</p>';
  if(!bagCarriers.includes(a)&&!loungeCarriers.includes(a)){
