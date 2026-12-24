@@ -47,6 +47,30 @@ function app(now = '2026-12-19T02:00:00Z') {
 
 const key = rule => rule.fly + '>' + rule.to;
 const { run, search, html } = app();
+// Birthday eligibility is source-backed and absence never means no benefit.
+const birthdayLedger=JSON.parse(read('tests/birthday-coverage-20261224.json'));
+assert.equal(birthdayLedger.rows.length,137);
+assert.deepEqual(birthdayLedger.rows.map(x=>x.id).sort(),Array.from(run('directoryBrands.map(a=>a.id)')).sort());
+for(const row of birthdayLedger.rows){
+  const record=run('birthdayBenefitRecord(profileById.get('+JSON.stringify(row.id)+'))');
+  const markup=run('birthdayBenefit(profileById.get('+JSON.stringify(row.id)+'))');
+  if(row.status==='published_candidate'){
+    assert.ok(record&&record.rows.length&&record.sources.length,row.id);
+    assert.ok(record.sources.every(([,url])=>run('sourceAddress('+JSON.stringify(url)+')')),row.id+' official links');
+    assert.match(markup,/生日禮遇/);
+    assert.match(markup,/通路/);
+    assert.match(markup,/2026.12.24/);
+  }else {assert.equal(record,null,row.id);assert.equal(markup,'',row.id);}
+}
+const birthday=id=>run('birthdayBenefit(profileById.get('+JSON.stringify(id)+'))');
+assert.match(birthday('BR'),/最高的一個 BR 航段/);
+assert.match(birthday('BR'),/不計升卡／續卡/);
+assert.match(birthday('BR'),/25%[\s\S]*50%[\s\S]*100%/);
+assert.match(birthday('CI'),/未明文說明同月多次/);
+assert.equal(run("birthdayBenefitRecord(profileById.get('SQ'))===birthdayBenefitRecord(profileById.get('TR'))"),true);
+assert.match(birthday('PG'),/2026-12-31/);
+assert.match(app('2027-01-01T04:00:00Z').run("birthdayBenefit(profileById.get('PG'))"),/活動已截止/);
+console.log('PASS birthday audit scope and dated official records');
 // Alliance membership grades must refer to the exact active profile ladder.
 const tierAudit = Array.from(run('directoryBrands.filter(a=>a.alliance).map(a=>({id:a.id,alliance:a.alliance,cards:tierScheme(a).cards.map(c=>c.name),record:tierAllianceRecord(a),labels:tierScheme(a).cards.map(c=>tierAlliance(a,c.name))}))'));
 assert.equal(tierAudit.length,59);

@@ -103,6 +103,17 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
    assert.match(await alliancePanel.innerText(),/無聯盟會籍[\s\S]*沒有聯盟共通會籍禮遇/);
    assert.equal(await alliancePanel.locator('dt').count(),0);
 
+   const birthdayDetails=page.locator('.birthdayBenefits');
+   assert.equal(await birthdayDetails.count(),1);
+   await birthdayDetails.locator(':scope > summary').click();
+   const birthdayPanel=birthdayDetails.locator('.birthdayPanel');
+   assert.ok(await birthdayPanel.isVisible());
+   assert.match(await birthdayPanel.innerText(),/25%[\s\S]*50%[\s\S]*100%[\s\S]*最高的一個 BR 航段[\s\S]*訂票通路/);
+   assert.ok(await birthdayPanel.evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+   assert.ok(await birthdayPanel.locator('a').count()>=3);
+   if(process.env.ATLAS_SCREENSHOTS)await birthdayPanel.screenshot({path:path.join(process.env.ATLAS_SCREENSHOTS,'birthday-'+width+'.png')});
+   await birthdayDetails.locator(':scope > summary').click();
+
    await page.goto(base+'?topic=membership&airline=CI');
    const ciCards=page.locator('.tierSet[data-card-brand=CI] .tier');
    assert.equal(await ciCards.count(),4);

@@ -1391,3 +1391,21 @@ body:has(#comparison[open]){overflow:hidden}
 .allianceBenefits .sources{margin-top:8px}
 @container (min-width:470px){#detail .allianceBenefitGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:370px){.loyalty .allianceBenefits{padding:12px}}
+
+/* Birthday conditions are distinct from alliance perks and use a compact disclosure. */
+.loyalty .birthdayBenefits summary{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.birthdayBadge{padding:3px 8px;border-radius:5px;background:#e7f0ec;color:#176456;font-size:.78rem;font-weight:600;max-width:100%;overflow-wrap:anywhere}
+.birthdayBadge.birthdayExpired{background:#efefef;color:#586675}
+.birthdayPanel{padding:0 0 14px;min-width:0}
+.birthdayPanel .birthdayIntro{font-size:.85rem;color:#526a85;margin:0 0 9px}
+.birthdayPanel .birthdayExpiry{border-left:3px solid #b98128;padding:6px 10px;background:#fbf4e9;color:#72531d;font-size:.85rem;margin:0 0 10px}
+.birthdayPanel .criteria{margin:0 0 10px;min-width:0}
+.birthdayPanel .criteria table{width:100%;table-layout:fixed}
+.birthdayPanel .criteria :is(th,td){overflow-wrap:anywhere;white-space:normal}
+.birthdayPanel .criteria th:first-child{width:42%}
+.birthdayPanel .birthdayConditions{display:block;margin:8px 0;padding:0;background:#fff}
+.birthdayPanel .birthdayConditions>div{display:grid;grid-template-columns:minmax(112px,.28fr) minmax(0,1fr);gap:6px 12px;padding:10px 2px;border-bottom:1px solid #e3e9f2}
+.birthdayPanel .birthdayConditions dt{margin:0;font-weight:650;color:#1e426b;font-size:.88rem}
+.birthdayPanel .birthdayConditions dd{margin:0;line-height:1.65;color:#334e69;font-size:.9rem;overflow-wrap:anywhere;min-width:0}
+.birthdayPanel .birthdayDate{margin:8px 0 0;font-size:.78rem;color:#657a93}
+@media(max-width:660px){.birthdayPanel .birthdayConditions>div{grid-template-columns:minmax(0,1fr);gap:4px}.birthdayPanel .criteria :is(th,td){padding:8px 7px}}

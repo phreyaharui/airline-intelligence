@@ -34,6 +34,7 @@ PAGES = {
         "services.js",
         "cards/data.js",
         "cards/cards.js",
+        "birthday.js",
         "atlas.js"
     ],
     "marks/credits.html": []

@@ -1,0 +1,1209 @@
+{
+  "scope": "all active airline directory carriers",
+  "date": "2026-12-24",
+  "rows": [
+    {
+      "id": "BR",
+      "zh": "長榮航空",
+      "program": "無限萬哩遊 Infinity MileageLands",
+      "status": "published_candidate",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "BR",
+      "sources": [
+        "https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/silver-card/",
+        "https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/gold-card/",
+        "https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/diamond-card/",
+        "https://www.evaair.com/zh-tw/customer-services/faq/detail.html?FaqCategories=member-new-benefits-faq"
+      ],
+      "note": "已核對公開生日禮遇；通路限制依記錄區分。"
+    },
+    {
+      "id": "NH",
+      "zh": "全日空",
+      "program": "ANA Mileage Club",
+      "status": "partial_followup",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://www.ana.co.jp/ja/jp/amc/"
+      ],
+      "note": "已針對官方生日與哩程關鍵字初查；尚未完成會籍權益逐級核對。"
+    },
+    {
+      "id": "SQ",
+      "zh": "新加坡航空",
+      "program": "KrisFlyer",
+      "status": "published_candidate",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "SQ",
+      "sources": [
+        "https://www.singaporeair.com/en_UK/bd/plan-travel/promotions/global/kf/tnc-promo/kfbirthday-tnc-jan23/"
+      ],
+      "note": "已核對公開生日禮遇；通路限制依記錄區分。"
+    },
+    {
+      "id": "TG",
+      "zh": "泰國國際航空",
+      "program": "皇家風蘭 Royal Orchid Plus",
+      "status": "partial_followup",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://www.thaiairways.com/frequent-flyer/Rop-newsletter/Greeting-gold-en.html"
+      ],
+      "note": "查到 2017 年半價生日酬賓票舊活動，不能視為 2026 現行。仍須核查現行 ROP 卡級條款。"
+    },
+    {
+      "id": "UA",
+      "zh": "聯合航空",
+      "program": "MileagePlus",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "CI",
+      "zh": "中華航空",
+      "program": "華夏會員 Dynasty Flyer",
+      "status": "published_candidate",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "CI",
+      "sources": [
+        "https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits",
+        "https://www.china-airlines.com/cn/en/member/planning/introduction/membership-benefits/gold.html",
+        "https://www.china-airlines.com/sea/zh/member/planning/introduction/membership-benefits/emerald",
+        "https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits/paragon.html"
+      ],
+      "note": "已核對公開生日禮遇；通路限制依記錄區分。"
+    },
+    {
+      "id": "AF",
+      "zh": "法國航空",
+      "program": "Flying Blue",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "KL",
+      "zh": "荷蘭皇家航空",
+      "program": "Flying Blue",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "DL",
+      "zh": "達美航空",
+      "program": "SkyMiles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "VN",
+      "zh": "越南航空",
+      "program": "Lotusmiles 蓮花會員",
+      "status": "published_candidate",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "VN",
+      "sources": [
+        "https://www.vietnamairlines.com/my/en/lotusmiles/member-benefits/tier-benefits-eligibility"
+      ],
+      "note": "已核對公開生日禮遇；通路限制依記錄區分。"
+    },
+    {
+      "id": "CX",
+      "zh": "國泰航空",
+      "program": "國泰 Cathay",
+      "status": "partial_followup",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://pay.cathaypacific.com/zh_TW.html"
+      ],
+      "note": "可核對聯名信用卡生日回饋，但尚未取得所有航空會員統一生日贈哩規則。"
+    },
+    {
+      "id": "JL",
+      "zh": "日本航空",
+      "program": "JAL Mileage Bank",
+      "status": "published_candidate",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://www.jal.co.jp/jp/ja/121campaign/2025/birthday-mile/"
+      ],
+      "note": "已核對日本地區 JMB 300 哩限時活動；非全球通用。",
+      "benefitRecord": "JL"
+    },
+    {
+      "id": "BA",
+      "zh": "英國航空",
+      "program": "The British Airways Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "QR",
+      "zh": "卡達航空",
+      "program": "Privilege Club",
+      "status": "partial_followup",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://www.qatarairways.com/en-ng/press-releases/2005/May/aboutus_news_15may05.html"
+      ],
+      "note": "2005 週年活動不是現行會員生日；尚待查現行 Privilege Club。"
+    },
+    {
+      "id": "QF",
+      "zh": "澳洲航空",
+      "program": "Qantas Frequent Flyer",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "JX",
+      "zh": "星宇航空",
+      "program": "COSMILE",
+      "status": "partial_followup",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf"
+      ],
+      "note": "最新手冊已取得，公開檢索未見固定生日贈哩；仍應逐欄閱讀條款，不能判定無。"
+    },
+    {
+      "id": "EK",
+      "zh": "阿聯酋航空",
+      "program": "Emirates Skywards",
+      "status": "published_candidate",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "EK",
+      "sources": [
+        "https://www.emirates.com/media-centre/emirates-skywards-launches-miles-more-rewarding-with-rewards-for-every-family-member/",
+        "https://www.emirates.com/au/english/special-offers/skywards-birthday-offer-skywards-exclusives"
+      ],
+      "note": "已核對公開生日禮遇；通路限制依記錄區分。"
+    },
+    {
+      "id": "EY",
+      "zh": "阿提哈德航空",
+      "program": "Etihad Guest",
+      "status": "partial_followup",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://www.etihad.com/en-us/legal/terms-and-conditions"
+      ],
+      "note": "已查公開 Etihad Guest 一般條款搜尋結果，尚待個別生日優惠證據。"
+    },
+    {
+      "id": "PR",
+      "zh": "菲律賓航空",
+      "program": "Mabuhay Miles",
+      "status": "partial_followup",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://www.philippineairlines.com/"
+      ],
+      "note": "初查未取得現行 Mabuhay Miles 通用飛行生日贈哩條文。"
+    },
+    {
+      "id": "PG",
+      "zh": "曼谷航空",
+      "program": "FlyerBonus",
+      "status": "published_candidate",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "PG",
+      "sources": [
+        "https://flyerbonus.bangkokair.com/promotions/hbd26x2",
+        "https://flyerbonus.bangkokair.com/flyerbonus/terms-and-conditions/general-conditions"
+      ],
+      "note": "已核對公開生日禮遇；通路限制依記錄區分。"
+    },
+    {
+      "id": "IT",
+      "zh": "台灣虎航",
+      "program": "tigerclub",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "MM",
+      "zh": "樂桃航空",
+      "program": "Peach 帳戶與 Peach 點數",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "TR",
+      "zh": "酷航",
+      "program": "KrisFlyer",
+      "status": "published_candidate",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "SQ",
+      "sources": [
+        "https://www.singaporeair.com/en_UK/bd/plan-travel/promotions/global/kf/tnc-promo/kfbirthday-tnc-jan23/"
+      ],
+      "note": "共用 KrisFlyer，官方生日條款明列酷航執飛。"
+    },
+    {
+      "id": "UO",
+      "zh": "香港快運",
+      "program": "MyUO × 國泰會員",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "JQ",
+      "zh": "捷星航空",
+      "program": "Qantas Frequent Flyer ／ Club Jetstar",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "A3",
+      "zh": "愛琴海航空",
+      "program": "Miles+Bonus",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "AC",
+      "zh": "加拿大航空",
+      "program": "Aeroplan",
+      "status": "partial_followup",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://www.aircanada.com/us/en/aco/home/aeroplan/birthday-perks.html"
+      ],
+      "note": "找到官方生日禮領取頁但未取得固定現行資格、贈點內容或通路。"
+    },
+    {
+      "id": "CA",
+      "zh": "中國國際航空",
+      "program": "鳳凰知音 PhoenixMiles",
+      "status": "partial_followup",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://m.airchina.com/"
+      ],
+      "note": "初查有 2025 年生日活動歷史，未確認 2026 現行完整條款；勿沿用舊通路與價格。"
+    },
+    {
+      "id": "AI",
+      "zh": "印度航空",
+      "program": "Maharaja Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "NZ",
+      "zh": "紐西蘭航空",
+      "program": "Koru",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "OS",
+      "zh": "奧地利航空",
+      "program": "Miles & More",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "AV",
+      "zh": "哥倫比亞航空",
+      "program": "LifeMiles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "SN",
+      "zh": "布魯塞爾航空",
+      "program": "Miles & More",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "CM",
+      "zh": "巴拿馬航空",
+      "program": "ConnectMiles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "OU",
+      "zh": "克羅埃西亞航空",
+      "program": "Miles & More",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "MS",
+      "zh": "埃及航空",
+      "program": "EGYPTAIR Plus",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "ET",
+      "zh": "衣索比亞航空",
+      "program": "ShebaMiles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "AZ",
+      "zh": "義大利航空",
+      "program": "Miles & More",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "LO",
+      "zh": "波蘭航空",
+      "program": "Miles & More",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "LH",
+      "zh": "德國漢莎航空",
+      "program": "Miles & More",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "ZH",
+      "zh": "深圳航空",
+      "program": "鳳凰知音 PhoenixMiles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "SA",
+      "zh": "南非航空",
+      "program": "SAA Voyager",
+      "status": "partial_followup",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://voyager.flysaa.com/customer-support/contact-us"
+      ],
+      "note": "生日關鍵字初查未找到固定福利；需進一步查 Voyager 會員權益。"
+    },
+    {
+      "id": "LX",
+      "zh": "瑞士國際航空",
+      "program": "Miles & More",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "TP",
+      "zh": "葡萄牙航空",
+      "program": "TAP Miles&Go",
+      "status": "published_candidate",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "TP",
+      "sources": [
+        "https://www.flytap.com/en-mx/miles-and-go/happy-miles"
+      ],
+      "note": "已核對公開生日禮遇；通路限制依記錄區分。"
+    },
+    {
+      "id": "TK",
+      "zh": "土耳其航空",
+      "program": "Miles&Smiles",
+      "status": "published_candidate",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "TK",
+      "sources": [
+        "https://www.turkishairlines.com/en-ca/miles-and-smiles/miles-features/celebration-cake/",
+        "https://www.turkishairlines.com/en-int/miles-and-smiles/miles-features/benefits-and-privileges"
+      ],
+      "note": "已核對公開生日禮遇；通路限制依記錄區分。"
+    },
+    {
+      "id": "AR",
+      "zh": "阿根廷航空",
+      "program": "Aerolíneas Plus",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "AM",
+      "zh": "墨西哥航空",
+      "program": "Aeroméxico Rewards",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "UX",
+      "zh": "歐洲航空",
+      "program": "Air Europa SUMA",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "MU",
+      "zh": "中國東方航空",
+      "program": "東方萬里行 Eastern Miles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "GA",
+      "zh": "印尼鷹航",
+      "program": "GarudaMiles",
+      "status": "published_candidate",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "GA",
+      "sources": [
+        "https://www.garuda-indonesia.com/static/en/garudamiles/tentang-garudamiles/benefit-comparison.html",
+        "https://www.garuda-indonesia.com/static/content/dam/garuda/hubungan-investor/AR-GARUDA-2024-02052025.pdf#page=257"
+      ],
+      "note": "已核對公開生日禮遇；通路限制依記錄區分。"
+    },
+    {
+      "id": "KQ",
+      "zh": "肯亞航空",
+      "program": "Asante Rewards",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "KE",
+      "zh": "大韓航空",
+      "program": "SKYPASS",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "ME",
+      "zh": "中東航空",
+      "program": "Cedar Miles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "SK",
+      "zh": "北歐航空",
+      "program": "EuroBonus",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "SV",
+      "zh": "沙烏地阿拉伯航空",
+      "program": "AlFursan",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "RO",
+      "zh": "羅馬尼亞航空",
+      "program": "Flying Blue",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "VS",
+      "zh": "維珍航空",
+      "program": "Flying Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "MF",
+      "zh": "廈門航空",
+      "program": "白鷺俱樂部 Egret Miles",
+      "status": "published_candidate",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "MF",
+      "sources": [
+        "https://rescms.xiamenair.cn/cmsresource/upload/files/2026/11/Egret_Miles_Membership_Guide_-November_27%2C_2026.pdf#page=30",
+        "https://rescms.xiamenair.cn/cmsresource/upload/files/2026/11/Egret_Miles_Membership_Guide_-November_27%2C_2026.pdf#page=33"
+      ],
+      "note": "已核對公開生日禮遇；通路限制依記錄區分。"
+    },
+    {
+      "id": "AS",
+      "zh": "阿拉斯加航空",
+      "program": "Atmos Rewards",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "AA",
+      "zh": "美國航空",
+      "program": "AAdvantage",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "FJ",
+      "zh": "斐濟航空",
+      "program": "AAdvantage",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "AY",
+      "zh": "芬蘭航空",
+      "program": "Finnair Plus",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "HA",
+      "zh": "夏威夷航空",
+      "program": "Atmos Rewards",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "IB",
+      "zh": "西班牙國家航空",
+      "program": "Iberia Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "MH",
+      "zh": "馬來西亞航空",
+      "program": "Enrich",
+      "status": "partial_followup",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html"
+      ],
+      "note": "查到特定零售合作生日折扣，非飛行贈哩；尚待會員禮遇完整核對。"
+    },
+    {
+      "id": "WY",
+      "zh": "阿曼航空",
+      "program": "Sindbad",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "AT",
+      "zh": "摩洛哥皇家航空",
+      "program": "Safar Flyer",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "RJ",
+      "zh": "皇家約旦航空",
+      "program": "Royal Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "UL",
+      "zh": "斯里蘭卡航空",
+      "program": "FlySmiLes",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "B7",
+      "zh": "立榮航空",
+      "program": "無限萬哩遊 Infinity MileageLands",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "AE",
+      "zh": "華信航空",
+      "program": "華夏會員 Dynasty Flyer",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "HD",
+      "zh": "北海道航空",
+      "program": "My AIRDO ／ AIRDO Miles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "6J",
+      "zh": "空之子航空",
+      "program": "Solaseed Smile Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "EN",
+      "zh": "多洛米蒂航空",
+      "program": "Miles & More",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "CZ",
+      "zh": "中國南方航空",
+      "program": "南航明珠俱樂部 Sky Pearl Club",
+      "status": "partial_followup",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://www.csair.com/cts-products/group1/M00/0E/DD/rBtJFWeJ_I2AHOSdAJJqOOdHIRo090.pdf"
+      ],
+      "note": "取得 2025/1 官方會員手冊，初查生日涉及小明珠年齡效期，未完成 2026 最新權益。"
+    },
+    {
+      "id": "HU",
+      "zh": "海南航空",
+      "program": "金鵬俱樂部 Fortune Wings Club",
+      "status": "partial_followup",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://www.hainanairlines.com/"
+      ],
+      "note": "針對 Fortune Wings Club 生日贈哩初查尚無可確認的現行官方條文。"
+    },
+    {
+      "id": "AK",
+      "zh": "亞洲航空（馬來西亞）",
+      "program": "AirAsia rewards",
+      "status": "partial_followup",
+      "reviewed": "2026-12-24",
+      "sources": [
+        "https://www.airasia.com/aa/rewards/en/gb/terms-and-conditions.html"
+      ],
+      "note": "官網活動條款列 2024 舊生日活動，需核對現行活動與共享計畫；不能推定仍有效。"
+    },
+    {
+      "id": "5J",
+      "zh": "宿霧太平洋航空",
+      "program": "Go Rewards",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "7C",
+      "zh": "濟州航空",
+      "program": "Refresh Point",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "VJ",
+      "zh": "越捷航空",
+      "program": "Vietjet SkyJoy",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "FR",
+      "zh": "瑞安航空",
+      "program": "myRyanair",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "U2",
+      "zh": "易捷航空",
+      "program": "easyJet Plus ／ Flight Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "WN",
+      "zh": "西南航空",
+      "program": "Rapid Rewards",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "NX",
+      "zh": "澳門航空",
+      "program": "鳳凰知音 PhoenixMiles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "HX",
+      "zh": "香港航空",
+      "program": "金鵬俱樂部 Fortune Wings Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "HB",
+      "zh": "大灣區航空",
+      "program": "未設飛行常客計畫",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "GK",
+      "zh": "捷星日本航空",
+      "program": "JAL Mileage Bank 合作",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "7G",
+      "zh": "星悅航空",
+      "program": "STAR LINK",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "NU",
+      "zh": "日本越洋航空",
+      "program": "JAL Mileage Bank",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "ZE",
+      "zh": "易斯達航空",
+      "program": null,
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "TW",
+      "zh": "泰瑞航空",
+      "program": "T’way Plus 訂閱方案",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "BX",
+      "zh": "釜山航空",
+      "program": "FLY & STAMP",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "LJ",
+      "zh": "真航空",
+      "program": "Nabi Points 나비포인트",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "RF",
+      "zh": "可依航空",
+      "program": null,
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "SL",
+      "zh": "泰國獅子航空",
+      "program": null,
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "VZ",
+      "zh": "泰越捷航空",
+      "program": null,
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "FD",
+      "zh": "泰亞洲航空",
+      "program": "AirAsia rewards",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "D7",
+      "zh": "全亞洲航空",
+      "program": "AirAsia rewards",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "OD",
+      "zh": "馬來西亞巴澤航空",
+      "program": "Batik Air Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "BI",
+      "zh": "汶萊皇家航空",
+      "program": "Royal Skies",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "Z2",
+      "zh": "菲亞洲航空",
+      "program": "AirAsia rewards",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "QH",
+      "zh": "越竹航空",
+      "program": "Bamboo Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "9G",
+      "zh": "太陽富國航空",
+      "program": "Sun Signature",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "SC",
+      "zh": "山東航空",
+      "program": "鳳凰知音 PhoenixMiles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "FM",
+      "zh": "上海航空",
+      "program": "東方萬里行 Eastern Miles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "3U",
+      "zh": "四川航空",
+      "program": "金熊貓會員俱樂部",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "9C",
+      "zh": "春秋航空",
+      "program": "綠翼會員",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "HO",
+      "zh": "吉祥航空",
+      "program": "如意俱樂部",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "GJ",
+      "zh": "浙江長龍航空",
+      "program": "長龍會員",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "YP",
+      "zh": "普萊米婭航空",
+      "program": "Premia Members",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "6E",
+      "zh": "靛藍航空",
+      "program": "IndiGo BluChip",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "KC",
+      "zh": "阿斯塔納航空",
+      "program": "Nomad Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "DD",
+      "zh": "皇雀航空",
+      "program": "Nok Fan Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "EI",
+      "zh": "愛爾蘭航空",
+      "program": "AerClub",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "FI",
+      "zh": "冰島航空",
+      "program": "Saga Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "BT",
+      "zh": "波羅的海航空",
+      "program": "airBaltic Club",
+      "status": "published_candidate",
+      "reviewed": "2026-12-24",
+      "benefitRecord": "BT",
+      "sources": [
+        "https://www.airbaltic.com/en/airbaltic-club/airbaltic-club-offers",
+        "https://www.airbaltic.com/en/airbaltic-club/airbaltic-club-levels-benefits",
+        "https://www.airbaltic.com/en/airbaltic-club/partnership-with-klm-air-france"
+      ],
+      "note": "已核對公開生日禮遇；通路限制依記錄區分。"
+    },
+    {
+      "id": "DE",
+      "zh": "神鷹航空",
+      "program": "Etihad Guest 合作",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "VY",
+      "zh": "伏林航空",
+      "program": "Vueling Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "GF",
+      "zh": "海灣航空",
+      "program": "Falconflyer",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "KU",
+      "zh": "科威特航空",
+      "program": "Oasis Club",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "FZ",
+      "zh": "杜拜航空",
+      "program": "Emirates Skywards",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "G9",
+      "zh": "阿拉伯航空",
+      "program": "AirRewards",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "B6",
+      "zh": "捷藍航空",
+      "program": "TrueBlue",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "F9",
+      "zh": "邊疆航空",
+      "program": "FRONTIER Miles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "WS",
+      "zh": "西捷航空",
+      "program": "WestJet Rewards",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "PD",
+      "zh": "波特航空",
+      "program": "VIPorter",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "LA",
+      "zh": "南美航空",
+      "program": "LATAM Pass",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "G3",
+      "zh": "高爾航空",
+      "program": "Smiles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "AD",
+      "zh": "巴西藍色航空",
+      "program": "Azul Fidelidade",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "VA",
+      "zh": "維珍澳洲航空",
+      "program": "Velocity Frequent Flyer",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "TN",
+      "zh": "大溪地航空",
+      "program": "Club Tiare",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "SB",
+      "zh": "喀里多尼亞航空",
+      "program": "Flying Blue",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "MK",
+      "zh": "模里西斯航空",
+      "program": "Kestrelflyer",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "4Z",
+      "zh": "南非連接航空",
+      "program": "Skybucks",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "WB",
+      "zh": "盧安達航空",
+      "program": "DreamMiles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "LM",
+      "zh": "洛根航空",
+      "program": "Loganair Loyalty",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    },
+    {
+      "id": "3C",
+      "zh": "查塔姆航空",
+      "program": "Green Miles",
+      "status": "pending",
+      "sources": [],
+      "note": "尚待逐項核對官方會員條款、生日活動與通路；未列不表示無。"
+    }
+  ]
+}

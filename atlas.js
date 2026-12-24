@@ -891,7 +891,7 @@ function directoryProfile(a,place){
   '<div class="portLine">'+icon('pin')+esc(mainPort(a))+'</div>';
  const intro=brandIntro('<p class="storyText">'+esc(b?.story||a.story)+'</p>');
  const allowances=a.program&&!simple&&memberBagsFor(a.id)?'<div class="loyalty">'+memberBagDetails(a)+'</div>':'';
- const plan=a.program&&!simple?'<section class="programIntro"><span>會員制度</span><h3>'+esc(a.program.name)+'</h3><p>'+esc(a.program.note)+'</p></section>'+allowances:'';
+ const plan=a.program&&!simple?'<section class="programIntro"><span>會員制度</span><h3>'+esc(a.program.name)+'</h3><p>'+esc(a.program.note)+'</p></section>'+(birthdayBenefitRecord(a)?'<div class="loyalty">'+birthdayBenefit(a)+'</div>':'')+allowances:'';
  const service=a.service&&!simple?'<section class="programIntro"><h3>'+esc(a.service[0])+'</h3><p>'+esc(a.service[1])+'</p></section>':'';
  const history=a.history?'<ol class="timeline">'+a.history.map(([year,line])=>'<li><time>'+esc(year)+'</time><p>'+esc(line)+'</p></li>').join('')+'</ol>':'';
  const follow=a.id==='OZ'?'<a class="nextBrand" href="?topic=brand&amp;airline=KE">查看大韓航空 →</a>':'';
@@ -2639,13 +2639,29 @@ function memberAccess(a){
   '<div class="accessPanel">'+loungeTable(a,'member')+'<p class="loungeNote">'+guestHelp+'</p>'+
   '<button type="button" data-lounge-tab>'+ (stationCodes(a.id).length?'查看各地貴賓室與入場規則':'查看貴賓室規則與來源')+'</button></div></details>';
 }
+function birthdayBenefitRecord(a){
+ return a?.program?birthdayBenefitsData[birthdayBenefitsAliases[a.id]||a.id]||null:null;
+}
+function birthdayBenefit(a){
+ const b=birthdayBenefitRecord(a);
+ if(!b)return '';
+ const expired=b.until&&localToday>b.until;
+ const heading=expired?'活動已截止':b.label;
+ return '<details class="birthdayBenefits"><summary>生日禮遇 <span class="birthdayBadge'+(expired?' birthdayExpired':'')+'">'+esc(heading)+'</span>'+icon('down')+'</summary>'+
+  '<div class="birthdayPanel">'+
+  (expired?'<p class="birthdayExpiry">此活動已於 '+esc(b.until)+' 截止；勿視為現行適用。</p>':b.until?'<p class="birthdayExpiry">限時活動至 '+esc(b.until)+'；後續年度須查公告。</p>':'')+
+  '<p class="birthdayIntro">航空公司自家會員禮遇；並非聯盟共通權益。</p>'+
+  benefitsTable([['適用會籍','生日禮遇'],...b.rows],a.zh+' 生日禮遇')+
+  '<dl class="birthdayConditions">'+b.conditions.map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>'+
+  travelLinks(b.sources)+'<p class="birthdayDate">本欄更新 '+esc(b.date.replaceAll('-','.'))+'</p></div></details>';
+}
 function membership(a,remark,sharedCount){
  const p=a.program,scheme=tierScheme(a);
  const kind=({自有:'自有計畫',共用:'共用計畫'})[p.type]||p.type;
  const details=(heading,content)=>'<section class="memberNote"><h4>'+heading+'</h4><p>'+esc(content)+'</p></section>';
  const shared=sharedCount>1?'<button type="button" class="related">查看同一計畫的 '+sharedCount+' 筆資料</button>':'';
  return '<article class="loyalty"><div class="program"><h3>'+esc(p.name)+'</h3><small>'+esc(kind)+'</small></div>'+
-  creditDetails(a,creditMode())+membershipLevels(a,scheme)+allianceBenefits(a,scheme)+memberBagDetails(a)+memberAccess(a)+
+  creditDetails(a,creditMode())+membershipLevels(a,scheme)+allianceBenefits(a,scheme)+birthdayBenefit(a)+memberBagDetails(a)+memberAccess(a)+
   (scheme.cards.length?'':'<details class="qualificationDetail"><summary>帳戶與使用條件'+icon('down')+'</summary><p>'+esc(p.qual)+'</p></details>')+
   details('累積與使用',p.earn)+awardLinks(a)+details('搭機提醒',remark)+shared+'</article>'+refs(p.links,'會員制度來源')+(tierAllianceRecord(a)?.sources?.length?refs(tierAllianceRecord(a).sources,'聯盟會籍對標來源'):'');
 }
