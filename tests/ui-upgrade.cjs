@@ -114,7 +114,7 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
    if(process.env.ATLAS_SCREENSHOTS)await birthdayPanel.screenshot({path:path.join(process.env.ATLAS_SCREENSHOTS,'birthday-'+width+'.png')});
    await birthdayDetails.locator(':scope > summary').click();
 
-   for(const [id,expect] of [['HU',/定級積分 100%/],['HX',/Club Autus/],['3U',/雙倍飛行里程/],['VJ',/2,500 SkyPoints/],['B7',/US\$100/],['AE',/2,000 哩/],['NU',/300 哩/],['UL',/1,000 哩/],['BX',/5 枚迷你章/],['QH',/1,500 點/],['A3',/3,000 獎勵哩程/],['9G',/500 獎勵點數/],['FZ',/勿將 EK 航班權益直接套用 FZ/],['VS',/2,000 Virgin Points/],['CA',/90天/],['NX',/CNY 300/]]){
+   for(const [id,expect] of [['HU',/定級積分 100%/],['HX',/Club Autus/],['3U',/雙倍飛行里程/],['VJ',/2,500 SkyPoints/],['B7',/US\$100/],['AE',/2,000 哩/],['NU',/300 哩/],['UL',/1,000 哩/],['BX',/5 枚迷你章/],['QH',/1,500 點/],['A3',/3,000 獎勵哩程/],['9G',/500 獎勵點數/],['FZ',/勿將 EK 航班權益直接套用 FZ/],['VS',/2,000 Virgin Points/],['CA',/90天/],['NX',/CNY 300/],['GJ',/生日月積分翻倍[\s\S]*不能直接套用生日回饋/]]){
     await page.goto(base+'?topic=membership&airline='+id);
     const details=page.locator('.birthdayBenefits');
     assert.equal(await details.count(),1,id+' birthday panel');
@@ -126,6 +126,29 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
     assert.ok(await panel.locator('a').count()>0,id+' sources');
    }
 
+
+   // Freeze the date at Taipei midnight on both sides of the campaign cutoff.
+   for(const [instant,closed] of [['2026-12-31T15:59:59Z',false],['2026-12-31T16:00:00Z',true]]){
+    await page.clock.setFixedTime(new Date(instant));
+    for(const id of ['CA','NX','HU','HX','PG']){
+     await page.goto(base+'?topic=membership&airline='+id);
+     const b=page.locator('.birthdayBenefits');await b.locator(':scope > summary').click();
+     const panel=b.locator('.birthdayPanel');assert.ok(await panel.isVisible(),id);
+     assert.ok(await panel.evaluate(el=>el.scrollWidth<=el.clientWidth+1),id+' expiration overflow');
+     assert.equal(await b.locator('.birthdayBadge.birthdayExpired').count(),closed&&id!=='HX'?1:0,id+' expiry badge');
+     const body=await panel.innerText();
+     if(id==='HX'){
+      assert.match(body,/Club Autus/);
+      assert.equal((await b.locator('.birthdayBadge').innerText()),closed?'香港出發生日禮遇':'香港出發生日禮遇／定級積分');
+      assert.equal(body.includes('金鵬會員（2026 年 12 月）（活動已截止）'),closed);
+     }else if(closed){
+      if(id==='CA'||id==='NX')assert.match(body,/已領取的券仍依各券有效期限及條件使用/);
+      if(id==='HU')assert.match(body,/已領取的升艙券仍依各券有效期限及條件使用/);
+      if(id==='PG')assert.match(body,/次月底入帳；不代表 2027 年搭乘或登錄仍適用/);
+     }else assert.match(body,/限時活動至 2026-12-31/);
+    }
+   }
+   await page.clock.setFixedTime(new Date());
    await page.goto(base+'?topic=membership&airline=CI');
    const ciCards=page.locator('.tierSet[data-card-brand=CI] .tier');
    assert.equal(await ciCards.count(),4);

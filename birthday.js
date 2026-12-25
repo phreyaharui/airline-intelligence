@@ -3,8 +3,9 @@
 const birthdayBenefitsData = {
  CA:{
   "label": "2026 生日六張優惠券（非贈哩）",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "until": "2026-12-31",
+  "postExpiry": "已領取的券仍依各券有效期限及條件使用；使用及旅行均限發放後 90 天，不代表 2027 年新生日禮已開放。",
   "rows": [
     [
       "鳳凰知音（未區分卡級）",
@@ -30,7 +31,7 @@ const birthdayBenefitsData = {
     ],
     [
       "票價券共通限制",
-      "本人或已生效的鳳凰知音受讓人；成人／兒童，限單程或來回；不可與其他產品、優惠、哩程或補償獎勵併用。最低票價為單張未稅票價，非贈哩或定級。"
+      "本人或已生效的鳳凰知音受讓人；成人／兒童（不含嬰兒及特殊旅客），限單程或來回；不可與其他產品、優惠、哩程或補償獎勵併用。最低票價為單張未稅票價，非贈哩或定級。"
     ],
     [
       "國際／地區機票券適用",
@@ -38,11 +39,11 @@ const birthdayBenefitsData = {
     ],
     [
       "國內機票券",
-      "國航實際承運且 CA 掛碼的中國大陸航班；兩艙 F/A/J/C/Z/D/R，豪經／經濟 G/E/Y/B/M/U/H/Q/V/W/S/L/P/K。"
+      "國航實際承運且 CA 掛碼的中國大陸航班（不含香港／澳門／台灣）；兩艙 F/A/J/C/Z/D/R，豪經／經濟 G/E/Y/B/M/U/H/Q/V/W/S/L/P/K。"
     ],
     [
       "選位券通路及限額",
-      "票號 999、CA 掛碼且國航實際執飛、經濟艙（不含豪經），國內直達／經停，國際／地區限直達。購票後至報到截止前使用，座位名額有限；國內第一排及各座區第一排除外。選位券未明文限定原票購票通路，但須符合票號及航班，依移動端實際規則使用。"
+      "票號 999、CA 掛碼且國航實際執飛、經濟艙（不含豪經），國內直達／經停，國際／地區限直達。購票後至報到截止前使用，座位名額有限；國內第一排及各座區第一排除外，國際券未列該排除。選位券未明文限定原票購票通路，但須符合票號及航班，依移動端實際規則使用。"
     ]
   ],
   "sources": [
@@ -58,8 +59,9 @@ const birthdayBenefitsData = {
 },
  NX:{
   "label": "2026 國航生日國際／地區票價券（非贈哩）",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "until": "2026-12-31",
+  "postExpiry": "已領取的券仍依各券有效期限及條件使用；使用及旅行均限發放後 90 天，不代表 2027 年新生日禮已開放。",
   "rows": [
     [
       "鳳凰知音（未區分卡級）",
@@ -77,7 +79,7 @@ const birthdayBenefitsData = {
     ],
     [
       "票價券共通限制",
-      "本人或已生效的鳳凰知音受讓人；成人／兒童，限單程或來回；不可與其他產品、優惠、哩程或補償獎勵併用。最低票價為單張未稅票價，非贈哩或定級。"
+      "本人或已生效的鳳凰知音受讓人；成人／兒童（不含嬰兒及特殊旅客），限單程或來回；不可與其他產品、優惠、哩程或補償獎勵併用。最低票價為單張未稅票價，非贈哩或定級。"
     ],
     [
       "國際／地區機票券適用",
@@ -429,7 +431,7 @@ const birthdayBenefitsData = {
   sources:[["銀卡官方生日贈哩","https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/silver-card/"],["金卡官方生日贈哩","https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/gold-card/"],["鑽石卡官方生日贈哩","https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/diamond-card/"],["官方會員常見問答","https://www.evaair.com/zh-tw/customer-services/faq/detail.html?FaqCategories=member-new-benefits-faq"]]
  },
  CI:{
-  label:"生日贈哩",date:"2026-12-24",
+  label:"生日贈哩",date:"2026-12-25",
   rows:[["華夏卡","未列生日哩程禮遇"],["金卡","2,000 哩"],["翡翠卡","5,000 哩"],["晶鑽卡","10,000 哩"]],
   conditions:[
    ["搭乘期間與次數","生日當月搭乘；官網列固定額度，未明文說明同月多次搭機是否重複加贈，不假設逐段贈送。"],
@@ -437,16 +439,16 @@ const birthdayBenefitsData = {
    ["航班及票種","華航／華信自營國際線付費機票；其他航空實際承運的聯營班號不適用。訂位購票時主動提供會員號碼。"],
    ["入帳及限制","公開卡級總覽未明示特定入帳日及每一訂位艙等例外；購票前核對適用票種。生日贈哩與會籍積分分開。"]
   ],
-  sources:[["華夏會員禮遇總覽","https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits"],["金卡付費票規則","https://www.china-airlines.com/cn/en/member/planning/introduction/membership-benefits/gold.html"],["翡翠卡規則","https://www.china-airlines.com/sea/zh/member/planning/introduction/membership-benefits/emerald"],["晶鑽卡規則","https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits/paragon.html"]]
+  sources:[["華夏會員禮遇總覽","https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits"],["金卡規則（台灣）","https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits/gold"],["金卡付費票規則（英文）","https://www.china-airlines.com/cn/en/member/planning/introduction/membership-benefits/gold.html"],["翡翠卡規則","https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits/emerald"],["晶鑽卡規則","https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits/paragon.html"]]
  },
  SQ:{
-  label:"生日贈哩",date:"2026-12-24",
+  label:"生日贈哩",date:"2026-12-25",
   rows:[["KrisFlyer","1,000 哩"],["Elite Silver／Elite Gold","1,500 哩"],["PPS Club","2,000 哩"]],
   conditions:[
    ["搭乘期間與次數","生日當月起算三個曆月內，首次合格新航或酷航實際承運航段，只贈一次，不可自行選擇航段。"],
    ["訂票通路","官方生日優惠條款未明文限官網或 App；重點是符合全額付費及 KrisFlyer 累哩條件。"],
    ["航班及票種","新航／酷航實際承運；須全額付費，不適用全額或部分哩程付款或使用抵用券的航班。"],
-   ["入帳及限制","該航段哩程入帳後發放，條款列航段哩程於搭乘後四週內反映；生日獎勵補登需於搭乘後一個月內提出。生日獎勵哩程有效期三年。"]
+   ["入帳及限制","該航段哩程入帳後發放，條款列航段哩程於搭乘後四週內反映；生日獎勵補登需於搭乘後一個月內提出。生日獎勵哩程自入帳起三年；KrisFlyer 及 Elite Silver／Gold 的生日贈哩不可展延。生日搭乘資格期間亦不延長；可與合格 Milestone Rewards／新航其他搭機活動併用。"]
   ],
   sources:[["KrisFlyer 生日獎勵條款","https://www.singaporeair.com/en_UK/bd/plan-travel/promotions/global/kf/tnc-promo/kfbirthday-tnc-jan23/"]]
  },
@@ -461,7 +463,8 @@ const birthdayBenefitsData = {
   sources:[["Skywards 官方生日禮遇公告","https://www.emirates.com/media-centre/emirates-skywards-launches-miles-more-rewarding-with-rewards-for-every-family-member/"],["指定活動生日優惠條款","https://www.emirates.com/au/english/special-offers/skywards-birthday-offer-skywards-exclusives"]]
  },
  PG:{
-  label:"2026 限時生日積分",date:"2026-12-24",until:"2026-12-31",
+  label:"2026 限時生日積分",date:"2026-12-25",until:"2026-12-31",
+  postExpiry:"2026 年合格搭乘所獲贈點仍按活動規則於次月底入帳；不代表 2027 年搭乘或登錄仍適用。",
   rows:[["合格 FlyerBonus 會員","生日月合格航班總積分為基礎積分 × 2"]],
   conditions:[
    ["期間與登錄","2026/1/1–12/31 搭乘生日月航班；須在搭乘前透過指定活動連結登錄，會員資格亦須已確認。2027 不自動延續。"],
@@ -472,24 +475,24 @@ const birthdayBenefitsData = {
   sources:[["FlyerBonus 2026 生日月活動","https://flyerbonus.bangkokair.com/promotions/hbd26x2"],["FlyerBonus 一般累積條款","https://flyerbonus.bangkokair.com/flyerbonus/terms-and-conditions/general-conditions"]]
  },
  TP:{
-  label:"生日哩程／抵用券",date:"2026-12-24",
+  label:"生日哩程／抵用券",date:"2026-12-25",
   rows:[["一般會員","500 獎勵哩程"],["Silver","€35 抵用券"],["Gold","€50 抵用券"],["Navigator","€60 抵用券"]],
   conditions:[
    ["搭乘及使用期間","一般會員須生日當月及後兩月內完成 TAP 來回付費旅程，不適用酬賓票；贈哩在優惠發放三個月後入帳。高階會員生日券自生日起三個月內完成開票／購買服務，旅行日期不限。"],
    ["訂票通路","一般會員獎勵條款未明文限直接訂票。Silver／Gold／Navigator 抵用券明定 TAP 官網（輸入代碼）或訂位中心付款前告知；不可當成旅行社可用折扣。"],
    ["航班及票種","高階抵用券限 TAP／TAP Express 執飛，非其他航司共掛；經濟及商務艙、指定幣別，不能用於酬賓票或與 Cash&Miles、優惠碼及其他 TAP 抵用券疊加。"],
-   ["領取及限制","同意接收會員電郵並確認電郵資料；高階抵用券生日寄發，限一次使用，不找零，改退票不退券。"]
+   ["領取及限制","同意接收會員電郵並確認電郵資料；高階抵用券生日寄發，限一次、每筆訂位而非每位旅客，不找零，可折抵訂位時加購的服務，改退票不退券。"]
   ],
   sources:[["TAP Miles&Go 生日優惠及通路條款","https://www.flytap.com/en-mx/miles-and-go/happy-miles"]]
  },
  BT:{
-  label:"生日酬賓票點數折扣",date:"2026-12-24",
+  label:"生日酬賓票點數折扣",date:"2026-12-25",
   rows:[["Club／Executive／VIP","酬賓機票所需點數減半（非贈點）"]],
   conditions:[
    ["期間與次數","生日當天及接下來兩天可申請；旅行須在收到電郵後一年內，最多同一訂位兩張票且會員本人必須同行。"],
    ["訂票通路","透過 airBaltic Club 指定生日優惠／Rewards Shop 申請酬賓票，依會員電郵指示；並非旅行社一般付費機票折扣。"],
-   ["航班及票種","合格 airBaltic 酬賓航班、視獎勵機位而定；KLM／法航執飛共掛班不適用。每張最多一次來回（合格轉機另依規則）。"],
-   ["其他限制","只減所需點數；另付稅金、服務費等，不能與其他 Club 折扣合併。"]
+   ["航班及票種","合格 airBaltic 酬賓航班、視獎勵機位而定；KLM／法航執飛共掛班不適用。每張最多一次來回；可於里加、維爾紐斯、塔林或坦佩雷轉機，但官網須刊載該航線 airBaltic 直飛航班且轉機不超過 24 小時。"],
+   ["其他限制","只減所需點數；訂位後 24 小時內以信用卡／簽帳金融卡另付機場稅、服務費等，不能與其他 Club 折扣合併。申請表送出後一個工作日內由專員聯絡，仍視獎勵機位。"]
   ],
   sources:[["airBaltic Club 生日優惠與條款","https://www.airbaltic.com/en/airbaltic-club/airbaltic-club-offers"],["會員等級禮遇","https://www.airbaltic.com/en/airbaltic-club/airbaltic-club-levels-benefits"],["夥伴航班例外","https://www.airbaltic.com/en/airbaltic-club/partnership-with-klm-air-france"]]
  },
@@ -515,13 +518,13 @@ const birthdayBenefitsData = {
   sources:[["2026/11/27 官方會員手冊：雙倍生日贈哩（PDF 第30頁）","https://rescms.xiamenair.cn/cmsresource/upload/files/2026/11/Egret_Miles_Membership_Guide_-November_27%2C_2026.pdf#page=30"],["官方會員手冊：生日額外定級點數（PDF 第33頁）","https://rescms.xiamenair.cn/cmsresource/upload/files/2026/11/Egret_Miles_Membership_Guide_-November_27%2C_2026.pdf#page=33"]]
  },
  JL:{
-  label:"日本地區限時生日贈哩",date:"2026-12-24",until:"2027-08-31",
+  label:"日本地區限時生日贈哩",date:"2026-12-25",until:"2027-08-31",
   rows:[["JMB 日本地區會員（各級）","300 哩（期間首次合格搭乘）"]],
   conditions:[
    ["搭乘期間與次數","生日當月及次月首次合格國內線搭乘。官網目前明列至 2027 年 7 月生日會員（可搭乘至 8 月 31 日）；並非全年永久權益。"],
    ["訂票通路","活動條款未明文限定官網購票；需符合 JAL 集團日本國內線（含日本越洋航空 JTA）可累積飛行哩程的運價。"],
    ["登錄及會員地區","僅日本地區 JMB 帳戶；需在適用搭乘期間結束前登入登錄活動，登錄可先於或晚於搭乘。"],
-   ["入帳及限制","完成登錄與合格搭乘後，翌月上旬入帳；不適用非日本地區帳戶或國際線。"]
+   ["入帳及限制","完成登錄與合格搭乘後，翌月上旬入帳；每一年度適用搭乘期間需重新登錄，不適用非日本地區帳戶或國際線。"]
   ],
   sources:[["JAL 日本地區生日哩程活動","https://www.jal.co.jp/jp/ja/121campaign/2025/birthday-mile/"],["JAL 集團航空成員定義","https://www.jal.co.jp/jp/ja/jalmile/flyon/guide.html"]]
  },
@@ -536,26 +539,28 @@ const birthdayBenefitsData = {
   sources:[["GarudaMiles 官方會員權益比較","https://www.garuda-indonesia.com/static/en/garudamiles/tentang-garudamiles/benefit-comparison.html"],["2024 年度報告 PDF 第257頁","https://www.garuda-indonesia.com/static/content/dam/garuda/hubungan-investor/AR-GARUDA-2024-02052025.pdf#page=257"]]
  },
  HU:{
-  label:"12 月定級積分／升艙券",date:"2026-12-24",until:"2026-12-31",
+  label:"12 月定級積分／升艙券",date:"2026-12-25",until:"2026-12-31",
+  postExpiry:"本期定級積分加贈及領券已結束；已領取的升艙券仍依各券有效期限及條件使用，領取日起六個月內的航班適用，不代表 2027 年新活動已開放。",
   rows:[["金鵬卡","額外定級積分 50%"],["飛行卡","額外定級積分 80%"],["銀卡","額外定級積分 100%；升艙券 1 張"],["金卡","額外定級積分 100%；升艙券 2 張"],["白金卡","額外定級積分 100%；升艙券 3 張"]],
   conditions:[
-   ["期間與次數","本次公告僅適用 2026 年 12 月生日會員。11 月或 12 月可預先登錄；登錄後於生日當月合格搭乘，可逐航班累積，沒有總上限。升艙券僅可領取一次。"],
+   ["期間與次數","本次公告僅適用 2026 年 12 月生日會員。11 月或 12 月可預先登錄；登錄後於生日當月合格搭乘，可逐航班累積，沒有總上限。升艙券原則限領一次；生日當月由一般會員升至貴賓可領，已領的銀／金卡當月再升級可在當月聯絡客服補發差額券。"],
    ["訂票與登錄通路","生日活動必須經金鵬官網或海南航空 App 登錄，升艙券亦在該頁領取；未明文要求定級積分相關票券從指定購票通路開立。"],
-   ["航班及票種","定級積分適用金鵬成員實際承運且可累積定級積分的國內、國際及地區艙等；指定不參與路線、免費票、酬賓票、團體票、特殊促銷產品、金鹿卡除外。"],
-   ["入帳及限制","依搭乘時卡級，另贈的是定級積分，可計入升保級；同航班其他定級加贈不疊加，取最高。每張定額升艙券需支付 2,026 積分，限 HU/CN 實際執飛國內線本人使用，領取後六個月有效，受座位限制。"]
+   ["航班及票種","定級積分適用金鵬成員實際承運且可累積定級積分的國內、國際及地區艙等；指定不參與路線、免費票、酬賓票、團體票、特殊促銷產品及金鹿卡均不適用定級加贈。金鹿卡若同時具貴賓資格仍可領生日升艙券，但使用金鹿卡折上折機票不可用該券。"],
+   ["入帳及限制","依搭乘時卡級，另贈的是定級積分，可計入升保級；同航班其他定級加贈不疊加，取最高；升艙產品依升艙前經濟艙票價累積。每張定額升艙券需支付 2,026 積分，限 HU/CN 實際執飛國內線本人使用，領取後六個月有效（航班亦須在有效期內），受座位限制。"]
   ],
   sources:[["金鵬 2026 年 12 月生日活動","https://ffp.hnair.com/FFPClub/cn/hdzq/cxhd/202611/t20261130_90362.html"]]
  },
  HX:{
-  label:"香港出發生日禮遇／定級積分",date:"2026-12-24",
+  label:"香港出發生日禮遇／定級積分",date:"2026-12-25",
+  limitedOffer:{until:"2026-12-31",row:3,condition:"另有金鵬限時生日定級積分",currentLabel:"香港出發生日禮遇",closedNote:"金鵬 2026 年 12 月生日定級積分活動已截止；香港出發的六項生日禮遇仍依其原公告，至另行通知為止。"},
   rows:[["年滿 3 歲旅客","優先報到／登機、生日卡、Club Autus 本人＋1 位、杯子蛋糕"],["年滿 12 歲旅客","商務艙付費升等買一送一"],["3–11 歲及 60 歲以上","另有生日禮品"],["金鵬會員（2026 年 12 月）","金鵬卡 +50%、飛行卡 +80%、銀／金／白金 +100% 定級積分（合格航班）"]],
   conditions:[
    ["搭乘期間","六項機場／機上禮遇限香港時間生日當日、香港出發，官方公告至另行通知；3 歲以上適用，個別禮遇另有年齡限制。"],
    ["訂票及兌換通路","機場禮遇未明文限定購票通路；須親至香港航空機場櫃檯以護照核實生日。買一送一升等不得預售，起飛前最遲兩小時於報到櫃檯購買，視空位。"],
    ["航班及票種","六項禮遇限香港航空銷售且實際承運航班，不含接駁、包機、特殊航班與共用班號。禮品與蛋糕數量有限，貴賓室僅免費加帶一人。"],
-   ["另有金鵬限時生日定級積分","12 月生日會員須於 11 或 12 月經金鵬官網／海南航空 App 登錄後搭乘，至 2026/12/31。香港航空屬金鵬成員；實際航線、定級合格艙等及排除票種依活動條款，不保證所有 HX 航班。不限總加贈量，其他定級加贈擇高。HU/CN 生日升艙券不適用 HX。"]
+   ["另有金鵬限時生日定級積分","12 月生日會員須於 11 或 12 月經金鵬官網／海南航空 App 登錄後搭乘，至 2026/12/31。香港航空官方台灣頁另明列 HX 實際營運（排除特別航班、包機、聯營）：商務 C/D/J/Z，經濟 Y/B/H/K/L/M/N/S/X/Q/T；商務酬賓 A/Z 不累積。仍須符合金鵬可定級票種及活動排除規則。不限總加贈量，其他定級加贈擇高。HU/CN 生日升艙券不適用 HX。"]
   ],
-  sources:[["香港航空六項生日禮遇官方條款","https://content.hongkongairlines.com/en_HK/Exclusive_Offers/birthdayoffer"],["金鵬 12 月生日定級積分","https://ffp.hnair.com/FFPClub/cn/hdzq/cxhd/202611/t20261130_90362.html"],["金鵬現行成員航司（第18條）","https://ffp.hnair.com/FFPClub/cn/hdzq/cxhd/202512/t20251225_82150.html"]]
+  sources:[["香港航空六項生日禮遇官方條款","https://content.hongkongairlines.com/en_HK/Exclusive_Offers/birthdayoffer"],["金鵬 12 月生日定級積分","https://ffp.hnair.com/FFPClub/cn/hdzq/cxhd/202611/t20261130_90362.html"],["香港航空台灣官方 2026 年 12 月定級積分適用艙等","https://content.hongkongairlines.com/zh_TW/FFP/promotions/birthdayoffers2025"],["金鵬現行成員航司（第18條）","https://ffp.hnair.com/FFPClub/cn/hdzq/cxhd/202512/t20251225_82150.html"]]
  },
  "3U":{
   label:"生日雙倍飛行里程／券包",date:"2026-12-24",
@@ -589,12 +594,22 @@ const birthdayBenefitsData = {
   ],
   sources:[["長榮鑽石卡 BR/B7 生日券及 BR 搭機贈哩","https://www.evaair.com/zh-hk/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/diamond-card/"],["長榮會員常見問答","https://www.evaair.com/zh-tw/customer-services/faq/detail.html?FaqCategories=member-new-benefits-faq"]]
  },
+ GJ:{
+  label:"金卡生日月積分翻倍（範圍待補）",date:"2026-12-25",
+  rows:[["金卡","生日月積分翻倍（航空官方權益圖）"]],
+  conditions:[
+   ["適用期間與卡級","浙江長龍航空 2026/4/16 認證官方微博金卡權益圖明列生日月積分翻倍。其他卡級及現行活動期限未明，勿假定全卡級適用。"],
+   ["訂票通路及航班","生日積分公開圖未明列訂票通路、適用航班或艙等。同一公告的 App／微信小程式及自營航班要求僅適用一飛升金活動，不能直接套用生日回饋。"],
+   ["積分及限制","何種積分翻倍、是否計入定級、領取方式、每月次數、上限及入帳期限尚未有足夠公開官方條款。以實際會員帳戶顯示為準。"]
+  ],
+  sources:[["浙江長龍航空認證官方微博 2026/4/16 金卡權益圖（新浪轉載）","https://www.sina.cn/news/detail/5288342464761209.html"]]
+ },
  TK:{
-  label:"生日機上蛋糕",date:"2026-12-24",
+  label:"生日機上蛋糕",date:"2026-12-25",
   rows:[["Miles&Smiles 會員（各級）","可申請慶祝蛋糕（非贈哩）"]],
   conditions:[
    ["搭乘期間與次數","生日前後各三天內，合格國際線；每趟來回僅一次。"],
-   ["訂票及申請通路","購票通路無明文限制；蛋糕需透過土航訂位客服或直營售票處申請，起飛前至少 24 小時，同行者亦須為會員。"],
+   ["訂票及申請通路","購票通路無明文限制；蛋糕需透過土航訂位客服或直營售票處申請，起飛前至少 24 小時，若為他人代申請，收禮者也須是 Miles&Smiles 會員並提供其會員號碼；不是所有同行者均須為會員。"],
    ["航班限制","限土耳其航空實際執飛國際線，國內線不適用；共掛班也須土航執飛。異動需重新申請。"],
    ["其他限制","依實際航班作業安排，不保證提供；此為機上服務，非哩程贈送。"]
   ],

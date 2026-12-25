@@ -2647,13 +2647,16 @@ function birthdayBenefit(a){
  const b=birthdayBenefitRecord(a);
  if(!b)return '';
  const expired=b.until&&localToday>b.until;
- const heading=expired?'活動已截止':b.label;
+ const limited=b.limitedOffer,limitedExpired=limited&&localToday>limited.until;
+ const heading=expired?'活動已截止':limitedExpired?limited.currentLabel:b.label;
+ const rows=b.rows.map(([name,benefit],i)=>[limitedExpired&&i===limited.row?name+'（活動已截止）':name,benefit]);
  return '<details class="birthdayBenefits"><summary>生日禮遇 <span class="birthdayBadge'+(expired?' birthdayExpired':'')+'">'+esc(heading)+'</span>'+icon('down')+'</summary>'+
   '<div class="birthdayPanel">'+
-  (expired?'<p class="birthdayExpiry">此活動已於 '+esc(b.until)+' 截止；勿視為現行適用。</p>':b.until?'<p class="birthdayExpiry">限時活動至 '+esc(b.until)+'；後續年度須查公告。</p>':'')+
+  (expired?'<p class="birthdayExpiry">本期活動已於 '+esc(b.until)+' 截止；'+esc(b.postExpiry||'勿視為現行適用。')+'</p>':b.until?'<p class="birthdayExpiry">限時活動至 '+esc(b.until)+'；後續年度須查公告。</p>':'')+
+  (limitedExpired?'<p class="birthdayExpiry">'+esc(limited.closedNote)+'</p>':'')+
   '<p class="birthdayIntro">航空公司自家會員禮遇；並非聯盟共通權益。</p>'+
-  benefitsTable([['適用會籍','生日禮遇'],...b.rows],a.zh+' 生日禮遇')+
-  '<dl class="birthdayConditions">'+b.conditions.map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>'+
+  benefitsTable([['適用會籍','生日禮遇'],...rows],a.zh+' 生日禮遇')+
+  '<dl class="birthdayConditions">'+b.conditions.map(([k,v])=>'<div><dt>'+esc(limitedExpired&&k===limited.condition?k+'（活動已截止）':k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>'+
   travelLinks(b.sources)+'<p class="birthdayDate">本欄更新 '+esc(b.date.replaceAll('-','.'))+'</p></div></details>';
 }
 function membership(a,remark,sharedCount){

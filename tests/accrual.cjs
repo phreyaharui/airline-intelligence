@@ -48,13 +48,13 @@ function app(now = '2026-12-19T02:00:00Z') {
 const key = rule => rule.fly + '>' + rule.to;
 const { run, search, html } = app();
 // Birthday eligibility is source-backed and absence never means no benefit.
-const birthdayLedger=JSON.parse(read('tests/birthday-coverage-20261224.json'));
+const birthdayLedger=JSON.parse(read('tests/birthday-coverage-20261225.json'));
 assert.equal(birthdayLedger.rows.length,137);
 assert.deepEqual(birthdayLedger.rows.map(x=>x.id).sort(),Array.from(run('directoryBrands.map(a=>a.id)')).sort());
 for(const row of birthdayLedger.rows){
   const record=run('birthdayBenefitRecord(profileById.get('+JSON.stringify(row.id)+'))');
   const markup=run('birthdayBenefit(profileById.get('+JSON.stringify(row.id)+'))');
-  if(row.status==='published_candidate'){
+  if(['confirmed','confirmed_with_source_limit'].includes(row.status)){
     assert.ok(record&&record.rows.length&&record.sources.length,row.id);
     assert.ok(record.sources.every(([,url])=>run('sourceAddress('+JSON.stringify(url)+')')),row.id+' official links');
     assert.match(markup,/生日禮遇/);
@@ -70,6 +70,29 @@ assert.match(birthday('CI'),/未明文說明同月多次/);
 assert.equal(run("birthdayBenefitRecord(profileById.get('SQ'))===birthdayBenefitRecord(profileById.get('TR'))"),true);
 assert.match(birthday('PG'),/2026-12-31/);
 assert.match(app('2027-01-01T04:00:00Z').run("birthdayBenefit(profileById.get('PG'))"),/活動已截止/);
+
+// Taipei date boundary (UTC+8), including issued-voucher validity and mixed-duration offers.
+const birthdayBefore=app('2026-12-31T15:59:59Z').run;
+const birthdayAfter=app('2026-12-31T16:00:00Z').run;
+for(const id of ['CA','NX','HU','PG']){
+ const code='birthdayBenefit(profileById.get('+JSON.stringify(id)+'))';
+ assert.match(birthdayBefore(code),/限時活動至 2026-12-31/);
+ assert.doesNotMatch(birthdayBefore(code),/class="birthdayBadge birthdayExpired"/);
+ assert.match(birthdayAfter(code),/class="birthdayBadge birthdayExpired">活動已截止/);
+}
+for(const id of ['CA','NX'])assert.match(birthdayAfter('birthdayBenefit(profileById.get('+JSON.stringify(id)+'))'),/已領取的券仍依各券有效期限及條件使用；使用及旅行均限發放後 90 天/);
+assert.match(birthdayAfter("birthdayBenefit(profileById.get('HU'))"),/已領取的升艙券仍依各券有效期限及條件使用，領取日起六個月內的航班適用/);
+assert.match(birthdayAfter("birthdayBenefit(profileById.get('PG'))"),/次月底入帳；不代表 2027 年搭乘或登錄仍適用/);
+const hxBefore=birthdayBefore("birthdayBenefit(profileById.get('HX'))");
+const hxAfter=birthdayAfter("birthdayBenefit(profileById.get('HX'))");
+assert.match(hxBefore,/class="birthdayBadge">香港出發生日禮遇／定級積分/);
+assert.doesNotMatch(hxBefore,/活動已截止/);
+assert.match(hxAfter,/class="birthdayBadge">香港出發生日禮遇</);
+assert.match(hxAfter,/金鵬會員（2026 年 12 月）（活動已截止）/);
+assert.match(hxAfter,/另有金鵬限時生日定級積分（活動已截止）/);
+assert.match(hxAfter,/Club Autus/);
+assert.doesNotMatch(hxAfter,/class="birthdayBadge birthdayExpired"/);
+
 assert.match(birthday('HU'),/50%[\s\S]*80%[\s\S]*100%/);
 assert.match(birthday('HU'),/沒有總上限/);
 assert.match(birthday('HX'),/香港時間生日當日/);
@@ -90,6 +113,8 @@ assert.match(birthday('VS'),/非 Tier Points/);
 assert.match(birthday('CA'),/CNY 200[\s\S]*CNY 300[\s\S]*90天/);
 assert.match(birthday('NX'),/NX 掛碼且澳門航空執飛/);
 assert.match(birthday('NX'),/不適用 NX 執飛/);
+assert.match(birthday('GJ'),/金卡[\s\S]*生日月積分翻倍/);
+assert.match(birthday('GJ'),/不能直接套用生日回饋/);
 assert.ok(birthdayLedger.rows.every(r=>r.status!=='pending'));
 console.log('PASS birthday audit scope and dated official records');
 // Alliance membership grades must refer to the exact active profile ladder.

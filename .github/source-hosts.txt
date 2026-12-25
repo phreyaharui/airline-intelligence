@@ -442,6 +442,7 @@ www.sda.cn
 www.sendai-airport.co.jp
 www.shenzhenair.com
 www.sichuanair.com
+www.sina.cn
 www.singaporeair.com
 www.sjoairport.com
 www.skyharbor.com
