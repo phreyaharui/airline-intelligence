@@ -249,6 +249,50 @@ assert.match(panel('CI&partner=DL&route=2'), /110,000/);
 assert.match(panel('CI&partner=VS&route=3'), /120,000/);
 assert.match(panel('CI&partner=SK'), /豪華經濟艙.*?ticketCode">F</);
 assert.match(panel('CI&level=2'), /20,000/);
+// CI SkyTeam transition takes effect on the Taipei calendar date; CI/AE own
+// rates and the distinct Qantas/JetBlue products must not be changed.
+{
+ const legacy=app('?view=ticket&airline=CI&partner=VS&route=2','2026-12-27T15:59:59Z');
+ assert.equal(legacy('ciNewRegime'),false);
+ assert.match(legacy("$('#panel').innerHTML"),/12\/27（含）前開票舊制/);
+ assert.match(legacy("$('#panel').innerHTML"),/12\/28 起新制哩程[\s\S]*77,500[\s\S]*105,000/);
+ assert.deepEqual(Array.from(legacy('partnerRule().grid[2][2]')),['商務艙 G',80000,160000]);
+ const dated=app('?view=ticket&airline=CI&partner=VS&route=2','2026-12-27T16:00:00Z');
+ assert.equal(dated('ciNewRegime'),true);
+ assert.equal(dated('partnerRule().options.length'),121);
+ assert.equal(dated('partnerRule().options[2][3]'),'東北亞');
+ assert.equal(dated('partnerRule().options[2][0]'),'北美');
+ assert.deepEqual(Array.from(dated('partnerRule().grid[2][2]')),['商務艙 G',105000,210000]);
+ assert.match(dated("$('#panel').innerHTML"),/首次僅改日期或航班，仍免改票手續費/);
+ assert.match(dated("$('#panel').innerHTML"),/再次更改收 USD 100/);
+ assert.doesNotMatch(dated("$('#panel').innerHTML"),/12\/28 起新制哩程（同區間）/);
+ const check=dated('ciSkyTeam');
+ assert.equal(check.roundtripThousands.reduce((n,r)=>n+r.length,0),66);
+ assert.equal(check.roundtripThousands.flat().reduce((n,r)=>n+r.length,0),198);
+ for(let i=0;i<11;i++)for(let j=0;j<11;j++){
+  assert.deepEqual(Array.from(dated('ciSkyTeamRates('+i+','+j+')')),Array.from(dated('ciSkyTeamRates('+j+','+i+')')));
+ }
+ assert.deepEqual(Array.from(dated('ciSkyTeamRates(0,10)')),[110,125,190]);
+ assert.deepEqual(Array.from(dated('ciSkyTeamRates(9,10)')),[165,230,310]);
+ const mu=app('?view=ticket&airline=CI&partner=MU&route=2','2026-12-28T01:00:00Z');
+ assert.deepEqual(Array.from(mu('partnerRule().headers')),['艙等與代碼','來回哩程']);
+ assert.deepEqual(Array.from(mu('partnerRule().grid[2][1]')),['商務艙 O',210000]);
+ assert.match(mu("$('#panel').innerHTML"),/仍暫停開立單程/);
+ assert.equal(dated('sponsor(\'AE\')'),'CI');
+ assert.ok(dated("optionsFor('AE').same.t.includes('DL')"));
+ assert.equal(dated("rulesByPair.has(pairKey('CI','CZ','t'))"),false);
+ assert.equal(dated("rulesByPair.has(pairKey('CZ','CI','t'))"),false);
+ assert.equal(dated("reverseIndex.get('CZ')?.has('CI')"),false);
+ assert.equal(dated("reverseIndex.get('CI')?.has('CZ')"),false);
+ assert.equal(dated("optionsFor('AE').other.t.includes('CZ')"),false);
+ for(const [id,partner] of [['CI','QF'],['CI','B6']]){
+  const before=app('?view=ticket&airline='+id+'&partner='+partner,'2026-12-27T15:59:59Z');
+  const after=app('?view=ticket&airline='+id+'&partner='+partner,'2026-12-27T16:00:00Z');
+  assert.deepEqual(JSON.stringify(before('partnerRule()')),JSON.stringify(after('partnerRule()')));
+ }
+ console.log('PASS China Airlines 11-zone dated SkyTeam transition, old-ticket exception, MU/FM, CZ suspension and own/other products');
+}
+
 assert.match(panel('CM'), /待確認/);
 assert.equal(records.SQ.t.chart.options.length, 3 + 13 * 13);
 for (const id of ['EK', 'EY']) {
@@ -370,7 +414,7 @@ for (const [a,b] of [[7,12],[12,7]]) {
   const matrix = panel('SQ&route=' + run('sqZoneIndex(' + a + ',' + b + ')'));
   for (const amount of ['42,500','76,500']) assert(matrix.includes(amount + '<small>哩</small><sup>†</sup>'));
 }
-assert(stats.records >= 87 && stats.own >= 78 && stats.groups >= 340 && stats.visiblePairs >= 1490);
+assert(stats.records >= 87 && stats.own >= 78 && stats.groups >= 340 - 2 && stats.visiblePairs >= 1490 - 2 /* documented CI/CZ reciprocal suspension; AE is intro-only */);
 console.log('PASS award ticket data and rendered selections', stats);
 
 // Configuration belongs with the fare, never in a separate route selector.

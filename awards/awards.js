@@ -126,6 +126,42 @@ for(const program of Object.values(programs)){
   rule.grid=rule.options.map(option=>option[1]);
  }
 }
+// China Airlines has a dated SkyTeam-only change. Keep the pre-change
+// examples and original route indexes; do not alter CI/AE own-metal or
+// the separate Qantas/JetBlue partner products.
+const ciSkyTeam=programs.CI.skyteamTransition;
+const ciIssueDay=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Taipei'}).format(new Date());
+const ciNewRegime=ciIssueDay>=ciSkyTeam.effective;
+const ciDestinationOrder=[0,1,7,4,2,3,5,6,8,9,10]; // first four preserve deep links
+function ciSkyTeamRates(from,to){
+ return ciSkyTeam.roundtripThousands[Math.min(from,to)][Math.abs(from-to)];
+}
+function ciSkyTeamRows(rule,from,to){
+ const rates=ciSkyTeamRates(from,to);
+ return rule.grid[0].map(([cabin])=>{
+  const index=cabin.startsWith('豪華經濟艙')?1:cabin.startsWith('商務艙')?2:0;
+  const full=rates[index]*1000;
+  return rule.headers.length===2?[cabin,full]:[cabin,full/2,full];
+ });
+}
+for(const rule of programs.CI.t.filter(r=>r.ciSkyTeam)){
+ rule.links=[...rule.links,...ciSkyTeam.sources];
+ rule.note=[rule.note,ciSkyTeam.transition,ciSkyTeam.suspension].filter(Boolean).join(' ');
+ if(!ciNewRegime){
+  rule.scope+=' 下表為 2026/12/27（含）前開票舊制範例。';
+  rule.upcomingGrid=ciDestinationOrder.slice(0,4).map(to=>ciSkyTeamRows(rule,0,to));
+  continue;
+ }
+ const rows=ciSkyTeam.regions.flatMap((name,from)=>ciDestinationOrder.map(to=>
+  [ciSkyTeam.regions[to],ciSkyTeamRows(rule,from,to),'',name]));
+ rule.scope=rule.to.includes('MU')?'含東航或上航的天合聯盟行程仍暫停開立單程；此為新制來回表。':'2026/12/28 起新開票，依起訖區域與艙等查表，限適用自營航班，單程僅可轉機。';
+ rule.ticketGuide=['轉機與中停怎麼判斷？','新開票或變更行程的來回酬賓票不含中停；如有中停需求須按照各段分別兌換並開票。混合艙等以最高艙等計算。表列區域與艙等不保證航班或機位存在。'];
+ rule.groupLabel='出發區域';
+ rule.routeLabel='抵達區域';
+ rule.options=rows;
+ rule.bands=rows.map(([to,,,from])=>from+' → '+to);
+ rule.grid=rows.map(row=>row[1]);
+}
 const sponsor=(id=selected.id)=>aliases[id]||id;
 const titles={own:'自家航班',same:'同聯盟',cross:'跨聯盟',other:'其他夥伴'};
 const allianceNames={star:'星空聯盟',sky:'天合聯盟',one:'寰宇一家'};
@@ -852,7 +888,8 @@ function drawPartner(){
  const tip='<p class="tip">'+ic('info')+'<span>須有開放給此計畫的獎勵機位，稅金及附加費另計。</span></p>';
  const hint=network==='cross'?'<details class="crossHelp"><summary>跨聯盟升等如何確認？'+ic('chevron')+'</summary><p>目前僅確認這組夥伴可兌換機票。購票前請向哩程計畫客服提供執飛航空、班號與原票訂位代碼，確認有無升等合作、所需哩程及可用機位。</p></details>':'';
  const guide=distanceGuide(p.ticketGuide??programs[from].ticketGuide);
- $('#panel').innerHTML=top+aliased+who+'<p class="pairScope">'+line(p.scope)+'</p>'+guide+filters+'<div id="partnerMatrix" aria-live="polite">'+partnerMatrix(p)+'</div>'+note+tip+hint+sources(p.links);
+ const upcoming=p.upcomingGrid?'<details class="crossHelp"><summary>2026/12/28 起新制哩程（同區間）'+ic('chevron')+'</summary>'+partnerMatrix(p,p.upcomingGrid[route])+'<p class="sourceNote">11 區完整新制哩程表請見下方官方 PDF。</p></details>':'';
+ $('#panel').innerHTML=top+aliased+who+'<p class="pairScope">'+line(p.scope)+'</p>'+guide+filters+'<div id="partnerMatrix" aria-live="polite">'+partnerMatrix(p)+'</div>'+upcoming+note+tip+hint+sources(p.links);
 }
 $('#network').onclick=e=>{
  const b=e.target.closest('[data-network]');

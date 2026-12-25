@@ -107,6 +107,26 @@ const storageKey='airline-atlas.memory.v1';
    await p.click('#reverseClose');assert.match(await p.locator('#chosen').innerText(),/長榮/);assert.equal(await p.locator('#tabs [aria-pressed=true]').getAttribute('data-mode'),'t');
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
    await p.goto(base+'awards/?airline=EY&network=other&partner=JX&view=ticket');assert.match(await p.locator('#chosen').innerText(),/阿提哈德/);assert.equal(await p.inputValue('#operating'),'JX');
+   // CI's new table and the suspended China Southern partnership are scoped
+   // to partners; the airlines' own awards are unchanged.
+   await p.clock.setFixedTime(new Date('2026-12-27T15:59:59Z'));
+   await p.goto(base+'awards/?airline=CI&partner=VS&view=ticket&route=2');
+   assert.match(await p.locator('#partnerMatrix').innerText(),/160,000/);
+   assert.match(await p.locator('.crossHelp summary').first().innerText(),/12\/28 起新制哩程/);
+   await p.locator('.crossHelp summary').first().click();
+   assert.match(await p.locator('.crossHelp').first().innerText(),/210,000/);
+   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+   await p.clock.setFixedTime(new Date('2026-12-27T16:00:00Z'));
+   await p.goto(base+'awards/?airline=CI&partner=VS&view=ticket&route=2');
+   assert.match(await p.locator('#partnerMatrix').innerText(),/210,000/);
+   assert.equal(await p.locator('#routeGroup option').count(),11);
+   assert.equal(await p.locator('#band option').count(),11);
+   await p.selectOption('#routeGroup',{label:'南美'});
+   await p.selectOption('#band',{label:'西南太平洋'});
+   assert.match(await p.locator('#partnerMatrix').innerText(),/310,000/);
+   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+   await p.clock.setFixedTime(new Date());
+
    await p.goto(base);await p.click('.homeReverse');await p.locator('#reverse').waitFor({state:'visible'});assert.equal(await p.inputValue('#reverseOp'),'');
    await p.selectOption('#reverseOp','BR');
    for(const kind of ['upgrade','ticket']){

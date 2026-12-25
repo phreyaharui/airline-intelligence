@@ -32,6 +32,7 @@ cdn.oneworld.com
 cebupacificair.a.bigcontent.io
 cedarmiles.mea.com.lb
 cms-cdn.batikair.com
+cms-externalcontent-prod.s3.ap-northeast-1.amazonaws.com
 communication.saudiairlines.com
 company.finnair.com
 content.hongkongairlines.com
