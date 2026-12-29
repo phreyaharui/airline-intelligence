@@ -205,9 +205,9 @@ function buildLoungeSections(a){
   primary.sources=rooms.filter(r=>r.name==='Air Canada Signature Suite').flatMap(r=>r.links.map(i=>loungeGuide.links[i]));
  }
  if(id==='JX'){
-  primary.scope='桃園與台中 GALACTIC Lounge';
+  primary.scope='桃園、台中與高雄 GALACTIC Lounge（高雄 2027/1/1 起）';
   primary.rows=v.loungeRows.filter(([,where])=>!where.includes('非自營'));
-  primary.note='桃園的 EXPLORER、INSIGHTER 可另帶未滿 13 歲孩童。受邀者須搭同一班星宇自營航班。';
+  primary.note='自 2027/1/1 起，COSMILE 7.0.0 明列桃園、台中及高雄自營館的 EXPLORER、INSIGHTER 攜伴資格。同行者須搭同一班星宇自營航班；實際入場依空間與現場安排。';
   return [primary,{title:'合作貴賓室',kind:'other',scope:'外站指定的非自營館',codes:codes('夥伴','合約'),
    rows:v.loungeRows.filter(([,where])=>where.includes('非自營')),note:'限同一班星宇自營航班，INSIGHTER 可另帶未滿 13 歲孩童。'}];
  }

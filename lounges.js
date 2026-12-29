@@ -4234,6 +4234,22 @@ const loungeGuide = {
   [
    "新航葡萄牙文 T2 金卡館暫停公告",
    "https://www.singaporeair.com/pt_BR/br/flying-withus/before-the-flight/lounges/krisflyergold/"
+  ],
+  [
+   "星宇高雄機場 · 館別與位置",
+   "https://www.starlux-airlines.com/zh-TW/check-in-fly/travel-information/airport-and-transportation/taiwan/kaohsiung"
+  ],
+  [
+   "COSMILE 7.0.0 · 卡級禮遇（2027/1/1 起）",
+   "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=15"
+  ],
+  [
+   "COSMILE 7.0.0 · 自營館新制生效日",
+   "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=16"
+  ],
+  [
+   "星宇高雄開航公告",
+   "https://latestnews.starlux-airlines.com/zh-TW/about-us/travel-advisories/advisories/latest-news/from-kaohsiung-to-kobe-okinawa"
   ]
  ],
  "records": {
@@ -8482,13 +8498,58 @@ const loungeGuide = {
      "area": "4、5 號登機門附近",
      "name": "GALACTIC Lounge",
      "kind": "自營",
-     "access": "限搭乘星宇自營航班的商務艙旅客，請出示登機證。",
-     "guest": "依當站確認",
-     "note": "自 2025 年 1 月 25 日起，單憑 COSMILE 會籍無法使用台中館。EXPLORER、INSIGHTER 會員請於報到時確認指定餐飲抵用券。",
+     "access": "星宇自營航班商務艙旅客可入場；2027 年 1 月 1 日起，符合資格的 COSMILE EXPLORER、INSIGHTER 亦可使用。",
+     "guest": "商務艙依當站；會員自 2027/1/1 起依卡級，同班機。",
+     "note": "2025/1/25 至 2026/12/31，單憑 COSMILE 會籍不開放台中館，EXPLORER、INSIGHTER 依機場公告使用餐飲抵用券。自 2027/1/1 起依 COSMILE 7.0.0 新制開放會員；舊站頁若仍載原規則，請以新版生效日期及現場安排為準。",
      "links": [
       67,
       65,
-      465
+      465,
+      975,
+      976
+     ],
+     "rules": [
+      [
+       "商務艙",
+       "依當站確認"
+      ],
+      [
+       "EXPLORER（2027/1/1 起）",
+       "1 人及未滿 13 歲孩童"
+      ],
+      [
+       "INSIGHTER（2027/1/1 起）",
+       "2 人及未滿 13 歲孩童"
+      ]
+     ]
+    },
+    {
+     "code": "KHH",
+     "area": "國際航廈 · 出境證照查驗後右轉（東側） · 配合出境航班營運時間",
+     "name": "GALACTIC Lounge",
+     "kind": "自營",
+     "access": "2027 年 1 月 1 日高雄開航起，商務艙旅客及符合資格的 COSMILE EXPLORER、INSIGHTER（星宇實際營運航班）。",
+     "guest": "會員同行者須為同班機。商務艙同行者視空間可自費，費用依現場。",
+     "note": "預定 2027/1/1 開航，實際營運以開站情況為準。會員同行者須搭同班機；INSIGHTER／EXPLORER 遇館內空間不足時，星宇依現場安排其他方案。",
+     "rules": [
+      [
+       "商務艙",
+       "同行者視空間可自費"
+      ],
+      [
+       "EXPLORER（2027/1/1 起）",
+       "1 人及未滿 13 歲孩童"
+      ],
+      [
+       "INSIGHTER（2027/1/1 起）",
+       "2 人及未滿 13 歲孩童"
+      ]
+     ],
+     "links": [
+      974,
+      975,
+      976,
+      977
      ]
     },
     {
@@ -38927,6 +38988,15 @@ const loungeGuide = {
     "text": "星宇旅客可於報到時向櫃檯洽詢當日提供的候機服務。",
     "links": [
      864
+    ]
+   },
+   "KHH": {
+    "title": "2027/1/1 高雄開站",
+    "text": "預定每日飛往神戶（UKB）及沖繩（OKA），GALACTIC Lounge 依新會員手冊同步開放符合資格的會員。正式開站及可用設施以航空公司與機場公告為準。",
+    "links": [
+     977,
+     974,
+     976
     ]
    }
   },

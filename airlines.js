@@ -1332,7 +1332,8 @@ const airlines = [
     "sources": [
       "https://www.starlux-airlines.com/zh-Global/about-us/media-center/news/2019/news-202191213-3",
       "https://webassets2.starlux-airlines.com/zh-TW/Images/20250908-1-STARLUX-2024-ESG-EC-CH.pdf_tcm5-13135.pdf#page=7",
-      "https://www.starlux-airlines.com/zh-TW/about-us/media-center/news/2023/20230427"
+      "https://www.starlux-airlines.com/zh-TW/about-us/media-center/news/2023/20230427",
+      "https://latestnews.starlux-airlines.com/zh-TW/about-us/travel-advisories/advisories/latest-news/from-kaohsiung-to-kobe-okinawa"
     ],
     "registry": "https://www.iata.org/en/about/members/airline-list/starlux-airlines/605/",
     "id": "JX",
@@ -1355,6 +1356,10 @@ const airlines = [
       [
         "2024",
         "10 月 25 日股票上市。"
+      ],
+      [
+        "2027（預定）",
+        "1 月 1 日高雄開站，每日直飛神戶及沖繩。官方表訂 JX360/361（神戶）、JX362/363（沖繩），最新時刻及實際首航以航空公司為準。"
       ]
     ],
     "program": {
@@ -1362,13 +1367,15 @@ const airlines = [
       "type": "自有",
       "tiers": "TRAVELER → ADVENTURER → EXPLORER → INSIGHTER",
       "qual": "各階連續 12 個月內，依序累積 30,000、50,000、120,000 卡級哩程，或 25、50、100 個有效航段。",
-      "earn": "搭乘合格航班累積卡級與獎勵哩程。兌換機票可用本人或符合條件的家庭帳戶哩程。",
+      "earn": "搭乘合格航班累積卡級與獎勵哩程。兌換機票可用本人或符合條件的家庭帳戶哩程。 高雄－神戶／沖繩開航活動：2027/1/1–1/31，符合 J/C/D 或 Y/B/H/K/M/L 艙等的往返任一航班，每合格航段加贈 3,000 獎勵哩程（非卡級哩程）；須提供有效會員號碼，依規定成功補登亦適用。",
       "extra": "晉升後效期 24 個月。三階續卡在效期內依序需 40,000、80,000、200,000 卡級哩程，或 40、80、140 個有效航段。",
       "links": [
         "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_630_tcm5-10071.pdf#page=9",
         "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Manual%28zh-TW%29_651%29_tcm5-15727.pdf#page=10",
         "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Manual%28zh-TW%29_651%29_tcm5-15727.pdf#page=11",
-        "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Manual%28zh-TW%29_651%29_tcm5-15727.pdf#page=15"
+        "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Manual%28zh-TW%29_651%29_tcm5-15727.pdf#page=15",
+        "https://www.starlux-airlines.com/flights/zh-tw/member-specialoffers",
+        "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=16"
       ],
       "upgrades": {
         "period": "卡級哩程或有效航段",

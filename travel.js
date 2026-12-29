@@ -2147,7 +2147,7 @@ const travel = {
         "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Manual%28zh-TW%29_651%29_tcm5-15727.pdf#page=14"
       ]
     ],
-    "venue": "星宇航空 · 桃園、台中與外站合作館",
+    "venue": "星宇航空 · 桃園、台中、高雄與外站合作館",
     "loungeRows": [
       [
         "TRAVELER",
@@ -2161,36 +2161,36 @@ const travel = {
       ],
       [
         "EXPLORER",
-        "桃園自營貴賓室",
-        "1 人"
+        "桃園自營館；2027/1/1 起亦含台中、高雄",
+        "1 人及未滿 13 歲孩童"
       ],
       [
         "INSIGHTER",
-        "桃園自營貴賓室",
-        "2 人"
+        "桃園自營館；2027/1/1 起亦含台中、高雄",
+        "2 人及未滿 13 歲孩童"
       ],
       [
         "頭等艙、商務艙",
-        "桃園自營貴賓室，憑艙等入場",
-        "未列明"
+        "桃園自營館憑艙等；台中及高雄依商務艙資格（高雄 2027/1/1 開航）",
+        "高雄商務艙同行者視空間可自費"
       ],
       [
         "EXPLORER",
-        "桃園以外的非自營貴賓室",
+        "外站非自營貴賓室",
         "僅未滿 13 歲孩童"
       ],
       [
         "INSIGHTER",
-        "桃園以外的非自營貴賓室",
-        "1 人"
+        "外站非自營貴賓室",
+        "1 人及未滿 13 歲孩童"
       ],
       [
-        "台中出發",
-        "GALACTIC Lounge 依商務艙資格入場。單憑 EXPLORER 或 INSIGHTER 可領指定餐飲抵用券",
+        "台中出發（至 2026/12/31）",
+        "商務艙可入場；EXPLORER 或 INSIGHTER 按原公告使用指定餐飲券",
         "依當站確認"
       ]
     ],
-    "loungeNote": "限星宇實際營運航班，受邀者須與會員搭同一航班。桃園自營館的 EXPLORER、INSIGHTER，以及外站非自營館的 INSIGHTER，均可額外攜帶未滿 13 歲孩童。",
+    "loungeNote": "限星宇實際營運航班，同行者須與會員搭同一航班。自 2027/1/1 起，COSMILE 7.0.0 擴大自營館會員適用至台中、高雄，舊站頁與新制不一致時請依生效日期及現場安排。",
     "loungeSources": [
       [
         "桃園第二航廈",
@@ -2211,6 +2211,18 @@ const travel = {
       [
         "COSMILE 會員規則",
         "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Manual%28zh-TW%29_651%29_tcm5-15727.pdf#page=15"
+      ],
+      [
+        "高雄機場",
+        "https://www.starlux-airlines.com/zh-TW/check-in-fly/travel-information/airport-and-transportation/taiwan/kaohsiung"
+      ],
+      [
+        "COSMILE 7.0.0 卡級禮遇",
+        "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=15"
+      ],
+      [
+        "COSMILE 自營館新制生效日",
+        "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=16"
       ]
     ],
     "loungeReviewed": "2026-12-20"

@@ -399,7 +399,7 @@ function airportBody(id,code){
  }else if(id==='BR'&&!['TPE','KHH','BKK'].includes(code)){
   guidance='<p class="stationPolicy">搭長榮自營 BR 班號出境，金卡可帶 1 人，鑽石卡可帶 2 人。須搭同班機，孩童計入名額。銀卡須持豪經艙票或以哩程、電子憑證確認升等。以長榮指定館別為準。</p>';
  }
- if(id==='JX'&&!['TPE','RMQ'].includes(code))guidance='<p class="stationPolicy">外站會員指定館須搭星宇自營同一航班。EXPLORER 可帶未滿 13 歲孩童，INSIGHTER 可再帶 1 人。頭等艙專用館另按艙等邀請。</p>';
+ if(id==='JX'&&!['TPE','RMQ','KHH'].includes(code))guidance='<p class="stationPolicy">外站會員指定館須搭星宇自營同一航班。EXPLORER 可帶未滿 13 歲孩童，INSIGHTER 可再帶 1 人。頭等艙專用館另按艙等邀請。</p>';
  return polaris+'<div class="inStation">'+picker+'<span>'+rows.length+' 筆</span></div>'+guidance+stationNotice(id,code)+
  '<div class="roomSet" aria-live="polite">'+rows.map(r=>roomCard(r,id)).join('')+'</div>';
 }
