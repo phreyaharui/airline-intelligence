@@ -19,7 +19,8 @@ const storageKey='airline-atlas.memory.v1';
  try{
   for(const width of [320,390,1366]){
    const p=await pageFor(width),errors=[];p.on('pageerror',e=>errors.push(e.message));
-   const visible=async s=>assert.ok(await p.locator(s).isVisible(),s);
+   // Wait for the actual expected UI state after input/filter changes.
+   const visible=async s=>{await p.locator(s).waitFor({state:'visible',timeout:5000});assert.ok(await p.locator(s).isVisible(),s)};
    await p.goto(base);await visible('#homeQuick');assert.ok(!await p.locator('#homeMemory').isVisible());
    const strip=await p.locator('#homeQuick').boundingBox(),updateTop=await p.locator('#recentUpdate summary').boundingBox(),reverseTop=await p.locator('.homeReverse').boundingBox();
    const notice=await p.locator('.site-notice').boundingBox(),date=await p.locator('.review-date').boundingBox(),main=await p.locator('main.wrap').boundingBox();
