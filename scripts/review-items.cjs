@@ -102,7 +102,7 @@ function cards(scope) {
     const {links, accessPlans, amexComparison, unionPay} = load(files,
       '{links: cardLoungeGuide.links, accessPlans, amexComparison, unionPay: unionPayTerms.toString()}');
     const items = Object.entries(accessPlans).map(([id, plan]) => item(id, plan.label, 'cards/cards.js',
-      {plan, sources: resolve(links, [plan.terms]), ...(['uhk', 'uprestige'].includes(id) ? {unionPay} : {})}));
+      {plan, sources: resolve(links, [plan.terms,...(plan.reviewRefs||[])]), ...(['uhk', 'uprestige'].includes(id) ? {unionPay} : {})}));
     items.push(item('amex-comparison', '美運卡別比較', 'cards/cards.js',
       {amexComparison, sources: resolve(links, amexComparison.flatMap(row => row.at(-1)))}));
     return items;

@@ -1,0 +1,204 @@
+{
+  "jp": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "JCB台灣官網確認2026/4/1至2027/3/31金白金晶緻6次、極緻8次、本人實體卡與同名登機證、同行另付與一張登機證只能一館；各機場館另查。",
+    "sources": [
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html"
+    ],
+    "hash": "0a573a7e119b1a9096a89828f5f225656b354ec49ed913b18d143d96f558fee1"
+  },
+  "lk": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "2027/1/1 至 12/31 官方續辦，年度免費額度重置、同館、同行38美元。已新增日期分流，不推定2027各卡數量或本人超額費；1/4 台灣官方細則更新再確認。",
+    "sources": [
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.specialoffers.jcb/zh-tw/notice/loungekey/97494/"
+    ],
+    "hash": "7a4008a741937859da54815477cfd4c9377852b6378e90f5a45ea51e9eb76079"
+  },
+  "visa": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-01",
+    "note": "確認兩商務卡399元、4次/月、合計300人次、不攜伴、3個月內有效；12/31申請截止，2027續辦未公布，既發卡仍可用至個別到期。",
+    "sources": [
+      "https://www.youfirst.com.tw/lounge/VISA/index.aspx"
+    ],
+    "hash": "4aba27d5ae3f06584c7fbe35a9f3c982c42c925490805c99c13694ea6b3e8be4"
+  },
+  "amex": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "台灣白金現行官方條款確認 2026/7/8 Centurion 一名同航班同行、起飛前3小時/轉機5小時；Sidecar 90分鐘；環亞主卡、PP、DL限制。",
+    "sources": [
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/terms",
+      "https://www.americanexpress.com/zh-tw/benefits/travel/the-platinum-card/"
+    ],
+    "hash": "ff14adedd86123b8c7de466367f4f991ed44d4a95c2c3e95e7ec34b9fc269ba3"
+  },
+  "amexeva": {
+    "state": "done",
+    "date": "2026-12-31",
+    "due": "2027-02-28",
+    "note": "長榮官方星/俱樂部期限2027/2/28；已加入個別入場方式日期限制與PP替代，Garden I/Z/非自願升等另有限制；期滿重查。",
+    "sources": [
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/terms",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/member-special-offers/co-brand-cards/2021-01-01-americanexpress-promotion-card.html",
+      "https://www.americanexpress.com/zh-tw/benefits/travel/the-platinum-card/"
+    ],
+    "hash": "3317d4497749fb8754cc36ac5299c7ee1b1d05211e14c87c699955cf7bb07595"
+  },
+  "pp": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "PP官方同行費依購入方式/發卡行；台灣美運主及至多2附卡提前14工作天申請，本人免費，不含餐盒/餐廳；機場館別另查。",
+    "sources": [
+      "https://memberhelp.prioritypass.com/en-GB/support/our-lounges/can-i-take-guests-into-the-lounge",
+      "https://www.americanexpress.com/zh-tw/benefits/travel/the-platinum-card/",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/terms"
+    ],
+    "hash": "582d24b96b1d1d0304d7436df382e9f5dfb0958affcba3cfd87fb4f2800a922f"
+  },
+  "amexblack": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "全球逾1550及基本憑證確認；台灣黑卡特定付費/額度及長榮特例未獲公開細則，保留已確認編輯項，待查。",
+    "sources": [
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/terms",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card",
+      "https://www.americanexpress.com/en-us/travel/lounges/centurion-network/access/"
+    ],
+    "hash": "fbdee9afc139fa12c0b5460f615fe564f7fd732f827fbd0992dc1a178feb59c0"
+  },
+  "amex-comparison": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "確認Centurion/Sidecar、環亞、PP及長白2/28；黑卡長榮特例公開條款不足，各區域館規及Escape/Delta另查。",
+    "sources": [
+      "https://www.americanexpress.com/en-us/travel/lounges/centurion-network/access/",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/terms",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card",
+      "https://www.americanexpress.com/zh-tw/benefits/travel/the-platinum-card/",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/member-special-offers/co-brand-cards/2021-01-01-americanexpress-promotion-card.html"
+    ],
+    "hash": "dce9f3dfae3f4d6a99262495db233d2235fed285d36dfadb92e0de1469d0c200"
+  },
+  "dc": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方全球名錄及FAQ，確認部分館限PP QR碼、附卡各自憑證、費用及兒童依發卡與館方。",
+    "sources": [
+      "https://www.dinersclub.com/cardmembers/airport-lounges-details/",
+      "https://www.dinersclub.com/help-center/"
+    ],
+    "hash": "18bb7a6acd559c441ee6e2ad906abb4ac07bd73864c06446b4c1fa7d81d22f94"
+  },
+  "mc": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方條款及註冊頁索引確認合格卡或數位碼、按人次計費依發卡行、容量限制及同行人數核對。",
+    "sources": [
+      "https://airport.mastercard.com/en/conditions-of-use",
+      "https://airport.mastercard.com/en/mobile-app-registration"
+    ],
+    "hash": "0b1f9b81f4a40c25c07517c03313c0fe5456d197e5ab5250145dd7850cb4b8b3"
+  },
+  "dp": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方FAQ/使用條款及會員頁確認登機證身分核驗、同班機、直購會員可攜0/1/5人，發卡贈送方案另依條款。",
+    "sources": [
+      "https://www.dragonpass.com/faqs",
+      "https://www.dragonpass.com/en/terms-and-conditions",
+      "https://www.dragonpass.com/memberships"
+    ],
+    "hash": "bf9c8418e3f314af9e9c4aa36d78d1f0fba15c8b925c2119825e547099676ba9"
+  },
+  "vca": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "加拿大Visa Infinite Privilege 官方條款確認成年登記、6次/會員年可共享、超額US2、實體卡或QR或紙/電子憑證，其他卡依發卡行；去除未證實預約細項。",
+    "sources": [
+      "https://www.visa.ca/en_CA/pay-with-visa/cards/credit-cards/infinite-privilege/terms-and-conditions.html"
+    ],
+    "hash": "1c1327933be1853f79e1c951332e60d91510a1c574adee1adb35766659f7a27d"
+  },
+  "uhk": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方完整條款核對2次、同卡兩帳期、15,000等值港幣、送件截止6/30、2026送件有效至4/19與2027送件至10/19、1/6起機場超額及同行38美元。",
+    "sources": [
+      "https://premium.unionpayintl.com/hk/diamond/zh/loungekey-airport-lounge.html"
+    ],
+    "hash": "16716a8da3e1996f91c9bb48f4b21266acac5863613381eda5bcca38461d4565"
+  },
+  "uprestige": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方確認5/22–1/31共10次，2/1–6/30新5次，僅主卡本人，同行另付費，1/6起機場38美元，無須預登記。",
+    "sources": [
+      "https://premium.unionpayintl.com/hk/diamond/zh/prestige/airport-lounge-access.html"
+    ],
+    "hash": "cdf2f162f4c7446dc5e85e67034f9595d3c56c7a3c69d8741285b85c4e0135c9"
+  },
+  "dcjp": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "日本官方國內名錄及條款核對本人不限次、家族卡、Premium 1同行、Gold排除、非餐飲設施、原則不接受抵達，2–5小時及不接受手機錢包。",
+    "sources": [
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic.html"
+    ],
+    "hash": "7330f8000990d1f395ebc010e88a7ce27f3955b8e609c23075ec0ae846b724dc"
+  },
+  "vac": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "Visa巴西GRU官網及PDF確認Infinite、國際T3、4h入場3h停留、拉美QR其他地區櫃檯；阿根廷官網索引確認本國Signature提前24h預約EZE。",
+    "sources": [
+      "https://www.visa.com.br/about-visa/visa-airport-companion.html",
+      "https://www.visa.com.br/dam/VCOM/regional/lac/brazil/about-visa/Visa-airport-companion/Documents/Visa-Infinite-Lounge-TC.pdf#page=2",
+      "https://www.visa.com.ar/es_ar/promociones/sala-vip-exclusiva-en-el-aeropuerto-de-ezeiza/154872?locale=es_ar"
+    ],
+    "hash": "bb0c73239d7228aa5554f6932f24c954159c3535f4a5bb4426713389d463a62c"
+  },
+  "ukr": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-01",
+    "note": "韓國2026官方手冊/方案期限12/31；2027續約未確認，保留日期限制。全球名錄舊頁另列The Lounge憑證，2027另查。",
+    "sources": [
+      "https://www.unionpayintl.com/kr/premium/service/doc/service_info_260317.pdf#page=22",
+      "https://www.unionpayintl.com/kr/premium/service/airport_global.html"
+    ],
+    "hash": "2ffdfcdf5ed4b5d218fceef5724e9b1cdfa4fc936cbd7ebc68aebf46923da02b"
+  },
+  "cathayuf": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "2027 極致無限戶共享10、每日2、餐廳同池、超額850，台灣6館確認；下三卡正卡付費確認，航司總覽稱附卡亦適用但肯驛申請規則僅正卡，待釐清。海外館逐站資格待官網電子卡。",
+    "sources": [
+      "https://www.youfirst.com.tw/lounge/cathaybank/index.aspx",
+      "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/eva",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/member-special-offers/co-brand-cards/2023-09-20-card-promotion.html",
+      "https://www.youfirst.com.tw/lounge/cathaybank/service.aspx"
+    ],
+    "hash": "bf178fff07c360b41b2fb2536e0fd787a36481e0dd4d7487b9f5136c31efe220"
+  },
+  "cathayeva": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "實體聯名卡指定館與U.First分開，Garden 排除I/Z及非自願升等、TSA與KHH及TPE艙等分流。無限卡另付費但費用未公布，不套用U.First NT850。",
+    "sources": [
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/member-special-offers/co-brand-cards/2023-09-20-card-promotion.html",
+      "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/eva",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=TSA"
+    ],
+    "hash": "9ad5db7a1b45a99cd7027dac2cc62b2c6eda0dd809edd8a2abde55e2d75d875b"
+  }
+}

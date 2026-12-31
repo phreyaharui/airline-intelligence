@@ -4,51 +4,63 @@ const amexIds=['amexblack','amex','amexeva'];
 const amexProof='請備妥有效實體卡、當日同名登機證及護照或政府核發的身分證件。';
 const accessPlans = {
   amexblack: {
-    label:'美國運通 Centurion 卡（黑卡）',badge:'Centurion 黑卡',terms:'at.1',
+    label:'美國運通 Centurion 卡（黑卡）',badge:'Centurion 黑卡',terms:'at.1',reviewRefs:['ax.twglobal','ax.centurion'],
     aliases:'amex american express centurioncard centurion卡 黑卡 美運黑卡 美國運通黑卡 百夫長卡',
     tip:'全球逾 1,550 間已包含 Priority Pass（PP）。使用 PP 須先申辦會籍，並確認適用館別、免費次數及同行費用。',
     entry:amexProof
   },
   amex: {
-    label:'美國運通簽帳白金卡',badge:'美運簽帳白金',terms:'at.1',
+    label:'美國運通簽帳白金卡',badge:'美運簽帳白金',terms:'at.1',reviewRefs:['ax.platinum'],
     aliases:'amex american express 大白 美運白金 美運簽帳白金卡 platinum 白金簽帳卡',
     tip:'直接出示卡片入場。環亞只限主卡本人免費。若持另行申辦的 Priority Pass，請切換會籍查詢。',
     entry:amexProof
   },
   amexeva: {
-    label:'美國運通長榮航空簽帳白金卡',badge:'長榮簽帳白金',terms:'at.1',
+    label:'美國運通長榮航空簽帳白金卡',badge:'長榮簽帳白金',terms:'at.1',reviewRefs:['ax.eva','ax.evatw','ax.platinum'],
     aliases:'amex american express eva evaair br platinum 長白 長榮白金卡 長榮簽帳白金卡 長榮聯名卡 長榮聯名白金卡 美運長榮 長榮航空白金卡',
-    tip:'長榮自營館限持卡人搭乘長榮實際承運的國際線出發。桃園依艙等分館，高雄另有指定館。',
+    tip:'長榮自營館限持卡人搭乘長榮實際承運的國際線出發。桃園依艙等分館，The Star／The Club 本期至 2027/2/28；豪經及經濟艙另可憑有效 PP 使用指定環亞或東方宇逸。高雄另有指定館。',
     entry:amexProof
+  },
+  cathayuf: {
+    label:'國泰世華長榮聯名卡 · U.First', badge:'國泰世華 U.First', terms:'cu.eva.uf', reviewRefs:['cu.eva.bank','cu.eva.air','cu.eva.list'], aliases:'國泰世華 國泰長榮 國泰世華長榮聯名卡 極致無限卡 無限卡 極致御璽卡 御璽卡 ufirst 肯驛',
+    from:'2027-01-01', until:'2027-12-31',
+    tip:'極致無限卡正、附卡歸戶共 10 次免費，每人每日最多 2 次；餐廳套餐與貴賓室同池。其他三卡指定正卡本人及頂級卡用罄可另購 NT$850。下方列台灣已公布館別；海外與餐廳名單請查官方電子卡。',
+    entry:'極致無限卡已繳年費、交易功能正常之正卡及名下附卡共享 10 次年度免費用量，限各持卡本人，每人以台灣時間每日最多 2 次；餐廳套餐可扣其中 1 次，同日第 2 客起 NT$850/客，超過每日 2 次亦 NT$850/次。全戶額度用盡、電子卡經系統核銷失效後，至專屬網站另購 NT$850/次。無限卡、極致御璽卡、御璽卡正卡有效持卡人可 NT$850/次，附卡資格請向發卡行確認。同行者不能扣免費次數，另付費，次月由正卡帳戶扣款；年滿 2 歲通常按成人計，各館可有不同規則。先申辦及綁定各自的電子卡，憑當日登機證、護照與電子卡/QR 入場，注意正附卡使用紀錄可能有延遲。館方可限制每次 2 小時。台灣發行 U.First 不提供長榮與華航貴賓室；長榮實體聯名卡指定館是另一權益。'
+  },
+  cathayeva: {
+    label:'國泰世華長榮聯名卡 · 航空公司指定館', badge:'國泰世華長榮指定館', terms:'cu.eva.air', reviewRefs:['cu.eva.bank','cu.eva.tsa'], aliases:'國泰世華 國泰長榮 國泰世華長榮聯名卡 極致無限卡 無限卡 長榮實體聯名卡 國泰世華航空',
+    from:'2027-01-01', until:'2027-12-31',
+    tip:'極致無限卡持卡本人搭台灣出發長榮／立榮實際營運國際線，依艙等使用指定館；普通無限卡僅享 The Club 付費使用。與 U.First 免費額度完全分開。',
+    entry:'僅適用台灣出發之長榮／立榮實際營運國際航班，出示當日登機證及適用實體長榮聯名卡。限符合條件的持卡本人；人數受現場容量管控。其他航司執飛共掛航班不適用；不扣 U.First 次數。'
   },
   visa: {
     label:'Visa 商務卡 · 台灣 U.First', badge:'Visa 台灣 U.First', terms:'visa.tw', aliases:'威士 visa商務無限卡 visa商務御璽卡 ufirst 台灣發卡',
     from:'2026-01-01', applyUntil:'2026-12-31', until:'2027-03-31',
     tip:'限台灣發行的 Visa 商務無限卡及商務御璽卡。線上申請每次 NT$399，每人每月最多 4 次，兩卡別每月共 300 人次。限本人。',
-    entry:'限台灣發行的 Visa 商務無限卡及商務御璽卡本人，不能攜伴。每次 NT$399，每人每月最多 4 次，兩卡別每月共 300 人次。線上申請後 24 小時內簡訊通知，1 個工作天後才可使用。每組電子卡限用 1 次，請備妥電子卡、護照及當日登機證。館方可限制停留 2 小時，同日同機場再次入場須間隔 2 小時並另扣次數。'
+    entry:'限台灣發行的 Visa 商務無限卡及商務御璽卡本人，不能攜伴。每次 NT$399，每人每月最多 4 次，兩卡別每月共 300 人次。線上申請後 24 小時內簡訊通知，1 個工作天後才可使用。每組電子卡自申請起 3 個月內限用 1 次，未使用且在有效期內可申請取消退款。台灣發行 U.First 卡不提供長榮與華航貴賓室。請備妥電子卡、護照及當日登機證。館方可限制停留 2 小時，同日同機場再次入場須間隔 2 小時並另扣次數。'
   },
   vca: {
-    label:'Visa Airport Companion · 加拿大發卡', badge:'Visa 加拿大 VAC', terms:'vac.ca', aliases:'威士 vac 加拿大發行 visa加拿大 canada canadian',
-    tip:'限加拿大發行的指定 Visa 卡。須先在官網或 App 登記。免費額度依卡別及會員年度計算，可與同行者共用，部分卡別沒有免費額度。超額每人次 US$32，預約可能另收費。',
-    entry:'限加拿大發行的指定 Visa 卡，須事先登記。請備妥當日登機證、App 或官網的會員 QR Code。每會員年度的免費次數依卡別而異，可與同行者共用。部分卡片僅有會籍，超額每人次 US$32。預約須本人到場，預約費及名額依預約內容而定。'
+    label:'Visa Airport Companion · 加拿大發卡', badge:'Visa 加拿大 VAC', terms:'vac.ca', reviewRefs:['vac.ca.privilege'], aliases:'威士 vac 加拿大發行 visa加拿大 canada canadian',
+    tip:'限加拿大發行的指定 Visa 卡。須先在官網或 App 登記。免費額度依發卡行及卡別計算；加拿大 Infinite Privilege 公告每會員年度 6 次，可與同行者共用，超額每人次 US$32（費用可能調整）。',
+    entry:'限加拿大發行的指定 Visa 卡，須事先登記。請備妥當日登機證及同名憑證。加拿大 Infinite Privilege 須年滿18歲登記，每會員年度 6 次免費額度可本人或同行者使用，每登記周年更新；超額每人次 US$32（費用可能調整）。館方接受時可出示實體卡、會員 QR Code 或紙本／電子憑證。其他卡別以發卡行及 App 為準。'
   },
   vac: {
-    label:'Visa 專屬館 · 巴西與阿根廷', badge:'Visa 南美專屬館', terms:'vac.br', aliases:'威士 vac visaairportcompanion 南美',
+    label:'Visa 專屬館 · 巴西與阿根廷', badge:'Visa 南美專屬館', terms:'vac.br', reviewRefs:['vipVisa','vipEze'], aliases:'威士 vac visaairportcompanion 南美',
     tip:'聖保羅 GRU 適用 Visa Infinite，布宜諾斯艾利斯 EZE 適用阿根廷發行的 Visa Signature。入場方式與費用依發卡地及館別而異。',
-    entry:'請備妥護照、同名登機證及該館要求的信用卡或入場碼。本人及同行者的免費名額、可用次數與費用以發卡行及 App 顯示為準。'
+    entry:'請備妥護照、同名登機證及館方要求的信用卡或入場碼。GRU 限國際航班，起飛前4小時內入場、最多停留3小時；拉美及加勒比（委內瑞拉除外）發卡以 VAC 產生 QR Code，其他地區依櫃檯驗證及費用規則。EZE 阿根廷 Visa Signature 須提前24小時透過 VAC 預約。免費額度與費用依發卡行、館方及 App。'
   },
   dc: {
-    label:'Diners Club · 全球名錄', badge:'大來全球', terms:'diners.global', aliases:'大來 大來卡 dinersclub international dci 大来',
+    label:'Diners Club · 全球名錄', badge:'大來全球', terms:'diners.global', reviewRefs:['diners.faq'], aliases:'大來 大來卡 dinersclub international dci 大来',
     tip:'適用館別、免費次數、同行費用及所需憑證依發卡機構而異。',
-    entry:'先以 Diners Club Travel Tools 查看館別及入場時段，備妥大來卡、身分證件和當日登機證。免費額度及同行費另依發卡條款。若發卡機構要求使用 Priority Pass，請另查該會籍。'
+    entry:'先以 Diners Club Travel Tools 查看館別及入場時段，備妥大來卡、身分證件和當日登機證。免費額度及同行費另依發卡條款。部分館別只接受 Priority Pass 數位會員 QR Code；附卡會員須各自出示合格憑證，否則按同行者計費。'
   },
   dcjp: {
     label:'Diners Club · 日本發卡', badge:'大來日本發卡', terms:'diners.jp', aliases:'大來 大來卡 dinersclub ダイナースクラブ 大来 日本大來',
-    tip:'持日本發行的指定大來卡，可查詢日本境內機場貴賓室。持卡人本人不限次，家族卡須各自出示。Premier 通常可免費攜伴 1 人，部分館別另有規定。Gold 請留意排除館別。',
-    entry:'限日本發行的指定大來卡。本人不限次，主卡和家族卡各自出示實體卡及當日搭機證明。原則上限出發，抵達使用請先查館別條款。同行費用請刷大來卡。'
+    tip:'持日本發行的指定大來卡，可查詢日本境內機場貴賓室。持卡人本人不限次，家族卡須各自出示。Premium 通常可免費攜伴 1 人，部分館別另有規定。Gold 請留意排除館別。',
+    entry:'限日本發行的指定大來卡。本人不限次，主卡和家族卡各自出示實體卡及當日搭機證明。原則上限出發，抵達例外請查館別條款；停留時間依館別約2–5小時，Apple Pay / Google Pay 卡片畫面不接受。同行費用請刷大來卡。'
   },
   ukr: {
-    label:'銀聯韓國 · 鑽石／白金卡', badge:'銀聯韓國', terms:'up.kr', aliases:'unionpay 銀聯卡 银联 韓國銀聯 鑽石卡 白金卡 diamond platinum',
+    label:'銀聯韓國 · 鑽石／白金卡', badge:'銀聯韓國', terms:'up.kr', reviewRefs:['up.kr.global'], aliases:'unionpay 銀聯卡 银联 韓國銀聯 鑽石卡 白金卡 diamond platinum',
     from:'2026-01-01', until:'2026-12-31',
     tip:'限韓國發行且已加入此服務的銀聯鑽石卡或白金卡。本人免費次數依發卡行，同行折扣須以指定卡付款。',
     entry:'限韓國發行的指定銀聯鑽石卡及白金卡。出示信用卡和當日機票供櫃檯核驗。適用資格及剩餘免費次數依發卡行規定。'
@@ -66,19 +78,19 @@ const accessPlans = {
     entry:'限港澳發行的銀聯 Diamond Prestige 主卡本人，機場與中國高鐵貴賓室共用額度。免事先登記，請指明 LoungeKey，出示登機證並刷實體卡驗證。同行者須一同登記及入場，不能共用免費次數。'
   },
   mc: {
-    label:'Mastercard · LoungeKey',badge:'Mastercard LoungeKey',terms:'m1.0',aliases:'萬事達 萬事達卡 mastercard airport experiences mc mae',
+    label:'Mastercard · LoungeKey',badge:'Mastercard LoungeKey',terms:'m1.0',reviewRefs:['mc.conditions','mc.registration'],aliases:'萬事達 萬事達卡 mastercard airport experiences mc mae',
     tip:'卡片須加入 Mastercard Airport Experiences。登入後可查看適用館別、剩餘次數及攜伴費用。',
     entry:'入場時指定使用 LoungeKey，出示合資格的 Mastercard 或該館接受的數位入場碼及登機證。本人和同行者都可能按次收費，請核對登記人數。'
   },
   pp: {
-    label:'Priority Pass', badge:'Priority Pass', terms:'ppg.3', aliases:'pp pp卡 新貴通',
+    label:'Priority Pass', badge:'Priority Pass', terms:'ppg.3', reviewRefs:['ax.platinum','at.1'], aliases:'pp pp卡 新貴通',
     tip:'部分發卡行要求事先申請或啟用會籍。免費次數、攜伴費和據點依方案而異。台灣美運一般與長榮簽帳白金的主卡及最多 2 位附卡會員須提前 14 個工作天各自申請。限本人免費，攜伴自費，不含餐廳抵用及外帶餐盒。',
     entry:'出示該館接受的 Priority Pass 憑證和當日登機證。攜伴上限與免費名額分開計算，請在登記前核對同行人數及費用。'
   },
   dp: {
-    label:'龍騰出行 DragonPass', badge:'龍騰出行', terms:'dpgen.0', aliases:'dp 龍騰卡',
+    label:'龍騰出行 DragonPass', badge:'龍騰出行', terms:'dpgen.0', reviewRefs:['dpgen.terms','dpgen.memberships'], aliases:'dp 龍騰卡',
     tip:'須持有效龍騰會籍或使用券。開啟 App 可查看適用館別、點數及攜伴費。',
-    entry:'出示龍騰電子會員卡或指定憑證、登機證及護照。攜伴可能另扣點數或收費，入場前請留意同行人數與剩餘額度。'
+    entry:'出示龍騰電子會員卡或指定憑證、登機證及護照。攜伴須與會員同班機；自購 Solo Travel 僅本人、Better Travel 每次最多 1 位同行、Travel Together 最多 5 位同行，仍須有足夠使用券。發卡行贈送方案依個別條款；預約可能另收費。'
   },
   jp: {
     label:'JCB 金卡以上 · 日本及夏威夷', badge:'JCB 指定館', terms:'jcb.0', aliases:'jcb gold 晶緻 極緻 白金',
@@ -87,8 +99,11 @@ const accessPlans = {
     entry:'金卡、白金卡、晶緻卡本人本期最多免費 6 次，極緻卡 8 次。出示 JCB 實體卡及同名機票或登機證。一張登機證限用出發或抵達其中一館。同行者及超額使用依各館定價，部分館別不接受超額付費入場。'
   },
   lk: {
-    label:'JCB 白金以上 · LoungeKey', badge:'JCB LoungeKey', terms:'jcb.0', aliases:'lk 白金 晶緻 極緻',
+    label:'JCB 白金以上 · LoungeKey', badge:'JCB LoungeKey', terms:'jcb.0', reviewRefs:['jcb.renew2027'], aliases:'lk 白金 晶緻 極緻',
     from:'2026-01-01', until:'2026-12-31',
+    renewal:{from:'2027-01-01',until:'2027-12-31',terms:'jcb.renew2027',
+      tip:'台灣 JCB 白金以上 LoungeKey 續辦，2027/1/1 免費額度重置；適用館別維持 2026 年名單，同行每人每次 38 美元。各卡年度免費次數與超額費用以 1/4 起更新的官方細則為準。',
+      entry:'本期自 2027/1/1 至 12/31，免費額度於 1/1 重置，指定館別不變。同行每人每次 38 美元；年度免費次數、本人超額費用及驗卡方式以 JCB 台灣最新條款與發卡行為準。日本及夏威夷適用另一方案。'},
     tip:'台灣發行的 JCB 白金卡、晶緻卡本人每卡每年最多免費 2 次，極緻卡 8 次。僅適用日本及夏威夷以外的 JCB 指定館。超額或攜伴每人每次 35 美元，兒童費用依館別。',
     entry:'白金卡、晶緻卡本人每卡每年最多免費 2 次，極緻卡 8 次。出發及轉機分次計算。請指明使用 LoungeKey，出示 JCB 卡及同名登機證。實體卡免註冊，虛擬卡須先註冊。免費入場驗卡預授權 1 美元，另行註冊帳戶時預授權 3.25 美元，均會退回。超額或攜伴每人每次 35 美元，兒童依館別。同行人數不含持卡人。'
   }
@@ -189,7 +204,7 @@ const amexComparison=[
   ['Priority Pass','須另行登錄 PP，免費次數與攜伴費依個人會籍而定。',ppTW,'PP 名錄與美運直接入場名錄有重疊，同一館只計一次。攜伴上限與免費名額分開計算。',['ax.platinum','at.1']],
   ['Delta Sky Club','達美條款明列美國發行的指定 Centurion 卡。','主、附卡搭當日達美或 Delta Connection 營運航班，基本經濟艙除外。同班機賓客另付費。','美國發行白金卡的 10 次額度不直接套用台灣卡。此權益不含 Delta One Lounge。',['ax.delta','at.1','ax.twglobal']],
   ['Escape Lounges · 美國','須以美國發行的美運卡購票。符合資格的 Centurion 卡會員本人與最多 2 位賓客免費。',escapeCheck,'不適用於澳洲布里斯本 Escape。',['ax.escape','at.1']],
-  ['長榮航空自營貴賓室',evaBlack,'一般簽帳白金不含長榮聯名卡專屬禮遇。','長榮簽帳白金卡｜'+evaOnly+'桃園經濟艙用 The Club、豪經艙用 The Star。購買且搭乘商務艙級別可用 The Garden，排除 I 艙酬賓票、Z 艙升等及非自願升等。高雄另有指定館。',['ax.taipei','ax.eva','ax.evatw']]
+  ['長榮航空自營貴賓室',evaBlack,'一般簽帳白金不含長榮聯名卡專屬禮遇。','長榮簽帳白金卡｜'+evaOnly+'桃園經濟艙用 The Club、豪經艙用 The Star（本期皆至 2027/2/28；另可持有效 PP 使用桃園 T2 指定環亞或東方宇逸）。購買且搭乘商務艙級別可用 The Garden，排除 I 艙酬賓票、Z 艙升等及非自願升等。高雄另有指定館。',['ax.taipei','ax.eva','ax.evatw']]
 ];
 
 function unionPayTerms(id,day){
@@ -200,8 +215,12 @@ function unionPayTerms(id,day){
   const quota=day<'2027-02-01'?'2026.05.22 至 2027.01.31 每卡共 10 次，跨年不重算。2027.02.01 至 06.30 另有 5 次。':'2027.02.01 至 06.30 每卡另有 5 次，不受前期使用次數影響。';
   return quota+'名額有限。'+fee;
 }
-function currentPlan(id,day){
+function planAt(id,day){
   const plan=accessPlans[id];
+  return plan?.renewal&&day>=plan.renewal.from?{...plan,...plan.renewal}:plan;
+}
+function currentPlan(id,day){
+  const plan=planAt(id,day);
   return Boolean(plan && (!plan.from || (day>=plan.from && day<=plan.until)));
 }
 function simplify(value){
@@ -254,7 +273,8 @@ function roomMatches(guide,room,words,id){
     if(word==='lk'||word==='loungekey') return ['lk','mc','uhk','uprestige'].includes(id);
     if(['visa','威士','visa卡'].includes(word)) return ['visa','vca','vac'].includes(id);
     if(['vac','visaairportcompanion'].includes(word)) return id==='vca'||id==='vac';
-    if(['ufirst','visa商務卡'].includes(word)) return id==='visa';
+    if(word==='ufirst') return id==='visa'||id==='cathayuf';
+    if(word==='visa商務卡') return id==='visa';
     if(['大來','大來卡','大来','diners','dinersclub','dc'].includes(word)) return id==='dc'||id==='dcjp';
     if(['銀聯','銀聯卡','银联','unionpay'].includes(word)) return ['uhk','uprestige','ukr'].includes(id);
     if(['黑卡','百夫長卡','centurion卡','centurioncard'].includes(word)) return id==='amexblack';
@@ -303,7 +323,7 @@ function findRooms(guide,filters,day){
     const room=original.placeAfterAlert&&day>original.alertUntil?{...original,place:original.placeAfterAlert}:original;
     if(filters.airport && room.code!==filters.airport) continue;
     if(filters.terminal && !(room.terminals||[room.terminal]).includes(filters.terminal)) continue;
-    const methods=Object.keys(room.methods).filter(id=>currentPlan(id,day) && (!filters.program||id===filters.program));
+    const methods=Object.keys(room.methods).filter(id=>currentPlan(id,day) && (!room.methods[id].until||day<=room.methods[id].until) && (!filters.program||id===filters.program));
     if(!methods.length) continue;
     if(words.length){
       const matched=methods.filter(id=>{
@@ -395,7 +415,7 @@ function startGuide(guide, host=null){
     'plazaCEB1':'環亞國內線館公告','plazaCEB2':'環亞國際線館公告',
     'hkg.rhythms':'環亞官網','hkg.autus':'香港航空','sk.icn':'環亞官網','mat.gold':'Walkerhill 官網','jewelSG':'星耀樟宜',
     'jp69':'IASS 官網','ckczs.1':'館別位置（Orico）','hg35.3':'環亞官網','ops.0':'環亞官網','ax.3':'美國運通','nar.0':'IASS 官網','klp.0':'飯店官網',
-    'dp.CDG':'龍騰出行','yul.op':'法國航空','LHRtime.0':'美國運通營業時間','LAXtime.1':'美國運通營業時間','JFKtime.0':'美國運通營業時間'
+    'cu.eva.bank':'國泰世華銀行','cu.eva.air':'長榮航空聯名卡條款','cu.eva.uf':'U.First 專案','cu.eva.list':'U.First 台灣據點','cu.eva.tsa':'長榮航空松山機場資訊','cu.eva.tsaAirport':'松山機場官網','dp.CDG':'龍騰出行','yul.op':'法國航空','LHRtime.0':'美國運通營業時間','LAXtime.1':'美國運通營業時間','JFKtime.0':'美國運通營業時間'
   };
   const external=keys=>keys.map(key=>link(key,sources[key]||(key.startsWith('dp.')?'龍騰出行':'機場官網'))).join(' ');
   const validTime=plan=>plan.applyUntil?
@@ -409,7 +429,7 @@ function startGuide(guide, host=null){
   const route=host?'':$('back').getAttribute('href');
   if(!host) $('date').textContent=guide.updated;
   for(const [label,ids] of [
-    ['美國運通（台灣）',amexIds],['Visa',['visa','vca','vac']],['Mastercard',['mc']],
+    ['美國運通（台灣）',amexIds],['國泰世華（台灣）',['cathayuf','cathayeva']],['Visa',['visa','vca','vac']],['Mastercard',['mc']],
     ['JCB',['jp','lk']],['Diners Club 大來',['dc','dcjp']],
     ['銀聯 UnionPay',['uhk','uprestige','ukr']],['貴賓室會籍',['pp','dp']]
   ]){
@@ -458,7 +478,7 @@ function startGuide(guide, host=null){
     '<div class="links">'+axLinks(['ax.twglobal','ax.platinum','ax.evaglobal'])+'</div></div>'+
     '<div class="axTotals"><h3>黑卡主卡適用館別 · '+blackTotal+' 間</h3>'+
     '<p>一般館 '+core+' 間、Sidecar '+sideCount+' 間、墨西哥 '+countNetwork('mexico')+' 間、桃園長榮 '+evaCount('amexblack')+' 間、環亞 '+countNetwork('plaza')+' 間。</p>'+
-    '<p>長白收錄 '+evaCount('amexeva')+' 間長榮指定館。</p>'+
+    '<p>長白收錄 '+evaCount('amexeva')+' 間長榮指定館（其中 The Star、The Club 本期至 2027/2/28，期滿須核對續約）。</p>'+
     '<p>2026.10.01 起，三張卡的漢莎航空貴賓室禮遇均已終止。'+link('ax.lhEnd','美運公告')+'</p></div>';
   // Use the same help slot for every issuer. The program select is the only card picker.
   const help=$('helptext').parentElement;
@@ -502,9 +522,9 @@ function startGuide(guide, host=null){
     return lines.join('');
   }
   function methodInfo(room,id){
-    const plan=accessPlans[id], method=room.methods[id];
+    const plan=planAt(id,day), method=room.methods[id];
     let text=plan.entry+unionPayTerms(id,day);
-    if(plan.applyUntil&&day>plan.applyUntil) text='本期已停止申請。限持有未到期電子卡的本人，不能攜伴。每組限用 1 次，請備妥電子卡、護照及當日登機證。同日同機場再次入場須間隔 2 小時並另扣次數。';
+    if(plan.applyUntil&&day>plan.applyUntil) text='本期已停止申請。限持有未到期電子卡的本人，不能攜伴。每組自申請日起 3 個月內限用 1 次，未使用且仍在期限內可申請取消退款。台灣發行 U.First 卡不提供長榮與華航貴賓室。請備妥電子卡、護照及當日登機證。同日同機場再次入場須間隔 2 小時並另扣次數。';
     if(id==='dcjp'&&!method.excludesPremierGuest) text+='Premier 持卡人可免費攜伴 1 人。';
     const terms=method.terms||plan.terms;
     const more=method.source!==terms?link(method.source,'館別資訊'):'';
@@ -589,7 +609,7 @@ function startGuide(guide, host=null){
   function render(){
     day=today();
     scheduleDays=localDays();
-    const ap=airport.value, id=program.value, plan=accessPlans[id], query=search.value;
+    const ap=airport.value, id=program.value, plan=planAt(id,day), query=search.value;
     help.hidden=amexIds.includes(id);
     amexHelp.hidden=!help.hidden;
     const visa=['visa','vca','vac'].includes(id)||/visa|威士|ufirst|^vac$/i.test(simplify(query));
@@ -610,8 +630,8 @@ function startGuide(guide, host=null){
     const sideTip='Sidecar 提供桌邊送餐，適合短暫停留。LAS 已開幕，CLT 尚在籌備。';
     const tip=sideQuery&&amexIds.includes(id)?sideTip:
       id==='uprestige'&&day>='2027-02-01'?'限港澳發行的銀聯 Diamond Prestige 主卡本人。2027.02.01–06.30 每卡另有 5 次免費額度，同行者另付費。':plan?.tip;
-    $('guide').innerHTML=plan?'<p>'+(expired?'本期權益已不在適用期間，請查閱最新公告。':plan.applyUntil&&day>plan.applyUntil?'請依簡訊及電子卡顯示的期限確認可用日期。':tip)+
-      (plan.until?' <b>'+validTime(plan)+'</b>':'')+' '+(id==='vac'?link('vipVisa','聖保羅條款')+' '+link('vipEze','布宜諾斯艾利斯條款'):link(sideQuery&&amexIds.includes(id)?'ax.directory':id==='amexeva'?'ax.evatw':plan.terms,'官方說明'))+(id==='vca'?' '+link('vac.ca.list','查完整名錄'):'')+(id==='pp'?' '+link('at.1','美國運通條款'):'')+'</p>':
+    $('guide').innerHTML=plan?'<p>'+(expired?(plan.from&&day<plan.from?'本期權益將於 '+plan.from.replaceAll('-','.')+' 起適用。'+tip:'本期權益已不在適用期間，請查閱最新公告。'):plan.applyUntil&&day>plan.applyUntil?'請依簡訊及電子卡顯示的期限確認可用日期。':tip)+
+      (plan.until?' <b>'+validTime(plan)+'</b>':'')+' '+(id==='vac'?link('vipVisa','聖保羅條款')+' '+link('vipEze','布宜諾斯艾利斯條款'):link(sideQuery&&amexIds.includes(id)?'ax.directory':id==='amexeva'?'ax.evatw':plan.terms,'官方說明'))+(id==='vca'?' '+link('vac.ca.list','查完整名錄'):'')+(id==='cathayuf'?' '+link('cu.eva.list','查據點及餐廳'):'')+(id==='pp'?' '+link('at.1','美國運通條款'):'')+'</p>':
       (visa?'<p>請依發卡地選擇方案。台灣商務卡適用 U.First，加拿大 VAC 以加拿大發行的指定卡為限。南美專屬館另有入場條件。</p>':
       '<p>時間以機場當地時間為準。免費次數、兒童與攜伴規定依卡別或會籍而異。</p>');
     const filters={airport:ap,program:id,terminal,query};

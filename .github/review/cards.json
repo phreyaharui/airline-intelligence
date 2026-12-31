@@ -1,27 +1,3428 @@
 {
   "HND": {
     "state": "issue",
-    "date": "2026-12-24",
+    "date": "2026-12-31",
     "due": "2027-01-04",
-    "note": "新增 NODOKA、補 PP Premium；Lounge Us 會員頁與機場營業時間和位置資訊不同，其他信用卡方案尚未全數複查。",
+    "note": "羽田龍騰9個實體館列入，T2 Premium 06:30–00:30、TIAT 全天與PP 01–05分開；Central 公共區及各方案規則分流，Forest時段矛盾。",
     "sources": [
-      "https://aprecio.jp/hanedanodoka/",
-      "https://www.prioritypass.com/zh-Hant-TW/lounges/japan/haneda/hnd22-airport-cafe-lounge-nodoka",
-      "https://tokyo-haneda.com/zh-CHT/service/facilities/lounge.html",
-      "https://www.prioritypass.com/en-GB/lounges/japan/haneda/hnd13-lounge-us",
-      "https://www.prioritypass.com/en-GB/lounges/japan/haneda/hnd20-power-lounge-premium"
+      "https://www.dragonpass.com/explore/lounge/A10419/N03080",
+      "https://en.dragonpass.com.cn/lounge/416962",
+      "https://www.dragonpass.com/explore/airport/A10419",
+      "https://www.dragonpass.com/explore/lounge/A10419/N14327",
+      "https://www.dragonpass.com/explore/lounge/A10419/N14482",
+      "https://www.dragonpass.com/explore/lounge/A10419/N03083",
+      "https://www.dragonpass.com/explore/lounge/A10419/N03081",
+      "https://www.dragonpass.com/explore/lounge/A10419/N03518",
+      "https://www.dragonpass.com/explore/lounge/A10419/N03517"
     ],
-    "hash": "adea34e10b9f2fd58dc0b877602146f9f0733a72f2fa026431bc73f10945c64a"
+    "hash": "ec9be3fffbb460408fcb4db7b762bac8da575dfbf963ad9da5a19c6a6c488a07"
   },
   "TPE": {
     "state": "issue",
-    "date": "2026-12-24",
+    "date": "2026-12-31",
     "due": "2027-01-04",
-    "note": "東方宇逸 2027 年 1 月夜間維護 4 次，跨日營業時間及台灣 PP 附表已更新；其他館及入場方案未逐項複查。",
+    "note": "東方宇逸1月4次夜間閉館、A1 MC 時段比館方寬，D區龍騰整修提示；館方營運為上限，其他計畫需確認新年變更。",
     "sources": [
-      "https://www.orientalclublounge.com/news-detail/ChangeOpeningHours-Dec/",
-      "https://www.orientalclublounge.com/news-detail/ChangeOpeningHours-Jan2027/"
+      "https://www.dragonpass.com/explore/lounge/A10051/N01155",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/TPE/Plaza-Premium-Lounge-The-Crest--2--gpw67FLEYz/",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=TPE7",
+      "https://www.orientalclublounge.com/news-detail/ChangeOpeningHours-Jan2027/",
+      "https://www.dragonpass.com/explore/lounge/A10051/N02372"
     ],
-    "hash": "974a9be5d58ec65c4103c8a7c1cf63062e7d1e8bef8e0c157baf18b2a4ba3ba0"
+    "hash": "c37611085fae178e3c5aad2394b86b2eccb5f599ac639e894ad0b288dc167904"
+  },
+  "TSA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "環亞館方05:30–20:30，PP/MC/Amex名錄05:30–20:00；已明示差異。銀聯兩方案與加拿大VAC名錄仍待確認，Visa 2027申請待查。",
+    "sources": [
+      "https://www.plazapremiumlounge.com/en-uk/find/china-regions/Taiwan/Taipei",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/TSA/Plaza-Premium-Lounge-Internationales-Terminal-PBdBbr647m/",
+      "https://www.prioritypass.com/en-GB/lounges/taiwan-region/taipei-songshan/tsa3-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=TSA3"
+    ],
+    "hash": "8705dd90c4fa3003dd650d1d235f421d83e9d00165820fa0a01093d03091102c"
+  },
+  "KHH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "南苑機場公告05:30–20:30、龍騰05:30–21:00，位置與2h/2歲確認、保留較早時段。長榮館營業及長白確認；Visa及VAC個別資格仍待確認。",
+    "sources": [
+      "https://www.kia.gov.tw/FACNSER-service.html",
+      "https://en.dragonpass.com.cn/lounge/4178605",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/member-special-offers/co-brand-cards/2021-01-01-americanexpress-promotion-card.html"
+    ],
+    "hash": "205402ffb79d3fa557fa44d0b92dd2c92349776b06a9a0416b2ae1a0cc5ca3d7"
+  },
+  "CTS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "國內 Super 兩館、12/11 新 PPL T4F 66門台灣白金/長白本人、安檢前 Cafe PP/MC 11–20、DP 11–17 分列；新 PPL PP、黑卡等未獲據點確認，Cafe 台灣美運 PP 非貴賓室排除適用性未知。",
+    "sources": [
+      "https://www.hokkaido-airports.com/zh-CHT/new-chitose/service/waitingroom-lounge/dmstc-lounge/",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/shinchitose.html",
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/japan/chitose/new-chitose-airport/plaza-premium-lounge-chitose",
+      "https://www.plazapremiumgroup.com/plaza-premium-lounge-opens-at-new-chitose-airport-from-slope-to-sake-just-in-time-for-ski-season/",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/terms",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/CTS/Plaza-Premium-Lounge-International-Terminal-FvJeMcBQOx/",
+      "https://www.portom.jp/dining/bar/",
+      "https://www.hokkaido-airports.com/en/new-chitose/info/20261109-7624.html",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/japan/sapporo-new-chitose/cts3-cafe-sky-library",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CTS3",
+      "https://www.dragonpass.com/explore/lounge/A10810/N04983"
+    ],
+    "hash": "61ff4abc489240070c6a42d0ad0d99f7f269339ee4aeaf48e44cceabbe9343f4"
+  },
+  "AKJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "2025/10/1 機場搬館至 3F 公共區 08–20、JCB 名錄仍列；日本 Diners 舊址及營業時間與新館不一致，需確認。",
+    "sources": [
+      "https://www.hokkaido-airports.com/zh-CHT/asahikawa/service/",
+      "https://www.hokkaido-airports.com/ja/asahikawa/info/assets/docs/51240ed2c502037a6d56dcd9252cfcf8b35a1d5f.pdf#page=1",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/asahikawa.html"
+    ],
+    "hash": "fdaa895e058a6e20fc3840e8be031bf6f906f066bc1b920fd0c04478b2b13e21"
+  },
+  "AOJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "補海外發行 PP，3h、未滿 7 歲，機場航班時段與 PP 固定時段差異；一般費用與日本 Diners 名錄同行費不同。",
+    "sources": [
+      "https://www.aomori-airport.co.jp/facility/lounge",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/aomori.html",
+      "https://www.prioritypass.com/en-GB/lounges/japan/aomori/aoj2-airport-lounge"
+    ],
+    "hash": "c38431d537d0208ea76957bd5194b22d1f2c03608726ec7eff3b4b44cb280faf"
+  },
+  "AXT": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "機場中文 06:50–20:35、Diners 07:00–20:35，分開顯示；JCB 名單確認。",
+    "sources": [
+      "https://www.akita-airport.com/tw/pages/tw-service",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/akita.html"
+    ],
+    "hash": "e5feeb2b63efea1d199f7911a2a5d3390a32c880ca8c5a24eb863a1279c847c3"
+  },
+  "HKD": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "A Spring 現行 07–19:30；日本 Diners 舊頁 08 時起至末班最終登機、限 1h；兩方規則分列。",
+    "sources": [
+      "https://www.hokkaido-airports.com/zh-CHT/hakodate/service/waitingroom-lounge/business-lounge/",
+      "https://www.hokkaido-airports.com/ja/hakodate/service/waitingroom-lounge/business-lounge/",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/hakodate.html"
+    ],
+    "hash": "86bfd4a16707696fea8d9a7da93c063dcb2e15848648b30e8a7cb3099ec96726"
+  },
+  "SDJ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "JCB 與日本 Diners 指定 EAST SIDE，3F 安檢前 07–20:30、Diners 1h/同行 1100；機場允許出發抵達。",
+    "sources": [
+      "https://www.sendai-airport.co.jp/service/business-lounge.html",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/sendai.html"
+    ],
+    "hash": "572c5d1ba422c1aa7c6bcde43065fa695bacf58e8c9d206c7c5c6b7688f74491"
+  },
+  "KIJ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "Airium 現行機場與日本 Diners 均 07:10–19:00、末入 18:40；更新過時時刻，2h/同行 1210。",
+    "sources": [
+      "https://www.niigata-airport.gr.jp/facility/detail/?lang=zhHant&uid=jr6jDeMhxFTu3KE9hHBaYeJ0RHFr6tLf7IAJIzsdJbEbVYI2YX4hmVpINET5eUPR",
+      "https://www.niigata-airport.gr.jp/facility/detail/?lang=ja&uid=jr6jDeMhxFTu3KE9hHBaYeJ0RHFr6tLf7IAJIzsdJbEbVYI2YX4hmVpINET5eUPR",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/niigata.html"
+    ],
+    "hash": "06a4588cd52489d2e3d6f0a19a7a54ad6e530b9e027c23fc7bbae048396a2ebf"
+  },
+  "KKJ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "國內安檢後 2F Himawari 07–21，JCB 與日本 Diners 及 2h/880、3–11 歲 440、限出發確認。",
+    "sources": [
+      "https://english.kitakyu-air.jp/rev-airport-guide/rev-lounge.html",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/kitakyushu.html"
+    ],
+    "hash": "0a6d052c24aaa44ac9c16fb5c5dc10fbcf33e769a0d17b378017ccf53e2fa7a5"
+  },
+  "KMQ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方機場/發卡行與 JCB 指定名錄、Diners 個別館頁核對；機場營業時段與 Diners 規則不一致已分列，購票前依實際營業時段。",
+    "sources": [
+      "https://www.komatsuairport.jp/facility/service02.html",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/komatsu.html"
+    ],
+    "hash": "4460daf52dd43fd8e2ebd2cc8db1d533c0e0c3493885d85390c81f3fbf94e4fc"
+  },
+  "KCZ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方機場/發卡行與 JCB 指定名錄、Diners 個別館頁核對；機場營業時段與 Diners 規則不一致已分列，購票前依實際營業時段。",
+    "sources": [
+      "https://www.orico.co.jp/creditcard/service/gold/airport/kouchi/",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/kouchi.html"
+    ],
+    "hash": "e5a8294a2a619a39e3665e04364a692b53d530489d0023605c53bef968a4d548"
+  },
+  "KMI": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方機場/發卡行與 JCB 指定名錄、Diners 個別館頁核對；機場營業時段與 Diners 規則不一致已分列，購票前依實際營業時段。",
+    "sources": [
+      "https://www.miyazaki-airport.co.jp/shisetsu/cardlounge",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/miyazaki.html"
+    ],
+    "hash": "39c6c8e2da00c02e8bf3824e8f8f376e8f866e8a731ec75e11162d4705db4a11"
+  },
+  "TAK": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方機場/發卡行與 JCB 指定名錄、Diners 個別館頁核對；機場營業時段與 Diners 規則不一致已分列，購票前依實際營業時段。",
+    "sources": [
+      "https://www.takamatsu-airport.com/shop/loungesanuki/",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/takamatsu.html"
+    ],
+    "hash": "4bcd41a41b7898eeada8248bc5153b59b3207331f57f45b2a2d5a4524fa64fa3"
+  },
+  "TKS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方機場/發卡行與 JCB 指定名錄、Diners 個別館頁核對；機場營業時段與 Diners 規則不一致已分列，購票前依實際營業時段。",
+    "sources": [
+      "https://www.tokushima-airport.co.jp/en/lounge/",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/tokushima.html"
+    ],
+    "hash": "88abfb637ab9ce691c0bf7827a9cd020a112c2687898eabe209a0706bf3cbbc1"
+  },
+  "TOY": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方機場/發卡行與 JCB 指定名錄、Diners 個別館頁核對；機場營業時段與 Diners 規則不一致已分列，購票前依實際營業時段。",
+    "sources": [
+      "https://www.toyama-airport.co.jp/feetup/551",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/toyama.html"
+    ],
+    "hash": "8651a6c73200a1db4cf57699bb3997d2c4ea92e61d38d2744f11273dcfb506c5"
+  },
+  "UKB": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方機場/發卡行與 JCB 指定名錄、Diners 個別館頁核對；機場營業時段與 Diners 規則不一致已分列，購票前依實際營業時段。",
+    "sources": [
+      "https://www.kairport.co.jp/tw/service/lounge/lounge-kobe",
+      "https://www.kairport.co.jp/en/node/7571",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic.html"
+    ],
+    "hash": "6993f7e84060f1e5863aedd7ebf9263a2d40d923eb1fe6f2322fe241dbe57280"
+  },
+  "IZO": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方機場/發卡行與 JCB 指定名錄、Diners 個別館頁核對；機場營業時段與 Diners 規則不一致已分列，購票前依實際營業時段。",
+    "sources": [
+      "https://www.izumo-airport.co.jp/airport-guide/card-lounge",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/izumo.html"
+    ],
+    "hash": "e7c27630f3bf5b2bc3e08621c0f02b347115731dbccddaa0d4b33847d44bbd09"
+  },
+  "FSZ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方機場/發卡行與 JCB 指定名錄、Diners 個別館頁核對；機場營業時段與 Diners 規則不一致已分列，購票前依實際營業時段。",
+    "sources": [
+      "https://www.mtfuji-shizuokaairport.jp/enjoy/service/lounge-69221/",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/fujisanshizuoka.html"
+    ],
+    "hash": "3538c35af0e4f87ee18caf753a3cab0b41418d3d7fd73eb1ece31e089bd5a8dc"
+  },
+  "OIT": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方機場、台灣 JCB 指定名單及日本 Diners 館級時段、收費、停留限制核對。",
+    "sources": [
+      "https://www.oita-airport.jp/guide/loungekunisaki.s",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/ooita.html"
+    ],
+    "hash": "c13e721f5dbc7f2537861154a62328688d84ff45b97a2ff1b4c8c5f24ab70acb"
+  },
+  "OKJ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方機場、台灣 JCB 指定名單及日本 Diners 館級時段、收費、停留限制核對。",
+    "sources": [
+      "https://www.okayama-airport.org/facility/2647",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/okayama.html"
+    ],
+    "hash": "a82e6cd73529a98f2a28d1236fa6226c92ea1b0cf35830f0ff2a3027c3c0d9ca"
+  },
+  "UBJ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方機場、台灣 JCB 指定名單及日本 Diners 館級時段、收費、停留限制核對。",
+    "sources": [
+      "https://www.yamaguchiube-airport.jp/shopping_other/kirara/",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/yamaguchiube.html"
+    ],
+    "hash": "bf5804f60f527ecdb329004cbf028a017415e39f5c78271d14dc3d419b15766f"
+  },
+  "HSG": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "JCB、日本 Diners 與機場 SAS；補 PP 指定館與 24h、未滿 2 歲、套餐及飲料。",
+    "sources": [
+      "https://saga-ab.jp/furniture_service/lounge/",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/saga.html",
+      "https://www.prioritypass.com/en-GB/lounges/japan/saga/hsg-premium-lounge-saganogara"
+    ],
+    "hash": "5cb725311b89c003318851c713814a5f7a52e4c5bb54ab29d47cf9cc3bac5f1f"
+  },
+  "YGJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "JCB、Diners、PP 國際線館別；PP 06:20–20:15，機場依航班；一般定價與 Diners 名錄同行費不一致。",
+    "sources": [
+      "https://www.yonago-air.com/shop/lounge-daisen",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/yonago.html",
+      "https://www.prioritypass.com/en-GB/lounges/japan/miho-yonago/ygj-lounge-daisen"
+    ],
+    "hash": "627f04661a20821c8dd37544b513b19e3066da8f5a32e74c2bb841c35303fdf4"
+  },
+  "KMJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "ASO 目前 3F 出發候機區；Diners 舊 2F，修正 3至12歲同行 660，使用時依機場。",
+    "sources": [
+      "https://www.kumamoto-airport.co.jp/zh-TW/facilities/lounge/",
+      "https://www.kumamoto-airport.co.jp/en/facilities/lounge/",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/kumamoto.html"
+    ],
+    "hash": "f6be083842ae7d27d7ac599b15f0712cc4e9b00908c627117752a11a55c46666"
+  },
+  "KOJ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "JCB、Diners 2F Nanohana 07–20、同行費；PP 另列 3F 按摩而非貴賓室，避免混淆。",
+    "sources": [
+      "https://www.koj-ab.co.jp/hant/service/skylounge-nanohana.html",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/japan/kagoshima/koj2s-body-care-luck-kagoshima-airport",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/kagoshima.html"
+    ],
+    "hash": "b7b5c79adaa369dc60f87eb51974d9d80aeb42f847597455f06ac8a5048b5aba"
+  },
+  "MYJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "館方常態6時、大來6:45；年末縮時及元旦Sky休館已入資料。再確認假期後大來時段。",
+    "sources": [
+      "https://www.matsuyama-airport.co.jp/service/business-lounge.html",
+      "https://www.matsuyama-airport.co.jp/news/2026/12/post-21.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/matsuyama.html",
+      "https://www.matsuyama-airport.co.jp/service/skylounge.html"
+    ],
+    "hash": "5785f86708477dd3089a0ef87d38697c3fea252fca8783435d10d05080304736"
+  },
+  "NGS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "館方20:40、大來19:20，分列方案窗口；待再確認差異是否長期適用。",
+    "sources": [
+      "https://nagasaki-airport.jp/tw/facility/guide/",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/nagasaki.html"
+    ],
+    "hash": "29e9a6e3af1e86753ae64e4bceac579f19ce7a68adb832b96e30c23640af1450"
+  },
+  "HIJ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "核對國內安檢後3樓、常態營業及一般入場與大來同行不同收費。",
+    "sources": [
+      "https://www.hij.airport.jp/tw/service/lounge.html",
+      "https://www.hij.airport.jp/assets/files/service/lounge_yamanamivilla_payment.pdf#page=1",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/hiroshima.html"
+    ],
+    "hash": "550f7a16c9b37c326f7f57443e47febcb64c797a37895f1c8d4fa569dd23921c"
+  },
+  "FUK": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增PP大韓館資格及時間，核對五館；加拿大VAC站別名錄未能重取。",
+    "sources": [
+      "https://www.fukuoka-airport.jp/tw/service/card-lounge01.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/fukuoka.html",
+      "https://www.fukuoka-airport.jp/tw/service/card-lounge01-s.html",
+      "https://www.fukuoka-airport.jp/tw/service/card-lounge02.html",
+      "https://www.fukuoka-airport.jp/en/service/airline-lounge05.html",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/japan/fukuoka-itazuke-air-base/fuk3-lounge-fukuoka",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=FUK3",
+      "https://www.fukuoka-airport.jp/en/service/airline-lounge04.html",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/japan/fukuoka-itazuke-air-base/fuk-korean-air-lounge"
+    ],
+    "hash": "c6fa9737b587a0f4c115a4bf95b54645193f82769551d93aafcfdf9966b8e6f1"
+  },
+  "NRT": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "T1 Executive實為5樓；NOA/KoCoo末入20:40、大來出發/抵達適用。VAC及銀聯精確館表仍待重取。",
+    "sources": [
+      "https://www.narita-airport.jp/zh-tc/service/lounge/credit/",
+      "https://www.prioritypass.com/en-GB/lounges/japan/narita-international/tok-executive-lounge-1",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=TOK",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/narita.html",
+      "https://www.iass.co.jp/lounge/narita2.html",
+      "https://www.prioritypass.com/en-GB/lounges/japan/narita-international/nrt12-i-a-s-s-superior-lounge-noa",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=NRT12",
+      "https://www.prioritypass.com/en-GB/lounges/japan/narita-international/tyo-executive-lounge-2",
+      "https://airport.mastercard.com/lounge-finder/lounge?loungecode=TYO",
+      "https://www.prioritypass.com/en-GB/lounges/japan/narita-international/nrt13-i-a-s-s-superior-lounge-kocoo",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=NRT13"
+    ],
+    "hash": "bd99df2e3de4fb72bb94017165d810ac0ca3bf742a165626c40770701de6acef"
+  },
+  "KIX": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "NODOKA PP/MC兩方案、三選二及折抵3400；北南館時段更新。銀聯/VAC精確入場館仍待核。",
+    "sources": [
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.prioritypass.com/en-GB/lounges/japan/kansai-international/kix12-airport-cafe-lounge-nodoka",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=KIX12",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/kansaikokusai.html",
+      "https://www.kansai-airport.or.jp/en/service/lounge/credit-card",
+      "https://www.kansai-airport.or.jp/service/lounge/gbc-membership"
+    ],
+    "hash": "3a97df59e5f5ed8db75a956153ed1cb76296d27369467c20c3dd17fb15a05e1a"
+  },
+  "OKA": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "4樓；19時是淋浴最後受理非館入場；館方及大來費率分列。",
+    "sources": [
+      "https://www.naha-airport.co.jp/zh-hant/service/pay_area/lounge-hana/",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/naha.html"
+    ],
+    "hash": "a2fbe08b64cc46e793e68374edcabe0c3f74bb42ea09194db66def54b832af24"
+  },
+  "ITM": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "Lounge Osaka安檢前3樓，JCB與大來名錄及館方收費核對；PP僅餐飲非貴賓室。",
+    "sources": [
+      "https://www.osaka-airport.co.jp/en/lounge/lounge-osaka",
+      "https://www.osaka-airport.co.jp/lounge/lounge-osaka",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/japan/osaka-international-itami-intl",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/itami.html"
+    ],
+    "hash": "0de05fd8517b27f4ca3a8bd91b5b3862545aa83639f73f2d9dd65bbab630c6a7"
+  },
+  "HNL": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "HNL兩館PP/MC/大來核對，Premier補大來；IASS不接受抵達或直接持美運卡。",
+    "sources": [
+      "https://www.iass.co.jp/en/lounge/hawaii.html",
+      "https://www.dinersclub.com/cardmembers/destinations/honolulu/",
+      "https://www.tw.jcb/zh-tw/consumers/platinum/airport-lounge/index.html",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/honolulu-international/hnl5-i-a-s-s-hawaii-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HNL5",
+      "https://airports.hawaii.gov/hnl/flights/airport-lounges/",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/honolulu-international/hnl7-premier-club",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HNL7",
+      "https://www.dinersclub.com/cardmembers/airport-lounges-details.United%20States.Honolulu.premier-club.HNL7/"
+    ],
+    "hash": "268fde705e5cbd97808c38abb4b6a5cf1c15d11acc707739df17625f69af8ac2"
+  },
+  "NGO": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增9/7國內線環亞及兩環亞台灣美運白金資格。黑卡獨立館級資格與龍騰最新名錄未確認。",
+    "sources": [
+      "https://www.centrair.jp/tzh/service/lounge/premium.html",
+      "https://www.diners.co.jp/ja/travel/airport/lounge/lounge_domestic/chubukokusai.html",
+      "https://www.prioritypass.com/en-GB/lounges/japan/chubu-centrair-international/ngo-korean-air-lounge",
+      "https://www.centrair.jp/en/service/lounge/plaza_premium_lounge.html",
+      "https://www.plazapremiumlounge.com/en-uk/americanexpress",
+      "https://www.prioritypass.com/en-GB/lounges/japan/chubu-centrair-international/ngo10-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=NGO10",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/NGO/Plaza-Premium-Lounge-International-Terminal-yimeZUBxCK/",
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/japan/nagoya/chubu-centrair-international-airport/plaza-premium-lounge-nagoya-domestic-departures",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/NGO/Plaza-Premium-Lounge-Domestic-Terminal--1--zjpjOLUl4e/",
+      "https://www.centrair.jp/en/service/lounge/the-coral-lounge-uguisu.html",
+      "https://www.prioritypass.com/en-GB/lounges/japan/chubu-centrair-international/ngo12-the-coral-finest-business-class-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=NGO12"
+    ],
+    "hash": "a57d2c7940006945bbd0a02cf57f5298f6616531ce940047fba8021e429cfda4"
+  },
+  "BKI": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP/MC兩館與時間核對，新增龍騰國內館；國際館龍騰詳情及大來即時名錄待核。",
+    "sources": [
+      "https://www.dragonpass.com/explore/airport/A10026",
+      "https://www.prioritypass.com/en-GB/lounges/malaysia/kota-kinabalu-international/bki3-travel-club-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BKI3",
+      "https://www.prioritypass.com/en-GB/lounges/malaysia/kota-kinabalu-international/bki2-travel-club-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BKI2",
+      "https://en.dragonpass.com.cn/lounge/496762"
+    ],
+    "hash": "b0bf6f67c43d9bc52ae38bd13b6bb8154d33f51f9bf1e2dd990c20aa5bef580b"
+  },
+  "BNE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "Escape營業與PP/MC/大來確認；美運環亞改Windmill餐券非貴賓室，閉館至1/20。龍騰館別及美運專屬入場例外待確認。",
+    "sources": [
+      "https://escapelounges.com/au/airport-lounges/brisbane/",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/BNE/Escape-Lounges-International-Terminal-PwTsEEIAvL/",
+      "https://www.prioritypass.com/en-GB/lounges/australia/brisbane/bne11-escape-lounges",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BNE11",
+      "https://www.dinersclub.com/cardmembers/airport-lounges-results.Australia.Brisbane/",
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/australia/brisbane/brisbane-airport/international-departures-near-gate-seventy-seven",
+      "https://www.plazapremiumlounge.com/en-uk/americanexpress"
+    ],
+    "hash": "b9377d18ed19da76562e18e86665a6a2bf3c373bfb3ab69b33c2719206af35ff"
+  },
+  "ADL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "REX餐酒時段分列；國際環亞館方現行時間與PP/MC不同，館方優先；Diners即時與龍騰國際館未確認。",
+    "sources": [
+      "https://www.rex.com.au/ff/LoungeBenefit.aspx?pos=lprl",
+      "https://www.prioritypass.com/en-GB/lounges/australia/adelaide/adl-rex-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ADL",
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/australia/adelaide/adelaide-airport/international-departures-terminal-one",
+      "https://www.plazapremiumlounge.com/en-uk/americanexpress",
+      "https://www.prioritypass.com/en-GB/lounges/australia/adelaide/adl4-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ADL4",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/ADL/Plaza-Premium-Lounge-Terminal-1-seD2NBAFoV/",
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/australia/adelaide/adelaide-airport/plaza-premium-lounge-domestic-adelaide",
+      "https://www.prioritypass.com/en-GB/lounges/australia/adelaide/adl5-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ADL5",
+      "https://en.dragonpass.com.cn/lounge/4798447",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/ADL/Plaza-Premium-Lounge-Domestic-Departures--1-oPTrmtnX6G/"
+    ],
+    "hash": "ad70d2226ae4a95d20585950d706ed0863a41690ecde9f0373cf1295da66545a"
+  },
+  "MFM": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "館方05:30–23:00，龍騰名錄05–02不等於實際營業；優逸庭與一般環亞分開，銀聯LK及大來仍待核。",
+    "sources": [
+      "https://www.plazapremiumlounge.com/zh-hk/find/china-regions/macau/macau/macau-international-airport/departures-mezzanine-airside-level",
+      "https://www.plazapremiumlounge.com/zh-hk/find/china-regions/macau/macau/macau-international-airport",
+      "https://www.plazapremiumlounge.com/en-uk/americanexpress",
+      "https://www.prioritypass.com/en-GB/lounges/macau/macau-international/mfm2-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MFM2",
+      "https://en.dragonpass.com.cn/lounge/101473",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MFM/Plaza-Premium-Lounge-Terminal-principal-u4J6FxcDf1/"
+    ],
+    "hash": "7a034fdf5dbf029f29ef91c750a52ff881a3f490730fe00a3dccdbb156e631f9"
+  },
+  "GMP": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增4樓Sky Hub Premium PP；普通館PP/MC/大來/DP核對，VAC及銀聯2027與Premium其他方案待核。",
+    "sources": [
+      "https://www.dinersclub.com/cardmembers/airport-lounges-results.South%20Korea.Seoul/",
+      "https://www.prioritypass.com/en-GB/lounges/south-korea/gimpo-international/gmp4-sky-hub-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GMP4",
+      "https://en.dragonpass.com.cn/lounge/372631",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/south-korea/gimpo-international/gmp5-sky-hub-lounge-premium"
+    ],
+    "hash": "2e601917cdf6b805b5687100ae943bbba2ba2df1614f7751f45b770eca63fd8d"
+  },
+  "PUS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增Air Busan PP/MC/大來、大韓PP限KE/SkyTeam；既有兩Sky Hub核對；VAC和銀聯2027待查。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/south-korea/gimhae-international/pus4-sky-hub-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PUS4",
+      "https://www.prioritypass.com/en-GB/lounges/south-korea/gimhae-international/pus6-n-sky-hub-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PUS6",
+      "https://www.dinersclub.com/cardmembers/airport-lounges-results/",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/south-korea/gimhae-international/pus5-air-busan-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PUS5",
+      "https://www.dinersclub.com/cardmembers/airport-lounges-details.South%20Korea.Busan.air-busan-lounge.PUS5/",
+      "https://www.prioritypass.com/en-GB/lounges/south-korea/gimhae-international/pus1-korean-air-lounge"
+    ],
+    "hash": "e866cfa09ae871c2d79e525e54673a4a13a996d32c66201ebf6b70c8a3d1d9a4"
+  },
+  "CJU": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "大韓PP確認；韓亞館仍營運，PP單館頁但機場清單未列、MC不接受支付卡，保守列例外；大來即時待核。",
+    "sources": [
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/south-korea/jeju-international",
+      "https://www.prioritypass.com/en-GB/lounges/south-korea/jeju-international/cju-korean-air-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/south-korea/jeju-international/cju1-asiana-lounge",
+      "https://flyasiana.com/C/HK/ZH/travel/airport?airportCd=CJU",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CJU1"
+    ],
+    "hash": "848eef922c046431352cdec35838750cf5206ef892e0205c48f441f246b98eb7"
+  },
+  "SAI": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "國際館PP/MC 4h未滿3歲，新增龍騰09–21、3h未滿5歲，不混用。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/cambodia/siem-reap-international/sai-angkor-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAI",
+      "https://en.dragonpass.com.cn/lounge/3982844"
+    ],
+    "hash": "30ff947ca440050b2b59f8427788f84a513684f6b2922adb10220769853746fc"
+  },
+  "NAN": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "PP/MC 3小時前入場、未滿3歲；新增龍騰未滿2歲、可能依航班休館。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/fiji/nadi-international/nan1-fiji-airways-premier-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=NAN1",
+      "https://www.dragonpass.com/explore/lounge/A10639/N01171"
+    ],
+    "hash": "0d03969b1d6f7f1a6ca49413da721bd96487e61a0cb82eaf3d1cb649067e88ae"
+  },
+  "GUM": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "機場營運有午間休息，PP與龍騰名錄連續時段不等於實際營業，依機場；MC/DP兒童規則分列。",
+    "sources": [
+      "https://www.guamairport.com/passenger/passenger-services/airport-lounges",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/guam/antonio-b-won-pat-international-guam-intl/gum2-sagan-bisita",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GUM2",
+      "https://en.dragonpass.com.cn/lounge/101143"
+    ],
+    "hash": "b03c74b5a835fdbc1d1d24369ead8fd5b268436f35ecf921ac5a1c4f8d58556a"
+  },
+  "SPN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增龍騰，23–17時與PP/MC 23–16:30有差異；館方直接營業公告未取得。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/northern-mariana-islands/saipan-international-francisco-c-ada-intl/spn-hafa-adai-garden",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SPN",
+      "https://www.dragonpass.com/explore/lounge/A10200/N00350"
+    ],
+    "hash": "ae351ad3b16ffdae0f9300bdbd87d7d1d8f1b500a30ef6fc7fa0051bf44ef233"
+  },
+  "USM": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增國內Blue Ribbon PP/MC/龍騰；國際館營運05–22與方案不同，龍騰國內詳則、大來需再查。",
+    "sources": [
+      "https://blog.bangkokair.com/en/bangkok-airways-blue-ribbon-lounge/",
+      "https://www.prioritypass.com/en-GB/lounges/thailand/samui/usm-blue-ribbon-club-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=USM",
+      "https://www.dragonpass.com/explore/lounge/A10226/N00692",
+      "https://www.prioritypass.com/en-GB/lounges/thailand/samui/usm1-blue-ribbon-club-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=USM1",
+      "https://www.dragonpass.com/explore/airport/A10226"
+    ],
+    "hash": "e62006ccbfc95be51c5d3f6110cb8a1c1160a9bde27e1825b817ee18f379d7d0"
+  },
+  "PEN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增國內館台灣美運白金、兩館龍騰。國內館營運04:30–23、PP07–02差異，黑卡與龍騰詳則、大來待核。",
+    "sources": [
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/malaysia/penang/penang-international-airport/international-departures",
+      "https://www.plazapremiumlounge.com/en-uk/americanexpress",
+      "https://www.prioritypass.com/en-GB/lounges/malaysia/penang-international/pen1-plaza-premium-lounge-international-departures",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PEN1",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/PEN/Plaza-Premium-Lounge-International-Departures--International-Terminal-kKIuOGAE0z/",
+      "https://www.dragonpass.com/explore/lounge/A10021/N00098",
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/malaysia/penang/penang-international-airport/domestic-departures",
+      "https://www.prioritypass.com/en-GB/lounges/malaysia/penang-international/pen-plaza-premium-lounge-domestic-departures",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PEN",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/PEN/Plaza-Premium-Lounge-partenze-nazionali--Nazionali-Z1c4hJKxGj",
+      "https://www.dragonpass.com/explore/airport/A10021"
+    ],
+    "hash": "1d515fa5578e80942c3ad5efece8d7951a112accc955e99d5ea2cf78a23c5e49"
+  },
+  "CRK": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "環亞營業07–12及15–02，PP/MC與美運分開；龍騰PAGSS暫停，環亞龍騰及大來即時待查。",
+    "sources": [
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/philippines/clark/clark-international-airport/departures-terminal-two",
+      "https://www.prioritypass.com/en-GB/lounges/philippines/clark-international/crk2-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CRK2",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/CRK/Plaza-Premium-Lounge--2--2nBN9Bh4hJ/",
+      "https://en.dragonpass.com.cn/lounge/372774"
+    ],
+    "hash": "27558f18e7dafa821ad04bd4b3cbd8e67a0752d762235abc319eeb5980f9d9d7"
+  },
+  "KTI": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP仍明載不接兒童，MC/美運未滿2歲免費；新增龍騰，詳則待核；普通環亞H1與優逸庭J1分開。",
+    "sources": [
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/cambodia/phnom-penh/phnom-penh-international-airport",
+      "https://www.plazapremiumlounge.com/en-uk/americanexpress",
+      "https://www.prioritypass.com/en-GB/lounges/cambodia/techo-international/kti-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=KTI",
+      "https://www.dragonpass.com/explore/lounge/A23950/N13248"
+    ],
+    "hash": "78ff27c9128dc9ef6ac4ddfd4dd7e8e68cc7d2f2b54a7ea3c6cd0944212c51eb"
+  },
+  "CXR": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "補齊PP/MC五館、龍騰五館；Lotus龍騰抵達與兒童細則待查，Sun Coast PP週日不開其餘兩方案開。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/vietnam/nha-trang-cam-rahn-international/cxr4-sh-premium-lounge-cam-ranh",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CXR4",
+      "https://www.dragonpass.com/explore/lounge/A10640/N13281",
+      "https://www.prioritypass.com/en-GB/lounges/vietnam/nha-trang-cam-rahn-international/cxr1-sun-coast-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CXR1",
+      "https://www.dragonpass.com/explore/lounge/A10640/N01945",
+      "https://www.prioritypass.com/en-GB/lounges/vietnam/nha-trang-cam-rahn-international/cxr2-the-champ-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CXR2",
+      "https://www.dragonpass.com/explore/lounge/A10640/N02160",
+      "https://www.prioritypass.com/en-GB/lounges/vietnam/nha-trang-cam-rahn-international/cxr3-sh-premium-lounge-cam-ranh",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CXR3",
+      "https://www.dragonpass.com/explore/lounge/A10640/N05084",
+      "https://www.prioritypass.com/en-GB/lounges/vietnam/nha-trang-cam-rahn-international/cxr5-vietnam-airlines-lotus-lounge-cxr",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CXR5",
+      "https://www.dragonpass.com/explore/airport/A10640"
+    ],
+    "hash": "35e484cf4b5b15b785f1ca7fa31a3a0ace48e3737d9a3de9969e34040845ffd6"
+  },
+  "PQC": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "補SH 2及三館龍騰；SH2 PP/MC 2F與龍騰1F差異，依安檢區左側指標，待館方核對。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/vietnam/phu-quoc-international/pqc1-the-sens-leisure-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PQC1",
+      "https://www.dragonpass.com/explore/lounge/A10641/N05154",
+      "https://www.prioritypass.com/en-GB/lounges/vietnam/phu-quoc-international/pqc-sh-premium-lounge-phu-quoc-1",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PQC",
+      "https://www.dragonpass.com/explore/lounge/A10641/N03624",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/vietnam/phu-quoc-international/pqc2-sh-premium-lounge-phu-quoc-2",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PQC2",
+      "https://en.dragonpass.com.cn/lounge/4191826"
+    ],
+    "hash": "d6bf6cdbf6be3cd62dfa330f0a6bd7a3f62819c7557674ef31d93865d58b48a1"
+  },
+  "CNX": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "補兩間龍騰及泰航國內 Royal Orchid 的 PP；英文 PP 2 小時、繁中 2.5 小時，取較保守 2 小時，MC 未列，Visa/Diners 詳細權益仍依卡方案。",
+    "sources": [
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/thailand/chiang-mai-intl/cnx-the-coral-executive-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CNX",
+      "https://www.dragonpass.com/explore/lounge/A10228/N01119",
+      "https://www.prioritypass.com/en-GB/lounges/thailand/chiang-mai-intl/cnx1-the-coral-executive-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CNX1",
+      "https://www.dragonpass.com/explore/lounge/A10228/N02266",
+      "https://www.prioritypass.com/en-GB/lounges/thailand/chiang-mai-intl",
+      "https://www.prioritypass.com/en-GB/lounges/thailand/chiang-mai-intl/cnx4-thai-airways-royal-orchid-lounge"
+    ],
+    "hash": "29a84d387cac67e639ec6a7e262749b4e2c173c3809f8f1b50457b1bac4d976c"
+  },
+  "HKT": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "五館均保留，龍騰五館含 Sino 同 3 樓 8 門、Beach、Vista、Blue Ribbon；區分 PP 與龍騰時段、曼谷航空限制。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/thailand/phuket-international/hkt2-the-coral-executive-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10031/N01270",
+      "https://www.prioritypass.com/en-GB/lounges/thailand/phuket-international/hkt4-coral-premium-departure-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10031/N02281",
+      "https://www.coralthailand.com/download/Company-Profile-2022.pdf#page=4",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HKT",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HKT5"
+    ],
+    "hash": "5cc2440ea3a47101d0152f1065298c8a640faa9205938dba62c674f7ee83e506"
+  },
+  "DAD": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "新增國內 Lotus C1 PP/MC/龍騰及 SH 龍騰；Vanda PP/MC 09–01、DP 06–23:59，館方依航班，保留差異。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/vietnam/da-nang-international/dad3-sh-premium-lounge-da-nang",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAD3",
+      "https://www.dragonpass.com/explore/lounge/A10580/N13377",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/vietnam/da-nang-international/dad-cip-orchid-lounge",
+      "https://danangairport.vn/lounge-detail-page?lg=en&sid=16",
+      "https://www.prioritypass.com/en-GB/lounges/vietnam/da-nang-international",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAD1",
+      "https://en.dragonpass.com.cn/lounge/398315",
+      "https://www.prioritypass.com/en-GB/lounges/vietnam/da-nang-international/dad4-vietnam-airlines-lotus-lounge-c1-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAD4"
+    ],
+    "hash": "b9976ec868fc7f745c7f5acfe15a40b36f3da4aae9830c0eef2d42e0c9f9d054"
+  },
+  "CEB": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-02-28",
+    "note": "環亞館方最新 T1、T2 整修至 2027 年 2 月，PP 仍舊 12/21；兩處臨時位置保留並增龍騰；待原館復業官方確認。",
+    "sources": [
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/philippines/cebu/mactan-cebu-international-airport/domestic-departure-terminal-one",
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/philippines/cebu",
+      "https://www.prioritypass.com/en-GB/lounges/philippines/cebu-mactan-intl/ceb1-plaza-premium-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10223/N02295",
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/philippines/cebu/mactan-cebu-international-airport/departures-terminal-two",
+      "https://www.prioritypass.com/en-GB/lounges/philippines/cebu-mactan-intl/ceb-plaza-premium-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10223/N01129"
+    ],
+    "hash": "4848a298430b66a5d9db5c9a22709a9ff3e63d5dd654b7e696277a7194376e3d"
+  },
+  "KTM": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "兩館 PP 與 MC 時段、安檢前位置、同行及兒童限制一致；Executive Wi-Fi 另收費。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/nepal/tribhuvan-international/ktm-executive-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=KTM",
+      "https://www.prioritypass.com/en-GB/lounges/nepal/tribhuvan-international/ktm2-horizon-lounge-by-soaltee",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=KTM2"
+    ],
+    "hash": "1fd47212a8504bd7cc586b0685d80cefaf061e703f752248d15727bff29a683c"
+  },
+  "CMB": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "增 Palm Strip 與 Executive 龍騰；機場明列 Lotus/Executive 為不同館，Lotus 自費 3 小時，PP 列 6 小時。MC Lotus 尚未可確認，不新增。",
+    "sources": [
+      "https://memberhelp.prioritypass.com/en-GB/support/our-lounges/can-i-take-guests-into-the-lounge",
+      "https://airport.mastercard.com/en/faq",
+      "https://www.dragonpass.com/faqs",
+      "https://www.dragonpass.com/explore/airport/A10067",
+      "https://www.airport.lk/lounges/lotus_lounge",
+      "https://www.prioritypass.com/en-GB/lounges/sri-lanka/colombo-bandaranaike-intl/col-lotus-first-class-lounge",
+      "https://www.airport.lk/passenger_guide/departure_info/lounges"
+    ],
+    "hash": "ddd1b803aab4c61d87aa441f508cc53ca75d65f9994f5e77b14ccbe99d619b1c"
+  },
+  "MLE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增兩館 DP，水飛 PP/MC 06–17:30、DP 06–18，兒童 PP/MC 未滿 3、DP 未滿 2；樓層來源不一致，只標安檢後。Moonimaa 國際線報到前亦可使用。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/maldives/ibrahim-nasir-international/mle2-moonimaa-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MLE2",
+      "https://www.dragonpass.com/explore/lounge/A10060/N00512",
+      "https://www.prioritypass.com/en-GB/lounges/maldives/ibrahim-nasir-international/mle4-huvandhumaa-lounge-new-seaplane-terminal",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MLE4",
+      "https://en.dragonpass.com.cn/lounge/437340"
+    ],
+    "hash": "eac3b705d189b86a681bb550345d3913da5d0a000f96583ec8fd346cc4e7c035"
+  },
+  "DAC": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "增 UCB 國內、國際兩館 PP/MC，國內 PP 同頁 3/4 小時有差異，採較保守 3 小時，MC 4 小時；龍騰達卡詳細館名未取得。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/bangladesh/shahjalal-international/dac-intercontinental-dhaka-balaka-executive-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAC",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAC1",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAC2",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAC4",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/bangladesh/shahjalal-international/dac5-ucb-imperial-lounge-dhaka-domestic",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAC5",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/bangladesh/shahjalal-international/dac6-ucb-imperial-lounge-dhaka-intl",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAC6"
+    ],
+    "hash": "43b7f824ac40e864f1e5e1ec151c47cc352c21876de4fb462656dd2942465d5f"
+  },
+  "KHI": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "增 Sky Majestic PP/MC/DP，另外兩館增龍騰；PP/MC 年齡與龍騰未滿 2 歲不同。舊 Marhaba 已 2026/10/11 永久關閉，不列。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/pakistan/jinnah-international/khi4-majestic-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=KHI4",
+      "https://www.dragonpass.com/explore/lounge/A10004/N02510",
+      "https://www.prioritypass.com/en-GB/lounges/pakistan/jinnah-international/khi15-prestige-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=KHI15",
+      "https://www.dragonpass.com/explore/lounge/A10004/N04188",
+      "https://www.prioritypass.com/zh-CN/lounges/pakistan/jinnah-international/khi16-sky-majestic-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=KHI16",
+      "https://www.dragonpass.com/explore/lounge/A10004/N04187"
+    ],
+    "hash": "569e488ef0e3609b146f7cfca82c6bbb8fe018278f0c37f302071059ff737299"
+  },
+  "ISB": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "兩館龍騰均列，國內 CIP 詳細確認未滿 2 歲免費；PP/MC CIP 幼兒收費與龍騰不混用。國際龍騰館詳細時段未能直接取得。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/pakistan/islamabad-international/isb-airline-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ISB",
+      "https://www.dragonpass.com/explore/airport/A10006",
+      "https://www.prioritypass.com/en-GB/lounges/pakistan/islamabad-international/isb2-cip-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ISB2",
+      "https://www.dragonpass.com/explore/lounge/A10006/N04647"
+    ],
+    "hash": "89f1a82d2fc162bfeddbd4afaae728a20ee2cd313c9f44dd3383f7b1dd91235e"
+  },
+  "SHJ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "PP、MC、龍騰現行單館；PP 免費酒品每成人 2 杯，DP 限國際，起飛前 3 小時、未滿 2 歲免費。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/sharjah-international/shj-the-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=shj",
+      "https://en.dragonpass.com.cn/lounge/101906"
+    ],
+    "hash": "54fa596318baa85ba9b22bf119d090e3f434af88ddbc5c3d361ffe95564782fa"
+  },
+  "BLR": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "T2 國際 DP 未滿2、PP/MC 未滿5；DP 實際抵達館與 PP/MC 需後續出發票不同。T1 兩間 080 的 DP 目前只單列一間，未確認具體館，不盲目套用。",
+    "sources": [
+      "https://www.dragonpass.com/explore/lounge/A10064/N03666",
+      "https://www.prioritypass.com/en-GB/lounges/india/kempegowda-international/blr10-080-international-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BLR10",
+      "https://www.dragonpass.com/explore/lounge/A10064/N05085",
+      "https://www.dragonpass.com/explore/airport/A10064",
+      "https://www.prioritypass.com/en-GB/lounges/india/kempegowda-international/blr12-080-arrival-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BLR12",
+      "https://en.dragonpass.com.cn/lounge/473588"
+    ],
+    "hash": "e746af8c00f783904899540b03f5ba6783a212b3eccaa68cb504720745089f29"
+  },
+  "MAA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "T1 兩間 PP/MC 5門與1門分列；龍騰四館列名，詳細時段/兒童條件未全部取得；T4 PP 不收兒童、MC 未滿5免費，保留差別。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/india/chennai-international/maa6-travel-club",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MAA6",
+      "https://www.dragonpass.com/explore/airport/A10440",
+      "https://www.prioritypass.com/en-GB/lounges/india/chennai-international/maa11-travel-club",
+      "https://www.dragonpass.com/explore/lounge/A10440/N00720",
+      "https://www.prioritypass.com/en-GB/lounges/india/chennai-international/maa12-travel-club",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MAA12",
+      "https://www.prioritypass.com/en-GB/lounges/india/chennai-international/maa10-travel-club",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MAA10"
+    ],
+    "hash": "68debb5886a80a439415538f5a2d410c99824068dd69eff3d5f89ee6d0de47b3"
+  },
+  "CCU": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增 T1 Annex PP/MC/DP；四館 DP，T2 夾層 DP 僅04–12、PP/MC 24小時，10門 DP 未滿5 vs PP/MC4；T1 DP 細則仍需回查。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/india/kolkata-netaji-subhash-chandra-bose-intl/ccu6-travel-club",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CCU6",
+      "https://www.dragonpass.com/explore/airport/A10417",
+      "https://www.prioritypass.com/en-GB/lounges/india/kolkata-netaji-subhash-chandra-bose-intl/ccu7-travel-club",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CCU7",
+      "https://www.dragonpass.com/explore/lounge/A10417/N00721",
+      "https://www.prioritypass.com/en-GB/lounges/india/kolkata-netaji-subhash-chandra-bose-intl/ccu9-travel-club",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CCU9",
+      "https://www.dragonpass.com/explore/lounge/A10417/N12910",
+      "https://www.prioritypass.com/en-GB/lounges/india/kolkata-netaji-subhash-chandra-bose-intl/ccu8-travel-club-lounge-anex",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CCU8"
+    ],
+    "hash": "9c6360d532d43246a0197bb3a45a69f3a01c9726804285ed1b67285a9c9ed2f7"
+  },
+  "HYD": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP/MC 2小時、未滿6；DP 國際未滿5且為臨時設施；國內 DP 明列但未得細則；新館開業後追蹤。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/india/rajiv-gandhi-international/hyd4-encalm-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HYD4",
+      "https://www.dragonpass.com/explore/lounge/A10039/N03665",
+      "https://www.prioritypass.com/en-GB/lounges/india/rajiv-gandhi-international/hyd8-encalm-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HYD8",
+      "https://www.dragonpass.com/explore/airport/A10039"
+    ],
+    "hash": "05ceb90dcf66801a06baa64df5773b170c56e8996d6a0ef501eff5af7fe91362"
+  },
+  "COK": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "兩館 PP 與龍騰列名，T1 PP 週二特殊斷續時段；龍騰細則未公布，MC T1 舊館不沿用。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/india/cochin-international/cok5-travel-club-lounge-cok-domestic",
+      "https://www.dragonpass.com/explore/airport/A10416",
+      "https://www.prioritypass.com/en-GB/lounges/india/cochin-international/cok2-earth-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=COK2"
+    ],
+    "hash": "5c4272f64cead313e78f4dc3eea519700ab2e333aa692982b3033be1a4e60d87"
+  },
+  "MCT": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "Primeclass PP未滿5、MC未滿6、龍騰未滿2；Majan 出境管制區，排除 spa。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/oman/muscat-international/mct5-primeclass-lounge",
+      "https://airport.mastercard.com/lounge-finder/lounge?loungecode=mct5",
+      "https://www.dragonpass.com/explore/lounge/A10002/N05012",
+      "https://www.dragonpass.com/explore/airport/A10002",
+      "https://en.dragonpass.com.cn/lounge/398597"
+    ],
+    "hash": "00c4e13b510fa38d6ea6428b54da816ae1fd028eed34cf7ce10d2fe7f70fae41"
+  },
+  "KWI": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP/MC 四間，增 T4 Al Mubarakiya；龍騰另 T1 Al Kout，未取得細則，不擅定時段；Hayakom DP 未滿3 vs PP2。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/kuwait/kuwait-international/kwi5-kuwait-airways-dasman-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=KWI5",
+      "https://www.dragonpass.com/explore/lounge/A10062/N00178",
+      "https://www.prioritypass.com/en-GB/lounges/kuwait/kuwait-international/kwi4-dasman-premier-lounge",
+      "https://www.dragonpass.com/explore/airport/A10062",
+      "https://www.prioritypass.com/en-GB/lounges/kuwait/kuwait-international/kwi8-hayakom-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10062/N13115",
+      "https://www.prioritypass.com/es-LA/lounges/kuwait/kuwait-international/kwi6-al-mubarakiya-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=KWI6",
+      "https://www.dragonpass.com/explore/lounge/A10062/N13720"
+    ],
+    "hash": "4279972affac86cbab389913e310d58e36acf79417268ca9392777676339fa43"
+  },
+  "AMM": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "兩間增龍騰；Crown PP/MC 齋戒月不供酒、最多2位同行；PPL 2小時未滿2；DP 細則仍需回查。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/jordan/queen-alia-international/amm1-crown-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=AMM1",
+      "https://www.dragonpass.com/explore/airport/A10550",
+      "https://www.prioritypass.com/en-GB/lounges/jordan/queen-alia-international/amm4-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=AMM4",
+      "https://www.dragonpass.com/explore/lounge/A10550/N03689"
+    ],
+    "hash": "9bdd2e49a21ffd0fea8be09902f61675b67d829b2162f3665740ab9646ca49ea"
+  },
+  "RUH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "機場2026/2/26已確認航廈轉換，T3 國內 T5 外航國際。PP/MC 的 T3 國際、T5 國內資料仍有矛盾，補警語不可保證入場；增 T2 DP 抵達館。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/saudi-arabia/king-khalid-international/ruh12-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=RUH12",
+      "https://www.kkia.sa/en/news/king-khalid-international-airport-completes-major-terminal-relocation-project",
+      "https://www.kkia.sa/en/services/hayyak-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/saudi-arabia/king-khalid-international/ruh9-hayyak-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=RUH9",
+      "https://www.prioritypass.com/en-GB/lounges/saudi-arabia/king-khalid-international/ruh11-hayyak-luxury-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=RUH11",
+      "https://www.dragonpass.com/explore/lounge/A10538/N14718"
+    ],
+    "hash": "8d6192378e0777228886bbd863dac187a2bc4e2cb45ddfffd57a3d44df2aae2f"
+  },
+  "JED": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增國內 naSmiles / Flynas（PP/MC 3小時未滿5，DP列名）；PPL 國際2小時；北航廈舊First Class 名錄版本有出入，不逕新增。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/saudi-arabia/king-abdulaziz-international/jed6-plaza-premium-lounge-international-departures",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=JED6",
+      "https://www.dragonpass.com/explore/airport/A10335",
+      "https://www.prioritypass.com/en-GB/lounges/saudi-arabia/king-abdulaziz-international/jed5-nasmiles-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=JED5"
+    ],
+    "hash": "26bb11ff48b9e8b30484bbb0052796024805b41df2be47f433a349cfe9c27529"
+  },
+  "DMM": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "增國際 Cozaya、國內 Wellcome 與 naSmiles 三廳，四廳均龍騰列名，DP 具體時段仍有缺。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/saudi-arabia/king-fahd-international/dmm2-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DMM2",
+      "https://www.dragonpass.com/explore/airport/A10516",
+      "https://www.prioritypass.com/de-DE/lounges/saudi-arabia/king-fahd-international/dmm5-cozaya-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DMM5",
+      "https://www.dragonpass.com/explore/lounge/A10516/N13199",
+      "https://www.prioritypass.com/en-GB/lounges/saudi-arabia/king-fahd-international/dmm4-wellcome-lounge-dmm",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DMM4",
+      "https://www.prioritypass.com/en-GB/lounges/saudi-arabia/king-fahd-international/dmm3-nasmiles-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DMM3"
+    ],
+    "hash": "ae820d5853219a616c95b9ebb3bc750b8b131641503bc8606d9dc56399c336e1"
+  },
+  "MED": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "三廳現行 PP/MC 及 DP，補國內 Hayyak 與 Wellcome DP 名錄，後兩館 DP 細則尚未核實。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/saudi-arabia/mohammad-bin-abdulaziz/med6-madinah-primeclass-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MED6",
+      "https://en.dragonpass.com.cn/lounge/507209",
+      "https://www.prioritypass.com/en-GB/lounges/saudi-arabia/mohammad-bin-abdulaziz/med7-hayyak-vip-lounge-medina",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MED7",
+      "https://www.dragonpass.com/explore/airport/A10828",
+      "https://www.prioritypass.com/en-GB/lounges/saudi-arabia/mohammad-bin-abdulaziz/med5-wellcome-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MED5"
+    ],
+    "hash": "7eec0ffe36c98ac0b4766138871dbf226be1fb07b7feb5a290543a29a7f67749"
+  },
+  "SAW": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "國內 DP 未滿6 vs PP/MC2，國際 Marmara DP 兩條名稱需核身份，不重複列，Kepler 睡眠設施不計。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/turkey/sabiha-gokcen-international/saw-plaza-premium-bosphorus-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAW",
+      "https://www.dragonpass.com/explore/airport/A10355",
+      "https://www.prioritypass.com/en-GB/lounges/turkey/sabiha-gokcen-international/saw3-plaza-premium-lounge-marmara",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAW3",
+      "https://en.dragonpass.com.cn/lounge/501393",
+      "https://www.prioritypass.com/en-GB/lounges/turkey/sabiha-gokcen-international/saw1-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAW1",
+      "https://www.dragonpass.com/explore/lounge/A10355/N00564"
+    ],
+    "hash": "3a3d4c549f223c9818687a348e2c5b4649ba6fa3cd7b9eb251313666b1954b64"
+  },
+  "ESB": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "國內增 DP、MC 餐點07–23，國際 PP/MC 仍列整修及臨時館150–180m，MC 未列原館可用，不提前承諾。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/turkey/ankara-esenboga-international/esb1-primeclass-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ESB1",
+      "https://www.dragonpass.com/explore/lounge/A10032/N00640",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ESB",
+      "https://www.prioritypass.com/en-GB/lounges/turkey/ankara-esenboga-international/esb-primeclass-lounge",
+      "https://en.dragonpass.com.cn/lounge/101051"
+    ],
+    "hash": "c591aa853e1a12c1def8cedd75a542579ef1a87b8e49d1e81298d987e8608388"
+  },
+  "HKG": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "龍騰補三館，Rhythms 未滿12歲禁入且時段與館方矛盾；Autus 212閘口，龍騰專區；其他方案依發卡地。",
+    "sources": [
+      "https://www.dragonpass.com/explore/lounge/A10052/N00012",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HKG18",
+      "https://www.plazapremiumlounge.com/en-uk/find/china-regions/hong-kong/hong-kong/hong-kong-international-airport/plaza-premium-lounge-rhythms-landside-terminal-2",
+      "https://www.dragonpass.com/explore/lounge/A10052/N14703",
+      "https://www.dragonpass.com/explore/lounge/A10052/N05095"
+    ],
+    "hash": "acf44b522acccf8052641d28287ed4edc9df664348fc6b7ba7c8fdca8b6f16db"
+  },
+  "SIN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "龍騰3座SATS 1月夜間消毒時間、Jewel淋浴整修、Marhaba T3 時段、Ambassador T2尖峰限入；補多項龍騰方案。",
+    "sources": [
+      "https://www.dragonpass.com/explore/lounge/A10036/N00032",
+      "https://www.dragonpass.com/explore/lounge/A10036/N00033",
+      "https://www.dragonpass.com/explore/lounge/A10036/N00034",
+      "https://www.dragonpass.com/explore/lounge/A10036/N01642",
+      "https://www.dragonpass.com/explore/lounge/A10036/N02022",
+      "https://www.dragonpass.com/explore/lounge/A10036/N00165",
+      "https://www.dragonpass.com/explore/lounge/A10036/N00497",
+      "https://www.dragonpass.com/explore/lounge/A10036/N00498"
+    ],
+    "hash": "09c2486f5563fd623bee31046986cc66444d85268f3d1f4b34e465df2724561f"
+  },
+  "ICN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "龍騰增加多間及寰宇館（僅聯盟航班）；T2 Matina 限指定航空；PP東翼拒兒童仍與龍騰未滿3歲免費不同。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/south-korea/incheon-international/icn8-sky-hub-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10015/N00737",
+      "https://www.dragonpass.com/explore/lounge/A10015/N00738",
+      "https://www.dragonpass.com/explore/lounge/A10015/N01657",
+      "https://www.dragonpass.com/explore/lounge/A10015/N01759",
+      "https://www.dragonpass.com/explore/lounge/A10015/N01346",
+      "https://www.dragonpass.com/explore/lounge/A10015/N04700"
+    ],
+    "hash": "1c6cc3ac50b40fa96af874c3da3a42373e1b633064d5c6aa18b280207a00d0a7"
+  },
+  "BKK": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增 G4樓、PPL G3樓，D5商務 PP拒兒童、龍騰Cocoon；PP A區兩館同地址不能確認是否同一館，龍騰衛星館未逐館確認。",
+    "sources": [
+      "https://www.dragonpass.com/explore/lounge/A10030/N04349",
+      "https://www.dragonpass.com/explore/lounge/A10030/N01341",
+      "https://www.prioritypass.com/en-GB/lounges/thailand/suvarnabhumi/bkk9-miracle-business-class-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/thailand/suvarnabhumi/bkk4-miracle-first-class-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/thailand/suvarnabhumi/bkk27-plaza-premium-lounge",
+      "https://www.dragonpass.com/explore/airport/A10030"
+    ],
+    "hash": "83096fa0eb1710ea7cfbe86ab9982dfd038c92e317d842cb921104e2deb97281"
+  },
+  "DMK": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "補第二座T1 Miracle與Travel Club，PP/龍騰兒童條件各異；龍騰仍有其他館細則及TCL抵達權益需確認。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/thailand/don-mueang-international/dmk9-travel-club-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10552/N13902",
+      "https://www.prioritypass.com/en-GB/lounges/thailand/don-mueang-international/dmk6-miracle-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10552/N01502"
+    ],
+    "hash": "1cd59193d1a034204ef4bb17d16c1ecce9119b511bc6b64a3b365b7dec839a71"
+  },
+  "SGN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增T2 Apricot、T3 SH，龍騰Rose Jasmine Le Saigonnais Lotus 優逸館；SENS與其他方案細則待核。",
+    "sources": [
+      "https://www.dragonpass.com/explore/lounge/A10048/N01197",
+      "https://www.dragonpass.com/explore/lounge/A10048/N01272",
+      "https://www.dragonpass.com/explore/lounge/A10048/N00643",
+      "https://www.dragonpass.com/explore/lounge/A10048/N13906",
+      "https://www.dragonpass.com/explore/lounge/A10048/N00135",
+      "https://www.dragonpass.com/explore/lounge/A10048/N13020"
+    ],
+    "hash": "e8b7c084fdb2b987ae5e45322a6ba4136e6b540f136b0a77ed9afa95fa2e598e"
+  },
+  "HAN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增國內國際Lotus兩館與SH龍騰資格；海外方案時段不同，Lac Viet與ASG龍騰細則需再核。",
+    "sources": [
+      "https://www.dragonpass.com/explore/lounge/A10232/N01840",
+      "https://www.dragonpass.com/explore/lounge/A10232/N01839",
+      "https://www.dragonpass.com/explore/lounge/A10232/N13794",
+      "https://www.dragonpass.com/explore/lounge/A10232/N01027",
+      "https://www.dragonpass.com/explore/lounge/A10232/N01007"
+    ],
+    "hash": "905cdf0db4040539e0043b6cbf8df70ba238cf423fae09bb8375a778afd3271a"
+  },
+  "PEK": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 官方目錄增加三館：T3E Joy Rest、T2 東航 V2（限指定航空）、海航 Fortune Wings（一名12歲以下兒童）；國航 T2 個別頁轉址，其他方案未逐館確認。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/china/beijing-capital-international/pek5-bgs-premier-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/beijing-capital-international/pek4-bgs-premier-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/beijing-capital-international/pek6-business-travelers-lounge",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/china/beijing-capital-international/pek18-china-eastern-airlines-v2-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/beijing-capital-international/pek14-fortune-wings-lounge"
+    ],
+    "hash": "a7c9104a67cb255466ce518c444ea407e70dc3e1025b9432c0045c252902ac3c"
+  },
+  "PKX": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 官方補五館；南航國內兩館、東航V3/V5及 CHUM、The Lounge，V3航空限制與其他方案不混用；龍騰及其他卡待比對。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/china/beijing-daxing-international/pkx-east-pacific-passenger-lounge",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/PKX/The-Lounge-Main-Terminal-International-RIxc7kYEp5/",
+      "https://www.prioritypass.com/en-GB/lounges/china/beijing-daxing-international/pkx15-the-lounge",
+      "https://www.prioritypass.com/fr-FR/lounges/china/beijing-daxing-international/pkx11-china-southern-airlines-vip-lounge-2",
+      "https://www.prioritypass.com/en-GB/lounges/china/beijing-daxing-international/pkx12-china-southern-airlines-vip-lounge-3",
+      "https://www.prioritypass.com/en-GB/lounges/china/beijing-daxing-international/pkx6-china-eastern-airlines-v3-lounge",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/PKX/china-eastern-airlines-v5-lounge-main-terminal-international-XEE5giNnbg",
+      "https://www.prioritypass.com/en-GB/lounges/china/beijing-daxing-international/pkx7-china-eastern-airlines-v5-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/beijing-daxing-international/pkx4-chum-vip-lounge"
+    ],
+    "hash": "70e6f7ee158fb8174b5b310d4124f000b0f6fa3924baa286a26bbbff4379e4b6"
+  },
+  "PVG": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 官方補十館，衛星廳及T1/T2國內國際分流；東航各館航空限制單獨註明；龍騰及其他卡待校對。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/pvg6-vip-lounge-170",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/pvg16-china-eastern-airlines-no-36-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/pvg-vip-lounge-69",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/pvg20-juneyao-air-lounge-no-72",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/pvg19-china-eastern-no-77-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/pvg8-vip-lounge-135",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/pvg21-china-southern-first-business-class-gold-silver-elite-plus-lounge-152",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/pvg5-vip-lounge-190",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/pvg14-juneyao-air-lounge-no-86",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/pvg3-vip-lounge-73",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/pvg18-china-eastern-airlines-no-137-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/pvg17-china-eastern-airlines-no-101-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/pvg7-vip-lounge-120",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/pvg15-china-eastern-airlines-no-35-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/sha3-vip-lounge-9",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-pudong-international/sha5-vip-lounge-39"
+    ],
+    "hash": "7251de98b0aab9c87325e6cc56f5e7e17d57695599e8c00d5cd7f19ec8f2b09a"
+  },
+  "SHA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 官方補四館，V1限B區、T1 AVINEX安檢前且限國內出發；DP與其他卡待完整核對。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-hongqiao-international/sha13-china-eastern-v01-international-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-hongqiao-international/sha4-vip-lounge-v03",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-hongqiao-international/sha14-china-southern-sky-pearl-club-lounge-v26",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-hongqiao-international/sha12-juneyao-air-v6-lounge",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/SHA/First-Class-Lounge-V1-Terminal-2-0RwRo2fTp1/",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/china/shanghai-hongqiao-international/sha8-v1-vip-lounge",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/SHA/AVINEX-VIP-Lounge-Terminal-1-Domestic-qr3Hd4YkmJ/",
+      "https://www.prioritypass.com/en-GB/lounges/china/shanghai-hongqiao-international/sha9-avinex-vip"
+    ],
+    "hash": "bfd9a33d0dd4465e26dce8b622f01eadaa465e6e6dce5bd05c927cae072ad4b4"
+  },
+  "CAN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 官方補七館，T2國際／國內南航分館及T3 L33/L34；L35核對龍騰，Easy-boarding 語系停留上限有衝突；其他方案待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/china/guangzhou-baiyun-international/can8-premium-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/guangzhou-baiyun-international/can32-lounge-l35",
+      "https://www.dragonpass.com/explore/lounge/A10072/N13638",
+      "https://www.prioritypass.com/en-GB/lounges/china/guangzhou-baiyun-international/can30-lounge-l33",
+      "https://www.prioritypass.com/en-GB/lounges/china/guangzhou-baiyun-international/can31-lounge-l34",
+      "https://www.prioritypass.com/en-GB/lounges/china/guangzhou-baiyun-international/can26-china-southern-first-business-class-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/guangzhou-baiyun-international/can29-china-southern-gold-silver-elite-plus-lounge",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/china/guangzhou-baiyun-international/can28-china-southern-first-business-class-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/guangzhou-baiyun-international/can27-china-southern-gold-silver-elite-plus-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/guangzhou-baiyun-international/can9-easy-boarding-lounge"
+    ],
+    "hash": "430d2f807bc904c8694b20b09554dacc48792d0e49efff1fecbab7ccde03892c"
+  },
+  "SZX": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 官方補四處，南航國內 V2/V3及衛星廳，Guest Lounge 國內；其他卡方案待完整核對。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/china/shenzhen-baoan-international/szx7-international-guest-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/shenzhen-baoan-international/szx13-china-southern-gold-silver-elite-plus-lounge-v3",
+      "https://www.prioritypass.com/en-GB/lounges/china/shenzhen-baoan-international/szx14-china-southern-first-business-lounge-v2",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/china/shenzhen-baoan-international/szx15-china-southern-airlines-lounge",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/china/shenzhen-baoan-international/szx6-domestic-guest-lounge"
+    ],
+    "hash": "b91551811220504dd3e3ca843e003e30caa9868749bf23cc419f865c459283c3"
+  },
+  "XMN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 官方補 T3 兩國內館、T4 頭等／商務館；其他卡方案待完整核對。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/china/xiamen-gaoqi-international/xmn-first-class-lounge-7",
+      "https://www.prioritypass.com/en-GB/lounges/china/xiamen-gaoqi-international/xmn4-guest-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/xiamen-gaoqi-international/xmn2-premier-lounge",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/china/xiamen-gaoqi-international/xmn3-first-business-class-lounge"
+    ],
+    "hash": "a2e5886357bc301d7a9ea186f051d677cc6f3c5783644b9bb1c9de1e0bd57d2e"
+  },
+  "HGH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 官方補兩處 T3 國內館；VIP25 具體區域未確認暫不新增；其他卡待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/china/hangzhou-xiaoshan-international/hgh10-vip-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/china/hangzhou-xiaoshan-international/hgh11-vip-lounge-26",
+      "https://www.prioritypass.com/en-GB/lounges/china/hangzhou-xiaoshan-international/hgh9-vip-lounge-16",
+      "https://www.prioritypass.com/en-GB/lounges/china/hangzhou-xiaoshan-international/hgh8-first-class-lounge-9",
+      "https://www.prioritypass.com/en-GB/lounges/china/hangzhou-xiaoshan-international/hgh1-vip-no-6-lounge"
+    ],
+    "hash": "842fb12e6b78567586dd27d723cd7d37556609bb90522fabf4eac8b0d390d338"
+  },
+  "TFU": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 官方東航國內館僅 MU/FM/KN 航班；睡眠艙非貴賓室不列；其他卡方案仍需確認。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/china/chengdu-tianfu-international/tfu2-china-eastern-airlines-lounge"
+    ],
+    "hash": "8adf999fc5684d8711a3dda1be9e9228f40c212f5203a7fdc1647d64dc0a42c4"
+  },
+  "KUL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 官方九館補 Capsule Transit MAX，睡眠及餐飲體驗不算貴賓室；龍騰新增 Sphere 及T2公共區，其他龍騰館別未全確認。",
+    "sources": [
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/malaysia/kuala-lumpur-international/kul11-sphere-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10023/N05087",
+      "https://www.prioritypass.com/en-GB/lounges/malaysia/kuala-lumpur-international/kul27-plaza-premium-lounge",
+      "https://en.dragonpass.com.cn/lounge/470472",
+      "https://www.prioritypass.com/en-GB/lounges/malaysia/kuala-lumpur-international/kul28-travel-club-lounge",
+      "https://en.dragonpass.com.cn/lounge/496820",
+      "https://www.prioritypass.com/en-GB/lounges/malaysia/kuala-lumpur-international/kul7-sky-suite-airport-lounge",
+      "https://en.dragonpass.com.cn/lounge/353499",
+      "https://www.prioritypass.com/en-GB/lounges/malaysia/kuala-lumpur-international/kul8-sky-suite-airport-lounge",
+      "https://en.dragonpass.com.cn/lounge/444779",
+      "https://www.prioritypass.com/en-GB/lounges/malaysia/kuala-lumpur-international/kul5-plaza-premium-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10023/N01667",
+      "https://www.prioritypass.com/en-GB/lounges/malaysia/kuala-lumpur-international/kul20-travel-club-lounge",
+      "https://en.dragonpass.com.cn/lounge/496761",
+      "https://www.prioritypass.com/en-GB/lounges/malaysia/kuala-lumpur-international/kul21-travel-club-lounge",
+      "https://en.dragonpass.com.cn/lounge/496821",
+      "https://www.prioritypass.com/en-GB/lounges/malaysia/kuala-lumpur-international/kul40-capsule-transit-max"
+    ],
+    "hash": "ad76ab245f70b179cc08be3a46a8234bc5122c945342b703d6ccc4d33faca62c"
+  },
+  "MNL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP官方四館補 T1 Marhaba、T3 A；PAGSS T3 時段依PP、兒童條件另比 Amex；DP 其餘館待逐一核對。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/philippines/ninoy-aquino-international/mnl1-pagss-premium-lounge",
+      "https://en.dragonpass.com.cn/lounge/101886",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/MNL/PAGSS-Premium-Lounge-Terminal-3-Internacional-lRNTYvTYIT/",
+      "https://www.prioritypass.com/ko-KR/lounges/philippines/ninoy-aquino-international/mnl10-pagss-lounge",
+      "https://www.prioritypass.com/zh-CN/lounges/philippines/ninoy-aquino-international/mnl9-a-lounge",
+      "https://www.prioritypass.com/fr-FR/lounges/philippines/ninoy-aquino-international/mnl6-marhaba-lounge"
+    ],
+    "hash": "e39466dde16b13b511d5ce23547cd4ef8c24cea31b84bec08902e8cc21cfb468"
+  },
+  "CGK": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP官方七館補五國內館，T1B/T3/T2D 最長停留欄與文字矛盾以2小時為準，其他卡待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/indonesia/jakarta-soekarno-hatta-intl/cgk15-saphire-lounge",
+      "https://en.dragonpass.com.cn/lounge/399558",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/terms",
+      "https://www.prioritypass.com/en-GB/lounges/indonesia/jakarta-soekarno-hatta-intl/cgk16-saphire-plaza-premium-lounge",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/CGK/Saphire---Plaza-Premium-Lounge-Terminal-3-Voli-internazionali-QVSuSMMWo3/",
+      "https://www.prioritypass.com/en-GB/lounges/indonesia/jakarta-soekarno-hatta-intl/cgk17-blue-sky-premier-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/indonesia/jakarta-soekarno-hatta-intl/cgk18-blue-sky-premier-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/indonesia/jakarta-soekarno-hatta-intl/cgk14-saphire-blue-sky-premier-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/indonesia/jakarta-soekarno-hatta-intl/cgk13-saphire-blue-sky-premier-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/indonesia/jakarta-soekarno-hatta-intl/cgk12-blue-sky-premier-lounge"
+    ],
+    "hash": "6b9d6ca2ec12d2fb7046d17b7939c906c065382949b49cf155df12d4e9b8583f"
+  },
+  "DPS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 三處現有館與官方目錄一致；龍騰新增 Concordia、Prayana，樓層不同以現場指標；其他卡待核對。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/indonesia/ngurah-rai-international/dps9-concordia-lounge",
+      "https://en.dragonpass.com.cn/lounge/4317029",
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/indonesia/denpasar-dps-1/denpasar-dps/concordia-lounge-domestic-departures",
+      "https://www.prioritypass.com/en-GB/lounges/indonesia/ngurah-rai-international/dps7-concordia-lounge",
+      "https://en.dragonpass.com.cn/lounge/356807",
+      "https://www.prioritypass.com/en-GB/lounges/indonesia/ngurah-rai-international/dps11-blue-sky-premier-lounge"
+    ],
+    "hash": "8bc494de20ed4163931fab67e0bbb8ca58ea19b5e3cf196de51f442a4f2e6048"
+  },
+  "DEL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP T3國內兩目錄同位置未當作兩館；龍騰新增 T1D、T3國內與抵達館，其他兩龍騰館待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/india/indira-gandhi-international/del15-encalm-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/india/indira-gandhi-international/del20-encalm-lounge-del-arrivals",
+      "https://www.dragonpass.com/explore/lounge/A10043/N04547",
+      "https://www.americanexpress.com/en-us/travel/lounges/centurion-network/",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/terms",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/DEL/-The-Centurion-Lounge---3--9I3BrxTcBc/",
+      "https://www.prioritypass.com/en-GB/lounges/india/indira-gandhi-international/del12-encalm-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10043/N03092",
+      "https://www.prioritypass.com/en-GB/lounges/india/indira-gandhi-international/del18-encalm-lounge-delhi-domestic-t2",
+      "https://www.prioritypass.com/en-GB/lounges/india/indira-gandhi-international/del19-encalm-lounge-delhi-domestic-t3",
+      "https://www.dragonpass.com/explore/lounge/A10043/N03662"
+    ],
+    "hash": "a40e99df51f6b050a3985c0fca5e53bdda7fd77ef9685b71e108bd1e74732230"
+  },
+  "BOM": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 官方補四館，T2兒童條款矛盾需現場核對；另 Adani Silver 目錄與現有館是否同一實體未確認，不重複計數；龍騰待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/india/chhatrapati-shivaji-international/bom20-adani-lounge-east",
+      "https://www.prioritypass.com/en-GB/lounges/india/chhatrapati-shivaji-international/bom27-aviserv-lounge-west",
+      "https://www.prioritypass.com/en-GB/lounges/india/chhatrapati-shivaji-international/bom10-travel-club",
+      "https://www.prioritypass.com/en-GB/lounges/india/chhatrapati-shivaji-international/bom13-travel-club",
+      "https://www.prioritypass.com/en-GB/lounges/india/chhatrapati-shivaji-international/bom21-adani-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/india/chhatrapati-shivaji-international/bom16-aviserv-lounge-east",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/BOM/the-american-express-lounge-terminal-2-domestic-FvydWly2vt/"
+    ],
+    "hash": "7270e6416e6770dd2297ec5f612e85db97141543c7a25c95f0a71d1885270d80"
+  },
+  "DXB": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP實體館核對現有11館；DP現行目錄含睡眠、SPA、遊戲不計，增加B Marhaba及更新A與兩Ahlan。A1/B26/D其他DP明細尚需取得。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/dubai-international/dxb10-skyteam-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/dubai-international/dxb4-marhaba-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10001/N00051",
+      "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/dubai-international/dxb8-marhaba-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/dubai-international/dxb-ahlan-business-class-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10001/N01160",
+      "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/dubai-international/dxb20-ahlan-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/dubai-international/dxb5-marhaba-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/dubai-international/dxb11-plaza-premium-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/dubai-international/dxb16-ahlan-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/dubai-international/dxb3-marhaba-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10001/N00050",
+      "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/dubai-international/dxb6-ahlan-lounge-at-b",
+      "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/dubai-international/dxb13-ahlan-lounge-c13",
+      "https://www.dragonpass.com/explore/lounge/A10001/N01161"
+    ],
+    "hash": "b5d7bddde7f6e13854a87a99e29945058c6f555539ed44abd40183defa0080f0"
+  },
+  "AUH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP與龍騰皆只列Pearl實體館；龍騰樓層5與PP樓層1/D43指引不同，其他DC/MC權利仍需核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-arab-emirates/abu-dhabi-international/auh12-pearl-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10220/N04150"
+    ],
+    "hash": "1e07b3700bfb3d70f53ba1e1e9705a2c428c98ae066fcebb0da6175876030fba"
+  },
+  "DOH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三館一致，DP新增南、北及公共區館。Southeast DP尚未有明細，公共區與出境區分開。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/qatar/hamad-international/doh2-al-maha-lounge-south-node",
+      "https://www.dragonpass.com/explore/lounge/A10250/N00493",
+      "https://www.prioritypass.com/en-GB/lounges/qatar/hamad-international/doh6-al-maha-lounge-north-node",
+      "https://www.dragonpass.com/explore/lounge/A10250/N03532",
+      "https://www.prioritypass.com/en-GB/lounges/qatar/hamad-international/doh7-al-maha-lounge-southeast",
+      "https://www.dragonpass.com/explore/lounge/A10250/N04137"
+    ],
+    "hash": "3344f630c7871b5a8890eec07e7dbd973b3971b558063b06298d20ef1ae83b06"
+  },
+  "IST": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP與龍騰皆三實體館，排除淋浴和睡眠艙；DP登機前2小時，PP自6/1最多2小時；其他方案未逐一核對。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/turkey/istanbul/ist9-iga-lounge-international",
+      "https://www.dragonpass.com/explore/lounge/A33437/N02235",
+      "https://www.prioritypass.com/en-GB/lounges/turkey/istanbul/ist11-iga-lounge-dom",
+      "https://www.dragonpass.com/explore/lounge/A33437/N02458",
+      "https://www.prioritypass.com/en-GB/lounges/turkey/istanbul/ist12-pop-up-lounge-by-iga",
+      "https://www.dragonpass.com/explore/lounge/A33437/N04152"
+    ],
+    "hash": "72b5f45a17b9511a5c52a074c40fa9af5accbd3992b3e3ae3637b07dd48b7346"
+  },
+  "SYD": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP實體館目錄與原有館一致，DP新增T1出境PPL，The House明細更新；Rex週六館方改05:30，PP與館方各語系有差異。其他方案尚待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/australia/sydney-kingsford-smith/syd18-plaza-premium-lounge-international-departures",
+      "https://www.dragonpass.com/explore/lounge/A10212/N02374",
+      "https://www.prioritypass.com/en-GB/lounges/australia/sydney-kingsford-smith/syd19-plaza-premium-lounge-international-arrivals",
+      "https://www.prioritypass.com/en-GB/lounges/australia/sydney-kingsford-smith/syd16l-the-house",
+      "https://www.dragonpass.com/explore/lounge/A10212/N01903",
+      "https://www.rex.com.au/ff/LoungeBenefit.aspx?pos=lprl",
+      "https://www.rex.com.au/ff/Lounge.aspx",
+      "https://www.prioritypass.com/en-GB/lounges/australia/sydney-kingsford-smith/syd13-rex-lounge"
+    ],
+    "hash": "2c952df8085061b83306c2e25168ff44593e83dcd4bea7f571c8532510c72142"
+  },
+  "WSI": {
+    "state": "done",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "機場官方確認Rayleigh已營運，接受PP及龍騰，依國際航班開放，沒有公布其他方案及詳細兒童或攜伴額度。",
+    "sources": [
+      "https://www.wsiairport.com.au/corporate/media-releases/premium-travel-takes-wsi",
+      "https://www.wsiairport.com.au/premium-journey-wsi"
+    ],
+    "hash": "7c331ccb3a37f45df27e8675e4c5ac6790b8913c2a936468ba78fceeeb5f92cf"
+  },
+  "MEL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP四館及DP三館核對；新增PPL DP方法，Aspire同館舊名稱The House；DP個別PPL與其他卡細則仍待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/australia/melbourne/mel8-marhaba-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/australia/melbourne/mel11l-the-house",
+      "https://www.dragonpass.com/explore/lounge/A10213/N01902",
+      "https://www.rex.com.au/ff/LoungeBenefit.aspx?pos=lprl",
+      "https://www.rex.com.au/ff/Lounge.aspx",
+      "https://www.prioritypass.com/en-GB/lounges/australia/melbourne/mel5-rex-lounge",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/australia/melbourne/mel6-plaza-premium-lounge"
+    ],
+    "hash": "215bd198b355cfa13a59492aca30ac2295eaf761110a09b810af73720a4b951f"
+  },
+  "PER": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP及DP皆唯一國際Aspire館，T4餐廳非實體館；其他卡未逐核。",
+    "sources": [
+      "https://www.dragonpass.com/explore/airport/A10214",
+      "https://www.prioritypass.com/en-GB/lounges/australia/perth/per2-international-aspire-lounge"
+    ],
+    "hash": "bf635fa98d5ad108acd1ad913ff20a65c98149b9b3d49a78750964410f4d8bf6"
+  },
+  "AKL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP及DP唯一Strata館，PP時段04:30至翌日00:30；現存其他卡及DP關閉時間仍須依各方案。",
+    "sources": [
+      "https://www.dragonpass.com/explore/airport/A10037",
+      "https://www.prioritypass.com/en-GB/lounges/new-zealand/auckland/akl-strata-lounge"
+    ],
+    "hash": "71fa6e9b9e38c0aebcfa42575e4a0c2906c3eed96f000b37e99a1aa328a222aa"
+  },
+  "CHC": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP與DP皆一座Manaia，英文PP晚場有22:00，繁中與DP另列至翌日00:30，不混用；其他卡晚場時段需核。",
+    "sources": [
+      "https://www.dragonpass.com/explore/lounge/A10233/N01185",
+      "https://www.prioritypass.com/en-GB/lounges/new-zealand/christchurch-intl/chc-manaia-lounge"
+    ],
+    "hash": "01998c8ec28aa75b59e93db0e6f0aef69f496b297c57236186178e1d2887bca2"
+  },
+  "ZQN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP與DP一座Manaia，PP兩時段10:10–17:30、18:20–21:00；各卡晚場不同，其他卡待核。",
+    "sources": [
+      "https://www.dragonpass.com/explore/airport/A10642",
+      "https://www.prioritypass.com/en-GB/lounges/new-zealand/queenstown/zqn-manaia-lounge"
+    ],
+    "hash": "4c85295e51e0a3cf253fc7a6042d45f9b715a3dc3752d209e2884ed0ec430ba4"
+  },
+  "LHR": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "No1 營運商確認 T5 Club Aspire 11/16起休館至2027春；新增 T3 Clubrooms 另付升級費，其他卡別待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/heathrow/lhr31-blush-lounge-by-plaza-premium-group",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LHR31",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/heathrow/lhr25-no1-lounge-heathrow",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LHR25",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/heathrow/lhr35-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LHR35",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/heathrow/lhr33-no-1-lounge-heathrow-t2",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LHR33",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/heathrow/lhr16-my-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LHR16",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/heathrow/lhr11-plaza-premium-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/heathrow/lhr13-plaza-premium-lounge",
+      "https://no1lounges.com/news/a-new-flagship-no1-lounge-is-coming-to-heathrow-terminal-5/",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/heathrow/lhr30-plaza-premium-lounge-terminal-5-departures",
+      "https://no1lounges.com/lounges-by-location/clubrooms-at-heathrow-t3/",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/heathrow"
+    ],
+    "hash": "2476488165b5a894a5a35903e52dc6dd869ab6020eb7ae71bb171ae8e4d22fbd"
+  },
+  "LGW": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 南北 Clubrooms 另付升級費；核對館別、停留及年齡；其他卡別待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/gatwick",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/gatwick/lgw14-club-aspire-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LGW14",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/gatwick/lgw15-no1-lounge-gatwick",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LGW15",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/gatwick/lgw17-no1-lounge-gatwick",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/gatwick/lgw20-my-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/gatwick/lgw16-my-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/gatwick/lgw22-plaza-premium-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/gatwick/lgw18-clubrooms-gatwick-north-additional-fee-applies",
+      "https://www.prioritypass.com/en-GB/lounges/united-kingdom/gatwick/lgw19-clubrooms-gatwick-south-additional-fee-applies"
+    ],
+    "hash": "e84e860c233d1e24634243c2b2b486ceedf15d5008eb077eecc9552fc23dea53"
+  },
+  "CDG": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP目前列T2E YotelAir，K/M門須接駁；T1舊機場指南與當前館清單不一致，DP及MC待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/france/paris-charles-de-gaulle/cdg8-yotelair-paris-charles-de-gaulle"
+    ],
+    "hash": "bb276db9c56aae1738dcc6a4418db58aba78f889545dff675eae6dd8461a930d"
+  },
+  "AMS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP兩Aspire，M門排除，41館06–21；Centurion與其他卡網待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/netherlands/amsterdam-schiphol/ams2-aspire-lounge-no-26",
+      "https://www.prioritypass.com/en-GB/lounges/netherlands/amsterdam-schiphol/ams-aspire-lounge-no-41",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/netherlands/amsterdam-schiphol/ams-aspire-lounge-no-41"
+    ],
+    "hash": "39dd8897c6015bf193951b12f3677ed868892be28eacc5fe2a94b1e22d1576c3"
+  },
+  "FRA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP FRA15/17/16 補館及 SkyTeam 限符合天合聯盟航班；MC、DP 部分逐館覆核，Luxx 錯置文字不採；其他卡別尚未完全確認。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/germany/frankfurt/fra3-luxxlounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=FRA3",
+      "https://www.dragonpass.com/explore/airport/A10010",
+      "https://www.prioritypass.com/en-GB/lounges/germany/frankfurt/fra15-priority-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=FRA15",
+      "https://www.prioritypass.com/en-GB/lounges/germany/frankfurt/fra17-air-france-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=FRA17",
+      "https://www.prioritypass.com/en-GB/lounges/germany/frankfurt/fra16-skyteam-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=FRA16"
+    ],
+    "hash": "cb24e8defb3bb402e08197965929f50590a4c991a3dfdbaeabcb3d023cc3dae2"
+  },
+  "MUC": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Airport Lounge Europe 更新營業時間；DP 同館交叉確認，其他卡別持續驗證。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/germany/munich/muc2-airport-lounge-world",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MUC2",
+      "https://www.prioritypass.com/en-GB/lounges/germany/munich/mune-airport-lounge-europe",
+      "https://www.dragonpass.com/explore/lounge/A10240/N00428"
+    ],
+    "hash": "540af757fc183fdfdfb81d8a05aa8446347d6322beaa29a0d35fd6b6b629aaaf"
+  },
+  "ZRH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP及MC Primeclass 已永久休館，保留其餘 Aspire、Marhaba；不同卡別不可互推，待補核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/switzerland/zurich/zrh1-aspire-lounge",
+      "https://airport.mastercard.com/lounge-finder/lounge?loungecode=ZRH1",
+      "https://www.prioritypass.com/en-GB/lounges/switzerland/zurich/zrh4-aspire-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/switzerland/zurich/zrh6-primeclass-lounge",
+      "https://airport.mastercard.com/es/lounge-finder/lounge?loungecode=ZRH6",
+      "https://airport.mastercard.com/lounge-finder/lounge?loungecode=ZRH4",
+      "https://www.prioritypass.com/en-GB/lounges/switzerland/zurich/zur-marhaba-lounge"
+    ],
+    "hash": "c22c98a9799d7a59361aa9770a5c19596ec171910e0432ce576c95b71553775c"
+  },
+  "VIE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP、MC Vienna/Sky Lounge 逐館補核；其他卡別待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/austria/vienna-international/vie7-vienna-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=VIE7",
+      "https://www.prioritypass.com/en-GB/lounges/austria/vienna-international/vie2-sky-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=vie2"
+    ],
+    "hash": "2e322a0ba4531338fa75e9ded15547b330d236d685ffc2306587871499a5ac7c"
+  },
+  "FCO": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP、MC、DP 逐館比對 T1/T3 航廈館，補入缺館及限制；未確認卡別不推定。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/italy/leonardo-da-vinci-fiumicino/fco2-plaza-premium-lounge",
+      "https://airport.mastercard.com/lounge-finder/lounge?loungecode=FCO2",
+      "https://www.dragonpass.com/explore/airport/A10248",
+      "https://www.prioritypass.com/en-GB/lounges/italy/leonardo-da-vinci-fiumicino/fco4-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=FCO4",
+      "https://www.prioritypass.com/en-GB/lounges/italy/leonardo-da-vinci-fiumicino/fco7-prima-vista-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/terminal?airportcode=FCO&terminalcode=158",
+      "https://www.prioritypass.com/en-GB/lounges/italy/leonardo-da-vinci-fiumicino/fco6-prima-vista-lounge-portus",
+      "https://www.prioritypass.com/en-GB/lounges/italy/leonardo-da-vinci-fiumicino/fco3-tav-primeclass-fco"
+    ],
+    "hash": "1c2c2f42890150efeca3127af9ec86b70f9ab3c330aa93c429701b0ca7544cbf"
+  },
+  "MXP": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP、MC Vergolesi、Montale、Alda Merini 等館對照，待補其他計畫。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/italy/milan-malpensa/milp-pergolesi-classic-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MILP",
+      "https://www.prioritypass.com/en-GB/lounges/italy/milan-malpensa/mxp2-montale-exclusive-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MXP2",
+      "https://www.prioritypass.com/en-GB/lounges/italy/milan-malpensa/mxp3-alda-merini-classic-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MXP3"
+    ],
+    "hash": "e068770f92792027f524c35514a51be51fe831759a832d03aab7b1a43dd238fc"
+  },
+  "MAD": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP、MC、DP 逐館核查；Plaza Mayor 暫休且售票頁不列、Retiro 為 DP 替代；需查重開與其他卡別。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/spain/adolfo-suarez-madrid-barajas/madc-cibeles",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MADC",
+      "https://www.dragonpass.com/explore/airport/A10065",
+      "https://www.prioritypass.com/en-GB/lounges/spain/adolfo-suarez-madrid-barajas/mad2-neptuno-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MAD2",
+      "https://www.prioritypass.com/en-GB/lounges/spain/adolfo-suarez-madrid-barajas/mad6-puerta-de-alcala",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MAD6",
+      "https://www.dragonpass.com/explore/lounge/A10065/N00438",
+      "https://www.prioritypass.com/en-GB/lounges/spain/adolfo-suarez-madrid-barajas/mad5-puerta-del-sol",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MAD5",
+      "https://www.dragonpass.com/explore/lounge/A10065/N00439",
+      "https://www.dragonpass.com/explore/lounge/A10065/N00530",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas",
+      "https://www.prioritypass.com/en-GB/lounges/spain/adolfo-suarez-madrid-barajas/mad3-plaza-mayor",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MAD3",
+      "https://www.prioritypass.com/en-GB/lounges/spain/adolfo-suarez-madrid-barajas/mad11-aerotel-madrid",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MAD11",
+      "https://www.dragonpass.com/explore/lounge/A10065/N13680",
+      "https://www.dragonpass.com/explore/lounge/A10065/N13099"
+    ],
+    "hash": "9d166f0e762059fca6da4ca010c8cdfdda2a4c3deb1b1924369a628ec9817b97"
+  },
+  "BCN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP、MC、DP 核對申根及接駁專館、兒童與同行限制；其餘計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/spain/barcelona-el-prat/bcn8-sala-vip-pau-casals",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BCN8",
+      "https://www.dragonpass.com/explore/airport/A10066",
+      "https://www.prioritypass.com/en-GB/lounges/spain/barcelona-el-prat/bcn9-sala-vip-miro",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BCN9",
+      "https://www.dragonpass.com/explore/lounge/A10066/N00185",
+      "https://www.prioritypass.com/en-GB/lounges/spain/barcelona-el-prat/bcn12-premium-vip-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BCN12",
+      "https://www.dragonpass.com/explore/lounge/A10066/N02003",
+      "https://www.prioritypass.com/en-GB/lounges/spain/barcelona-el-prat/bcn10-sala-vip-colomer",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BCN10",
+      "https://www.prioritypass.com/en-GB/lounges/spain/barcelona-el-prat/bcn11-sala-vip-canudas",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BCN11"
+    ],
+    "hash": "c1a65c8564e986942277f340b51813169ae3b79b1d361bd8b922aef236e192fc"
+  },
+  "LIS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 多館及出發區逐館修正；其餘計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/portugal/lisbon-portela/lis6-ana-lounge-lisbon",
+      "https://airport.mastercard.com/lounge-finder/lounge?loungecode=LIS6"
+    ],
+    "hash": "c531fc5eeb31ff8abc8e193b788c6bb61ddf85a0955666f880250bca3b8ebc55"
+  },
+  "ATH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 逐館核對航廈區域及權益；其餘計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/greece/athens-international-eleftherios-venizelos/ath6-skyserv-aristotle-onassis-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ATH6",
+      "https://www.prioritypass.com/en-GB/lounges/greece/athens-international-eleftherios-venizelos/ath2-goldair-handling-cip-intra-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ATH2",
+      "https://www.prioritypass.com/en-GB/lounges/greece/athens-international-eleftherios-venizelos/ath5-skyserv-melina-merkouri-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/greece/athens-international-eleftherios-venizelos/ath7-goldair-handling-lounge-extra",
+      "https://www.prioritypass.com/en-GB/lounges/greece/athens-international-eleftherios-venizelos/ath8-ath-satellite-lounge"
+    ],
+    "hash": "9a7d4c9c28ca137d2bcd65c960a6ce015398d334ab73fae3e25fb02881bb7248"
+  },
+  "BUD": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP、MC、DP 申根／非申根分列，PPL 位置修正；其餘待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/hungary/budapest-ferenc-liszt-international/bud8-skycourt-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BUD8",
+      "https://www.prioritypass.com/en-GB/lounges/hungary/budapest-ferenc-liszt-international/bud-platinum-lounge-schengen",
+      "https://www.dragonpass.com/explore/lounge/A10038/N00145",
+      "https://www.prioritypass.com/en-GB/lounges/hungary/budapest-ferenc-liszt-international/bud3-platinum-lounge-non-schengen",
+      "https://airport.mastercard.com/en/lounge-finder/terminal?airportcode=BUD&terminalcode=72",
+      "https://www.prioritypass.com/en-GB/lounges/hungary/budapest-ferenc-liszt-international/bud9-plaza-premium-lounge-non-schengen"
+    ],
+    "hash": "db965bd6d764a9b1fdcb0948065e1855493bb53838ff29987474040e82e7f104"
+  },
+  "CPH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 逐館補核並記錄 Carlsberg 新年營業時段；其餘待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/denmark/copenhagen-kastrup/cph1-eventyr-lounge",
+      "https://airport.mastercard.com/lounge-finder/lounge?loungecode=CPH1",
+      "https://www.prioritypass.com/en-GB/lounges/denmark/copenhagen-kastrup/cop1-carlsberg-aviator-lounge",
+      "https://airport.mastercard.com/lounge-finder/lounge?loungecode=COP1",
+      "https://www.prioritypass.com/en-GB/lounges/denmark/copenhagen-kastrup/cop2-aspire-lounge"
+    ],
+    "hash": "4c997b6c79caedb7b06f7efe15ad8902cabfcc5ed12155ba146b1f8c063a2158"
+  },
+  "HEL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP、DP Lumi、Gate27、Gate13 同館對照；其餘待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/finland/helsinki-vantaa/hel7-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HEL7",
+      "https://www.dragonpass.com/explore/airport/A10176",
+      "https://www.prioritypass.com/en-GB/lounges/finland/helsinki-vantaa/hel5-aspire-lounge-by-gate-27",
+      "https://airport.mastercard.com/lounge-finder/lounge?loungecode=HEL5",
+      "https://www.prioritypass.com/en-GB/lounges/finland/helsinki-vantaa/hel8-aspire-lounge-by-gate-13"
+    ],
+    "hash": "b90d21d96f2371e545ec67cbab4ef61ca1017d29a8bcfd234fff4ea632148618"
+  },
+  "ARN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP、DP T2/T5 Pearl 與 Aspire 申根及非申根分列；其餘待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/sweden/stockholm-arlanda/arn10-aspire-lounge-schengen",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ARN10",
+      "https://www.dragonpass.com/explore/airport/A10174",
+      "https://www.prioritypass.com/en-GB/lounges/sweden/stockholm-arlanda/arn9-aspire-lounge-non-schengen",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ARN9",
+      "https://www.prioritypass.com/en-GB/lounges/sweden/stockholm-arlanda/arn2-pearl-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/sweden/stockholm-arlanda/arn4-pearl-lounge-t5"
+    ],
+    "hash": "6caf402031e45a60c710d6375f0bab64be04fe349bbdb0f8dfae63390ec58dd2"
+  },
+  "LAX": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Virgin Clubhouse 除標準額度另收 US$35，容量限制；其他卡別待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/los-angeles-international/lax23-virgin-atlantic-clubhouse-additional-fee-applies",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LAX23"
+    ],
+    "hash": "c783d342d5e1409ced7fcfa302147c4a9960766b812d0bb3142d8acd19132193"
+  },
+  "SFO": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Alaska 額外US$15及限合格航班；PP Air India 及 DP Maple Leaf 補館，其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/san-francisco-international/sfo20-the-club-sfo",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SFO20",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/san-francisco-international/sfo19-china-airlines-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SFO19",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/san-francisco-international/sfo11-golden-gate-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SFO11",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/san-francisco-international/sfo22-air-india-maharajah-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/san-francisco-international/sfo14-virgin-atlantic-clubhouse",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SFO14",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/san-francisco-international/sfo21-alaska-lounge-additional-fee-applies",
+      "https://www.dragonpass.com/explore/lounge/A10410/N13105"
+    ],
+    "hash": "af7c0ba799bd2f7c84d1b75e56c52a28f47d14f53dfce64e10ab83fdc8e086b6"
+  },
+  "SJC": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "營運商確認 A8 關閉、A15 及元旦時段，其他卡別待補。",
+    "sources": [
+      "https://checkout.theclubairportlounges.com/products/the-club-sjc-terminal-a15-day-pass"
+    ],
+    "hash": "25877b23355c0d59a5690229e34c54fd3e97f80a3a6cf1d088285999a7104c1c"
+  },
+  "ONT": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP T2/T4 Aspire 逐館核對，其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/ontario-international/ont1-aspire-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ONT1",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/ontario-international/ont-aspire-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ONT"
+    ],
+    "hash": "54bef6447a28155c5f8e407ed337240e23a2233803048aa6e85dd306dc301d74"
+  },
+  "SAN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Aspire 直接館頁比對，其他卡別待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/san-diego-international/san10-aspire-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAN10"
+    ],
+    "hash": "87784ef8ae5e8f12bc93178e5c817cd263bc673cfc61b6c75763f6d9bf3bc210"
+  },
+  "SEA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 南衛星廳 The Club 位置及時限覆核，其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/seattle-tacoma-international/sea7-the-club-sea",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=sea7",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/seattle-tacoma-international/sea6-the-club-sea",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SEA6"
+    ],
+    "hash": "8c99189f74448eeaabe28782ff7bd4a292533959741ce8ffdf4c30d06fae33ce"
+  },
+  "JFK": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Korean Air T1 夜間館新增；Lufthansa 特定週日限制更新；其餘待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk25-vip-one-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=JFK25",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk14-primeclass-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=JFK14",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk21-turkish-airlines-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=JFK21",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk16-lufthansa-business-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=JFK16",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk10-air-france-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk22-virgin-atlantic-clubhouse",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=JFK22",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk33-air-india-lounge",
+      "https://airport.mastercard.com/es/lounge-finder/lounge?loungecode=JFK33",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/john-f-kennedy-international/jfk-korean-air-lounge"
+    ],
+    "hash": "6108cadb8342677f8ddef2e55a5a77e700d17934f51fdf16af41bb48ce11893e"
+  },
+  "LGA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "Amex Centurion 與 DP Maple Leaf 逐館比對；其他計畫待補。",
+    "sources": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LGA/Lounge-Centurion-Terminal-B-rALz196t39/",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/LGA/La-sala-Centurion-Terminal-B-rALz196t39",
+      "https://www.dragonpass.com/explore/lounge/A10406/N03539"
+    ],
+    "hash": "09613970eb5c322a091edd4394563bf74518299ef045fd5e4a980c49a03c5d17"
+  },
+  "BOS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP The Lounge 時限、航門及限流修正；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/logan-international/bos10-the-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BOS10",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/logan-international/bos8-air-france-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=BOS8"
+    ],
+    "hash": "ce9fe6ed238464a734d2a6660c2267d454cbfbecfb5ebeb9aa07ec7a8d42040a"
+  },
+  "IAD": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP AF-KLM 15–20不可入場；DP AF-KLM及Turkish 館核對；其餘待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/washington-dulles-international/iad6-air-france-klm-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=IAD6",
+      "https://www.dragonpass.com/explore/airport/A10400",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/washington-dulles-international/iad11-turkish-airlines-lounge-washington",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=IAD11",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/washington-dulles-international/iad8-virgin-atlantic-clubhouse",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=IAD8"
+    ],
+    "hash": "bce766e0879d7f61ccea29bea3bbe2c1040cad651bff7dc8965e073365f514d8"
+  },
+  "DCA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "Amex Centurion 館頁確認位置；其他卡別待補。",
+    "sources": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/DCA/--2--DtCiyA4Yr2/",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/DCA/The-Centurion-Lounge-2--DtCiyA4Yr2/"
+    ],
+    "hash": "e6a4491487f15ae3704b0ace1eb47c99c0a69ad41bfde8a5356b1b1963d0d8f7"
+  },
+  "ORD": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP現行目錄無 Swissport，移除其PP權益，MC仍列，營運商仍列館；待補其他計畫。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/ohare-international/ord12-wingtips-lounge-chicago",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ORD12",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/ohare-international/ord11-air-france-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ORD11",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/ohare-international",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ORD10",
+      "https://www.swissport.com/en/network/north-america/united-states/ord"
+    ],
+    "hash": "79a88a1b582802f8d88eb87eab877fc07403eb13a34096954d3126f121cdbfb4"
+  },
+  "ATL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Club ATL 和 Poppin 不混用，分列2.5小時限制；其餘待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/hartsfield-jackson-atlanta-international/atl10-the-club-atl",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ATL10",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/hartsfield-jackson-atlanta-international/atl24-the-club-atl",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ATL24"
+    ],
+    "hash": "2812b108a7257c36c6dd932d9eba2578153cfd43f7caebf451c6e8675caeef08"
+  },
+  "MIA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 目前新增 AV/TAP VIP J6、24小時、最多三小時；其餘計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/miami-international/mia14-turkish-airlines-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MIA14",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/miami-international/mia15-turkish-airlines-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MIA15",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/miami-international/mia17-av-tap-vip-lounge"
+    ],
+    "hash": "bbaa01d5eacfd1729fbaad05bccab7cf4efab124b3fe423a71149cda0ecffa93"
+  },
+  "DFW": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP T D Club 和 T E Plaza Premium 確認；D館兩個龍騰館不直接等同PP，其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/dallas-fort-worth-international/dfw7-the-club-dfw",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DFW7",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/dallas-fort-worth-international/dfw14-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DFW14"
+    ],
+    "hash": "3d6634f186733b0b0fb9c1228ae93e185bc89dbbc4c21e9887d379de7501e6c1"
+  },
+  "IAH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP KLM、AF直接館頁；AF 16:30–19:30不可PP入場，其他卡別待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/george-bush-intercontinental/iah6-klm-crown-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=IAH6",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/george-bush-intercontinental/iah7-air-france-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=IAH7"
+    ],
+    "hash": "8aae4063574627a2802853222e286788817dc842deb8af2f66cfd15414be8363"
+  },
+  "DEN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP機場目錄只有非貴賓室體驗，保留獨立Amex館；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/denver-international"
+    ],
+    "hash": "7cb9b84d53fcdfe2e1427e4431f0bf31bd005c20ae31807b15646e28d6b281ca"
+  },
+  "PHX": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP T3 Escape 逐館限制，不推定 T4 亦適用；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/phoenix-sky-harbor-international/phx6-escape-lounges",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PHX6"
+    ],
+    "hash": "b7b65baa0699cbf782ce77cbd29181dee2b049593be01f91d19330dab7d4dc95"
+  },
+  "SLC": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP機場目錄僅非貴賓室體驗，保留獨立Amex館；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/salt-lake-city-international"
+    ],
+    "hash": "82635612ea20ccc63022f5898785f004d9d01136d6d950b53808c5705e4a81b8"
+  },
+  "LAS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP T1/T3 逐館時間更新，T3 16–22限流；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/harry-reid-international/las3-the-club-las",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LAS3",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/harry-reid-international/las4-the-club-las",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LAS4"
+    ],
+    "hash": "332adce8220943d7d0de49e51e50f139e43587dd371e574c75e35a8c38298230"
+  },
+  "CLT": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP The Club 14–18:30 容量限制補充；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/charlotte-douglas-international/clt5-the-club-clt",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=CLT5"
+    ],
+    "hash": "d22af9f0a53aa6a1e444e7bb9b443311b8fb3a6bdb97233a8612d3f56c6e51d9"
+  },
+  "YVR": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP SkyTeam國際線補館、PPL國際與赴美時間校訂，其他計畫待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/canada/vancouver-international/yvr7-plaza-premium-lounge-international-departures",
+      "https://www.prioritypass.com/en-GB/lounges/canada/vancouver-international/yvr9-plaza-premium-lounge-domestic-departures",
+      "https://www.prioritypass.com/en-GB/lounges/canada/vancouver-international/yvr11-plaza-premium-lounge-domestic-departures",
+      "https://www.prioritypass.com/en-GB/lounges/canada/vancouver-international/yvr10-plaza-premium-lounge-usa-departures",
+      "https://www.prioritypass.com/en-GB/lounges/canada/vancouver-international/yvr12-skyteam-lounge-international-departures"
+    ],
+    "hash": "8928d118ca460fc9cf831c36a2c6dc6a86da4832b02ce1801b83c1c06cfdde3d"
+  },
+  "YYZ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP KLM Crown T3 非美國國際線補館及各日時間；T1國際線不推定，其他卡別待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/canada/toronto-pearson-international/yyz5-plaza-premium-lounge-international-departures",
+      "https://www.prioritypass.com/en-GB/lounges/canada/toronto-pearson-international/yyz3-plaza-premium-lounge-domestic-departures",
+      "https://www.prioritypass.com/en-GB/lounges/canada/toronto-pearson-international/yyz2-plaza-premium-lounge-usa-transborder",
+      "https://www.prioritypass.com/en-GB/lounges/canada/toronto-pearson-international/yyz4-plaza-premium-lounge-domestic-departures",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/canada/toronto-pearson-international/yyz6-plaza-premium-lounge-usa-departures",
+      "https://www.prioritypass.com/en-GB/lounges/canada/toronto-pearson-international/tor-klm-crown-lounge"
+    ],
+    "hash": "a984cc9e203e3e75989e47dea0e73479284f0cb1b686913252d6d352d638dd3c"
+  },
+  "YUL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Aspire國內補館、AF/KLM優先與15:30–18:30禁入；Aspire國際館有舊單館頁但現行目錄未列，待交叉查證。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/canada/montreal-trudeau-international/yul8-air-france-lounge-montreal",
+      "https://www.prioritypass.com/en-GB/lounges/canada/montreal-trudeau-international/yul9-aspire-domestic-lounge-yul"
+    ],
+    "hash": "13a956e7370a69b18a73b098f4b333a84fd6af128f8123e2faaf623092f47007"
+  },
+  "YYC": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Aspire D/E及WestJet B區跨區動線核對；其他卡別待查。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/canada/calgary-international/yyc7-aspire-lounge-domestic",
+      "https://www.prioritypass.com/en-GB/lounges/canada/calgary-international/yyc6-elevation-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/canada/calgary-international/yyc4-aspire-lounge-international-departures",
+      "https://www.prioritypass.com/en-GB/lounges/canada/calgary-international/yyc3-aspire-lounge-transborder-departures"
+    ],
+    "hash": "6965e3bd721d7a301fc601e9bc7f059c51107138d05a741fc94a67b1ab0b0bbf"
+  },
+  "MEX": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP新增5間，Gate/Hidden Gate mandatory US$11；MC確定3間同館，其他卡別及額外收費需補核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/mexico/mexico-city-international/mex14-the-lounge-mexico-by-global-lounge-network",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MEX14",
+      "https://www.prioritypass.com/en-GB/lounges/mexico/mexico-city-international/mex13-the-grand-lounge-elite",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MEX13",
+      "https://www.prioritypass.com/en-GB/lounges/mexico/mexico-city-international/mex22-viport-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MEX22",
+      "https://www.prioritypass.com/en-GB/lounges/mexico/mexico-city-international/mex45-the-harmony-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MEX45",
+      "https://www.prioritypass.com/en-GB/lounges/mexico/mexico-city-international/mex21-viport-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=mex21",
+      "https://www.prioritypass.com/en-GB/lounges/mexico/mexico-city-international/mex15-lounge-19",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MEX15",
+      "https://www.prioritypass.com/en-GB/lounges/mexico/mexico-city-international/mex18-terraza-by-the-grand-lounge-elite",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MEX18",
+      "https://www.prioritypass.com/en-GB/lounges/mexico/mexico-city-international/mex46-the-gate-priority-club-additional-fee-applies",
+      "https://www.prioritypass.com/en-GB/lounges/mexico/mexico-city-international/mex47-the-hidden-gate"
+    ],
+    "hash": "da4e77bc7bedb581262383e97f6652d35987fd8963c8acc217632b0c1c05f20e"
+  },
+  "MTY": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三個OMA A/B/C逐館對照，三杯酒精飲品、未滿5歲免費；其他卡別待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/mexico/general-mariano-escobedo-international/mty8-oma-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MTY8",
+      "https://www.prioritypass.com/en-GB/lounges/mexico/general-mariano-escobedo-international/mty10-oma-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MTY10",
+      "https://www.prioritypass.com/en-GB/lounges/mexico/general-mariano-escobedo-international/mty9-oma-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MTY9"
+    ],
+    "hash": "8d8d717efcfec0fd79ed84e3fc9b5b9b3a25014219f249599aff566ad86e1050"
+  },
+  "TIJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP唯一現行VIP Lounge，手提行李專屬安檢；其餘計畫待確認。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/mexico/tijuana-international/tij2-vip-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=TIJ2"
+    ],
+    "hash": "9798b776e9d92989d27f0654e519f10ea27dbe241fc9a8a2a2d3e67a9da48a0e"
+  },
+  "PTY": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP補T1安檢前 Royal Saloon，3/4小時同頁不一致；MC列4小時；Copa Club保持較保守一人規則。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/panama/tocumen-international/pty3-copa-club",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PTY3",
+      "https://www.prioritypass.com/en-GB/lounges/panama/tocumen-international/pty4-the-lounge-panama-by-global-lounge-network",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PTY4",
+      "https://www.prioritypass.com/en-GB/lounges/panama/tocumen-international/pty5-copa-club",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PTY5",
+      "https://www.prioritypass.com/en-GB/lounges/panama/tocumen-international/pty6-the-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=PTY6",
+      "https://www.prioritypass.com/en-GB/lounges/panama/tocumen-international/pan-tocumen-royal-saloon",
+      "https://airport.mastercard.com/lounge-finder/lounge?loungecode=PAN"
+    ],
+    "hash": "7c0314e394a0d49938c441fb27e89c330f78a050a14ce81864b90b12acfe3565"
+  },
+  "GUA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP兩館逐館核查，Copa 21歲酒類、只供點心；其他卡別待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/guatemala/la-aurora-international/gua2-casa-del-ron-aeropuerto",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GUA2",
+      "https://www.prioritypass.com/en-GB/lounges/guatemala/la-aurora-international/gua4-copa-club",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GUA4"
+    ],
+    "hash": "c8811faf4542d0c8a3f6bcd94cb30f203af8bece1b448d5c2e7698a9ee064bd1"
+  },
+  "SAL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三館逐館核實，DP Avianca 2027/1/1至6月整修暫停；其他計畫待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/el-salvador/el-salvador-international/sal1-aeroconnections-vip-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAL1",
+      "https://www.prioritypass.com/en-GB/lounges/el-salvador/el-salvador-international/sal2-aeroconnections-vip-lounge-2",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAL2",
+      "https://www.prioritypass.com/en-GB/lounges/el-salvador/el-salvador-international/sal3-casa-del-ron-aeropuerto",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAL3",
+      "https://www.dragonpass.com/explore/lounge/A10505/N02737"
+    ],
+    "hash": "51f86069bd6231ea0af712486eaacc092259f25db18e3806acd899c6cef76e19"
+  },
+  "SJO": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP兩館不同，Santamaria不接受直接支付卡作入場憑證，最多2位；其他方案待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/costa-rica/juan-santamaria-international/sjo4-vip-santamaria",
+      "https://www.prioritypass.com/en-GB/lounges/costa-rica/juan-santamaria-international/sjo5-vip-lounge-costa-rica"
+    ],
+    "hash": "35ddd580ffd5791bb1cb865a3d3561063b56d79f9ad19ef0d4e40c0ec53e7cf2"
+  },
+  "LIR": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Pura確認3小時、未滿10歲免費；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/costa-rica/daniel-oduber-quiros-international/lir3-pura-lounge"
+    ],
+    "hash": "cd6e872778eca2fe8c79c7e43afd338b2e42b1e6c900d49245251342cde01880"
+  },
+  "SAP": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP新增1樓國內館，MC公告搬遷暫時閉館，列異動；3樓不受同館推論，待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/honduras/ramon-villeda-morales-international/sap2-salas-internacionales-vip-club",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAP2",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SAP",
+      "https://www.prioritypass.com/en-GB/lounges/honduras/ramon-villeda-morales-international/sap-salas-internacionales-vip-club-first-floor"
+    ],
+    "hash": "c204ab4a6ea2e661e0f1d9dd81bce3de23fef1eac35383ce75bab765564e7908"
+  },
+  "SJU": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP A/B/C 三館現行目錄及館頁，維持各館航廈；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/puerto-rico/luis-munoz-marin-international/sju5-the-lounge-san-juan-at-terminal-a",
+      "https://www.prioritypass.com/en-GB/lounges/puerto-rico/luis-munoz-marin-international/sju6-the-lounge-san-juan-at-terminal-b",
+      "https://www.prioritypass.com/en-GB/lounges/puerto-rico/luis-munoz-marin-international/sju4-the-lounge-san-juan-at-terminal-c"
+    ],
+    "hash": "469558f990b8473252626afd1548c66f4cbdb5b72b2e0a095da9371c40ad0259"
+  },
+  "PUJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三館、DP A16新增、A5/6成人限定；DP其他館待個別頁比對。",
+    "sources": [
+      "https://www.dragonpass.com/explore/lounge/A10501/N00907",
+      "https://www.prioritypass.com/en-GB/lounges/dominican-republic/punta-cana-international/puj1-vip-lounge-punta-cana-departures",
+      "https://www.dragonpass.com/explore/lounge/A10501/N13790",
+      "https://www.prioritypass.com/en-GB/lounges/dominican-republic/punta-cana-international/puj2-vip-lounge-departures",
+      "https://www.prioritypass.com/en-GB/lounges/dominican-republic/punta-cana-international/puj3-vip-lounge-punta-cana-departures"
+    ],
+    "hash": "2ba94a15b6719d148e9df506a16bdea2f06df9978200843d8d47f728bd8e2544"
+  },
+  "SDQ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Copa Club限Copa或星空聯盟共掛、酒類21歲以上；其他方案待補。",
+    "sources": [
+      "https://www.prioritypass.com/es-LA/lounges/dominican-republic/las-americas-international/sdq3-sala-caribe",
+      "https://www.prioritypass.com/en-GB/lounges/dominican-republic/las-americas-international/sdq4-copa-club"
+    ],
+    "hash": "80ecba44ef05d7636c300b39596c504ebb6c330c9c64a626a45490c9ad7abf6f"
+  },
+  "MBJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP出境06–22、抵達06–20；營運商時段及接機服務不同，保留方案別；其他計畫待補。",
+    "sources": [
+      "https://www.vipattractions.com/faqs/",
+      "https://www.prioritypass.com/en-GB/lounges/jamaica/sangster-international/mbj-club-mobay",
+      "https://www.prioritypass.com/en-GB/lounges/jamaica/sangster-international/mbj2-club-mobay-arrivals-lounge"
+    ],
+    "hash": "eaa008ffefba466ec32a748e1511df5b7a5a95bcb4bf116b0ed0eaab034236fd"
+  },
+  "KIN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP出境館與營運商開館時段不同；入境館有舊PP頁但館方現行說明僅Meet & Greet，未新增一般權益。",
+    "sources": [
+      "https://www.vipattractions.com/faqs/",
+      "https://www.vipattractions.com/club-kingston-vip-arrival-lounge-service/",
+      "https://www.prioritypass.com/en-GB/lounges/jamaica/norman-manley-international/kin1-club-kingston-arrivals",
+      "https://www.prioritypass.com/en-GB/lounges/jamaica/norman-manley-international/kin-club-kingston"
+    ],
+    "hash": "cbd74003141d75c60554d55de88eb52f8d538662ee4d613ad7248f5c29bdd209"
+  },
+  "NAS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP國內/國際與赴美預清關館分開，未確認MC同館不新增。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/bahamas/lynden-pindling-international/nas2-the-lignum-club-at-lpia",
+      "https://www.prioritypass.com/en-GB/lounges/bahamas/lynden-pindling-international/nas4-the-lounge-nassau"
+    ],
+    "hash": "8fdf064c69311b05402842f3284f3468ded555e11877db94082e1669d43239fd"
+  },
+  "AUA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP兩館不同；2號門週六只接赴美，8號門每日赴美限定，未滿12歲拒入。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/aruba/queen-beatrix-international/aua-international-vip-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/aruba/queen-beatrix-international/aua1-international-vip-lounge"
+    ],
+    "hash": "7dbf9eaed1ec069126e7b8c7e460b606f1a5b8a3eab499fadb9cdac8c2099433"
+  },
+  "CUR": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三小時、未滿3歲免費、酒類2杯且18歲以上；其他計畫待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/curacao/curacao-hato-international/cur-vip-lounge"
+    ],
+    "hash": "1510d278b9a3b62866226c1691c5d311fa57557cf544e55676ea34f8b76ee44b"
+  },
+  "BGI": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP館頁11:30–20:30 與MC時段區分；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/barbados/grantley-adams-international/bgi-airlines-executive-lounge"
+    ],
+    "hash": "70525bf28137c115e180108c984d81f7efad6e72c514457d9238af264f93af6d"
+  },
+  "POS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP週六至19:00，其餘23:30，三小時與未滿2歲免費，其他計畫待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/trinidad-and-tobago/piarco-international/tri-v-i-p-flyers-club"
+    ],
+    "hash": "cf40bf36c8cd6420f124b9eeff9f6b9ac68559d1576222e24d703b91b850909c"
+  },
+  "BOG": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP五間館別與DP Avianca兩館確認；新DP目錄未列El Dorado及LATAM，保留舊直接來源並列待補，不推斷兩館永久退出。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/colombia/el-dorado-international/bog9-el-dorado-lounge-international-departures",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/el-dorado-international/bog10-copa-club-international-departures",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/el-dorado-international/bog11-the-lounge-bogota-domestic-departures-concourse-d",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/el-dorado-international/bog15-zeppelin-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/el-dorado-international/bog14-harmony-lounge-bogota",
+      "https://www.dragonpass.com/explore/airport/A10874",
+      "https://www.dragonpass.com/explore/lounge/A10874/N02730",
+      "https://www.dragonpass.com/explore/lounge/A10874/N02731"
+    ],
+    "hash": "f8f347c86859b11dc5bba0eff6dec77dd5131aced8c6da77e004e5a17f444802"
+  },
+  "BAQ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三間，Las Americas明確額外US$10、國內線限定；MC及其他計畫待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/colombia/ernesto-cortissoz-international/baq2-cumbia-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/ernesto-cortissoz-international/baq3-macondo-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/ernesto-cortissoz-international/baq4-sala-vip-lounge-las-americas"
+    ],
+    "hash": "3fa897df4a04686f8ed719984bb177ada86d68eb29004ef86092997e01747f29"
+  },
+  "BGA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP兩館差別：Harmony未滿12歲拒入、The Lounge可帶一名未滿12歲免費；DP其他資料待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/colombia/palonegro-international/bga1-the-lounge-bucaramanga",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/palonegro-international/bga2-harmony-lounge-bucaramanga"
+    ],
+    "hash": "9ef007b911aa53dc195928b4e93af705f95ec0670c4d5b36c147f27da8059fb7"
+  },
+  "MDE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP出發區四館校核，DP 新增Avianca一般國內館，限定合格航司而非Diamond；其餘待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/colombia/jose-maria-cordova-international/mde1-the-lounge-medellin-nacional",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/jose-maria-cordova-international/mde5-harmony-lounge-nacional",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/jose-maria-cordova-international/mde2-the-lounge-medellin-international",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/jose-maria-cordova-international/mde3-harmony-lounge-internacional",
+      "https://www.avianca.com/en/avianca-experience/at-the-airport/vip-lounges",
+      "https://www.dragonpass.com/explore/lounge/A22978/N02735"
+    ],
+    "hash": "fcdb146fe8cb066d3516b6df9585531c6b4d313f640df4a55021c62734c336d3"
+  },
+  "CTG": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Heroica國內兒童拒入週日休館，國際未滿7歲免費；MC仍分列、其他待補。",
+    "sources": [
+      "https://www.avianca.com/es/experiencia-avianca/en-el-aeropuerto/salas-vip",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/cartagena-rafael-nunez/ctg1-avianca-sala-vip",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/cartagena-rafael-nunez/ctg4-heroica-vip-lounge-ctg-intl",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/cartagena-rafael-nunez/ctg5-heroica-vip-lounge-ctg-domestic"
+    ],
+    "hash": "2e54e2c3236ab25f4ca4ee9e3e90bde07e10dea15fd9dfee82503902339a4c8c"
+  },
+  "CLO": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP四館，Las Americas現行目錄02–22與舊館頁24h不同，PP單獨列時間；MC及其他待補。",
+    "sources": [
+      "https://www.avianca.com/es/experiencia-avianca/en-el-aeropuerto/salas-vip",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/cali-a-bonilla-aragon-intl/clo1-avianca-sala-vip",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/cali-a-bonilla-aragon-intl",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/colombia/cali-a-bonilla-aragon-intl/clo4-sala-vip-lounge-las-americas",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/cali-a-bonilla-aragon-intl/clo5-elite-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/colombia/cali-a-bonilla-aragon-intl/clo6-elite-air-lounge"
+    ],
+    "hash": "a7b05b6d019f67334fbc836f73444393b1a2a3be00d6ef6ab5bd30e609b02124"
+  },
+  "UIO": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP國內國際及安檢外Layover三館；DP兩館機場頁核對，細則待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/ecuador/mariscal-sucre-international/uio-sala-vip-internacional",
+      "https://www.dragonpass.com/explore/airport/A10504",
+      "https://www.prioritypass.com/en-GB/lounges/ecuador/mariscal-sucre-international/uio1-sala-vip-domestica",
+      "https://www.prioritypass.com/en-GB/lounges/ecuador/mariscal-sucre-international/uio2-layover-stay"
+    ],
+    "hash": "5f21fc9266b44b746b164588536d2c982eb8148432e7f7012f6030c1252716e1"
+  },
+  "GYE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP兩館出發區確認，其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/ecuador/jose-joaquin-de-olmedo-international/gye-aeropuertos-vip-club",
+      "https://www.avianca.com/es/experiencia-avianca/en-el-aeropuerto/salas-vip",
+      "https://www.prioritypass.com/en-GB/lounges/ecuador/jose-joaquin-de-olmedo-international/gye2-aeropuertos-vip-club"
+    ],
+    "hash": "bfd2fcba9ab2475ed370c30f1da8e2da82e5a65b0c0b97b6712483643fc0917b"
+  },
+  "LIM": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三館，D區09–翌01及三小時限制，11月底維修已過，非貴賓室不算館；其他待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/peru/jorge-chavez-international/lim11-the-club-lim",
+      "https://www.prioritypass.com/en-GB/lounges/peru/jorge-chavez-international/lim18-the-club-lim-2",
+      "https://www.prioritypass.com/en-GB/lounges/peru/jorge-chavez-international/lim16-the-club-at-lim-domestic"
+    ],
+    "hash": "73f867dd31edb67d99c259329a5494b9c1358c06482c863bb5fdd3bc13782ced"
+  },
+  "CUZ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Hanaq最多三小時，一杯酒精飲品，其他待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/peru/cusco-ava-international/cuz2-hanaq-vip-lounge-cusco"
+    ],
+    "hash": "8de88858b08bd3add11344f42662dff43234229eb4eed6f39dbe3648b3d2c74d"
+  },
+  "SCL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP四館、SkyTeam合格航班限制；MC待查與其他卡別待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/chile/arturo-merino-benitez-international/scl8-skyteam-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/chile/arturo-merino-benitez-international/scl11-salones-vip-pacific-club",
+      "https://www.prioritypass.com/en-GB/lounges/chile/arturo-merino-benitez-international/san2-salones-vip-pacific-club",
+      "https://www.prioritypass.com/en-GB/lounges/chile/arturo-merino-benitez-international/san4-the-lounge"
+    ],
+    "hash": "1cfd3a762c1f4a139a17a2bcbb464a45390a17bdc3aea533a9f7059139106887"
+  },
+  "EZE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三館核對，Star Alliance排隊及同行限制，DP、Amex等需續查。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/argentina/ministro-pistarini-international/eze3-star-alliance-lounge-buenos-aires",
+      "https://www.prioritypass.com/en-GB/lounges/argentina/ministro-pistarini-international/eze6-ezeiza-lounge",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/argentina/ministro-pistarini-international/eze11-ezeiza-lounge-cabotaje"
+    ],
+    "hash": "be13f0ab393e1d3a3c68182b3b9169151335015dd93223d1cd492da7a0f44c36"
+  },
+  "AEP": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP AMAE國內館確認，其他卡別待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/argentina/jorge-newbery-airpark/aep2-amae-lounge-aeroparque"
+    ],
+    "hash": "8e8864fc17964900028768752b5e20b2878aee0077b285470bc4aee67f958116"
+  },
+  "MVD": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP仍公告整修替代館7/8門對面，其他方案待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/uruguay/carrasco-gral-cesareo-l-berisso-international/mvd2-aeropuertos-vip-club-partidas"
+    ],
+    "hash": "56316ba5996ef39b4a57cece3fe084c6f12c6f74c4bb77c5032e0109792c8dc5"
+  },
+  "ASU": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP VIP Gold 24h，三小時未滿6歲免費，待查其他卡別。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/paraguay/silvio-pettirossi-international/asu1-vip-gold"
+    ],
+    "hash": "1e6df7ec80f502a75c67f4cefb850b8b37e6804520226ce569e67c2369e6052e"
+  },
+  "VVI": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三館，國際/國內劃分，其他計畫待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/bolivia/viru-viru-international/vvi1-vip-lounge-santa-cruz-de-la-sierra",
+      "https://www.prioritypass.com/en-GB/lounges/bolivia/viru-viru-international/vvi2-the-lounge-vip",
+      "https://www.prioritypass.com/en-GB/lounges/bolivia/viru-viru-international/vvi3-the-lounge-vip"
+    ],
+    "hash": "d8f94254f7e3e0b4191b618068a838cd41f2ddbc04d92194da3080128441be44"
+  },
+  "GRU": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP七間含新補Urban Cowork安檢前、W West整修；DP LATAM 15–22:30禁入，其他卡別待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/brazil/sao-paulo-guarulhos-governador-andre-franco-montoro-international/gru28-w-premium-lounge-the-pier",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/sao-paulo-guarulhos-governador-andre-franco-montoro-international/gru21-w-lounge-guarulhos",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/sao-paulo-guarulhos-governador-andre-franco-montoro-international/gru23-urban-cowork-airport-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/sao-paulo-guarulhos-governador-andre-franco-montoro-international/gru24-w-premium-lounge-the-west",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/sao-paulo-guarulhos-governador-andre-franco-montoro-international/gru26-the-lounge-sao-paulo-international",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/sao-paulo-guarulhos-governador-andre-franco-montoro-international/gru27-the-lounge-sao-paulo-domestic",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/sao-paulo-guarulhos-governador-andre-franco-montoro-international/gru30-advantage-vip-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10199/N02654"
+    ],
+    "hash": "cea6526173cfe698ada448fc9295369b2cba8cce790968e13e6fa909c4c99ee4"
+  },
+  "GIG": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP GOL 國內國際只限GOL/夥伴，PPL安檢前及國內館；其他方案待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/brazil/rio-de-janeiro-galeao-international/gig2-lounge-gol-smiles-international",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/rio-de-janeiro-galeao-international/gig9-lounge-gol-smiles-domestic",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/rio-de-janeiro-galeao-international/gig16-flybondi-by-global-lounge-network",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/rio-de-janeiro-galeao-international/gig7-plaza-premium-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/rio-de-janeiro-galeao-international/gig8-plaza-premium-lounge"
+    ],
+    "hash": "164ff3cd785771acafb4654b1dbb6222229a4824fa77c7dc42000f48e9744dd6"
+  },
+  "BSB": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP四館，國內主館備品另費，2026/10/31廁所工程公告已過期；其他方案待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/brazil/brasilia-international-presidente-j-kubitschek-intl/bsb-aeroportos-vip-club",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/brasilia-international-presidente-j-kubitschek-intl/bsb1-aeroportos-vip-club",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/brasilia-international-presidente-j-kubitschek-intl/bsb2-vip-express-club-pier-sul",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/brasilia-international-presidente-j-kubitschek-intl/bsb3-vip-express-club-pier-norte"
+    ],
+    "hash": "479e476a3742df8e696d3dea11993139fb7babf4df0a875488dcb4d2aeef244a"
+  },
+  "VCP": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三個實體館，Advantage另有04–22快速通道入口不重複計館，其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/brazil/viracopos-campinas-international/vcp3-ambaar-club",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/viracopos-campinas-international/vcp8-the-lounge-viracopos",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/viracopos-campinas-international/vcp12f-advantage-vip-lounge-combo",
+      "https://www.prioritypass.com/en-GB/lounges/brazil/viracopos-campinas-international/vcp12-advantage-vip-lounge-regular-entrance"
+    ],
+    "hash": "ffc310e5fd237bc4857842c55f9c9481f6199152c97ef392a914c6a42efac378"
+  },
+  "CAI": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP8館、DP現行9館目錄新列3F，已補權益；3S Saudi 航班限制仍在；其他同名DP館需逐館比對及Amex條款補核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/egypt/cairo-international/cai-cac-lounge-by-plaza-premium-lounge-and-eas",
+      "https://www.prioritypass.com/en-GB/lounges/egypt/cairo-international/cai4-cac-lounge-by-plaza-premium-lounge-and-eas",
+      "https://www.prioritypass.com/en-GB/lounges/egypt/cairo-international/cai5-cac-lounge-by-plaza-premium-lounge-and-eas",
+      "https://www.prioritypass.com/en-GB/lounges/egypt/cairo-international/cai23-cac-lounge-by-plaza-premium-lounge-and-eas-t3-lounge-new",
+      "https://www.dragonpass.com/explore/airport/A10431",
+      "https://www.dragonpass.com/explore/lounge/A10431/N03684",
+      "https://www.prioritypass.com/en-GB/lounges/egypt/cairo-international/cai24-cac-lounge-by-plaza-premium-lounge-and-eas",
+      "https://www.prioritypass.com/en-GB/lounges/egypt/cairo-international/cai7-ahlein-premium-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/egypt/cairo-international/cai21-ahlein-emerald-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/egypt/cairo-international/cai19-ahlein-lounge"
+    ],
+    "hash": "87a5d159d03c51a06f64bd6f2046b89738dfd5b78ba8f22f6ae620b6b5cdd6e2"
+  },
+  "JNB": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP6館，Bidvest營運商與卡方案時段區分；國內2h、國際4h及提早費用需按方案。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/o-r-tambo-international/joh-bidvest-premier-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/o-r-tambo-international/jnb7-aspire-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/o-r-tambo-international/jnb3-shongololo-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/o-r-tambo-international/jnb5-mashonzha-lounge",
+      "https://www.bidvestlounge.co.za/commercial-sky-lounge-or-tambo-domestic/",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/o-r-tambo-international/jnb-ort-sky-lounge",
+      "https://www.bidvestlounge.co.za/commercial-lounge-or-tambo-domestic/",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/o-r-tambo-international/jnb4-bidvest-premier-lounge"
+    ],
+    "hash": "32e94813f2f446e945994fafa910e153e80b9d6e215deb27eb846d142ebc8900"
+  },
+  "CPT": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三館及營運商Premier 1/2和國內館交叉核對，方案時段分開；其他待補。",
+    "sources": [
+      "https://www.bidvestlounge.co.za/commercial-lounge-cape-town-international-premier-1/",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/cape-town-international/cpt1-cpt-premier-lounge",
+      "https://www.bidvestlounge.co.za/commercial-lounge-cape-town-international-premier-2/",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/cape-town-international/cpt4-bidvest-premier-lounge",
+      "https://www.bidvestlounge.co.za/commercial-lounge-cape-town-domestic/",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/cape-town-international/cpt-bidvest-premier-lounge"
+    ],
+    "hash": "b719b31b00f0b95d6eba59bbd9e560ffb1539df9bb6509689494a8a259a42998"
+  },
+  "DUR": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP兩館，國內營運商時間與PP不同；其他方案待補。",
+    "sources": [
+      "https://www.bidvestlounge.co.za/commercial-lounge-king-shaka-durban/",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/king-shaka-international/dur-bidvest-premier-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/king-shaka-international/dur1-umphafa-lounge"
+    ],
+    "hash": "22ddf7f7f6a2b5c1266b3802d6a0510d7574ce719b52a4e3e4e1ef85a226910d"
+  },
+  "PLZ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Bidvest單館各日時段、2小時與10點酒類確認；其他待補。",
+    "sources": [
+      "https://www.bidvestlounge.co.za/faqs/",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/port-elizabeth/plz-bidvest-premier-lounge"
+    ],
+    "hash": "1791bc13938dd9b33f9465c16e202a040b0752794e1ea000dd6e7c532ca23106"
+  },
+  "GRJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Bidvest單館、2小時及超時費，其他計畫待補。",
+    "sources": [
+      "https://www.bidvestlounge.co.za/faqs/",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/george/grj-bidvest-premier-lounge"
+    ],
+    "hash": "5d843c4ebfffd21b8c792d3d9f4415b5bc6d80aca9f6b07d5cd5f76d5a6d450b"
+  },
+  "ELS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Bidvest單館08–18、2小時及10點酒類，其他計畫待補。",
+    "sources": [
+      "https://www.bidvestlounge.co.za/faqs/",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/east-london/els-bidvest-premier-lounge"
+    ],
+    "hash": "331557480b34fe0008614a627b30bec7cbdb069d78868927cbbdbc0a9c71b140"
+  },
+  "HLA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP週一至三14:30、週四五20:00、週末19:00閉館，營運商時間不同，其他待補。",
+    "sources": [
+      "https://www.bidvestlounge.co.za/commercial-lounge-lanseria-domestic/",
+      "https://www.bidvestlounge.co.za/faqs/",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/lanseria-international/hla-bidvest-premier-lounge"
+    ],
+    "hash": "742efeb18192889c081da786b0e61320250e159bdf6cd3cc42fa5da4a51ec0b5"
+  },
+  "BFN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP單館07–19、營運商一般時間另列，其他待補。",
+    "sources": [
+      "https://www.bidvestlounge.co.za/commercial-lounge-bram-fischer-international/",
+      "https://www.bidvestlounge.co.za/faqs/",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/bloemfontein/bfn-bidvest-premier-lounge"
+    ],
+    "hash": "a24e80702c56115d6773b11766943953a1b6104c497532720e0e2c39b844074c"
+  },
+  "SSH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三館，T1與T2管制及公共區分開，其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/es-LA/lounges/egypt/sharm-el-sheikh-international/ssh-pearl-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/egypt/sharm-el-sheikh-international/ssh1-pearl-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/egypt/sharm-el-sheikh-international/ssh2-pearl-lounge"
+    ],
+    "hash": "5f934fa345eae156fa4c5ecd521f26ec681e31e3b66853a22b1213aa534ff9c3"
+  },
+  "HRG": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三館，30號門俄羅斯包機、36號門兒童免費未明確，T2出境前；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/egypt/hurghada-international/hrg1-pearl-lounge",
+      "https://www.prioritypass.com/it-IT/lounges/egypt/hurghada-international/hrg3-pearl-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/egypt/hurghada-international/hrg2-pearl-lounge"
+    ],
+    "hash": "76db455af10a0c672e635597d493fc6f672c2c600f57e568b3008adc69438b93"
+  },
+  "HBE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP T1/T2兩館，國際出發限定、3小時未滿2歲免費；其他待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/egypt/borg-el-arab-international/hbe-pearl-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/egypt/borg-el-arab-international/hbe1-pearl-lounge"
+    ],
+    "hash": "96104e02b3ff9959740df8e552fda8d02393ab08fe8cff9d3af5b0673afdf616"
+  },
+  "LXR": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP國內/國際兩館，國內館PP未滿2歲准入但未明示免費，其他方案待核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/egypt/luxor-international/lxr-pearl-lounge-lxr-int",
+      "https://www.prioritypass.com/en-GB/lounges/egypt/luxor-international/lxr1-pearl-lounge-lxr-dom"
+    ],
+    "hash": "e7e170a8f33a811a798dd193d122b301eba9bbce20b55810e67dadc817adbd33"
+  },
+  "CMN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP及DP T1/T2分館，DP T1登機前三小時，未滿3歲免費；其他卡別待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/morocco/casablanca-mohammed-v-intl/cmn8-casablanca-aspire-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10471/N13258",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/morocco/casablanca-mohammed-v-intl/cmn7-aspire-executive-lounge-casablanca",
+      "https://www.dragonpass.com/explore/lounge/A10471/N13256"
+    ],
+    "hash": "76ed7f25b5ee391a5c0aeb90d01ab10ea9d9e33d60923f32b52b122891dd1924"
+  },
+  "RAK": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP A3國際館24h，DP對應A3館05–23，方案時段分列；其餘細則待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/morocco/marrakesh-menara/rak4-aspire-lounge-marrakech",
+      "https://www.dragonpass.com/explore/lounge/A10473/N14377"
+    ],
+    "hash": "d43c11af43d8d22ee4d881b32aba0ea4a587d5fd80a66bbf14d02be78ad7ee38"
+  },
+  "TNG": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP 05–23、起飛前3h入場但最多2h；DP 07–23、未滿3歲免費，其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/morocco/tangier-ibn-battouta/tng2-tangier-aspire-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10475/N13312"
+    ],
+    "hash": "9c1d71b47cc8a06d95572005e6d66aa1d9be0fb9b884e7efecff33eae63a0284"
+  },
+  "AGA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP07–22/未滿2歲免費，DP07–23/未滿3歲免費，其他待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/morocco/agadir-al-massira/aga3-agadir-aspire-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10470/N13318"
+    ],
+    "hash": "ed22f3638ab2172dda043dac655169dfd7c5a9c73c7183405131b7af38025d50"
+  },
+  "FEZ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP07–20，DP06–23，同館A1、未滿3歲免費，其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/morocco/fes-saiss/fez4-aspire-executive-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10472/N13446"
+    ],
+    "hash": "d5a6c374565021f619226b02388ed8c425b0741f3cd9e0bc960023b1dce42811"
+  },
+  "TUN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP入場前三小時且最多4小時、未滿2歲免費；DP未滿3歲免費，不混用其他計畫。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/tunisia/tunis-carthage-international/tun2-privilege-lounge-tunis",
+      "https://www.dragonpass.com/explore/lounge/A10380/N05022"
+    ],
+    "hash": "3e4a3f05156405093c6ef84d0e34bef8607045cc55909a91f96bad1bdc1eb912"
+  },
+  "PHL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "台灣Amex及新聞稿確認10/16/2026擴建、目標2027年底前；PP目前只列非館體驗，其他卡別仍待補。",
+    "sources": [
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/PHL/The-Centurion-Lounge-Terminal-A-Ovest-BAUofPQyQa/",
+      "https://www.americanexpress.com/en-us/newsroom/travel-dining-experiences/centurion-lounge-expansion-newark-london/",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/philadelphia-international"
+    ],
+    "hash": "9398624bb92bf7359ded77c6cb794d09e975d7823b44fae52418a8f352bb2c26"
+  },
+  "EWR": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "Amex公告2027年T A新館籌備，PP現行僅休息艙／SPA；不列成開館，其他卡別待補。",
+    "sources": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/EWR/The-Centurion-Lounge-Coming-Soon-Terminal-A-mZHEN5cwFZ/",
+      "https://www.americanexpress.com/en-us/newsroom/travel-dining-experiences/centurion-lounge-expansion-newark-london/",
+      "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/newark-liberty-international"
+    ],
+    "hash": "dc03d67b8804fc6f9aaa874c41cffe0348de9769a9490747270e4193ba671108"
+  },
+  "NBO": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP五館、DP九館；新增Simba 1A及Mara/Mount Kenya/PPL 1C；館方1C、PP總目錄1D標示不同，以Gate4及館方為主；其他卡別待補。",
+    "sources": [
+      "https://www.prioritypass.com/es-LA/lounges/kenya/jomo-kenyatta-international/nbo-mara-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=NBO",
+      "https://www.dragonpass.com/explore/lounge/A10824/N01251",
+      "https://www.prioritypass.com/en-GB/lounges/kenya/jomo-kenyatta-international/nbo1-mount-kenya-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=NBO1",
+      "https://www.dragonpass.com/explore/lounge/A10824/N01250",
+      "https://www.prioritypass.com/en-GB/lounges/kenya/jomo-kenyatta-international/nbo2-turkish-airlines-star-alliance-lounge",
+      "https://airport.mastercard.com/lounge-finder/lounge?loungecode=NBO2",
+      "https://www.prioritypass.com/en-GB/lounges/kenya/jomo-kenyatta-international/nbo3-aspire-nairobi",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=NBO3",
+      "https://www.plazapremiumlounge.com/en-uk/find/india-middle-east-south-africa/kenya/nairobi/jomo-kenyatta-international-airport/plaza-premium-lounge-nairobi",
+      "https://www.plazapremiumlounge.com/en-uk/find/india-middle-east-south-africa/kenya/nairobi/jomo-kenyatta-international-airport",
+      "https://www.plazapremiumlounge.com/en-uk/americanexpress",
+      "https://www.prioritypass.com/en-GB/lounges/kenya/jomo-kenyatta-international/nbo5-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=NBO5",
+      "https://www.dragonpass.com/explore/lounge/A10824/N04291",
+      "https://www.dragonpass.com/explore/lounge/A10824/N04736",
+      "https://www.dragonpass.com/explore/lounge/A10824/N04738",
+      "https://www.dragonpass.com/explore/lounge/A10824/N04739",
+      "https://www.dragonpass.com/explore/lounge/A10824/N04737"
+    ],
+    "hash": "17a998c7d209e45eeb45518c0db94261b3a83523ae82d3ca12ca69b7eba3831a"
+  },
+  "MBA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP四館目錄但Safari VIP仍由MC確認維修、Comfort替代，保留暫停公告，不重複算Bosphorus；其他待補。",
+    "sources": [
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MBA1",
+      "https://www.prioritypass.com/en-GB/lounges/kenya/moi-international/mba-safari-comfort-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MBA",
+      "https://www.prioritypass.com/en-GB/lounges/kenya/moi-international/mba2-bosphorus-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MBA2",
+      "https://www.prioritypass.com/en-GB/lounges/kenya/moi-international/mba3-bosphorus-domestic-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/kenya/moi-international/mba1-safari-vip-lounge"
+    ],
+    "hash": "d27e6bc636e413d1c32af0c9cfd3e94363c679d380a2e94f6a1ab7de09e89366"
+  },
+  "ADD": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP唯一Plaza Premium T2國際/轉機、2小時未滿2歲免費，其他卡別待覆核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/ethiopia/bole-international",
+      "https://www.plazapremiumlounge.com/en-uk/americanexpress",
+      "https://www.prioritypass.com/en-GB/lounges/ethiopia/bole-international/add-plaza-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ADD"
+    ],
+    "hash": "6a161851518eeb3bcd9ec49b5c9afd4b19edb6aa5c35aae6e71573f6fc6de3c1"
+  },
+  "DAR": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三館，CIP和Twiga限國際／轉機、國內Equity區別；其他待覆核。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/tanzania/julius-nyerere-international/dar-cip-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAR",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/tanzania/julius-nyerere-international/dar1-twiga-business-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=dar1",
+      "https://www.prioritypass.com/en-GB/lounges/tanzania/julius-nyerere-international/dar2-equity-aviation-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DAR2"
+    ],
+    "hash": "0dcf4bb003a29905883f2ed5d00ff35e6b2bd69c4c9ad7137599b7a99151e07c"
+  },
+  "JRO": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Twiga每週時段、2小時未滿2歲免費，其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/tanzania/kilimanjaro-international/jro1-twiga-lounge-by-aspire",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=JRO1"
+    ],
+    "hash": "8fbf72f1efe3b0658bb7987345fcfb52d2cc6b76d5997d893e03f026400a4226"
+  },
+  "ZNZ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三館及Paradise抵達、Marhaba出境分清；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/tanzania/abeid-amani-karume-international",
+      "https://www.prioritypass.com/en-GB/lounges/tanzania/abeid-amani-karume-international/znz1-paradise-arrival-business-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ZNZ1",
+      "https://www.prioritypass.com/en-GB/lounges/tanzania/abeid-amani-karume-international/znz3-marhaba-zanzibar-south-y3",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ZNZ3",
+      "https://www.prioritypass.com/en-GB/lounges/tanzania/abeid-amani-karume-international/znz5-the-premium-lounge-departures",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ZNZ5"
+    ],
+    "hash": "f052162a0c58fc5672cc1e20eb9923fd8b6dee8d7ca4dce80343ed232219caa4"
+  },
+  "KGL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Pearl與DP現行機場目錄同館，細則與其他方案待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/rwanda/kigali-international-kanombe/kgl-pearl-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=KGL",
+      "https://www.dragonpass.com/explore/airport/A10482"
+    ],
+    "hash": "d44ebf592eb49280e481496abeb7862ebe7b8291217d79cca3f4a06bdb8f28f3"
+  },
+  "EBB": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Karibuni 24h及DP機場目錄同館，舊另一PP機場頁無體驗不採；其他待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/uganda/entebbe-international/ent-karibuni-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ENT",
+      "https://www.dragonpass.com/explore/airport/A10423"
+    ],
+    "hash": "129c9088bca5a67cbb114f14fe0126b7ea2052a5c675a96348a2d01d29729844"
+  },
+  "SEZ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP國際館週三六限流及國內公共區Payanke不同；其他方案待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/seychelles/seychelles-international/sez-salon-vallee-de-mai",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SEZ",
+      "https://www.prioritypass.com/en-GB/lounges/seychelles/seychelles-international/sez1-payanke-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=SEZ1"
+    ],
+    "hash": "26dca7d83481b2a138c97a3ab5c8bd88701651d6acf8c6d338eb2d6c0dc1562b"
+  },
+  "MRU": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP兩館、DP Amedee直接館06–23且未滿12歲免費，PP05–00及最多2名兒童不同，其他待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/mauritius/sir-seewoosagur-ramgoolam-international/mru-amedee-maingard-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MRU",
+      "https://www.dragonpass.com/explore/lounge/A10425/N00672",
+      "https://www.prioritypass.com/en-GB/lounges/mauritius/sir-seewoosagur-ramgoolam-international/mru1-salon-nenuphar",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MRU1"
+    ],
+    "hash": "95d9851c877bbedc6bb59bb63e227d2891d7bbac633c89617d6d1456a9d9d9b7"
+  },
+  "TNR": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Primeclass T C 22A國際/轉機、3小時；其他待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/madagascar/ivato-international/tnr-ivato-primeclass-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=TNR"
+    ],
+    "hash": "77216b35045173e5c6df269fa1e7b1e291af10af66b40ced9aa53e5afd8b45c4"
+  },
+  "ACC": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP T2/T3四館名錄核對；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/ghana/kotoka-international",
+      "https://www.prioritypass.com/en-GB/lounges/ghana/kotoka-international/acc-adinkra-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ACC",
+      "https://www.prioritypass.com/en-GB/lounges/ghana/kotoka-international/acc1-akwaaba-pearl-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ACC1",
+      "https://www.prioritypass.com/en-GB/lounges/ghana/kotoka-international/acc2-sanbra-priority-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ACC2",
+      "https://www.prioritypass.com/en-GB/lounges/ghana/kotoka-international/acc3-adinkra-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ACC3"
+    ],
+    "hash": "6ee299f7bef32b4fa175cd3301f7f34fb127679838ada3851eb527886654006c"
+  },
+  "LOS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP九館含新增Oasis、MC直接同館確認，Gabfol國內/國際搬遷不混用，抵達兩館；其他方案待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/murtala-muhammed-international/los1-sds-lounge-services",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LOS1",
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/murtala-muhammed-international/los5-skyway-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LOS5",
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/murtala-muhammed-international/los7-llegada-arrival-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LOS7",
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/murtala-muhammed-international/los8-llegada-arrival-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LOS8",
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/murtala-muhammed-international/los12-the-atelier-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LOS12",
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/murtala-muhammed-international/los6-the-gabfol-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LOS6",
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/murtala-muhammed-international/los13-lounge-one-altclub",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LOS13",
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/murtala-muhammed-international/los2-vip-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/murtala-muhammed-international/los-the-oasis-lounge",
+      "https://airport.mastercard.com/fr-CA/lounge-finder/lounge?loungecode=LOS",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LOS4"
+    ],
+    "hash": "79784efae7e8f2270d5b7ad92edae4d7d56e403ad9f0f556da085a252db17fc0"
+  },
+  "ABV": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP六館含Airspace，MC元旦閉館既有公告保留；其他待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/nnamdi-azikiwe-international",
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/nnamdi-azikiwe-international/abv1-sds-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ABV1",
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/nnamdi-azikiwe-international/abv6-pearl-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ABV6",
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/nnamdi-azikiwe-international/abv4-the-gabfol-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ABV4",
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/nnamdi-azikiwe-international/abv2-lounge-one",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ABV2",
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/nnamdi-azikiwe-international/abv3-9tysix-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ABV3",
+      "https://www.prioritypass.com/en-GB/lounges/nigeria/nnamdi-azikiwe-international/abv5-airspace-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=ABV5"
+    ],
+    "hash": "2ced0ee6d5520d84a0b17020f1458deb7ef8444f146cf209ef01b5dbbbceb9a5"
+  },
+  "DLA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP AF與Club Market個別館，總目錄有語系差異；館址皆在最後安檢前；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/cameroon/douala-international",
+      "https://www.prioritypass.com/en-GB/lounges/cameroon/douala-international/dla-club-market-vip-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DLA",
+      "https://www.prioritypass.com/en-GB/lounges/cameroon/douala-international/dla1-air-france-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=DLA1"
+    ],
+    "hash": "ae1b1c634a7aea799cd6eb346043599419b13d0943b87a2068334814ca3b11cb"
+  },
+  "WDH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP Paragon 24h，3小時未滿3歲免費；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/namibia/hosea-kutako-international",
+      "https://www.prioritypass.com/en-GB/lounges/namibia/hosea-kutako-international/wdh2-paragon-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=WDH2"
+    ],
+    "hash": "29754fe6cadd2db5a2ad41fc90654d94938818db129869647ca648b302d6b8a3"
+  },
+  "VFA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP四館，Makuwa兩館週別時間一致，Dzimbahwe未滿12歲拒入；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/zimbabwe/victoria-falls",
+      "https://www.prioritypass.com/en-GB/lounges/zimbabwe/victoria-falls/vfa-dzimbahwe-executive-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=VFA",
+      "https://www.prioritypass.com/en-GB/lounges/zimbabwe/victoria-falls/vfa3-pearl-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=VFA3",
+      "https://www.prioritypass.com/en-GB/lounges/zimbabwe/victoria-falls/vfa1-makuwa-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=VFA1",
+      "https://www.prioritypass.com/en-GB/lounges/zimbabwe/victoria-falls/vfa2-makuwa-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=VFA2"
+    ],
+    "hash": "980544aa020d34f1370e18624fa8ea2a94f287b1e9268714accee689785aa61d"
+  },
+  "LUN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP T2 Pearl現行唯一館，T1連通依查驗指引；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/zambia/kenneth-kaunda-international",
+      "https://www.prioritypass.com/en-GB/lounges/zambia/kenneth-kaunda-international/lun1-pearl-lounge-zambia",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=lun1"
+    ],
+    "hash": "3422983d32b83b33800dfcfb4dd91543466c2f9f70251ffcc1ba27a9de5c3678"
+  },
+  "LVI": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP ConnieK T2 08–18、最多5h未滿5歲免費；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/zambia/harry-mwanga-nkumbula-international",
+      "https://www.prioritypass.com/en-GB/lounges/zambia/harry-mwanga-nkumbula-international/lvi2-conniek-livingstone-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=lvi2"
+    ],
+    "hash": "5c392a896f076ce25c5b195575d694787a2cc0b72a2384dde27d362c523eff37"
+  },
+  "HRE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP五館，The Lounge依各日不同時間；其他計畫待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/zimbabwe/harare-international",
+      "https://www.prioritypass.com/en-GB/lounges/zimbabwe/harare-international/hre-khami-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HRE",
+      "https://www.prioritypass.com/en-GB/lounges/zimbabwe/harare-international/hre1-the-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HRE1",
+      "https://www.prioritypass.com/en-GB/lounges/zimbabwe/harare-international/hre2-pearl-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HRE2",
+      "https://www.prioritypass.com/en-GB/lounges/zimbabwe/harare-international/hre3-premium-luxury-lounge-private",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HRE3",
+      "https://www.prioritypass.com/en-GB/lounges/zimbabwe/harare-international/hre4-blueberry-premium-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=HRE4"
+    ],
+    "hash": "c9692c2a7ef3aaca836fa796801cfde69dd1451838b095d853167fa3ae4af4c7"
+  },
+  "MPM": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三館新增BomGarfo，DP三館機場目錄確認，BomGarfo DP首末班/未滿3歲免費；其他細則待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/mozambique/maputo-international/mpm1-executivo-2000-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MPM1",
+      "https://www.dragonpass.com/explore/airport/A10485",
+      "https://www.prioritypass.com/en-GB/lounges/mozambique/maputo-international/mpm2-executivo-2000",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MPM2",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=MPM3",
+      "https://www.prioritypass.com/zh-Hant-TW/lounges/mozambique/maputo-international/mpm3-bomgarfo-lounge",
+      "https://www.dragonpass.com/explore/lounge/A10485/N13456"
+    ],
+    "hash": "0d22a4a21748b59f9bbc8935df1e29c27221059c7c49462b8d894a7c932a7514"
+  },
+  "GBE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "PP三館、DP四館，新增Softlanding安檢前06–22未滿6歲免費；其他待補。",
+    "sources": [
+      "https://www.prioritypass.com/en-GB/lounges/botswana/sir-seretse-khama-international/gbe-nthula-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GBE",
+      "https://www.dragonpass.com/explore/airport/A10265",
+      "https://www.prioritypass.com/en-GB/lounges/botswana/sir-seretse-khama-international/gbe1-pula-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GBE1",
+      "https://www.prioritypass.com/en-GB/lounges/botswana/sir-seretse-khama-international/gbe2-nthula-lounge",
+      "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=GBE2",
+      "https://www.dragonpass.com/explore/lounge/A10265/N13037"
+    ],
+    "hash": "e5e4cbaab41012b15282b1df6a526a4801a41c2e14c426610c9208f64cf3a877"
   }
 }

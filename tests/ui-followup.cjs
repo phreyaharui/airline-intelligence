@@ -68,7 +68,7 @@ const storageKey='airline-atlas.memory.v1';
     assert.ok((await p.locator('.family').first().boundingBox()).y<720,'first airline family visible above fold');
    }
    await p.click('#recentUpdate summary');await visible('#recentUpdate ul');
-   assert.match(await p.locator('#recentUpdate').innerText(),/非全站重新查核|非航空資料重新查核/);
+   assert.match(await p.locator('#recentUpdate').innerText(),/非全站重新查核|非航空資料重新查核|行李及哩程等不在此次範圍/);
    const updateCount=await p.locator('#recentUpdate li').count();assert.ok(updateCount>=1&&updateCount<=3,'summary lists actual latest changes');
    await p.fill('#search','BR');assert.ok(!await p.locator('#homeQuick').isVisible());await p.fill('#search','');await visible('#homeQuick');
    await p.evaluate(()=>{localStorage.setItem('hotel-fav-v3','untouched');localStorage.setItem('hotel-recents-v3','untouched')});

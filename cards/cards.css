@@ -202,3 +202,5 @@ footer .wrap{gap:6px;padding:23px 0;flex-wrap:wrap}
 .axTaiwan .links{margin:8px 0 14px}
 @media(max-width:780px){.axTaiwan{padding:0 12px;font-size:.9rem}.axTaiwan ul{grid-template-columns:minmax(0,1fr)}}
 .axTaiwan .axDining{border-top:1px solid #cfebe1;margin:10px 0 12px;padding-top:10px;font-size:.86rem}
+
+.cathayuf,.cathayeva{color:#13543c;background:#dbf0e4}

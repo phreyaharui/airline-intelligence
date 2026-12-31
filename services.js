@@ -8,7 +8,7 @@ const serviceNotes = {
    "1 件 32 kg",
    "飛悅經濟艙改為 2 件合計 50 kg，每件至多 32 kg。限適用計件制的票價。"
   ],
-  "access": "商務艙可用澳門航空自營館，會員及其他票種請核對當班邀請。",
+  "access": "澳門航空商務艙可用離境管制區 2 樓的澳門航空貴賓室，營業 05:30–23:00（至澳航末班）；會員及其他票種請依當班邀請。",
   "warning": "手提額度為通路資料",
   "bagSources": [
    [
@@ -35,7 +35,7 @@ const serviceNotes = {
    "1 件 23 kg",
    "同區段 FlexiPlus 可託運 2 件，每件 23 kg。其他區域另查。"
   ],
-  "access": "港航商務艙（不含非自願升等）、金鵬俱樂部白金、金、銀卡旅客可用。須持當日登機證。",
+  "access": "港航實際執飛出發商務艙（非自願升等除外）、金鵬俱樂部白金／金／銀卡、港航邀請函或使用券、符合條件的 DragonPass；不適用共掛、包機及特殊航班。06:30–翌日 02:30。邀請函及使用券單次 4 小時，重複入場或兩館分別扣用；須持當日同名登機證及憑證。",
   "bagSources": [
    [
     "行李 · content.hongkongairlines.com",
@@ -46,8 +46,13 @@ const serviceNotes = {
    [
     "貴賓室 · content.hongkongairlines.com",
     "https://content.hongkongairlines.com/en_HK/airport-information/hong-kong/lounge"
+   ],
+   [
+    "金鵬俱樂部 · 會員禮遇",
+    "https://content.hongkongairlines.com/en_HK/FFP/member-privileges/clubtiers"
    ]
-  ]
+  ],
+  "guest": "白金 2 人、金卡 1 人、銀卡本人；會員及同行須搭同日同班且持全額或酬賓票，其他免費票除外。未滿 2 歲須由合資格成人陪同；2 至 11 歲按一般入場條件。"
  },
  "HB": {
   "summary": [
@@ -57,7 +62,7 @@ const serviceNotes = {
    "依票種",
    "GO GO Promo 不含託運。GO GO 為 1 件 20 kg，Value GO 為 2 件合計 30 kg，Flex GO 為 2 件合計 40 kg。"
   ],
-  "access": "香港機場另有自費貴賓室，部分位於第一航廈。請先確認出境後可抵達的區域，再向館方預訂。 此為機場另售的付費服務。",
+  "access": "Premium Go 官方票價表列優先報到／登機／行李，未包含貴賓室。香港機場另有自費館，T1 出境區有環亞、Kyra 等；T2 抵達層另有 Rhythms Landside，與出境館有別。請核對可抵達區域及館方預訂規定。",
   "label": "機場另購",
   "bagSources": [
    [
@@ -69,6 +74,14 @@ const serviceNotes = {
    [
     "貴賓室 · hongkongairport.com",
     "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/pay-in-corporate-lounges"
+   ],
+   [
+    "大灣區航空 · 票價種類",
+    "https://www.greaterbay-airlines.com/tw/en_TW/book/flying-with-us/fare-options.html"
+   ],
+   [
+    "大灣區航空 · 機場 FAQ",
+    "https://www.greaterbay-airlines.com/tw/en_TW/about-us/faqs/at-the-airport.html"
    ]
   ]
  },
@@ -80,7 +93,7 @@ const serviceNotes = {
    "依套票",
    "先核對訂位內含的託運重量，未包含時可另購。單件上限 32 kg。"
   ],
-  "access": "須以同一張機票銜接日航國際線與捷星日本執飛的 JL 共掛國內線。一般 GK 自售票不適用。依日航轉機資格使用。成田第三航廈不提供這項禮遇。",
+  "access": "須以同一張機票銜接日航國際線與捷星日本執飛的 JL 共掛國內線。一般 GK 自售票不適用。依日航轉機資格使用；成田第三航廈不提供這項禮遇。中部機場的日航官方轉機與共掛頁適用條件不一致，出發前請向日航核對。",
   "label": "日航轉機與共掛",
   "bagSources": [
    [
@@ -100,6 +113,10 @@ const serviceNotes = {
    [
     "日航 · 國際線與日本國內線轉機",
     "https://www.jal.co.jp/jp/en/inter/service/lounge/topics/transit/index.html"
+   ],
+   [
+    "日航共掛航班服務",
+    "https://www.jal.co.jp/jp/en/inter/boarding/codeshare/index.html"
    ]
   ]
  },
@@ -111,7 +128,7 @@ const serviceNotes = {
    "2 件各 23 kg",
    "每件三邊合計 158 cm 內。個人及團體套裝旅遊指定票價限 1 件。"
   ],
-  "access": "VEGA 會員搭星悅航空國內線出發，可使用羽田第一航廈指定館。第二航廈僅限符合轉機條件的旅客，不含 POWER LOUNGE PREMIUM。",
+  "access": "VEGA 會員本人搭星悅航空航班可使用羽田 T1 POWER LOUNGE（FOREST LOUNGE 不適用）、北九州 Himawari、福岡 TIME North／South；羽田 T2 僅從 T1 星悅航班轉接時可用 CENTRAL，NORTH／PREMIUM、T3、關西、中部、山口宇部、仙台不適用。桃園 T1 Zone C／D 環亞限星悅國際線，須報到櫃檯領券。日本國內館出示 APP 券及登機證，無 APP 可由館方核對登機組別及姓名。",
   "bagSources": [
    [
     "行李 1 · starflyer.jp",
@@ -126,8 +143,13 @@ const serviceNotes = {
    [
     "貴賓室 · faq.starflyer.jp",
     "https://faq.starflyer.jp/web/detail.aspx?id=411&isCrawler=1"
+   ],
+   [
+    "星悅航空 · VEGA 會員詳情",
+    "https://www.starflyer.jp/mileage/mileage-vega/service.html?id=anc07"
    ]
-  ]
+  ],
+  "guest": "VEGA 本人，無免費攜伴。"
  },
  "NU": {
   "summary": [
@@ -137,7 +159,7 @@ const serviceNotes = {
    "2 件各 23 kg",
    "限日本越洋航空這條國際航線，不套用日本國內線規則。"
   ],
-  "access": "桃園與那霸間的豪華經濟艙可使用出發地指定館。當日在機場升等不適用，經濟艙須另具會員等資格。",
+  "access": "JTA 桃園—那霸國際線：豪華經濟艙享 TPE 華航梅苑、OKA Lounge 琉輪；機場當日升等不適用，普通經濟艙不含。官方航線頁另連至 JAL 會員入場資格，JMB Diamond、JGC Premier、Sapphire、JGC 依當日合資格登機證與館別。國內線 JAL 集團班號依各站 Sakura／Diamond Premier 條款；JMB Crystal 現行國內使用券，未來2027年度縮至3次，預計6月改制。",
   "bagSources": [
    [
     "日本越洋航空 · 台灣航線",
@@ -152,8 +174,25 @@ const serviceNotes = {
    [
     "日本越洋航空 · 桃園與那霸",
     "https://www.jal.co.jp/tw/zhtw/offers/okinawa-jta/"
+   ],
+   [
+    "日文航線公告",
+    "https://www.jal.co.jp/tw/ja/offers/okinawa-jta/"
+   ],
+   [
+    "國際線會員入場表",
+    "https://www.jal.co.jp/jp/en/inter/service/lounge/member/eligibility.html"
+   ],
+   [
+    "國內線會員入場表",
+    "https://www.jal.co.jp/jp/ja/dom/service/lounge/member/"
+   ],
+   [
+    "2027電子券調整",
+    "https://www.jal.co.jp/jp/ja/info/2026/jmb/lounge_coupon/"
    ]
-  ]
+  ],
+  "guest": "豪經票價本人；具額外會籍依當班指定館的攜伴條款。"
  },
  "ZE": {
   "summary": [
@@ -179,6 +218,10 @@ const serviceNotes = {
    [
     "Matina Lounge 東翼館 · 仁川第一航廈",
     "https://www.plazapremiumlounge.com/en-uk/find/asia/south-korea/seoul/incheon-international-airport/matina-lounge-east-wing"
+   ],
+   [
+    "Eastar Jet · 國內運送條款",
+    "https://main.eastarjet.com/pdf/domestic_conditions_of_carriage_en.pdf#page=8"
    ]
   ]
  },
@@ -190,7 +233,7 @@ const serviceNotes = {
    "0／15／20 kg",
    "活動票不含，Smart 票 15 kg，一般票 20 kg。國際線依航線另計。"
   ],
-  "access": "若由仁川第一航廈國際線出發，可向 Matina Lounge 東翼館另購入場，位置在 4 樓、11 號登機門附近。請先核對航廈及開放時段，機票本身不保證入場。",
+  "access": "若由仁川第一航廈國際線出發，可向 Matina Lounge 東翼館另購入場，位置在 4 樓、11 號登機門附近。Business Saver、T’way Plus Platinum、Multipack 的優先報到不等於貴賓室權益；會員條款未列固定免費入場。2025 仁川轉機券活動已結束，不視為現行權益。",
   "label": "機場另購",
   "bagSources": [
    [
@@ -210,6 +253,14 @@ const serviceNotes = {
    [
     "Matina Lounge 東翼館 · 仁川第一航廈",
     "https://www.plazapremiumlounge.com/en-uk/find/asia/south-korea/seoul/incheon-international-airport/matina-lounge-east-wing"
+   ],
+   [
+    "Platinum 會員官方禮遇",
+    "https://plus.trinityairways.com/app/kr/ko/productDetail?prdCode=VTIA"
+   ],
+   [
+    "2025 年已結束的仁川轉機活動",
+    "https://www.trinityairways.com/app/promotion/event/retrieve/mgMVnDrCw7lPMvHUHQ9CIQ%3D%3D/being/n"
    ]
   ]
  },
@@ -221,7 +272,7 @@ const serviceNotes = {
    "0 或 1 件 15 kg",
    "特價與活動票不含，實惠及一般票為 1 件 15 kg。關島依專表。"
   ],
-  "access": "釜山出發國際線 Premium 或 Smart Up 套餐含入場，其他旅客可查詢付費加購。當日須出示登機證。",
+  "access": "釜山出發國際線 Premium 或 Smart Up 套餐含入場。當日出示登機證，起飛前 3 小時內使用；一般旅客可於出發前 2 天在線購買／退款（官網列 KRW 27,000），現場 KRW 32,000，其他航司旅客亦可現場購票。PP、LoungeKey 依發卡行；現場購票及兩卡計畫 21:30 後不入場。未滿 24 個月免費，券限本人不轉讓，容量限制。",
   "bagSources": [
    [
     "行李 1 · airbusan.com",
@@ -240,6 +291,10 @@ const serviceNotes = {
    [
     "貴賓室 2 · airbusan.com",
     "https://www.airbusan.com/content/common/service/loungePurchase"
+   ],
+   [
+    "釜山航空台灣網站入場規則",
+    "https://tw.airbusan.com/content/common/service/loungePurchase"
    ]
   ]
  },
@@ -251,8 +306,8 @@ const serviceNotes = {
    "15 kg",
    "JINI BIZ 為 30 kg，國際線請用航線票規。"
   ],
-  "access": "真航空的商務常旅客方案列有機場貴賓室使用券，須核對方案資格、券面館名及有效日期。一般機票不代表已取得使用券。",
-  "label": "商務常旅客方案",
+  "access": "真航空 2026 商務合作手冊第 27 頁的示例顯示，貴賓室使用券屬另購 Lounge Pack，並非商務會員自動享有免費貴賓室；實際是否仍出售、合資格航班、館名與日期請依訂位顯示。",
+  "label": "另購 Lounge Pack",
   "bagSources": [
    [
     "行李 · files.jinair.com",
@@ -275,7 +330,7 @@ const serviceNotes = {
    "Ultra Lite 不含，Basic Lite 為 15 kg。此為通路資料，請核對訂位確認書。"
   ],
   "label": "入場資格請洽航空公司",
-  "access": "指定館別與免費入場資格請洽可依航空。桃園第一航廈服務電話 03-383-3519，清州站 +82 43-210-6521。",
+  "access": "官方票價與加購項目未列一般免費貴賓室或航空公司加購館。指定館別及其他資格請洽可依航空。桃園第一航廈服務電話 03-383-3519，清州站 +82 43-210-6521。",
   "warning": "通路參考，請核對訂位",
   "bagSources": [
    [
@@ -299,6 +354,18 @@ const serviceNotes = {
    [
     "韓國機場公社 · 清州機場航空公司電話",
     "https://www.airport.co.kr/cheongju/cms/frCon/index.do?CONTENTS_NO=1&MENU_ID=270"
+   ],
+   [
+    "可依航空 · 官方網站",
+    "https://www.aerok.com/"
+   ],
+   [
+    "可依航空 · 官方票價",
+    "https://www.aerok.com/booking/fare-info"
+   ],
+   [
+    "可依航空 · 加購服務",
+    "https://www.aerok.com/booking/additional-service-guidance"
    ]
   ]
  },
@@ -339,6 +406,10 @@ const serviceNotes = {
    [
     "貴賓室 2 · coralthailand.com",
     "https://coralthailand.com/destinations/don-mueang-airport.html"
+   ],
+   [
+    "Thai Lion Air · 官方加購管理",
+    "https://mmb.lionairthai.com/"
    ]
   ]
  },
@@ -350,7 +421,7 @@ const serviceNotes = {
    "不含",
    "可另購，請確認訂位為 VZ 航班。"
   ],
-  "access": "SkyBoss 票價的貴賓室服務排除泰國國內線。國際線仍須有指定館且在航班時段開放。",
+  "access": "SkyBoss 票種指定館入場，泰國國內線不適用；沒有合格館或航班時段館已閉亦不提供。官方館清單列曼谷 BKK Miracle／Coral 等，一般館限起飛前 3 小時，依當班合資格票種及館別。",
   "bagSources": [
    [
     "行李 · www1.vietjetair.com",
@@ -361,6 +432,14 @@ const serviceNotes = {
    [
     "貴賓室 · newlook.vietjetair.com",
     "https://newlook.vietjetair.com/en/pages/regulations-policies-1791345381865/fare-rules-1607053453722"
+   ],
+   [
+    "越捷 · SkyBoss 票價權益",
+    "https://www.vietjetair.com/en/pages/luxury-service-1689910019892/skyboss-1606903571731"
+   ],
+   [
+    "越捷 · 各站指定館",
+    "https://www1.vietjetair.com/en/pages/luxury-service-1689910019892/luxury-lounge-1607076580222"
    ]
   ]
  },
@@ -372,7 +451,7 @@ const serviceNotes = {
    "20 kg",
    "Value Pack Lite 的泰國國內線為 15 kg，國際線為 20 kg。基本票不適用套裝額度。"
   ],
-  "access": "曼谷廊曼國際線第一航廈管制區有 Miracle Lounge、The Coral Executive Lounge。國內線第二航廈另設館別，不能跨區使用。 此為機場另售的付費服務。",
+  "access": "廊曼 T1 國際線 Miracle、Coral 與 T2 國內線 Miracle、Coral、Forest 等由機場／館方提供付費服務；須能進入該區域。一般機票並不含免費入場。合資格 AirAsia MOVE App 的 Value Pack／Premium Flex 另含 Tune Protect 延誤通行證，非平時入場；至少延誤2小時、航空於原定起飛24小時內通知，且旅客須在原定起飛前至少3小時完成個人註冊，憑個人 QR 碼入指定館（依容量／營業時間）。中國出發、KT 不適用，路線資格依投保條款。",
   "label": "機場另購",
   "bagSources": [
    [
@@ -392,8 +471,21 @@ const serviceNotes = {
    [
     "貴賓室 2 · coralthailand.com",
     "https://coralthailand.com/destinations/don-mueang-airport.html"
+   ],
+   [
+    "AirAsia MOVE 延誤通行證 FAQ",
+    "https://support.airasia.com/s/article/travel-inconvenience-cover-premium-flex-premium-flatbed-value-pack?language=en_GB"
+   ],
+   [
+    "Value Pack 票價比較",
+    "https://www.airasia.com/aa/inflight-comforts/en/gb/value-pack.html"
+   ],
+   [
+    "Value Pack Lite 比較",
+    "https://www.airasia.com/aa/inflight-comforts/en/gb/value-pack-lite.html"
    ]
-  ]
+  ],
+  "guest": "同行旅客須各自完成註冊並取得 QR 碼；一般付費館按個人收費。"
  },
  "D7": {
   "summary": [
@@ -403,8 +495,8 @@ const serviceNotes = {
    "20 kg",
    "此為加購套裝額度，其他票種請核對訂位。"
   ],
-  "access": "2026 年 12 月 1 日起，D7 Premium Flatbed 票可在吉隆坡或墨爾本出發當日使用指定館 3 小時。ZoneUp 升等不適用。",
-  "guest": "每張合格登機證限本人入場 1 次。",
+  "access": "2026 年 12 月 1 日起，D7 Premium Flatbed 票可在吉隆坡或墨爾本出發當日使用指定館 3 小時。ZoneUp 及機場櫃檯升等不適用；其他亞航班號不適用。出示有效登機證並備妥出發前一天的貴賓室確認電郵（亞航網站有此要求）。",
+  "guest": "每張合格登機證限本人入場 1 次，不可轉讓或退款；同行者另依現場費率付費，未滿 2 歲依館規可能免費，兒童須成人陪同。",
   "bagSources": [
    [
     "行李 1 · support.airasia.com",
@@ -419,6 +511,10 @@ const serviceNotes = {
    [
     "全亞洲航空 · 平躺座椅禮遇",
     "https://support.airasia.com/s/article/airasia-x-premium-flatbed-lounge-access?language=en_GB"
+   ],
+   [
+    "全亞洲航空官方貴賓室條款",
+    "https://www.airasia.com/aa/about-us/en/gb/premium-flatbed-lounge.html"
    ]
   ]
  },
@@ -430,7 +526,7 @@ const serviceNotes = {
    "20 kg",
    "Value Pack Lite 的菲律賓國內線為 15 kg，國際線為 20 kg。僅限已含套裝的訂位。"
   ],
-  "access": "菲亞洲航空公告馬尼拉國際線自 2026 年 3 月 29 日起移至第一航廈。出境旅客可另洽西側衛星廊 9 號登機門旁的 marhaba Lounge。 此為機場另售的付費服務。",
+  "access": "馬尼拉國際線 2026/3/29 起移至 T1，國內線仍 T2；國際線出境可另購西側衛星廊 9 號登機門旁 marhaba。Z2 不提供 AirAsia X Premium Flatbed，不能套用其免費貴賓室；Premium Flex 的延誤保險館券另依保險條款，不是一般免費入場。",
   "label": "機場另購",
   "bagSources": [
    [
@@ -450,6 +546,14 @@ const serviceNotes = {
    [
     "貴賓室 2 · marhabaservices.com",
     "https://www.marhabaservices.com/ae/english/global-lounges/manila-terminal-1-lounge.html?referer=widget"
+   ],
+   [
+    "AirAsia · 座位規則",
+    "https://support.airasia.com/s/article/All-You-Need-To-Know-About-Our-Seat-Policy?language=zh_TW"
+   ],
+   [
+    "AirAsia · Premium Flex",
+    "https://www.airasia.com/aa/about-us/zh/tw/premium-flex.html?setLang=1"
    ]
   ]
  },
@@ -461,7 +565,7 @@ const serviceNotes = {
    "20 kg 起",
    "依票種與航段調整。商務艙一般額度為 40 kg。"
   ],
-  "access": "商務艙和 Royal Skies 金卡可用指定館。銀卡的免費禮遇限汶萊機場 Sky Lounge。",
+  "access": "商務艙和 Royal Skies 金卡可用指定館，銀卡免費限汶萊 Sky Lounge。銀、金卡禮遇適用汶萊皇家航空定期航班，不含共掛、聯運、包機、不定期航班。汶萊 Sky Lounge 可另購，成人現場 BND55／預購 BND45、2–11歲 BND45／BND36；3小時，延長每小時 BND12，嬰兒免費。Royal Skies 會員及登記受讓人可兌換成人4,500／兒童3,600哩，最晚起飛前4小時。",
   "guest": "Royal Skies 金卡可帶 1 位同行者。",
   "bagSources": [
    [
@@ -485,6 +589,18 @@ const serviceNotes = {
    [
     "汶萊機場 · Sky Lounge",
     "https://www.flyroyalbrunei.com/singapore/en/experience/sky-lounge/"
+   ],
+   [
+    "Royal Skies 會員條款",
+    "https://www.flyroyalbrunei.com/taipei/en/legal/"
+   ],
+   [
+    "汶萊 Sky Lounge 兌換",
+    "https://www.flyroyalbrunei.com/singapore/en/royal-skies/using-miles/sky-lounge-access-at-brunei-international-airport/"
+   ],
+   [
+    "Royal Skies Gold 會員條款",
+    "https://www.flyroyalbrunei.com/united-kingdom/en/royal-skies/membership-tier/royal-skies-gold/"
    ]
   ]
  },
@@ -496,7 +612,7 @@ const serviceNotes = {
    "依票種",
    "2026 年 4 月 16 日起開立或重開的票，Saver Max、Smart 另購，Hot Deal、Flex 含 20 kg。"
   ],
-  "access": "河內國內線 First Lounge 開放商務艙、Bamboo Club Diamond、First 及持券旅客。國際線的會員禮遇僅限 First，須有指定館。",
+  "access": "河內 T1 國內線 First Lounge 位於 3 樓，04:30 至越竹末班；商務艙、合格 Bamboo Club Diamond／First 及持券旅客可入。國際線會員禮遇依官方指定站及航班適用，First 等級規則與 Diamond 不同，包機不適用。河內自費成人 450,000 越盾，2–12 歲 225,000 越盾（含稅），每次最多 3 小時；國內線加購至少提前 3 小時。",
   "label": "商務艙、會員與使用券",
   "bagSources": [
    [
@@ -528,9 +644,17 @@ const serviceNotes = {
    [
     "越竹 · 越南國內線貴賓室使用券",
     "https://www.bambooairways.com/vn/vi/book/additional-services/business-lounge"
+   ],
+   [
+    "越竹 · 英文會員條款",
+    "https://www.bambooairways.com/vn/en/bamboo-club/discover-bamboo-club/introduction/terms-and-conditions"
+   ],
+   [
+    "越竹 · 貴賓室加購",
+    "https://www.bambooairways.com/en/web/gl/book/additional-services/business-lounge"
    ]
   ],
-  "guest": "First 可帶 1 位當日搭乘越竹的旅客一同入場。每次最長 3 小時。",
+  "guest": "First 國內線可帶 1 位當日越竹旅客；國際線依 First 指定站條款，不得直接套用國內攜伴。",
   "memberBags": {
    "scope": "Bamboo Club · 計重制",
    "columns": [
@@ -571,8 +695,8 @@ const serviceNotes = {
    "1 件 23 kg",
    "適用官網台灣出發票價表所列經濟艙。"
   ],
-  "access": "國際線可加購指定貴賓室，航司訂位頁依出發站報價。台灣出發的經濟艙票價表亦列為付費服務。",
-  "label": "國際線付費服務",
+  "access": "台灣出發 Business Elite（J）、Prime（C/I）含免費入場；四種經濟艙票價均須另購。指定國內及國際館可經訂票、管理訂單、授權票務代理或線上報到（24 小時至起飛前 1 小時）預購。桃園環亞預購 NT$950（未稅）；未滿2歲免費，其他年齡按各館規則。越南國內館及其他國際站費用不同，現場購買按館方價格。",
+  "label": "艙等及付費服務",
   "bagSources": [
    [
     "行李 1 · sunphuquocairways.com",
@@ -602,8 +726,8 @@ const serviceNotes = {
    "20 kg",
    "公務艙 30 kg，頭等艙 40 kg。"
   ],
-  "access": "公務艙及符合山航規定的貴賓會員可使用指定休息室，館別與可攜伴條件按身分區分。",
-  "guest": "公務艙可邀 1 位當日山航實際承運航班旅客，會員權益不疊加。",
+  "access": "山航公務艙使用公務艙館（無公務艙館則頭等館）；鳳凰知音白金使用頭等館，金卡使用公務艙館（無則頭等館）。其他旅客可依指定館另購。",
+  "guest": "公務艙、白金及金卡可邀 1 位當日山航實際執飛航班旅客；公務艙所帶嬰兒不限名額。多重資格不疊加；個別簽約館可要求同班。",
   "bagSources": [
    [
     "行李 1 · sda.cn",
@@ -618,6 +742,10 @@ const serviceNotes = {
    [
     "貴賓室 · sda.cn",
     "https://www.sda.cn/channel/lounge/index.html"
+   ],
+   [
+    "山航 · 南昌尊鵬閣",
+    "https://sda.cn/about/news/6402.html"
    ]
   ]
  },
@@ -629,8 +757,8 @@ const serviceNotes = {
    "20 kg",
    "中國境內成人、兒童一般經濟艙。特殊票價與國際線另查。"
   ],
-  "access": "當日搭乘上航出發，東方萬里行銀卡、金卡、白金卡可按卡級使用指定館。虹橋 T2 的 21 公尺層僅限頭等、商務艙旅客本人。浦東另有預訂服務。",
-  "guest": "付費服務一人一碼，原則限 3 小時。會員及艙等禮遇另按各館規定。",
+  "access": "限 MU／FM 銷售且由 MU／FM 實際執飛的當日出發航班及電子會籍；東方萬里行白金、金、銀及其相應特殊卡級依會員禮遇。虹橋 T2 的 21 公尺層僅頭等／商務艙本人。東上航另可預約虹橋 T1 V01、浦東 T1 國內 35／國際 36 號館，起飛前 48 小時內確認。",
+  "guest": "白金同班 1 人及東方小飛人 2 人；金卡兩艙同班 1 人及小飛人 2 人，經濟艙小飛人 2 人；銀卡小飛人 2 人。東方小飛人須滿 2 歲、未滿 12 歲，依規註冊並出示電子會籍，與符合資格的會員搭同班機；2026/11/1 起依新版兒童規則。預約券一人一碼，不可退改，起飛前 3 小時至登機結束。",
   "label": "東方萬里行、艙等與付費預訂",
   "bagSources": [
    [
@@ -654,6 +782,10 @@ const serviceNotes = {
    [
     "東航 · 上海浦東航站指引",
     "https://global.ceair.com/global/static/Announcement/TravelTips/AirportInformation/airportinfo/S_Ariport/"
+   ],
+   [
+    "東航 · 東方小飛人禮遇",
+    "https://ecactivity.ceair.com/UI/BASIS184/pc/index.html?id=3192"
    ]
   ]
  },
@@ -665,7 +797,7 @@ const serviceNotes = {
    "2 件各 23 kg",
    "每件三邊合計最多 158 cm。限公告適用航線及增值票種。"
   ],
-  "access": "金熊貓金卡、白金卡及終身白金卡搭乘川航自營航班，可使用指定站點的公務艙貴賓室。境內線另須為川航班號。哩程兌換須於當日至指定櫃檯辦理，昆明暫停兌換。",
+  "access": "金熊貓金卡、白金及終身白金搭川航實際執飛航班，使用指定公務艙貴賓室。境內航班須同時為川航銷售，國際線共同營運航班除外；喀比返程僅提供公務艙報到、無貴賓室會員禮遇。哩程兌換限當日至指定櫃檯，昆明暫停兌換；南航合作航班另依合作條款。 自 2026/3/29 起，CZ／3U 班號且南航實際執飛的中國境內線，終身白金可帶同班 1 人、白金本人、金卡無會籍入場禮遇，限南航自營館。3U 班號且廈航實際執飛的境內線，終身白金／白金帶同班 1 人、金卡本人、銀卡不適用。合作館分兩艙／會員廳時，持經濟艙者用會員廳。",
   "label": "金熊貓俱樂部",
   "guest": "白金、終身白金可帶 1 位同班旅客，金卡限本人。成都雙流、成都天府、重慶、北京的境內線可另帶 1 位未滿 12 歲兒童。",
   "bagSources": [
@@ -698,6 +830,14 @@ const serviceNotes = {
    [
     "川航 · 指定櫃檯辦理哩程兌換",
     "https://www.sichuanair.com/3utcms/webfile/page/affiche/44f719ad-fe6c-48c2-bb95-7c1eea2cf265-1.html"
+   ],
+   [
+    "金熊貓俱樂部 · 會員公告",
+    "https://www.sichuanair.com/goldenpandaclub/member-notice.html"
+   ],
+   [
+    "金熊貓 · 南航與廈航合作規則",
+    "https://serviceapp.sichuanair.com/views/staticinfo/staticfe4a51d827194e70994bf1aab8143523.html"
    ]
   ],
   "memberBags": {
@@ -750,7 +890,7 @@ const serviceNotes = {
    "0 或 20 kg",
    "超惠飛不含，優選飛看套票，含行李的優選飛與尊享飛為 20 kg。"
   ],
-  "access": "可加購指定機場貴賓室。上海浦東、石家莊、重慶等列在服務範圍，請核對出發航廈及實際銷售館別。",
+  "access": "指定機場付費館，涵蓋 30 多個城市；起飛前至少 48 小時可經官網、APP 訂票或訂單管理、客服購買，按通知至指定館出示憑證。同日航班單次使用 2 小時；未滿 2 歲免費。退款依機票及加購產品規定。",
   "label": "付費入場",
   "bagSources": [
    [
@@ -777,8 +917,8 @@ const serviceNotes = {
    "20 kg",
    "限普通經濟艙表列子艙，特惠票與國際線另查。"
   ],
-  "access": "吉祥航空白金卡搭吉祥航空航班，不限購票艙等，可使用指定公務艙休息室。",
-  "guest": "可帶 1 位符合當日航班條件的旅客。",
+  "access": "如意俱樂部白金、金卡搭乘吉祥航空合資格航班，不限艙等，使用指定公務艙休息室；銀卡不含貴賓室禮遇。白金及金卡亦可使用全日空實際執飛的 HO–NH 共掛航班貴賓室（HO 或該共掛航班的 NH 班號；非共掛 NH 航班及第三方班號不適用）。另有指定機場付費館。",
+  "guest": "白金可帶 1 位同日同班、或符合吉祥實際執飛之航班的旅客；金卡限本人。出示會員卡及當日登機證。HO–NH 共掛白金同行必須同班，嬰兒不占名額；金卡限本人。",
   "bagSources": [
    [
     "行李 1 · juneyaoair.com",
@@ -793,6 +933,14 @@ const serviceNotes = {
    [
     "貴賓室 · staticb2c.juneyaoair.com",
     "https://staticb2c.juneyaoair.com/ad/202310/dd9215bdd7e4412f9a95ba91c7120682_20231031012642.pdf#page=17"
+   ],
+   [
+    "吉祥航空 · 會員等級",
+    "https://www.juneyaoair.com/membersArea/clubVipIndex"
+   ],
+   [
+    "吉祥航空 · 貴賓室產品",
+    "https://www.juneyaoair.com/lounge/index"
    ]
   ]
  },
@@ -845,6 +993,10 @@ const serviceNotes = {
    [
     "杭州蕭山機場 · 航廈與航空公司聯絡方式",
     "https://www.hzairport.cn/ride/transfer.html"
+   ],
+   [
+    "長龍航空 · 官方乘雲會員手冊入口",
+    "https://weixin.loongair.cn/"
    ]
   ]
  },
@@ -856,7 +1008,7 @@ const serviceNotes = {
    "依訂位",
    "通路列 Super Saver 不含託運，Value 15 kg、Flexi 25 kg。航線與銷售地有差異，請以確認信為準。"
   ],
-  "access": "若由吉隆坡第一航廈國際線出發，可另查 Contact Pier 的 Plaza Premium Lounge。請核對實際出發航廈。 此為機場另售的付費服務。",
+  "access": "馬來西亞政府 WPUA 差旅方案列特定商務艙館權益，並非所有公開票價保證入場；一般票種請依當班邀請確認。吉隆坡 T1 國際線 Contact Pier Plaza Premium 可另行付費。Batik 國際線保險方案另有延誤至少 120 分鐘的 LoungeKey 條款，須於實際出發前註冊並限具名旅客，非一般機票權益。",
   "label": "機場另購",
   "warning": "通路參考，請核對訂位",
   "bagSources": [
@@ -877,6 +1029,14 @@ const serviceNotes = {
    [
     "貴賓室 · plazapremiumlounge.com",
     "https://www.plazapremiumlounge.com/en-uk/find/asia/malaysia/kuala-lumpur/kuala-lumpur-international-airport"
+   ],
+   [
+    "馬來西亞政府 · WPUA 2026",
+    "https://pahang.anm.gov.my/images/JANM/AO/Pahang/02-Berita/2026/JANUARI/BATIK_AIR_-_FAEDAH_WPUA_2026.pdf#page=1"
+   ],
+   [
+    "Batik · 旅行保險條款",
+    "https://cms-cdn.batikair.com/66472e6388f4647bd5f90f87/assets/productbenefits/BatikAir-Policy-Wording.pdf#page=16"
    ]
   ]
  },
@@ -888,7 +1048,7 @@ const serviceNotes = {
    "15 或 23 kg",
    "Lite 為 15 kg，Standard 為 1 件 23 kg。美洲線有獨立規定。"
   ],
-  "access": "若由仁川第一航廈國際線出發，可向 Matina Lounge 東翼館另購入場，位置在 4 樓、11 號登機門附近。請先核對航廈及開放時段，機票本身不保證入場。",
+  "access": "Air Premia 官方 Wide Premium Standard／Flex 及會員級距均未列一般免費貴賓室；優先報到、登機、行李不等於館權益。仁川 T1 國際線旅客可另購 4 樓 11 號門附近 Matina Lounge 東翼館，依當日航廈及館規。",
   "label": "機場另購",
   "bagSources": [
    [
@@ -908,6 +1068,14 @@ const serviceNotes = {
    [
     "Matina Lounge 東翼館 · 仁川第一航廈",
     "https://www.plazapremiumlounge.com/en-uk/find/asia/south-korea/seoul/incheon-international-airport/matina-lounge-east-wing"
+   ],
+   [
+    "Air Premia · Wide Premium",
+    "https://www.airpremia.com/a/en/inflight/class-service/pe"
+   ],
+   [
+    "Air Premia · 會員等級",
+    "https://www.airpremia.com/a/en/members/grade"
    ]
   ]
  },
@@ -919,7 +1087,7 @@ const serviceNotes = {
    "15 kg",
    "特殊票價與國際轉機聯程可能不同。"
   ],
-  "access": "IndiGoStretch 國際票價比較表列 Stretch+ 在 IST、MAN、AMS、ATH、LHR 適用免費入場，Stretch 欄不含此項。實際館名以當班通知為準。",
+  "access": "IndiGoStretch 國際票價比較列 Stretch+ 在 IST、MAN、AMS、ATH、LHR 含免費入場，一般 Stretch 不含。另有 Norse 實際執飛的專屬 FAQ 列 Stretch 及 Stretch+ 均可入場；請依實際機型與當班通知確認。",
   "bagSources": [
    [
     "行李 1 · goindigo.in",
@@ -934,6 +1102,14 @@ const serviceNotes = {
    [
     "貴賓室 · goindigo.in",
     "https://www.goindigo.in/indigo-stretch/terms-and-conditions.html"
+   ],
+   [
+    "IndiGo · 長程 Stretch 比較",
+    "https://www.goindigo.in/indigo-stretch.html?loginPopup=true"
+   ],
+   [
+    "IndiGo · Norse 實際執飛 FAQ",
+    "https://www.goindigo.in/travel-information/en/indigo-norse-faqs.html"
    ]
   ]
  },
@@ -945,7 +1121,7 @@ const serviceNotes = {
    "看票面件數",
    "含託運的經濟艙每件上限為 23 kg。依票種確認免費件數。"
   ],
-  "access": "商務艙、Nomad Club 鑽石及金卡可使用指定 Shanyraq 貴賓室。",
+  "access": "商務艙及 Nomad Club Diamond／Gold可使用阿拉木圖與阿斯塔納指定 Shanyraq 商務貴賓室；銀卡未列入。",
   "bagSources": [
    [
     "行李 · ir.airastana.com",
@@ -960,8 +1136,17 @@ const serviceNotes = {
    [
     "貴賓室 2 · ir.airastana.com",
     "https://ir.airastana.com/media/8dd87c2731d2c9e/annual-report-en.pdf#page=91"
+   ],
+   [
+    "航空公司 2024 機上刊物 p61",
+    "https://tengri.airastana.com/media/sfkhsgit/1-107-jan-feb-2024.pdf#page=61"
+   ],
+   [
+    "Diamond 官方發布",
+    "https://ir.airastana.com/en/about-us/company-news/air-astana-launches-new-diamond-card-status-for-nomad-club/"
    ]
-  ]
+  ],
+  "guest": "航空公司會員資料列 Diamond、Gold 各1位；當班航班、兒童及個別站點限制依航空邀請。"
  },
  "DD": {
   "summary": [
@@ -971,7 +1156,7 @@ const serviceNotes = {
    "15 或 20 kg",
    "泰國國內線 15 kg，國際線 20 kg，不適用所有促銷機票。"
   ],
-  "access": "Nok Max 登機證持有人及符合資格的 Nok Fan Club 會員可用。Nok Smile 會員每年 1 次，請核對會員紀錄。",
+  "access": "廊曼 T2 國內線 Nok Air Lounge（41–46 與 50–56 登機門之間），04:00–21:00，登機時間前3小時內可用。Nok Max 限國內線；Nok Smile 每年1次、Nok Smile Plus 不限次數，出示合資格憑證。非 Nok Air 旅客可付 THB700，酒精飲料另計；酒精飲品限滿20歲。",
   "bagSources": [
    [
     "行李 1 · nokair.com",
@@ -986,8 +1171,17 @@ const serviceNotes = {
    [
     "貴賓室 · nokair.com",
     "https://www.nokair.com/en/travel-info/nok-air-lounge"
+   ],
+   [
+    "Nok Air 票價條款",
+    "https://www.nokair.com/en/terms/terms-and-conditions"
+   ],
+   [
+    "Nok Air 會員 FAQ",
+    "https://www.nokair.com/en/about-us/faqs"
    ]
-  ]
+  ],
+  "guest": "會員資格限符合條件本人；其他旅客依館方付費規定。"
  },
  "EI": {
   "summary": [
@@ -997,7 +1191,7 @@ const serviceNotes = {
    "1 件 10 kg",
    "可在櫃檯免費託運該件 10 kg 行李，與帶上機二擇一。跨大西洋線另查。"
   ],
-  "access": "AerClub 銀卡、白金卡及 Concierge 會員須出示有效電子會員卡並符合航班及館別條件。",
+  "access": "AerClub Silver、Platinum、Concierge 出示有效電子會員卡及 Aer Lingus 登機證，館別及免費同行依卡級；未滿18歲須成人陪同。2024起美航／英航合資格跨大西洋另有合作館（不含加勒比），英航實際執飛跨大西洋 Platinum、Concierge 可用指定商務館。另購 Lounge Pass 須出示列印郵件與登機證，指定航班/日期/館別/本人，登機前最多2小時，逾期或未使用不退款。",
   "bagSources": [
    [
     "行李 1 · aerlingus.com",
@@ -1016,8 +1210,21 @@ const serviceNotes = {
    [
     "貴賓室 2 · aerlingus.com",
     "https://www.aerlingus.com/localized/en/modals/lounge-terms.html"
+   ],
+   [
+    "Aer Lingus · 跨大西洋合作",
+    "https://mediacentre.aerlingus.com/news/19112024/aer-lingus-announces-new-benefits-for-aerclub-members-flying-with-american-airlines-and-british-airways"
+   ],
+   [
+    "美航 · EI 合作權益",
+    "https://www.aa.com/web/i18n/travel-info/partner-airlines/aer-lingus.html"
+   ],
+   [
+    "英航 · AerClub 會員館別",
+    "https://www.britishairways.com/content/the-british-airways-club/about-the-club/tiers-and-benefits/lounge-access"
    ]
-  ]
+  ],
+  "guest": "英航合作 Platinum／Concierge 1 人；美航 AAdvantage Platinum、Platinum Pro、Executive Platinum 走 EI 跨大西洋（不含加勒比）指定館有1名同行；其他按 AerClub 當班及卡級。"
  },
  "FI": {
   "summary": [
@@ -1027,7 +1234,7 @@ const serviceNotes = {
    "0 或 1 件 23 kg",
    "Light 另購，Standard 及 Flex 為 1 件 23 kg，多航司聯程另查。"
   ],
-  "access": "Saga Premium 旅客在 KEF 仍有入場資格。2025 年 4 月起部分外站禮遇調整，不可將此規則套用全部外站。",
+  "access": "Saga Premium 自2025/4/1後訂票僅含 KEF Saga Lounge；北美旅行業通路延至2025/5/1訂票。Saga Premium Flex 仍含適用外站館。機場購買 Saga Premium 升等只含 KEF 館，不含外站。Saga Silver/Gold 搭冰島航空 FI 班號自營定期／包機，可進合資格館；其他航司班號共掛不能只憑會籍。",
   "bagSources": [
    [
     "行李 · icelandair.com",
@@ -1042,8 +1249,21 @@ const serviceNotes = {
    [
     "貴賓室 2 · icelandair.com",
     "https://www.icelandair.com/en-ie/support/airports/saga-lounge/"
+   ],
+   [
+    "冰航 · 票價表",
+    "https://www.icelandair.com/support/on-board/classes-of-service/"
+   ],
+   [
+    "冰航 · 會籍禮遇",
+    "https://www.icelandair.com/frequent-flyer/levels/"
+   ],
+   [
+    "冰航 · 機場升等條款",
+    "https://www.icelandair.com/support/terms-and-conditions/terms-and-conditions-for-saga-premium-airport-upgrades/"
    ]
-  ]
+  ],
+  "guest": "KEF 銀／金會員可免費帶1人、另1人付費；合資格信用卡持卡者可付費邀1人。受容量限制，其餘外站及兒童額外待遇依當站。"
  },
  "BT": {
   "summary": [
@@ -1053,7 +1273,7 @@ const serviceNotes = {
    "CLASSIC 1 件 23 kg",
    "MINI、BASIC 不含託運。FLEX 含 2 件合計 46 kg，每件最多 32 kg。"
   ],
-  "access": "持當日 airBaltic 機票並搭乘該公司自營航班的商務艙旅客、airBaltic Club VIP 會員可使用指定貴賓室，每次最多 3 小時。在里加憑會籍入場須同時出示 VIP 卡及登機證。",
+  "access": "持當日 airBaltic 機票且搭公司實際執飛航班的商務艙、airBaltic Club VIP 會員可用指定館，每次最多3小時。里加轉機商務艙可用 Primeclass，非申根轉機者須具進申根區資格，館 05:00–23:00；另售一般旅客網購 EUR45、現場13歲以上EUR60、2–12歲EUR30、未滿2歲免費。會員升等券成功亦享商務館；AMS 暫不可用、AYT 無指定館。",
   "bagSources": [
    [
     "行李 1 · airbaltic.com",
@@ -1111,7 +1331,8 @@ const serviceNotes = {
      "https://www.airbaltic.com/en/baggage/cabin-baggage"
     ]
    ]
-  }
+  },
+  "guest": "VIP 可攜1人及12歲以下兒童（官網列 up to 12）；登機證及 VIP 卡須出示。"
  },
  "DE": {
   "summary": [
@@ -1121,7 +1342,7 @@ const serviceNotes = {
    "1 件 20 kg",
    "亞美尼亞、黎巴嫩等航線另計。Economy Zero 不適用此免費託運額度。"
   ],
-  "access": "商務艙可在指定機場使用合作館。法蘭克福列有漢莎航空館及 Luxx Lounge，請核對航班當日開放區域。",
+  "access": "神鷹航空商務 Classic、Choice、Flex 均含出發地指定館，憑登機證入場；先搭接駁航班抵達神鷹出發機場亦可憑神鷹商務登機證使用。其他航空實際執飛的航段出發館、抵達目的地館均不包含。法蘭克福 T1 有漢莎 A/B/C 商務館、Luxx 在陸側（非轉機安全區）；請按當日登機區。全艙等可另經 Holiday Extras 購買指定館。",
   "bagSources": [
    [
     "行李 1 · condor.com",
@@ -1144,6 +1365,14 @@ const serviceNotes = {
    [
     "貴賓室 2 · condor.com",
     "https://www.condor.com/en-gb/information-services/flight-extras/airport-lounge/"
+   ],
+   [
+    "神鷹航空 · 商務艙票價與接駁",
+    "https://www.condor.com/en-us/information-services/travel-classes-fares/business-class/"
+   ],
+   [
+    "神鷹航空 · 加購 FAQ",
+    "https://www.condor.com/en-gb/information-services/help-contact/faq-frequently-asked-questions/extras/"
    ]
   ]
  },
@@ -1155,7 +1384,7 @@ const serviceNotes = {
    "不含",
    "Fly 套餐可在 10 kg 上方置物櫃行李與 25 kg 託運中擇一。"
   ],
-  "access": "部分機場可將 VIP 貴賓室加入訂位。付費前請確認所用航廈和入場時段。",
+  "access": "指定館加購限 Vueling 實際執飛且官網或 APP 訂位；購票時僅 APP 可加購，或購票後進管理訂位。西班牙機場一般限起飛前 4 小時，指定旺季期間可縮至 3 小時；其他國家依各館。會員等級與 Premium 快速通關不等於免費貴賓室；館別依購買憑證或適用的其他禮遇。",
   "label": "付費入場",
   "bagSources": [
    [
@@ -1171,6 +1400,14 @@ const serviceNotes = {
    [
     "貴賓室 · vueling.com",
     "https://www.vueling.com/en/vueling-services/prepare-your-trip/vip-lounges/"
+   ],
+   [
+    "Vueling · 貴賓室 FAQ",
+    "https://help.vueling.com/hc/en-gb/articles/19798800411025-VIP-Airport-Lounges"
+   ],
+   [
+    "Vueling Club · 會員等級",
+    "https://help.vueling.com/hc/en-gb/articles/19798798803985-Vueling-Club-tiers"
    ]
   ]
  },
@@ -1182,7 +1419,7 @@ const serviceNotes = {
    "依航線試算",
    "請用官網輸入實際航段和票價。單件重量上限不等於票價內含額度。"
   ],
-  "access": "杜拜及倫敦設有 Falcon Gold Lounge。巴林機場公告自 2026 年 10 月 7 日起整修，期間符合資格者改用 The Pearl Lounge，出發前請確認是否已恢復原館。",
+  "access": "Falcon Gold 商務艙及 Falconflyer Black／Gold／Silver 搭海灣航空實際執飛航班，使用自營或指定外站合作館（非 GF 實際執飛之共掛不含）。通常起飛前3–4小時入場，依站點。有付費或哩程兌換入場。巴林自營館2026/10/7起整修，期間合格旅客使用 The Pearl Lounge；官網仍列臨時方案。DXB T1 05:00–00:00，LHR T4 06:00–22:00。",
   "bagSources": [
    [
     "行李試算",
@@ -1201,8 +1438,25 @@ const serviceNotes = {
    [
     "巴林機場 · 整修公告",
     "https://www.bahrainairport.bh/airport-service/?category=1574&service=1585"
+   ],
+   [
+    "Falconflyer 會籍權益",
+    "https://www.gulfair.com/falconflyer/membership-benefits"
+   ],
+   [
+    "會員條款",
+    "https://www.gulfair.com/en/transparency/Falconflyer-Program-Terms-and-Conditions"
+   ],
+   [
+    "BAH 整修與館別",
+    "https://www.gulfair.com/en/flying-with-us/at-the-airport/bahrain-falcon-gold-lounge"
+   ],
+   [
+    "哩程兌換入場",
+    "https://www.gulfair.com/falconflyer/redeem/lounge-access"
    ]
-  ]
+  ],
+  "guest": "Black 2位、Gold 1位、Silver 本人，同行者須搭 GF 航班。"
  },
  "KU": {
   "summary": [
@@ -1212,7 +1466,7 @@ const serviceNotes = {
    "2 件各 23 kg",
    "限一般經濟艙適用航線，Saver、Zero Bag 和例外航線另查。"
   ],
-  "access": "持頭等或商務艙票的旅客可使用科威特機場 Bayan Lounge。",
+  "access": "KWI T4 出發：Royal／頭等艙可用 Elite Lounge；頭等／商務可用 Bayan Lounge。Oasis Platinum 無論艙等入 Elite、Gold 商務艙入 Elite／經濟艙入 Oasis，Silver 只能本人使用 Al Mubarakiya（KWI T4）。Gold 與 Platinum 亦可用 KU 實際執飛航班指定外站館。",
   "bagSources": [
    [
     "行李 1 · kuwaitairways.com",
@@ -1227,8 +1481,17 @@ const serviceNotes = {
    [
     "貴賓室 · kuwaitairways.com",
     "https://www.kuwaitairways.com/en/information/pages/products-services.aspx"
+   ],
+   [
+    "Oasis 會籍禮遇表",
+    "https://kuwaitairways.com/en/Oasis/Pages/TierBenefits.aspx"
+   ],
+   [
+    "Oasis Silver",
+    "https://www.kuwaitairways.com/en/Oasis/Pages/OasisSilver.aspx"
    ]
-  ]
+  ],
+  "guest": "Platinum 2人、Gold 1人，同行須搭 KU 航班；Silver 本人。"
  },
  "FZ": {
   "summary": [
@@ -1238,7 +1501,7 @@ const serviceNotes = {
    "0／20／30 kg",
    "Lite 不含，Value 20 kg，Flex 30 kg。個別航線依票面。"
   ],
-  "access": "搭乘 flydubai 從杜拜第二航廈出發的商務艙、Emirates Skywards 白金與金卡會員可入場。經濟艙金卡旅客仍需回指定登機門。",
+  "access": "DXB T2 自營商務貴賓室全年24h，商務艙、Skywards 金／白金可免費進館；商務與白金可於館內登機，經濟艙金卡須依登機證到指定門。T2 出發或轉機經濟艙可於起飛前48小時線上報到開放後或現場加購4小時；信用卡／其他會籍不適用。T3 出發商務艙用 EK 商務館，金卡用 EK 商務、白金用 EK 頭等（B/C 依登機門）。外站依官方指定清單。競標升等不含入場（合資格金／白金除外）；線上報到直接購買升等的專屬 FAQ 宣稱含 T2/T3 入場，但一般報到頁說不含，請於購買前確認該筆升等權益。",
   "bagSources": [
    [
     "行李 1 · flydubai.com",
@@ -1253,8 +1516,33 @@ const serviceNotes = {
    [
     "貴賓室 · flydubai.com",
     "https://www.flydubai.com/en/flying-with-us/business-class/business-class-lounge/"
+   ],
+   [
+    "Skywards · flydubai 合作館條款",
+    "https://www.emirates.com/english/skywards/emirates-skywards-programme-rules/"
+   ],
+   [
+    "阿聯酋航空 · 夥伴站點條款",
+    "https://www.emirates.com/english/experience/our-lounges/partners/terms-and-conditions/"
+   ],
+   [
+    "競標升等",
+    "https://www.flydubai.com/en/book-and-manage/upgrade-to-business-class/"
+   ],
+   [
+    "線上報到付費升等 FAQ",
+    "https://www.flydubai.com/en/flying-with-us/check-in/online-check-in/upgrade-to-business-faqs/"
+   ],
+   [
+    "線上報到",
+    "https://www.flydubai.com/en/flying-with-us/check-in/online-check-in/"
+   ],
+   [
+    "全球指定貴賓室",
+    "https://www.flydubai.com/en/flying-with-us/business-class/worldwide-business-class-lounges/"
    ]
-  ]
+  ],
+  "guest": "T2 自營館無免費攜伴；購買入場資格的成人所帶未滿2歲嬰兒免費，2歲以上另購。T3 EK 合作館金1成人或兒童，白金1成人及2名未滿17歲兒童；外站 flydubai 指定館本人。"
  },
  "G9": {
   "summary": [
@@ -1264,7 +1552,7 @@ const serviceNotes = {
    "按訂位選購",
    "可選 20、30 或 40 kg，限件數依購買方案和航線確認。"
   ],
-  "access": "可在指定機場加購貴賓室服務，是否可訂以管理訂位顯示為準。",
+  "access": "可於指定機場另購貴賓室（管理訂位／機場服務）；Ultimate 等票價與 AirRewards 會員沒有列明自動免費入場。沙迦 The Lounge 24小時營業，可於起飛前3小時使用；依館方費用，2–11歲半價，另加5% VAT，實際價格依預訂。",
   "label": "付費入場",
   "bagSources": [
    [
@@ -1284,8 +1572,21 @@ const serviceNotes = {
    [
     "貴賓室 2 · airarabia.com",
     "https://www.airarabia.com/manage/add-extras/add-airport-services"
+   ],
+   [
+    "Air Arabia 票價",
+    "https://www.airarabia.com/en/plan/reservation/fare-types"
+   ],
+   [
+    "AirRewards 條款",
+    "https://www.airarabia.com/en/airrewards/air-rewards-terms-and-conditions"
+   ],
+   [
+    "沙迦機場 The Lounge",
+    "https://www.sharjahairport.ae/en/traveller/airport-facilities/dining/the-airport-lounge/"
    ]
-  ]
+  ],
+  "guest": "一般按人購買，依各館兒童及入場條款。"
  },
  "B6": {
   "summary": [
@@ -1295,8 +1596,8 @@ const serviceNotes = {
    "依票種",
    "BlueFirst、BlueFirst Flex、Mint 與 Mint Flex 含 2 件託運。一般票請查適用費用。"
   ],
-  "access": "Mosaic 4、JetBlue Premier 持卡人及符合條件的 Mint／Mint Flex 旅客可入場。Main Base 與 EvenMore Base 不適用。",
-  "guest": "Mosaic 4 或 Premier 持卡人可免費帶 1 位，其他身分依方案。",
+  "access": "JFK T5／BOS C BlueHouse：Mint／Mint Flex 票價免費；Mint Base、BlueFirst 需另具 Mosaic 4、Premier 主／附卡、或符合購買通行證資格。Main Base、EvenMore Base 全部不適用；限 B6 實際執飛當日登機證、照片證件，非共掛或聯運。起飛前3小時或同日 B6 轉機可入場，不含單純抵達。Mosaic 1–3、Plus／Business 卡可購單次券（Mosaic 3 USD59，其餘 USD79），數位購買有效365日；符合條件同日兩館轉機可重複使用。",
+  "guest": "Mosaic 4／Premier 主附卡各1位免費，其餘 USD39；Mint／Mint Flex 本人免費、同行 USD39。未滿2歲嬰兒不占名額且免費。同行須持當日合格 B6 航班登機證，與邀請人同入場及停留，可不同航班／訂位。",
   "bagSources": [
    [
     "行李 1 · jetblue.com",
@@ -1315,6 +1616,10 @@ const serviceNotes = {
    [
     "捷藍航空 · 波士頓及紐約入場條件",
     "https://news.jetblue.com/latest-news/press-release-details/2026/Welcome-Home-Boston-JetBlue-to-Open-Second-BlueHouse-Lounge-Adds-New-Access-for-Mint-Customers/default.aspx"
+   ],
+   [
+    "BlueHouse 2026/12/1 正式條款",
+    "https://www.jetblue.com/bluehouse/terms-and-conditions"
    ]
   ]
  },
@@ -1326,7 +1631,7 @@ const serviceNotes = {
    "不含",
    "可單獨購買登機箱及託運，或選含行李的套裝。"
   ],
-  "access": "丹佛機場 A 登機區的 Capital One Lounge 列有單次付費入場方案，視當日容量及現場條件而定。 此為機場另售的付費服務。",
+  "access": "Frontier Miles 官方 2026 與2027 新會員禮遇並無自動提供貴賓室。丹佛機場 A34 夾層 Capital One Lounge 05:00–21:00，機場公告單次付費 USD90 起，視容量與發卡行資格；非 Frontier 會籍權益。",
   "label": "機場另購",
   "bagSources": [
    [
@@ -1338,6 +1643,14 @@ const serviceNotes = {
    [
     "貴賓室 · flydenver.com",
     "https://www.flydenver.com/relax/capital-one-plaza-premium-lounge/"
+   ],
+   [
+    "Frontier Miles · 2027會員權益",
+    "https://www.flyfrontier.com/frontiermiles/earn-and-elite-status-changes/"
+   ],
+   [
+    "Frontier Miles · 會員條款",
+    "https://www.flyfrontier.com/frontiermiles/terms-and-conditions"
    ]
   ]
  },
@@ -1349,7 +1662,7 @@ const serviceNotes = {
    "另付費",
    "一般託運單件限 23 kg，超重費與第一件費用分開。"
   ],
-  "access": "WestJet Rewards 白金與金卡依會籍享免費入場。銀卡與 Teal 會員要持有效使用券。",
+  "access": "卡加利 YYC Elevation Lounge：WestJet Platinum／Gold 依會籍免費，Silver／Teal 須有效券；合格 787 商務艙票及其銜接航班可用，但起飛前 24 小時內或機場付費升等不含。Delta Diamond／Platinum／Gold 搭含加拿大－美國 Delta／WestJet 實際執飛航段之合資格行程、Delta One 當日國際行程可依規則入場；該館無法由美國出發區抵達。Priority Pass、Mastercard Travel Pass（DragonPass）、LOUNGE CLUB、Diners Club 依各計畫。搭 WS 自費成人 CAD59、2–17 歲30；其他航空成人65、兒童33，另加 GST；未滿2歲免費。限起飛前3小時且最多停留3小時。",
   "bagSources": [
    [
     "行李 1 · westjet.com",
@@ -1368,8 +1681,21 @@ const serviceNotes = {
    [
     "貴賓室 · westjet.com",
     "https://www.westjet.com/en-gb/airport/lounges/elevation-lounge-access?searchPage=s-searchPage"
+   ],
+   [
+    "WestJet · Platinum",
+    "https://www.westjet.com/en-gb/rewards/tiers/platinum"
+   ],
+   [
+    "WestJet · Gold",
+    "https://www.westjet.com/en-gb/rewards/tiers/gold"
+   ],
+   [
+    "WestJet · Silver",
+    "https://www.westjet.com/en-gb/rewards/tiers/silver"
    ]
-  ]
+  ],
+  "guest": "Gold／Platinum 攜伴及家庭權益依會員明細；單次券不等於無限制攜伴。"
  },
  "PD": {
   "summary": [
@@ -1379,7 +1705,7 @@ const serviceNotes = {
    "另付費",
    "Basic、Standard 的第一件託運另收費，一般每件上限 23 kg。"
   ],
-  "access": "多倫多皮爾遜機場第三航廈的 Plaza Premium Lounge 有單次使用方案。應依國內、國際或美國出境區選館，不適用市區的 YTZ 機場。 此為機場另售的付費服務。",
+  "access": "Porter 全經濟艙，VIPorter 等級表及 Reserve 禮遇未列一般免費貴賓室。多倫多皮爾遜 T3 Plaza Premium 為自費館，依國內、國際或美國出境區分館；YTZ／MET 一般出發休息區不等於付費或會員館。BMO VIPorter World／World Elite 信用卡給 Mastercard Travel Pass 會員資格，單次每人 32 美元，須先註冊，並非免費入場。",
   "label": "機場另購",
   "bagSources": [
    [
@@ -1403,6 +1729,18 @@ const serviceNotes = {
    [
     "貴賓室 2 · torontopearson.com",
     "https://www.torontopearson.com/en/shop-dine-relax/toronto-airport-relax/plaza-premium-lounge-t3-after-can-intl-c32"
+   ],
+   [
+    "Porter · VIPorter 等級",
+    "https://www.flyporter.com/en-us/about-porter/viporter"
+   ],
+   [
+    "BMO · VIPorter World Elite",
+    "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-viporter-world-elite-mastercard/"
+   ],
+   [
+    "Porter · BMO 卡權益",
+    "https://enjoy.flyporter.com/2025/bmo_porter/index.html"
    ]
   ]
  },
@@ -1414,7 +1752,7 @@ const serviceNotes = {
    "1 或 2 件",
    "每件 23 kg，件數依航線。指定南美國內線 Basic 不含託運。"
   ],
-  "access": "聖地牙哥與利馬依艙等、會籍分配不同館別。波哥大、聖保羅及布宜諾斯艾利斯另有國際線館。憑艙等入場須符合當日出發航段資格。",
+  "access": "SCL/LIM Signature 館：Black Signature、Black、Premium Business；Premium 館：Platinum、國際 Premium Economy，另有 SCL WorldMember 指定Santander卡。GRU、BOG、EZE、MIA 各有國際出發館。單憑 Premium Business／Premium Economy 只限當日合格實際執飛國際段，不含經濟艙停留或接駁。Black Signature Black Platinum 搭 LATAM 或指定合作航班依場館資格；Delta One、SkyMiles Diamond/Platinum/Gold、Iberia、Qatar、Qantas 等依個別站、航段與卡級。各銀行及DragonPass另依發卡地、票種及方案。",
   "bagSources": [
    [
     "行李 1 · latamairlines.com",
@@ -1433,8 +1771,33 @@ const serviceNotes = {
    [
     "貴賓室 2 · latamairlines.com",
     "https://www.latamairlines.com/us/en/experience/airport/lounges-and-facilities/santiago"
+   ],
+   [
+    "利馬館",
+    "https://www.latamairlines.com/uy/en/experience/airport/lounges-and-facilities/lima"
+   ],
+   [
+    "聖保羅館",
+    "https://www.latamairlines.com/us/en/experience/airport/lounges-and-facilities/sao-paulo"
+   ],
+   [
+    "布宜諾斯艾利斯館",
+    "https://www.latamairlines.com/gb/en/experience/airport/lounges-and-facilities/buenos-aires"
+   ],
+   [
+    "波哥大館",
+    "https://www.latamairlines.com/br/pt/experiencia/aeroporto/lounges-e-salas/bogota"
+   ],
+   [
+    "邁阿密館",
+    "https://www.latamairlines.com/br/pt/experiencia/aeroporto/lounges-e-salas/miami"
+   ],
+   [
+    "入場及使用規章",
+    "https://www.latamairlines.com/au/en/experience/airport/lounges-and-facilities/access-conditions"
    ]
-  ]
+  ],
+  "guest": "LATAM自營班 Black Signature 1位及指定直系家人（配偶、子女或父母）；Black/Platinum 1位；部分合作班限同班1位；艙等本人。依個別館規，權益不得累加。"
  },
  "G3": {
   "summary": [
@@ -1444,8 +1807,8 @@ const serviceNotes = {
    "另付費",
    "一般託運每件 23 kg，額外行李可透過官網加購。"
   ],
-  "access": "聖保羅 GRU 與里約 GIG 各設國內、國際出發館，限持本站出發登機證的合格票價或會員使用。",
-  "guest": "Smiles Diamante 可帶 1 位，Magno 可帶配偶、子女及另 1 位同行者。",
+  "access": "GRU 與 GIG 各有國內及國際出發館，須持當日該站該區的出發登機證、不含單純抵達；最長4小時。Premium Economy、GOL Premium、Business INSIGNIA 合格票價免費；Smiles Diamante／Magno 免費。GOL Smiles Infinite 主卡不限次可帶1人，Platinum 主卡每曆年2次本人，限 GOL 或指定合作航班。LifeMiles Gold／Diamond／Magno 搭 Avianca 或 GOL 有8次額度。另可依館方付費。Priority Pass 及 LoungeKey 按各館（LoungeKey 只列 GIG 國內）；DragonPass GRU／GIG。",
+  "guest": "Diamante 1人，Magno 配偶、子女（須證件）及另外1人；持卡與合作方案依各自額度。",
   "bagSources": [
    [
     "行李 · voegol.com.br",
@@ -1456,6 +1819,18 @@ const serviceNotes = {
    [
     "貴賓室 · voegol.com.br",
     "https://www.voegol.com.br/pt-br/servicos-gol/lounge-gol-smiles"
+   ],
+   [
+    "GOL Smiles 現行館別及票價",
+    "https://www.voegol.com.br/pt/servicos-gol/lounge-gol-smiles"
+   ],
+   [
+    "聯名卡條款 §10",
+    "https://www.voegol.com.br/pt/servicos-gol/cartao-de-credito-gol-smiles/"
+   ],
+   [
+    "LifeMiles 夥伴入場",
+    "https://www.lifemiles.com/landing/partners/airline/AV-elite?cuid=2fbaafdf235d64d5ca88b6c4f86bd057"
    ]
   ]
  },
@@ -1467,7 +1842,7 @@ const serviceNotes = {
    "依票種及會籍",
    "一般託運每件 23 kg。是否含免費件數須核對票價與會員身分。"
   ],
-  "access": "坎皮納斯機場列有 Azul 貴賓室，依航班、會員或合作方案核對入場資格。另有付費通行證。",
+  "access": "坎皮納斯 VCP 國際線 Azul Lounge：商務艙及 Diamante Unique 會員可依資格免費使用。會員須持當日 Azul 實際執飛 VCP 國際出發登機證；禮遇限本人，子女可依優惠價格另購，入場視空位。2026/4/1 起一般 Diamante 及 Itaú Visa Infinite／Mastercard Skyline／Platinum 不再享 VCP 免費；CGH Advantage 合作權益已取消。United Premier Gold、Platinum、1K 搭 Azul 實際執飛合格航班仍有 VCP 入場。其他付費及夥伴資格依館方。",
   "bagSources": [
    [
     "行李 · voeazul.com.br",
@@ -1478,8 +1853,21 @@ const serviceNotes = {
    [
     "坎皮納斯機場 · 館別",
     "https://www.viracopos.com/en_us/passager/"
+   ],
+   [
+    "Azul Fidelidade 2026 會員條款 §18–19",
+    "https://www.voeazul.com.br/br/pt/programa-fidelidade/regulamento/niveis.html"
+   ],
+   [
+    "國際線座艙",
+    "https://www.voeazul.com.br/br/pt/sua-viagem/assentos"
+   ],
+   [
+    "國際出發及轉機",
+    "https://www.voeazul.com.br/br/pt/sua-viagem/experimente/produtos-azul/internacional"
    ]
-  ]
+  ],
+  "guest": "Diamante Unique 限本人，子女可另購，其他資格依合作條款。"
  },
  "VA": {
   "summary": [
@@ -1489,7 +1877,7 @@ const serviceNotes = {
    "1 件 23 kg",
    "Choice、Flex 的一般及 Red 會員，Lite 另計。高卡會員另有增加件數規定。"
   ],
-  "access": "維珍澳洲設有 7 間國內線館。商務艙、合格 Velocity 會員與貴賓室會員也可在有空位時於抵達後使用至落地後 60 分鐘。",
+  "access": "澳洲國內線：Velocity 白金 Plus／白金及金卡、商務艙與付費貴賓室會籍可用當日 VA 出發館；有空位時亦可於 VA 抵達後 60 分鐘內使用。銀卡每會籍年度 2 張單次券（有效 12 個月），不含抵達。自費單次限出發前 2 小時；成人 AUD65、2–17 歲 AUD45、未滿 2 歲免費。國際與夥伴館依各站及合作規則。",
   "bagSources": [
    [
     "行李 1 · virginaustralia.com",
@@ -1513,7 +1901,8 @@ const serviceNotes = {
     "維珍澳洲 · 各會籍與抵達後入場",
     "https://www.virginaustralia.com/jp/en/travel-info/at-the-airport/lounge/"
    ]
-  ]
+  ],
+  "guest": "白金 Plus／白金可帶 3 位成人及最多 3 位 2–17 歲兒童，金卡與貴賓室會員 1 位成人及最多 3 位 2–17 歲兒童，未滿 2 歲免費。Velocity 金／白金之賓客無須搭機，但須與會員同時進出；商務艙本人。銀卡若代同行者兌換券，同行須搭當日 VA。"
  },
  "TN": {
   "summary": [
@@ -1523,7 +1912,7 @@ const serviceNotes = {
    "1 件 23 kg",
    "聯程與特殊票種以電子機票列示為準。"
   ],
-  "access": "Poerava 商務艙及 Club Tiare GOLD 享指定館禮遇，金卡可邀 1 位同班機旅客。另可購買 Lounge Pass。",
+  "access": "Poerava 商務艙及 Club Tiare Gold 享指定館；Gold 可邀同班 1 人。Lounge Pass 可選出發單站或指定 TN 實際執飛中轉雙站，出發單站：PPT 6,000 XPF、LAX Star Alliance 75 USD、CDG Extime 100 EUR、NRT JAL Sakura 11,000 JPY、AKL Strata 85 NZD。可於訂位、管理訂位、旅行社或當日報到加購，視空位，須出示入場憑證。",
   "bagSources": [
    [
     "行李 · airtahitinui.com",
@@ -1549,7 +1938,7 @@ const serviceNotes = {
    "1 件 23 kg",
    "限所列航段，往返法國本土與島際航線另有規定。"
   ],
-  "access": "Business Hibiscus 商務艙可使用指定館。合格經濟艙、豪經艙旅客可於出發前至少 24 小時加購，每人一券。",
+  "access": "Hibiscus 商務艙、Aircalin 訂閱會員及 Flying Blue Gold／Platinum 可用指定館。SB 班號且 Aircalin 實際執飛的經濟／豪經旅客可於出發前至少 24 小時加購指定館，每張限本人，不可轉讓或退費；單次最多 3 小時。努美阿館依航線提前 2 或 2.5 小時開放；SB500／501 合資格 Lounge Access 另包含曼谷中轉 Miracle Business Lounge。",
   "bagSources": [
    [
     "行李 1 · aircalin.com",
@@ -1572,8 +1961,17 @@ const serviceNotes = {
    [
     "Aircalin · Business Hibiscus",
     "https://us.aircalin.com/en/business-hibiscus-class"
+   ],
+   [
+    "Aircalin · 資格 FAQ",
+    "https://www.aircalin.com/en/faq"
+   ],
+   [
+    "Aircalin · Flying Blue",
+    "https://us.aircalin.com/en/flying-blue?rd=1"
    ]
-  ]
+  ],
+  "guest": "Aircalin 訂閱會員同行加購最多 2 人享公開價 75 折，視空位。Flying Blue Gold／Platinum／Club 2000 接 Air France 或 KLM 國際線時可帶 1 人，須出示相關登機證並視館內容量。"
  },
  "MK": {
   "summary": [
@@ -1583,7 +1981,7 @@ const serviceNotes = {
    "依票面件數",
    "一般每件託運上限 23 kg。免費件數依航線、票價與會籍確認。"
   ],
-  "access": "商務艙及 Kestrelflyer 金卡可免費入場。模里西斯自營館最多使用 4 小時，經濟艙可依空位付費入場。",
+  "access": "Amédée Maingard Lounge（Tamarin 1樓／Chamarel 2樓）：MK 商務艙及 Kestrelflyer Gold 搭 MK 實際執飛合格付費票免費；最多起飛前4小時。指定外站 Gold 限本人。銀卡可在 MRU 05:30–10:00 付 MUR1000。普通經濟艙依空位付 EUR55 成人、12歲以下依館方兒童條款 EUR35、未滿2歲免費；合作館依資格。",
   "bagSources": [
    [
     "行李 1 · airmauritius.com",
@@ -1598,8 +1996,17 @@ const serviceNotes = {
    [
     "貴賓室 · airmauritius.com",
     "https://www.airmauritius.com/en/before-you-fly/customise-your-journey/lounge%20access"
+   ],
+   [
+    "Kestrelflyer 會員正式權益",
+    "https://www.airmauritius.com/en/kestrelflyer/about-kestrelflyer/benefits"
+   ],
+   [
+    "會員條款",
+    "https://www.airmauritius.com/en/kestrelflyer/about-kestrelflyer/programme/kestrelflyer-terms-and-conditions"
    ]
-  ]
+  ],
+  "guest": "Gold 在 MRU 同班1位；其他外站本人；普通付費按人。"
  },
  "4Z": {
   "summary": [
@@ -1609,7 +2016,7 @@ const serviceNotes = {
    "合計 20 kg",
    "商務艙一般託運 30 kg，聯程另查。"
   ],
-  "access": "指定國內及區域航線的商務艙 C、J、Z、D、全額經濟艙 Y 或符合條件的 Skybucks Emerald 會員適用。登機前 90 分鐘開放入場，國內線另有尖峰限制。",
+  "access": "合格 Airlink 國內及區域航班商務 C/J/Z/D、全價經濟 Y、Skybucks Emerald 或 Black 可免費入約翰尼斯堡、德班、開普敦指定 SLOW 館。12 月版訂位手冊列國內登機前90分鐘、國際無時段限制；會員 FAQ 另列起飛前2小時，請以當班確認。國內尖峰平日05:00–07:00、13:00–17:30，週日15:00–17:30；JNB 國際館無尖峰限制。",
   "bagSources": [
    [
     "行李 · flyairlink.com",
@@ -1620,8 +2027,21 @@ const serviceNotes = {
    [
     "貴賓室 · flyairlink.com",
     "https://www.flyairlink.com/slow-lounge-access"
+   ],
+   [
+    "Airlink · 2026/12 訂位政策 §23",
+    "https://www.flyairlink.com/sites/default/files/files/AirlinkReservationsPolicyV8DEC2026.pdf#page=14"
+   ],
+   [
+    "Skybucks · 會員 FAQ",
+    "https://www.flyairlink.com/skybucks/faq"
+   ],
+   [
+    "Skybucks · 會員等級",
+    "https://www.flyairlink.com/skybucks/tiers-benefits"
    ]
-  ]
+  ],
+  "guest": "會員 FAQ 列未滿2歲免費；一般攜伴按當站條件。"
  },
  "WB": {
   "summary": [
@@ -1653,7 +2073,7 @@ const serviceNotes = {
    "15／23／30 kg",
    "Fly 15 kg、Fly Flex 23 kg、Fly Flex + 30 kg。奧克尼群島島際航班另計。"
   ],
-  "access": "洛根航空表示在格拉斯哥沒有自營館。另有機場 UpperDeck Lounge，須獨立確認入場與付費方式，機票本身不保證入場。 此為機場另售的付費服務。",
+  "access": "洛根航空未列自營館或會籍、Fly/Fly Flex/Fly Flex+自動免費入場；GLA 主航廈安檢後 UpperDeck 另購，通常可於起飛前3小時使用，05:00–20:30（館獨立頁列04:45，請以預訂時段為準）。DUB 及 MAN 另有機場付費館。",
   "label": "機場另購",
   "bagSources": [
    [
@@ -1669,8 +2089,25 @@ const serviceNotes = {
    [
     "貴賓室 · loganair.co.uk",
     "https://www.loganair.co.uk/en-gb/flights-from-glasgow"
+   ],
+   [
+    "Loganair 票價",
+    "https://www.loganair.co.uk/book/"
+   ],
+   [
+    "Glasgow UpperDeck",
+    "https://www.glasgowairport.com/at-the-airport/airport-services/upperdeck-lounge/"
+   ],
+   [
+    "Glasgow 機場入場條款",
+    "https://www.glasgowairport.com/terms-and-conditions/lounge-code-of-conduct/"
+   ],
+   [
+    "Loganair Manchester 機場",
+    "https://www.loganair.co.uk/en-gb/flights-from-manchester"
    ]
-  ]
+  ],
+  "guest": "UpperDeck 0–3歲免費，4–17歲兒童票，未滿18歲須成人陪同；其餘依館規。"
  },
  "3C": {
   "summary": [
@@ -1680,7 +2117,7 @@ const serviceNotes = {
    "1 或 2 件",
    "Saver 1 件，Full Economy 2 件，每件 23 kg。"
   ],
-  "access": "查塔姆航空從奧克蘭國內航廈 A 區辦理報到。機場的 Strata Lounge 位於國際線出境區，搭國內線不能直接前往。",
+  "access": "查塔姆航空奧克蘭區域／查塔姆群島航班於國內航廈 A 區報到，國際出境區 Strata Lounge 並非國內線可直接進入。Green Miles 官網列積分及免費機票等，未公布會籍貴賓室權益。",
   "label": "航廈限制",
   "bagSources": [
    [
@@ -1696,6 +2133,10 @@ const serviceNotes = {
    [
     "奧克蘭機場 · 國際線館別",
     "https://www.prod.aucklandairport.co.nz/eat-and-relax/strata-lounge"
+   ],
+   [
+    "查塔姆航空 · Green Miles",
+    "https://www.airchathams.co.nz/green-miles"
    ]
   ]
  }

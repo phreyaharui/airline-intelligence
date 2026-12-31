@@ -1,6 +1,102 @@
 // Each entry belongs to the specified operating carrier and airport. Source indices point to the reference pairs below.
 const loungeGuide = {
  "airports": {
+  "MCO": "奧蘭多",
+  "TPA": "坦帕",
+  "TLV": "特拉維夫",
+  "SSA": "薩爾瓦多",
+  "POA": "阿雷格里港",
+  "NAT": "納塔爾",
+  "MCZ": "馬塞約",
+  "FLN": "弗洛里亞諾波利斯",
+  "CWB": "庫里奇巴",
+  "BSB": "巴西利亞",
+  "CNF": "美景市",
+  "BEL": "貝倫",
+  "GND": "格瑞那達",
+  "MID": "梅里達",
+  "GDL": "瓜達拉哈拉",
+  "MTY": "蒙特雷",
+  "OGG": "卡胡盧伊",
+  "KOA": "科納",
+  "ITO": "希洛",
+  "LIH": "利胡埃",
+  "WRO": "弗羅茨瓦夫",
+  "VCE": "威尼斯",
+  "VNO": "維爾紐斯",
+  "TLL": "塔林",
+  "SVG": "斯塔萬格",
+  "SVQ": "塞維亞",
+  "POZ": "波茲南",
+  "PMI": "馬略卡",
+  "MLA": "馬爾他",
+  "LUX": "盧森堡",
+  "KRK": "克拉科夫",
+  "KBV": "喀比",
+  "HAJ": "漢諾威",
+  "GDN": "格但斯克",
+  "BLL": "比隆",
+  "BIO": "畢爾包",
+  "BGO": "卑爾根",
+  "GOT": "哥德堡",
+  "PMO": "巴勒摩",
+  "WAW": "華沙",
+  "VDH": "洞海",
+  "HPH": "海防",
+  "RUH": "利雅德",
+  "CTA": "卡塔尼亞",
+  "AGP": "馬拉加",
+  "LYS": "里昂",
+  "MRS": "馬賽",
+  "MPL": "蒙佩利爾",
+  "NAP": "那不勒斯",
+  "TNG": "丹吉爾",
+  "BOD": "波爾多",
+  "TRN": "都靈",
+  "RBA": "拉巴特",
+  "EUN": "阿尤恩",
+  "OXB": "比索",
+  "OUD": "烏季達",
+  "VIL": "達赫拉",
+  "VLC": "瓦倫西亞",
+  "OPO": "波多",
+  "VKO": "莫斯科伏努科沃",
+  "YQR": "雷吉納",
+  "YYT": "聖約翰斯",
+  "YXE": "薩斯卡通",
+  "UPG": "望加錫",
+  "MED": "麥地那",
+  "TRV": "特里凡得琅",
+  "ATQ": "阿姆利則",
+  "SLL": "塞拉萊",
+  "HAM": "漢堡",
+  "LPA": "大加那利",
+  "FAO": "法魯",
+  "LEJ": "萊比錫",
+  "BSL": "巴塞爾",
+  "ACE": "蘭薩羅特",
+  "FMO": "明斯特奧斯納布呂克",
+  "STR": "斯圖加特",
+  "TFS": "特內里費南",
+  "IBZ": "伊比薩",
+  "FUE": "富埃特文圖拉",
+  "NUE": "紐倫堡",
+  "FNC": "豐沙爾",
+  "CGN": "科隆波昂",
+  "CUN": "坎昆",
+  "YEG": "艾德蒙頓",
+  "SPU": "斯普利特",
+  "DUS": "杜塞道夫",
+  "MBJ": "蒙特哥灣",
+  "YWG": "溫尼伯",
+  "ANU": "安地卡",
+  "YOW": "渥太華",
+  "EVN": "葉里溫",
+  "BGI": "巴貝多",
+  "FLR": "佛羅倫斯",
+  "GVA": "日內瓦",
+  "NQZ": "阿斯塔納",
+  "KKJ": "北九州",
   "SFO": "舊金山",
   "LAX": "洛杉磯",
   "ORD": "芝加哥歐海爾",
@@ -733,7 +829,7 @@ const loungeGuide = {
   ],
   [
    "票價組合比較",
-   "https://static.tigerairtw.com/www/events/newservice_EN/index.html"
+   "https://www.tigerairtw.com/en-US/article/fee-combination"
   ],
   [
    "關西貴賓室",
@@ -4250,6 +4346,822 @@ const loungeGuide = {
   [
    "星宇高雄開航公告",
    "https://latestnews.starlux-airlines.com/zh-TW/about-us/travel-advisories/advisories/latest-news/from-kaohsiung-to-kobe-okinawa"
+  ],
+  [
+   "星盟 2027/1/1 頭等艙同行規則 · ANA",
+   "https://www.ana.co.jp/ja/tw/travel-information/lounges/san-francisco/"
+  ],
+  [
+   "釜山航空台灣網站入場規則",
+   "https://tw.airbusan.com/content/common/service/loungePurchase"
+  ],
+  [
+   "全亞洲航空官方貴賓室條款",
+   "https://www.airasia.com/aa/about-us/en/gb/premium-flatbed-lounge.html"
+  ],
+  [
+   "BlueHouse 2026/12/1 正式條款",
+   "https://www.jetblue.com/bluehouse/terms-and-conditions"
+  ],
+  [
+   "GOL Smiles 聯名卡條款",
+   "https://www.voegol.com.br/pt/servicos-gol/cartao-de-credito-gol-smiles/"
+  ],
+  [
+   "Azul 2026 會員正式條款",
+   "https://www.voeazul.com.br/br/pt/programa-fidelidade/regulamento/niveis.html"
+  ],
+  [
+   "Oasis Club 會籍館別規則",
+   "https://kuwaitairways.com/en/Oasis/Pages/TierBenefits.aspx"
+  ],
+  [
+   "Iberia Sorolla 官方開幕公告",
+   "https://grupo.iberia.com/news/08092026/iberia-elevates-the-premium-experience-with-the-opening-of-the-emerald-lounge-sorolla"
+  ],
+  [
+   "LATAM Miami 館別及整修",
+   "https://www.latamairlines.com/br/pt/experiencia/aeroporto/lounges-e-salas/miami"
+  ],
+  [
+   "邁阿密機場貴賓室一覽",
+   "https://www.miami-airport.com/clubs-and-lounges.asp"
+  ],
+  [
+   "IndiGo · Stretch 國際票價表",
+   "https://www.goindigo.in/indigo-stretch.html"
+  ],
+  [
+   "IndiGo · Norse 濕租國際線",
+   "https://www.goindigo.in/indigo-norse-airlines.html?loginPopup=true"
+  ],
+  [
+   "全日空 · 羽田南側 ANA LOUNGE",
+   "https://www.ana.co.jp/en/jp/guide/lounge/domestic/hnd-south/"
+  ],
+  [
+   "Asante Rewards · 會員權益",
+   "https://asante.kenya-airways.com/pages/benefit"
+  ],
+  [
+   "廣島機場 · Maple 整修與購物券",
+   "https://www.hij.airport.jp/tw/news/2026/08/temporary-store-maple.html"
+  ],
+  [
+   "熊本機場 · Lounge ASO 設施",
+   "https://www.kumamoto-airport.co.jp/zh-TW/facilities/lounge/"
+  ],
+  [
+   "鹿兒島機場 · 國際線有料貸室",
+   "https://www.koj-ab.co.jp/service/international-grouplounge.html"
+  ],
+  [
+   "越捷 · 官方航廈表",
+   "https://seo.vietjetair.com/en/pages/to-have-a-good-flight-1599448842652/airports-and-terminals-operated-by-vietjet-1794198027254"
+  ],
+  [
+   "Encalm · DEL Privé 出發館",
+   "https://encalm.com/services/encalmprive"
+  ],
+  [
+   "環亞 · 香港各館",
+   "https://www.plazapremiumlounge.com/en-UK/find/china-regions/hong-kong/hong-kong/hong-kong-international-airport"
+  ],
+  [
+   "關西機場 · KIX 各館",
+   "https://www.kansai-airport.or.jp/tw/service/business/kixlounge"
+  ],
+  [
+   "越捷 · 成都天府機場代碼",
+   "https://www.vietjetair.com/en/destinations/page/14"
+  ],
+  [
+   "澳航貴賓室通則",
+   "https://www.qantas.com/en-au/at-the-airport/lounges"
+  ],
+  [
+   "丹佛機場 Capital One 貴賓室現行入場方式",
+   "https://www.flydenver.com/blog/the-plaza-premium-lounge-in-partnership-with-capital-one-at-den-what-to-know-before-you-go/"
+  ],
+  [
+   "格拉斯哥機場 UpperDeck 貴賓室",
+   "https://www.glasgowairport.com/at-the-airport/airport-services/upperdeck-lounge/"
+  ],
+  [
+   "多倫多機場航空公司航廈表",
+   "https://www.torontopearson.com/en/airlines"
+  ],
+  [
+   "ANA 新千歲國內線 ANA Lounge",
+   "https://www.ana.co.jp/ja/jp/guide/lounge/domestic/cts/"
+  ],
+  [
+   "ANA 新千歲國內線 Suite Lounge",
+   "https://www.ana.co.jp/ja/jp/guide/lounge/domestic/cts-suite/"
+  ],
+  [
+   "ANA 貴賓室會籍入場條件",
+   "https://www.ana.co.jp/ja/jp/guide/lounge/search/"
+  ],
+  [
+   "ANA 貴賓室艙等入場條件",
+   "https://www.ana.co.jp/ja/jp/guide/lounge/search/class/"
+  ],
+  [
+   "ANA 日本國內線付費入場",
+   "https://www.ana.co.jp/en/sg/guide/lounge/domestic/paidservice/ana-lounge/"
+  ],
+  [
+   "ANA Card Premium 入場條件",
+   "https://www.ana.co.jp/ja/jp/guide/lounge/search/card/"
+  ],
+  [
+   "國泰札幌 Royal Lounge",
+   "https://www.cathaypacific.com/cx/en_GB/destinations/lounges/sapporo-cts/royal-lounge-airside.html"
+  ],
+  [
+   "新千歲國際線機場館別",
+   "https://www.hokkaido-airports.com/ja/new-chitose/service/waitingroom-lounge/inter-lounge/"
+  ],
+  [
+   "星悅 VEGA 現行條款",
+   "https://www.starflyer.jp/mileage/mileage-vega/service.html"
+  ],
+  [
+   "星悅 VEGA 入場券",
+   "https://www.starflyer.jp/mileage/usemile/detail/coupon_vega_lounge.html"
+  ],
+  [
+   "羽田機場貴賓室",
+   "https://tokyo-haneda.com/service/facilities/lounge.html"
+  ],
+  [
+   "北九州 Himawari",
+   "https://www.kitakyu-air.jp/rev-airport-guide/rev-lounge.html"
+  ],
+  [
+   "福岡 TIME South",
+   "https://www.fukuoka-airport.jp/service/card-lounge01-s.html"
+  ],
+  [
+   "福岡 TIME North",
+   "https://www.fukuoka-airport.jp/service/card-lounge01.html"
+  ],
+  [
+   "桃園 T1 環亞 C 區",
+   "https://www.plazapremiumlounge.com/en-uk/find/china-regions/taiwan/taipei/taiwan-taoyuan-international-airport/international-departures-terminal-one-zone-c"
+  ],
+  [
+   "海灣航空巴林館整修",
+   "https://www.gulfair.com/en/flying-with-us/at-the-airport/bahrain-falcon-gold-lounge"
+  ],
+  [
+   "巴林機場 Pearl Lounge 位置",
+   "https://www.bahrainairport.bh/faq/"
+  ],
+  [
+   "JAC 當期運航路線",
+   "https://www.jac.co.jp/network/"
+  ],
+  [
+   "最新自營館計畫與逐站開幕目標",
+   "https://newsroom.southwest.com/news-and-stories/news-release/southwest-icon-lounge-is-denver-bound-planned-as-the-largest-airline-lounge-in-t-MCGMSAXEFS7JFA5LQCG4GBNJ6WMY"
+  ],
+  [
+   "Airlink 2026 年 12 月 V8 訂位手冊 §23",
+   "https://www.flyairlink.com/sites/default/files/files/AirlinkReservationsPolicyV8DEC2026.pdf#page=14"
+  ],
+  [
+   "Skybucks FAQ",
+   "https://www.flyairlink.com/skybucks/faq"
+  ],
+  [
+   "SLOW 國內與國際入場規則",
+   "https://www.slow.co.za/slow/access"
+  ],
+  [
+   "華航金卡會員禮遇",
+   "https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits/gold.html"
+  ],
+  [
+   "華航翡翠卡會員禮遇",
+   "https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits/emerald"
+  ],
+  [
+   "華航晶鑽卡會員禮遇",
+   "https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits/paragon"
+  ],
+  [
+   "長榮／立榮國際線班號與會員權益",
+   "https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/"
+  ],
+  [
+   "Air Astana 2024 財務簡報（兩站 Shanyraq）",
+   "https://ir.airastana.com/media/8dd129ceffea074/air-astana-presentation_eng_21-11.pdf#page=16"
+  ],
+  [
+   "Air Astana 鑽石卡攜伴",
+   "https://ir.airastana.com/en/about-us/company-news/air-astana-launches-new-diamond-card-status-for-nomad-club/"
+  ],
+  [
+   "KLM Cityhopper 歐洲商務艙",
+   "https://www.klm.com/information/travel-class-extra-options/business-class-seats"
+  ],
+  [
+   "KLM Cityhopper 代飛規則",
+   "https://www.klm.com/information/ticket-services/partner-airlines/klm-cityhopper-partners"
+  ],
+  [
+   "Saga Lounge 營業與攜伴",
+   "https://www.icelandair.com/support/airports/saga-lounge/"
+  ],
+  [
+   "凱夫拉維克轉機及貴賓室位置",
+   "https://www.icelandair.com/support/pre-flight/connecting-at-keflavik/"
+  ],
+  [
+   "Saga Lounge 入場資格表",
+   "https://pixels.icelandair.com/4fab1af0-003b-4530-878e-602c1a7e0492.pdf#page=1"
+  ],
+  [
+   "Icelandair 各票價權益",
+   "https://www.icelandair.com/support/on-board/classes-of-service/"
+  ],
+  [
+   "DreamMiles 會員總覽",
+   "https://www.rwandair.com/tw-en/loyalty-program/dream-miles"
+  ],
+  [
+   "DreamMiles 會籍 FAQ",
+   "https://www.rwandair.com/ua-en/help-center/dreammiles/what-are-the-dreammiles-membership-tiers-and-their-benefits"
+  ],
+  [
+   "肯亞航空合作及付費館別",
+   "https://www.kenya-airways.com/en/experience/at-the-airport/lounge-services/"
+  ],
+  [
+   "肯亞航空各地方案差異",
+   "https://www.kenya-airways.com/en-sl/experience/at-the-airport/lounge-services/"
+  ],
+  [
+   "Air Mauritius 全球指定貴賓室",
+   "https://www.airmauritius.com/en-gb/flying-with-us/airport-lounges/other-lounges"
+  ],
+  [
+   "Air Tahiti Nui 貴賓室通行證 2026/2 V1.6",
+   "https://us.airtahitinui.com/sites/default/files/medias/files/2026-02/DRX_SQC_CGV%20Lounge%20Pass_V1.6_EN_.pdf#page=1"
+  ],
+  [
+   "Air Tahiti Nui 機場指定館",
+   "https://www.airtahitinui.com/en/los-angeles-international-airport-lax"
+  ],
+  [
+   "Air Tahiti Nui 機場指定館",
+   "https://www.airtahitinui.com/en/paris-charles-de-gaulle-international-airport-cdg"
+  ],
+  [
+   "Air Tahiti Nui 機場指定館",
+   "https://ca.airtahitinui.com/en/narita-international-airport-nrt"
+  ],
+  [
+   "成田季節性航線公告",
+   "https://www.airtahitinui.com/en/news/corporate/air-tahiti-nui-moves-its-japan-route-seasonal-service"
+  ],
+  [
+   "Aircalin 機場指定館",
+   "https://www.aircalin.com/en/airports/singapore"
+  ],
+  [
+   "Aircalin 機場指定館",
+   "https://www.aircalin.com/en/airports/paris"
+  ],
+  [
+   "Aircalin 機場指定館",
+   "https://www.aircalin.com/en/airports/bangkok"
+  ],
+  [
+   "米蘭 MXP 機場航廈與貴賓室",
+   "https://www.airdolomiti.eu/airports/milan-malpensa"
+  ],
+  [
+   "佛羅倫斯機場貴賓室",
+   "https://www.airdolomiti.eu/airport/florence"
+  ],
+  [
+   "布加勒斯特機場三座商務貴賓室",
+   "https://bucharestairports.ro/vip/servicii-protocol-henri-coanda/servicii-business-lounge/"
+  ],
+  [
+   "札格瑞布機場館方最新資訊",
+   "https://www.zagreb-airport.hr/en/passengers/at-the-airport/facilities-services/business-lounge/110"
+  ],
+  [
+   "馬德里 T2 Puerta de Alcalá",
+   "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/puerta-de-alcala"
+  ],
+  [
+   "Air Europa 馬德里航廈",
+   "https://www.aireuropa.com/es/en/aea/press-releases/mobility-madrid-airport.html"
+  ],
+  [
+   "WestJet 全球合作貴賓室",
+   "https://www.westjet.com/en-ca/airport/lounges"
+  ],
+  [
+   "Condor 商務艙指定館名單",
+   "https://www.condor.com/en-us/information-services/flight-extras/airport-lounge/"
+  ],
+  [
+   "越竹官方機場資訊",
+   "https://www.bambooairways.com/tw/vi/travel-info/airports-and-network/airports-info"
+  ],
+  [
+   "WestJet 各站及會籍詳情",
+   "https://www.westjet.com/en-gb/airport/lounges"
+  ],
+  [
+   "Virgin Australia 2026/11 貴賓室投資公告",
+   "https://www.virginaustralia.com/au/en/newsroom/2026/11/virgin-australia-announces-major-investment-in-lounge-network-with-invitation-only-beyond-lounge-to-reopen-in-perth/"
+  ],
+  [
+   "Beyond 邀請制",
+   "https://www.virginaustralia.com/au/en/newsroom/2022/4/virgin-australia-opens-secret-invitation-only-beyond-lounges/"
+  ],
+  [
+   "Oman Air Primeclass 付費入場",
+   "https://services.omanair.com/om/en/prime-class-lounge"
+  ],
+  [
+   "泰航全球貴賓室與入場規定",
+   "https://www.thaiairways.com/en-th/content/ground-services/lounges/"
+  ],
+  [
+   "越航免費入場及攜伴權益",
+   "https://www.vietnamairlines.com/gb/en/travel-information/airports-transit/lotus-lounge"
+  ],
+  [
+   "GarudaMiles 會員禮遇與進場時間",
+   "https://www.garuda-indonesia.com/static/en/garudamiles/tentang-garudamiles/garudamiles-regular.html?lang=en&loc=id&v=e328636b-b87f-4023-a1a5-69f7e7cfd763"
+  ],
+  [
+   "Garuda Executive Lounge 自營服務",
+   "https://www.garuda-indonesia.com/static/ja/garuda-indonesia-experience/on-ground/premium-service/lounge/index.html?lang=ja&loc=jp&v=5fa27e6b-cbcf-48eb-a427-1a8bae6033e7"
+  ],
+  [
+   "Garuda 自費入場",
+   "https://www.garuda-indonesia.com/static/en/contact/faq.html?lang=en&loc=id&v=b1d21050-54dd-42fc-af31-dc14df96c7f4"
+  ],
+  [
+   "Garuda 首艙貴賓室",
+   "https://www.garuda-indonesia.com/static/en/garuda-indonesia-experience/first-class/lounge/index.html?lang=en&loc=garuda&v=7a6c22a1-b31a-47a1-abc6-f88bf9a19bfe"
+  ],
+  [
+   "斯航商務艙地面服務",
+   "https://www.srilankan.com/EN_UK/flying-with-us/business-class"
+  ],
+  [
+   "Air India SFO Maharaja Lounge 2026/5/21 開幕",
+   "https://www.airindia.com/in/en/newsroom/press-release/Air-India-debuts-its-first-signature-Maharaja-Lounge-at-San-Franciso.html"
+  ],
+  [
+   "Air India JFK 貴賓室",
+   "https://www.airindia.com/in/en/experience/airport/lounge-services/lounge-finder.html?airportCode=JFK"
+  ],
+  [
+   "Air India JFK T6 預定 2028 搬遷",
+   "https://www.airindia.com/in/en/newsroom/press-release/Air-India-selects-new-JFK-terminal-6-for-future-operations.html"
+  ],
+  [
+   "Air India Mumbai 官方貴賓室",
+   "https://www.airindia.com/in/en/experience/airport/lounge-services/lounge-finder.html?airportCode=BOM"
+  ],
+  [
+   "馬航全球合作館（台灣）",
+   "https://www.malaysiaairlines.com/tw/zh_tw/experience/lounge/lounge-partners.html"
+  ],
+  [
+   "馬航香港合作館列表",
+   "https://www.malaysiaairlines.com/hk/zh_hk/experience/lounge/lounge-partners.html"
+  ],
+  [
+   "菲航國際線航廈",
+   "https://www.philippineairlines.com/us/en/before-you-fly/at-the-airport/pal-airport-terminal-international.html"
+  ],
+  [
+   "長榮北美合作館最新官方清單",
+   "https://www.evaair.com/en-global/fly-prepare/at-the-airport/lounges/partner-lounges/north-america/"
+  ],
+  [
+   "華航 2026/9 法蘭克福新天合館公告",
+   "https://www.china-airlines.com/us/en/about-china-airlines/media/news/20260916.html"
+  ],
+  [
+   "法蘭克福機場 T3 天合貴賓室",
+   "https://www.frankfurt-airport.com/en/locations/s/skyteam-gln/skyteam-gln-lounge.html"
+  ],
+  [
+   "馬航全球合作館完整 ASEAN 清單",
+   "https://www.malaysiaairlines.com/my/en/experience/lounge/lounge-partners.html?id=35"
+  ],
+  [
+   "加航楓葉俱樂部加拿大館別",
+   "https://www.mapleleafclub.ca/en/service/lounges-canada/"
+  ],
+  [
+   "艾德蒙頓機場楓葉貴賓室",
+   "https://flyyeg.com/shop-dine-relax/store-directory/maple-leaf-lounge/"
+  ],
+  [
+   "溫尼伯機場楓葉貴賓室",
+   "https://www.ywg.ca/en/passengers/at-ywg/dining/view-restaurant/16/maple-leaf-lounge/"
+  ],
+  [
+   "薩斯卡通機場服務",
+   "https://yxe.ca/services/"
+  ],
+  [
+   "Chase Sapphire 官方參與館名單",
+   "https://www.chase.com/sapphire-cards/lounges?CID=AOO"
+  ],
+  [
+   "達美 LAX 第二座 Delta One 一期啟用",
+   "https://news.delta.com/delta-deepens-investment-lax-phase-1-second-delta-one-lounge-now-open"
+  ],
+  [
+   "Admirals Club 官方條款",
+   "https://www.aa.com/pubcontent/en_US/travel-info/clubs/admirals-club-terms-and-conditions.html"
+  ],
+  [
+   "美航邁阿密館擴建新聞",
+   "https://news.aa.com/news/news-details/2026/Serve-sip-relax-American-aces-the-lounge-experience-in-Miami-MKG-LNGE-03/default.aspx"
+  ],
+  [
+   "美航2026年冬季貴賓室資訊",
+   "https://news.aa.com/news/news-details/2026/American-Airlines-warms-up-winter-travel-with-new-lounge-menus-MKG-LNGE-12/default.aspx"
+  ],
+  [
+   "日航國際線貴賓室券名錄 2026/10/19",
+   "https://www.jal.co.jp/world/shared/jalmile/flyon/pdf_sites/lounge-list_261019.pdf#page=1"
+  ],
+  [
+   "日航雪梨機場入場表",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/syd/"
+  ],
+  [
+   "日航墨爾本機場入場表",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/mel/"
+  ],
+  [
+   "日航赫爾辛基機場入場表",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/hel/"
+  ],
+  [
+   "日航檀香山櫻花貴賓室",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/hnl/sakura/"
+  ],
+  [
+   "日航法蘭克福機場入場表",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/fra/index.html"
+  ],
+  [
+   "日航法蘭克福航廈遷移公告",
+   "https://www.jal.co.jp/jp/en/info/2026/inter/260218/"
+  ],
+  [
+   "日航羽田國際櫻花貴賓室",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/hnd/sakura/index.html"
+  ],
+  [
+   "日航羽田國際頭等入口與服務",
+   "https://www.jal.co.jp/jp/en/inter/service/lounge/hnd/first/index.html"
+  ],
+  [
+   "日航國際線貴賓室預購",
+   "https://www.jal.co.jp/jp/en/inter/service/optional/lounge/index.html"
+  ],
+  [
+   "紐航奧克蘭兩期整修",
+   "https://www.airnewzealand.com/auckland-international-lounge-upgrade"
+  ],
+  [
+   "維珍航空希斯洛 Aspire 合作權益",
+   "https://flywith.virginatlantic.com/gb/en/upper-class-cabin-and-seats/clubhouse-airport-lounge/london-heathrow-clubhouse/aspire-lounge.html"
+  ],
+  [
+   "館方希斯洛T3 My Lounge",
+   "https://www.aspirelounges.com/airport-lounges/london-heathrow-airport-my-lounge-terminal-3/"
+  ],
+  [
+   "聯航休士頓Terminal B North正式開放",
+   "https://www.fly2houston.com/airport-business/newsroom/press-releases/item/united-airlines-terminal-b-north-opens-at-iah/"
+  ],
+  [
+   "休士頓T B報到廳2026/12/16恢復",
+   "https://www.fly2houston.com/airport-business/newsroom/press-releases/item/houston-airports-expects-3-3-million-holiday-travelers-as-iah-terminal-b-lobby-reopens/"
+  ],
+  [
+   "阿聯酋新曼徹斯特館9月24日啟用",
+   "https://www.emirates.com/media-centre/emirates-reveals-full-details-of-new-10-million-manchester-airport-lounge/"
+  ],
+  [
+   "杜拜頭等臨時館2026年11月18日啟用",
+   "https://www.emirates.com/media-centre/emirates-unveils-spectacular-new-first-class-lounge-in-dubai-offering-first-glimpse-of-aed-400-million-transformation/"
+  ],
+  [
+   "卡達巴黎Premium館重開公告",
+   "https://www.qatarairways.com/press-releases/en-WW/223015-qatar-airways-paris-premium-lounge-re-opens/"
+  ],
+  [
+   "卡達巴黎Premium館介紹",
+   "https://www.qatarairways.com/en-gb/lounges/paris-premium-lounge.html"
+  ],
+  [
+   "卡達頭等商務抵達館",
+   "https://www.qatarairways.com/en/lounges/first-and-business-class-arrival-lounges.html"
+  ],
+  [
+   "卡達加購貴賓室條件",
+   "https://www.qatarairways.com/en/legal/ancillary.html"
+  ],
+  [
+   "卡達外站名錄（部分舊館）",
+   "https://www.qatarairways.com/ar-ae/lounges/worldwide-lounges-table.html"
+  ],
+  [
+   "阿提哈德官方貴賓室及時段",
+   "https://www.etihad.com/en-gb/plan/fly-with-etihad/lounges"
+  ],
+  [
+   "阿提哈德會員等級與福利",
+   "https://www.etihad.com/en-us/etihadguest/tiers-and-benefits"
+  ],
+  [
+   "美國預先通關館暫停公告",
+   "https://www.etihad.com/en/help/faq/plan-your-trip"
+  ],
+  [
+   "阿提哈德 JFK 合作館名稱",
+   "https://www.etihad.com/en-sa/help/faq/manage"
+  ],
+  [
+   "土航全球自營貴賓室現行清單",
+   "https://www.turkishairlines.com/en-ch/flights/fly-different/international-lounge/"
+  ],
+  [
+   "土航各類貴賓室條件",
+   "https://www.turkishairlines.com/en-tr/any-questions/lounge/terms-and-conditions/"
+  ],
+  [
+   "土航香港館開幕",
+   "https://www.turkishairlines.com/en-br/press-room/news-press-release/turkish-airlines-opens-ninth-overseas-lounge-in-hong-kong/"
+  ],
+  [
+   "摩洛哥皇家航空現行合作館目錄",
+   "https://www.royalairmaroc.com/us-en/partners-lounge"
+  ],
+  [
+   "摩洛哥皇家航空會員貴賓室權益",
+   "https://www.royalairmaroc.com/int-en/access-to-lounge-areas"
+  ],
+  [
+   "摩洛哥皇家航空自營館",
+   "https://www.royalairmaroc.com/ma-en/royal-air-maroc-lounges"
+  ],
+  [
+   "衣索比亞ADD入場券",
+   "https://www.ethiopianairlines.com/lounge-access"
+  ],
+  [
+   "南非航空現行全館權益表",
+   "https://www.flysaa.com/en/manage-fly/before-flying/at-the-airport/lounges"
+  ],
+  [
+   "約航貴賓室加購條款",
+   "https://www.rj.com/en/plan-and-book/rj-a-la-carte"
+  ],
+  [
+   "利雅德機場 Al Fursan Lounge",
+   "https://www.kkia.sa/en/services/al-fursan-lounge"
+  ],
+  [
+   "國航廣州機場現行指南",
+   "https://webresource.airchina.com.cn/zh-CN/content/travel_info/preparing/conditions/destination/china/can/"
+  ],
+  [
+   "深圳航空尊鵬閣現行介紹",
+   "https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/BoadingServices/KingLoungeIntroduction/KingLoungeIntroduction_zh?language_id=105"
+  ],
+  [
+   "泉州尊鵬閣搬遷公告",
+   "https://www.shenzhenair.com/szair_B2C/getMsgInfo.action?msgId=8a8de1909ed8a9ac019ed9810bc70007"
+  ],
+  [
+   "廈航自營館官方時間與位置",
+   "https://www.xiamenair.com/zh-ph/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-ph%2Fcontents%2F7931.json"
+  ],
+  [
+   "海航國內自營與冠名館官方目錄",
+   "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=INT&LANGUAGE=CN&PAGE=VLIC&SITE=CBHZCBHZ"
+  ],
+  [
+   "海航自營貴賓室總目錄",
+   "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=INT&LANGUAGE=CN&PAGE=HALO&SITE=CBHZCBHZ"
+  ],
+  [
+   "南航官方西安T3貴賓室",
+   "https://www.csair.com/cn/tourguide/airport_service/priority_pass/domestic/1hh1pf0mgp26i.shtml"
+  ],
+  [
+   "南航貴賓室付費套裝條件",
+   "https://www.csair.com/cn/tourguide/booking/orders/product/jglvxx/index.shtml"
+  ],
+  [
+   "南航明珠會員權益與館別",
+   "https://skypearl.csair.com/en/about/youxiang.html"
+  ],
+  [
+   "東航官方付費館目錄",
+   "https://selfservice.ceair.com/static/viproom/pc/dest/vipreserve.html"
+  ],
+  [
+   "東航大興機場 V1/V2/V3/V5 指南",
+   "https://globalgt.ceair.com/global/static/Announcement/TravelTips/AirportInformation/airportinfo/B_Ariport/"
+  ],
+  [
+   "大韓航空 Morning Calm Select 升級館權益",
+   "https://www.koreanair.com/contents/skypass/benefits/tier/morning-calm-select"
+  ],
+  [
+   "四川航空機場服務與貴賓室清單",
+   "https://www.sichuanair.com/travel-preparation/check-in-information.html"
+  ],
+  [
+   "愛琴航空自營四館官網",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounges-info/"
+  ],
+  [
+   "LOT華沙Polonez商務館",
+   "https://www.lot.com/pl/en/journey/additional-services/executive-lounges/lot-business-lounge-polonez"
+  ],
+  [
+   "LOT華沙Mazurek商務館",
+   "https://www.lot.com/pl/en/journey/additional-services/executive-lounges/lot-business-lounge-mazurek"
+  ],
+  [
+   "LOT華沙Gold專區",
+   "https://www.lot.com/us/en/journey/additional-services/executive-lounges/lot-polonez-gold-lounge"
+  ],
+  [
+   "LOT Gold專區規定",
+   "https://www.lot.com/pl/en/legal-documents/rules-of-entry-to-polonez-gold-lounge"
+  ],
+  [
+   "LOT芝加哥館位置與資格",
+   "https://www.lot.com/pl/en/journey/additional-services/executive-lounges/lot-business-lounge-in-chicago"
+  ],
+  [
+   "布魯塞爾航空樞紐貴賓室與翻修替代館",
+   "https://www.brusselsairlines.com/be/en/extra-services/lounges/brussels-airport-lounges"
+  ],
+  [
+   "愛爾蘭航空JFK T6新館公告",
+   "https://mediacentre.aerlingus.com/news/02122026/a-new-home-in-new-york-aer-lingus-moves-to-jfk-terminal-6-and-unveils-bespoke-new-lounge-concept/02122026"
+  ],
+  [
+   "ITA全球館公告與入場資格",
+   "https://www.ita-airways.com/it/en/book-and-prepare/travel-information/at-the-airport/lounges"
+  ],
+  [
+   "ITA分自營、合約、合作館正式入場表",
+   "https://www.ita-airways.com/it/en/book-and-prepare/travel-information/at-the-airport/lounges/lounges-admission"
+  ],
+  [
+   "米蘭Runway Lounge",
+   "https://www.ita-airways.com/ve/en/book-and-prepare/travel-information/at-the-airport/lounges/runway-linate"
+  ],
+  [
+   "卡塔尼亞Bellini Lounge",
+   "https://www.ita-airways.com/gb/en/book-and-prepare/travel-information/at-the-airport/lounges/piazza-vincenzo-bellini"
+  ],
+  [
+   "夏威夷航空利胡埃機場服務",
+   "https://www.hawaiianairlines.com/content/airports/hawaii/kauai/lihue-international"
+  ],
+  [
+   "寰宇一家Premier Club除外條款",
+   "https://www.oneworld.com/airport-lounge-results?location=LAX"
+  ],
+  [
+   "夏威夷航空希洛機場服務",
+   "https://www.hawaiianairlines.com/content/airports/hawaii/hilo/hilo-international-airport"
+  ],
+  [
+   "夏威夷航空科納機場服務",
+   "https://www.hawaiianairlines.com/content/airports/hawaii/kona/kona-international"
+  ],
+  [
+   "Alaska集團茂宜第二Premier Club公告",
+   "https://news.alaskaair.com/guest-experience/hawaiian-airlines-opens-second-premier-club-at-maui-s-kahului-airport/"
+  ],
+  [
+   "墨航2026年12月9日投資人報告第72頁",
+   "https://ir.aeromexico.com/static-files/ec236634-a1ec-4e26-8c48-8f055e7145a9#page=74"
+  ],
+  [
+   "墨航Premiers官方館指南",
+   "https://www.aeromexico.com/es-es/vuela-con-nosotros/salones-premier"
+  ],
+  [
+   "墨航商務艙官網機場館名",
+   "https://www.aeromexico.com/en-us/flying-with-us/on-board-experience/clase-premier-business-class"
+  ],
+  [
+   "澳航馬尼拉指定館",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/manila-partner"
+  ],
+  [
+   "澳航仁川指定館",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/seoul-partner"
+  ],
+  [
+   "澳航羽田合作館 JAL Sakura Lounge",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/tokyo-haneda-partner"
+  ],
+  [
+   "澳航羽田合作館 JAL First Class Lounge",
+   "https://www.qantas.com/en-au/at-the-airport/lounges/locations/tokyo-haneda-first-partner"
+  ],
+  [
+   "寰宇一家斐濟航空正式會員及航線",
+   "https://www.oneworld.com/members/fiji-airways"
+  ],
+  [
+   "英航LGW南航廈兩館",
+   "https://www.britishairways.com/content/en/qa/information/airport-information/london-gatwick"
+  ],
+  [
+   "英航LHR抵達館正式資格",
+   "https://www.britishairways.com/content/information/lounges/arrivals"
+  ],
+  [
+   "英航邁阿密及杜拜新館公告",
+   "https://mediacentre.britishairways.com/pressrelease/details/23994"
+  ],
+  [
+   "英航倫敦T3官方機場指南",
+   "https://www.britishairways.com/content/information/airport-information/london-heathrow-airport/heathrow-t3"
+  ],
+  [
+   "漢莎抵達禮遇及Welcome Lounge資格",
+   "https://www.lufthansa.com/xx/en/arrival-services"
+  ],
+  [
+   "漢莎全球頭等館",
+   "https://www.lufthansa.com/us/en/first-class-lounges"
+  ],
+  [
+   "Swiss日內瓦三館官方頁",
+   "https://www.swiss.com/us/en/fly/airport/lounges/lounges-geneva"
+  ],
+  [
+   "Swiss貴賓室資格及同班攜伴",
+   "https://www.swiss.com/fr/en/fly/airport/lounges/admission-rules"
+  ],
+  [
+   "奧航維也納自營館最新位置與權益",
+   "https://www.austrian.com/ge/en/lounges-vienna-airport"
+  ],
+  [
+   "芬航全球合作貴賓室、同班及攜伴例外",
+   "https://www.finnair.com/us-en/smooth-travelling-at-helsinki-airport/lounges-around-the-world"
+  ],
+  [
+   "法航現行各館入口及資格表",
+   "https://armenia.airfrance.com/information/prepare/salons"
+  ],
+  [
+   "法航CDG頭等新館2026",
+   "https://corporate.airfrance.com/en/press-releases/air-france-unveils-its-redesigned-la-premiere-lounge-paris-charles-de-gaulle"
+  ],
+  [
+   "法航CDG 2F館營業時間",
+   "https://lounge.airfrance.com/client/loungef/home"
+  ],
+  [
+   "法航CDG 2E K館營業時間",
+   "https://lounge.airfrance.com/client/loungek/home"
+  ],
+  [
+   "法航圖盧茲合約館",
+   "https://armenia.airfrance.com/information/prepare/salons/tls"
+  ],
+  [
+   "維珍大西洋全球Clubhouse與共享館官方名單",
+   "https://www.virginatlantic.com/en-us/experience/upper-class/clubhouse-airport-lounges"
+  ],
+  [
+   "維珍SFO自營館",
+   "https://www.virginatlantic.com/experience/upper-class/clubhouse-airport-lounges/san-francisco-clubhouse"
   ]
  ],
  "records": {
@@ -4855,7 +5767,7 @@ const loungeGuide = {
      "kind": "自營",
      "access": "持當日合格登機證，按下列資格入場。",
      "guest": "依資格",
-     "note": "以 MileagePlus 金卡以上資格使用美國境內 United Club，須有合格國際行程。",
+     "note": "以 MileagePlus 金卡以上資格使用美國境內 United Club，須有合格國際行程。 2026/10/22 新B北側館與登機廊啟用，12/16 B航廈報到廳恢復。",
      "rules": [
       [
        "合格國際商務艙或 Polaris Base",
@@ -4881,7 +5793,9 @@ const loungeGuide = {
      "links": [
       24,
       1,
-      8
+      8,
+      1104,
+      1105
      ]
     },
     {
@@ -5062,7 +5976,8 @@ const loungeGuide = {
      "links": [
       26,
       1,
-      8
+      8,
+      17
      ]
     },
     {
@@ -5088,7 +6003,8 @@ const loungeGuide = {
      "guest": "依艙等或星盟金卡資格",
      "links": [
       962,
-      963
+      963,
+      978
      ],
      "rules": [
       [
@@ -5097,7 +6013,7 @@ const loungeGuide = {
       ],
       [
        "國際線頭等艙",
-       "1 人，須搭乘合格星盟航班"
+       "1 人，須搭乘合格星盟航班；2027/1/1 起限同班機"
       ],
       [
        "國際線商務艙",
@@ -5699,7 +6615,8 @@ const loungeGuide = {
       30,
       31,
       962,
-      963
+      963,
+      978
      ],
      "rules": [
       [
@@ -5720,7 +6637,7 @@ const loungeGuide = {
       ],
       [
        "國際線頭等艙",
-       "1 人，須搭乘合格星盟航班"
+       "1 人，須搭乘合格星盟航班；2027/1/1 起限同班機"
       ],
       [
        "國際線商務艙",
@@ -6117,7 +7034,7 @@ const loungeGuide = {
     },
     {
      "code": "YVR",
-     "area": "非美國線國際出發 · 4 樓 D67 與 D68 之間",
+     "area": "非美國線國際出發 · 4 樓 D67 與 D68 之間 · 週六 06:30 起，其餘 07:30 起，至翌日 01:30",
      "name": "Plaza Premium Lounge",
      "kind": "合約",
      "access": "搭長榮執飛、長榮或立榮班號，或星空聯盟及優連夥伴銷售的聯營航班，依報到時指定館別入場。攜伴名額含未滿 12 歲兒童。",
@@ -6125,7 +7042,8 @@ const loungeGuide = {
      "links": [
       42,
       30,
-      31
+      31,
+      1078
      ],
      "rules": [
       [
@@ -6152,7 +7070,8 @@ const loungeGuide = {
      "links": [
       42,
       30,
-      31
+      31,
+      1078
      ],
      "rules": [
       [
@@ -6168,7 +7087,7 @@ const loungeGuide = {
        "金卡限本人，鑽石卡可帶 1 位同班機旅客"
       ]
      ],
-     "note": "國際線環亞館整修期間，長榮邀請旅客改走 D 安檢站。離館後需下至 2 樓，請預留 10–15 分鐘步行至 E 區登機門。"
+     "note": "國際線環亞館整修期間，長榮邀請旅客改走 D 安檢站。離館後需下至 2 樓，請預留 10–15 分鐘步行至 E 區登機門。 航空公司頁面的時段僅列至 2026/10/24，當日服務時間依報到安排。"
     },
     {
      "code": "ORD",
@@ -6180,7 +7099,8 @@ const loungeGuide = {
      "links": [
       42,
       30,
-      31
+      31,
+      1078
      ],
      "rules": [
       [
@@ -6207,7 +7127,8 @@ const loungeGuide = {
      "links": [
       42,
       30,
-      31
+      31,
+      1078
      ],
      "rules": [
       [
@@ -6223,7 +7144,7 @@ const loungeGuide = {
        "金卡限本人，鑽石卡可帶 1 位同班機旅客"
       ]
      ],
-     "note": "起飛前 3 小時 30 分開放，依邀請函分館，未滿 21 歲須成人陪同。此館提供淋浴。"
+     "note": "起飛前 3 小時 30 分開放，依邀請函分館，未滿 21 歲須成人陪同。此館提供淋浴。 自 2026/11/1 恢復兩館分流。"
     },
     {
      "code": "DFW",
@@ -6235,7 +7156,8 @@ const loungeGuide = {
      "links": [
       42,
       30,
-      31
+      31,
+      1078
      ],
      "rules": [
       [
@@ -6251,7 +7173,7 @@ const loungeGuide = {
        "金卡限本人，鑽石卡可帶 1 位同班機旅客"
       ]
      ],
-     "note": "起飛前 3 小時 30 分開放，依邀請函分館，未滿 21 歲須成人陪同。淋浴限 Plaza Premium First 館。"
+     "note": "起飛前 3 小時 30 分開放，依邀請函分館，未滿 21 歲須成人陪同。淋浴限 Plaza Premium First 館。 自 2026/11/1 恢復兩館分流。"
     },
     {
      "code": "IAH",
@@ -6264,7 +7186,8 @@ const loungeGuide = {
       42,
       30,
       31,
-      645
+      645,
+      1078
      ],
      "rules": [
       [
@@ -6291,7 +7214,8 @@ const loungeGuide = {
      "links": [
       42,
       30,
-      31
+      31,
+      1078
      ],
      "rules": [
       [
@@ -6318,7 +7242,8 @@ const loungeGuide = {
      "links": [
       42,
       30,
-      31
+      31,
+      1078
      ],
      "rules": [
       [
@@ -6345,7 +7270,8 @@ const loungeGuide = {
      "links": [
       42,
       30,
-      31
+      31,
+      1078
      ],
      "rules": [
       [
@@ -6373,7 +7299,8 @@ const loungeGuide = {
      "links": [
       42,
       30,
-      31
+      31,
+      1078
      ],
      "rules": [
       [
@@ -6401,7 +7328,8 @@ const loungeGuide = {
      "links": [
       42,
       30,
-      31
+      31,
+      1078
      ],
      "rules": [
       [
@@ -6429,7 +7357,8 @@ const loungeGuide = {
      "links": [
       42,
       30,
-      31
+      31,
+      1078
      ],
      "rules": [
       [
@@ -6457,7 +7386,8 @@ const loungeGuide = {
      "links": [
       42,
       30,
-      31
+      31,
+      1078
      ],
      "rules": [
       [
@@ -6485,7 +7415,8 @@ const loungeGuide = {
       42,
       30,
       31,
-      643
+      643,
+      1078
      ],
      "rules": [
       [
@@ -8281,6 +9212,18 @@ const loungeGuide = {
        "獲邀使用非自營館時，可帶 1 位親友"
       ]
      ]
+    },
+    {
+     "code": "FRA",
+     "name": "SkyTeam Lounge",
+     "area": "T3 · J 區 4 樓 · 07:00–20:00",
+     "kind": "聯盟",
+     "access": "華航合格商務艙、天合 Elite Plus 及其他符合航空指定資格。",
+     "guest": "Elite Plus 依同班與聯盟資格可帶 1 人。",
+     "links": [
+      1079,
+      1080
+     ]
     }
    ]
   },
@@ -8294,7 +9237,7 @@ const loungeGuide = {
      "kind": "夥伴",
      "access": "限華信自營國際線出境，依報到時指定的華航自營館。",
      "guest": "依卡別",
-     "note": "國內線不沿用此表。",
+     "note": "國內線不沿用此表。 華航／華信自營國際線，不適用其他航空公司共用班號。",
      "rules": [
       [
        "華夏卡 · 5,000 哩換商務區",
@@ -8317,7 +9260,10 @@ const loungeGuide = {
       45,
       46,
       47,
-      48
+      48,
+      1026,
+      1027,
+      1028
      ]
     },
     {
@@ -8327,7 +9273,7 @@ const loungeGuide = {
      "kind": "夥伴",
      "access": "限華信自營國際線出境，依報到時指定的華航自營館。",
      "guest": "依卡別",
-     "note": "國內線不沿用此表。",
+     "note": "國內線不沿用此表。 華航／華信自營國際線，不適用其他航空公司共用班號。",
      "rules": [
       [
        "華夏卡 · 5,000 哩換商務區",
@@ -8350,7 +9296,10 @@ const loungeGuide = {
       45,
       46,
       47,
-      48
+      48,
+      1026,
+      1027,
+      1028
      ]
     },
     {
@@ -8360,7 +9309,7 @@ const loungeGuide = {
      "kind": "夥伴",
      "access": "限華信自營國際線出境，依報到時指定的華航自營館。",
      "guest": "依卡別",
-     "note": "國內線不沿用此表。",
+     "note": "國內線不沿用此表。 華航／華信自營國際線，不適用其他航空公司共用班號。",
      "rules": [
       [
        "華夏卡 · 5,000 哩換商務區",
@@ -8383,7 +9332,10 @@ const loungeGuide = {
       46,
       47,
       463,
-      262
+      262,
+      1026,
+      1027,
+      1028
      ]
     }
    ]
@@ -8396,11 +9348,12 @@ const loungeGuide = {
      "area": "T2 · 出境區 4 樓",
      "name": "長榮 The Club",
      "kind": "夥伴",
-     "access": "無限萬哩遊銀卡本人，須預訂並搭乘長榮或立榮國際線。",
+     "access": "無限萬哩遊銀卡本人，須預訂並搭乘長榮或立榮國際線；金、鑽卡依資格使用對應館別。",
      "guest": "限本人",
      "links": [
       62,
-      34
+      34,
+      1029
      ]
     },
     {
@@ -8431,7 +9384,8 @@ const loungeGuide = {
       30,
       33,
       463,
-      464
+      464,
+      1029
      ]
     }
    ]
@@ -9129,611 +10083,668 @@ const loungeGuide = {
   },
   "TR": {
    "guide": 90,
-   "stations": []
+   "stations": [
+    {
+     "code": "SIN",
+     "area": "T2 出境區 3 樓 E 區",
+     "name": "SilverKris Lounge 頭等艙區",
+     "kind": "合約",
+     "access": "僅限搭乘酷航的 Solitaire PPS Club 會員，不限 ScootPlus 或經濟艙，依館方營運時間。",
+     "guest": "1 人，須同班",
+     "links": [
+      91,
+      92
+     ]
+    }
+   ]
   },
   "5J": {
    "guide": 94,
    "stations": []
   },
   "VJ": {
-   "guide": 96,
-   "stations": [
-    {
-     "code": "KHH",
-     "area": "國際航廈 3 樓 · 出境安檢後左側",
-     "name": "China Airlines Lounge 華航貴賓室",
-     "kind": "夥伴",
-     "access": "適用越捷 SkyBoss 合格旅客，報到時請確認邀請及開放時間。限航班出發前 3 小時內使用。",
-     "guest": "依當站確認",
-     "links": [
-      96,
-      97,
-      463,
-      262,
-      467,
-      468,
-      486
-     ]
-    },
-    {
-     "code": "SIN",
-     "area": "出境區夾層",
-     "name": "Blossom – SATS Plaza Premium Lounge",
-     "kind": "合約",
-     "access": "適用越捷 SkyBoss 合格旅客，報到時請確認邀請及開放時間。限航班出發前 3 小時內使用。",
-     "guest": "依當站確認",
-     "links": [
-      96,
-      97,
-      468
-     ]
-    },
-    {
-     "code": "DPS",
-     "area": "4 樓",
-     "name": "Tujuwan Lounge",
-     "kind": "合約",
-     "access": "適用越捷 SkyBoss 合格旅客，報到時請確認邀請及開放時間。限航班出發前 3 小時內使用。",
-     "guest": "依當站確認",
-     "links": [
-      96,
-      97,
-      468
-     ]
-    },
-    {
-     "code": "CGK",
-     "area": "T3 · 7 號登機門附近",
-     "name": "Sapphire Lounge",
-     "kind": "合約",
-     "access": "適用越捷 SkyBoss 合格旅客，報到時請確認邀請及開放時間。限航班出發前 3 小時內使用。",
-     "guest": "依當站確認",
-     "links": [
-      96,
-      97,
-      468
-     ]
-    },
-    {
-     "code": "FSZ",
-     "area": "安檢前 · 2 樓",
-     "name": "YOUR Lounge",
-     "kind": "合約",
-     "access": "適用越捷 SkyBoss 合格旅客，報到時請確認邀請及開放時間。限航班出發前 3 小時內使用。",
-     "guest": "依當站確認",
-     "links": [
-      96,
-      97,
-      468
-     ]
-    },
-    {
-     "code": "SAI",
-     "area": "1 號大廳西側 · 3 樓，1、3 號門間",
-     "name": "Newrest Lounge",
-     "kind": "合約",
-     "access": "適用越捷 SkyBoss 合格旅客，報到時請確認邀請及開放時間。限航班出發前 3 小時內使用。",
-     "guest": "依當站確認",
-     "links": [
-      96,
-      97,
-      468
-     ]
-    },
-    {
-     "code": "FUK",
-     "kind": "合約",
-     "name": "Lounge Fukuoka",
-     "area": "國際航廈 · 4 樓",
-     "access": "福岡機場列為簽約航空。當班可使用的艙等及會員資格以航空公司核發的邀請為準。限航班出發前 3 小時內使用。",
-     "guest": "依航空公司當日邀請",
-     "links": [
-      53,
-      468
-     ]
-    },
-    {
-     "code": "HND",
-     "name": "TIAT Lounge",
-     "kind": "合約",
-     "area": "第三航廈 · 國際線出境區 4 樓",
-     "access": "越捷指定的 SkyBoss 合作館。報到時請確認當班貴賓室使用券。限航班出發前 3 小時內使用。",
-     "guest": "依航空公司核發的使用券，不預設可免費攜伴。",
-     "links": [
-      52,
-      512,
-      468
-     ],
-     "note": "館方規定每次最多使用 3 小時。僅列持航空公司使用券的入場方式。"
-    },
-    {
-     "code": "NGO",
-     "name": "Plaza Premium Lounge 環亞貴賓室",
-     "kind": "合約",
-     "area": "T1 · 國際線出境區 2 樓，出境查驗後右轉搭專用電梯",
-     "access": "越捷指定的 SkyBoss 合作館，請憑當班入場邀請。限航班出發前 3 小時內使用。",
-     "guest": "以當班邀請為準。自行購買入場券或使用信用卡的規定另計。",
-     "links": [
-      468,
-      513,
-      514
-     ]
-    },
-    {
-     "code": "SGN",
-     "name": "Le Saigonnais Lounge",
-     "kind": "合約",
-     "area": "T1 · 國內線",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      586
-     ]
-    },
-    {
-     "code": "SGN",
-     "name": "Apricot Lounge",
-     "kind": "合約",
-     "area": "T2 · 國際線",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ]
-    },
-    {
-     "code": "HAN",
-     "name": "Song Hong Lounge",
-     "kind": "合約",
-     "area": "T1 · 國內線",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ],
-     "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
-    },
-    {
-     "code": "HAN",
-     "name": "ASG Lounge",
-     "kind": "合約",
-     "area": "T1 · 國內線 E 廳",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ],
-     "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
-    },
-    {
-     "code": "HAN",
-     "name": "Song Hong Lounge",
-     "kind": "合約",
-     "area": "T2 · 國際線",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ],
-     "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
-    },
-    {
-     "code": "DAD",
-     "name": "Business Lounge",
-     "kind": "合約",
-     "area": "T1 · 國內線",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ]
-    },
-    {
-     "code": "DAD",
-     "name": "Vanda Lounge",
-     "kind": "合約",
-     "area": "T2 · 國際線",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ]
-    },
-    {
-     "code": "CXR",
-     "name": "The Champ Lounge",
-     "kind": "合約",
-     "area": "T1 · 國內線",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ],
-     "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
-    },
-    {
-     "code": "CXR",
-     "name": "SASCO Lounge",
-     "kind": "合約",
-     "area": "T2 · 國際線",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ],
-     "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
-    },
-    {
-     "code": "CXR",
-     "name": "Song Hong Lounge",
-     "kind": "合約",
-     "area": "T2 · 國際線",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ],
-     "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
-    },
-    {
-     "code": "CXR",
-     "name": "Menas Lounge",
-     "kind": "合約",
-     "area": "T2 · 國際線",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ],
-     "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
-    },
-    {
-     "code": "VDO",
-     "name": "Sun Group Lounge",
-     "kind": "合約",
-     "area": "國內線、國際線各依出發區域使用",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ]
-    },
-    {
-     "code": "VCA",
-     "name": "Airport Lounge",
-     "kind": "合約",
-     "area": "國內線、國際線各依出發區域使用",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ]
-    },
-    {
-     "code": "NRT",
-     "name": "Aspire Lounge",
-     "kind": "合約",
-     "area": "T2 · 國際線衛星大樓安檢後 2 樓",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      583,
-      49
-     ]
-    },
-    {
-     "code": "PUS",
-     "name": "Korean Air Lounge 大韓航空貴賓室",
-     "kind": "夥伴",
-     "area": "國際線 3 樓 · 4 號登機門附近",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      587
-     ]
-    },
-    {
-     "code": "KUL",
-     "name": "Plaza Premium Lounge",
-     "kind": "合約",
-     "area": "出境區 2 樓 · G 登機區",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ]
-    },
-    {
-     "code": "VTE",
-     "name": "Airport Lounge",
-     "kind": "合約",
-     "area": "出境區 2 樓",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ]
-    },
-    {
-     "code": "PVG",
-     "name": "中國東方航空 77 號貴賓室",
-     "kind": "夥伴",
-     "area": "4 樓 · 77 號登機門附近",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ]
-    },
-    {
-     "code": "PKX",
-     "name": "BCS Lounge",
-     "kind": "合約",
-     "area": "國際線出境區",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ]
-    },
-    {
-     "code": "CAN",
-     "name": "L35 Lounge",
-     "kind": "合約",
-     "area": "國際線出境區",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ]
-    },
-    {
-     "code": "BKK",
-     "name": "Miracle Lounge",
-     "kind": "合約",
-     "area": "國際線 3 樓 · 分館依當日邀請",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ],
-     "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
-    },
-    {
-     "code": "BKK",
-     "name": "Coral Lounge",
-     "kind": "合約",
-     "area": "國際線 3 樓 · 分館依當日邀請",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ],
-     "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
-    },
-    {
-     "code": "MNL",
-     "name": "PAGSS Premium Lounge",
-     "kind": "合約",
-     "area": "T1 · 管制區東廊 2 號登機門旁",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      583
-     ]
-    },
-    {
-     "code": "CEB",
-     "name": "Plaza Premium Lounge",
-     "kind": "合約",
-     "area": "T2 · 20 號登機門對面搭電梯至 1 樓",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      583,
-      594
-     ],
-     "temporaryArea": {
-      "start": "2026-10-12",
-      "end": "2027-02-28",
-      "after": "T2 · 原館整修後的開放位置請依機場指標及當班邀請前往",
-      "location": "T2 · 整修期間暫移至 14、15 號登機門附近，Asian Kitchen 旁（原館預計整修至 2027 年 2 月）"
-     }
-    },
-    {
-     "code": "CRK",
-     "name": "Plaza Premium Lounge",
-     "kind": "合約",
-     "area": "T2 · 國際線出境 3 樓 L3-174",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      583
-     ]
-    },
-    {
-     "code": "CMB",
-     "name": "Araliya Lounge",
-     "kind": "合約",
-     "area": "出境登機區附近",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584
-     ]
-    },
-    {
-     "code": "PRG",
-     "name": "ERSTE Premier Lounge",
-     "kind": "合約",
-     "area": "T1 · 國際線",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      583,
-      588
-     ]
-    },
-    {
-     "code": "MLE",
-     "name": "Koveli Lounge",
-     "kind": "合約",
-     "area": "2 樓夾層 · 出境查驗與安檢後",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      583,
-      589
-     ]
-    },
-    {
-     "code": "MEL",
-     "name": "Aspire Lounge",
-     "kind": "合約",
-     "area": "國際線 T2 出境後，從 8 號登機門對面搭電梯到 1 樓",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      590,
-      592,
-      821
-     ]
-    },
-    {
-     "code": "SYD",
-     "name": "The House",
-     "kind": "合約",
-     "area": "T1 出境後往 51–63 號登機門方向，50 號門前",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      590,
-      593,
-      822
-     ]
-    },
-    {
-     "code": "PER",
-     "name": "Aspire Lounge",
-     "kind": "合約",
-     "area": "T1 國際線出境後 3 樓，54 號登機門附近",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      590,
-      575,
-      815
-     ]
-    },
-    {
-     "code": "ALA",
-     "name": "Almaty Airport Lounge",
-     "kind": "合約",
-     "area": "國際線出境區",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      590
-     ]
-    },
-    {
-     "code": "AMD",
-     "name": "Semolina Lounge",
-     "kind": "合約",
-     "area": "出境 1 樓",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      590
-     ]
-    },
-    {
-     "code": "COK",
-     "name": "Earth Lounge",
-     "kind": "合約",
-     "area": "T3 · 國際線",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      583,
-      590
-     ]
-    },
-    {
-     "code": "HYD",
-     "name": "Encalm Hospitality Private Lounge",
-     "kind": "合約",
-     "area": "出境區夾層",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      590
-     ]
-    },
-    {
-     "code": "BLR",
-     "name": "080 Lounge",
-     "kind": "合約",
-     "area": "T2 · 國際線",
-     "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
-     "guest": "同行者能否免費入場，依票種及當班邀請而定。",
-     "links": [
-      468,
-      584,
-      590
-     ]
-    }
-   ]
+    "guide": 96,
+    "stations": [
+      {
+        "code": "KHH",
+        "area": "國際航廈 3 樓 · 出境安檢後左側",
+        "name": "China Airlines Lounge 華航貴賓室",
+        "kind": "夥伴",
+        "access": "適用越捷 SkyBoss 合格旅客，報到時請確認邀請及開放時間。限航班出發前 3 小時內使用。",
+        "guest": "依當站確認",
+        "links": [
+          96,
+          97,
+          463,
+          262,
+          467,
+          468,
+          486
+        ]
+      },
+      {
+        "code": "SIN",
+        "area": "T4 · 出境區2樓夾層",
+        "name": "Blossom – SATS Plaza Premium Lounge",
+        "kind": "合約",
+        "access": "適用越捷 SkyBoss 合格旅客，報到時請確認邀請及開放時間。限航班出發前 3 小時內使用。",
+        "guest": "依當站確認",
+        "links": [
+          96,
+          97,
+          468,
+          995
+        ]
+      },
+      {
+        "code": "DPS",
+        "area": "4 樓",
+        "name": "Tujuwan Lounge",
+        "kind": "合約",
+        "access": "適用越捷 SkyBoss 合格旅客，報到時請確認邀請及開放時間。限航班出發前 3 小時內使用。",
+        "guest": "依當站確認",
+        "links": [
+          96,
+          97,
+          468
+        ]
+      },
+      {
+        "code": "CGK",
+        "area": "T3 · 7 號登機門附近",
+        "name": "Sapphire Lounge",
+        "kind": "合約",
+        "access": "適用越捷 SkyBoss 合格旅客，報到時請確認邀請及開放時間。限航班出發前 3 小時內使用。",
+        "guest": "依當站確認",
+        "links": [
+          96,
+          97,
+          468
+        ]
+      },
+      {
+        "code": "FSZ",
+        "area": "安檢前 · 2 樓",
+        "name": "YOUR Lounge",
+        "kind": "合約",
+        "access": "適用越捷 SkyBoss 合格旅客，報到時請確認邀請及開放時間。限航班出發前 3 小時內使用。",
+        "guest": "依當站確認",
+        "links": [
+          96,
+          97,
+          468
+        ]
+      },
+      {
+        "code": "SAI",
+        "area": "1 號大廳西側 · 3 樓，1、3 號門間",
+        "name": "Newrest Lounge",
+        "kind": "合約",
+        "access": "適用越捷 SkyBoss 合格旅客，報到時請確認邀請及開放時間。限航班出發前 3 小時內使用。",
+        "guest": "依當站確認",
+        "links": [
+          96,
+          97,
+          468
+        ]
+      },
+      {
+        "code": "FUK",
+        "kind": "合約",
+        "name": "Lounge Fukuoka",
+        "area": "國際航廈 · 4 樓",
+        "access": "福岡機場列為簽約航空。當班可使用的艙等及會員資格以航空公司核發的邀請為準。限航班出發前 3 小時內使用。",
+        "guest": "依航空公司當日邀請",
+        "links": [
+          53,
+          468
+        ]
+      },
+      {
+        "code": "HND",
+        "name": "TIAT Lounge",
+        "kind": "合約",
+        "area": "第三航廈 · 國際線出境區 4 樓",
+        "access": "越捷指定的 SkyBoss 合作館。報到時請確認當班貴賓室使用券。限航班出發前 3 小時內使用。",
+        "guest": "依航空公司核發的使用券，不預設可免費攜伴。",
+        "links": [
+          52,
+          512,
+          468
+        ],
+        "note": "館方規定每次最多使用 3 小時。僅列持航空公司使用券的入場方式。"
+      },
+      {
+        "code": "NGO",
+        "name": "Plaza Premium Lounge 環亞貴賓室",
+        "kind": "合約",
+        "area": "T1 · 國際線出境區 2 樓，出境查驗後右轉搭專用電梯",
+        "access": "越捷指定的 SkyBoss 合作館，請憑當班入場邀請。限航班出發前 3 小時內使用。",
+        "guest": "以當班邀請為準。自行購買入場券或使用信用卡的規定另計。",
+        "links": [
+          468,
+          513,
+          514
+        ]
+      },
+      {
+        "code": "SGN",
+        "name": "Le Saigonnais Lounge",
+        "kind": "合約",
+        "area": "T1 · 國內線，2026/1/13起越捷所有國內航班在A廳報到",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          586,
+          590,
+          995,
+          586
+        ],
+        "note": "官方貴賓室表也列T3 Song Hong，但正式航廈表及航司公告為T1，不能單憑票價前往T3。"
+      },
+      {
+        "code": "SGN",
+        "name": "Apricot Lounge",
+        "kind": "合約",
+        "area": "T2 · 國際線",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ]
+      },
+      {
+        "code": "HAN",
+        "name": "Song Hong Lounge",
+        "kind": "合約",
+        "area": "T1 · 國內線",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ],
+        "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
+      },
+      {
+        "code": "HAN",
+        "name": "ASG Lounge",
+        "kind": "合約",
+        "area": "T1 · 國內線 E 廳",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ],
+        "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
+      },
+      {
+        "code": "HAN",
+        "name": "Song Hong Lounge",
+        "kind": "合約",
+        "area": "T2 · 國際線",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ],
+        "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
+      },
+      {
+        "code": "DAD",
+        "name": "Business Lounge",
+        "kind": "合約",
+        "area": "T1 · 國內線",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ]
+      },
+      {
+        "code": "DAD",
+        "name": "Vanda Lounge",
+        "kind": "合約",
+        "area": "T2 · 國際線",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ]
+      },
+      {
+        "code": "CXR",
+        "name": "The Champ Lounge",
+        "kind": "合約",
+        "area": "T1 · 國內線",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ],
+        "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
+      },
+      {
+        "code": "CXR",
+        "name": "SASCO Lounge",
+        "kind": "合約",
+        "area": "T2 · 國際線",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ],
+        "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
+      },
+      {
+        "code": "CXR",
+        "name": "Song Hong Lounge",
+        "kind": "合約",
+        "area": "T2 · 國際線",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ],
+        "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
+      },
+      {
+        "code": "CXR",
+        "name": "Menas Lounge",
+        "kind": "合約",
+        "area": "T2 · 國際線",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ],
+        "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
+      },
+      {
+        "code": "VDO",
+        "name": "Sun Group Lounge",
+        "kind": "合約",
+        "area": "國內線、國際線各依出發區域使用",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ]
+      },
+      {
+        "code": "VCA",
+        "name": "Airport Lounge",
+        "kind": "合約",
+        "area": "國內線、國際線各依出發區域使用",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ]
+      },
+      {
+        "code": "NRT",
+        "name": "Aspire Lounge",
+        "kind": "合約",
+        "area": "T2 · 國際線衛星大樓安檢後 2 樓",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          583,
+          49
+        ]
+      },
+      {
+        "code": "PUS",
+        "name": "Korean Air Lounge 大韓航空貴賓室",
+        "kind": "夥伴",
+        "area": "國際線 3 樓 · 4 號登機門附近",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          587
+        ]
+      },
+      {
+        "code": "KUL",
+        "name": "Plaza Premium Lounge",
+        "kind": "合約",
+        "area": "出境區 2 樓 · G 登機區",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ]
+      },
+      {
+        "code": "VTE",
+        "name": "Airport Lounge",
+        "kind": "合約",
+        "area": "出境區 2 樓",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ]
+      },
+      {
+        "code": "PVG",
+        "name": "中國東方航空 77 號貴賓室",
+        "kind": "夥伴",
+        "area": "4 樓 · 77 號登機門附近",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ]
+      },
+      {
+        "code": "PKX",
+        "name": "BCS Lounge",
+        "kind": "合約",
+        "area": "國際線出境區",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ]
+      },
+      {
+        "code": "CAN",
+        "name": "L35 Lounge",
+        "kind": "合約",
+        "area": "國際線出境區",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ]
+      },
+      {
+        "code": "BKK",
+        "name": "Miracle Lounge",
+        "kind": "合約",
+        "area": "國際線 3 樓 · 分館依當日邀請",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ],
+        "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
+      },
+      {
+        "code": "BKK",
+        "name": "Coral Lounge",
+        "kind": "合約",
+        "area": "國際線 3 樓 · 分館依當日邀請",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ],
+        "note": "同站有多間館別，請以當班出發航廈與邀請為準。"
+      },
+      {
+        "code": "MNL",
+        "name": "PAGSS Premium Lounge",
+        "kind": "合約",
+        "area": "T1 · 管制區東廊 2 號登機門旁",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          583
+        ]
+      },
+      {
+        "code": "CEB",
+        "name": "Plaza Premium Lounge",
+        "kind": "合約",
+        "area": "T2 · 20 號登機門對面搭電梯至 1 樓",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          583,
+          594
+        ],
+        "temporaryArea": {
+          "start": "2026-10-12",
+          "end": "2027-02-28",
+          "after": "T2 · 原館整修後的開放位置請依機場指標及當班邀請前往",
+          "location": "T2 · 整修期間暫移至 14、15 號登機門附近，Asian Kitchen 旁（原館預計整修至 2027 年 2 月）"
+        }
+      },
+      {
+        "code": "CRK",
+        "name": "Plaza Premium Lounge",
+        "kind": "合約",
+        "area": "T2 · 國際線出境 3 樓 L3-174",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          583
+        ]
+      },
+      {
+        "code": "CMB",
+        "name": "Araliya Lounge",
+        "kind": "合約",
+        "area": "出境登機區附近",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584
+        ]
+      },
+      {
+        "code": "PRG",
+        "name": "ERSTE Premier Lounge",
+        "kind": "合約",
+        "area": "T1 · 國際線",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          583,
+          588
+        ]
+      },
+      {
+        "code": "MLE",
+        "name": "Koveli Lounge",
+        "kind": "合約",
+        "area": "2 樓夾層 · 出境查驗與安檢後",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          583,
+          589
+        ]
+      },
+      {
+        "code": "MEL",
+        "name": "Aspire Lounge",
+        "kind": "合約",
+        "area": "國際線 T2 出境後，從 8 號登機門對面搭電梯到 1 樓",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          590,
+          592,
+          821
+        ]
+      },
+      {
+        "code": "SYD",
+        "name": "The House",
+        "kind": "合約",
+        "area": "T1 出境後往 51–63 號登機門方向，50 號門前",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          590,
+          593,
+          822
+        ]
+      },
+      {
+        "code": "PER",
+        "name": "Aspire Lounge",
+        "kind": "合約",
+        "area": "T1 國際線出境後 3 樓，54 號登機門附近",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          590,
+          575,
+          815
+        ]
+      },
+      {
+        "code": "ALA",
+        "name": "Almaty Airport Lounge",
+        "kind": "合約",
+        "area": "國際線出境區",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          590
+        ]
+      },
+      {
+        "code": "AMD",
+        "name": "Semolina Lounge",
+        "kind": "合約",
+        "area": "出境 1 樓",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          590
+        ]
+      },
+      {
+        "code": "COK",
+        "name": "Earth Lounge",
+        "kind": "合約",
+        "area": "T3 · 國際線",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          583,
+          590
+        ]
+      },
+      {
+        "code": "HYD",
+        "name": "Encalm Hospitality Private Lounge",
+        "kind": "合約",
+        "area": "出境區夾層",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          590
+        ]
+      },
+      {
+        "code": "BLR",
+        "name": "080 Lounge",
+        "kind": "合約",
+        "area": "T2 · 國際線",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          468,
+          584,
+          590
+        ]
+      },
+      {
+        "code": "NQZ",
+        "name": "Nursultan Nazarbayev (NQZ) Lounge",
+        "kind": "合約",
+        "area": "國際線T1 · A5、A6號門附近",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          590,
+          995
+        ],
+        "note": "依當日越捷合資格航班及館容量。"
+      },
+      {
+        "code": "BOM",
+        "name": "MALS Lounge",
+        "kind": "合約",
+        "area": "T2 · 4樓85號門附近",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          590,
+          995
+        ],
+        "note": "越捷官方指定館，依邀請確認實際位置及營業時間。"
+      },
+      {
+        "code": "TFU",
+        "name": "Chengdu Tianfu Airport VIP Lounge",
+        "kind": "合約",
+        "area": "T1 · 3樓",
+        "access": "搭乘越捷自營航班的合格 SkyBoss 旅客，出發前 3 小時內憑當班邀請入場。",
+        "guest": "同行者能否免費入場，依票種及當班邀請而定。",
+        "links": [
+          590,
+          999
+        ],
+        "note": "越捷館表把機場代碼誤列CFU，實際天府為TFU；現行航廈表另列成都雙流CTU，限實際自天府出發且獲指定邀請。"
+      }
+    ]
   },
   "IT": {
    "guide": 98,
@@ -9873,9 +10884,10 @@ const loungeGuide = {
       579,
       581,
       972,
-      973
+      973,
+      972
      ],
-     "note": "淋浴間和育嬰室僅設於 T3 金卡館。資格依下一段實際執飛的航班判定，酷航航班不適用。 T2 正整修，新航英文和機場名錄列為開放，但新航葡文頁列暫停並指引至 T3。請先確認 T2 當日營運，T3 名錄列 24 小時。"
+     "note": "淋浴間和育嬰室僅設於 T3 金卡館。資格依下一段實際執飛的航班判定，酷航航班不適用。 T2 正整修，新航英文與機場頁顯示開放，葡文頁則指引至 T3。請先確認 T2 當日營運，T3 公布 24 小時。"
     },
     {
      "code": "HKG",
@@ -10002,13 +11014,15 @@ const loungeGuide = {
       103,
       582,
       811,
-      812
+      812,
+      972,
+      101
      ],
-     "note": "新航指南列衛星航廈 1 樓，新館規劃在 3 樓、10 與 11 號登機門旁。搬遷期間請在報到時確認入口。"
+     "note": "新航指南列衛星航廈 1 樓，新館規劃在 3 樓、10 與 11 號登機門旁。搬遷期間請在報到時確認入口。 航空公司 2026/11 仍提出 2026/12 新館開放目標，未取得確認啟用日期。"
     },
     {
      "code": "PER",
-     "area": "國際線 T1 出境後 2 樓，52 號登機門對面 · 03:40–06:20、10:50–13:30、14:05–16:45、22:20–翌日 01:00",
+     "area": "國際線 T1 出境後 2 樓，52 號登機門對面 · 03:40–06:05、10:45–16:35、22:10–翌日 00:50",
      "name": "SilverKris Lounge",
      "kind": "自營",
      "access": "新航自營航班商務艙旅客，以及符合資格的 PPS、KrisFlyer 菁英金卡或星盟金卡會員。",
@@ -10026,9 +11040,10 @@ const loungeGuide = {
      "links": [
       101,
       103,
-      813
+      813,
+      101
      ],
-     "note": "以上為新航公布時段，依當日航班調整。"
+     "note": "新航台灣頁列示上述時段，各地區頁略有差異，依當日航班與邀請調整。"
     },
     {
      "code": "ICN",
@@ -11184,7 +12199,8 @@ const loungeGuide = {
      "guest": "依艙等或星盟金卡資格",
      "links": [
       962,
-      963
+      963,
+      978
      ],
      "rules": [
       [
@@ -11193,7 +12209,7 @@ const loungeGuide = {
       ],
       [
        "國際線頭等艙",
-       "1 人，須搭乘合格星盟航班"
+       "1 人，須搭乘合格星盟航班；2027/1/1 起限同班機"
       ],
       [
        "國際線商務艙",
@@ -12220,6 +13236,29 @@ const loungeGuide = {
      ]
     },
     {
+     "code": "DEL",
+     "name": "Air India Maharaja Lounge",
+     "kind": "聯盟",
+     "area": "T3 國際線 · 免稅店上方夾層",
+     "access": "全日空或星空聯盟成員實際執飛航班；依以下資格。",
+     "guest": "依入場資格。",
+     "links": [
+      547,
+      858
+     ],
+     "rules": [
+      [
+       "商務艙",
+       "單憑機票限本人"
+      ],
+      [
+       "ANA 鑽石、白金、Super Flyers 或星空聯盟金卡",
+       "可帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "豪華經濟艙單憑機票適用 Encalm Privé，不適用本館；ANA SUITE LOUNGE 使用券依專頁條件。"
+    },
+    {
      "code": "HNL",
      "name": "ANA SUITE LOUNGE",
      "kind": "自營",
@@ -13099,6 +14138,83 @@ const loungeGuide = {
        "單憑機票限本人"
       ]
      ]
+    },
+    {
+     "code": "CTS",
+     "area": "國內線出發 2 樓 · 7 號登機門附近 · 06:30 至末班出發",
+     "kind": "自營",
+     "access": "合格 ANA 集團實際執飛或指定共掛合作航空、且 NH 班號的日本國內線出發。",
+     "guest": "依下列資格；不滿 2 歲不計入攜伴名額。",
+     "name": "ANA LOUNGE（國內線）",
+     "links": [
+      1004,
+      1006,
+      1007,
+      1009
+     ],
+     "rules": [
+      [
+       "國內線頭等艙（Premium Class）",
+       "ANA 集團執飛時可攜 1 位一起入場"
+      ],
+      [
+       "ANA 鑽石、白金、Super Flyers 或星盟金卡",
+       "1 位同班免費；ANA 鑽石、白金及 SFC 第 2–4 位依表每人 2,000 哩或 2 升等點數"
+      ],
+      [
+       "ANA Million Miler（累計 200 萬 ANA Lifetime Miles）Lounge Access Card",
+       "1 位同班免費，第 2–4 位每人 2,000 哩"
+      ],
+      [
+       "日本發行指定 ANA Card Premium 主卡",
+       "限本人"
+      ],
+      [
+       "青銅會員",
+       "本人 1,000 哩或 2 升等點數，攜伴依條件另扣點數"
+      ]
+     ],
+     "note": "符合國際線銜接資格或持 ANA SUITE LOUNGE 券者依官方表。升等點數於 2026 年度發放結束，請以持有點數效期為準。"
+    },
+    {
+     "code": "CTS",
+     "area": "國內線出發 2 樓 · 7 號登機門附近 · 06:30 至末班出發",
+     "kind": "自營",
+     "access": "合格 ANA 集團實際執飛或指定共掛合作航空、且 NH 班號的日本國內線出發。",
+     "guest": "依下列資格；不滿 2 歲不計入攜伴名額。",
+     "name": "ANA SUITE LOUNGE（國內線）",
+     "links": [
+      1005,
+      1006,
+      1007
+     ],
+     "rules": [
+      [
+       "ANA 鑽石",
+       "1 位同班免費；第 2–4 位每人 2,000 哩或 2 升等點數"
+      ],
+      [
+       "ANA Million Miler（累計 200 萬 ANA Lifetime Miles）Lounge Access Card",
+       "1 位同班免費；第 2–4 位每人 2,000 哩"
+      ],
+      [
+       "合格 ANA SUITE LOUNGE 使用券",
+       "依券面條件"
+      ]
+     ],
+     "note": "單憑國內線頭等艙（Premium Class）只能使用 ANA LOUNGE。國際線銜接資格另查 ANA 規定。"
+    },
+    {
+     "code": "CTS",
+     "area": "國內線出發 2 樓 · 7 號登機門附近 · 06:30 至末班出發",
+     "kind": "付費",
+     "access": "合格 NH 班號國內線出發，每人 ¥4,000 含稅；不適用 ANA SUITE LOUNGE。出發前一天可電話申請（限 205 票號）；當日可向出發機場櫃檯申請，另依票價與容量限制。",
+     "guest": "每位另行付費，未滿 2 歲免費。",
+     "name": "ANA LOUNGE（國內線付費入場）",
+     "links": [
+      1004,
+      1008
+     ]
     }
    ]
   },
@@ -13282,7 +14398,7 @@ const loungeGuide = {
      "kind": "自營",
      "guest": "依適用資格",
      "name": "JAL First Class Lounge",
-     "area": "T3 · 國際線出境區",
+     "area": "T3 · 國際線4、5樓 05:30–日航末班起飛",
      "access": "以下為當日日航自營國際線出發的入場資格。",
      "rules": [
       [
@@ -13297,15 +14413,17 @@ const loungeGuide = {
      "links": [
       122,
       120,
-      121
-     ]
+      121,
+      1099
+     ],
+     "note": " 專屬頭等報到入口至2027/3/27為06:00–12:00、14:00–24:00，只限日航頭等乘客，非單憑Diamond/JGC Premier。"
     },
     {
      "code": "HND",
      "kind": "自營",
      "guest": "依適用資格",
      "name": "Sakura Lounge 櫻花貴賓室",
-     "area": "T3 · 本館 4 樓及 Sky View",
+     "area": "T3 · 本館4樓 05:30–日航末班起飛；Sky View 5樓 07:00–翌日00:30",
      "access": "適用當日日航自營國際線。機場臨時升等豪經艙不適用豪經艙禮遇。",
      "rules": [
       [
@@ -13325,8 +14443,11 @@ const loungeGuide = {
       122,
       120,
       121,
-      389
-     ]
+      389,
+      1098,
+      1100
+     ],
+     "note": " 付費券只限指定航班提前購買，起飛前3小時；當日機場不能購買。"
     },
     {
      "code": "FUK",
@@ -13370,7 +14491,9 @@ const loungeGuide = {
      "guest": "JMB Diamond、JGC Premier、JMB Sapphire 或 JAL Global Club 會員可帶 1 位同行者。",
      "links": [
       404,
-      403
+      403,
+      1091,
+      878
      ],
      "rules": [
       [
@@ -13398,7 +14521,7 @@ const loungeGuide = {
        "憑此票價限本人"
       ]
      ],
-     "note": "韓國、關島航線不適用 Flex Y 禮遇。JMB elite 或 elite plus 身分本身不含此項入場。上述合資格會員可另以日航貴賓室券邀請第 2、3 位同行者。"
+     "note": "韓國、關島航線不適用 Flex Y 禮遇。JMB elite 或 elite plus 身分本身不含此項入場。上述合資格會員可另以日航貴賓室券邀請第 2、3 位同行者。 10/19 日文名錄為 KIX Lounge Premium，英文名錄仍寫 Sakura；日文與現行館名一致。"
     },
     {
      "code": "NGO",
@@ -14692,6 +15815,135 @@ const loungeGuide = {
       948,
       949
      ]
+    },
+    {
+     "code": "SYD",
+     "name": "Qantas First Lounge",
+     "area": "T1 國際線出境後 3 樓",
+     "kind": "合約",
+     "access": "日航當日國際線 頭等艙，或 JMB Diamond、JGC Premier；依指定出發館。",
+     "guest": "合格日航會籍可帶1位；此館不列貴賓券可用。",
+     "links": [
+      1091,
+      1092
+     ],
+     "note": "未滿 18 歲須成人陪同。"
+    },
+    {
+     "code": "SYD",
+     "name": "Qantas Business Lounge",
+     "area": "T1 國際線出境後 3 樓",
+     "kind": "合約",
+     "access": "日航當日國際線 頭等、商務、合格豪經或 Flex Y 經濟艙，或 JMB Diamond、JGC Premier、JMB Sapphire 或 JGC；依指定出發館。",
+     "guest": "合格日航會籍可帶1位；第二、第三位可用合格貴賓券。",
+     "links": [
+      1091,
+      1092
+     ],
+     "note": "未滿 18 歲須成人陪同；機場升等豪經不適用。"
+    },
+    {
+     "code": "MEL",
+     "name": "Air New Zealand Lounge",
+     "area": "國際線出境區",
+     "kind": "合約",
+     "access": "日航當日國際線 頭等或商務艙，或 JMB Diamond、JGC Premier、JMB Sapphire 或 JGC；依指定出發館。",
+     "guest": "合格日航會籍可帶1位；第二、第三位可用合格貴賓券。",
+     "links": [
+      1091,
+      1093
+     ],
+     "note": "豪經及 Flex Y 不適用此館；未滿 18 歲須成人陪同。"
+    },
+    {
+     "code": "MEL",
+     "name": "Marhaba Lounge",
+     "area": "國際線出境區",
+     "kind": "合約",
+     "access": "日航當日國際線 頭等、商務、豪經或 Flex Y 經濟艙，或 JMB Diamond、JGC Premier、JMB Sapphire 或 JGC；依指定出發館。",
+     "guest": "合格日航會籍可帶1位；第二、第三位可用合格貴賓券。",
+     "links": [
+      1091,
+      1093
+     ],
+     "note": "未滿 18 歲須成人陪同。"
+    },
+    {
+     "code": "MEL",
+     "name": "Qantas Club Lounge",
+     "area": "國際線出境區 · 至 23:30",
+     "kind": "合約",
+     "access": "日航當日國際線 商務艙，或 JMB Diamond、JGC Premier、JMB Sapphire 或 JGC；依指定出發館。",
+     "guest": "合格日航會籍可帶1位；此館不列貴賓券可用。",
+     "links": [
+      1091,
+      1093
+     ],
+     "note": "日航另列寰宇綠寶石／藍寶石可使用；未列為貴賓券館。"
+    },
+    {
+     "code": "HEL",
+     "name": "Finnair Platinum Wing",
+     "area": "非申根國際線出境區",
+     "kind": "合約",
+     "access": "日航當日國際線 頭等艙，或 JMB Diamond、JGC Premier；依指定出發館。",
+     "guest": "合格日航會籍可帶1位；此館不列貴賓券可用。",
+     "links": [
+      1091,
+      1094
+     ]
+    },
+    {
+     "code": "HEL",
+     "name": "Finnair Business Lounge",
+     "area": "非申根國際線出境區",
+     "kind": "合約",
+     "access": "日航當日國際線 頭等或商務艙，或 JMB Diamond、JGC Premier、JMB Sapphire 或 JGC；依指定出發館。",
+     "guest": "合格日航會籍可帶1位；第二、第三位可用合格貴賓券。",
+     "links": [
+      1091,
+      1094
+     ],
+     "note": "日航地圖仍有整修註記，依現場開放情況。"
+    },
+    {
+     "code": "HEL",
+     "name": "Plaza Premium Lounge",
+     "area": "國際線出境區",
+     "kind": "合約",
+     "access": "日航當日國際線 頭等、商務、豪經或 Flex Y 經濟艙，或 JMB Diamond、JGC Premier、JMB Sapphire 或 JGC；依指定出發館。",
+     "guest": "合格日航會籍可帶1位；第二、第三位可用合格貴賓券。",
+     "links": [
+      1091,
+      1094
+     ]
+    },
+    {
+     "code": "HNL",
+     "name": "Sakura Lounge",
+     "area": "國際線出境區 · 日航首班前三小時至末班前30分鐘",
+     "kind": "自營",
+     "access": "日航當日國際線 頭等、商務、豪經或 Flex Y 經濟艙，或 JMB Diamond、JGC Premier、JMB Sapphire 或 JGC；依指定出發館。",
+     "guest": "合格日航會籍可帶1位；第二、第三位可用合格貴賓券。",
+     "links": [
+      1091,
+      1095
+     ],
+     "note": "臨時加班機前 2.5 小時。"
+    },
+    {
+     "code": "FRA",
+     "name": "Priority Lounge",
+     "area": "T3 出境後進入登機區前上 5 樓",
+     "kind": "合約",
+     "access": "日航當日國際線 頭等、商務、合格豪經或 Flex Y 經濟艙，或 JMB Diamond、JGC Premier、JMB Sapphire 或 JGC；依指定出發館。",
+     "guest": "合格日航會籍可帶1位；第二、第三位可用合格貴賓券。",
+     "links": [
+      1091,
+      1096,
+      1097
+     ],
+     "note": "2026/5/19 起改至 T3；T2原自營兩館已關閉。一般起飛前3小時，提早報到者視容量可提前。"
     }
    ]
   },
@@ -14700,7 +15952,7 @@ const loungeGuide = {
    "stations": [
     {
      "code": "BKK",
-     "area": "國際線 D 區 3 樓 · D1 登機門附近",
+     "area": "國際線 D 區 3 樓 · D1 登機門附近 · 05:00–翌日 02:00",
      "name": "Royal First Lounge",
      "kind": "自營",
      "access": "憑當日國際線登機證入場。",
@@ -14716,12 +15968,14 @@ const loungeGuide = {
       ]
      ],
      "links": [
-      125
-     ]
+      125,
+      1064
+     ],
+     "note": "未滿 2 歲不計入攜伴名額，逾齡依一位名額。"
     },
     {
      "code": "BKK",
-     "area": "國際線 D 區 3 樓 · D1 登機門附近",
+     "area": "國際線 D 區 3 樓 · D1 登機門附近 · 05:00–翌日 02:00",
      "name": "Royal Silk Lounge",
      "kind": "自營",
      "access": "搭乘泰航或星空聯盟成員航班。",
@@ -14737,12 +15991,14 @@ const loungeGuide = {
       ]
      ],
      "links": [
-      125
-     ]
+      125,
+      1064
+     ],
+     "note": "未滿 2 歲不計入攜伴名額，逾齡依一位名額。"
     },
     {
      "code": "MNL",
-     "area": "T1 · 出境查驗後 9 號登機門附近",
+     "area": "T1 · 出境查驗後 9 號登機門附近 · 10:30–13:00、17:00–20:00",
      "name": "Royal Orchid Lounge",
      "kind": "自營",
      "access": "搭乘泰航或星空聯盟成員航班。",
@@ -14758,8 +16014,10 @@ const loungeGuide = {
       ]
      ],
      "links": [
-      125
-     ]
+      125,
+      1064
+     ],
+     "note": "未滿 2 歲不計入攜伴名額，逾齡依一位名額。"
     },
     {
      "code": "NGO",
@@ -14770,18 +16028,20 @@ const loungeGuide = {
      "guest": "以當班邀請為準。自行購買入場券或使用信用卡的規定另計。",
      "links": [
       513,
-      514
+      514,
+      1064
      ]
     },
     {
      "code": "BKK",
      "name": "Royal Silk Lounge（國內線）",
      "kind": "自營",
-     "area": "國內線 A 區 2 樓",
+     "area": "國內線 A 區 2 樓 · 05:00–22:00",
      "access": "搭乘泰航或星盟合格出發航班，請依登機區域選館。",
      "guest": "依艙等或卡別。",
      "links": [
-      125
+      125,
+      1064
      ],
      "rules": [
       [
@@ -14792,17 +16052,19 @@ const loungeGuide = {
        "皇家風蘭金卡、白金卡或星盟金卡",
        "1 位，同日搭泰航或星盟航班"
       ]
-     ]
+     ],
+     "note": "未滿 2 歲不計入攜伴名額，逾齡依一位名額。"
     },
     {
      "code": "BKK",
      "name": "Royal Orchid Lounge（D 區）",
      "kind": "自營",
-     "area": "國際線 D 區 3 樓 · D4 登機門附近",
+     "area": "國際線 D 區 3 樓 · D4 登機門附近 · 05:00–翌日 02:00",
      "access": "搭乘泰航或星盟合格出發航班，請依登機區域選館。",
      "guest": "依艙等或卡別。",
      "links": [
-      125
+      125,
+      1064
      ],
      "rules": [
       [
@@ -14814,17 +16076,18 @@ const loungeGuide = {
        "1 位，同日搭泰航或星盟航班"
       ]
      ],
-     "note": "D4 館內分頭等與商務區。頭等區須依邀請，請勿與 D1 的 Royal First Lounge 混淆。"
+     "note": "設頭等艙區及商務艙區，依資格分流。 未滿 2 歲不計入攜伴名額，逾齡依一位名額。"
     },
     {
      "code": "BKK",
      "name": "Royal Orchid Lounge（E 區）",
      "kind": "自營",
-     "area": "國際線 E 區 3 樓 · E2 登機門附近",
+     "area": "國際線 E 區 3 樓 · E2 登機門附近 · 05:00–翌日 02:00",
      "access": "搭乘泰航或星盟合格出發航班，請依登機區域選館。",
      "guest": "依艙等或卡別。",
      "links": [
-      125
+      125,
+      1064
      ],
      "rules": [
       [
@@ -14835,7 +16098,8 @@ const loungeGuide = {
        "皇家風蘭金卡、白金卡或星盟金卡",
        "1 位，同日搭泰航或星盟航班"
       ]
-     ]
+     ],
+     "note": "未滿 2 歲不計入攜伴名額，逾齡依一位名額。"
     },
     {
      "code": "ICN",
@@ -14846,7 +16110,9 @@ const loungeGuide = {
      "guest": "依艙等或星盟金卡資格",
      "links": [
       962,
-      963
+      963,
+      978,
+      1064
      ],
      "rules": [
       [
@@ -14855,7 +16121,7 @@ const loungeGuide = {
       ],
       [
        "國際線頭等艙",
-       "1 人，須搭乘合格星盟航班"
+       "1 人，須搭乘合格星盟航班；2027/1/1 起限同班機"
       ],
       [
        "國際線商務艙",
@@ -14863,6 +16129,129 @@ const loungeGuide = {
       ]
      ],
      "note": "2026/12/17 星盟公告已開幕，接替原韓亞商務艙西館；依當班指示及現場營運安排入場。"
+    },
+    {
+     "code": "BKK",
+     "name": "Orchid Access – Commercial Lounge",
+     "area": "國際線 E 東區 3 樓 · E1 附近 · 05:00–翌日 02:00",
+     "kind": "付費",
+     "access": "各航空出境旅客依自費／合作方案入場。",
+     "guest": "依入場方案",
+     "links": [
+      1064
+     ],
+     "note": "此館為商業館，非單憑泰航會籍即免費。"
+    },
+    {
+     "code": "CNX",
+     "name": "Royal Orchid Lounge（國內線）",
+     "area": "國內出發區 · 3 號門對面 · 06:30–21:00",
+     "kind": "自營",
+     "access": "泰航／星盟商務艙或 Royal Orchid Plus 金卡、白金卡及合格星盟金卡；星盟付費會籍依聯盟資格。",
+     "guest": "商務艙限本人；金卡及白金卡依資格攜 1 位，星盟金卡須同班。",
+     "links": [
+      1064
+     ]
+    },
+    {
+     "code": "CNX",
+     "name": "Royal Orchid Lounge（國際線）",
+     "area": "國際出發區 · 8 號門對面 · 06:30–21:00",
+     "kind": "自營",
+     "access": "泰航／星盟商務艙或 Royal Orchid Plus 金卡、白金卡及合格星盟金卡；星盟付費會籍依聯盟資格。",
+     "guest": "商務艙限本人；金卡及白金卡依資格攜 1 位，星盟金卡須同班。",
+     "links": [
+      1064
+     ]
+    },
+    {
+     "code": "HKT",
+     "name": "Royal Orchid Lounge（國內線）",
+     "area": "國內安檢後 · 6 號門對面 · 07:30–21:00",
+     "kind": "自營",
+     "access": "泰航／星盟商務艙或 Royal Orchid Plus 金卡、白金卡及合格星盟金卡；星盟付費會籍依聯盟資格。",
+     "guest": "商務艙限本人；金卡及白金卡依資格攜 1 位，星盟金卡須同班。",
+     "links": [
+      1064
+     ],
+     "note": "國際北翼館暫停營業。"
+    },
+    {
+     "code": "DAC",
+     "name": "Royal Orchid Lounge",
+     "area": "出境查驗後，出發層上方 · 11:00–13:00",
+     "kind": "自營",
+     "access": "泰航／星盟商務艙或 Royal Orchid Plus 金卡、白金卡及合格星盟金卡；星盟付費會籍依聯盟資格。",
+     "guest": "商務艙限本人；金卡及白金卡依資格攜 1 位，星盟金卡須同班。",
+     "links": [
+      1064
+     ]
+    },
+    {
+     "code": "KTM",
+     "name": "Royal Silk Lounge",
+     "area": "出發區 1 樓 · 10:00–16:00",
+     "kind": "自營",
+     "access": "泰航／星盟商務艙或 Royal Orchid Plus 金卡、白金卡及合格星盟金卡；星盟付費會籍依聯盟資格。",
+     "guest": "商務艙限本人；金卡及白金卡依資格攜 1 位，星盟金卡須同班。",
+     "links": [
+      1064
+     ]
+    },
+    {
+     "code": "KUL",
+     "name": "Plaza Premium Lounge",
+     "area": "主航廈 · 24 小時",
+     "kind": "合約",
+     "access": "合格泰航頭等艙、商務艙或星盟金卡搭泰航，依報到指定。",
+     "guest": "頭等艙同班 1 人；合格金卡依泰航規定。",
+     "links": [
+      1064
+     ]
+    },
+    {
+     "code": "SIN",
+     "name": "SATS Premier Lounge",
+     "area": "T2 出境轉機區西側 3 樓 · 24 小時",
+     "kind": "合約",
+     "access": "合格泰航頭等艙、商務艙或星盟金卡搭泰航，依報到指定。",
+     "guest": "頭等艙同班 1 人；合格金卡依泰航規定。",
+     "links": [
+      1064
+     ]
+    },
+    {
+     "code": "HKG",
+     "name": "Plaza Premium Lounge（1 號閘口）",
+     "area": "T1 出境 6 樓 · 24 小時",
+     "kind": "合約",
+     "access": "合格泰航頭等艙、商務艙或星盟金卡搭泰航，依報到指定。",
+     "guest": "頭等艙同班 1 人；合格金卡依泰航規定。",
+     "links": [
+      1064
+     ]
+    },
+    {
+     "code": "HKG",
+     "name": "Plaza Premium Lounge（35 號閘口）",
+     "area": "T1 出境 6 樓 · 航空公司列 06:00–23:59",
+     "kind": "合約",
+     "access": "合格泰航頭等艙、商務艙或星盟金卡搭泰航，依報到指定。",
+     "guest": "頭等艙同班 1 人；合格金卡依泰航規定。",
+     "links": [
+      1064
+     ]
+    },
+    {
+     "code": "HKG",
+     "name": "Plaza Premium Lounge（60 號閘口）",
+     "area": "T1 出境 7 樓 · 24 小時",
+     "kind": "合約",
+     "access": "合格泰航頭等艙、商務艙或星盟金卡搭泰航，依報到指定。",
+     "guest": "頭等艙同班 1 人；合格金卡依泰航規定。",
+     "links": [
+      1064
+     ]
     }
    ]
   },
@@ -14880,9 +16269,10 @@ const loungeGuide = {
       127,
       128,
       126,
-      55
+      55,
+      1065
      ],
-     "note": "週一、三、六 05:30–13:30，其餘日 05:30–12:30。晚間週四、日 18:00–22:00，其餘日 17:30–22:00。"
+     "note": "週一、三、六 05:30–13:30，其餘日 05:30–12:30。晚間週四、日 18:00–22:00，其餘日 17:30–22:00。 越航自營航班金卡限本人，白金卡及百萬哩會員於外站均可帶 1 位；須搭越航或天合航班。"
     },
     {
      "code": "HAN",
@@ -14894,7 +16284,8 @@ const loungeGuide = {
      "links": [
       933,
       126,
-      390
+      390,
+      1065
      ],
      "rules": [
       [
@@ -14926,7 +16317,8 @@ const loungeGuide = {
      "links": [
       935,
       126,
-      390
+      390,
+      1065
      ],
      "rules": [
       [
@@ -14957,7 +16349,8 @@ const loungeGuide = {
      "guest": "依會員資格",
      "links": [
       935,
-      126
+      126,
+      1065
      ],
      "rules": [
       [
@@ -14980,7 +16373,8 @@ const loungeGuide = {
      "guest": "依會員資格",
      "links": [
       126,
-      390
+      390,
+      1065
      ],
      "rules": [
       [
@@ -15011,7 +16405,8 @@ const loungeGuide = {
      "links": [
       934,
       126,
-      390
+      390,
+      1065
      ],
      "rules": [
       [
@@ -15038,7 +16433,8 @@ const loungeGuide = {
      "guest": "依會員資格",
      "links": [
       934,
-      126
+      126,
+      1065
      ],
      "rules": [
       [
@@ -15060,8 +16456,10 @@ const loungeGuide = {
      "access": "福岡機場列為簽約航空。當班可使用的艙等及會員資格以航空公司核發的邀請為準。",
      "guest": "依航空公司當日邀請",
      "links": [
-      53
-     ]
+      53,
+      1065
+     ],
+     "note": "越航自營航班金卡限本人，白金卡及百萬哩會員於外站均可帶 1 位；須搭越航或天合航班。"
     },
     {
      "code": "SFO",
@@ -15071,8 +16469,10 @@ const loungeGuide = {
      "access": "限搭乘合格國際線的商務艙或天合聯盟 Elite Plus 旅客，依實際承運航空與當日邀請確認。",
      "guest": "依會員計畫及當站邀請確認",
      "links": [
-      129
-     ]
+      129,
+      1065
+     ],
+     "note": "越航自營航班金卡限本人，白金卡及百萬哩會員於外站均可帶 1 位；須搭越航或天合航班。"
     },
     {
      "code": "NGO",
@@ -15083,8 +16483,10 @@ const loungeGuide = {
      "guest": "以當班邀請為準。自行購買入場券或使用信用卡的規定另計。",
      "links": [
       513,
-      514
-     ]
+      514,
+      1065
+     ],
+     "note": "越航自營航班金卡限本人，白金卡及百萬哩會員於外站均可帶 1 位；須搭越航或天合航班。"
     },
     {
      "code": "DAD",
@@ -15095,7 +16497,8 @@ const loungeGuide = {
      "guest": "依會員資格",
      "links": [
       936,
-      126
+      126,
+      1065
      ],
      "rules": [
       [
@@ -15121,7 +16524,8 @@ const loungeGuide = {
      "guest": "依會員資格",
      "links": [
       937,
-      126
+      126,
+      1065
      ],
      "rules": [
       [
@@ -15205,7 +16609,8 @@ const loungeGuide = {
       131,
       132,
       387,
-      130
+      130,
+      466
      ],
      "rules": [
       [
@@ -15221,7 +16626,7 @@ const loungeGuide = {
        "可帶 2 位同班旅客"
       ]
      ],
-     "note": "Million Miler 專區限該卡級會員及最多 2 位同行者。另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。"
+     "note": "Million Miler 專區限該卡級會員及最多 2 位同行者。另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。 myPAL 自費 PHP 2,850／人，起飛前 3 小時，未滿 2 歲免費，2–11 歲適用兒童費率。"
     },
     {
      "code": "MNL",
@@ -15267,6 +16672,7 @@ const loungeGuide = {
       132,
       387,
       807,
+      466,
       466
      ],
      "rules": [
@@ -15279,7 +16685,7 @@ const loungeGuide = {
        "標準付費方案 PHP 1,750／人，最早預計起飛前 3 小時入場，依當班資格及名額"
       ]
      ],
-     "note": "週二、日全天。週一 00:00–21:00，週三、四、六 00:00–22:00，週五 01:30–23:59。另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。"
+     "note": "週二、日全天。週一 00:00–21:00，週三、四、六 00:00–22:00，週五 01:30–23:59。另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。 myPAL 自費 PHP 1,750／人，起飛前 3 小時，未滿 2 歲免費，2–11 歲適用兒童費率。"
     },
     {
      "code": "SYD",
@@ -15394,7 +16800,8 @@ const loungeGuide = {
       131,
       132,
       387,
-      130
+      130,
+      466
      ],
      "rules": [
       [
@@ -15410,7 +16817,7 @@ const loungeGuide = {
        "可帶 2 位同班旅客"
       ]
      ],
-     "note": "另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。"
+     "note": "另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。 myPAL 自費 PHP 1,500／人，起飛前 3 小時，未滿 2 歲免費，2–11 歲適用兒童費率。"
     },
     {
      "code": "CEB",
@@ -15423,7 +16830,8 @@ const loungeGuide = {
       386,
       131,
       132,
-      387
+      387,
+      466
      ],
      "rules": [
       [
@@ -15438,7 +16846,8 @@ const loungeGuide = {
        "Million Miler",
        "可帶 2 位同班旅客"
       ]
-     ]
+     ],
+     "note": "myPAL 自費 PHP 2,500／人，起飛前 3 小時，未滿 2 歲免費，2–11 歲適用兒童費率。"
     },
     {
      "code": "DVO",
@@ -15452,7 +16861,8 @@ const loungeGuide = {
       131,
       132,
       387,
-      130
+      130,
+      466
      ],
      "rules": [
       [
@@ -15468,7 +16878,7 @@ const loungeGuide = {
        "可帶 2 位同班旅客"
       ]
      ],
-     "note": "另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。"
+     "note": "另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。 myPAL 自費 PHP 1,500／人，起飛前 3 小時，未滿 2 歲免費，2–11 歲適用兒童費率。"
     },
     {
      "code": "ILO",
@@ -15482,7 +16892,8 @@ const loungeGuide = {
       131,
       132,
       387,
-      130
+      130,
+      466
      ],
      "rules": [
       [
@@ -15498,7 +16909,7 @@ const loungeGuide = {
        "可帶 2 位同班旅客"
       ]
      ],
-     "note": "另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。"
+     "note": "另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。 myPAL 自費 PHP 900／人，起飛前 3 小時，未滿 2 歲免費，2–11 歲適用兒童費率。"
     },
     {
      "code": "BCD",
@@ -15512,7 +16923,8 @@ const loungeGuide = {
       131,
       132,
       387,
-      130
+      130,
+      466
      ],
      "rules": [
       [
@@ -15528,7 +16940,7 @@ const loungeGuide = {
        "可帶 2 位同班旅客"
       ]
      ],
-     "note": "另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。"
+     "note": "另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。 myPAL 自費 PHP 900／人，起飛前 3 小時，未滿 2 歲免費，2–11 歲適用兒童費率。"
     },
     {
      "code": "CGY",
@@ -15541,7 +16953,8 @@ const loungeGuide = {
       386,
       131,
       132,
-      387
+      387,
+      466
      ],
      "rules": [
       [
@@ -15556,7 +16969,8 @@ const loungeGuide = {
        "Million Miler",
        "可帶 2 位同班旅客"
       ]
-     ]
+     ],
+     "note": "myPAL 自費 PHP 900／人，起飛前 3 小時，未滿 2 歲免費，2–11 歲適用兒童費率。 僅菲航直銷通路購買。"
     },
     {
      "code": "PPS",
@@ -15570,7 +16984,8 @@ const loungeGuide = {
       131,
       132,
       387,
-      130
+      130,
+      466
      ],
      "rules": [
       [
@@ -15586,125 +17001,363 @@ const loungeGuide = {
        "可帶 2 位同班旅客"
       ]
      ],
-     "note": "另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。"
+     "note": "另有 myPAL Lounge 付費方案，依當班資格及剩餘名額提供。 myPAL 自費 PHP 900／人，起飛前 3 小時，未滿 2 歲免費，2–11 歲適用兒童費率。"
+    },
+    {
+     "code": "JFK",
+     "name": "Primeclass Lounge",
+     "area": "依當班指定館",
+     "kind": "付費",
+     "access": "搭菲航自營的付費經濟艙或豪經艙票，透過 myPAL 預購入場；不得將加購館視為免費精英禮遇。",
+     "guest": "按人購買，未滿 2 歲免費。",
+     "links": [
+      466,
+      1077
+     ],
+     "note": "起飛前 3 小時，憑有效登機證、護照和預購憑證入場。"
+    },
+    {
+     "code": "SFO",
+     "name": "The Club SFO",
+     "area": "依當班指定館",
+     "kind": "付費",
+     "access": "搭菲航自營的付費經濟艙或豪經艙票，透過 myPAL 預購入場；不得將加購館視為免費精英禮遇。",
+     "guest": "按人購買，未滿 2 歲免費。",
+     "links": [
+      466,
+      1077
+     ],
+     "note": "起飛前 3 小時，憑有效登機證、護照和預購憑證入場。 菲航條款另列 Golden Gate Lounge；須按購買憑證。"
+    },
+    {
+     "code": "SEA",
+     "name": "The Club SEA Lounge",
+     "area": "依當班指定館",
+     "kind": "付費",
+     "access": "搭菲航自營的付費經濟艙或豪經艙票，透過 myPAL 預購入場；不得將加購館視為免費精英禮遇。",
+     "guest": "按人購買，未滿 2 歲免費。",
+     "links": [
+      466,
+      1077
+     ],
+     "note": "起飛前 3 小時，憑有效登機證、護照和預購憑證入場。"
+    },
+    {
+     "code": "YVR",
+     "name": "SkyTeam Lounge",
+     "area": "國際出境區",
+     "kind": "付費",
+     "access": "搭菲航自營的付費經濟艙或豪經艙票，透過 myPAL 預購入場；不得將加購館視為免費精英禮遇。",
+     "guest": "按人購買，未滿 2 歲免費。",
+     "links": [
+      466,
+      1077
+     ],
+     "note": "起飛前 3 小時，憑有效登機證、護照和預購憑證入場。"
+    },
+    {
+     "code": "PEK",
+     "name": "Beijing Ground Services Lounge",
+     "area": "依當班指定館",
+     "kind": "付費",
+     "access": "搭菲航自營的付費經濟艙或豪經艙票，透過 myPAL 預購入場；不得將加購館視為免費精英禮遇。",
+     "guest": "按人購買，未滿 2 歲免費。",
+     "links": [
+      466,
+      1077
+     ],
+     "note": "起飛前 3 小時，憑有效登機證、護照和預購憑證入場。"
+    },
+    {
+     "code": "PVG",
+     "name": "China Eastern Lounge",
+     "area": "T2 · 依當班指定館",
+     "kind": "付費",
+     "access": "搭菲航自營的付費經濟艙或豪經艙票，透過 myPAL 預購入場；不得將加購館視為免費精英禮遇。",
+     "guest": "按人購買，未滿 2 歲免費。",
+     "links": [
+      466,
+      1077
+     ],
+     "note": "起飛前 3 小時，憑有效登機證、護照和預購憑證入場。"
+    },
+    {
+     "code": "XMN",
+     "name": "First Class Lounge",
+     "area": "T3 · 依當班指定館",
+     "kind": "付費",
+     "access": "搭菲航自營的付費經濟艙或豪經艙票，透過 myPAL 預購入場；不得將加購館視為免費精英禮遇。",
+     "guest": "按人購買，未滿 2 歲免費。",
+     "links": [
+      466,
+      1077
+     ],
+     "note": "起飛前 3 小時，憑有效登機證、護照和預購憑證入場。"
+    },
+    {
+     "code": "KUL",
+     "name": "Global Lounge",
+     "area": "依當班指定館",
+     "kind": "付費",
+     "access": "搭菲航自營的付費經濟艙或豪經艙票，透過 myPAL 預購入場；不得將加購館視為免費精英禮遇。",
+     "guest": "按人購買，未滿 2 歲免費。",
+     "links": [
+      466,
+      1077
+     ],
+     "note": "起飛前 3 小時，憑有效登機證、護照和預購憑證入場。 菲航條款另列 Plaza Premium Lounge；須按購買憑證。"
+    },
+    {
+     "code": "DAD",
+     "name": "Orchid Lounge",
+     "area": "依當班指定館",
+     "kind": "付費",
+     "access": "搭菲航自營的付費經濟艙或豪經艙票，透過 myPAL 預購入場；不得將加購館視為免費精英禮遇。",
+     "guest": "按人購買，未滿 2 歲免費。",
+     "links": [
+      466,
+      1077
+     ],
+     "note": "起飛前 3 小時，憑有效登機證、護照和預購憑證入場。"
+    },
+    {
+     "code": "HAN",
+     "name": "N.I.A. Lounge",
+     "area": "依當班指定館",
+     "kind": "付費",
+     "access": "搭菲航自營的付費經濟艙或豪經艙票，透過 myPAL 預購入場；不得將加購館視為免費精英禮遇。",
+     "guest": "按人購買，未滿 2 歲免費。",
+     "links": [
+      466,
+      1077
+     ],
+     "note": "起飛前 3 小時，憑有效登機證、護照和預購憑證入場。"
+    },
+    {
+     "code": "YYZ",
+     "name": "Plaza Premium Lounge",
+     "area": "T3 · 依當班指定館",
+     "kind": "付費",
+     "access": "搭菲航自營的付費經濟艙或豪經艙票，透過 myPAL 預購入場；不得將加購館視為免費精英禮遇。",
+     "guest": "按人購買，未滿 2 歲免費。",
+     "links": [
+      466,
+      1077
+     ],
+     "note": "起飛前 3 小時，憑有效登機證、護照和預購憑證入場。"
+    },
+    {
+     "code": "CGK",
+     "name": "Plaza Premium Lounge",
+     "area": "依當班指定館",
+     "kind": "付費",
+     "access": "搭菲航自營的付費經濟艙或豪經艙票，透過 myPAL 預購入場；不得將加購館視為免費精英禮遇。",
+     "guest": "按人購買，未滿 2 歲免費。",
+     "links": [
+      466,
+      1077
+     ],
+     "note": "起飛前 3 小時，憑有效登機證、護照和預購憑證入場。"
     }
    ],
    "reviewed": "2026-12-21"
   },
   "PG": {
-   "guide": 134,
-   "stations": [
-    {
-     "code": "BKK",
-     "area": "國際線 D 區 3 樓 · D7 登機門對面",
-     "name": "Boutique Lounge（國際線）",
-     "kind": "自營",
-     "access": "搭乘曼谷航空國際線航班，含經濟艙旅客。",
-     "guest": "依當站確認",
-     "links": [
-      134,
-      135
-     ]
-    },
-    {
-     "code": "BKK",
-     "area": "國際線 D 區 3 樓",
-     "name": "Blue Ribbon Club Lounge（國際線）",
-     "kind": "自營",
-     "access": "曼谷航空商務艙可免費入場。FlyerBonus 兌換券限曼谷航空出發航班，成人 4,000 點、2 至 12 歲兒童 2,000 點。Premier 與 Premier Plus 會員須搭乘曼谷航空當日自營出發航班，並出示有效會員卡及登機證。",
-     "guest": "Premier Plus 可邀 1 位同班旅客，須一同入場並出示登機證，未滿 2 歲嬰兒不占名額。兌換券一人一券，純商務艙攜伴另查。",
-     "links": [
-      136,
-      391,
-      396
-     ]
-    },
-    {
-     "code": "BKK",
-     "area": "國內線 A 區 2 樓",
-     "name": "Boutique Lounge（國內線）",
-     "kind": "自營",
-     "access": "搭乘曼谷航空國內線航班，含經濟艙旅客。",
-     "guest": "依當站確認",
-     "links": [
-      134,
-      135
-     ]
-    },
-    {
-     "code": "BKK",
-     "area": "國內線 A 區 2 樓",
-     "name": "Blue Ribbon Club Lounge（國內線）",
-     "kind": "自營",
-     "access": "曼谷航空商務艙可免費入場。FlyerBonus 兌換券限曼谷航空出發航班，成人 4,000 點、2 至 12 歲兒童 2,000 點。Premier 與 Premier Plus 會員須搭乘曼谷航空當日自營出發航班，並出示有效會員卡及登機證。",
-     "guest": "Premier Plus 可邀 1 位同班旅客，須一同入場並出示登機證，未滿 2 歲嬰兒不占名額。兌換券一人一券，純商務艙攜伴另查。",
-     "links": [
-      136,
-      391,
-      396
-     ]
-    },
-    {
-     "code": "USM",
-     "area": "國際線 6 號登機門 · 出境查驗櫃台旁",
-     "name": "Blue Ribbon Club Lounge",
-     "kind": "自營",
-     "access": "曼谷航空商務艙可免費入場。FlyerBonus 兌換券限曼谷航空出發航班，成人 4,000 點、2 至 12 歲兒童 2,000 點。Premier 與 Premier Plus 會員須搭乘曼谷航空當日自營出發航班，並出示有效會員卡及登機證。",
-     "guest": "Premier Plus 可邀 1 位同班旅客，須一同入場並出示登機證，未滿 2 歲嬰兒不占名額。兌換券一人一券，純商務艙攜伴另查。",
-     "links": [
-      136,
-      391,
-      396
-     ]
-    }
-   ]
+    "guide": 134,
+    "stations": [
+      {
+        "code": "BKK",
+        "area": "國際線 D 區 3 樓 · D7 登機門對面 · 05:30–18:30",
+        "name": "Boutique Lounge（國際線）",
+        "kind": "自營",
+        "access": "搭乘曼谷航空國際線航班，含經濟艙旅客。",
+        "guest": "持有效 PG 機票本人；不提供免費邀賓。",
+        "links": [
+          134,
+          135
+        ]
+      },
+      {
+        "code": "BKK",
+        "area": "國際線 D 區 3 樓 · 05:30–18:30",
+        "name": "Blue Ribbon Club Lounge（國際線）",
+        "kind": "自營",
+        "access": "曼谷航空商務艙可免費入場。FlyerBonus 兌換券限曼谷航空出發航班，成人 4,000 點、2 至 12 歲兒童 2,000 點。Premier 與 Premier Plus 會員須搭乘曼谷航空當日自營出發航班，並出示有效會員卡及登機證。",
+        "guest": "Premier Plus 可邀 1 位同班旅客，須一同入場並出示登機證，未滿 2 歲嬰兒不占名額。兌換券一人一券，純商務艙攜伴另查。",
+        "links": [
+          136,
+          391,
+          396
+        ]
+      },
+      {
+        "code": "BKK",
+        "area": "國內線 A 區 2 樓 · 04:30–21:30",
+        "name": "Boutique Lounge（國內線）",
+        "kind": "自營",
+        "access": "搭乘曼谷航空國內線航班，含經濟艙旅客。",
+        "guest": "持有效 PG 機票本人；不提供免費邀賓。",
+        "links": [
+          134,
+          135
+        ]
+      },
+      {
+        "code": "BKK",
+        "area": "國內線 A 區 2 樓 · 04:30–21:30",
+        "name": "Blue Ribbon Club Lounge（國內線）",
+        "kind": "自營",
+        "access": "曼谷航空商務艙可免費入場。FlyerBonus 兌換券限曼谷航空出發航班，成人 4,000 點、2 至 12 歲兒童 2,000 點。Premier 與 Premier Plus 會員須搭乘曼谷航空當日自營出發航班，並出示有效會員卡及登機證。",
+        "guest": "Premier Plus 可邀 1 位同班旅客，須一同入場並出示登機證，未滿 2 歲嬰兒不占名額。兌換券一人一券，純商務艙攜伴另查。",
+        "links": [
+          136,
+          391,
+          396
+        ]
+      },
+      {
+        "code": "USM",
+        "area": "國際線 6 號登機門 · 出境查驗櫃台旁 · 05:00–22:00",
+        "name": "Blue Ribbon Club Lounge",
+        "kind": "自營",
+        "access": "曼谷航空商務艙可免費入場。FlyerBonus 兌換券限曼谷航空出發航班，成人 4,000 點、2 至 12 歲兒童 2,000 點。Premier 與 Premier Plus 會員須搭乘曼谷航空當日自營出發航班，並出示有效會員卡及登機證。",
+        "guest": "Premier Plus 可邀 1 位同班旅客，須一同入場並出示登機證，未滿 2 歲嬰兒不占名額。兌換券一人一券，純商務艙攜伴另查。",
+        "links": [
+          136,
+          391,
+          396
+        ]
+      },
+      {
+        "code": "DMK",
+        "area": "T2國內線3樓 · 50–56號門間，07:00–18:00",
+        "name": "Blue Ribbon Club Lounge（國內線）",
+        "kind": "自營",
+        "access": "曼谷航空商務艙可免費入場。FlyerBonus 兌換券限曼谷航空出發航班，成人 4,000 點、2 至 12 歲兒童 2,000 點。Premier 與 Premier Plus 會員須搭乘曼谷航空當日自營出發航班，並出示有效會員卡及登機證。",
+        "guest": "Premier Plus 可邀 1 位同班旅客，須一同入場並出示登機證，未滿 2 歲嬰兒不占名額。兌換券一人一券，純商務艙攜伴另查。",
+        "links": [
+          136,
+          391,
+          396
+        ],
+        "note": "Premier、Premier Plus 依有效會籍；現場依容量。"
+      },
+      {
+        "code": "USM",
+        "area": "國內線2號門旁，05:00–22:00",
+        "name": "Blue Ribbon Club Lounge（國內線）",
+        "kind": "自營",
+        "access": "曼谷航空商務艙可免費入場。FlyerBonus 兌換券限曼谷航空出發航班，成人 4,000 點、2 至 12 歲兒童 2,000 點。Premier 與 Premier Plus 會員須搭乘曼谷航空當日自營出發航班，並出示有效會員卡及登機證。",
+        "guest": "Premier Plus 可邀 1 位同班旅客，須一同入場並出示登機證，未滿 2 歲嬰兒不占名額。兌換券一人一券，純商務艙攜伴另查。",
+        "links": [
+          136,
+          391,
+          396
+        ],
+        "note": "Premier、Premier Plus 依有效會籍；經濟艙可另購THB950升級，依容量。"
+      },
+      {
+        "code": "CNX",
+        "area": "國內出發2樓，08:00–14:00／17:30–19:00",
+        "name": "Blue Ribbon Club Lounge（國內線）",
+        "kind": "自營",
+        "access": "曼谷航空商務艙可免費入場。FlyerBonus 兌換券限曼谷航空出發航班，成人 4,000 點、2 至 12 歲兒童 2,000 點。Premier 與 Premier Plus 會員須搭乘曼谷航空當日自營出發航班，並出示有效會員卡及登機證。",
+        "guest": "Premier Plus 可邀 1 位同班旅客，須一同入場並出示登機證，未滿 2 歲嬰兒不占名額。兌換券一人一券，純商務艙攜伴另查。",
+        "links": [
+          136,
+          391,
+          396
+        ],
+        "note": "Premier、Premier Plus 依有效會籍；經濟艙可另購THB950升級，依容量。"
+      },
+      {
+        "code": "HKT",
+        "area": "國內航廈2樓4號門附近，05:30–21:30",
+        "name": "Blue Ribbon Club Lounge（國內線）",
+        "kind": "自營",
+        "access": "曼谷航空商務艙可免費入場。FlyerBonus 兌換券限曼谷航空出發航班，成人 4,000 點、2 至 12 歲兒童 2,000 點。Premier 與 Premier Plus 會員須搭乘曼谷航空當日自營出發航班，並出示有效會員卡及登機證。",
+        "guest": "Premier Plus 可邀 1 位同班旅客，須一同入場並出示登機證，未滿 2 歲嬰兒不占名額。兌換券一人一券，純商務艙攜伴另查。",
+        "links": [
+          136,
+          391,
+          396
+        ],
+        "note": "Premier、Premier Plus 依有效會籍；經濟艙可另購THB950升級，依容量。"
+      },
+      {
+        "code": "CNX",
+        "area": "國內出發2樓，08:00–19:30",
+        "name": "Boutique Lounge（國內線）",
+        "kind": "自營",
+        "access": "持曼谷航空當日國內線機票即可免費入場，含經濟艙。",
+        "guest": "持有效 PG 機票本人；不提供免費邀賓。",
+        "links": [
+          134,
+          135
+        ]
+      },
+      {
+        "code": "HKT",
+        "area": "國內航廈2樓4號門附近，05:30–21:30",
+        "name": "Boutique Lounge（國內線）",
+        "kind": "自營",
+        "access": "持曼谷航空當日國內線機票即可免費入場，含經濟艙。",
+        "guest": "持有效 PG 機票本人；不提供免費邀賓。",
+        "links": [
+          134,
+          135
+        ]
+      }
+    ]
   },
   "6J": {
-   "guide": 137,
-   "stations": [
-    {
-     "code": "HND",
-     "name": "ANA LOUNGE",
-     "kind": "夥伴",
-     "area": "T2 國內線 · 北側 60 號門旁、南側 3 樓 62 號門旁",
-     "access": "須以全日空 NH 班號預訂、由 Solaseed Air 執飛，並另具 ANA 日本國內線貴賓室資格。",
-     "guest": "ANA 鑽石、白金及 Super Flyers 會員可帶同班機 1 人。其他資格另查。",
-     "note": "若機票只有 6J 班號，即不適用這項共掛規則。",
-     "links": [
-      138,
-      139,
-      140,
-      388
-     ]
-    }
-   ]
+    "guide": 137,
+    "stations": [
+      {
+        "code": "HND",
+        "name": "ANA LOUNGE",
+        "kind": "夥伴",
+        "area": "T2國內線 · 北側60號門旁05:15至末班；南側3樓62號門旁05:15–21:00",
+        "access": "須以全日空 NH 班號預訂、由 Solaseed Air 執飛，並另具 ANA 日本國內線貴賓室資格。",
+        "guest": "ANA 鑽石、白金及 Super Flyers 會員可帶同班1人；未滿2歲不計。其他資格依全日空條件。",
+        "note": "若機票只有 6J 班號，即不適用這項共掛規則。 21:00後航班改用北側館。共掛航廈無適用 ANA 館不可使用。",
+        "links": [
+          138,
+          139,
+          140,
+          388,
+          990
+        ]
+      }
+    ]
   },
   "HD": {
-   "guide": 137,
-   "stations": [
-    {
-     "code": "HND",
-     "name": "ANA LOUNGE",
-     "kind": "夥伴",
-     "area": "T2 國內線 · 北側 60 號門旁、南側 3 樓 62 號門旁",
-     "access": "須以全日空 NH 班號預訂、由 AIRDO 執飛，並另具 ANA 日本國內線貴賓室資格。",
-     "guest": "ANA 鑽石、白金及 Super Flyers 會員可帶同班機 1 人。其他資格另查。",
-     "note": "若機票只有 HD 班號，即不適用這項共掛規則。",
-     "links": [
-      138,
-      139,
-      141,
-      388
-     ]
-    }
-   ]
+    "guide": 137,
+    "stations": [
+      {
+        "code": "HND",
+        "name": "ANA LOUNGE",
+        "kind": "夥伴",
+        "area": "T2國內線 · 北側60號門旁05:15至末班；南側3樓62號門旁05:15–21:00",
+        "access": "須以全日空 NH 班號預訂、由 AIRDO 執飛，並另具 ANA 日本國內線貴賓室資格。",
+        "guest": "ANA 鑽石、白金及 Super Flyers 會員可帶同班1人；未滿2歲不計。其他資格依全日空條件。",
+        "note": "若機票只有 HD 班號，即不適用這項共掛規則。 21:00後航班改用北側館。共掛航廈無適用 ANA 館不可使用。",
+        "links": [
+          138,
+          139,
+          141,
+          388,
+          990
+        ]
+      }
+    ]
   },
   "JC": {
    "guide": 142,
    "stations": [
     {
      "code": "KOJ",
-     "area": "國內線出境區",
+     "area": "國內線出境區 · 06:30–日航末班起飛",
      "name": "Sakura Lounge 櫻花貴賓室",
      "kind": "夥伴",
      "access": "搭乘日航集團日本國內線，限當日出發。日本空中通勤（JAC）實際承運時請確認 JL 班號。",
@@ -15721,7 +17374,219 @@ const loungeGuide = {
      ],
      "links": [
       123,
-      124
+      124,
+      1021,
+      946
+     ]
+    },
+    {
+     "code": "FUK",
+     "name": "Sakura Lounge 櫻花貴賓室",
+     "area": "國內線 2 樓安檢後上 3 樓，接待櫃檯左側 · 06:00–日航末班起飛",
+     "kind": "夥伴",
+     "access": "持 JL／JAC 合資格日本國內線登機證，當日出發。非日航集團班號及抵達不適用。",
+     "guest": "依會員及票種資格",
+     "rules": [
+      [
+       "銜接日航國際線頭等或商務艙",
+       "次日 06:00 前銜接；僅頭等艙可依資格攜伴"
+      ],
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 位；第 2、3 位各須 1 張貴賓室券"
+      ],
+      [
+       "JMB Crystal",
+       "限會員本人憑貴賓室券"
+      ]
+     ],
+     "links": [
+      454,
+      124,
+      450,
+      946,
+      948,
+      949,
+      1021,
+      946
+     ],
+     "note": "國內線未滿 3 歲孩童不計入攜伴人數；營業時間依日航當日航班。"
+    },
+    {
+     "code": "MYJ",
+     "name": "Sakura Lounge 櫻花貴賓室",
+     "area": "國內線出境區 · 06:30–日航末班起飛",
+     "kind": "夥伴",
+     "access": "持 JL／JAC 合資格日本國內線登機證，當日出發。非日航集團班號及抵達不適用。",
+     "guest": "依會員及票種資格",
+     "rules": [
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 位。第 2、3 位須各使用 1 張日航貴賓室券。"
+      ],
+      [
+       "JMB Crystal",
+       "限會員本人使用貴賓室券入場"
+      ],
+      [
+       "日航國際線頭等或商務艙銜接國內線",
+       "須符合轉機條件，部分共掛航班除外。同行者另核對資格。"
+      ]
+     ],
+     "links": [
+      455,
+      124,
+      450,
+      1021,
+      946
+     ],
+     "note": "國內線未滿 3 歲孩童不計入攜伴人數；營業時間依日航當日航班。"
+    },
+    {
+     "code": "OKA",
+     "name": "Sakura Lounge 櫻花貴賓室",
+     "area": "國內線出境區 · 06:00–日航末班起飛",
+     "kind": "夥伴",
+     "access": "持 JL／JAC 合資格日本國內線登機證，當日出發。非日航集團班號及抵達不適用。",
+     "guest": "依會員及票種資格",
+     "rules": [
+      [
+       "銜接日航國際線頭等或商務艙",
+       "次日 06:00 前銜接；僅頭等艙可依資格攜伴"
+      ],
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 位；第 2、3 位各須 1 張貴賓室券"
+      ],
+      [
+       "JMB Crystal",
+       "限會員本人憑貴賓室券"
+      ]
+     ],
+     "links": [
+      457,
+      124,
+      450,
+      946,
+      948,
+      949,
+      1021,
+      946
+     ],
+     "note": "國內線未滿 3 歲孩童不計入攜伴人數；營業時間依日航當日航班。"
+    },
+    {
+     "code": "ITM",
+     "name": "Sakura Lounge 櫻花貴賓室",
+     "area": "國內線 3 樓 · 2 樓入口搭電扶梯 · 06:00–日航末班起飛",
+     "kind": "夥伴",
+     "access": "持 JL／JAC 合資格日本國內線登機證，當日出發。非日航集團班號及抵達不適用。",
+     "guest": "依會員及票種資格",
+     "rules": [
+      [
+       "銜接日航國際線頭等或商務艙",
+       "次日 06:00 前銜接；僅頭等艙可依資格攜伴"
+      ],
+      [
+       "JMB Diamond、JGC Premier、JMB Sapphire、JGC",
+       "可帶 1 位；第 2、3 位各須 1 張貴賓室券"
+      ],
+      [
+       "JMB Crystal",
+       "限會員本人憑貴賓室券"
+      ]
+     ],
+     "links": [
+      459,
+      124,
+      450,
+      946,
+      948,
+      949,
+      1021,
+      946
+     ],
+     "note": "國內線未滿 3 歲孩童不計入攜伴人數；營業時間依日航當日航班。"
+    },
+    {
+     "code": "ITM",
+     "area": "國內線 3 樓 · 2 樓入口搭電扶梯 · 06:00–日航末班起飛",
+     "name": "Diamond Premier Lounge（國內線）",
+     "kind": "夥伴",
+     "access": "持 JL／JAC 合資格日本國內線登機證，當日出發。非日航集團班號及抵達不適用。",
+     "guest": "依機票或會籍資格",
+     "rules": [
+      [
+       "銜接日航國際線頭等艙",
+       "次日 06:00 前銜接，同行 1 位"
+      ],
+      [
+       "JMB Diamond、JGC Premier",
+       "可帶 1 位同行者"
+      ]
+     ],
+     "note": "國內線未滿 3 歲孩童不計入攜伴人數；營業時間依日航當日航班。",
+     "links": [
+      954,
+      946,
+      948,
+      949,
+      1021,
+      946
+     ]
+    },
+    {
+     "code": "FUK",
+     "area": "國內線 2 樓安檢後上 3 樓，接待櫃檯右側 · 06:00–日航末班起飛",
+     "name": "Diamond Premier Lounge（國內線）",
+     "kind": "夥伴",
+     "access": "持 JL／JAC 合資格日本國內線登機證，當日出發。非日航集團班號及抵達不適用。",
+     "guest": "依機票或會籍資格",
+     "rules": [
+      [
+       "銜接日航國際線頭等艙",
+       "次日 06:00 前銜接，同行 1 位"
+      ],
+      [
+       "JMB Diamond、JGC Premier",
+       "可帶 1 位同行者"
+      ]
+     ],
+     "note": "國內線未滿 3 歲孩童不計入攜伴人數；營業時間依日航當日航班。",
+     "links": [
+      955,
+      946,
+      948,
+      949,
+      1021,
+      946
+     ]
+    },
+    {
+     "code": "OKA",
+     "area": "國內線出境區 · 06:00–日航末班起飛",
+     "name": "Diamond Premier Lounge（國內線）",
+     "kind": "夥伴",
+     "access": "持 JL／JAC 合資格日本國內線登機證，當日出發。非日航集團班號及抵達不適用。",
+     "guest": "依機票或會籍資格",
+     "rules": [
+      [
+       "銜接日航國際線頭等艙",
+       "次日 06:00 前銜接，同行 1 位"
+      ],
+      [
+       "JMB Diamond、JGC Premier",
+       "可帶 1 位同行者"
+      ]
+     ],
+     "note": "國內線未滿 3 歲孩童不計入攜伴人數；營業時間依日航當日航班。",
+     "links": [
+      956,
+      946,
+      948,
+      949,
+      1021,
+      946
      ]
     }
    ]
@@ -15772,10 +17637,10 @@ const loungeGuide = {
     },
     {
      "code": "CGK",
-     "area": "",
+     "area": "T3 國內與國際出發區各有一館 · 首班至末班",
      "name": "Garuda Executive Lounge",
      "kind": "自營",
-     "access": "下表適用印尼鷹航自營的新加坡航線。",
+     "access": "印尼鷹航頭等艙、商務艙、GarudaMiles 白金卡及合格天合 Elite Plus。另有新加坡航線伙伴權益。",
      "guest": "依入場資格",
      "rules": [
       [
@@ -15785,21 +17650,28 @@ const loungeGuide = {
       [
        "PPS Club、KrisFlyer 菁英金卡",
        "1 位，同班機"
+      ],
+      [
+       "GarudaMiles 白金／Elite Plus",
+       "依同班與當日資格攜 1 人"
       ]
      ],
      "links": [
       145,
       143,
-      399
+      399,
+      1066,
+      1067,
+      1068
      ],
-     "note": "其他航線也有會籍禮遇。GarudaMiles 白金卡或天合聯盟 Elite Plus 搭印尼鷹航國內線、國際線或合格國際轉機航段，可邀 1 位同班旅客。雅加達、峇里島兩站，白金卡持印尼鷹航機票可於起飛前 4 小時入場。搭其他天合聯盟成員航班則依 Elite Plus 資格，起飛前 3 小時入場。"
+     "note": "其他航線也有會籍禮遇。GarudaMiles 白金卡或天合聯盟 Elite Plus 搭印尼鷹航國內線、國際線或合格國際轉機航段，可邀 1 位同班旅客。雅加達、峇里島兩站，白金卡持印尼鷹航機票可於起飛前 4 小時入場。搭其他天合聯盟成員航班則依 Elite Plus 資格，起飛前 3 小時入場。 一般經濟艙可提前購買指定館入場，視方案。"
     },
     {
      "code": "DPS",
-     "area": "",
+     "area": "國內與國際出發區各有一館 · 首班至末班",
      "name": "Garuda Executive Lounge",
      "kind": "自營",
-     "access": "下表適用印尼鷹航自營的新加坡航線。",
+     "access": "印尼鷹航頭等艙、商務艙、GarudaMiles 白金卡及合格天合 Elite Plus。另有新加坡航線伙伴權益。",
      "guest": "依入場資格",
      "rules": [
       [
@@ -15809,14 +17681,21 @@ const loungeGuide = {
       [
        "PPS Club、KrisFlyer 菁英金卡",
        "1 位，同班機"
+      ],
+      [
+       "GarudaMiles 白金／Elite Plus",
+       "依同班與當日資格攜 1 人"
       ]
      ],
      "links": [
       145,
       143,
-      399
+      399,
+      1066,
+      1067,
+      1068
      ],
-     "note": "其他航線也有會籍禮遇。GarudaMiles 白金卡或天合聯盟 Elite Plus 搭印尼鷹航國內線、國際線或合格國際轉機航段，可邀 1 位同班旅客。雅加達、峇里島兩站，白金卡持印尼鷹航機票可於起飛前 4 小時入場。搭其他天合聯盟成員航班則依 Elite Plus 資格，起飛前 3 小時入場。"
+     "note": "其他航線也有會籍禮遇。GarudaMiles 白金卡或天合聯盟 Elite Plus 搭印尼鷹航國內線、國際線或合格國際轉機航段，可邀 1 位同班旅客。雅加達、峇里島兩站，白金卡持印尼鷹航機票可於起飛前 4 小時入場。搭其他天合聯盟成員航班則依 Elite Plus 資格，起飛前 3 小時入場。 一般經濟艙可提前購買指定館入場，視方案。"
     },
     {
      "code": "SYD",
@@ -15872,6 +17751,18 @@ const loungeGuide = {
       512
      ],
      "note": "館方規定每次最多使用 3 小時。僅列持航空公司使用券的入場方式。"
+    },
+    {
+     "code": "CGK",
+     "name": "Garuda First Class Lounge",
+     "area": "T3 · 頭等艙專屬館",
+     "kind": "自營",
+     "access": "印尼鷹航頭等艙旅客，由專員引導。",
+     "guest": "依頭等艙資格與現場安排。",
+     "links": [
+      1069,
+      1067
+     ]
     }
    ]
   },
@@ -16382,6 +18273,402 @@ const loungeGuide = {
       942
      ],
      "note": "與同樓層的 Premium 分館適用資格不同。"
+    },
+    {
+     "code": "CNX",
+     "name": "THAI Royal Orchid Lounge",
+     "area": "國內線 2 樓 · 3 號門對面",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ],
+     "note": "馬航列國內線位置；從國際線出發須依報到安排。"
+    },
+    {
+     "code": "ATQ",
+     "name": "080 International Lounge",
+     "area": "國際線 1 樓 · 6 號門附近 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ],
+     "note": "馬航同頁亦列 The Airr Lounge，且誤寫 ATO；請按正式報到邀請。"
+    },
+    {
+     "code": "BLR",
+     "name": "Zero Eight Zero Lounge",
+     "area": "T2 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "MAA",
+     "name": "Travel Club Lounge",
+     "area": "Airport Terminal Link · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "AMD",
+     "name": "The Lounge",
+     "area": "T2 · 轉機層 2 號門對面 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "COK",
+     "name": "Earth Lounge",
+     "area": "國際出發區 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "DEL",
+     "name": "Encalm Lounge",
+     "area": "T3 國際出境夾層 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "BOM",
+     "name": "CIP Lounge",
+     "area": "T2 3 樓 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ],
+     "note": "其他語系另列 Adani Lounge，須依當班指定館。"
+    },
+    {
+     "code": "HYD",
+     "name": "Encalm Lounge",
+     "area": "出發區 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "TRV",
+     "name": "The Lounge",
+     "area": "國際出發區 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "CMB",
+     "name": "Araliya Lounge",
+     "area": "主航廈 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "DAC",
+     "name": "Sky Lounge",
+     "area": "T2 3 樓 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "KTM",
+     "name": "Executive Lounge",
+     "area": "出發大廳 1 樓 · 06:00–翌日 01:30",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "MLE",
+     "name": "Leeli Lounge",
+     "area": "國際航廈 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ],
+     "note": "各語系可能有館名差異，依當班指定。"
+    },
+    {
+     "code": "HKG",
+     "name": "Plaza Premium First Lounge",
+     "area": "T1 · 6 樓，馬航列 18:00–翌日 01:00",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075,
+      1076
+     ],
+     "note": "香港官網另列普通環亞 1 號閘口館，請依當日安排。"
+    },
+    {
+     "code": "JED",
+     "name": "Aerotel Lobby Lounge",
+     "area": "T1 國際出發區 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "MED",
+     "name": "Primeclass Lounge",
+     "area": "出發大廳 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "DOH",
+     "name": "Al Mourjan Business Lounge",
+     "area": "出發層 3 樓 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ],
+     "note": "依合格商務艙票價與指定邀請，單憑會籍不代表可使用 Al Mourjan。"
+    },
+    {
+     "code": "DOH",
+     "name": "Platinum Lounge South",
+     "area": "A 區出發層 2 樓 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ],
+     "note": "按會籍及票價分流。"
+    },
+    {
+     "code": "DOH",
+     "name": "Gold Lounge South",
+     "area": "A 區出發層 2 樓 · 24 小時",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ],
+     "note": "按會籍及票價分流。"
+    },
+    {
+     "code": "ADL",
+     "name": "Plaza Premium Lounge",
+     "area": "T1 國際出發 1 樓 · 07:00–23:30",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "BNE",
+     "name": "Plaza Premium Lounge",
+     "area": "國際航廈 4 樓夾層 · 83 號門附近",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ],
+     "note": "馬航各語系時段不同，請依當日確認。"
+    },
+    {
+     "code": "MEL",
+     "name": "Marhaba Lounge",
+     "area": "T2 衛星延伸區 3 樓",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ],
+     "note": "馬航各語系時段不同，請依當日確認。"
+    },
+    {
+     "code": "PER",
+     "name": "Aspire Lounge",
+     "area": "T1 3 樓 · 05:00–翌日 02:00",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "SYD",
+     "name": "Plaza Premium Lounge",
+     "area": "T1 國際出境 · 06:00–22:00",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "AKL",
+     "name": "Strata Lounge",
+     "area": "國際航廈 · 04:30–翌日 01:00",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "LHR",
+     "name": "Qatar Airways Frequent Flyer Lounge",
+     "area": "T4 · 6 號門對面 · 05:00–22:00",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ],
+     "note": "依會籍及票價分流。"
+    },
+    {
+     "code": "LHR",
+     "name": "Qatar Airways Premium Lounge",
+     "area": "T4 · 6 號門對面",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ],
+     "note": "依合格商務艙票價與指定邀請；非單憑會籍。"
+    },
+    {
+     "code": "CDG",
+     "name": "Primeclass Lounge",
+     "area": "T2AC · 安檢後 3 樓 · 06:10–21:30",
+     "kind": "夥伴",
+     "access": "馬航合格商務艙、商務套房、Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依會籍及資格，合約館不等同所有寰宇一家旅客通用。",
+     "links": [
+      941,
+      1075
+     ]
+    },
+    {
+     "code": "DPS",
+     "name": "Premier Lounge",
+     "area": "國際出境 4 樓 · 24 小時",
+     "kind": "合約",
+     "access": "馬航合格商務艙、商務套房或 Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1081
+     ]
+    },
+    {
+     "code": "UPG",
+     "name": "Concordia Lounge",
+     "area": "國內線 1 號門 · 06:00–21:00",
+     "kind": "合約",
+     "access": "馬航合格商務艙、商務套房或 Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1081
+     ],
+     "note": "馬航列國內線位置，國際線旅客須以報到邀請為準。"
+    },
+    {
+     "code": "UPG",
+     "name": "Prayana Lounge",
+     "area": "國內線 6 號門 · 24 小時",
+     "kind": "合約",
+     "access": "馬航合格商務艙、商務套房或 Enrich 金卡／白金卡，按當班指定館。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1081
+     ],
+     "note": "馬航列國內線位置，國際線旅客須以報到邀請為準。"
     }
    ],
    "reviewed": "2026-12-21"
@@ -16416,10 +18703,24 @@ const loungeGuide = {
      "area": "出境大廳 1 樓",
      "name": "Serendib Lounge",
      "kind": "自營",
-     "access": "斯里蘭卡航空指定高階會員及符合資格的高艙等旅客。",
+     "access": "斯航商務艙與符合資格的高階會員，按當班邀請分流。",
      "guest": "依當站確認",
      "links": [
-      151
+      151,
+      151,
+      1070
+     ]
+    },
+    {
+     "code": "CMB",
+     "name": "Serenediva Lounge",
+     "area": "出境大廳 2 樓",
+     "kind": "自營",
+     "access": "斯航短程商務艙及指定高階會籍，依當班指定館。",
+     "guest": "依會籍及航空邀請確認。",
+     "links": [
+      151,
+      1070
      ]
     }
    ]
@@ -16532,7 +18833,8 @@ const loungeGuide = {
      "guest": "依艙等或星盟金卡資格",
      "links": [
       962,
-      963
+      963,
+      978
      ],
      "rules": [
       [
@@ -16541,7 +18843,7 @@ const loungeGuide = {
       ],
       [
        "國際線頭等艙",
-       "1 人，須搭乘合格星盟航班"
+       "1 人，須搭乘合格星盟航班；2027/1/1 起限同班機"
       ],
       [
        "國際線商務艙",
@@ -16549,6 +18851,45 @@ const loungeGuide = {
       ]
      ],
      "note": "2026/12/17 星盟公告已開幕，接替原韓亞商務艙西館；依當班指示及現場營運安排入場。"
+    },
+    {
+     "code": "SFO",
+     "name": "The Maharaja Lounge",
+     "area": "國際航廈 A 區 4 樓 · A1 門附近",
+     "kind": "自營",
+     "access": "印度航空銷售且實際營運的頭等艙、商務艙及 Maharaja Club 白金卡、金卡（不限艙等）。",
+     "guest": "Maharaja Club 白金、金卡攜伴依同班資格；星盟金卡適用聯盟規則。",
+     "links": [
+      1071,
+      152
+     ],
+     "note": "2026/5/21 開幕；另有頭等艙專區。"
+    },
+    {
+     "code": "JFK",
+     "name": "Air India Lounge",
+     "area": "T4 · 安檢後 4 樓，A2 門旁",
+     "kind": "自營",
+     "access": "印度航空銷售且實際營運的頭等艙、商務艙及 Maharaja Club 白金卡、金卡（不限艙等）。",
+     "guest": "Maharaja Club 白金、金卡攜伴依同班資格；星盟金卡適用聯盟規則。",
+     "links": [
+      1072,
+      1073,
+      152
+     ],
+     "note": "2028 起規劃搬遷 T6 並設新館，現行 T4 照常。"
+    },
+    {
+     "code": "BOM",
+     "name": "Adani Lounge by TFS",
+     "area": "T2 國際線證照查驗及安檢後",
+     "kind": "合約",
+     "access": "印度航空銷售且實際營運的頭等艙、商務艙及 Maharaja Club 白金卡、金卡（不限艙等）。",
+     "guest": "Maharaja Club 白金、金卡攜伴依同班資格；星盟金卡適用聯盟規則。",
+     "links": [
+      1074,
+      152
+     ]
     }
    ]
   },
@@ -17108,12 +19449,13 @@ const loungeGuide = {
     },
     {
      "code": "IAH",
-     "area": "E 航廈",
+     "area": "E 航廈 · 紐航公布至19:30",
      "name": "United Polaris Lounge",
      "kind": "夥伴",
      "access": "限紐航開票的合格出發航班，起飛前 3 小時內使用。兒童計入攜伴名額，Koru Silver 使用券與 Koru Club 額外攜伴加購不適用。",
      "guest": "依票種和會籍",
      "links": [
+      156,
       156
      ],
      "rules": [
@@ -17126,12 +19468,13 @@ const loungeGuide = {
     },
     {
      "code": "IAH",
-     "area": "E 航廈",
+     "area": "E 航廈 · 紐航公布至21:00",
      "name": "United Club",
      "kind": "夥伴",
      "access": "限紐航開票的合格出發航班，起飛前 3 小時內使用。兒童計入攜伴名額，Koru Silver 使用券與 Koru Club 額外攜伴加購不適用。",
      "guest": "依票種和會籍",
      "links": [
+      156,
       156
      ],
      "rules": [
@@ -17151,14 +19494,15 @@ const loungeGuide = {
     },
     {
      "code": "LHR",
-     "area": "T3 · 安檢後往 10 號登機門，循 Lounge F 指標，05:00–22:00",
-     "name": "No1 Lounge Heathrow",
+     "area": "T3 · 安檢後往 9 號登機門，Lounge D · 05:00–22:00",
+     "name": "My Lounge（原 Club Aspire）",
      "kind": "夥伴",
-     "access": "Koru Gold、Platinum、Black 會員從倫敦搭乘維珍航空執飛的指定航班。可攜 1 位同班機旅客，須一同入場。",
+     "access": "合格商務艙旅客本人、Koru Gold、Platinum、Black 會員搭乘指定維珍航空班機。合格會籍可攜1位同班旅客。",
      "guest": "依票種和會籍",
      "links": [
-      621,
-      620
+      156,
+      1102,
+      1103
      ],
      "rules": [
       [
@@ -17170,7 +19514,7 @@ const loungeGuide = {
        "須由紐航開票，並銜接紐航自營航班，可持 VS 班號"
       ]
      ],
-     "note": "Koru Club 不適用。搭乘維珍航空執飛的航班無法憑此使用星盟貴賓室。"
+     "note": "紐航及維珍航空官方表仍稱 Club Aspire；館方現名 My Lounge，與 Lounge F 的 No1 Lounge 不同。Koru Club 及 Nominee 不適用，實際依報到邀請。"
     },
     {
      "code": "NOU",
@@ -17350,7 +19694,8 @@ const loungeGuide = {
      "links": [
       158,
       482,
-      789
+      789,
+      1101
      ],
      "rules": [
       [
@@ -17374,7 +19719,7 @@ const loungeGuide = {
        "限紐航開票且自營，須有有效使用券並視空位受理"
       ]
      ],
-     "note": "整修預計持續至 2027 年底。整修期間依報到分配使用。Silver 使用券於 05:00–09:00 及 16:00–19:00 受限。合格轉機旅客可使用。 Gold、Platinum、Black、Koru Club、Platinum Nominee 及 Black Nominee 另可帶至多 3 位 3 至 17 歲兒童，依當日容量辦理。"
+     "note": "整修預計持續至 2027 年底。整修期間依報到分配使用。Silver 使用券於 05:00–09:00 及 16:00–19:00 受限。合格轉機旅客可使用。 Gold、Platinum、Black、Koru Club、Platinum Nominee 及 Black Nominee 另可帶至多 3 位 3 至 17 歲兒童，依當日容量辦理。 一期新建 Koru Premier 時原館縮減容量，二期改造現有 Koru 館預計2027年底開放。"
     },
     {
      "code": "AKL",
@@ -18113,108 +20458,108 @@ const loungeGuide = {
    ]
   },
   "JQ": {
-   "guide": 160,
-   "stations": [
-    {
-     "code": "SIN",
-     "area": "T1 · 出境後左轉搭手扶梯",
-     "name": "Qantas Singapore International Lounge",
-     "kind": "夥伴",
-     "access": "商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號國際線出發。",
-     "guest": "依當站確認",
-     "note": "自開放報到起至開始登機前使用。",
-     "links": [
-      160
-     ]
-    },
-    {
-     "code": "DPS",
-     "area": "3 樓搭電梯至夾層",
-     "name": "Premier Lounge",
-     "kind": "合約",
-     "access": "商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號國際線出發。",
-     "guest": "依當站確認",
-     "note": "自開放報到起至開始登機前使用。",
-     "links": [
-      160
-     ]
-    },
-    {
-     "code": "BKK",
-     "area": "國際線 F 區 3 樓 · F2 附近",
-     "name": "Air France–KLM Lounge",
-     "kind": "夥伴",
-     "access": "商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號國際線出發。",
-     "guest": "依當站確認",
-     "note": "自開放報到起至開始登機前使用。",
-     "links": [
-      160
-     ]
-    },
-    {
-     "code": "HKT",
-     "area": "國際出發區 4 樓",
-     "name": "The Coral Executive Lounge",
-     "kind": "合約",
-     "access": "商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號國際線出發。",
-     "guest": "依當站確認",
-     "note": "自開放報到起至開始登機前使用。",
-     "links": [
-      160
-     ]
-    },
-    {
-     "code": "ICN",
-     "area": "T1 · 28 號登機門附近",
-     "name": "oneworld Lounge",
-     "kind": "聯盟",
-     "access": "商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號國際線出發。",
-     "guest": "依當站確認",
-     "note": "自開放報到起至開始登機前使用。",
-     "links": [
-      160
-     ]
-    },
-    {
-     "code": "OOL",
-     "area": "安檢後左側",
-     "name": "Gold Coast Qantas Club",
-     "kind": "夥伴",
-     "access": "限國際線商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號的合格班機。",
-     "guest": "套票權益限合格旅客，攜伴另依會籍。",
-     "links": [
-      160,
-      759
-     ],
-     "note": "自開放報到至開始登機。抵達或轉機續程未購買此套票時無法使用。"
-    },
-    {
-     "code": "MEL",
-     "area": "T2 出境後 1 樓，從出發大廳進入",
-     "name": "Qantas International Lounge",
-     "kind": "夥伴",
-     "access": "限國際線商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號的合格班機。",
-     "guest": "套票權益限合格旅客，攜伴另依會籍。",
-     "links": [
-      160,
-      774
-     ],
-     "note": "自開放報到至開始登機。抵達或轉機續程未購買此套票時無法使用。"
-    },
-    {
-     "code": "SYD",
-     "area": "T1 出境後從 3 樓出發層搭電扶梯",
-     "name": "Qantas Sydney International Lounge",
-     "kind": "夥伴",
-     "access": "限國際線商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號的合格班機。",
-     "guest": "套票權益限合格旅客，攜伴另依會籍。",
-     "links": [
-      160,
-      191
-     ],
-     "note": "自開放報到至開始登機。抵達或轉機續程未購買此套票時無法使用。"
-    }
-   ]
+    "guide": 160,
+    "stations": [
+      {
+        "code": "SIN",
+        "area": "T1 · 出境後左轉搭手扶梯",
+        "name": "Qantas Singapore International Lounge",
+        "kind": "夥伴",
+        "access": "商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號國際線出發。",
+        "guest": "套票權益限合格旅客，攜伴另依會籍。",
+        "note": "自開放報到至開始登機，抵達與未購同套票之續程不適用。",
+        "links": [
+          160
+        ]
+      },
+      {
+        "code": "DPS",
+        "area": "3 樓搭電梯至夾層",
+        "name": "Premier Lounge",
+        "kind": "合約",
+        "access": "商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號國際線出發。",
+        "guest": "套票權益限合格旅客，攜伴另依會籍。",
+        "note": "自開放報到至開始登機，抵達與未購同套票之續程不適用。",
+        "links": [
+          160
+        ]
+      },
+      {
+        "code": "BKK",
+        "area": "國際線 F 區3樓 · F2西側附近",
+        "name": "Air France–KLM Lounge",
+        "kind": "夥伴",
+        "access": "商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號國際線出發。",
+        "guest": "套票權益限合格旅客，攜伴另依會籍。",
+        "note": "自開放報到至開始登機，抵達與未購同套票之續程不適用。",
+        "links": [
+          160
+        ]
+      },
+      {
+        "code": "HKT",
+        "area": "國際出發區 4 樓",
+        "name": "The Coral Executive Lounge",
+        "kind": "合約",
+        "access": "商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號國際線出發。",
+        "guest": "套票權益限合格旅客，攜伴另依會籍。",
+        "note": "自開放報到至開始登機，抵達與未購同套票之續程不適用。",
+        "links": [
+          160
+        ]
+      },
+      {
+        "code": "ICN",
+        "area": "T1 · 28 號登機門附近",
+        "name": "oneworld Lounge",
+        "kind": "聯盟",
+        "access": "商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號國際線出發。",
+        "guest": "套票權益限合格旅客，攜伴另依會籍。",
+        "note": "自開放報到至開始登機，抵達與未購同套票之續程不適用。",
+        "links": [
+          160
+        ]
+      },
+      {
+        "code": "OOL",
+        "area": "國內及國際安檢後",
+        "name": "Gold Coast Qantas Club",
+        "kind": "夥伴",
+        "access": "限國際線商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號的合格班機。",
+        "guest": "套票權益限合格旅客，攜伴另依會籍。",
+        "links": [
+          160,
+          759
+        ],
+        "note": "自開放報到至開始登機。抵達或轉機續程未購買此套票時無法使用。"
+      },
+      {
+        "code": "MEL",
+        "area": "T2 出境後 1 樓，從出發大廳進入",
+        "name": "Qantas International Lounge",
+        "kind": "夥伴",
+        "access": "限國際線商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號的合格班機。",
+        "guest": "套票權益限合格旅客，攜伴另依會籍。",
+        "links": [
+          160,
+          774
+        ],
+        "note": "自開放報到至開始登機。抵達或轉機續程未購買此套票時無法使用。"
+      },
+      {
+        "code": "SYD",
+        "area": "T1 出境後從 3 樓出發層搭電扶梯",
+        "name": "Qantas Sydney International Lounge",
+        "kind": "夥伴",
+        "access": "限國際線商務艙搭配 Max 套票，搭乘 JQ 或 QF 班號的合格班機。",
+        "guest": "套票權益限合格旅客，攜伴另依會籍。",
+        "links": [
+          160,
+          191
+        ],
+        "note": "自開放報到至開始登機。抵達或轉機續程未購買此套票時無法使用。"
+      }
+    ]
   },
   "AC": {
    "guide": 161,
@@ -18597,7 +20942,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       161,
-      651
+      651,
+      1082
      ],
      "rules": [
       [
@@ -18613,7 +20959,7 @@ const loungeGuide = {
        "免費帶 1 位同班機旅客"
       ]
      ],
-     "note": "上述 Aeroplan 會員搭乘加航、Rouge 或 Express 抵達時亦可使用此國內線館。"
+     "note": "上述 Aeroplan 會員搭乘加航、Rouge 或 Express 抵達時亦可使用此國內線館。 楓葉俱樂部官方名錄標為暫停，其他官方館名仍列，請先核實現場營業。"
     },
     {
      "code": "YUL",
@@ -18726,7 +21072,8 @@ const loungeGuide = {
      "guest": "依艙等或星盟金卡資格",
      "links": [
       962,
-      963
+      963,
+      978
      ],
      "rules": [
       [
@@ -18735,7 +21082,7 @@ const loungeGuide = {
       ],
       [
        "國際線頭等艙",
-       "1 人，須搭乘合格星盟航班"
+       "1 人，須搭乘合格星盟航班；2027/1/1 起限同班機"
       ],
       [
        "國際線商務艙",
@@ -18743,6 +21090,199 @@ const loungeGuide = {
       ]
      ],
      "note": "2026/12/17 星盟公告已開幕，接替原韓亞商務艙西館；依當班指示及現場營運安排入場。"
+    },
+    {
+     "code": "YEG",
+     "area": "南航廈出發層 · 54 號門旁",
+     "name": "Air Canada Maple Leaf Lounge",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161,
+      1082,
+      1083
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "出發前往美國不適用。 加航50K／75K／Super Elite搭加航抵達可依國內館資格入場。"
+    },
+    {
+     "code": "YOW",
+     "area": "國內／國際線出發區 · 20 號門附近",
+     "name": "Air Canada Maple Leaf Lounge",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161,
+      1082
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "加航50K／75K／Super Elite搭加航抵達可依國內館資格入場。"
+    },
+    {
+     "code": "YXE",
+     "area": "國內／國際線出發區 · 04:15–19:30",
+     "name": "Air Canada Maple Leaf Lounge",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161,
+      1082,
+      1085
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "加航50K／75K／Super Elite搭加航抵達可依國內館資格入場。"
+    },
+    {
+     "code": "YYT",
+     "area": "國內／國際線出發區",
+     "name": "Air Canada Maple Leaf Lounge",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161,
+      1082
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "無人值勤，會員須向加航人員索取入場密碼。 加航50K／75K／Super Elite搭加航抵達可依國內館資格入場。"
+    },
+    {
+     "code": "YQR",
+     "area": "國內／國際線出發區",
+     "name": "Air Canada Maple Leaf Lounge",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161,
+      1082
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "無人值勤，會員須掃描會員卡；其他資格需向加航人員確認。 加航50K／75K／Super Elite搭加航抵達可依國內館資格入場。"
+    },
+    {
+     "code": "YWG",
+     "area": "出發層 · 9 號門附近",
+     "name": "Air Canada Maple Leaf Lounge",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161,
+      1082,
+      1084
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "出發前往美國不適用。 加航50K／75K／Super Elite搭加航抵達可依國內館資格入場。"
+    },
+    {
+     "code": "YYZ",
+     "area": "T1 · 美國預先清關區，F84–F99",
+     "name": "Air Canada Maple Leaf Lounge Express",
+     "kind": "自營",
+     "access": "持當日合格的加航或星盟出發登機證。原訂起飛前 3 小時內可進入，轉機旅客可提早使用。",
+     "guest": "依下列資格",
+     "links": [
+      161,
+      1082,
+      1086
+     ],
+     "rules": [
+      [
+       "商務艙或頭等艙",
+       "憑合格機票本人入場，同行者另付費"
+      ],
+      [
+       "Aeroplan 50K、75K、Super Elite",
+       "可帶伴侶、另 1 位賓客及最多 5 名未滿 25 歲的受扶養子女"
+      ],
+      [
+       "其他星空聯盟金卡",
+       "免費帶 1 位同班機旅客"
+      ]
+     ],
+     "note": "與主赴美線館分開。"
     }
    ]
   },
@@ -18819,8 +21359,8 @@ const loungeGuide = {
        "限本人，未滿 2 歲幼兒免費"
       ],
       [
-       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic）",
-       "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元，須搭當日達美自營班機"
+       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic；2027/1/19 起其他 Basic 亦不適用）",
+       "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元或 10,000 哩，須搭當日達美實際執飛班機"
       ],
       [
        "指定夥伴艙等",
@@ -18893,7 +21433,7 @@ const loungeGuide = {
     },
     {
      "code": "SEA",
-     "area": "A 區 · A11 附近 Sky Club 上層",
+     "area": "A 區 · A11 附近 Sky Club 上層 · 08:00–21:30",
      "name": "Delta One Lounge",
      "kind": "自營",
      "access": "當日出發或抵達旅客須能進入管制區。搭乘指定夥伴航班時，限當日出發或轉機使用。",
@@ -18905,8 +21445,8 @@ const loungeGuide = {
        "限本人，未滿 2 歲幼兒免費"
       ],
       [
-       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic）",
-       "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元，須搭當日達美自營班機"
+       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic；2027/1/19 起其他 Basic 亦不適用）",
+       "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元或 10,000 哩，須搭當日達美實際執飛班機"
       ],
       [
        "指定夥伴艙等",
@@ -18979,7 +21519,7 @@ const loungeGuide = {
     },
     {
      "code": "BOS",
-     "area": "E 航廈 · 從 E13 Sky Club 進入",
+     "area": "E 航廈 · 從 E13 Sky Club 進入 · 12:00–22:45",
      "name": "Delta One Lounge",
      "kind": "自營",
      "access": "當日出發或抵達旅客須能進入管制區。搭乘指定夥伴航班時，限當日出發或轉機使用。",
@@ -18991,8 +21531,8 @@ const loungeGuide = {
        "限本人，未滿 2 歲幼兒免費"
       ],
       [
-       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic）",
-       "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元，須搭當日達美自營班機"
+       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic；2027/1/19 起其他 Basic 亦不適用）",
+       "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元或 10,000 哩，須搭當日達美實際執飛班機"
       ],
       [
        "指定夥伴艙等",
@@ -19107,8 +21647,8 @@ const loungeGuide = {
        "限本人，未滿 2 歲幼兒免費"
       ],
       [
-       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic）",
-       "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元，須搭當日達美自營班機"
+       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic；2027/1/19 起其他 Basic 亦不適用）",
+       "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元或 10,000 哩，須搭當日達美實際執飛班機"
       ],
       [
        "指定夥伴艙等",
@@ -19121,20 +21661,20 @@ const loungeGuide = {
     },
     {
      "code": "LAX",
-     "area": "T2 · 夾層 · 初期開放，整修分階段進行",
+     "area": "T2 · 夾層 · 06:00–23:00，分階段開放",
      "name": "Delta One Lounge",
      "kind": "自營",
      "access": "當日出發或抵達旅客須能進入管制區。搭乘指定夥伴航班時，限當日出發或轉機使用。",
      "guest": "未滿 2 歲兒童免費",
-     "note": "T2 已分階段開放。單憑美國運通卡或 Sky Club 會籍無法入場。2027 年 1 月 19 日起，Basic Business 不適用。",
+     "note": "T2 已分階段開放。單憑美國運通卡或 Sky Club 會籍無法入場。2027 年 1 月 19 日起，Basic Business 不適用。 一期已開放，完整整修預計2028年完成；2027 T2 Sky Club 尚未列為現行館。",
      "rules": [
       [
        "達美 Delta One",
        "限本人，未滿 2 歲幼兒免費"
       ],
       [
-       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic）",
-       "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元，須搭當日達美自營班機"
+       "Delta 360° 搭 Delta One 或 Delta First（不含 First Basic；2027/1/19 起其他 Basic 亦不適用）",
+       "可攜配偶或伴侶及未滿 21 歲子女，或最多 2 位同行者。每人 100 美元或 10,000 哩，須搭當日達美實際執飛班機"
       ],
       [
        "指定夥伴艙等",
@@ -19142,7 +21682,8 @@ const loungeGuide = {
       ]
      ],
      "links": [
-      168
+      168,
+      1087
      ]
     },
     {
@@ -19679,7 +22220,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       689,
-      170
+      170,
+      165
      ],
      "rules": [
       [
@@ -19699,7 +22241,7 @@ const loungeGuide = {
        "合格國際行程可帶 1 位同班機旅客"
       ]
      ],
-     "note": "整修期間維持營業。"
+     "note": "整修期間維持營業。 官網公告整修期間仍開放，部分服務可能受影響。"
     },
     {
      "code": "ATL",
@@ -19770,7 +22312,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       689,
-      170
+      170,
+      165
      ],
      "rules": [
       [
@@ -19790,7 +22333,7 @@ const loungeGuide = {
        "合格國際行程可帶 1 位同班機旅客"
       ]
      ],
-     "note": "整修期間維持營業，洗手間部分暫停使用。"
+     "note": "整修期間維持營業，洗手間部分暫停使用。 官網目前公告整修期間仍開放，E15主要洗手間暫停、有限替代設施。"
     },
     {
      "code": "ATL",
@@ -20015,8 +22558,10 @@ const loungeGuide = {
      ],
      "links": [
       172,
-      173
-     ]
+      173,
+      1088
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "LHR",
@@ -20081,7 +22626,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       663,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20104,7 +22650,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "ORD",
@@ -20153,7 +22700,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       664,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20176,7 +22724,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "ORD",
@@ -20187,7 +22736,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       664,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20210,7 +22760,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "ORD",
@@ -20221,7 +22772,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       664,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20244,7 +22796,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "DFW",
@@ -20293,7 +22846,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       665,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20316,7 +22870,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "DFW",
@@ -20327,7 +22882,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       665,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20350,7 +22906,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "DFW",
@@ -20361,7 +22918,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       665,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20384,7 +22942,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "DFW",
@@ -20395,7 +22954,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       665,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20418,7 +22978,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "LAX",
@@ -20491,9 +23052,11 @@ const loungeGuide = {
        "限本人，現場視容量出售"
       ]
      ],
-     "note": "年滿 21 歲可購買單次券，每位 150 美元或 15,000 哩。館內 Flagship Dining 另有資格限制。",
+     "note": "年滿 21 歲可購買單次券，每位 150 美元或 15,000 哩。館內 Flagship Dining 另有資格限制。 美航已公布邁阿密新 Flagship 與擴建計畫，新館以正式啟用公告為準。",
      "links": [
-      176
+      176,
+      1089,
+      1090
      ]
     },
     {
@@ -20505,7 +23068,10 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       668,
-      173
+      173,
+      1089,
+      1090,
+      1088
      ],
      "rules": [
       [
@@ -20528,7 +23094,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "美航已公布邁阿密新 Flagship 與擴建計畫，新館以正式啟用公告為準。 單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "MIA",
@@ -20539,7 +23106,10 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       668,
-      173
+      173,
+      1089,
+      1090,
+      1088
      ],
      "rules": [
       [
@@ -20562,7 +23132,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "美航已公布邁阿密新 Flagship 與擴建計畫，新館以正式啟用公告為準。 單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "PHL",
@@ -20611,7 +23182,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       669,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20634,7 +23206,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "PHL",
@@ -20645,7 +23218,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       669,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20668,7 +23242,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "PHL",
@@ -20679,7 +23254,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       669,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20702,7 +23278,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "LAX",
@@ -20713,7 +23290,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       177,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20736,7 +23314,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "LAX",
@@ -20747,7 +23326,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       177,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20770,7 +23350,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "LAX",
@@ -20781,7 +23362,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       177,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20804,7 +23386,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "LHR",
@@ -20840,7 +23423,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       666,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20863,7 +23447,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "CLT",
@@ -20874,7 +23459,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       666,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20897,7 +23483,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "CLT",
@@ -20944,7 +23531,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       670,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -20968,7 +23556,7 @@ const loungeGuide = {
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
      ],
-     "note": "D36 館整修暫停開放，請使用 C 或 E 指廊館。"
+     "note": "D36 館整修暫停開放，請使用 C 或 E 指廊館。 單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "DCA",
@@ -20979,7 +23567,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       670,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21002,7 +23591,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "PHX",
@@ -21013,7 +23603,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       671,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21036,7 +23627,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "PHX",
@@ -21047,7 +23639,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       671,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21070,7 +23663,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "PHX",
@@ -21081,7 +23675,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       671,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21104,7 +23699,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "BOS",
@@ -21115,7 +23711,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       672,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21138,7 +23735,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "DEN",
@@ -21149,7 +23747,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       673,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21172,7 +23771,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "SFO",
@@ -21183,7 +23783,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       674,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21206,7 +23807,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "LGA",
@@ -21217,7 +23819,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       675,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21240,7 +23843,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "IAH",
@@ -21251,7 +23855,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       676,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21274,7 +23879,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "EWR",
@@ -21285,7 +23891,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       677,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21308,7 +23915,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "ATL",
@@ -21319,7 +23927,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       678,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21342,7 +23951,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "YYZ",
@@ -21353,7 +23963,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       679,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21376,7 +23987,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "HNL",
@@ -21387,7 +23999,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       680,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21411,7 +24024,7 @@ const loungeGuide = {
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
      ],
-     "note": "與日本航空共用，以上為美航使用時段。"
+     "note": "與日本航空共用，以上為美航使用時段。 單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "EZE",
@@ -21422,7 +24035,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       711,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21445,7 +24059,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "GRU",
@@ -21456,7 +24071,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       712,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21479,7 +24095,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "GIG",
@@ -21490,7 +24107,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       713,
-      173
+      173,
+      1088
      ],
      "rules": [
       [
@@ -21513,7 +24131,8 @@ const loungeGuide = {
        "其他寰宇一家綠寶石、藍寶石",
        "合格聯盟航班可帶 1 位。Atmos 會員限指定國際線及跨美國 Flagship 航班"
       ]
-     ]
+     ],
+     "note": "單日券須符合當日出發／抵達航班、實際可進入指定航廈及容量限制，USD 79 或 7,900 哩；不適用 Flagship、抵達館、國際頭等專館或部分合作館。"
     },
     {
      "code": "SCL",
@@ -22953,6 +25572,350 @@ const loungeGuide = {
       ]
      ],
      "note": "合作館的兒童名額另依館方規定。"
+    },
+    {
+     "code": "EMD",
+     "area": "報到櫃檯旁 · 澳航自營航班起飛前 1 小時至澳航末班機出發",
+     "name": "Qantas Regional Lounge",
+     "kind": "自營",
+     "access": "依澳航貴賓室會員、艙等與聯盟資格；貴賓室付費會籍適用同日 QF 或國內線 JQ 班號。",
+     "guest": "依下列資格",
+     "links": [
+      757,
+      1000,
+      180,
+      398,
+      186
+     ],
+     "rules": [
+      [
+       "澳航金卡、Qantas Club 1 年或 2 年會籍",
+       "1 位"
+      ],
+      [
+       "澳航 Platinum、Platinum One",
+       "2 位"
+      ],
+      [
+       "Qantas Club Flexible",
+       "限本人"
+      ],
+      [
+       "寰宇一家藍寶石、綠寶石",
+       "1 位搭乘聯盟成員銷售並執飛航班的旅客"
+      ]
+     ],
+     "note": "攜伴須搭同日合格航班。澳航自營館另可帶 0 至 3 歲兒童及最多 2 位 4 至 17 歲兒童。"
+    },
+    {
+     "code": "BKK",
+     "name": "Air France / KLM Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "BLR",
+     "name": "080 International Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "DEL",
+     "name": "Encalm Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "DPS",
+     "name": "Tujuwan Airport Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "CGK",
+     "name": "Plaza Premium Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "MNL",
+     "name": "First Meridian Lounge",
+     "area": "T3 4樓 · 澳航航班前4小時",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      1160
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "ICN",
+     "name": "oneworld Lounge",
+     "area": "T1 28門附近 · 07:30–23:45",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      1161
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "PVG",
+     "name": "China Eastern No.36 VIP Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "NRT",
+     "name": "Aspire Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "DFW",
+     "name": "American Airlines Admirals Club",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "DFW",
+     "name": "American Airlines Flagship Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "HNL",
+     "name": "Qantas International Lounge",
+     "area": "下層，往Airline Lounges／Cultural Garden指標",
+     "kind": "自營",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "LAS",
+     "name": "The Club LAS T3",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "JFK",
+     "name": "American Airlines Admirals Club",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "JFK",
+     "name": "Greenwich Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "JFK",
+     "name": "Soho Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "SFO",
+     "name": "Air France Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "YVR",
+     "name": "Cathay Pacific Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "CDG",
+     "name": "Cathay Pacific Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "FCO",
+     "name": "Plaza Premium Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "DXB",
+     "name": "Emirates Business Class Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "DXB",
+     "name": "Emirates First Class Lounge",
+     "area": "指定國際出發區",
+     "kind": "合約",
+     "access": "澳航官網列為該站指定館；合格艙等或澳航會籍，依航班、館別及當日邀請。",
+     "guest": "澳航／聯盟各級條款，頭等館不得沿用一般Qantas Club入場。",
+     "links": [
+      178,
+      178
+     ],
+     "note": "如為合作館，請依澳航當日指定資格及航廈。"
+    },
+    {
+     "code": "HND",
+     "name": "JAL Sakura Lounge",
+     "area": "T3 · 114門附近上4樓 · 05:30至末班",
+     "kind": "合約",
+     "access": "澳航指定符合館別的艙等或會籍，依當日出發航班。",
+     "guest": "依館別與會籍。",
+     "links": [
+      178,
+      1162
+     ]
+    },
+    {
+     "code": "HND",
+     "name": "JAL First Class Lounge",
+     "area": "T3 · 112門附近 · 06:00–翌日01:25",
+     "kind": "合約",
+     "access": "澳航指定符合館別的艙等或會籍，依當日出發航班。",
+     "guest": "依館別與會籍。",
+     "links": [
+      178,
+      1163
+     ]
     }
    ]
   },
@@ -22975,7 +25938,7 @@ const loungeGuide = {
    ]
   },
   "WN": {
-   "guide": 188,
+   "guide": 1022,
    "stations": []
   },
   "AS": {
@@ -23004,6 +25967,7 @@ const loungeGuide = {
      "links": [
       190,
       189,
+      647,
       647
      ],
      "rules": [
@@ -23023,7 +25987,7 @@ const loungeGuide = {
     },
     {
      "code": "SEA",
-     "area": "C16 旁夾層 · 05:00–19:00，2026 年 12 月 24、25 日休館，請改往 D 或 N 指廊",
+     "area": "C16旁夾層 · 05:00–19:00，2026/12/31及2027/1/1休館，改D或N指廊。",
      "name": "Alaska Lounge · C",
      "kind": "自營",
      "access": "會員與同行者均須出示當日合格登機證。",
@@ -23031,6 +25995,7 @@ const loungeGuide = {
      "links": [
       190,
       189,
+      647,
       647
      ],
      "rules": [
@@ -23058,6 +26023,7 @@ const loungeGuide = {
      "links": [
       190,
       189,
+      647,
       647
      ],
      "rules": [
@@ -23085,6 +26051,7 @@ const loungeGuide = {
      "links": [
       190,
       189,
+      647,
       647
      ],
      "rules": [
@@ -23125,6 +26092,7 @@ const loungeGuide = {
      "links": [
       190,
       189,
+      647,
       647
      ],
      "rules": [
@@ -23152,6 +26120,7 @@ const loungeGuide = {
      "links": [
       190,
       189,
+      647,
       647
      ],
      "rules": [
@@ -23171,7 +26140,7 @@ const loungeGuide = {
     },
     {
      "code": "ANC",
-     "area": "C 指廊 · C1 附近，05:00–翌日 01:00，2026 年 12 月 24 日提早於 19:00 關閉，25 日於 15:30 關閉",
+     "area": "C1附近 · 05:00–翌日01:00",
      "name": "Alaska Lounge",
      "kind": "自營",
      "access": "會員與同行者均須出示當日合格登機證。",
@@ -23179,6 +26148,7 @@ const loungeGuide = {
      "links": [
       190,
       189,
+      647,
       647
      ],
      "rules": [
@@ -23257,6 +26227,42 @@ const loungeGuide = {
       189,
       190
      ]
+    },
+    {
+     "code": "MSP",
+     "name": "United Club",
+     "area": "E指廊 E6至E8",
+     "kind": "夥伴",
+     "access": "Alaska Lounge+付費會員，當日自本站出發搭AS、HA或UA。",
+     "guest": "配偶／伴侶及未滿21歲子女，或最多2位同行客。",
+     "links": [
+      647
+     ],
+     "note": "不等同寰宇一家會籍權益。"
+    },
+    {
+     "code": "PHL",
+     "name": "United Club",
+     "area": "C與D指廊間2樓",
+     "kind": "夥伴",
+     "access": "Alaska Lounge+付費會員，當日自本站出發搭AS、HA或UA。",
+     "guest": "配偶／伴侶及未滿21歲子女，或最多2位同行客。",
+     "links": [
+      647
+     ],
+     "note": "不等同寰宇一家會籍權益。"
+    },
+    {
+     "code": "DCA",
+     "name": "United Club",
+     "area": "T B，11號門對面",
+     "kind": "夥伴",
+     "access": "Alaska Lounge+付費會員，當日自本站出發搭AS、HA或UA。",
+     "guest": "配偶／伴侶及未滿21歲子女，或最多2位同行客。",
+     "links": [
+      647
+     ],
+     "note": "不等同寰宇一家會籍權益。"
     }
    ]
   },
@@ -23286,6 +26292,55 @@ const loungeGuide = {
       189,
       191
      ]
+    },
+    {
+     "code": "LIH",
+     "name": "Hawaiian Premier Club",
+     "area": "指定出發區",
+     "kind": "自營",
+     "access": "夏威夷航空Premier Club指定會員或合格當日票種；不屬於寰宇一家通用入場權益。",
+     "guest": "依當日票種與會員規則。",
+     "links": [
+      1152,
+      1153
+     ]
+    },
+    {
+     "code": "ITO",
+     "name": "Hawaiian Premier Club",
+     "area": "指定出發區",
+     "kind": "自營",
+     "access": "夏威夷航空Premier Club指定會員或合格當日票種；不屬於寰宇一家通用入場權益。",
+     "guest": "依當日票種與會員規則。",
+     "links": [
+      1154,
+      1153
+     ]
+    },
+    {
+     "code": "KOA",
+     "name": "Hawaiian Premier Club",
+     "area": "指定出發區",
+     "kind": "自營",
+     "access": "夏威夷航空Premier Club指定會員或合格當日票種；不屬於寰宇一家通用入場權益。",
+     "guest": "依當日票種與會員規則。",
+     "links": [
+      1155,
+      1153
+     ]
+    },
+    {
+     "code": "OGG",
+     "name": "Hawaiian Premier Club（2館）",
+     "area": "指定出發區",
+     "kind": "自營",
+     "access": "夏威夷航空Premier Club指定會員或合格當日票種，非寰宇一家通用館。",
+     "guest": "依當日會員及票種。",
+     "links": [
+      1156,
+      1153
+     ],
+     "note": "兩座館；信用卡方案按現行館別，不沿用舊Pualani會籍。"
     }
    ]
   },
@@ -23302,8 +26357,10 @@ const loungeGuide = {
      "links": [
       181,
       180,
-      192
-     ]
+      192,
+      1164
+     ],
+     "note": " 依聯盟及斐濟航空指定出發館，第三方付費會籍不自動適用。"
     },
     {
      "code": "HKG",
@@ -23316,8 +26373,10 @@ const loungeGuide = {
       182,
       180,
       192,
-      12
-     ]
+      12,
+      1164
+     ],
+     "note": " 依聯盟及斐濟航空指定出發館，第三方付費會籍不自動適用。"
     },
     {
      "code": "NAN",
@@ -23331,7 +26390,8 @@ const loungeGuide = {
       398,
       784,
       830,
-      831
+      831,
+      1164
      ],
      "rules": [
       [
@@ -23357,7 +26417,8 @@ const loungeGuide = {
       398,
       191,
       830,
-      180
+      180,
+      1164
      ],
      "rules": [
       [
@@ -23369,7 +26430,7 @@ const loungeGuide = {
        "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
       ]
      ],
-     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。"
+     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。 依聯盟及斐濟航空指定出發館，第三方付費會籍不自動適用。"
     },
     {
      "code": "SYD",
@@ -23383,7 +26444,8 @@ const loungeGuide = {
       398,
       778,
       830,
-      180
+      180,
+      1164
      ],
      "rules": [
       [
@@ -23391,7 +26453,7 @@ const loungeGuide = {
        "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
       ]
      ],
-     "note": "持商務艙機票或藍寶石會籍可查澳航國際線商務艙館。"
+     "note": "持商務艙機票或藍寶石會籍可查澳航國際線商務艙館。 依聯盟及斐濟航空指定出發館，第三方付費會籍不自動適用。"
     },
     {
      "code": "MEL",
@@ -23405,7 +26467,8 @@ const loungeGuide = {
       398,
       774,
       830,
-      180
+      180,
+      1164
      ],
      "rules": [
       [
@@ -23417,7 +26480,7 @@ const loungeGuide = {
        "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
       ]
      ],
-     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。"
+     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。 依聯盟及斐濟航空指定出發館，第三方付費會籍不自動適用。"
     },
     {
      "code": "MEL",
@@ -23431,7 +26494,8 @@ const loungeGuide = {
       398,
       775,
       830,
-      180
+      180,
+      1164
      ],
      "rules": [
       [
@@ -23439,7 +26503,7 @@ const loungeGuide = {
        "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
       ]
      ],
-     "note": "持商務艙機票或藍寶石會籍可查澳航國際線商務艙館。"
+     "note": "持商務艙機票或藍寶石會籍可查澳航國際線商務艙館。 依聯盟及斐濟航空指定出發館，第三方付費會籍不自動適用。"
     },
     {
      "code": "BNE",
@@ -23453,7 +26517,8 @@ const loungeGuide = {
       398,
       773,
       830,
-      180
+      180,
+      1164
      ],
      "rules": [
       [
@@ -23465,7 +26530,7 @@ const loungeGuide = {
        "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
       ]
      ],
-     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。"
+     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。 依聯盟及斐濟航空指定出發館，第三方付費會籍不自動適用。"
     },
     {
      "code": "AKL",
@@ -23479,7 +26544,8 @@ const loungeGuide = {
       398,
       779,
       830,
-      180
+      180,
+      1164
      ],
      "rules": [
       [
@@ -23491,7 +26557,7 @@ const loungeGuide = {
        "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
       ]
      ],
-     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。"
+     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。 依聯盟及斐濟航空指定出發館，第三方付費會籍不自動適用。"
     },
     {
      "code": "WLG",
@@ -23505,7 +26571,8 @@ const loungeGuide = {
       398,
       782,
       830,
-      180
+      180,
+      1164
      ],
      "rules": [
       [
@@ -23517,7 +26584,7 @@ const loungeGuide = {
        "可帶 1 位搭乘寰宇一家成員銷售並執飛航班的旅客"
       ]
      ],
-     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。"
+     "note": "僅限館方營業時段，請確認當日航班是否可到達該館。 依聯盟及斐濟航空指定出發館，第三方付費會籍不自動適用。"
     },
     {
      "code": "CHC",
@@ -23529,9 +26596,10 @@ const loungeGuide = {
      "links": [
       791,
       830,
-      398
+      398,
+      1164
      ],
-     "note": "請在報到時確認合作館的當班使用安排。"
+     "note": "請在報到時確認合作館的當班使用安排。 依聯盟及斐濟航空指定出發館，第三方付費會籍不自動適用。"
     }
    ]
   },
@@ -23570,6 +26638,7 @@ const loungeGuide = {
      "note": "LifeMiles 會員每位同行人扣 1 次可用入場額度。Gold、Diamond 另可免費帶最多 2 名未滿 18 歲兒童。",
      "links": [
       193,
+      194,
       194
      ]
     },
@@ -23584,12 +26653,13 @@ const loungeGuide = {
       699,
       193,
       194,
-      700
+      700,
+      194
      ],
      "rules": [
       [
        "Business Class Americas",
-       "憑合格商務艙登機證入場"
+       "單靠國內商務艙票勿直接推定入場，依合格票種與當日條件。"
       ],
       [
        "LifeMiles Magno",
@@ -23620,6 +26690,7 @@ const loungeGuide = {
      "links": [
       699,
       193,
+      194,
       194
      ],
      "rules": [
@@ -23641,12 +26712,13 @@ const loungeGuide = {
       699,
       193,
       194,
-      700
+      700,
+      194
      ],
      "rules": [
       [
        "Business Class Americas",
-       "憑合格商務艙登機證入場"
+       "單靠國內商務艙票勿直接推定入場，依合格票種與當日條件。"
       ],
       [
        "LifeMiles Magno",
@@ -23677,6 +26749,7 @@ const loungeGuide = {
      "links": [
       699,
       193,
+      194,
       194
      ],
      "rules": [
@@ -23698,12 +26771,13 @@ const loungeGuide = {
       699,
       193,
       194,
-      700
+      700,
+      194
      ],
      "rules": [
       [
        "Business Class Americas",
-       "憑合格商務艙登機證入場"
+       "單靠國內商務艙票勿直接推定入場，依合格票種與當日條件。"
       ],
       [
        "LifeMiles Magno",
@@ -23735,12 +26809,13 @@ const loungeGuide = {
       699,
       193,
       194,
-      700
+      700,
+      194
      ],
      "rules": [
       [
        "Business Class Americas",
-       "憑合格商務艙登機證入場"
+       "單靠國內商務艙票勿直接推定入場，依合格票種與當日條件。"
       ],
       [
        "LifeMiles Magno",
@@ -23772,12 +26847,13 @@ const loungeGuide = {
       699,
       193,
       194,
-      700
+      700,
+      194
      ],
      "rules": [
       [
        "Business Class Americas",
-       "憑合格商務艙登機證入場"
+       "單靠國內商務艙票勿直接推定入場，依合格票種與當日條件。"
       ],
       [
        "LifeMiles Magno",
@@ -23809,12 +26885,13 @@ const loungeGuide = {
       699,
       193,
       194,
-      700
+      700,
+      194
      ],
      "rules": [
       [
        "Business Class Americas",
-       "憑合格商務艙登機證入場"
+       "單靠國內商務艙票勿直接推定入場，依合格票種與當日條件。"
       ],
       [
        "LifeMiles Magno",
@@ -23845,6 +26922,7 @@ const loungeGuide = {
      "links": [
       699,
       193,
+      194,
       194
      ],
      "rules": [
@@ -23873,6 +26951,7 @@ const loungeGuide = {
      "links": [
       699,
       193,
+      194,
       194
      ],
      "rules": [
@@ -23909,6 +26988,7 @@ const loungeGuide = {
      "links": [
       699,
       193,
+      194,
       194
      ],
      "rules": [
@@ -23993,7 +27073,7 @@ const loungeGuide = {
      "area": "國際線夾層 · A6 附近搭電扶梯下樓 · 03:00–21:30",
      "name": "Copa Club Bogotá",
      "kind": "自營",
-     "access": "單次券限 230 開頭機票、搭 Copa 自營航班且館內有空位時購買。",
+     "access": "符合當日 Copa 或星空聯盟資格的旅客；另有單次券限 230 開頭機票、Copa 自營且視容量。",
      "guest": "依下列資格",
      "links": [
       195,
@@ -24017,7 +27097,7 @@ const loungeGuide = {
      "area": "國際線北區 14 號門旁 · 03:30–16:30",
      "name": "Copa Club Guatemala",
      "kind": "自營",
-     "access": "單次券限 230 開頭機票、搭 Copa 自營航班且館內有空位時購買。",
+     "access": "符合當日 Copa 或星空聯盟資格的旅客；另有單次券限 230 開頭機票、Copa 自營且視容量。",
      "guest": "依下列資格",
      "links": [
       195,
@@ -24041,7 +27121,7 @@ const loungeGuide = {
      "area": "T1 · 130 與 133 號門上方 2 樓 · 05:30–22:15",
      "name": "Copa Club T1",
      "kind": "自營",
-     "access": "單次券限 230 開頭機票、搭 Copa 自營航班且館內有空位時購買。",
+     "access": "符合當日 Copa 或星空聯盟資格的旅客；另有單次券限 230 開頭機票、Copa 自營且視容量。",
      "guest": "依下列資格",
      "links": [
       195,
@@ -24065,7 +27145,7 @@ const loungeGuide = {
      "area": "T2 · 208 號門旁搭電梯或電扶梯上 3 樓 · 05:30–22:15",
      "name": "Copa Club T2",
      "kind": "自營",
-     "access": "單次券限 230 開頭機票、搭 Copa 自營航班且館內有空位時購買。",
+     "access": "符合當日 Copa 或星空聯盟資格的旅客；另有單次券限 230 開頭機票、Copa 自營且視容量。",
      "guest": "依下列資格",
      "links": [
       195,
@@ -24103,7 +27183,7 @@ const loungeGuide = {
     },
     {
      "code": "SDQ",
-     "area": "國際線 B 航廈 2 樓北指廊，B4 對面",
+     "area": "國際線 B 航廈 2 樓北指廊，B4 對面 · Copa 公布 05:30–18:00；官網門號與機場指引不一致",
      "name": "Copa Club Santo Domingo",
      "kind": "自營",
      "access": "請持 Copa 當日合格航班登機證向航空公司確認入場。本站不適用 Copa 單次券。",
@@ -24171,8 +27251,11 @@ const loungeGuide = {
      "guest": "依當站確認",
      "links": [
       200,
-      201
-     ]
+      201,
+      1157,
+      1158
+     ],
+     "note": "2026/5/4重開；9月起Platino與Titanio會員權益僅國際航班，純國內Premier商務不含。"
     },
     {
      "code": "SFO",
@@ -24195,6 +27278,76 @@ const loungeGuide = {
      "links": [
       706
      ]
+    },
+    {
+     "code": "MEX",
+     "name": "Salón Premier Nacional",
+     "area": "T2國內線",
+     "kind": "自營",
+     "access": "合格同日國際行程及符合館別的票種／會籍或獨立信用卡資格；純墨航國內Premier艙及Platino／Titanio單獨國內段不含。",
+     "guest": "Platino／Titanio同國際行程分別1／2名。",
+     "links": [
+      1157,
+      1158,
+      1159
+     ],
+     "note": "國內及國際分館；以館別適用條件入場。"
+    },
+    {
+     "code": "MTY",
+     "name": "Salón Premier",
+     "area": "指定出發區",
+     "kind": "自營",
+     "access": "合格同日國際行程及符合館別的票種／會籍或獨立信用卡資格；純墨航國內Premier艙及Platino／Titanio單獨國內段不含。",
+     "guest": "Platino／Titanio同國際行程分別1／2名。",
+     "links": [
+      1157,
+      1158,
+      1159
+     ],
+     "note": "國內及國際分館；以館別適用條件入場。"
+    },
+    {
+     "code": "MTY",
+     "name": "Terraza Premier Aeroméxico by Heineken",
+     "area": "T B 區域出發候機區",
+     "kind": "自營",
+     "access": "合格同日國際行程及符合館別的票種／會籍或獨立信用卡資格；純墨航國內Premier艙及Platino／Titanio單獨國內段不含。",
+     "guest": "Platino／Titanio同國際行程分別1／2名。",
+     "links": [
+      1157,
+      1158,
+      1159
+     ],
+     "note": "國內及國際分館；以館別適用條件入場。"
+    },
+    {
+     "code": "GDL",
+     "name": "Salón Premier",
+     "area": "指定出發區",
+     "kind": "自營",
+     "access": "合格同日國際行程及符合館別的票種／會籍或獨立信用卡資格；純墨航國內Premier艙及Platino／Titanio單獨國內段不含。",
+     "guest": "Platino／Titanio同國際行程分別1／2名。",
+     "links": [
+      1157,
+      1158,
+      1159
+     ],
+     "note": "國內及國際分館；以館別適用條件入場。"
+    },
+    {
+     "code": "MID",
+     "name": "Salón Premier",
+     "area": "指定出發區",
+     "kind": "自營",
+     "access": "合格同日國際行程及符合館別的票種／會籍或獨立信用卡資格；純墨航國內Premier艙及Platino／Titanio單獨國內段不含。",
+     "guest": "Platino／Titanio同國際行程分別1／2名。",
+     "links": [
+      1157,
+      1158,
+      1159
+     ],
+     "note": "國內及國際分館；以館別適用條件入場。"
     }
    ]
   },
@@ -24414,6 +27567,43 @@ const loungeGuide = {
        "限本人"
       ]
      ]
+    },
+    {
+     "code": "CDG",
+     "name": "Qatar Airways Premium Lounge",
+     "area": "T1 · 11 樓",
+     "kind": "自營",
+     "access": "合格卡達航空頭等艙或商務艙、符合指定寰宇資格或付費邀請；其他會籍依當日票種及館方規則。",
+     "guest": "依票種與會籍。",
+     "links": [
+      1108,
+      1109,
+      1111
+     ],
+     "note": "此館已於2023重開。"
+    },
+    {
+     "code": "DOH",
+     "name": "First and Business Class Arrival Lounge · Airside",
+     "area": "抵達入境查驗前 · 護照查驗櫃檯左側電子閘旁",
+     "kind": "自營",
+     "access": "限符合資格的頭等或商務艙旅客抵達杜哈並出境（入境卡達）；不可視為轉機出發館。",
+     "guest": "依原票種資格。",
+     "links": [
+      1110
+     ]
+    },
+    {
+     "code": "DOH",
+     "name": "First and Business Class Arrival Lounge · Landside",
+     "area": "入境提領行李通關後 · 抵達大廳左側 Baladna 商店旁",
+     "kind": "自營",
+     "access": "限符合資格的頭等或商務艙旅客抵達杜哈並出境（入境卡達）；不可視為轉機出發館。",
+     "guest": "依原票種資格。",
+     "links": [
+      1110,
+      1111
+     ]
     }
    ]
   },
@@ -24441,7 +27631,8 @@ const loungeGuide = {
       218,
       219,
       12
-     ]
+     ],
+     "note": "付費限管理訂位或聯絡客服，視空位。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "BKK",
@@ -24463,7 +27654,8 @@ const loungeGuide = {
      "links": [
       218,
       220
-     ]
+     ],
+     "note": "付費限管理訂位或聯絡客服，視空位。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "NRT",
@@ -24484,7 +27676,8 @@ const loungeGuide = {
      ],
      "links": [
       218
-     ]
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "SIN",
@@ -24505,7 +27698,8 @@ const loungeGuide = {
      ],
      "links": [
       218
-     ]
+     ],
+     "note": "官方現行付費目的地未列此站；免費依艙等或金／白金卡。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "LHR",
@@ -24526,7 +27720,8 @@ const loungeGuide = {
      ],
      "links": [
       218
-     ]
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "LAX",
@@ -24547,7 +27742,8 @@ const loungeGuide = {
      ],
      "links": [
       218
-     ]
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "JFK",
@@ -24568,7 +27764,8 @@ const loungeGuide = {
      ],
      "links": [
       218
-     ]
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "CDG",
@@ -24589,7 +27786,8 @@ const loungeGuide = {
      ],
      "links": [
       218
-     ]
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "DXB",
@@ -24617,9 +27815,11 @@ const loungeGuide = {
       ]
      ],
      "links": [
-      221
+      221,
+      218,
+      1107
      ],
-     "note": "商務艙 Special、豪華經濟艙或經濟艙票本身不含免費入場。可視空位付費，限起飛前 4 小時內。攜伴須同搭 EK 班號且由阿聯酋或澳航執飛的同一班機。"
+     "note": "商務艙 Special、豪華經濟艙或經濟艙票本身不含免費入場。可視空位付費，限起飛前 4 小時內。攜伴須同搭 EK 班號且由阿聯酋或澳航執飛的同一班機。 B 指廊商務館分期翻修；C 指廊新商務館尚在建置。"
     },
     {
      "code": "DXB",
@@ -24629,8 +27829,11 @@ const loungeGuide = {
      "access": "搭乘阿聯酋頭等艙或持 Skywards 白金卡。",
      "guest": "Skywards 白金卡可攜 1 位成人及 2 位未滿 17 歲兒童，須搭同班 EK 班號的阿聯酋或澳航航班。",
      "links": [
-      221
-     ]
+      221,
+      218,
+      1107
+     ],
+     "note": "B 指廊臨時頭等館已於2026/11/18開放，預計約12個月後轉商務館。B、C兩座新頭等館預計2027年中至下半年開放。"
     },
     {
      "code": "CAI",
@@ -24653,7 +27856,7 @@ const loungeGuide = {
        "可帶 1 位成人及 2 位未滿 17 歲兒童"
       ]
      ],
-     "note": "同行者須搭乘同班 EK 班號的阿聯酋或澳航航班。商務艙 Special 本身不含入場。開羅館不開放付費入場。"
+     "note": "同行者須搭乘同班 EK 班號的阿聯酋或澳航航班。商務艙 Special 本身不含入場。開羅館不開放付費入場。 官方現行付費目的地未列此站；免費依艙等或金／白金卡。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "CPT",
@@ -24675,7 +27878,7 @@ const loungeGuide = {
        "可帶 1 位成人及 2 位未滿 17 歲兒童"
       ]
      ],
-     "note": "同行者須搭乘同班 EK 班號的阿聯酋或澳航航班。商務艙 Special 本身不含入場。另有付費入場，視空位供應。"
+     "note": "同行者須搭乘同班 EK 班號的阿聯酋或澳航航班。商務艙 Special 本身不含入場。另有付費入場，視空位供應。 符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "JNB",
@@ -24697,7 +27900,7 @@ const loungeGuide = {
        "可帶 1 位成人及 2 位未滿 17 歲兒童"
       ]
      ],
-     "note": "同行者須搭乘同班 EK 班號的阿聯酋或澳航航班。商務艙 Special 本身不含入場。另有付費入場，視空位供應。"
+     "note": "同行者須搭乘同班 EK 班號的阿聯酋或澳航航班。商務艙 Special 本身不含入場。另有付費入場，視空位供應。 符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "SYD",
@@ -24728,7 +27931,7 @@ const loungeGuide = {
        "單憑票種需付費，視空位供應"
       ]
      ],
-     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。"
+     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。 符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "MEL",
@@ -24759,7 +27962,7 @@ const loungeGuide = {
        "單憑票種需付費，視空位供應"
       ]
      ],
-     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。"
+     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。 符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "BNE",
@@ -24790,7 +27993,7 @@ const loungeGuide = {
        "單憑票種需付費，視空位供應"
       ]
      ],
-     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。"
+     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。 符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "PER",
@@ -24821,7 +28024,7 @@ const loungeGuide = {
        "單憑票種需付費，視空位供應"
       ]
      ],
-     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。"
+     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。 符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "AKL",
@@ -24852,7 +28055,7 @@ const loungeGuide = {
        "單憑票種需付費，視空位供應"
       ]
      ],
-     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。"
+     "note": "攜伴須符合同行航班條件。付費入場限預定起飛前 4 小時內，每人未稅 155 美元，Skywards 會員未稅 125 美元。 符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     },
     {
      "code": "CHC",
@@ -24866,6 +28069,403 @@ const loungeGuide = {
       218
      ],
      "note": "此為合作館，阿聯酋自營館的單次付費方案不適用。"
+    },
+    {
+     "code": "PEK",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "官方現行付費目的地未列此站；免費依艙等或金／白金卡。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "BHX",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "BOS",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "CMB",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "DUS",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "FRA",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "GLA",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "HAM",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "JED",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "官方現行付費目的地未列此站；免費依艙等或金／白金卡。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "LGW",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "STN",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "MAN",
+     "area": "T2 · 國際出發區",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218,
+      1106
+     ],
+     "note": "2026/9/24 新館已啟用。 符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "MXP",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "MUC",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "FCO",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "SFO",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "PVG",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "官方現行付費目的地未列此站；免費依艙等或金／白金卡。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
+    },
+    {
+     "code": "ZRH",
+     "area": "國際出發區 · 憑登機證前往指定館",
+     "name": "Emirates Lounge",
+     "kind": "自營",
+     "access": "搭乘阿聯酋頭等艙、商務艙 Saver、Flex 或 Flex Plus，或持 Skywards 金卡、白金卡。",
+     "guest": "依資格區分",
+     "rules": [
+      [
+       "金卡",
+       "同班 1 人"
+      ],
+      [
+       "白金卡",
+       "同班 1 位成人及 2 位未滿 17 歲兒童"
+      ]
+     ],
+     "links": [
+      218
+     ],
+     "note": "符合指定航班者可付費，非會員 USD 155、會員 USD 125（未稅），起飛前4小時。 同行者須同搭 EK 班號、阿聯酋或澳航執飛同班。"
     }
    ]
   },
@@ -24874,19 +28474,21 @@ const loungeGuide = {
    "stations": [
     {
      "code": "JFK",
-     "area": "T4",
-     "name": "Etihad Lounge",
+     "area": "T4 · 05:30–23:00",
+     "name": "Chase Sapphire Lounge by The Club with Etihad Airways",
      "kind": "夥伴",
      "access": "搭乘阿提哈德航空且享有貴賓室權益的旅客，起飛前 3.5 小時開放入場。",
      "guest": "依當站確認",
      "links": [
       223,
-      224
+      224,
+      1113,
+      1116
      ]
     },
     {
      "code": "IAD",
-     "area": "A 廊 · A14 登機門旁",
+     "area": "A 廊 · A14 登機門旁 · 06:00–22:00",
      "name": "Etihad Lounge",
      "kind": "夥伴",
      "access": "搭乘阿提哈德航空且享有貴賓室權益的旅客，起飛前 3.5 小時開放入場。",
@@ -24894,7 +28496,8 @@ const loungeGuide = {
      "links": [
       223,
       224,
-      643
+      643,
+      1113
      ]
     },
     {
@@ -24907,7 +28510,8 @@ const loungeGuide = {
      "note": "倫敦館整修期間適用，依當日公告為準。",
      "links": [
       223,
-      224
+      224,
+      1113
      ]
     },
     {
@@ -24920,12 +28524,13 @@ const loungeGuide = {
      "note": "倫敦館整修期間適用，依當日公告為準。",
      "links": [
       223,
-      224
+      224,
+      1113
      ]
     },
     {
      "code": "AUH",
-     "area": "A 航廈 · C、D 指廊之間，往美國預先通關區前",
+     "area": "A 航廈 · C、D 指廊之間，往美國預先通關區前 · 24 小時",
      "name": "Business Lounge",
      "kind": "自營",
      "access": "搭乘阿提哈德執飛的航班，依商務艙票種或已選定的 Etihad Guest 禮遇入場。",
@@ -24934,7 +28539,10 @@ const loungeGuide = {
       223,
       224,
       841,
-      842
+      842,
+      1113,
+      1114,
+      1115
      ],
      "rules": [
       [
@@ -24954,11 +28562,11 @@ const loungeGuide = {
        "可預訂，限預定起飛前 4 小時內"
       ]
      ],
-     "note": "上述商務艙票種適用於 2025 年 3 月 4 日起開立或重開的一般機票，GuestSeat 哩程票請依兌換條件確認。"
+     "note": "上述商務艙票種適用於 2025 年 3 月 4 日起開立或重開的一般機票，GuestSeat 哩程票請依兌換條件確認。 美國預先通關館於官方FAQ列為暫停，請先使用合格頭等／商務館，再依航班辦理預先通關。"
     },
     {
      "code": "AUH",
-     "area": "A 航廈 · C、D 指廊之間，往美國預先通關區前",
+     "area": "A 航廈 · C、D 指廊之間，往美國預先通關區前 · 24 小時",
      "name": "First Lounge",
      "kind": "自營",
      "access": "搭乘阿提哈德執飛的 The Residence 或頭等艙，或持已選用頭等艙館禮遇的 Etihad Guest 會籍。",
@@ -24966,7 +28574,10 @@ const loungeGuide = {
      "links": [
       223,
       224,
-      842
+      842,
+      1113,
+      1114,
+      1115
      ],
      "rules": [
       [
@@ -24974,14 +28585,15 @@ const loungeGuide = {
        "同筆訂位 1 人"
       ],
       [
-       "鑽石卡",
+       "Emerald 綠寶石卡",
        "同筆訂位 2 人"
       ],
       [
        "商務艙旅客",
        "可預購頭等艙館入場，限預定起飛前 4 小時內"
       ]
-     ]
+     ],
+     "note": "美國預先通關館於官方FAQ列為暫停，請先使用合格頭等／商務館，再依航班辦理預先通關。"
     }
    ]
   },
@@ -25002,7 +28614,7 @@ const loungeGuide = {
     },
     {
      "code": "HKG",
-     "area": "T1 · 7 樓，40 號登機門附近",
+     "area": "T1 · 7 樓，40 號登機門附近 · 05:30–翌日00:30",
      "name": "Turkish Airlines Lounge",
      "kind": "自營",
      "access": "搭乘土航國際線商務艙或持符合資格的 Miles&Smiles 會籍，報到時確認入場。",
@@ -25010,63 +28622,76 @@ const loungeGuide = {
      "links": [
       228,
       227,
-      12
+      12,
+      1117,
+      1118,
+      1119
      ]
     },
     {
      "code": "NRT",
-     "area": "T1 南翼 · 第 4 衛星樓 47 號登機門旁",
-     "name": "Turkish Airlines Lounge",
-     "kind": "自營",
-     "access": "搭乘土航國際線商務艙或持符合資格的 Miles&Smiles 會籍，報到時確認入場。",
-     "guest": "依當站確認",
-     "links": [
-      229
-     ]
-    },
-    {
-     "code": "BKK",
-     "area": "D 區 · 過 D8 後右側",
-     "name": "Turkish Airlines Lounge",
-     "kind": "自營",
-     "access": "搭乘土航國際線商務艙或持符合資格的 Miles&Smiles 會籍，報到時確認入場。",
-     "guest": "依當站確認",
-     "links": [
-      229
-     ]
-    },
-    {
-     "code": "JFK",
-     "area": "T1 · 2、3 號登機門旁",
-     "name": "Turkish Airlines Lounge",
-     "kind": "自營",
-     "access": "搭乘土航國際線商務艙或持符合資格的 Miles&Smiles 會籍，報到時確認入場。",
-     "guest": "依當站確認",
-     "links": [
-      229
-     ]
-    },
-    {
-     "code": "IAD",
-     "area": "B 指廊 · B43 旁，B42 對面",
+     "area": "T1 南翼 · 第 4 衛星樓 47 號登機門旁 · 07:30–21:45",
      "name": "Turkish Airlines Lounge",
      "kind": "自營",
      "access": "搭乘土航國際線商務艙或持符合資格的 Miles&Smiles 會籍，報到時確認入場。",
      "guest": "依當站確認",
      "links": [
       229,
-      643
+      1117,
+      1118
      ]
     },
     {
-     "code": "EDI",
-     "area": "2 樓 · 16 號登機門旁",
+     "code": "BKK",
+     "area": "D 區 · 過 D8 後右側 · 24 小時",
      "name": "Turkish Airlines Lounge",
      "kind": "自營",
      "access": "搭乘土航國際線商務艙或持符合資格的 Miles&Smiles 會籍，報到時確認入場。",
      "guest": "依當站確認",
      "links": [
-      229
+      229,
+      1117,
+      1118
+     ]
+    },
+    {
+     "code": "JFK",
+     "area": "T1 · 2、3 號登機門旁 · 09:45–23:45",
+     "name": "Turkish Airlines Lounge",
+     "kind": "自營",
+     "access": "搭乘土航國際線商務艙或持符合資格的 Miles&Smiles 會籍，報到時確認入場。",
+     "guest": "依當站確認",
+     "links": [
+      229,
+      1117,
+      1118
+     ]
+    },
+    {
+     "code": "IAD",
+     "area": "B 指廊 · B43 旁，B42 對面 · 07:15–21:30",
+     "name": "Turkish Airlines Lounge",
+     "kind": "自營",
+     "access": "搭乘土航國際線商務艙或持符合資格的 Miles&Smiles 會籍，報到時確認入場。",
+     "guest": "依當站確認",
+     "links": [
+      229,
+      643,
+      1117,
+      1118
+     ]
+    },
+    {
+     "code": "EDI",
+     "area": "2 樓 · 16 號登機門旁 · 04:00–22:00",
+     "name": "Turkish Airlines Lounge",
+     "kind": "自營",
+     "access": "搭乘土航國際線商務艙或持符合資格的 Miles&Smiles 會籍，報到時確認入場。",
+     "guest": "依當站確認",
+     "links": [
+      229,
+      1117,
+      1118
      ]
     },
     {
@@ -26534,7 +30159,8 @@ const loungeGuide = {
      "guest": "依艙等或星盟金卡資格",
      "links": [
       962,
-      963
+      963,
+      978
      ],
      "rules": [
       [
@@ -26543,7 +30169,7 @@ const loungeGuide = {
       ],
       [
        "國際線頭等艙",
-       "1 人，須搭乘合格星盟航班"
+       "1 人，須搭乘合格星盟航班；2027/1/1 起限同班機"
       ],
       [
        "國際線商務艙",
@@ -26551,6 +30177,42 @@ const loungeGuide = {
       ]
      ],
      "note": "2026/12/17 星盟公告已開幕，接替原韓亞商務艙西館；依當班指示及現場營運安排入場。"
+    },
+    {
+     "code": "MIA",
+     "name": "Turkish Airlines Lounge · E",
+     "area": "中央航廈 E 指廊安檢後 · 06:00–24:00",
+     "kind": "自營",
+     "access": "合格土航或星盟國際線商務艙、星盟金卡或土航Elite／Elite Plus，依當日航班資格。",
+     "guest": "星盟金卡同班1位；土航自家 Elite／Elite Plus 搭土航依適用家屬權益。",
+     "links": [
+      1117,
+      1118
+     ]
+    },
+    {
+     "code": "MIA",
+     "name": "Turkish Airlines Lounge · H",
+     "area": "中央航廈 H 指廊安檢後 · 05:00–翌日02:00",
+     "kind": "自營",
+     "access": "合格土航或星盟國際線商務艙、星盟金卡或土航Elite／Elite Plus，依當日航班資格。",
+     "guest": "星盟金卡同班1位；土航自家 Elite／Elite Plus 搭土航依適用家屬權益。",
+     "links": [
+      1117,
+      1118
+     ]
+    },
+    {
+     "code": "VKO",
+     "name": "Turkish Airlines Lounge",
+     "area": "A 航廈出境後 2 樓 · 24 小時",
+     "kind": "自營",
+     "access": "合格土航或星盟國際線商務艙、星盟金卡或土航Elite／Elite Plus，依當日航班資格。",
+     "guest": "星盟金卡同班1位；土航自家 Elite／Elite Plus 搭土航依適用家屬權益。",
+     "links": [
+      1117,
+      1118
+     ]
     }
    ]
   },
@@ -26612,6 +30274,28 @@ const loungeGuide = {
       233,
       397,
       398
+     ]
+    },
+    {
+     "code": "MCT",
+     "name": "Primeclass Departure Lounge",
+     "area": "出發區，依購買方案指定館",
+     "kind": "付費",
+     "access": "限 Oman Air 機票持有人購買 3 小時入場，非自營 Business Studio。",
+     "guest": "按人購買。",
+     "links": [
+      1063
+     ]
+    },
+    {
+     "code": "SLL",
+     "name": "Primeclass Departure Lounge",
+     "area": "出發區，依購買方案指定館",
+     "kind": "付費",
+     "access": "限 Oman Air 機票持有人購買 3 小時入場，非自營 Business Studio。",
+     "guest": "按人購買。",
+     "links": [
+      1063
      ]
     }
    ]
@@ -26722,9 +30406,11 @@ const loungeGuide = {
      "access": "須持從本站出發的 Cloud Nine 商務艙登機證。轉機時只看下一段艙等，抵達段搭商務艙、續程經濟艙無法憑前段入場。",
      "guest": "依會籍及當日航班規定。",
      "links": [
-      240
+      240,
+      238,
+      1123
      ],
-     "note": "預計起飛前 5 小時起可入場。轉機旅客通過安檢後上樓至出發層，左轉往 A13。"
+     "note": "預計起飛前 5 小時起可入場。轉機旅客通過安檢後上樓至出發層，左轉往 A13。 可購買適用館入場券，限衣索比亞自營航班，依容量；星盟金卡本身不等於 Cloud Nine 商務館。"
     },
     {
      "code": "ADD",
@@ -26734,9 +30420,11 @@ const loungeGuide = {
      "access": "限衣索比亞航空 ShebaMiles 白金卡會員。",
      "guest": "依會籍及當日航班規定。",
      "links": [
-      240
+      240,
+      238,
+      1123
      ],
-     "note": "預計起飛前 5 小時起可入場。轉機旅客通過安檢後上樓至出發層，左轉往 A13。"
+     "note": "預計起飛前 5 小時起可入場。轉機旅客通過安檢後上樓至出發層，左轉往 A13。 可購買適用館入場券，限衣索比亞自營航班，依容量；星盟金卡本身不等於 Cloud Nine 商務館。"
     },
     {
      "code": "ADD",
@@ -26746,9 +30434,11 @@ const loungeGuide = {
      "access": "ShebaMiles 金卡或其他星空聯盟金卡會員。",
      "guest": "依會籍及當日航班規定。",
      "links": [
-      240
+      240,
+      238,
+      1123
      ],
-     "note": "預計起飛前 5 小時起可入場。轉機旅客通過安檢後上樓至出發層，左轉往 A13。"
+     "note": "預計起飛前 5 小時起可入場。轉機旅客通過安檢後上樓至出發層，左轉往 A13。 可購買適用館入場券，限衣索比亞自營航班，依容量；星盟金卡本身不等於 Cloud Nine 商務館。"
     },
     {
      "code": "ADD",
@@ -26758,7 +30448,8 @@ const loungeGuide = {
      "access": "限衣索比亞航空 ShebaMiles 銀卡會員。",
      "guest": "依會籍及當日航班規定。",
      "links": [
-      240
+      240,
+      238
      ],
      "note": "預計起飛前 5 小時起可入場。轉機旅客通過安檢後上樓至出發層，左轉往 A13。"
     },
@@ -26818,7 +30509,8 @@ const loungeGuide = {
      "guest": "依艙等或星盟金卡資格",
      "links": [
       962,
-      963
+      963,
+      978
      ],
      "rules": [
       [
@@ -26827,7 +30519,7 @@ const loungeGuide = {
       ],
       [
        "國際線頭等艙",
-       "1 人，須搭乘合格星盟航班"
+       "1 人，須搭乘合格星盟航班；2027/1/1 起限同班機"
       ],
       [
        "國際線商務艙",
@@ -26850,7 +30542,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       243,
-      725
+      725,
+      1124
      ],
      "rules": [
       [
@@ -26872,6 +30565,18 @@ const loungeGuide = {
       [
        "星空聯盟金卡",
        "本人和同行者均須搭乘星盟航班，可帶 1 位同班機旅客"
+      ],
+      [
+       "Discovery Platinum、Black、Purple",
+       "本人及4位同行者，不限航空公司"
+      ],
+      [
+       "Investec Visa Infinite、Platinum、Business、Youth",
+       "本人及自費同行者，不限航空公司"
+      ],
+      [
+       "SAA Nedbank Premium／Ecobank Platinum Voyager",
+       "搭南非航空自營，限本人"
       ]
      ]
     },
@@ -26884,7 +30589,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       243,
-      725
+      725,
+      1124
      ],
      "rules": [
       [
@@ -26894,6 +30600,14 @@ const loungeGuide = {
       [
        "Voyager 白金卡、Platinum Elect",
        "2 位"
+      ],
+      [
+       "Discovery Purple",
+       "本人及4位，不限航空公司"
+      ],
+      [
+       "Investec Enigma",
+       "本人及1位，額外同行者可另付費；不限航空公司"
       ]
      ]
     },
@@ -26905,7 +30619,8 @@ const loungeGuide = {
      "access": "限南非航空自營國際線抵達。本人及同行者須符合抵達航班條件。",
      "guest": "依下列資格",
      "links": [
-      243
+      243,
+      1124
      ],
      "rules": [
       [
@@ -26915,6 +30630,14 @@ const loungeGuide = {
       [
        "Voyager 終身白金卡、白金卡或 Platinum Elect",
        "可帶 1 位"
+      ],
+      [
+       "Velocity Gold、Platinum、The Club",
+       "可帶1位，雙方搭乘南非航空"
+      ],
+      [
+       "Discovery Purple、Investec Enigma",
+       "持卡本人，不限航空公司"
       ]
      ],
      "note": "單憑星空聯盟金卡無法使用此抵達館。"
@@ -26927,7 +30650,8 @@ const loungeGuide = {
      "access": "商務艙限自營航班。Voyager 會員及其同行者須搭乘南非航空執飛或銷售的航班。",
      "guest": "依下列資格",
      "links": [
-      243
+      243,
+      1124
      ],
      "rules": [
       [
@@ -26953,6 +30677,18 @@ const loungeGuide = {
       [
        "Velocity Gold、Platinum、The Club",
        "可帶 1 位，雙方均須搭乘南非航空"
+      ],
+      [
+       "Discovery Platinum、Black、Purple",
+       "本人及4位同行者，不限航空公司"
+      ],
+      [
+       "Investec Visa Infinite、Platinum、Business、Youth",
+       "本人及自費同行者，不限航空公司"
+      ],
+      [
+       "SAA Nedbank Premium／Ecobank Platinum Voyager",
+       "搭南非航空自營，限本人"
       ]
      ]
     },
@@ -26964,7 +30700,8 @@ const loungeGuide = {
      "access": "本人及同行者須搭乘南非航空執飛或銷售的航班。",
      "guest": "依下列資格",
      "links": [
-      243
+      243,
+      1124
      ],
      "rules": [
       [
@@ -26974,6 +30711,14 @@ const loungeGuide = {
       [
        "Voyager 白金卡、Platinum Elect",
        "2 位"
+      ],
+      [
+       "Discovery Purple",
+       "本人及4位，不限航空公司"
+      ],
+      [
+       "Investec Enigma",
+       "本人及1位，額外同行者可另付費；不限航空公司"
       ]
      ]
     },
@@ -26985,7 +30730,8 @@ const loungeGuide = {
      "access": "商務艙限自營航班。Voyager 會員及其同行者須搭乘南非航空執飛或銷售的航班。",
      "guest": "依下列資格",
      "links": [
-      243
+      243,
+      1124
      ],
      "rules": [
       [
@@ -27011,6 +30757,18 @@ const loungeGuide = {
       [
        "Velocity Gold、Platinum、The Club",
        "可帶 1 位，雙方均須搭乘南非航空"
+      ],
+      [
+       "Discovery Platinum、Black、Purple",
+       "本人及4位同行者，不限航空公司"
+      ],
+      [
+       "Investec Visa Infinite、Platinum、Business、Youth",
+       "本人及自費同行者，不限航空公司"
+      ],
+      [
+       "SAA Nedbank Premium／Ecobank Platinum Voyager",
+       "搭南非航空自營，限本人"
       ]
      ]
     },
@@ -27022,7 +30780,8 @@ const loungeGuide = {
      "access": "本人及同行者須搭乘南非航空執飛或銷售的航班。",
      "guest": "依下列資格",
      "links": [
-      243
+      243,
+      1124
      ],
      "rules": [
       [
@@ -27032,6 +30791,14 @@ const loungeGuide = {
       [
        "Voyager 白金卡、Platinum Elect",
        "2 位"
+      ],
+      [
+       "Discovery Purple",
+       "本人及4位，不限航空公司"
+      ],
+      [
+       "Investec Visa Infinite",
+       "本人及1位，額外同行者可另付費；不限航空公司"
       ]
      ]
     },
@@ -27043,7 +30810,8 @@ const loungeGuide = {
      "access": "商務艙限自營航班。Voyager 會員及其同行者須搭乘南非航空執飛或銷售的航班。",
      "guest": "依下列資格",
      "links": [
-      243
+      243,
+      1124
      ],
      "rules": [
       [
@@ -27069,6 +30837,18 @@ const loungeGuide = {
       [
        "Velocity Gold、Platinum、The Club",
        "可帶 1 位，雙方均須搭乘南非航空"
+      ],
+      [
+       "Discovery Platinum、Black、Purple",
+       "本人及4位同行者，不限航空公司"
+      ],
+      [
+       "Investec Visa Infinite、Platinum、Business、Youth",
+       "本人及自費同行者，不限航空公司"
+      ],
+      [
+       "SAA Nedbank Premium／Ecobank Platinum Voyager",
+       "搭南非航空自營，限本人"
       ]
      ]
     },
@@ -27081,7 +30861,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       243,
-      725
+      725,
+      1124
      ],
      "rules": [
       [
@@ -27107,6 +30888,18 @@ const loungeGuide = {
       [
        "Velocity Gold、Platinum、The Club",
        "可帶 1 位，雙方均須搭乘南非航空"
+      ],
+      [
+       "Discovery Platinum、Black、Purple",
+       "本人及4位同行者，不限航空公司"
+      ],
+      [
+       "Investec Visa Infinite、Platinum、Business、Youth",
+       "本人及自費同行者，不限航空公司"
+      ],
+      [
+       "SAA Nedbank Premium／Ecobank Platinum Voyager",
+       "搭南非航空自營，限本人"
       ]
      ]
     }
@@ -27156,8 +30949,11 @@ const loungeGuide = {
      "access": "搭乘摩洛哥皇家航空的 Safar Flyer 金卡、白金卡會員。",
      "guest": "依當站確認",
      "links": [
-      245
-     ]
+      245,
+      1120,
+      1121
+     ],
+     "note": "航空合作館目錄另寫 Plaza Express，會員目錄仍列 No1；依當班報到指定。"
     },
     {
      "code": "CDG",
@@ -27178,8 +30974,11 @@ const loungeGuide = {
      "access": "搭乘摩洛哥皇家航空的 Safar Flyer 金卡、白金卡會員。",
      "guest": "依當站確認",
      "links": [
-      245
-     ]
+      245,
+      1120,
+      1121
+     ],
+     "note": "航空兩份名錄分別列寰宇一家館與 Aspire；請以登機證或報到邀請所列為準。"
     },
     {
      "code": "BCN",
@@ -27236,7 +31035,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       245,
-      732
+      732,
+      1122
      ],
      "rules": [
       [
@@ -27258,7 +31058,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       245,
-      732
+      732,
+      1122
      ],
      "rules": [
       [
@@ -27313,8 +31114,11 @@ const loungeGuide = {
      "access": "搭乘摩洛哥皇家航空合格航班，購票時登錄 Safar Flyer 會員號碼或報到時出示金卡、白金卡，依當日指定館別入場。",
      "guest": "合作館攜伴須依當日邀請。",
      "links": [
-      245
-     ]
+      245,
+      1120,
+      1121
+     ],
+     "note": "合作館名錄稱 Salon Nas，會員目錄稱 ONDA；依當班報到指定。"
     },
     {
      "code": "ALG",
@@ -27440,14 +31244,15 @@ const loungeGuide = {
     {
      "code": "LOS",
      "area": "T2 出境安檢後 1 樓",
-     "name": "The Atelier Lounge",
+     "name": "Zéphyr Lounge",
      "kind": "合約",
      "access": "搭乘摩洛哥皇家航空合格航班，購票時登錄 Safar Flyer 會員號碼或報到時出示金卡、白金卡，依當日指定館別入場。",
      "guest": "合作館攜伴須依當日邀請。",
      "links": [
-      245,
-      734
-     ]
+      1120,
+      1121
+     ],
+     "note": "航空官方兩份名錄均使用 Zéphyr 名稱。"
     },
     {
      "code": "CAI",
@@ -27559,6 +31364,439 @@ const loungeGuide = {
      "links": [
       245
      ]
+    },
+    {
+     "code": "OXB",
+     "name": "Salon NAS",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "BLQ",
+     "name": "Marconi Business Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "BOD",
+     "name": "Business Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "BRU",
+     "name": "The Diamond Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "CTA",
+     "name": "Angelo D’Arrigo VIP Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "GVA",
+     "name": "Aspire Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "IST",
+     "name": "IGA Lounge",
+     "area": "國際出境區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "JED",
+     "name": "Welcome Lounge",
+     "area": "T1",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "STN",
+     "name": "Escape Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "LYS",
+     "name": "Mont-Blanc Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "AGP",
+     "name": "Costa del Sol VIP Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "MAN",
+     "name": "Swissport Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "MRS",
+     "name": "Salon Cézanne",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "MIA",
+     "name": "Admirals Club",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "MXP",
+     "name": "Sala Montale",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "MPL",
+     "name": "Salon Affaires",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "MUC",
+     "name": "Airport Lounge World",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "NAP",
+     "name": "Menzies Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "NDJ",
+     "name": "Salon VIP",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "JFK",
+     "name": "Primeclass Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "NCE",
+     "name": "Levity Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "ORY",
+     "name": "Royal Air Maroc Le Zénith",
+     "area": "指定出發區",
+     "kind": "自營",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121,
+      1122
+     ]
+    },
+    {
+     "code": "OUD",
+     "name": "Aspire Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "OPO",
+     "name": "ANA Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "FCO",
+     "name": "Plaza Premium Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "TNG",
+     "name": "Aspire Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "YYZ",
+     "name": "Plaza Premium Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "TLS",
+     "name": "La Croix du Sud",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "TRN",
+     "name": "Turin Sandro Pertini Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "VLC",
+     "name": "Joan Olivert VIP Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "IAD",
+     "name": "Turkish Airlines Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "ZRH",
+     "name": "Aspire Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "VIL",
+     "name": "Salon NAS",
+     "area": "國內線出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "EUN",
+     "name": "Salon NAS",
+     "area": "國內線出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "RBA",
+     "name": "Salon NAS",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "合格 Safar Flyer Gold／Platinum 可帶1位；其他資格以館方與聯盟規定。",
+     "links": [
+      1120,
+      1121
+     ]
+    },
+    {
+     "code": "LHR",
+     "name": "Plaza Premium Lounge",
+     "area": "T4 · 依當班指定",
+     "kind": "合約",
+     "access": "搭乘摩洛哥皇家航空的合格商務艙、Safar Flyer Gold／Platinum／Ambassador 或符合寰宇會籍資格的旅客，依指定館與實際航班。",
+     "guest": "依當日資格。",
+     "links": [
+      1120,
+      1121
+     ]
     }
    ]
   },
@@ -27570,11 +31808,14 @@ const loungeGuide = {
      "area": "國際線出境安檢後，經免稅店搭專用電梯至 4 樓 · 24 小時",
      "name": "Crown Lounge",
      "kind": "自營",
-     "access": "搭乘約旦皇家航空出發，依票種或 Royal Club 會籍使用。",
+     "access": "安曼機場出發的合格航班旅客，依票種／Royal Club 會籍／適用入場券；不限航空公司之自費方式。",
      "guest": "依下列資格",
      "links": [
       248,
-      855
+      855,
+      247,
+      250,
+      1125
      ],
      "rules": [
       [
@@ -27594,7 +31835,7 @@ const loungeGuide = {
        "可預購或現場付費"
       ]
      ],
-     "note": "非商務艙旅客限起飛前 3 小時內使用。信用卡方案另有攜伴與費用規定。"
+     "note": "非商務艙旅客限起飛前 3 小時內使用。信用卡方案另有攜伴與費用規定。 付費或非商務會員最早起飛前3小時；商務轉機可前6小時。2027/1/4起，僅憑Gold Sparrow搭英航執飛航班不含藍寶石專屬權益。"
     },
     {
      "code": "DOH",
@@ -27658,6 +31899,7 @@ const loungeGuide = {
      "access": "憑沙烏地航空當班入場資格或適用的 AlFursan 會員權益。各艙等也可憑符合資格的方案或入場券使用。",
      "guest": "依入場憑證確認，同行者須有相應資格。",
      "links": [
+      856,
       856
      ],
      "note": "僅持一般經濟艙登機證不保證免費入場。"
@@ -27708,6 +31950,17 @@ const loungeGuide = {
       ]
      ],
      "note": "同行者逐人計費，入場券不可轉讓或退費。"
+    },
+    {
+     "code": "RUH",
+     "name": "AlFursan Lounge",
+     "area": "利雅德哈立德國王機場 · 依報到指定區域",
+     "kind": "自營",
+     "access": "合格沙烏地航空航班、AlFursan或其他合格入場券；免費與自費依票種及入場方案。",
+     "guest": "依入場憑證確認。",
+     "links": [
+      1126
+     ]
     }
    ]
   },
@@ -27741,120 +31994,124 @@ const loungeGuide = {
    ]
   },
   "KQ": {
-   "guide": 256,
-   "stations": [
-    {
-     "code": "NBO",
-     "area": "T1A 國際線 2 樓，17 號門附近 · 24 小時",
-     "name": "Pride Lounge",
-     "kind": "自營",
-     "access": "肯亞航空商務艙及符合資格的天合聯盟 Elite Plus 會員可入場。經濟艙購券視座位供應。",
-     "guest": "依下列資格",
-     "links": [
-      257,
-      718,
-      719
-     ],
-     "rules": [
-      [
-       "商務艙、合格會籍",
-       "攜伴依當日航班與會籍規定"
-      ],
-      [
-       "成人入場券",
-       "前 3 小時 40 美元，3–6 小時 75 美元，6–9 小時 110 美元，9–12 小時 140 美元"
-      ],
-      [
-       "兒童及嬰兒",
-       "2–12 歲半價，未滿 2 歲免費"
-      ]
-     ],
-     "note": "付費券不可轉讓或退費。"
-    },
-    {
-     "code": "NBO",
-     "area": "T1A 國際線出發區 · 24 小時",
-     "name": "Simba Lounge",
-     "kind": "自營",
-     "access": "肯亞航空商務艙及符合資格的天合聯盟 Elite Plus 會員可入場。經濟艙購券視座位供應。",
-     "guest": "依下列資格",
-     "links": [
-      257,
-      718
-     ],
-     "rules": [
-      [
-       "商務艙、合格會籍",
-       "攜伴依當日航班與會籍規定"
-      ],
-      [
-       "成人入場券",
-       "前 3 小時 40 美元，3–6 小時 75 美元，6–9 小時 110 美元，9–12 小時 140 美元"
-      ],
-      [
-       "兒童及嬰兒",
-       "2–12 歲半價，未滿 2 歲免費"
-      ]
-     ],
-     "note": "付費券不可轉讓或退費。"
-    },
-    {
-     "code": "NBO",
-     "area": "T1C 國際線 1 樓，6 號門旁 · 24 小時",
-     "name": "Asante Lounge",
-     "kind": "自營",
-     "access": "肯亞航空商務艙及符合資格的天合聯盟 Elite Plus 會員可入場。經濟艙購券視座位供應。",
-     "guest": "依下列資格",
-     "links": [
-      257,
-      718,
-      720
-     ],
-     "rules": [
-      [
-       "商務艙、合格會籍",
-       "攜伴依當日航班與會籍規定"
-      ],
-      [
-       "成人入場券",
-       "前 3 小時 40 美元，3–6 小時 75 美元，6–9 小時 110 美元，9–12 小時 140 美元"
-      ],
-      [
-       "兒童及嬰兒",
-       "2–12 歲半價，未滿 2 歲免費"
-      ]
-     ],
-     "note": "付費券不可轉讓或退費。"
-    },
-    {
-     "code": "NBO",
-     "area": "T1D 國內線地面層，1 號門旁",
-     "name": "Msafiri Lounge",
-     "kind": "自營",
-     "access": "限肯亞航空國內線。符合資格的天合聯盟 Elite Plus 會員可依會籍使用，付費邀請另計。",
-     "guest": "依下列資格",
-     "links": [
-      241,
-      718,
-      721
-     ],
-     "rules": [
-      [
-       "成人受邀旅客",
-       "前 3 小時每人 25 美元"
-      ],
-      [
-       "Elite Plus 邀請優惠",
-       "每位受邀旅客 10 美元"
-      ],
-      [
-       "兒童及嬰兒",
-       "2–12 歲 10 美元，未滿 2 歲免費"
-      ]
-     ],
-     "note": "付費入場服務時間為 05:00–翌日 00:01，視現場空位供應。"
-    }
-   ]
+    "guide": 256,
+    "stations": [
+      {
+        "code": "NBO",
+        "area": "T1A 國際線 2 樓，17 號門附近 · 24 小時",
+        "name": "Pride Lounge",
+        "kind": "自營",
+        "access": "肯亞航空商務艙及符合資格的天合聯盟 Elite Plus 會員可入場。經濟艙購券視座位供應。",
+        "guest": "依下列資格",
+        "links": [
+          257,
+          718,
+          719,
+          991
+        ],
+        "rules": [
+          [
+            "商務艙、合格會籍",
+            "Asante Gold／Platinum 免費1位；聯盟依同班機1位，商務本人"
+          ],
+          [
+            "成人入場券",
+            "前 3 小時 40 美元，3–6 小時 75 美元，6–9 小時 110 美元，9–12 小時 140 美元"
+          ],
+          [
+            "兒童及嬰兒",
+            "2–12 歲半價，未滿 2 歲免費"
+          ]
+        ],
+        "note": "付費券不可轉讓或退費；合作航空旅客依館方合約、容量。付費服務05:00–翌日00:01，不等於館的整體營業時間。"
+      },
+      {
+        "code": "NBO",
+        "area": "T1A 國際線出發區 · 24 小時",
+        "name": "Simba Lounge",
+        "kind": "自營",
+        "access": "肯亞航空商務艙及符合資格的天合聯盟 Elite Plus 會員可入場。經濟艙購券視座位供應。",
+        "guest": "依下列資格",
+        "links": [
+          257,
+          718,
+          991
+        ],
+        "rules": [
+          [
+            "商務艙、合格會籍",
+            "Asante Gold／Platinum 免費1位；聯盟依同班機1位，商務本人"
+          ],
+          [
+            "成人入場券",
+            "前 3 小時 40 美元，3–6 小時 75 美元，6–9 小時 110 美元，9–12 小時 140 美元"
+          ],
+          [
+            "兒童及嬰兒",
+            "2–12 歲半價，未滿 2 歲免費"
+          ]
+        ],
+        "note": "付費券不可轉讓或退費；合作航空旅客依館方合約、容量。付費服務05:00–翌日00:01，不等於館的整體營業時間。"
+      },
+      {
+        "code": "NBO",
+        "area": "T1C 國際線 1 樓，6 號門旁 · 24 小時",
+        "name": "Asante Lounge",
+        "kind": "自營",
+        "access": "肯亞航空商務艙及符合資格的天合聯盟 Elite Plus 會員可入場。經濟艙購券視座位供應。",
+        "guest": "依下列資格",
+        "links": [
+          257,
+          718,
+          720,
+          991
+        ],
+        "rules": [
+          [
+            "商務艙、合格會籍",
+            "Asante Gold／Platinum 免費1位；聯盟依同班機1位，商務本人"
+          ],
+          [
+            "成人入場券",
+            "前 3 小時 40 美元，3–6 小時 75 美元，6–9 小時 110 美元，9–12 小時 140 美元"
+          ],
+          [
+            "兒童及嬰兒",
+            "2–12 歲半價，未滿 2 歲免費"
+          ]
+        ],
+        "note": "付費券不可轉讓或退費；合作航空旅客依館方合約、容量。付費服務05:00–翌日00:01，不等於館的整體營業時間。"
+      },
+      {
+        "code": "NBO",
+        "area": "T1D 國內線地面層，1 號門旁",
+        "name": "Msafiri Lounge",
+        "kind": "自營",
+        "access": "限肯亞航空國內線。2025/4/1起合格天合聯盟 Elite Plus 可使用指定國內館，Asante Gold／Platinum 依會員規則可帶1人，額外邀請依付費優惠。",
+        "guest": "依下列資格",
+        "links": [
+          241,
+          718,
+          721,
+          991
+        ],
+        "rules": [
+          [
+            "成人受邀旅客",
+            "前 3 小時每人 25 美元"
+          ],
+          [
+            "Elite Plus 邀請優惠",
+            "每位受邀旅客 10 美元"
+          ],
+          [
+            "兒童及嬰兒",
+            "2–12 歲 10 美元，未滿 2 歲免費"
+          ]
+        ],
+        "note": "付費入場服務時間為 05:00–翌日 00:01，視現場空位供應。"
+      }
+    ]
   },
   "CX": {
    "guide": 258,
@@ -28473,6 +32730,19 @@ const loungeGuide = {
       398
      ],
      "note": "國泰指定紐航館，機場另列 Manaia 為部分國泰航班合作館，請先查看當班邀請。"
+    },
+    {
+     "code": "CTS",
+     "area": "國際航廈安檢及出境後 4 樓 · 依航班時刻",
+     "name": "Royal Lounge",
+     "kind": "合約",
+     "access": "國泰官方列為指定館；合格艙等或會籍依當班國泰報到邀請及登機證入場。",
+     "guest": "依當班邀請及當站合約，勿直接套用國泰自營館規則。",
+     "links": [
+      1010,
+      1011
+     ],
+     "note": "不等同新開業的環亞館；飲酒限年滿 20 歲。"
     }
    ]
   },
@@ -28488,8 +32758,10 @@ const loungeGuide = {
      "guest": "依當站確認",
      "links": [
       279,
-      280
-     ]
+      280,
+      587
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "ICN",
@@ -28501,8 +32773,11 @@ const loungeGuide = {
      "links": [
       279,
       280,
-      281
-     ]
+      281,
+      587,
+      1138
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。 Morning Calm Select 搭大韓Prestige可依上級館資格使用。"
     },
     {
      "code": "ICN",
@@ -28528,8 +32803,10 @@ const loungeGuide = {
      "links": [
       279,
       280,
-      282
-     ]
+      282,
+      587
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "ICN",
@@ -28555,8 +32832,10 @@ const loungeGuide = {
      "links": [
       279,
       281,
-      280
-     ]
+      280,
+      587
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "ICN",
@@ -28582,8 +32861,10 @@ const loungeGuide = {
      "links": [
       279,
       281,
-      280
-     ]
+      280,
+      587
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "ICN",
@@ -28609,8 +32890,10 @@ const loungeGuide = {
      "links": [
       279,
       281,
-      280
-     ]
+      280,
+      587
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "ICN",
@@ -28636,8 +32919,10 @@ const loungeGuide = {
      "links": [
       279,
       281,
-      280
-     ]
+      280,
+      587
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "NRT",
@@ -28663,8 +32948,10 @@ const loungeGuide = {
      "links": [
       279,
       283,
-      282
-     ]
+      282,
+      587
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "NGO",
@@ -28690,8 +32977,10 @@ const loungeGuide = {
      "links": [
       279,
       284,
-      282
-     ]
+      282,
+      587
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "FUK",
@@ -28717,8 +33006,10 @@ const loungeGuide = {
      "links": [
       279,
       285,
-      282
-     ]
+      282,
+      587
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "KIX",
@@ -28739,8 +33030,11 @@ const loungeGuide = {
      "access": "搭乘大韓航空商務艙且持有 Morning Calm Select、Morning Calm Premium 或 Million Miler 會籍。",
      "guest": "依當站確認",
      "links": [
-      279
-     ]
+      279,
+      587,
+      1138
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。 Morning Calm Select 搭大韓Prestige可依上級館資格使用。"
     },
     {
      "code": "LAX",
@@ -28765,8 +33059,10 @@ const loungeGuide = {
      ],
      "links": [
       279,
-      282
-     ]
+      282,
+      587
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "JFK",
@@ -28791,8 +33087,10 @@ const loungeGuide = {
      ],
      "links": [
       279,
-      282
-     ]
+      282,
+      587
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "HNL",
@@ -28817,8 +33115,10 @@ const loungeGuide = {
      ],
      "links": [
       279,
-      282
-     ]
+      282,
+      587
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "JFK",
@@ -28828,8 +33128,10 @@ const loungeGuide = {
      "access": "大韓航空頭等艙旅客，或搭乘該公司商務艙的 Morning Calm Select、Morning Calm Premium、Million Miler 會員。",
      "guest": "依當站確認",
      "links": [
-      279
-     ]
+      279,
+      587
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "SYD",
@@ -28883,7 +33185,8 @@ const loungeGuide = {
      "links": [
       279,
       587,
-      897
+      897,
+      587
      ],
      "rules": [
       [
@@ -28899,7 +33202,7 @@ const loungeGuide = {
        "2,000 哩／人，限搭機當天在出發機場使用，須持 KE 班號機票。"
       ]
      ],
-     "note": "哩程券每人 1 張，滿 2 歲比照成人。可預約入場，未預約時依現場空位安排。"
+     "note": "哩程券每人 1 張，滿 2 歲比照成人。可預約入場，未預約時依現場空位安排。 頭等、Prestige、Million Miler、Morning Calm Premium／Select符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "GMP",
@@ -28911,7 +33214,8 @@ const loungeGuide = {
      "links": [
       279,
       587,
-      897
+      897,
+      587
      ],
      "rules": [
       [
@@ -28931,7 +33235,7 @@ const loungeGuide = {
        "4,000 哩／人，限搭機當天在出發機場使用，須持 KE 班號機票。"
       ]
      ],
-     "note": "哩程券每人 1 張，滿 2 歲比照成人。可預約入場，未預約時依現場空位安排。"
+     "note": "哩程券每人 1 張，滿 2 歲比照成人。可預約入場，未預約時依現場空位安排。 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "PUS",
@@ -28943,7 +33247,8 @@ const loungeGuide = {
      "links": [
       279,
       587,
-      897
+      897,
+      587
      ],
      "rules": [
       [
@@ -28959,7 +33264,7 @@ const loungeGuide = {
        "2,000 哩／人，限搭機當天在出發機場使用，須持 KE 班號機票。"
       ]
      ],
-     "note": "哩程券每人 1 張，滿 2 歲比照成人。可預約入場，未預約時依現場空位安排。"
+     "note": "哩程券每人 1 張，滿 2 歲比照成人。可預約入場，未預約時依現場空位安排。 頭等、Prestige、Million Miler、Morning Calm Premium／Select符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "PUS",
@@ -28972,7 +33277,8 @@ const loungeGuide = {
       279,
       587,
       897,
-      870
+      870,
+      587
      ],
      "rules": [
       [
@@ -28992,7 +33298,7 @@ const loungeGuide = {
        "4,000 哩／人，限搭機當天在出發機場使用，須持 KE 班號機票。"
       ]
      ],
-     "note": "哩程券每人 1 張，滿 2 歲比照成人。可預約入場，未預約時依現場空位安排。"
+     "note": "哩程券每人 1 張，滿 2 歲比照成人。可預約入場，未預約時依現場空位安排。 頭等、Prestige、Million Miler、Morning Calm Premium／Select及天合Elite Plus符合資格可不預約；其他適用票券依實際名額。"
     },
     {
      "code": "CJU",
@@ -29004,7 +33310,8 @@ const loungeGuide = {
      "links": [
       279,
       587,
-      897
+      897,
+      587
      ],
      "rules": [
       [
@@ -29023,7 +33330,8 @@ const loungeGuide = {
        "SKYPASS 貴賓室券",
        "國內線每人 2,000 哩，國際線每人 4,000 哩。須持當日 KE 班號機票。"
       ]
-     ]
+     ],
+     "note": " 頭等、Prestige、Million Miler、Morning Calm Premium／Select符合資格可不預約；其他適用票券依實際名額。"
     }
    ]
   },
@@ -29856,7 +34164,9 @@ const loungeGuide = {
      "guest": "依卡級與艙等",
      "links": [
       926,
-      928
+      928,
+      1131,
+      1132
      ],
      "rules": [
       [
@@ -29886,7 +34196,9 @@ const loungeGuide = {
      "guest": "依卡級與艙等",
      "links": [
       926,
-      928
+      928,
+      1131,
+      1132
      ],
      "rules": [
       [
@@ -29916,7 +34228,9 @@ const loungeGuide = {
      "guest": "依卡級與艙等",
      "links": [
       926,
-      928
+      928,
+      1131,
+      1132
      ],
      "rules": [
       [
@@ -29946,7 +34260,9 @@ const loungeGuide = {
      "guest": "依卡級與艙等",
      "links": [
       926,
-      928
+      928,
+      1131,
+      1132
      ],
      "rules": [
       [
@@ -29976,7 +34292,9 @@ const loungeGuide = {
      "guest": "依卡級與艙等",
      "links": [
       926,
-      928
+      928,
+      1131,
+      1132
      ],
      "rules": [
       [
@@ -30023,7 +34341,8 @@ const loungeGuide = {
      "guest": "依艙等與會籍",
      "links": [
       898,
-      289
+      289,
+      287
      ],
      "rules": [
       [
@@ -30038,7 +34357,8 @@ const loungeGuide = {
        "鳳凰知音銀卡",
        "搭國航、深航或山航實際承運航班，指定館可扣 5,000 公里入場"
       ]
-     ]
+     ],
+     "note": "官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "PEK",
@@ -30049,8 +34369,10 @@ const loungeGuide = {
      "guest": "鳳凰知音白金卡搭星盟成員自營航班可帶 1 位同班旅客。其他旅客依邀請入場。",
      "links": [
       898,
-      289
-     ]
+      289,
+      287
+     ],
+     "note": "官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "PEK",
@@ -30061,7 +34383,8 @@ const loungeGuide = {
      "guest": "依艙等與會籍",
      "links": [
       898,
-      289
+      289,
+      287
      ],
      "rules": [
       [
@@ -30076,7 +34399,8 @@ const loungeGuide = {
        "鳳凰知音銀卡",
        "搭國航、深航或山航實際承運航班，指定館可扣 5,000 公里入場"
       ]
-     ]
+     ],
+     "note": "官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "PEK",
@@ -30100,7 +34424,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30116,7 +34441,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "PEK",
@@ -30128,7 +34453,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30144,7 +34470,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "PEK",
@@ -30155,8 +34481,10 @@ const loungeGuide = {
      "guest": "鳳凰知音白金卡搭星盟成員自營航班可帶 1 位同班旅客。其他旅客依邀請入場。",
      "links": [
       898,
-      289
-     ]
+      289,
+      287
+     ],
+     "note": "官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "PEK",
@@ -30167,8 +34495,10 @@ const loungeGuide = {
      "guest": "鳳凰知音白金卡搭星盟成員自營航班可帶 1 位同班旅客。其他旅客依邀請入場。",
      "links": [
       898,
-      289
-     ]
+      289,
+      287
+     ],
+     "note": "官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "PEK",
@@ -30180,7 +34510,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30196,7 +34527,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "PEK",
@@ -30208,7 +34539,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30224,7 +34556,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "PEK",
@@ -30235,8 +34567,10 @@ const loungeGuide = {
      "guest": "依當班快線館邀請。",
      "links": [
       898,
-      289
-     ]
+      289,
+      287
+     ],
+     "note": "官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "PVG",
@@ -30247,7 +34581,8 @@ const loungeGuide = {
      "guest": "依艙等與會籍",
      "links": [
       898,
-      289
+      289,
+      287
      ],
      "rules": [
       [
@@ -30262,7 +34597,8 @@ const loungeGuide = {
        "鳳凰知音銀卡",
        "搭國航、深航或山航實際承運航班，指定館可扣 5,000 公里入場"
       ]
-     ]
+     ],
+     "note": "官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "PVG",
@@ -30273,8 +34609,10 @@ const loungeGuide = {
      "guest": "鳳凰知音白金卡搭星盟成員自營航班可帶 1 位同班旅客。其他旅客依邀請入場。",
      "links": [
       898,
-      289
-     ]
+      289,
+      287
+     ],
+     "note": "官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "PVG",
@@ -30286,7 +34624,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30302,7 +34641,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "TPE",
@@ -30429,8 +34768,10 @@ const loungeGuide = {
      "guest": "鳳凰知音白金卡搭星盟成員自營航班可帶 1 位同班旅客。其他旅客依邀請入場。",
      "links": [
       898,
-      289
-     ]
+      289,
+      287
+     ],
+     "note": "官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "TFU",
@@ -30442,7 +34783,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30458,7 +34800,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "DLC",
@@ -30470,7 +34812,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30486,11 +34829,11 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "CAN",
-     "area": "T3 · 4 樓西側",
+     "area": "T3 · 4 樓西側 · 首班起飛前60分鐘至末班登機結束",
      "name": "國航紫宸貴賓室",
      "kind": "自營",
      "access": "搭國航、國航系或星空聯盟成員實際承運的出發航班，依登機證與會籍使用指定館。",
@@ -30498,7 +34841,9 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287,
+      1127
      ],
      "rules": [
       [
@@ -30514,7 +34859,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。 航空機場指引另列62號門內左側C區旁，請依登機證與現場動線。"
     },
     {
      "code": "KWE",
@@ -30526,7 +34871,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30542,7 +34888,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "HGH",
@@ -30554,7 +34900,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30570,7 +34917,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "HGH",
@@ -30609,7 +34956,8 @@ const loungeGuide = {
       898,
       289,
       899,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30625,7 +34973,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "2026 年 11 月 26 日起改由盛樂機場起降。"
+     "note": "2026 年 11 月 26 日起改由盛樂機場起降。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "LXA",
@@ -30637,7 +34985,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30653,7 +35002,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "TSN",
@@ -30665,7 +35014,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30681,7 +35031,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "TSN",
@@ -30719,7 +35069,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30735,7 +35086,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "URC",
@@ -30747,7 +35098,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30763,7 +35115,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "WUH",
@@ -30775,7 +35127,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30791,7 +35144,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "CKG",
@@ -30803,7 +35156,8 @@ const loungeGuide = {
      "links": [
       898,
       289,
-      288
+      288,
+      287
      ],
      "rules": [
       [
@@ -30819,7 +35173,7 @@ const loungeGuide = {
        "搭國航、深航或山航實際承運航班，指定館可扣 3,000 公里入場"
       ]
      ],
-     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。"
+     "note": "搭國航自營航班另可查詢付費預訂，僅適用訂單指定的館別。 官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "CKG",
@@ -30830,8 +35184,10 @@ const loungeGuide = {
      "guest": "鳳凰知音白金卡搭星盟成員自營航班可帶 1 位同班旅客。其他旅客依邀請入場。",
      "links": [
       898,
-      289
-     ]
+      289,
+      287
+     ],
+     "note": "官網列指定館可加購，限國航實際承運，嬰兒免費，兒童按成人；不含其他優先服務，依預訂系統實際館別。"
     },
     {
      "code": "SYX",
@@ -30863,7 +35219,8 @@ const loungeGuide = {
      "guest": "依艙等或星盟金卡資格",
      "links": [
       962,
-      963
+      963,
+      978
      ],
      "rules": [
       [
@@ -30872,7 +35229,7 @@ const loungeGuide = {
       ],
       [
        "國際線頭等艙",
-       "1 人，須搭乘合格星盟航班"
+       "1 人，須搭乘合格星盟航班；2027/1/1 起限同班機"
       ],
       [
        "國際線商務艙",
@@ -30905,11 +35262,12 @@ const loungeGuide = {
      "kind": "自營",
      "access": "持當日東航或上海航空頭等艙或商務艙登機證。",
      "guest": "僅本人",
-     "note": "本廳僅依艙等入場。",
+     "note": "本廳僅依艙等入場。 僅憑頭等／商務艙登機證入場，不是僅憑天合超級菁英就可用。",
      "links": [
       290,
       601,
-      924
+      924,
+      290
      ]
     },
     {
@@ -31033,7 +35391,8 @@ const loungeGuide = {
       600,
       290,
       598,
-      599
+      599,
+      1136
      ],
      "rules": [
       [
@@ -31049,7 +35408,7 @@ const loungeGuide = {
        "限本人，預定起飛前 3 小時起至登機結束可用"
       ]
      ],
-     "note": "會員須使用符合卡級的區域。S1 衛星廳另有館別。"
+     "note": "會員須使用符合卡級的區域。S1 衛星廳另有館別。 過夜休息服務位於同館4樓區域，需看預訂資格，非另一實體貴賓室。"
     },
     {
      "code": "PVG",
@@ -31144,6 +35503,52 @@ const loungeGuide = {
       290
      ],
      "note": "在 90 號登機門搭乘國際航班的國內段，無貴賓室服務。"
+    },
+    {
+     "code": "PVG",
+     "name": "浦東機場 170 號貴賓室",
+     "area": "S2 · 國際線出境後搭捷運至衛星廳電梯上4樓",
+     "kind": "付費",
+     "access": "東航官網列為可預購或扣積分的指定館別；免費資格須依承運航空及登機證。",
+     "guest": "按人及入場券。",
+     "links": [
+      1136
+     ]
+    },
+    {
+     "code": "PVG",
+     "name": "浦東機場 69 號貴賓室",
+     "area": "T2 · 國際出境後69號門附近上4樓",
+     "kind": "付費",
+     "access": "東航官網列為可預購或扣積分的指定館別；免費資格須依承運航空及登機證。",
+     "guest": "按人及入場券。",
+     "links": [
+      1136
+     ]
+    },
+    {
+     "code": "PVG",
+     "name": "浦東機場 9 號貴賓室",
+     "area": "T1 · 國內線安檢後9號門附近下2樓",
+     "kind": "付費",
+     "access": "東航官網列為可預購或扣積分的指定館別；免費資格須依承運航空及登機證。",
+     "guest": "按人及入場券。",
+     "links": [
+      1136
+     ]
+    },
+    {
+     "code": "PKX",
+     "name": "東航 V2 國內貴賓室",
+     "area": "國內出發3樓東側混流核心區",
+     "kind": "自營",
+     "access": "搭乘東航合格國內航班依會員與票種入場。",
+     "guest": "按會員與艙等資格。",
+     "links": [
+      1137,
+      290
+     ],
+     "note": "官網部分語系沿用P11名稱，依現場標示。"
     }
    ],
    "reviewed": "2026-12-21"
@@ -32285,6 +36690,65 @@ const loungeGuide = {
       ]
      ],
      "note": "同行者須與會員一起入場，並於當日搭乘南航航班。"
+    },
+    {
+     "code": "HGH",
+     "name": "南航明珠菁英／超級菁英貴賓室",
+     "area": "T4國內安檢後直行右轉 · 06:30–22:30",
+     "kind": "自營",
+     "access": "依南航適用明珠銀／金／白金會員卡級或有效入場券。",
+     "guest": "依卡級與同行者資格。",
+     "links": [
+      607,
+      1135
+     ]
+    },
+    {
+     "code": "HGH",
+     "name": "南航頭等及商務艙貴賓室",
+     "area": "T4國內安檢後直行右轉 · 06:30–22:30",
+     "kind": "自營",
+     "access": "合格南航頭等／商務艙或有效入場券。",
+     "guest": "依卡級與同行者資格。",
+     "links": [
+      607
+     ]
+    },
+    {
+     "code": "URC",
+     "name": "南航木棉閣貴賓室 · 國內會員區",
+     "area": "北航站區國內線安檢後同層 · 06:00 至末班",
+     "kind": "自營",
+     "access": "依明珠會員及付費入場權益。",
+     "guest": "依卡級與同行者資格。",
+     "links": [
+      607,
+      1135
+     ]
+    },
+    {
+     "code": "URC",
+     "name": "南航木棉閣貴賓室 · 國際混艙區",
+     "area": "北航站區出境查驗後下樓右轉 · 國際首班前三小時至末班",
+     "kind": "自營",
+     "access": "合格頭等／商務艙及明珠會員或有效入場券。",
+     "guest": "依卡級與同行者資格。",
+     "links": [
+      607,
+      1135
+     ]
+    },
+    {
+     "code": "XIY",
+     "name": "南航明珠貴賓室",
+     "area": "T3 國內南一指廊 H40 斜對面 · 首班前2小時至末班",
+     "kind": "自營",
+     "access": "合格頭等／商務艙及明珠會員或有效入場券。",
+     "guest": "依卡級與同行者資格。",
+     "links": [
+      1133,
+      1134
+     ]
     }
    ],
    "reviewed": "2026-12-21"
@@ -32299,9 +36763,10 @@ const loungeGuide = {
      "kind": "自營",
      "access": "深航或國航商務艙、鳳凰知音金卡或白金卡、星空聯盟金卡。",
      "guest": "依當站確認",
-     "note": "鳳凰知音銀卡搭乘深航或國航，國際廳免費。",
+     "note": "鳳凰知音銀卡搭乘深航或國航，國際廳免費。 目前官網尊鵬閣介紹載鳳凰知音銀卡國內館需3,000哩、國際館免費；早期T3指南金額不同，以現行會員與當日資格為準。",
      "links": [
-      297
+      297,
+      1128
      ]
     },
     {
@@ -32311,9 +36776,10 @@ const loungeGuide = {
      "kind": "自營",
      "access": "深航或國航商務艙、鳳凰知音金卡或白金卡、星空聯盟金卡。",
      "guest": "依當站確認",
-     "note": "鳳凰知音銀卡搭乘深航或國航，國內廳須兌換 3,000 公里。",
+     "note": "鳳凰知音銀卡搭乘深航或國航，國內廳須兌換 3,000 公里。 目前官網尊鵬閣介紹載鳳凰知音銀卡國內館需3,000哩、國際館免費；早期T3指南金額不同，以現行會員與當日資格為準。",
      "links": [
-      297
+      297,
+      1128
      ]
     },
     {
@@ -32323,9 +36789,10 @@ const loungeGuide = {
      "kind": "自營",
      "access": "深航或國航商務艙、鳳凰知音金卡或白金卡、星空聯盟金卡。",
      "guest": "依當站確認",
-     "note": "鳳凰知音銀卡搭乘深航或國航，國內廳須兌換 3,000 公里。",
+     "note": "鳳凰知音銀卡搭乘深航或國航，國內廳須兌換 3,000 公里。 目前官網尊鵬閣介紹載鳳凰知音銀卡國內館需3,000哩、國際館免費；早期T3指南金額不同，以現行會員與當日資格為準。",
      "links": [
-      297
+      297,
+      1128
      ]
     },
     {
@@ -32335,9 +36802,10 @@ const loungeGuide = {
      "kind": "自營",
      "access": "深航或國航商務艙、鳳凰知音金卡或白金卡、星空聯盟金卡。",
      "guest": "依當站確認",
-     "note": "鳳凰知音銀卡搭乘深航或國航，國內廳須兌換 3,000 公里。",
+     "note": "鳳凰知音銀卡搭乘深航或國航，國內廳須兌換 3,000 公里。 目前官網尊鵬閣介紹載鳳凰知音銀卡國內館需3,000哩、國際館免費；早期T3指南金額不同，以現行會員與當日資格為準。",
      "links": [
-      297
+      297,
+      1128
      ]
     },
     {
@@ -32347,9 +36815,10 @@ const loungeGuide = {
      "kind": "自營",
      "access": "深航或國航商務艙、鳳凰知音金卡或白金卡、星空聯盟金卡。",
      "guest": "依當站確認",
-     "note": "鳳凰知音銀卡搭乘深航或國航，國內廳須兌換 3,000 公里。",
+     "note": "鳳凰知音銀卡搭乘深航或國航，國內廳須兌換 3,000 公里。 目前官網尊鵬閣介紹載鳳凰知音銀卡國內館需3,000哩、國際館免費；早期T3指南金額不同，以現行會員與當日資格為準。",
      "links": [
-      297
+      297,
+      1128
      ]
     },
     {
@@ -32373,7 +36842,8 @@ const loungeGuide = {
      "guest": "依艙等或星盟金卡資格",
      "links": [
       962,
-      963
+      963,
+      978
      ],
      "rules": [
       [
@@ -32382,7 +36852,7 @@ const loungeGuide = {
       ],
       [
        "國際線頭等艙",
-       "1 人，須搭乘合格星盟航班"
+       "1 人，須搭乘合格星盟航班；2027/1/1 起限同班機"
       ],
       [
        "國際線商務艙",
@@ -32390,6 +36860,51 @@ const loungeGuide = {
       ]
      ],
      "note": "2026/12/17 星盟公告已開幕，接替原韓亞商務艙西館；依當班指示及現場營運安排入場。"
+    },
+    {
+     "code": "NKG",
+     "name": "尊鵬閣 V2",
+     "area": "T2 國內安檢1號通道旁的V2，上樓",
+     "kind": "自營",
+     "access": "深航合格商務艙、鳳凰知音金卡以上或星盟金卡，依當日實際航班與資格入場。",
+     "guest": "星盟金卡依聯盟規則同班1位。",
+     "links": [
+      1128
+     ]
+    },
+    {
+     "code": "SHE",
+     "name": "尊鵬閣",
+     "area": "安檢後往11號門，搭電梯上2樓",
+     "kind": "自營",
+     "access": "深航合格商務艙、鳳凰知音金卡以上或星盟金卡，依當日實際航班與資格入場。",
+     "guest": "星盟金卡依聯盟規則同班1位。",
+     "links": [
+      1128
+     ]
+    },
+    {
+     "code": "NNG",
+     "name": "尊鵬閣",
+     "area": "T2 國內隔離區3樓 · 33–39 號門電梯斜對面",
+     "kind": "自營",
+     "access": "深航合格商務艙、鳳凰知音金卡以上或星盟金卡，依當日實際航班與資格入場。",
+     "guest": "星盟金卡依聯盟規則同班1位。",
+     "links": [
+      1128
+     ]
+    },
+    {
+     "code": "JJN",
+     "name": "頭等艙／商務艙休息室",
+     "area": "國內出發2樓，6號門斜對面",
+     "kind": "合約",
+     "access": "深航合格商務艙、鳳凰知音金卡以上或星盟金卡，依當日實際航班與資格入場。",
+     "guest": "星盟金卡依聯盟規則同班1位。",
+     "links": [
+      1129
+     ],
+     "note": "2026/6/16 起改至機場頭等／商務艙館。"
     }
    ]
   },
@@ -32405,7 +36920,8 @@ const loungeGuide = {
      "guest": "依白鷺卡級",
      "links": [
       923,
-      298
+      298,
+      1130
      ],
      "rules": [
       [
@@ -32431,7 +36947,8 @@ const loungeGuide = {
      "guest": "依白鷺卡級",
      "links": [
       923,
-      298
+      298,
+      1130
      ],
      "rules": [
       [
@@ -32457,7 +36974,8 @@ const loungeGuide = {
      "guest": "依白鷺卡級",
      "links": [
       923,
-      298
+      298,
+      1130
      ],
      "rules": [
       [
@@ -32483,7 +37001,8 @@ const loungeGuide = {
      "guest": "依白鷺卡級",
      "links": [
       923,
-      298
+      298,
+      1130
      ],
      "rules": [
       [
@@ -32558,7 +37077,8 @@ const loungeGuide = {
      "guest": "依白鷺卡級",
      "links": [
       923,
-      298
+      298,
+      1130
      ],
      "rules": [
       [
@@ -32585,7 +37105,8 @@ const loungeGuide = {
      "guest": "依白鷺卡級",
      "links": [
       923,
-      298
+      298,
+      1130
      ],
      "rules": [
       [
@@ -32611,7 +37132,8 @@ const loungeGuide = {
      "guest": "依白鷺卡級",
      "links": [
       923,
-      298
+      298,
+      1130
      ],
      "rules": [
       [
@@ -32789,12 +37311,14 @@ const loungeGuide = {
      "access": "搭乘法航 La Première 頭等艙。",
      "guest": "依當站確認",
      "links": [
-      311
+      311,
+      1175,
+      1176
      ]
     },
     {
      "code": "CDG",
-     "area": "T2E · K 登機廳，05:30–23:30",
+     "area": "T2E Hall K · 05:30–23:30",
      "name": "Air France Lounge · T2E K",
      "kind": "自營",
      "access": "限出發航廈，請依登機證上的登機廳選館。受邀旅客須搭乘法航、荷航或天合聯盟航班，與會員一同報到，視現場空位入場。",
@@ -32823,7 +37347,9 @@ const loungeGuide = {
      ],
      "links": [
       622,
-      307
+      307,
+      1175,
+      1178
      ],
      "note": "無成人陪同的未成年旅客無法入場。"
     },
@@ -32858,7 +37384,8 @@ const loungeGuide = {
      ],
      "links": [
       623,
-      307
+      307,
+      1175
      ],
      "note": "無成人陪同的未成年旅客無法入場。"
     },
@@ -32893,13 +37420,14 @@ const loungeGuide = {
      ],
      "links": [
       624,
-      307
+      307,
+      1175
      ],
      "note": "無成人陪同的未成年旅客無法入場。"
     },
     {
      "code": "CDG",
-     "area": "T2F，05:30–22:00",
+     "area": "T2F · 05:30–22:00",
      "name": "Air France Lounge · T2F",
      "kind": "自營",
      "access": "限出發航廈，請依登機證上的登機廳選館。受邀旅客須搭乘法航、荷航或天合聯盟航班，與會員一同報到，視現場空位入場。",
@@ -32928,7 +37456,9 @@ const loungeGuide = {
      ],
      "links": [
       625,
-      307
+      307,
+      1175,
+      1177
      ],
      "note": "無成人陪同的未成年旅客無法入場。"
     },
@@ -32963,7 +37493,8 @@ const loungeGuide = {
      ],
      "links": [
       626,
-      307
+      307,
+      1175
      ],
      "note": "無成人陪同的未成年旅客無法入場。"
     },
@@ -33244,6 +37775,17 @@ const loungeGuide = {
       ]
      ],
      "note": "同行者逐人計費，入場券不可轉讓或退費。"
+    },
+    {
+     "code": "TLS",
+     "name": "La Croix du Sud Lounge",
+     "area": "指定出發區",
+     "kind": "合約",
+     "access": "合格法航當日票種或精英會籍，依當站邀請。",
+     "guest": "依同班及會員資格。",
+     "links": [
+      1179
+     ]
     }
    ]
   },
@@ -33271,7 +37813,8 @@ const loungeGuide = {
       313,
       314,
       644,
-      698
+      698,
+      312
      ]
     },
     {
@@ -33293,7 +37836,8 @@ const loungeGuide = {
      ],
      "links": [
       313,
-      314
+      314,
+      312
      ]
     },
     {
@@ -33323,8 +37867,10 @@ const loungeGuide = {
      ],
      "links": [
       315,
-      628
-     ]
+      628,
+      57
+     ],
+     "note": " 當日KLM實際營運及天合國際航班合格旅客；Elite Plus轉機提早入場及會員攜伴依現行官方條款。全艙等可依容量購票，起飛前3小時。"
     },
     {
      "code": "AMS",
@@ -33354,8 +37900,10 @@ const loungeGuide = {
      "links": [
       315,
       56,
-      615
-     ]
+      615,
+      57
+     ],
+     "note": " 當日KLM實際營運及天合國際航班合格旅客；Elite Plus轉機提早入場及會員攜伴依現行官方條款。全艙等可依容量購票，起飛前3小時。"
     },
     {
      "code": "SFO",
@@ -33365,7 +37913,8 @@ const loungeGuide = {
      "access": "限搭乘合格國際線的商務艙或天合聯盟 Elite Plus 旅客，依實際承運航空與當日邀請確認。",
      "guest": "依會員計畫及當站邀請確認",
      "links": [
-      60
+      60,
+      312
      ]
     },
     {
@@ -33378,7 +37927,8 @@ const loungeGuide = {
      "links": [
       241,
       718,
-      719
+      719,
+      312
      ],
      "rules": [
       [
@@ -33401,7 +37951,8 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       241,
-      718
+      718,
+      312
      ],
      "rules": [
       [
@@ -33675,6 +38226,94 @@ const loungeGuide = {
       ]
      ],
      "note": "館內另有指定頭等艙用餐區。"
+    },
+    {
+     "code": "LGW",
+     "name": "British Airways Club Lounge",
+     "area": "南航廈安檢後上層夾樓，Dixons Travel與Inmotion間電梯",
+     "kind": "自營",
+     "access": "Club World／Club Europe、寰宇一家藍寶石；AerClub Platinum／Concierge限跨大西洋行程（加勒比海除外）。",
+     "guest": "合格會籍1人。",
+     "links": [
+      1165
+     ]
+    },
+    {
+     "code": "LGW",
+     "name": "British Airways First Lounge",
+     "area": "南航廈同上層",
+     "kind": "自營",
+     "access": "英航Gold、寰宇一家綠寶石；依頭等艙等資格。",
+     "guest": "合格會籍1人。",
+     "links": [
+      1165
+     ]
+    },
+    {
+     "code": "LHR",
+     "name": "British Airways First Lounge · T3",
+     "area": "T3出發區",
+     "kind": "自營",
+     "access": "合格First及寰宇一家綠寶石。",
+     "guest": "依艙等與會籍。",
+     "links": [
+      1168
+     ]
+    },
+    {
+     "code": "LHR",
+     "name": "British Airways Club Lounge · T3",
+     "area": "T3出發區",
+     "kind": "自營",
+     "access": "合格Club World／Europe、英航Silver或寰宇一家藍寶石。",
+     "guest": "會籍1人。",
+     "links": [
+      1168
+     ]
+    },
+    {
+     "code": "LHR",
+     "name": "British Airways Arrivals Lounge",
+     "area": "T5抵達公共區1樓橘色電梯 · 05:00–14:00",
+     "kind": "自營",
+     "access": "英航抵達First／Club World、英航Gold長途自營抵達、AA Emerald合格BA／AA長途抵達。",
+     "guest": "本人，不可帶客。",
+     "links": [
+      1166
+     ]
+    },
+    {
+     "code": "LHR",
+     "name": "American Airlines Arrivals Lounge",
+     "area": "T3海關後右轉，上2樓 · 05:00–14:00",
+     "kind": "合約",
+     "access": "英航First／Club World、英航Gold長途自營抵達；AA合格頭商抵達／ConciergeKey長途抵達。",
+     "guest": "本人，不可帶客。",
+     "links": [
+      1166
+     ]
+    },
+    {
+     "code": "MIA",
+     "name": "British Airways Lounge",
+     "area": "E區出發門上方",
+     "kind": "自營",
+     "access": "合格英航商務、頭等與寰宇一家高階會員；Concorde Dining Room限搭First。",
+     "guest": "依艙等及會籍。",
+     "links": [
+      1167
+     ]
+    },
+    {
+     "code": "DXB",
+     "name": "British Airways Lounge",
+     "area": "T1國際出發區",
+     "kind": "自營",
+     "access": "合格英航商務、頭等及指定精英。",
+     "guest": "依艙等及會籍。",
+     "links": [
+      1167
+     ]
     }
    ]
   },
@@ -33756,7 +38395,8 @@ const loungeGuide = {
      "guest": "頭等艙可攜同班機 2 人及未滿 18 歲子女",
      "note": "同行者須一起進出。",
      "links": [
-      327
+      327,
+      1170
      ]
     },
     {
@@ -33778,7 +38418,8 @@ const loungeGuide = {
      ],
      "links": [
       636,
-      323
+      323,
+      1170
      ],
      "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。此處為 T1 內的貴賓室，獨立頭等航廈另有入場限制。"
     },
@@ -33976,7 +38617,8 @@ const loungeGuide = {
      ],
      "links": [
       636,
-      323
+      323,
+      1170
      ],
      "note": "同行者須一同進出。未滿 18 歲須由父母或法定監護人陪同。"
     },
@@ -34055,7 +38697,8 @@ const loungeGuide = {
      "guest": "依艙等或星盟金卡資格",
      "links": [
       962,
-      963
+      963,
+      978
      ],
      "rules": [
       [
@@ -34064,7 +38707,7 @@ const loungeGuide = {
       ],
       [
        "國際線頭等艙",
-       "1 人，須搭乘合格星盟航班"
+       "1 人，須搭乘合格星盟航班；2027/1/1 起限同班機"
       ],
       [
        "國際線商務艙",
@@ -34072,6 +38715,18 @@ const loungeGuide = {
       ]
      ],
      "note": "2026/12/17 星盟公告已開幕，接替原韓亞商務艙西館；依當班指示及現場營運安排入場。"
+    },
+    {
+     "code": "FRA",
+     "name": "Lufthansa Welcome Lounge",
+     "area": "T1抵達公共區",
+     "kind": "自營",
+     "access": "任一漢莎抵達First／HON Circle；漢莎洲際抵達Business、Senator、Frequent Traveller；其他指定航班依入場表。",
+     "guest": "本人按抵達資格。",
+     "links": [
+      1169
+     ],
+     "note": "與聯盟出發貴賓室獨立。"
     }
    ]
   },
@@ -34455,7 +39110,8 @@ const loungeGuide = {
      "guest": "依艙等或星盟金卡資格",
      "links": [
       962,
-      963
+      963,
+      978
      ],
      "rules": [
       [
@@ -34464,7 +39120,7 @@ const loungeGuide = {
       ],
       [
        "國際線頭等艙",
-       "1 人，須搭乘合格星盟航班"
+       "1 人，須搭乘合格星盟航班；2027/1/1 起限同班機"
       ],
       [
        "國際線商務艙",
@@ -34472,6 +39128,54 @@ const loungeGuide = {
       ]
      ],
      "note": "2026/12/17 星盟公告已開幕，接替原韓亞商務艙西館；依當班指示及現場營運安排入場。"
+    },
+    {
+     "code": "GVA",
+     "name": "SWISS Business Lounge",
+     "area": "夾層 · 05:30–20:30",
+     "kind": "自營",
+     "access": "合格星空商務、First、Frequent Traveller、Senator、星空金及HON；指定經濟艙可購券。",
+     "guest": "依同班資格，會籍及館級。",
+     "links": [
+      1171,
+      1172
+     ]
+    },
+    {
+     "code": "GVA",
+     "name": "SWISS Senator Lounge",
+     "area": "夾層 · 05:30–20:30",
+     "kind": "自營",
+     "access": "星空First、HON、Senator、星空金。",
+     "guest": "依同班資格，會籍及館級。",
+     "links": [
+      1171,
+      1172
+     ]
+    },
+    {
+     "code": "GVA",
+     "name": "SWISS First Lounge",
+     "area": "夾層 · 05:30–20:30",
+     "kind": "自營",
+     "access": "SWISS／漢莎First、HON；全程First的接駁符合資格。",
+     "guest": "依同班資格，會籍及館級。",
+     "links": [
+      1171,
+      1172
+     ]
+    },
+    {
+     "code": "GVA",
+     "name": "Aspire Crystal Lounge",
+     "area": "C門非申根出發區",
+     "kind": "合約",
+     "access": "SWISS First與HON Circle搭LX22往JFK或C門非申根航班。",
+     "guest": "依Swiss當班指定邀請。",
+     "links": [
+      1171,
+      1172
+     ]
     }
    ]
   },
@@ -34547,9 +39251,10 @@ const loungeGuide = {
      "access": "持當日自維也納出發的奧航或星盟航班登機證及 HON Circle 會員卡，或自維也納直飛銜接當日自德國或瑞士出發的漢莎或瑞航頭等艙。",
      "guest": "同班機 2 人及未滿 18 歲子女",
      "links": [
-      337
+      337,
+      1173
      ],
-     "note": "南航廈施工期間，G 區入口位於奧航服務中心對面。"
+     "note": "南航廈施工期間，G 區入口位於奧航服務中心對面。 非申根G區3樓暫從奧航服務中心對面直接進入，南航廈工程期間。"
     },
     {
      "code": "VIE",
@@ -34573,9 +39278,10 @@ const loungeGuide = {
       ]
      ],
      "links": [
-      337
+      337,
+      1173
      ],
-     "note": "南航廈施工期間，G 區入口位於奧航服務中心對面。"
+     "note": "南航廈施工期間，G 區入口位於奧航服務中心對面。 非申根G區3樓暫從奧航服務中心對面直接進入，南航廈工程期間。"
     },
     {
      "code": "VIE",
@@ -34584,9 +39290,10 @@ const loungeGuide = {
      "kind": "自營",
      "access": "維也納當日出發的奧航或星盟商務艙，或持該航班經濟艙登機證的 Miles & More Frequent Traveller。其他旅客持當日出發登機證可視空位現場購券。",
      "guest": "現場購券一人一券，不可轉讓。",
-     "note": "南航廈施工期間，G 區入口位於奧航服務中心對面。Business Lounge 現場購券 39 歐元起，依航空公司與艙等計價。限信用卡付款，不可退款。",
+     "note": "南航廈施工期間，G 區入口位於奧航服務中心對面。Business Lounge 現場購券 39 歐元起，依航空公司與艙等計價。限信用卡付款，不可退款。 非申根G區3樓暫從奧航服務中心對面直接進入，南航廈工程期間。 商務館線上購券€49起，現場€39起；指定奧航豪經購券八折，信用卡付款。",
      "links": [
-      337
+      337,
+      1173
      ]
     }
    ]
@@ -34604,8 +39311,10 @@ const loungeGuide = {
      "links": [
       339,
       340,
-      175
-     ]
+      175,
+      1174
+     ],
+     "note": " 合作館一般最多3小時，同班；JFK／DOH每位合格會員最多1名同行客。單一艙等目的地不提供（TLL、RIX、VNO、GOT、GDN例外）。"
     },
     {
      "code": "HEL",
@@ -34629,6 +39338,7 @@ const loungeGuide = {
       ]
      ],
      "links": [
+      341,
       341
      ],
      "note": "同行者須搭寰宇一家銷售並執飛的航班，與會員從同一區出發，並一起至櫃檯報到。"
@@ -34660,6 +39370,7 @@ const loungeGuide = {
       ]
      ],
      "links": [
+      341,
       341
      ]
     },
@@ -34685,6 +39396,7 @@ const loungeGuide = {
       ]
      ],
      "links": [
+      341,
       341
      ],
      "note": "同行者須搭寰宇一家銷售並執飛的航班，與會員從同一區出發，並一起至櫃檯報到。"
@@ -34716,6 +39428,7 @@ const loungeGuide = {
       ]
      ],
      "links": [
+      341,
       341
      ]
     },
@@ -34728,8 +39441,10 @@ const loungeGuide = {
      "guest": "依當站確認",
      "links": [
       342,
-      343
-     ]
+      343,
+      1174
+     ],
+     "note": " 合作館一般最多3小時，同班；JFK／DOH每位合格會員最多1名同行客。單一艙等目的地不提供（TLL、RIX、VNO、GOT、GDN例外）。"
     },
     {
      "code": "NGO",
@@ -34740,8 +39455,10 @@ const loungeGuide = {
      "guest": "以當班邀請為準。自行購買入場券或使用信用卡的規定另計。",
      "links": [
       513,
-      514
-     ]
+      514,
+      1174
+     ],
+     "note": " 合作館一般最多3小時，同班；JFK／DOH每位合格會員最多1名同行客。單一艙等目的地不提供（TLL、RIX、VNO、GOT、GDN例外）。"
     }
    ]
   },
@@ -34955,125 +39672,336 @@ const loungeGuide = {
        "可帶 1 位同班機旅客"
       ]
      ]
+    },
+    {
+     "code": "EDI",
+     "name": "Plaza Premium Lounge",
+     "area": "2樓16號門上方 · 04:00–22:00",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "MAN",
+     "name": "The Executive Lounge",
+     "area": "T2出發層上樓右側，Escape前 · 03:00–20:45",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "MIA",
+     "name": "Delta Sky Club",
+     "area": "南航廈H/J連接處 · 04:45–21:30",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "MCO",
+     "name": "Plaza Premium Lounge",
+     "area": "T C 2樓241門旁 · 07:00–21:00",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "SEA",
+     "name": "Delta Sky Club",
+     "area": "A1門旁 · 04:45–22:30",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "TPA",
+     "name": "International Club Lounge",
+     "area": "F區78門旁 · 維珍航班前約4小時開放",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "YYZ",
+     "name": "KLM Crown Lounge",
+     "area": "T3 國際線C33上方 · 09:00–22:30",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "ANU",
+     "name": "Executive Lounge",
+     "area": "安檢後左轉1號門旁 · 10:00–23:00",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "BGI",
+     "name": "Airline Executive Lounge",
+     "area": "安檢後12與13門上層 · 11:00–21:00",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "CUN",
+     "name": "MERA VIP Lounge",
+     "area": "T4安檢後地面層54門 · 06:30–21:30",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "GND",
+     "name": "IAM Jet Centre",
+     "area": "安檢後由館方接引 · 07:30–19:30",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "DEL",
+     "name": "Encalm Lounge",
+     "area": "T3國際線免稅區後3樓 · 24小時",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "MLE",
+     "name": "Koveli Lounge",
+     "area": "T1 2樓，2及3號門間 · 06:30至末班",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "BOM",
+     "name": "Adani West Lounge",
+     "area": "安檢後西翼4樓",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "ICN",
+     "name": "Korean Air Prestige Lounge East",
+     "area": "T2 231門附近 · 06:00–23:30",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "ICN",
+     "name": "Korean Air Prestige Lounge West",
+     "area": "T2 248門附近 · 06:00–23:30",
+     "kind": "合約",
+     "access": "維珍Upper Class或Flying Club Gold搭合格同班，依航空官網指定。起飛前3小時。",
+     "guest": "Upper Class本人；Gold可帶同班1位。",
+     "links": [
+      1180
+     ]
+    },
+    {
+     "code": "SFO",
+     "name": "Virgin Atlantic Clubhouse",
+     "area": "A指廊安檢後左轉搭電梯至5樓",
+     "kind": "自營",
+     "access": "合格Upper Class、Flying Club Gold及指定聯盟／合作航空資格；國際同日行程，起飛前3小時。",
+     "guest": "按等級；Flying Club Gold同班1名。",
+     "links": [
+      1180,
+      1181
+     ]
+    },
+    {
+     "code": "IAD",
+     "name": "Virgin Atlantic Clubhouse",
+     "area": "T A A32門對面",
+     "kind": "自營",
+     "access": "合格Upper Class、Flying Club Gold及指定聯盟／合作航空資格；國際同日行程，起飛前3小時。",
+     "guest": "按等級；Flying Club Gold同班1名。",
+     "links": [
+      1180,
+      578
+     ]
     }
    ]
   },
   "IB": {
-   "guide": 348,
-   "stations": [
-    {
-     "code": "JFK",
-     "area": "T8 · 12 號登機門上方，04:15–翌日 01:15",
-     "name": "Greenwich Lounge",
-     "kind": "夥伴",
-     "access": "持合格商務艙機票或寰宇一家藍寶石、綠寶石會籍。",
-     "guest": "依當站確認",
-     "links": [
-      339,
-      349,
-      175
-     ]
-    },
-    {
-     "code": "MAD",
-     "area": "T4 · 安檢後",
-     "name": "Iberia Premium Lounge Dalí",
-     "kind": "自營",
-     "access": "依伊比利航空登機證標示的艙等或會員入場資格。",
-     "guest": "依當站確認",
-     "links": [
-      350,
-      351
-     ]
-    },
-    {
-     "code": "MAD",
-     "area": "T4S · S 區 1 樓",
-     "name": "Iberia Premium Lounge Velázquez",
-     "kind": "自營",
-     "access": "依伊比利航空登機證標示的艙等或會員入場資格。",
-     "guest": "依當站確認",
-     "links": [
-      350,
-      351
-     ]
-    },
-    {
-     "code": "GRU",
-     "area": "T3 國際線 · 出境查驗後搭免稅店對面電扶梯上夾層 · 24 小時",
-     "name": "LATAM Lounge",
-     "kind": "夥伴",
-     "access": "依伊比利航空艙等、班號、承運航空與會籍適用。",
-     "guest": "依下列資格",
-     "links": [
-      707
-     ],
-     "rules": [
-      [
-       "伊比利航空自營商務艙",
-       "憑艙等限本人"
-      ],
-      [
-       "寰宇一家綠寶石、藍寶石",
-       "搭伊比利航空自營航班可帶 1 位"
-      ],
-      [
-       "Iberia Club Oro、Platino、Platino Prime、Infinita、Infinita Prime 或 Singular",
-       "搭伊比利執飛或銷售的合格航班可帶 1 位。Infinita Prime 搭伊比利自營最多 4 位"
-      ],
-      [
-       "伊比利航空綠寶石、藍寶石會員",
-       "另可於 LATAM 執飛 GRU–MAD 或合格 LATAM 執飛聯營班機時攜伴 1 位"
-      ]
-     ]
-    },
-    {
-     "code": "BOG",
-     "area": "國際線 A1 對面 3 樓 · 24 小時",
-     "name": "LATAM Lounge",
-     "kind": "夥伴",
-     "access": "憑商務艙或指定會籍與登機證入場。",
-     "guest": "依下列資格",
-     "links": [
-      706
-     ],
-     "rules": [
-      [
-       "伊比利航空商務艙",
-       "限本人"
-      ],
-      [
-       "伊比利航空綠寶石、藍寶石會員",
-       "搭 LATAM 可帶 1 位，須提供會員證明"
-      ]
-     ]
-    },
-    {
-     "code": "SCL",
-     "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 24 小時",
-     "name": "LATAM Premium Lounge",
-     "kind": "夥伴",
-     "access": "伊比利航空綠寶石、藍寶石會員搭乘 LATAM 執飛的 SCL–MAD 航班。",
-     "guest": "依當日邀請資格。",
-     "links": [
-      439
-     ]
-    },
-    {
-     "code": "EZE",
-     "area": "B 航廈國際線 · 9 號門對面，9 與 10 號門附近上層",
-     "name": "Admirals Club / Iberia VIP Lounge",
-     "kind": "自營",
-     "access": "依伊比利航空登機證標示的艙等或會員入場資格。",
-     "guest": "依票種及會籍",
-     "links": [
-      350,
-      351,
-      711
-     ],
-     "note": "與美國航空共用，請依當日邀請確認入場時段。"
-    }
-   ]
+    "guide": 348,
+    "stations": [
+      {
+        "code": "JFK",
+        "area": "T8 · 12 號登機門上方，04:15–翌日 01:15",
+        "name": "Greenwich Lounge",
+        "kind": "夥伴",
+        "access": "持合格商務艙機票或寰宇一家藍寶石、綠寶石會籍。",
+        "guest": "依當站確認",
+        "links": [
+          339,
+          349,
+          175
+        ]
+      },
+      {
+        "code": "MAD",
+        "area": "T4 · 安檢後",
+        "name": "Iberia Premium Lounge Dalí",
+        "kind": "自營",
+        "access": "依伊比利航空登機證標示的艙等或會員入場資格。",
+        "guest": "依當站確認",
+        "links": [
+          350,
+          351
+        ]
+      },
+      {
+        "code": "MAD",
+        "area": "T4S · S 區 1 樓",
+        "name": "Iberia Premium Lounge Velázquez",
+        "kind": "自營",
+        "access": "依伊比利航空登機證標示的艙等或會員入場資格。",
+        "guest": "依當站確認",
+        "links": [
+          350,
+          351
+        ]
+      },
+      {
+        "code": "GRU",
+        "area": "T3 國際線 · 出境查驗後搭免稅店對面電扶梯上夾層 · 24 小時",
+        "name": "LATAM Lounge",
+        "kind": "夥伴",
+        "access": "依伊比利航空艙等、班號、承運航空與會籍適用。",
+        "guest": "依下列資格",
+        "links": [
+          707
+        ],
+        "rules": [
+          [
+            "伊比利航空自營商務艙",
+            "憑艙等限本人"
+          ],
+          [
+            "寰宇一家綠寶石、藍寶石",
+            "搭伊比利航空自營航班可帶 1 位"
+          ],
+          [
+            "Iberia Club Oro、Platino、Platino Prime、Infinita、Infinita Prime 或 Singular",
+            "搭伊比利執飛或銷售的合格航班可帶 1 位。Infinita Prime 搭伊比利自營最多 4 位"
+          ],
+          [
+            "伊比利航空綠寶石、藍寶石會員",
+            "另可於 LATAM 執飛 GRU–MAD 或合格 LATAM 執飛聯營班機時攜伴 1 位"
+          ]
+        ]
+      },
+      {
+        "code": "BOG",
+        "area": "國際線 A1 對面 3 樓 · 24 小時",
+        "name": "LATAM Lounge",
+        "kind": "夥伴",
+        "access": "憑商務艙或指定會籍與登機證入場。",
+        "guest": "依下列資格",
+        "links": [
+          706
+        ],
+        "rules": [
+          [
+            "伊比利航空商務艙",
+            "限本人"
+          ],
+          [
+            "伊比利航空綠寶石、藍寶石會員",
+            "搭 LATAM 可帶 1 位，須提供會員證明"
+          ]
+        ]
+      },
+      {
+        "code": "SCL",
+        "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 24 小時",
+        "name": "LATAM Premium Lounge",
+        "kind": "夥伴",
+        "access": "伊比利航空綠寶石、藍寶石會員搭乘 LATAM 執飛的 SCL–MAD 航班。",
+        "guest": "依當日邀請資格。",
+        "links": [
+          439
+        ]
+      },
+      {
+        "code": "EZE",
+        "area": "B 航廈國際線 · 9 號門對面，9 與 10 號門附近上層",
+        "name": "Admirals Club / Iberia VIP Lounge",
+        "kind": "自營",
+        "access": "依伊比利航空登機證標示的艙等或會員入場資格。",
+        "guest": "依票種及會籍",
+        "links": [
+          350,
+          351,
+          711
+        ],
+        "note": "與美國航空共用，請依當日邀請確認入場時段。"
+      },
+      {
+        "code": "MAD",
+        "area": "T4 安檢後 · H/J/K/M 登機門適用",
+        "name": "Iberia Emerald Lounge Sorolla",
+        "kind": "自營",
+        "access": "2026/9/9起：Platino、Platino Prime、Infinita、Infinita Prime、Singular搭中短程合格航班且H/J/K/M門出發。不是僅憑任意聯盟 Emerald 即可保證。",
+        "guest": "依當班館方及會員資格。",
+        "links": [
+          985
+        ]
+      }
+    ]
   },
   "TP": {
    "guide": 352,
@@ -35135,24 +40063,26 @@ const loungeGuide = {
     },
     {
      "code": "LIS",
-     "area": "T1 · 申根區",
+     "area": "T1 · 6樓申根區",
      "name": "TAP Premium Lounge Tejo",
      "kind": "自營",
      "access": "葡航商務艙或符合該站資格的 TAP Miles&Go 金卡、Navigator 會員。",
      "guest": "依當站確認",
      "links": [
-      354
+      354,
+      352
      ]
     },
     {
      "code": "LIS",
-     "area": "T1 · 非申根區",
+     "area": "T1 · 5樓非申根區",
      "name": "TAP Premium Lounge Atlântico",
      "kind": "自營",
      "access": "葡航商務艙或符合該站資格的 TAP Miles&Go 金卡、Navigator 會員。",
      "guest": "依當站確認",
      "links": [
-      354
+      354,
+      352
      ]
     },
     {
@@ -35203,6 +40133,246 @@ const loungeGuide = {
       353
      ],
      "note": "Miles&Go 銀卡不適用此館。"
+    },
+    {
+     "code": "BEL",
+     "name": "W Lounge",
+     "area": "指定出發區，起飛前3小時",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "CNF",
+     "name": "Ambaar Lounge",
+     "area": "國際航廈",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "BSB",
+     "name": "Sala VIP Internacional",
+     "area": "指定出發區，起飛前3小時",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "CPH",
+     "name": "Aviator",
+     "area": "T2",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "CWB",
+     "name": "Advantage VIP Lounge",
+     "area": "指定出發區，起飛前3小時",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "FLN",
+     "name": "The Lounge (Global Lounge Network)",
+     "area": "限週一及週三TP110，起飛前3小時",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "LGW",
+     "name": "No.1 Lounge",
+     "area": "南航廈",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "LUX",
+     "name": "Luxair Lounge",
+     "area": "指定出發區",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "MCZ",
+     "name": "Advantage VIP Lounge",
+     "area": "起飛前3小時",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "MPM",
+     "name": "FNB Lounge",
+     "area": "T B",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "RAK",
+     "name": "Aspire Lounge",
+     "area": "指定出發區",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "NAT",
+     "name": "Advantage VIP Lounge",
+     "area": "指定出發區",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "OPO",
+     "name": "ANA Lounge",
+     "area": "T1",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "POA",
+     "name": "Ambaar Club",
+     "area": "起飛前4小時",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "PRG",
+     "name": "Erste Premier Lounge",
+     "area": "T2",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "FCO",
+     "name": "Prima Vista Lounge",
+     "area": "T1",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "SSA",
+     "name": "Ambaar Club",
+     "area": "起飛前4小時",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "GRU",
+     "name": "Casa BB",
+     "area": "T3",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "ARN",
+     "name": "Menzies Lounge",
+     "area": "葡航名單列T2及T4，依當日航廈",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
+    },
+    {
+     "code": "TLS",
+     "name": "La Croix du Sud",
+     "area": "指定出發區",
+     "kind": "付費",
+     "access": "當日TAP／TAP Express實際營運航班可經葡航加購單次指定館；依現場邀請及容量。",
+     "guest": "單次購券限持有人。",
+     "links": [
+      352
+     ],
+     "note": "不等於航空會員免費資格；若符合商務艙或會籍，依航空指定館。"
     }
    ]
   },
@@ -35211,7 +40381,7 @@ const loungeGuide = {
    "stations": [
     {
      "code": "EWR",
-     "area": "B 航廈",
+     "area": "T B · 60與B3登機門附近",
      "name": "SAS Lounge",
      "kind": "自營",
      "access": "持當日北歐航空或天合聯盟自本站出發的登機證。",
@@ -35227,7 +40397,8 @@ const loungeGuide = {
       ]
      ],
      "links": [
-      356
+      356,
+      355
      ]
     },
     {
@@ -35254,7 +40425,8 @@ const loungeGuide = {
      "links": [
       356,
       632,
-      633
+      633,
+      355
      ],
      "note": "未滿 18 歲須由成人陪同。北歐航空包機不適用。"
     },
@@ -35282,7 +40454,8 @@ const loungeGuide = {
      "links": [
       356,
       632,
-      634
+      634,
+      355
      ],
      "note": "未滿 18 歲須由成人陪同。北歐航空包機不適用。"
     },
@@ -35310,7 +40483,8 @@ const loungeGuide = {
      "links": [
       356,
       632,
-      634
+      634,
+      355
      ],
      "note": "未滿 18 歲須由成人陪同。北歐航空包機不適用。"
     },
@@ -35338,13 +40512,14 @@ const loungeGuide = {
      "links": [
       356,
       632,
-      619
+      619,
+      355
      ],
      "note": "未滿 18 歲須由成人陪同。北歐航空包機不適用。"
     },
     {
      "code": "ARN",
-     "area": "T5 · F26 登機門附近",
+     "area": "T5 F 區申根 · 週日至五06:00–20:00，週六06:00–18:00",
      "name": "SAS Lounge by Mastercard",
      "kind": "自營",
      "access": "持當日從本站出發的北歐航空或天合聯盟航班登機證，依出發區域選館。",
@@ -35366,9 +40541,973 @@ const loungeGuide = {
      "links": [
       356,
       632,
-      635
+      635,
+      355
      ],
      "note": "未滿 18 歲須由成人陪同。北歐航空包機不適用。館名中的 Mastercard 為合作品牌，請依登機證及航空公司會籍確認資格。"
+    },
+    {
+     "code": "GOT",
+     "name": "SAS Lounge",
+     "area": "18號登機門附近",
+     "kind": "自營",
+     "access": "合格商務艙、國內Premium、EuroBonus Gold／Diamond及符合天合Elite Plus資格。",
+     "guest": "Gold／Diamond可帶1客或最多4名直系親屬（同班）。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "AAL",
+     "name": "Aalborg Airport Lounge",
+     "area": "申根安檢後1樓 E2",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "ALC",
+     "name": "Costa Blanca VIP Lounge",
+     "area": "T1 出發1樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "AMS",
+     "name": "KLM Crown Lounge 25",
+     "area": "D區申根2樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "ATH",
+     "name": "Goldair Lounge",
+     "area": "申根B13門附近",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "ATL",
+     "name": "Delta Sky Club",
+     "area": "F指廊夾層",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": "該館起飛前3小時開放入場，轉機依條款。"
+    },
+    {
+     "code": "BKK",
+     "name": "Miracle Lounge",
+     "area": "SAT1 4樓 S113",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "BKK",
+     "name": "Air France Lounge",
+     "area": "F指廊3樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "BCN",
+     "name": "Pau Casals VIP Lounge",
+     "area": "T1 2樓 A/B/C門附近",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "BEY",
+     "name": "MEA Cedar Lounge",
+     "area": "證照查驗後右轉2樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "BGO",
+     "name": "Bergen Lounge",
+     "area": "國際航廈 E26",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "BER",
+     "name": "Tempelhof Lounge",
+     "area": "T1 A20",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "BIO",
+     "name": "Nervión VIP Lounge",
+     "area": "T1 2樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "BLL",
+     "name": "King Amlet Lounge",
+     "area": "出發大廳上一層",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "BHX",
+     "name": "Aspire Lounge",
+     "area": "主航廈安檢後",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "BLQ",
+     "name": "Prima Vista Lounge",
+     "area": "安檢前Fast Track附近",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": " 僅當日SAS航班指定邀請，依承運航班及實際航廈。"
+    },
+    {
+     "code": "BOS",
+     "name": "Delta Sky Club",
+     "area": "T E E13門",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": "該館起飛前3小時開放入場，轉機依條款。"
+    },
+    {
+     "code": "BUD",
+     "name": "SkyCourt Lounge",
+     "area": "T2A與2B夾層",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "ORD",
+     "name": "Delta Sky Club",
+     "area": "T5 M11–M14",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "DUS",
+     "name": "Lufthansa Lounge",
+     "area": "T A 轉機中心對面夾層",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "EDI",
+     "name": "KIN Lounge",
+     "area": "主航廈安檢後",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "FAO",
+     "name": "ANA Lounge",
+     "area": "申根購物餐飲區",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "FLR",
+     "name": "VIP Club",
+     "area": "國際線安檢後1樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "FRA",
+     "name": "Air France Lounge",
+     "area": "T3 H區5樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": " 僅當日SAS航班指定邀請，依承運航班及實際航廈。"
+    },
+    {
+     "code": "GDN",
+     "name": "Executive Lounge",
+     "area": "T2 11–13門",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "GVA",
+     "name": "Marhaba Lounge",
+     "area": "T1 申根安檢後夾層",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "LPA",
+     "name": "Galdós 1 VIP Lounge",
+     "area": "T1 出發2樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "HAM",
+     "name": "Lufthansa Lounge",
+     "area": "T2 A20旁2樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "HAJ",
+     "name": "Karl-Jatho Lounge",
+     "area": "T A 6門",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "HEL",
+     "name": "Aspire Lounge",
+     "area": "27號登機門",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "KEF",
+     "name": "Icelandair Saga Lounge",
+     "area": "A與C門之間",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "KBV",
+     "name": "The Pearl Exclusive Lounge",
+     "area": "國際線出境後3樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "KRK",
+     "name": "Kraków Airport Business Lounge",
+     "area": "安檢後2號門對面",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "LIN",
+     "name": "Leonardo Exclusive Lounge",
+     "area": "國際線17、18門",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": " 僅當日SAS航班指定邀請，依承運航班及實際航廈。"
+    },
+    {
+     "code": "LIS",
+     "name": "ANA Lounge",
+     "area": "申根 Praça Lisboa商場上層",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "LHR",
+     "name": "Lufthansa Lounge",
+     "area": "T2A 5樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": " 僅當日SAS航班指定邀請，依承運航班及實際航廈。"
+    },
+    {
+     "code": "LAX",
+     "name": "Air France Lounge",
+     "area": "TBIT西側衛星航廈",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "LUX",
+     "name": "The Lounge",
+     "area": "安檢後地面層",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "LYS",
+     "name": "Confluence Lounge",
+     "area": "T1 B4/B5",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "MAD",
+     "name": "Puerta del Sol VIP Lounge",
+     "area": "T3 2樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "AGP",
+     "name": "Costa del Sol VIP Lounge",
+     "area": "T3 2樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "MLA",
+     "name": "La Valette Club",
+     "area": "安檢後",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "MAN",
+     "name": "Aspire Lounge",
+     "area": "T2 安檢後",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "MIA",
+     "name": "Delta Lounge",
+     "area": "南航廈H安檢站左側",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": "往中央F區需再經安檢，步行約40分鐘。"
+    },
+    {
+     "code": "MXP",
+     "name": "Monteverdi Lounge",
+     "area": "T1 申根A1–A10中央衛星",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": "容量限制期間暫不接受天合Elite Plus。"
+    },
+    {
+     "code": "BOM",
+     "name": "Adani Lounge East Wing",
+     "area": "T2 轉機區3樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "MUC",
+     "name": "Air France Lounge",
+     "area": "T1D 5樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": " 僅當日SAS航班指定邀請，依承運航班及實際航廈。"
+    },
+    {
+     "code": "NAP",
+     "name": "PEARL Lounge",
+     "area": "T1 安檢後1樓 C16對面",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "JFK",
+     "name": "Air France Lounge",
+     "area": "T1 安檢後1號門附近",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": " 僅當日SAS航班指定邀請，依承運航班及實際航廈。"
+    },
+    {
+     "code": "NCE",
+     "name": "Infinity Lounge",
+     "area": "T2 免稅店出口左轉",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "PMI",
+     "name": "Valldemossa VIP Lounge",
+     "area": "T1 D區4樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "CDG",
+     "name": "Extime Lounge",
+     "area": "T2B–2D 安檢後",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": "該館起飛前3小時開放入場，轉機依條款。"
+    },
+    {
+     "code": "HKT",
+     "name": "The Coral Executive Lounge",
+     "area": "國際航廈4樓 15門",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "OPO",
+     "name": "ANA Lounge",
+     "area": "32號門附近",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "POZ",
+     "name": "BEL Lounge",
+     "area": "安檢後右側",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "PRG",
+     "name": "Erste Premier Lounge",
+     "area": "T2 轉機區",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "RIX",
+     "name": "Primeclass Riga Business Lounge",
+     "area": "安檢後B1旁電梯上3樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "FCO",
+     "name": "Plaza Premium Lounge",
+     "area": "T1 申根安檢後",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "SFO",
+     "name": "Air France Lounge",
+     "area": "A航廈安檢後右側",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": " 僅當日SAS航班指定邀請，依承運航班及實際航廈。"
+    },
+    {
+     "code": "SEA",
+     "name": "Delta Sky Club",
+     "area": "A區 A1門",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": " 僅當日SAS航班指定邀請，依承運航班及實際航廈。"
+    },
+    {
+     "code": "ICN",
+     "name": "KAL Prestige Class Lounge East",
+     "area": "T2 東側4樓 253門",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": " 僅當日SAS航班指定邀請，依承運航班及實際航廈。"
+    },
+    {
+     "code": "SVQ",
+     "name": "Azahar VIP Lounge",
+     "area": "T1 出發1樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "SVG",
+     "name": "North Sea Lounge",
+     "area": "國際航廈13門旁",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "STR",
+     "name": "The Aviator Gallery",
+     "area": "T3 4樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "TLL",
+     "name": "Tallinn Airport Lounge",
+     "area": "申根安檢後商場左側2樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "TLV",
+     "name": "Aspire Lounge",
+     "area": "T3 C2及B2門區，出境安檢後",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "HND",
+     "name": "ANA Lounge",
+     "area": "國際航廈4樓 110門",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": " 僅當日SAS航班指定邀請，依承運航班及實際航廈。"
+    },
+    {
+     "code": "YYZ",
+     "name": "KLM Crown Lounge",
+     "area": "T3 國際線C33上方",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": " 僅當日SAS航班指定邀請，依承運航班及實際航廈。"
+    },
+    {
+     "code": "VCE",
+     "name": "Marco Polo Lounge",
+     "area": "安檢後2樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "VIE",
+     "name": "VIENNA Lounge",
+     "area": "T1 安檢後證照查驗前2樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ],
+     "note": " 僅當日SAS航班指定邀請，依承運航班及實際航廈。"
+    },
+    {
+     "code": "VNO",
+     "name": "Aspire Lounge",
+     "area": "免稅區右轉上2樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "WAW",
+     "name": "Preludium Executive Lounge",
+     "area": "T A 申根區",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "WAW",
+     "name": "Fantazja Executive Lounge",
+     "area": "T A 申根區",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "IAD",
+     "name": "Air France Lounge",
+     "area": "A區20門對面",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "WRO",
+     "name": "Executive Lounge Wroclaw Airport",
+     "area": "1樓9–10門",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "ZRH",
+     "name": "Swiss Business and Senator Lounge A",
+     "area": "T1 出發1樓",
+     "kind": "合約",
+     "access": "搭當日SAS實際承運航班的合格商務艙、EuroBonus Gold／Diamond或天合Elite Plus；依指定館與出發區。",
+     "guest": "Gold／Diamond與合格Elite Plus同班1名。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "BKK",
+     "name": "SilverKris Lounge",
+     "area": "D7對面3樓",
+     "kind": "合約",
+     "access": "SAS與新航合作航班的合格商務艙，以及EuroBonus Gold／Diamond；非所有天合Elite Plus可進。",
+     "guest": "依合作條款及當日指定承運班機。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "BNE",
+     "name": "SilverKris Lounge",
+     "area": "國際航廈",
+     "kind": "合約",
+     "access": "SAS與新航合作航班的合格商務艙，以及EuroBonus Gold／Diamond；非所有天合Elite Plus可進。",
+     "guest": "依合作條款及當日指定承運班機。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "HKG",
+     "name": "SilverKris Lounge",
+     "area": "T1 6樓5門",
+     "kind": "合約",
+     "access": "SAS與新航合作航班的合格商務艙，以及EuroBonus Gold／Diamond；非所有天合Elite Plus可進。",
+     "guest": "依合作條款及當日指定承運班機。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "LHR",
+     "name": "SilverKris Lounge",
+     "area": "T2B 免稅店旁",
+     "kind": "合約",
+     "access": "SAS與新航合作航班的合格商務艙，以及EuroBonus Gold／Diamond；非所有天合Elite Plus可進。",
+     "guest": "依合作條款及當日指定承運班機。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "MNL",
+     "name": "SilverKris Lounge",
+     "area": "T3 4樓115門樓上",
+     "kind": "合約",
+     "access": "SAS與新航合作航班的合格商務艙，以及EuroBonus Gold／Diamond；非所有天合Elite Plus可進。",
+     "guest": "依合作條款及當日指定承運班機。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "MEL",
+     "name": "SilverKris Lounge",
+     "area": "T2衛星航廈1樓",
+     "kind": "合約",
+     "access": "SAS與新航合作航班的合格商務艙，以及EuroBonus Gold／Diamond；非所有天合Elite Plus可進。",
+     "guest": "依合作條款及當日指定承運班機。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "PER",
+     "name": "SilverKris Lounge",
+     "area": "國際出發52門對面",
+     "kind": "合約",
+     "access": "SAS與新航合作航班的合格商務艙，以及EuroBonus Gold／Diamond；非所有天合Elite Plus可進。",
+     "guest": "依合作條款及當日指定承運班機。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "ICN",
+     "name": "SilverKris Lounge",
+     "area": "T1 出發4樓",
+     "kind": "合約",
+     "access": "SAS與新航合作航班的合格商務艙，以及EuroBonus Gold／Diamond；非所有天合Elite Plus可進。",
+     "guest": "依合作條款及當日指定承運班機。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "SYD",
+     "name": "SilverKris Lounge",
+     "area": "T1 3樓",
+     "kind": "合約",
+     "access": "SAS與新航合作航班的合格商務艙，以及EuroBonus Gold／Diamond；非所有天合Elite Plus可進。",
+     "guest": "依合作條款及當日指定承運班機。",
+     "links": [
+      355
+     ]
+    },
+    {
+     "code": "SIN",
+     "name": "KrisFlyer Gold Lounge",
+     "area": "T2及T3",
+     "kind": "合約",
+     "access": "依SAS與新航合作航班、EuroBonus指定會籍及報到邀請；不等同SilverKris商務艙館。",
+     "guest": "按兩航合作資格。",
+     "links": [
+      355
+     ]
     }
    ]
   },
@@ -35377,14 +41516,15 @@ const loungeGuide = {
    "stations": [
     {
      "code": "ORD",
-     "area": "T5 · 安檢站附近",
+     "area": "T5，安檢後 M16、M17 登機門附近",
      "name": "LOT Business Lounge Chicago",
      "kind": "自營",
      "access": "波航商務艙或符合資格的星空聯盟金卡持有人。",
      "guest": "依當站確認",
-     "note": "其他旅客可線上或於櫃檯付費入場，50 美元起。",
+     "note": "其他旅客可按館方價格購票，信用卡方案另計。",
      "links": [
-      358
+      358,
+      1145
      ]
     },
     {
@@ -35396,7 +41536,8 @@ const loungeGuide = {
      "guest": "依艙等或星盟金卡資格",
      "links": [
       962,
-      963
+      963,
+      978
      ],
      "rules": [
       [
@@ -35405,7 +41546,7 @@ const loungeGuide = {
       ],
       [
        "國際線頭等艙",
-       "1 人，須搭乘合格星盟航班"
+       "1 人，須搭乘合格星盟航班；2027/1/1 起限同班機"
       ],
       [
        "國際線商務艙",
@@ -35413,6 +41554,43 @@ const loungeGuide = {
       ]
      ],
      "note": "2026/12/17 星盟公告已開幕，接替原韓亞商務艙西館；依當班指示及現場營運安排入場。"
+    },
+    {
+     "code": "WAW",
+     "name": "LOT Business Lounge Polonez",
+     "area": "申根區安檢後夾層 +1 · 05:00–23:00",
+     "kind": "自營",
+     "access": "合格LOT商務艙、星空聯盟商務艙、HON Circle、Senator或星空金；Frequent Traveller 依承運航空。",
+     "guest": "會籍攜伴依聯盟與Miles & More各級規定。",
+     "links": [
+      1141
+     ],
+     "note": "短中程經濟、長中程豪經等指定票種可另購，Gold專區不可使用購券入場。"
+    },
+    {
+     "code": "WAW",
+     "name": "LOT Business Lounge Mazurek",
+     "area": "非申根區地面層，轉機櫃檯旁樓梯或電梯 · 06:00–23:00",
+     "kind": "自營",
+     "access": "合格LOT商務艙、星空聯盟商務艙、HON Circle、Senator或星空金；Frequent Traveller 依承運航空。",
+     "guest": "會籍攜伴依聯盟與Miles & More各級規定。",
+     "links": [
+      1142
+     ],
+     "note": "短中程經濟、長中程豪經等指定票種可另購，Gold專區不可使用購券入場。"
+    },
+    {
+     "code": "WAW",
+     "name": "Polonez Gold Lounge",
+     "area": "Polonez館內申根專區 · 05:00–23:00",
+     "kind": "自營",
+     "access": "合格長途LOT商務艙、HON Circle、Senator、星空金；依當日航班及轉機資格。",
+     "guest": "會籍及同班商務艙攜伴按官方特定級別。",
+     "links": [
+      1143,
+      1144
+     ],
+     "note": "付費入Polonez不含Gold專區。"
     }
    ]
   },
@@ -35424,8 +41602,8 @@ const loungeGuide = {
      "area": "A 登機區 · 義大利國內線與申根航班",
      "name": "Hangar Lounge",
      "kind": "自營",
-     "access": "搭乘 ITA 自營航班。短程商務艙 Classic 票價另依會員資格入場。",
-     "guest": "依下列資格",
+     "access": "ITA合格商務艙（短程Business Classic不含）、Miles & More合格會籍或星空金；依承運航班及入場表。",
+     "guest": "商務艙本人；會籍依級別，HON Circle限同班2人及未滿18歲子女、Senator限同班1人及子女；星空金1人。",
      "rules": [
       [
        "合格商務艙、Frequent Traveller",
@@ -35439,7 +41617,9 @@ const loungeGuide = {
      "links": [
       360,
       361,
-      362
+      362,
+      1148,
+      1149
      ]
     },
     {
@@ -35447,8 +41627,8 @@ const loungeGuide = {
      "area": "E 登機區 · 非申根及洲際航班",
      "name": "Piazza di Spagna",
      "kind": "自營",
-     "access": "搭乘 ITA 自營航班。短程商務艙 Classic 票價另依會員資格入場。",
-     "guest": "依下列資格",
+     "access": "ITA合格商務艙（短程Business Classic不含）、Miles & More合格會籍或星空金；依承運航班及入場表。",
+     "guest": "商務艙本人；會籍依級別，HON Circle限同班2人及未滿18歲子女、Senator限同班1人及子女；星空金1人。",
      "rules": [
       [
        "合格商務艙、Frequent Traveller",
@@ -35462,8 +41642,11 @@ const loungeGuide = {
      "links": [
       363,
       361,
-      362
-     ]
+      362,
+      1148,
+      1149
+     ],
+     "note": "自費目前僅此館可購，依票種、季節、通路及日期約€54–99。"
     },
     {
      "code": "IAD",
@@ -35538,6 +41721,60 @@ const loungeGuide = {
       512
      ],
      "note": "館方規定每次最多使用 3 小時。僅列持航空公司使用券的入場方式。"
+    },
+    {
+     "code": "LIN",
+     "name": "Runway Lounge",
+     "area": "申根出發1樓，A17與A21附近",
+     "kind": "自營",
+     "access": "ITA當日合格商務艙（短程Business Classic不含）或具館別適用會籍。",
+     "guest": "商務艙本人；會籍依自營或合約館官方表。",
+     "links": [
+      1148,
+      1149,
+      1150
+     ],
+     "note": "官網不同地區頁列05:00或06:00開門，均至22:00。"
+    },
+    {
+     "code": "CTA",
+     "name": "Piazza Vincenzo Bellini",
+     "area": "安檢前，快速通關附近",
+     "kind": "自營",
+     "access": "ITA當日合格商務艙（短程Business Classic不含）或具館別適用會籍。",
+     "guest": "商務艙本人；會籍依自營或合約館官方表。",
+     "links": [
+      1148,
+      1149,
+      1151
+     ],
+     "note": "機場VIP CARD SAC另有入場資格。"
+    },
+    {
+     "code": "PMO",
+     "name": "Prima Vista Lounge",
+     "area": "安檢後 · 05:00–22:00",
+     "kind": "合約",
+     "access": "ITA當日合格商務艙（短程Business Classic不含）或具館別適用會籍。",
+     "guest": "商務艙本人；會籍依自營或合約館官方表。",
+     "links": [
+      1148,
+      1149
+     ],
+     "note": "2026年9月23日起航空官網列新館。"
+    },
+    {
+     "code": "ORY",
+     "name": "TAP Premium Lounge",
+     "area": "T1B",
+     "kind": "合約",
+     "access": "ITA當日合格商務艙（短程Business Classic不含）或具館別適用會籍。",
+     "guest": "商務艙本人；會籍依自營或合約館官方表。",
+     "links": [
+      1148,
+      1149
+     ],
+     "note": "Air France ORY2翻修期間指定替代館。"
     }
    ]
   },
@@ -35557,38 +41794,52 @@ const loungeGuide = {
     },
     {
      "code": "ATH",
-     "area": "非申根區",
+     "area": "非申根區中央廣場前右側3樓 · 05:00–01:00",
      "name": "AEGEAN Business Lounge",
      "kind": "自營",
      "access": "Miles+Bonus 金卡搭愛琴海、奧林匹克航空或星盟航班。",
      "guest": "同班機 1 人",
      "links": [
       367,
-      368
+      368,
+      1140
      ]
     },
     {
      "code": "LCA",
-     "area": "",
+     "area": "出發層48至29號登機門之間 · 03:00–21:00",
      "name": "AEGEAN Business Lounge",
      "kind": "自營",
      "access": "Miles+Bonus 金卡搭愛琴海、奧林匹克航空或星盟航班。",
      "guest": "同班機 1 人",
      "links": [
       367,
-      368
+      368,
+      1140
      ]
     },
     {
      "code": "SKG",
-     "area": "",
+     "area": "出發區 · 週日至週五04:00–23:30，週六04:00–22:00",
      "name": "AEGEAN Business Lounge",
      "kind": "自營",
      "access": "Miles+Bonus 金卡搭愛琴海、奧林匹克航空或星盟航班。",
      "guest": "同班機 1 人",
      "links": [
       367,
-      368
+      368,
+      1140
+     ]
+    },
+    {
+     "code": "ATH",
+     "name": "AEGEAN Business Lounge · 申根",
+     "area": "B 申根區 · 04:00–00:00",
+     "kind": "自營",
+     "access": "合格愛琴商務艙、Miles+Bonus Gold及星空金。",
+     "guest": "星空金限同班1人，依會籍券資格另計。",
+     "links": [
+      1140
      ]
     }
    ]
@@ -35678,6 +41929,54 @@ const loungeGuide = {
        "可帶 1 名同班機同行者，另可帶同班機未滿 2 歲嬰兒"
       ]
      ]
+    },
+    {
+     "code": "BRU",
+     "name": "The Pop-Up Loft",
+     "area": "Pier A · A27近旁下1層 · 05:00–21:00",
+     "kind": "自營",
+     "access": "布航、漢莎集團、LOT指定商務艙及合格會籍，翻修期間限制第三方資格。",
+     "guest": "依Miles & More級別及同班資格；星空金通常1名同班旅客。",
+     "links": [
+      1146
+     ],
+     "note": "原THE LOFT翻修停業；暫不售散客券，SAS、Finnair、airBaltic和KM Malta商務／會籍不適用。"
+    },
+    {
+     "code": "BRU",
+     "name": "Sunrise Lounge · 上午",
+     "area": "Pier A/T70盡頭 · 08:00–13:00",
+     "kind": "自營",
+     "access": "僅非申根非洲出發，合格布航或星空商務艙與會籍。",
+     "guest": "依Miles & More級別及同班資格；星空金通常1名同班旅客。",
+     "links": [
+      1146
+     ],
+     "note": "營業時間隨延誤調整；指定布航票可非尖峰購券3小時。"
+    },
+    {
+     "code": "BRU",
+     "name": "Sunrise Lounge · 下午",
+     "area": "Pier A · A69–A74門間 · 15:00–20:45",
+     "kind": "自營",
+     "access": "申根歐洲出發；布航、漢莎集團、LOT指定商務艙及合格會籍。",
+     "guest": "依Miles & More級別及同班資格；星空金通常1名同班旅客。",
+     "links": [
+      1146
+     ],
+     "note": "THE LOFT翻修替代館；暫停散客券及特定第三方資格。"
+    },
+    {
+     "code": "BRU",
+     "name": "The View",
+     "area": "Pier B · B01附近 · 05:00–22:00",
+     "kind": "合約",
+     "access": "Pier B布航出發商務艙、合格高階會籍，Frequent Traveller不適用。",
+     "guest": "依Miles & More級別及同班資格；星空金通常1名同班旅客。",
+     "links": [
+      1146
+     ],
+     "note": "由機場營運，可向機場另購。"
     }
    ]
   },
@@ -35686,15 +41985,16 @@ const loungeGuide = {
    "stations": [
     {
      "code": "ZAG",
-     "area": "申根出發區 2 樓 · 23 號門對面",
+     "area": "申根出發區 2 樓 · 23 號門對面 · 05:00–22:00，依符合條件航班調整",
      "name": "Primeclass Business Lounge",
      "kind": "合約",
      "access": "搭乘克羅埃西亞航空的合格商務艙或星空聯盟金卡旅客。",
      "guest": "星盟金卡 1 人",
-     "note": "非申根航班請於護照查驗前入場。",
+     "note": "非申根航班請於護照查驗前入場。 機場自費 €45，當日停留依館方。",
      "links": [
       373,
-      374
+      374,
+      1054
      ]
     }
    ]
@@ -35704,14 +42004,42 @@ const loungeGuide = {
    "stations": [
     {
      "code": "OTP",
-     "area": "",
-     "name": "Business Lounge",
+     "name": "Business Lounge Dacia",
+     "area": "申根出發區，3 號登機門上方 · 24 小時",
      "kind": "合約",
-     "access": "搭乘合格航班的商務艙或天合聯盟 Elite Plus 旅客。",
-     "guest": "Elite Plus 可攜同班機 1 人",
+     "access": "TAROM 商務艙或合格天合 Elite Plus，須依當班航空指定邀請，勿跨申根區。",
+     "guest": "Elite Plus 依聯盟及同班資格可攜 1 人。",
      "links": [
-      376
-     ]
+      375,
+      1053
+     ],
+     "note": "機場自費價格 €45.76／人 4 小時，與航空公司邀請分開。"
+    },
+    {
+     "code": "OTP",
+     "name": "Business Lounge Satelit",
+     "area": "非申根出發區，9 號登機門上方 · 24 小時",
+     "kind": "合約",
+     "access": "TAROM 商務艙或合格天合 Elite Plus，須依當班航空指定邀請，勿跨申根區。",
+     "guest": "Elite Plus 依聯盟及同班資格可攜 1 人。",
+     "links": [
+      375,
+      1053
+     ],
+     "note": "機場自費價格 €45.76／人 4 小時，與航空公司邀請分開。"
+    },
+    {
+     "code": "OTP",
+     "name": "Business Lounge Vest",
+     "area": "申根出發區，57 號登機門附近 · 24 小時",
+     "kind": "合約",
+     "access": "TAROM 商務艙或合格天合 Elite Plus，須依當班航空指定邀請，勿跨申根區。",
+     "guest": "Elite Plus 依聯盟及同班資格可攜 1 人。",
+     "links": [
+      375,
+      1053
+     ],
+     "note": "機場自費價格 €45.76／人 4 小時，與航空公司邀請分開。"
     }
    ]
   },
@@ -35730,6 +42058,20 @@ const loungeGuide = {
       378,
       379
      ]
+    },
+    {
+     "code": "MAD",
+     "name": "Sala VIP Puerta de Alcalá",
+     "area": "T2 1 樓，申根及國內線登機區",
+     "kind": "合約",
+     "access": "合格 Air Europa 商務艙或符合國際行程條件的會籍；請依報到指定館。",
+     "guest": "SUMA Gold／Platinum、Elite Plus 限同班 1 人。",
+     "links": [
+      378,
+      1055,
+      1056
+     ],
+     "note": "Aena 規定預計起飛前 3 小時。"
     }
    ]
   },
@@ -35818,6 +42160,52 @@ const loungeGuide = {
      "links": [
       380
      ]
+    },
+    {
+     "code": "MXP",
+     "name": "Lufthansa Lounge",
+     "area": "T1 A 區 1 樓",
+     "kind": "合約",
+     "access": "持當日 Air Dolomiti 自營非包機登機證，合格商務艙、HON、Senator 或星盟金卡；FTL 可憑 EN 登機證；星盟金卡限 LH、UA、AC、NH 相關資格。",
+     "guest": "HON、Senator、星盟金卡可攜同班 1 人；商務艙本人。",
+     "links": [
+      380,
+      1051
+     ]
+    },
+    {
+     "code": "LIN",
+     "name": "ITA Airways Lounge",
+     "area": "依當日航班與館別指引",
+     "kind": "合約",
+     "access": "持當日 Air Dolomiti 自營非包機登機證，合格商務艙、HON、Senator 或星盟金卡；FTL 不適用。",
+     "guest": "HON、Senator、星盟金卡可攜同班 1 人；商務艙本人。",
+     "links": [
+      380
+     ]
+    },
+    {
+     "code": "GVA",
+     "name": "SWISS Lounge",
+     "area": "依當日航班與館別指引",
+     "kind": "合約",
+     "access": "持當日 Air Dolomiti 自營非包機登機證，合格商務艙、HON、Senator 或星盟金卡；FTL 不適用。",
+     "guest": "HON、Senator、星盟金卡可攜同班 1 人；商務艙本人。",
+     "links": [
+      380
+     ]
+    },
+    {
+     "code": "FLR",
+     "name": "VIP Club Lounge",
+     "area": "航廈 1 樓",
+     "kind": "合約",
+     "access": "持當日 Air Dolomiti 自營非包機登機證，合格商務艙、HON、Senator 或星盟金卡；FTL 不適用。",
+     "guest": "HON、Senator、星盟金卡可攜同班 1 人；商務艙本人。",
+     "links": [
+      380,
+      1052
+     ]
     }
    ]
   },
@@ -35851,8 +42239,45 @@ const loungeGuide = {
      ],
      "links": [
       315,
-      628
-     ]
+      628,
+      1032,
+      1033
+     ],
+     "note": "依實際執飛、KL 班號與票價判定；非申根航班使用 52，申根航班使用 25。"
+    },
+    {
+     "code": "AMS",
+     "area": "非申根區 · E、F 指廊之間，循 Lounge 52 指標",
+     "name": "KLM Crown Lounge 52",
+     "kind": "夥伴",
+     "access": "當日搭乘荷航營運的航班或天合聯盟國際線，出發或轉機時依登機區選館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "商務艙 Standard、Flex",
+       "憑機票限本人"
+      ],
+      [
+       "Flying Blue Ultimate",
+       "最多 8 位同班機旅客"
+      ],
+      [
+       "Flying Blue 金卡、白金卡",
+       "1 位同班機旅客"
+      ],
+      [
+       "天合聯盟 Elite Plus",
+       "1 位同班機旅客，當日轉機須留意起飛前 3 小時的入場限制。"
+      ]
+     ],
+     "links": [
+      315,
+      56,
+      615,
+      1032,
+      1033
+     ],
+     "note": "依實際執飛、KL 班號與票價判定；非申根航班使用 52，申根航班使用 25。"
     }
    ]
   },
@@ -36007,7 +42432,7 @@ const loungeGuide = {
      "area": "離境管制區 2 樓",
      "name": "澳門航空貴賓室",
      "kind": "自營",
-     "access": "商務艙可用澳門航空自營館，會員及其他票種請核對當班邀請。",
+     "access": "澳門航空商務艙可用離境管制區 2 樓的澳門航空貴賓室，營業 05:30–23:00（至澳航末班）；會員及其他票種請依當班邀請。",
      "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       409
@@ -36023,8 +42448,8 @@ const loungeGuide = {
      "area": "T1 中場客運廊 · 7 樓，201 至 230 號登機門附近",
      "name": "遨堂 Club Autus",
      "kind": "自營",
-     "access": "港航商務艙（不含非自願升等）、金鵬俱樂部白金、金、銀卡旅客可用。須持當日登機證。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "港航實際執飛出發商務艙（非自願升等除外）、金鵬俱樂部白金／金／銀卡、港航邀請函或使用券、符合條件的 DragonPass；不適用共掛、包機及特殊航班。06:30–翌日 02:30。邀請函及使用券單次 4 小時，重複入場或兩館分別扣用；須持當日同名登機證及憑證。",
+     "guest": "白金 2 人、金卡 1 人、銀卡本人；會員及同行須搭同日同班且持全額或酬賓票，其他免費票除外。未滿 2 歲須由合資格成人陪同；2 至 11 歲按一般入場條件。",
      "links": [
       410,
       12
@@ -36199,17 +42624,122 @@ const loungeGuide = {
    ]
   },
   "7G": {
-   "guide": 412,
+   "guide": 1012,
    "stations": [
     {
      "code": "HND",
-     "area": "國內線第一航廈",
-     "name": "AIRPORT LOUNGE／POWER LOUNGE",
+     "area": "國內線 T1 安檢前 1 樓 · 06:00–20:00",
+     "name": "POWER LOUNGE CENTRAL（T1）",
      "kind": "合約",
-     "access": "VEGA 會員搭星悅航空國內線出發，可使用羽田第一航廈指定館。第二航廈僅限符合轉機條件的旅客，不含 POWER LOUNGE PREMIUM。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "VEGA 會員本人搭星悅航空航班出發，國內館出示 APP 入場券及登機證；無 APP 時由櫃檯依登機組別核對姓名。",
+     "guest": "限 VEGA 會員本人，無免費攜伴。",
      "links": [
-      412
+      1012,
+      1013,
+      1014
+     ]
+    },
+    {
+     "code": "HND",
+     "area": "國內線 T1 安檢後 2 樓北側 · 06:00–20:30",
+     "name": "POWER LOUNGE NORTH（T1）",
+     "kind": "合約",
+     "access": "VEGA 會員本人搭星悅航空航班出發，國內館出示 APP 入場券及登機證；無 APP 時由櫃檯依登機組別核對姓名。",
+     "guest": "限 VEGA 會員本人，無免費攜伴。",
+     "links": [
+      1012,
+      1013,
+      1014
+     ]
+    },
+    {
+     "code": "HND",
+     "area": "國內線 T1 安檢後 2 樓南側 · 06:00–21:00",
+     "name": "POWER LOUNGE SOUTH（T1）",
+     "kind": "合約",
+     "access": "VEGA 會員本人搭星悅航空航班出發，國內館出示 APP 入場券及登機證；無 APP 時由櫃檯依登機組別核對姓名。",
+     "guest": "限 VEGA 會員本人，無免費攜伴。",
+     "links": [
+      1012,
+      1013,
+      1014
+     ],
+     "note": "T1 FOREST LOUNGE 與 T3 不適用。"
+    },
+    {
+     "code": "HND",
+     "area": "國內線 T2 安檢前 3 樓 · 06:00–20:00",
+     "name": "POWER LOUNGE CENTRAL（T2）",
+     "kind": "合約",
+     "access": "VEGA 會員本人搭星悅航空航班出發，國內館出示 APP 入場券及登機證；無 APP 時由櫃檯依登機組別核對姓名。 僅從 T1 星悅航班轉接 T2 時使用；T2 NORTH、PREMIUM 不適用。",
+     "guest": "限 VEGA 會員本人，無免費攜伴。",
+     "links": [
+      1012,
+      1013,
+      1014
+     ]
+    },
+    {
+     "code": "KKJ",
+     "area": "國內線安檢後 2 樓 · 07:00–21:00",
+     "name": "ラウンジひまわり Himawari Lounge",
+     "kind": "合約",
+     "access": "VEGA 會員本人搭星悅航空航班出發，國內館出示 APP 入場券及登機證；無 APP 時由櫃檯依登機組別核對姓名。",
+     "guest": "限 VEGA 會員本人，無免費攜伴。",
+     "links": [
+      1012,
+      1013,
+      1015
+     ]
+    },
+    {
+     "code": "FUK",
+     "area": "國內線安檢後 2 樓南側 · 06:00–21:00",
+     "name": "LOUNGE TIME / SOUTH",
+     "kind": "合約",
+     "access": "VEGA 會員本人搭星悅航空航班出發，國內館出示 APP 入場券及登機證；無 APP 時由櫃檯依登機組別核對姓名。",
+     "guest": "限 VEGA 會員本人，無免費攜伴。",
+     "links": [
+      1012,
+      1013,
+      1016
+     ]
+    },
+    {
+     "code": "FUK",
+     "area": "國內線安檢前 1 樓北側 · 06:00–20:30",
+     "name": "LOUNGE TIME / NORTH",
+     "kind": "合約",
+     "access": "VEGA 會員本人搭星悅航空航班出發，國內館出示 APP 入場券及登機證；無 APP 時由櫃檯依登機組別核對姓名。",
+     "guest": "限 VEGA 會員本人，無免費攜伴。",
+     "links": [
+      1012,
+      1013,
+      1017
+     ]
+    },
+    {
+     "code": "TPE",
+     "area": "T1 國際出境後 C 區",
+     "name": "Plaza Premium Lounge · C 區",
+     "kind": "合約",
+     "access": "VEGA 會員搭星悅國際線出發，於報到櫃檯領國際線入場券後交館方。",
+     "guest": "限 VEGA 會員本人，無免費攜伴。",
+     "links": [
+      1012,
+      1018
+     ]
+    },
+    {
+     "code": "TPE",
+     "area": "T1 國際出境後 D 區",
+     "name": "Plaza Premium Lounge · D 區",
+     "kind": "合約",
+     "access": "VEGA 會員搭星悅國際線出發，於報到櫃檯領國際線入場券後交館方。",
+     "guest": "限 VEGA 會員本人，無免費攜伴。",
+     "links": [
+      1012,
+      94
      ]
     }
    ]
@@ -36251,11 +42781,12 @@ const loungeGuide = {
      "area": "金海機場國際線出境 3 樓",
      "name": "Air Busan Lounge",
      "kind": "自營",
-     "access": "釜山出發國際線 Premium 或 Smart Up 套餐含入場，其他旅客可查詢付費加購。當日須出示登機證。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "釜山出發國際線 Premium 或 Smart Up 套餐含入場；起飛前 3 小時內出示當日登機證。06:00–22:00；其他航司旅客可現場購票，現場購票、PP／LoungeKey 於 21:30 後不入場。",
+     "guest": "未滿 24 個月免費；一般同行各自付費或憑有效券。PP／LoungeKey 免費額度由發卡行決定。",
      "links": [
       414,
-      415
+      415,
+      979
      ]
     }
    ]
@@ -36265,13 +42796,26 @@ const loungeGuide = {
    "stations": [
     {
      "code": "KUL",
-     "area": "",
-     "name": "Travel Club Lounge",
+     "area": "T2 國際線出境後 2 樓，P/Q 登機區 Sector 6，Sama Sama 飯店旁",
+     "name": "Travel Club Lounge · P/Q 區",
      "kind": "合約",
-     "access": "2026 年 12 月 1 日起，D7 Premium Flatbed 票可在吉隆坡或墨爾本出發當日使用指定館 3 小時。ZoneUp 升等不適用。",
-     "guest": "每張合格登機證限本人入場 1 次。",
+     "access": "D7 Premium Flatbed 出發當日限 3 小時，ZoneUp 及機場櫃檯升等不適用；備妥登機證及貴賓室確認電郵。",
+     "guest": "每張合格登機證本人 1 次；同行者另購，兒童依館規。",
      "links": [
-      416
+      416,
+      980
+     ]
+    },
+    {
+     "code": "KUL",
+     "area": "T2 國際線出境後，L8 登機門旁",
+     "name": "Travel Club Lounge · L 區",
+     "kind": "合約",
+     "access": "D7 Premium Flatbed 出發當日限 3 小時，ZoneUp 及機場櫃檯升等不適用；備妥登機證及貴賓室確認電郵。",
+     "guest": "每張合格登機證本人 1 次；同行者另購，兒童依館規。",
+     "links": [
+      416,
+      980
      ]
     },
     {
@@ -36279,13 +42823,14 @@ const loungeGuide = {
      "area": "T2 出境後，從 8 號登機門對面搭電梯到 1 樓",
      "name": "Aspire Lounge · The House by Aspire",
      "kind": "合約",
-     "access": "2026 年 12 月 1 日起，D7 Premium Flatbed 票可在吉隆坡或墨爾本出發當日使用指定館 3 小時。ZoneUp 升等不適用。",
-     "guest": "每張合格登機證限本人入場 1 次。",
+     "access": "D7 Premium Flatbed 出發當日限 3 小時，ZoneUp 及機場櫃檯升等不適用；備妥登機證及貴賓室確認電郵。",
+     "guest": "每張合格登機證本人 1 次；同行者另購，兒童依館規。",
      "links": [
       416,
       820,
       592,
-      821
+      821,
+      980
      ]
     }
    ]
@@ -36562,6 +43107,30 @@ const loungeGuide = {
      ]
     },
     {
+     "code": "ICN",
+     "area": "T1 · 國際出境區，實際指定入口依報到通知",
+     "name": "OZ Business Lounge",
+     "kind": "合約",
+     "access": "搭汶萊皇家航空出發，商務艙或 Royal Skies 金卡可用航司指定館；銀卡免費僅汶萊。",
+     "guest": "Royal Skies 金卡可帶 1 位同行者；其他以當班邀請為準。",
+     "links": [
+      938,
+      939
+     ]
+    },
+    {
+     "code": "PVG",
+     "area": "國際出境區，依報到時指定入口前往",
+     "name": "Business Class Lounge",
+     "kind": "合約",
+     "access": "搭汶萊皇家航空出發，商務艙或 Royal Skies 金卡可用航司指定館；銀卡免費僅汶萊。",
+     "guest": "Royal Skies 金卡可帶 1 位同行者；其他以當班邀請為準。",
+     "links": [
+      938,
+      939
+     ]
+    },
+    {
      "code": "MNL",
      "area": "T3 · 馬尼拉國際線，依報到時指定入口前往",
      "name": "PAGSS Lounge",
@@ -36597,7 +43166,8 @@ const loungeGuide = {
      "links": [
       419,
       420
-     ]
+     ],
+     "note": "官網預購成人 950 TWD（未稅），現場價格另計。合格含貴賓室的票種無須另購。 未滿2歲免費，其餘兒童同成人。"
     },
     {
      "code": "PQC",
@@ -36609,7 +43179,8 @@ const loungeGuide = {
      "links": [
       419,
       420
-     ]
+     ],
+     "note": "官網預購成人 750,000 VND（未稅），現場價格另計。合格含貴賓室的票種無須另購。"
     },
     {
      "code": "HAN",
@@ -36621,7 +43192,8 @@ const loungeGuide = {
      "links": [
       419,
       420
-     ]
+     ],
+     "note": "官網預購成人 770,000 VND（未稅），現場價格另計。合格含貴賓室的票種無須另購。"
     },
     {
      "code": "SGN",
@@ -36633,7 +43205,8 @@ const loungeGuide = {
      "links": [
       419,
       420
-     ]
+     ],
+     "note": "官網預購成人 800,000 VND（未稅），現場價格另計。合格含貴賓室的票種無須另購。"
     },
     {
      "code": "ICN",
@@ -36645,7 +43218,8 @@ const loungeGuide = {
      "links": [
       419,
       420
-     ]
+     ],
+     "note": "官網預購成人 65,000 KRW（未稅），現場價格另計。合格含貴賓室的票種無須另購。 未滿2歲免費，其餘兒童同成人。"
     },
     {
      "code": "HKG",
@@ -36657,7 +43231,8 @@ const loungeGuide = {
      "links": [
       419,
       420
-     ]
+     ],
+     "note": "官網預購成人 480 HKD（未稅），現場價格另計。合格含貴賓室的票種無須另購。 未滿2歲免費，其餘兒童同成人。"
     },
     {
      "code": "SIN",
@@ -36669,7 +43244,8 @@ const loungeGuide = {
      "links": [
       419,
       420
-     ]
+     ],
+     "note": "官網預購成人 60 SGD（未稅），現場價格另計。合格含貴賓室的票種無須另購。 未滿2歲免費，其餘兒童同成人。"
     },
     {
      "code": "BKK",
@@ -36681,7 +43257,8 @@ const loungeGuide = {
      "links": [
       419,
       420
-     ]
+     ],
+     "note": "官網預購成人 1,000 THB（未稅），現場價格另計。合格含貴賓室的票種無須另購。 未滿2歲免費，其餘兒童同成人。"
     },
     {
      "code": "TFU",
@@ -36693,7 +43270,8 @@ const loungeGuide = {
      "links": [
       419,
       420
-     ]
+     ],
+     "note": "官網預購成人 500 CNY（未稅），現場價格另計。合格含貴賓室的票種無須另購。 未滿2歲免費，其餘兒童同成人。"
     },
     {
      "code": "KUL",
@@ -36705,7 +43283,8 @@ const loungeGuide = {
      "links": [
       419,
       420
-     ]
+     ],
+     "note": "官網預購成人 200 MYR（未稅），現場價格另計。合格含貴賓室的票種無須另購。 未滿2歲免費，其餘兒童同成人。"
     },
     {
      "code": "PVG",
@@ -36717,7 +43296,8 @@ const loungeGuide = {
      "links": [
       419,
       420
-     ]
+     ],
+     "note": "官網預購成人 240 CNY（未稅），現場價格另計。合格含貴賓室的票種無須另購。 未滿2歲免費，其餘兒童同成人。"
     },
     {
      "code": "AMD",
@@ -36729,7 +43309,116 @@ const loungeGuide = {
      "links": [
       419,
       420
-     ]
+     ],
+     "note": "官網預購成人 2,700 INR（未稅），現場價格另計。合格含貴賓室的票種無須另購。 未滿2歲免費，其餘兒童同成人。"
+    },
+    {
+     "code": "PQC",
+     "name": "Sun Executive Lounge（國內線）",
+     "area": "國內線出發區",
+     "kind": "付費",
+     "access": "國內線可向航空官方預購，合格含貴賓室票種依票價。",
+     "guest": "按人及票種。",
+     "links": [
+      420
+     ],
+     "note": "成人 750,000 VND（未稅）；未滿2歲免費，2至未滿6歲每成人1位免費，第二位起半價，6至未滿12歲半價。"
+    },
+    {
+     "code": "SGN",
+     "name": "SH Premium Lounge Tan Son Nhat · T3（國內線）",
+     "area": "國內線出發區",
+     "kind": "付費",
+     "access": "國內線可向航空官方預購，合格含貴賓室票種依票價。",
+     "guest": "按人及票種。",
+     "links": [
+      420
+     ],
+     "note": "成人 430,000 VND（未稅）；每成人2名未滿5歲免費，第3位半價。"
+    },
+    {
+     "code": "DAD",
+     "name": "SH Premium Lounge Danang（國內線）",
+     "area": "國內線出發區",
+     "kind": "付費",
+     "access": "國內線可向航空官方預購，合格含貴賓室票種依票價。",
+     "guest": "按人及票種。",
+     "links": [
+      420
+     ],
+     "note": "成人 400,000 VND（未稅）；每成人1名未滿2歲免費，第2位起400,000 VND。"
+    },
+    {
+     "code": "CXR",
+     "name": "SH Premium Lounge Cam Ranh（國內線）",
+     "area": "國內線出發區",
+     "kind": "付費",
+     "access": "國內線可向航空官方預購，合格含貴賓室票種依票價。",
+     "guest": "按人及票種。",
+     "links": [
+      420
+     ],
+     "note": "成人 380,000 VND（未稅）；每成人2名未滿5歲免費，第3位半價。"
+    },
+    {
+     "code": "HAN",
+     "name": "Sun Executive Lounge（國內線）",
+     "area": "國內線出發區",
+     "kind": "付費",
+     "access": "國內線可向航空官方預購，合格含貴賓室票種依票價。",
+     "guest": "按人及票種。",
+     "links": [
+      420
+     ],
+     "note": "成人 750,000 VND（未稅）；每成人1名未滿5歲免費，第2位起或5至未滿12歲半價。"
+    },
+    {
+     "code": "VDO",
+     "name": "Domestic VIP / CIP Lounge Van Don（國內線）",
+     "area": "國內線出發區",
+     "kind": "付費",
+     "access": "國內線可向航空官方預購，合格含貴賓室票種依票價。",
+     "guest": "按人及票種。",
+     "links": [
+      420
+     ],
+     "note": "成人 230,000 VND（未稅）；每成人最多2名未滿5歲免費。"
+    },
+    {
+     "code": "HPH",
+     "name": "SH Premium Lounge Cat Bi（國內線）",
+     "area": "國內線出發區",
+     "kind": "付費",
+     "access": "國內線可向航空官方預購，合格含貴賓室票種依票價。",
+     "guest": "按人及票種。",
+     "links": [
+      420
+     ],
+     "note": "成人 360,000 VND（未稅）；每成人最多2名未滿5歲免費，第3位起及5至未滿12歲半價。"
+    },
+    {
+     "code": "VDH",
+     "name": "SH Premium Lounge Dong Hoi（國內線）",
+     "area": "國內線出發區",
+     "kind": "付費",
+     "access": "國內線可向航空官方預購，合格含貴賓室票種依票價。",
+     "guest": "按人及票種。",
+     "links": [
+      420
+     ],
+     "note": "成人 360,000 VND（未稅）；每成人最多2名未滿5歲免費，第3位起及5至未滿12歲半價。"
+    },
+    {
+     "code": "NRT",
+     "name": "Aspire Executive Lounge",
+     "area": "國際線出發區",
+     "kind": "付費",
+     "access": "合格Sun PhuQuoc航空票種或預購指定館。",
+     "guest": "未滿2歲免費，其他兒童同成人。",
+     "links": [
+      420
+     ],
+     "note": "成人 6,200 JPY（未稅）；現場另計。"
     }
    ]
   },
@@ -36746,7 +43435,8 @@ const loungeGuide = {
      "links": [
       421,
       422
-     ]
+     ],
+     "note": "合作服務商空港易行，起飛當日有效，依預約簡訊入場；貴賓室不可單獨退訂，只能與機票一同退款。官方名錄另有 30 多座城市，實際館名以訂位選項為準。"
     }
    ]
   },
@@ -36759,56 +43449,89 @@ const loungeGuide = {
      "name": "The Shanyraq",
      "kind": "自營",
      "access": "商務艙、Nomad Club 鑽石及金卡可使用指定 Shanyraq 貴賓室。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "guest": "鑽石卡會員可攜 1 人，金卡依資格。",
      "links": [
       423,
-      424
+      424,
+      1030,
+      1031
      ]
+    },
+    {
+     "code": "NQZ",
+     "area": "依 Air Astana 當日航班及指定館指引",
+     "name": "The Shanyraq",
+     "kind": "自營",
+     "access": "商務艙、Nomad Club 鑽石及金卡可使用指定 Shanyraq 貴賓室。",
+     "guest": "鑽石卡會員可攜 1 人，金卡依資格。",
+     "links": [
+      423,
+      424,
+      1030,
+      1031
+     ],
+     "note": "2024 年 7 月整修後重新開放。"
     }
    ]
   },
   "DD": {
-   "guide": 425,
-   "stations": [
-    {
-     "code": "DMK",
-     "area": "廊曼機場",
-     "name": "Nok Air Lounge",
-     "kind": "自營",
-     "access": "Nok Max 登機證持有人及符合資格的 Nok Fan Club 會員可用。Nok Smile 會員每年 1 次，請核對會員紀錄。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
-     "links": [
-      425
-     ]
-    }
-   ]
+    "guide": 425,
+    "stations": [
+      {
+        "code": "DMK",
+        "area": "國內線 T2（41–46 與 50–56 登機門之間）",
+        "name": "Nok Air Lounge",
+        "kind": "自營",
+        "access": "廊曼 T2 國內線 Nok Air Lounge（41–46 與 50–56 登機門之間），04:00–21:00，登機時間前3小時內可用。Nok Max 限國內線；Nok Smile 每年1次、Nok Smile Plus 不限次數，出示合資格憑證。非 Nok Air 旅客可付 THB700，酒精飲料另計；酒精飲品限滿20歲。",
+        "guest": "會員資格限符合條件本人；其他旅客依館方付費規定。",
+        "links": [
+          425
+        ]
+      }
+    ]
   },
   "EI": {
    "guide": 426,
    "stations": [
     {
      "code": "DUB",
-     "area": "都柏林",
+     "area": "都柏林；官網購券時段05:15–21:00",
      "name": "Aer Lingus Lounge",
      "kind": "自營",
      "access": "AerClub 銀卡、白金卡及 Concierge 會員須出示有效電子會員卡並符合航班及館別條件。",
      "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
+      426,
+      427,
       426,
       427
      ]
     },
     {
      "code": "LHR",
-     "area": "倫敦希斯洛",
+     "area": "希斯洛 T2",
      "name": "Aer Lingus Lounge",
      "kind": "自營",
      "access": "AerClub 銀卡、白金卡及 Concierge 會員須出示有效電子會員卡並符合航班及館別條件。",
      "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       426,
-      427
+      427,
+      426
      ]
+    },
+    {
+     "code": "JFK",
+     "name": "Aer Lingus Lounge",
+     "area": "T6 · 安檢後約2分鐘",
+     "kind": "自營",
+     "access": "合格愛爾蘭航空商務艙及具此館資格的AerClub會員。",
+     "guest": "會員陪同者依等級及登機證。",
+     "links": [
+      1147,
+      426
+     ],
+     "note": "2026/12/3起由T5移至T6，舊航廈不再適用。"
     }
    ]
   },
@@ -36817,15 +43540,20 @@ const loungeGuide = {
    "stations": [
     {
      "code": "KEF",
-     "area": "凱夫拉維克",
+     "area": "申根區，2 樓往 D 區邊境查驗處旁樓梯上樓 · 通常 05:00–17:00（GMT）",
      "name": "Icelandair Saga Lounge",
      "kind": "自營",
-     "access": "Saga Premium 旅客在 KEF 仍有入場資格。2025 年 4 月起部分外站禮遇調整，不可將此規則套用全部外站。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "Saga Premium／Flex 旅客及 Saga Silver／Gold 符合資格可入場。",
+     "guest": "Silver／Gold 免費 1 位；額外 1 位可付費，Gold 子女未滿 18 歲另依家庭規則。",
      "links": [
       428,
-      429
-     ]
+      429,
+      1034,
+      1035,
+      1036,
+      1037
+     ],
+     "note": "2025/4/1 後訂購 Saga Premium 普通票僅含 KEF 館；北美旅行業通路過渡期至 2025/5/1。Saga Premium Flex 與會籍外站依指定館，非所有機場均有。"
     }
    ]
   },
@@ -36834,14 +43562,15 @@ const loungeGuide = {
    "stations": [
     {
      "code": "FRA",
-     "area": "第一航廈",
-     "name": "Lufthansa Lounge",
+     "area": "T1 A 區出境查驗前安檢後",
+     "name": "Lufthansa Business Lounge A",
      "kind": "夥伴",
      "access": "商務艙可在指定機場使用合作館。法蘭克福列有漢莎航空館及 Luxx Lounge，請核對航班當日開放區域。",
      "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       430,
-      431
+      431,
+      1058
      ]
     },
     {
@@ -36853,6 +43582,447 @@ const loungeGuide = {
      "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       430,
+      431,
+      1058
+     ]
+    },
+    {
+     "code": "FRA",
+     "name": "Lufthansa Business Lounge West",
+     "area": "T1 B 區出境後安檢後，近 B24–28 門",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "FRA",
+     "name": "Lufthansa Business Lounge C",
+     "area": "T1 C 區出境後安檢後，僅 C14–17 門出發",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "HRG",
+     "name": "Pearl Lounge",
+     "area": "T1 證照查驗後",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "CAI",
+     "name": "Plaza Premium Lounge",
+     "area": "T3 E 門區",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "ANU",
+     "name": "Club 1761",
+     "area": "主航廈 2 樓，餐廳入口左側",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "EVN",
+     "name": "Business Lounge",
+     "area": "T2 4 樓",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "BGI",
+     "name": "Airlines Executive Lounge",
+     "area": "出發區 1 樓，12–13 號門之間樓梯／電梯",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "BER",
+     "name": "Tempelhof Lounge",
+     "area": "A20 門，E1 層",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "DUS",
+     "name": "Open Sky Lounge",
+     "area": "C 指廊",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "DUS",
+     "name": "Hugo Junkers Lounge",
+     "area": "B 指廊",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "SPU",
+     "name": "Split Airport Business Lounge",
+     "area": "主航廈安檢後，近 3 門",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "BKK",
+     "name": "The Coral Finest Business Class Lounge",
+     "area": "國際出發區 D1 指廊 3 樓",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "PDX",
+     "name": "United Club Lounge",
+     "area": "安檢後 E1 門附近",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "SEA",
+     "name": "Port of SEA Club International Lounge",
+     "area": "南衛星廳 S9–S10 之間",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "SEZ",
+     "name": "Air Seychelles Premium Lounge",
+     "area": "出發航廈 1 樓",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1058
+     ]
+    },
+    {
+     "code": "FRA",
+     "name": "Lufthansa Business Lounge East",
+     "area": "T1 B 區出境後，近 B44–48 門",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "HAM",
+     "name": "Airport Lounge",
+     "area": "Airport Plaza，T1 與 T2 之間",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "CGN",
+     "name": "The Lounge Cologne-Bonn Airport",
+     "area": "C 門區",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "LEJ",
+     "name": "The Lounge Leipzig/Halle",
+     "area": "Terminal B 上層，Caffe Marche 旁，安檢後",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "MUC",
+     "name": "Airport Lounge Europe",
+     "area": "T1 D 區 5 樓",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "MUC",
+     "name": "Airport Lounge World",
+     "area": "T1 A 區 4 樓",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "FMO",
+     "name": "The Lounge Münster/Osnabrück",
+     "area": "安檢後 C13 登機門對面",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "NUE",
+     "name": "Dürer Lounge",
+     "area": "地面層免稅店旁",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "STR",
+     "name": "Sylt Lounge",
+     "area": "出發區",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "VIE",
+     "name": "Vienna Airport Lounge",
+     "area": "T2 安檢後、證照查驗前 2 樓",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "FAO",
+     "name": "CIP Lounge",
+     "area": "安檢後，依申根／非申根區選擇動線",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "FNC",
+     "name": "ANA Airport Lounge",
+     "area": "安檢後 3 樓",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "BSL",
+     "name": "Sky View Lounge Basel",
+     "area": "安檢後依 32–42 門指標",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "ZRH",
+     "name": "Marhaba Lounge",
+     "area": "T1 安檢後",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "FUE",
+     "name": "Aena Jable Lounge",
+     "area": "登機區 1 樓",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "IBZ",
+     "name": "Aena Cap des Falcó Lounge",
+     "area": "登機區 1 樓",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "ACE",
+     "name": "Aena Gacimeta Lounge",
+     "area": "1、2 號登機門對面",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "LPA",
+     "name": "Aena Galdós Lounge",
+     "area": "出發區 2 樓 C 區",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "TFS",
+     "name": "Aena Montana Roja Lounge",
+     "area": "出發區 1 樓",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "CPT",
+     "name": "Bidvest Premier Lounge",
+     "area": "國際線證照查驗後 3 樓左側",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "JNB",
+     "name": "Bidvest Premier Lounge",
+     "area": "T A 國際線安檢後",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "ZNZ",
+     "name": "Mahaba Lounge",
+     "area": "T3 1 樓，1、2 號登機門附近",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "BKK",
+     "name": "The Coral Finest Business Class Lounge · C 指廊",
+     "area": "國際線 C 指廊 3 樓",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "HKT",
+     "name": "The Coral Executive Lounge",
+     "area": "國際線出境區 4 樓",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      431
+     ]
+    },
+    {
+     "code": "CUN",
+     "name": "MERA VIP Lounge",
+     "area": "安檢後 53 號登機門對面下樓",
+     "kind": "合約",
+     "access": "Condor 自營當日出發商務艙，依登機證與指定出發區。共掛承運他航與抵達不含。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
       431
      ]
     }
@@ -36863,14 +44033,16 @@ const loungeGuide = {
    "stations": [
     {
      "code": "BAH",
-     "area": "巴林國際機場 · Falcon Gold Lounge 整修期間改用 The Pearl Lounge",
+     "area": "巴林國際線出境大廳西側 · 免稅店後 · Falcon Gold Lounge 整修期間替代館",
      "name": "The Pearl Lounge（整修期間替代館）",
      "kind": "合約",
      "access": "限海灣航空實際執飛的合格航班。由其他航空公司執飛的共掛航班不含此項免費入場。",
      "guest": "依下列資格",
      "links": [
       432,
-      433
+      433,
+      1019,
+      1020
      ],
      "rules": [
       [
@@ -36894,7 +44066,7 @@ const loungeGuide = {
     },
     {
      "code": "DXB",
-     "area": "T1 · 免稅店上層",
+     "area": "T1 · 免稅店上層 · 05:00–24:00",
      "name": "Falcon Gold Lounge",
      "kind": "自營",
      "access": "限海灣航空實際執飛的合格航班。由其他航空公司執飛的共掛航班不含此項免費入場。",
@@ -36925,76 +44097,133 @@ const loungeGuide = {
     },
     {
      "code": "LHR",
-     "area": "倫敦希斯洛",
+     "area": "倫敦希斯洛 T4 · 06:00–22:00",
      "name": "Falcon Gold Lounge",
      "kind": "自營",
-     "access": "海灣航空列有 Falcon Gold Lounge，請依票種、會籍及當日邀請確認資格。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "限海灣航空實際執飛的合格航班。由其他航空公司執飛的共掛航班不含此項免費入場。",
+     "guest": "依下列資格",
      "links": [
       432,
       433
-     ]
+     ],
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "可免費帶 1 人"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "可免費帶 2 人"
+      ]
+     ],
+     "note": "一般在起飛前 3–4 小時開放入場，請依當班通知。"
     }
    ]
   },
   "KU": {
-   "guide": 434,
-   "stations": [
-    {
-     "code": "KWI",
-     "area": "第四航廈",
-     "name": "Bayan Lounge",
-     "kind": "自營",
-     "access": "持頭等或商務艙票的旅客可使用科威特機場 Bayan Lounge。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
-     "links": [
-      434
-     ]
-    }
-   ]
+    "guide": 434,
+    "stations": [
+      {
+        "code": "KWI",
+        "area": "第四航廈",
+        "name": "Bayan Lounge",
+        "kind": "自營",
+        "access": "持頭等或商務艙票的旅客可使用科威特機場 Bayan Lounge。",
+        "guest": "艙等入場限本人；另具會籍按指定館別及會員條款。",
+        "links": [
+          434
+        ]
+      },
+      {
+        "code": "KWI",
+        "area": "T4 · 依當班邀請及館方指引",
+        "name": "Elite Lounge",
+        "kind": "自營",
+        "access": "Royal／頭等；Oasis Platinum 或 Gold 搭商務艙",
+        "guest": "Platinum 2名、Gold 1名（須搭 KU 航班）",
+        "links": [
+          984,
+          434
+        ]
+      },
+      {
+        "code": "KWI",
+        "area": "T4 · 依當班邀請及館方指引",
+        "name": "Oasis Lounge",
+        "kind": "自營",
+        "access": "Oasis Gold 搭經濟艙",
+        "guest": "1名搭 KU 航班",
+        "links": [
+          984,
+          434
+        ]
+      },
+      {
+        "code": "KWI",
+        "area": "T4 · 依當班邀請及館方指引",
+        "name": "Al Mubarakiya Lounge",
+        "kind": "自營",
+        "access": "Oasis Silver 且搭 KU 航班",
+        "guest": "本人",
+        "links": [
+          984,
+          434
+        ]
+      }
+    ]
   },
   "FZ": {
-   "guide": 435,
-   "stations": [
-    {
-     "code": "DXB",
-     "area": "第二航廈",
-     "name": "flydubai Business Class Lounge",
-     "kind": "自營",
-     "access": "搭乘 flydubai 從杜拜第二航廈出發的商務艙、Emirates Skywards 白金與金卡會員可入場。經濟艙金卡旅客仍需回指定登機門。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
-     "links": [
-      435
-     ]
-    }
-   ]
+    "guide": 435,
+    "stations": [
+      {
+        "code": "DXB",
+        "area": "第二航廈",
+        "name": "flydubai Business Class Lounge",
+        "kind": "自營",
+        "access": "24小時；flydubai 商務艙、Skywards 金／白金可進館。合資格經濟艙可於線上報到開放後或現場加購4小時，經濟艙金卡須自行至指定登機門；信用卡及其他會籍不適用。",
+        "guest": "無免費攜伴；付費成人所帶未滿2歲嬰兒免費，2歲以上另購。",
+        "links": [
+          435
+        ]
+      }
+    ]
   },
   "B6": {
-   "guide": 436,
-   "stations": [
-    {
-     "code": "JFK",
-     "area": "第五航廈，526 號登機門對面",
-     "name": "BlueHouse",
-     "kind": "自營",
-     "access": "Mosaic 4、JetBlue Premier 持卡人及符合條件的 Mint／Mint Flex 旅客可入場。Main Base 與 EvenMore Base 不適用。",
-     "guest": "Mosaic 4 或 Premier 持卡人可免費帶 1 位，其他身分依方案。",
-     "links": [
-      436
-     ]
-    },
-    {
-     "code": "BOS",
-     "area": "C 航廈",
-     "name": "BlueHouse",
-     "kind": "自營",
-     "access": "Mosaic 4、JetBlue Premier 持卡人及符合條件的 Mint／Mint Flex 旅客可入場。Main Base 與 EvenMore Base 不適用。",
-     "guest": "Mosaic 4 或 Premier 持卡人可免費帶 1 位，其他身分依方案。",
-     "links": [
-      436
-     ]
-    }
-   ]
+    "guide": 436,
+    "stations": [
+      {
+        "code": "JFK",
+        "area": "T5 · 526號登機門對面 · 05:00–22:00",
+        "name": "BlueHouse",
+        "kind": "自營",
+        "access": "JFK T5／BOS C BlueHouse：Mint／Mint Flex 票價免費；Mint Base、BlueFirst 需另具 Mosaic 4、Premier 主／附卡、或符合購買通行證資格。Main Base、EvenMore Base 全部不適用；限 B6 實際執飛當日登機證、照片證件，非共掛或聯運。起飛前3小時或同日 B6 轉機可入場，不含單純抵達。Mosaic 1–3、Plus／Business 卡可購單次券（Mosaic 3 USD59，其餘 USD79），數位購買有效365日；符合條件同日兩館轉機可重複使用。",
+        "guest": "Mosaic 4／Premier 主附卡各1位免費，其餘 USD39；Mint／Mint Flex 本人免費、同行 USD39。未滿2歲嬰兒不占名額且免費。同行須持當日合格 B6 航班登機證，與邀請人同入場及停留，可不同航班／訂位。",
+        "links": [
+          436,
+          981
+        ]
+      },
+      {
+        "code": "BOS",
+        "area": "C航廈 · C25號登機門對面 · 05:00–22:00",
+        "name": "BlueHouse",
+        "kind": "自營",
+        "access": "JFK T5／BOS C BlueHouse：Mint／Mint Flex 票價免費；Mint Base、BlueFirst 需另具 Mosaic 4、Premier 主／附卡、或符合購買通行證資格。Main Base、EvenMore Base 全部不適用；限 B6 實際執飛當日登機證、照片證件，非共掛或聯運。起飛前3小時或同日 B6 轉機可入場，不含單純抵達。Mosaic 1–3、Plus／Business 卡可購單次券（Mosaic 3 USD59，其餘 USD79），數位購買有效365日；符合條件同日兩館轉機可重複使用。",
+        "guest": "Mosaic 4／Premier 主附卡各1位免費，其餘 USD39；Mint／Mint Flex 本人免費、同行 USD39。未滿2歲嬰兒不占名額且免費。同行須持當日合格 B6 航班登機證，與邀請人同入場及停留，可不同航班／訂位。",
+        "links": [
+          436,
+          981
+        ]
+      }
+    ]
   },
   "WS": {
    "guide": 437,
@@ -37010,7 +44239,8 @@ const loungeGuide = {
       437,
       657,
       658,
-      659
+      659,
+      1057
      ],
      "rules": [
       [
@@ -37030,332 +44260,740 @@ const loungeGuide = {
        "當日國際行程須包含卡加利"
       ]
      ],
-     "note": "未滿 18 歲須有成人陪同。"
+     "note": "未滿 18 歲須有成人陪同。 起飛前 24 小時內購買或機場櫃台升等商務不含免費入場；各方案須按當日資格。"
+    },
+    {
+     "code": "YEG",
+     "name": "Plaza Premium Lounge · 國內線",
+     "area": "國內出發區",
+     "kind": "合約",
+     "access": "持 WS 班號登機證；合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格。起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1057
+     ],
+     "note": "持 WS 登機證散客現場價八折；不適用前往美國或夏威夷。"
+    },
+    {
+     "code": "YEG",
+     "name": "Plaza Premium Lounge · 美國線",
+     "area": "美國出發區",
+     "kind": "合約",
+     "access": "持 WS 班號登機證；合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格。起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1057
+     ],
+     "note": "美國本土／夏威夷航班適用，現場價八折。"
+    },
+    {
+     "code": "YOW",
+     "name": "Aspire Salon Lounge",
+     "area": "18 號登機門，國內與國際出發區",
+     "kind": "合約",
+     "access": "持 WS 班號登機證；合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格。起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1057
+     ],
+     "note": "持 WS 登機證現場九折；不適用美國本土／夏威夷。"
+    },
+    {
+     "code": "YYZ",
+     "name": "Plaza Premium Lounge",
+     "area": "T3 國內出發區",
+     "kind": "合約",
+     "access": "持 WS 班號登機證；合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格。起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1057
+     ],
+     "note": "WS 登機證現場八折。"
+    },
+    {
+     "code": "YVR",
+     "name": "Plaza Premium Lounge · Pier B",
+     "area": "國內出發區 B 指廊",
+     "kind": "合約",
+     "access": "持 WS 班號登機證；合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格。起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1057
+     ],
+     "note": "持 WS 登機證現場八折，不適用美國本土／夏威夷。"
+    },
+    {
+     "code": "YVR",
+     "name": "Plaza Premium Lounge · Pier C",
+     "area": "國內出發區 C 指廊",
+     "kind": "合約",
+     "access": "持 WS 班號登機證；合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格。起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1057
+     ],
+     "note": "持 WS 登機證現場八折，不適用美國本土／夏威夷。"
+    },
+    {
+     "code": "YWG",
+     "name": "Plaza Premium Lounge",
+     "area": "國內出發區",
+     "kind": "合約",
+     "access": "持 WS 班號登機證；合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格。起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1057
+     ],
+     "note": "持 WS 登機證現場八折，不適用美國本土／夏威夷。"
+    },
+    {
+     "code": "CUN",
+     "name": "MERA Business Lounge · 國際線",
+     "area": "T4 國際出發區",
+     "kind": "合約",
+     "access": "持 WS 班號登機證；合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格。起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1057
+     ]
+    },
+    {
+     "code": "CUN",
+     "name": "MERA Business Lounge · 國內線",
+     "area": "T4 安檢後往 67A–68 門，下至地面層",
+     "kind": "合約",
+     "access": "持 WS 班號登機證；合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格。起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1057
+     ]
+    },
+    {
+     "code": "ICN",
+     "name": "Korean Air Lounge",
+     "area": "T1",
+     "kind": "合約",
+     "access": "持 WS 班號登機證；合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格。起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1057
+     ],
+     "note": "Silver／Teal 需有效券；合格商務艙及 Platinum／Gold 免費。"
+    },
+    {
+     "code": "NRT",
+     "name": "United Club",
+     "area": "T1 中央大樓",
+     "kind": "合約",
+     "access": "官方權益表 Platinum／Gold 免費、使用券不適用；持 WS 登機證亦可付費。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1057,
+      1060
+     ],
+     "note": "現場 USD 59 起／人。"
+    },
+    {
+     "code": "MBJ",
+     "name": "Club MoBay",
+     "area": "國際出發區",
+     "kind": "付費",
+     "access": "持 WS 登機證可付費入場。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1057
+     ],
+     "note": "USD 30 起／人。"
+    },
+    {
+     "code": "YYC",
+     "name": "Aspire Lounge Transborder",
+     "area": "美國出發 E 指廊",
+     "kind": "合約",
+     "access": "持 WS 班號登機證，合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格；起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ],
+     "note": "赴美本土及夏威夷適用，持 WS 登機證現場九折。"
+    },
+    {
+     "code": "YYC",
+     "name": "Aspire Lounge International",
+     "area": "國際 D 指廊",
+     "kind": "合約",
+     "access": "持 WS 班號登機證，合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格；起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ],
+     "note": "限非加拿大／美國國際線，持 WS 登機證現場九折。"
+    },
+    {
+     "code": "YYC",
+     "name": "Aspire AMEX Lounge Domestic",
+     "area": "國內 A 指廊",
+     "kind": "合約",
+     "access": "持 WS 班號登機證，合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格；起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ],
+     "note": "限國內與國際線，不適用美國線。"
+    },
+    {
+     "code": "YUL",
+     "name": "Air France Lounge operated by Plaza Premium Group",
+     "area": "國際區 57 門",
+     "kind": "合約",
+     "access": "持 WS 班號登機證，合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格；起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ],
+     "note": "限非加拿大／美國國際線，持 WS 登機證現場八折。"
+    },
+    {
+     "code": "YUL",
+     "name": "Aspire AMEX Lounge Domestic",
+     "area": "國內出發區",
+     "kind": "合約",
+     "access": "持 WS 班號登機證，合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格；起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ],
+     "note": "國內線，持 WS 登機證現場九折。"
+    },
+    {
+     "code": "YYZ",
+     "name": "Plaza Premium Lounge · 美國線",
+     "area": "T3 美國線出發區",
+     "kind": "合約",
+     "access": "持 WS 班號登機證，合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格；起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ],
+     "note": "美國本土／夏威夷航班適用，持 WS 登機證現場八折。"
+    },
+    {
+     "code": "YYZ",
+     "name": "Plaza Premium Lounge · 國際線",
+     "area": "T3 國際出發區",
+     "kind": "合約",
+     "access": "持 WS 班號登機證，合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格；起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ],
+     "note": "非加拿大／美國國際線，持 WS 登機證現場八折。"
+    },
+    {
+     "code": "MEX",
+     "name": "The Grand Lounge Elite",
+     "area": "T1",
+     "kind": "合約",
+     "access": "持 WS 班號登機證，合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格；起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ]
+    },
+    {
+     "code": "AMS",
+     "name": "Aspire Lounge 41",
+     "area": "非申根出發區",
+     "kind": "合約",
+     "access": "商務艙、Platinum／Gold 免費；貴賓室券不適用。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ]
+    },
+    {
+     "code": "CDG",
+     "name": "Salon Paris T2C",
+     "area": "T2C，C83 門附近",
+     "kind": "合約",
+     "access": "商務艙、Platinum／Gold 免費；不得攜家屬或同行者。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ]
+    },
+    {
+     "code": "DUB",
+     "name": "Phoenix Lounge",
+     "area": "T1",
+     "kind": "合約",
+     "access": "商務艙、Platinum；Gold 各官方欄位不同，先確認。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ],
+     "note": "不可攜家屬或同行者，使用券不適用。"
+    },
+    {
+     "code": "EDI",
+     "name": "Aspire Lounge",
+     "area": "16 門",
+     "kind": "合約",
+     "access": "持 WS 班號登機證，合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格；起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ]
+    },
+    {
+     "code": "LGW",
+     "name": "No1 Lounge",
+     "area": "北航廈",
+     "kind": "合約",
+     "access": "持 WS 班號登機證，合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格；起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ],
+     "note": "WestJet 登機證現場 £30 起。"
+    },
+    {
+     "code": "LGW",
+     "name": "Clubrooms",
+     "area": "北航廈",
+     "kind": "合約",
+     "access": "限 Platinum 與商務艙。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ],
+     "note": "未滿 12 歲不能入場。"
+    },
+    {
+     "code": "LHR",
+     "name": "Plaza Premium Lounge",
+     "area": "T4",
+     "kind": "合約",
+     "access": "商務艙與 Platinum／Gold 免費；使用券不適用。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ],
+     "note": "持 WS 登機證現場 £32 起。"
+    },
+    {
+     "code": "FCO",
+     "name": "Plaza Premium Lounge",
+     "area": "T3 申根出發區",
+     "kind": "合約",
+     "access": "持 WS 班號登機證，合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格；起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ],
+     "note": "持 WS 登機證現場 €35 起；私人會議室另收費。"
+    },
+    {
+     "code": "BCN",
+     "name": "Canudas VIP Lounge",
+     "area": "T2",
+     "kind": "合約",
+     "access": "持 WS 班號登機證，合格商務艙、WestJet Gold／Platinum 或貴賓室券，依當站資格；起飛前 3 小時。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1060
+     ]
     }
    ]
   },
   "LA": {
-   "guide": 438,
-   "stations": [
-    {
-     "code": "SCL",
-     "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 標準時間 05:00–00:00，日光節約時間 05:00–翌日 01:00",
-     "name": "LATAM Signature Lounge",
-     "kind": "自營",
-     "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
-     "guest": "依下列資格",
-     "links": [
-      439,
-      438
-     ],
-     "rules": [
-      [
-       "LATAM Premium Business",
-       "限本人"
-      ],
-      [
-       "LATAM Pass Black Signature",
-       "可帶 1 位同行者及符合規定的直系家人"
-      ],
-      [
-       "LATAM Pass Black",
-       "可帶 1 位"
-      ]
-     ],
-     "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
-    },
-    {
-     "code": "SCL",
-     "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 24 小時",
-     "name": "LATAM Premium Lounge",
-     "kind": "自營",
-     "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
-     "guest": "依下列資格",
-     "links": [
-      439,
-      438
-     ],
-     "rules": [
-      [
-       "LATAM Premium Economy",
-       "限本人"
-      ],
-      [
-       "LATAM Pass Platinum",
-       "可帶 1 位"
-      ]
-     ],
-     "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
-    },
-    {
-     "code": "LIM",
-     "area": "國際線 · 安檢後右轉經免稅區上 4 樓，走廊盡頭右側 · 04:30–00:00",
-     "name": "LATAM Signature Lounge",
-     "kind": "自營",
-     "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
-     "guest": "依下列資格",
-     "links": [
-      705,
-      438
-     ],
-     "rules": [
-      [
-       "LATAM Premium Business",
-       "限本人"
-      ],
-      [
-       "LATAM Pass Black Signature",
-       "可帶 1 位同行者及符合規定的直系家人"
-      ],
-      [
-       "LATAM Pass Black",
-       "可帶 1 位"
-      ]
-     ],
-     "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
-    },
-    {
-     "code": "LIM",
-     "area": "國際線 · 安檢後右轉經免稅區上 4 樓，走廊盡頭右側 · 24 小時",
-     "name": "LATAM Premium Lounge",
-     "kind": "自營",
-     "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。利馬 Platinum 另適用於 LATAM 未營運航線的合格夥伴航班。",
-     "guest": "依下列資格",
-     "links": [
-      705,
-      438
-     ],
-     "rules": [
-      [
-       "LATAM Premium Economy",
-       "限本人"
-      ],
-      [
-       "LATAM Pass Platinum",
-       "可帶 1 位"
-      ]
-     ],
-     "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
-    },
-    {
-     "code": "SCL",
-     "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 標準時間 05:00–00:00，日光節約時間 05:00–翌日 01:00",
-     "name": "LATAM WorldMember Lounge",
-     "kind": "自營",
-     "access": "限 Santander WorldMember、WorldMember Limited 主卡，搭乘 LATAM 或透過 LATAM 購買的合格夥伴航班。",
-     "guest": "可帶 1 位，附卡不適用。",
-     "links": [
-      439
-     ]
-    },
-    {
-     "code": "BOG",
-     "area": "國際線 A1 對面 3 樓 · 24 小時",
-     "name": "LATAM Lounge",
-     "kind": "自營",
-     "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
-     "guest": "依下列資格",
-     "links": [
-      706,
-      438
-     ],
-     "rules": [
-      [
-       "LATAM Premium Business、Premium Economy",
-       "限本人"
-      ],
-      [
-       "LATAM Pass Black Signature",
-       "可帶 1 位同行者及符合規定的直系家人"
-      ],
-      [
-       "LATAM Pass Black、Platinum",
-       "可帶 1 位"
-      ]
-     ],
-     "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
-    },
-    {
-     "code": "GRU",
-     "area": "T3 國際線 · 出境查驗後搭免稅店對面電扶梯上夾層 · 24 小時",
-     "name": "LATAM Lounge",
-     "kind": "自營",
-     "access": "依 LATAM 當日國際線艙等或會籍使用。",
-     "guest": "依下列資格",
-     "links": [
-      707,
-      438
-     ],
-     "rules": [
-      [
-       "LATAM Premium Business、Premium Economy",
-       "限本人"
-      ],
-      [
-       "LATAM Pass Black Signature",
-       "搭 LATAM 自營航班可帶 1 位同行者及符合規定的直系家人"
-      ],
-      [
-       "LATAM Pass Black、Platinum",
-       "可帶 1 位"
-      ],
-      [
-       "Black Signature、Black、Platinum 搭指定夥伴航班",
-       "搭達美、卡達、伊比利或透過 LATAM 購買的適用夥伴航班，限 1 位同班機旅客"
-      ]
-     ],
-     "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
-    },
-    {
-     "code": "EZE",
-     "area": "B 航廈國際線 · 9 號門對面 2 樓 · 配合 LATAM 及達美國際航班",
-     "name": "LATAM Lounge",
-     "kind": "自營",
-     "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
-     "guest": "依下列資格",
-     "links": [
-      708,
-      438
-     ],
-     "rules": [
-      [
-       "LATAM Premium Business、Premium Economy",
-       "限本人"
-      ],
-      [
-       "LATAM Pass Black Signature",
-       "可帶 1 位同行者及符合規定的直系家人"
-      ],
-      [
-       "LATAM Pass Black、Platinum",
-       "可帶 1 位"
-      ]
-     ],
-     "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
-    }
-   ]
+    "guide": 438,
+    "stations": [
+      {
+        "code": "SCL",
+        "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 標準時間 05:00–00:00，日光節約時間 05:00–翌日 01:00",
+        "name": "LATAM Signature Lounge",
+        "kind": "自營",
+        "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
+        "guest": "依下列資格",
+        "links": [
+          439,
+          438
+        ],
+        "rules": [
+          [
+            "LATAM Premium Business",
+            "限本人"
+          ],
+          [
+            "LATAM Pass Black Signature",
+            "可帶 1 位同行者及符合規定的直系家人"
+          ],
+          [
+            "LATAM Pass Black",
+            "可帶 1 位"
+          ]
+        ],
+        "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
+      },
+      {
+        "code": "SCL",
+        "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 24 小時",
+        "name": "LATAM Premium Lounge",
+        "kind": "自營",
+        "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
+        "guest": "依下列資格",
+        "links": [
+          439,
+          438
+        ],
+        "rules": [
+          [
+            "LATAM Premium Economy",
+            "限本人"
+          ],
+          [
+            "LATAM Pass Platinum",
+            "可帶 1 位"
+          ]
+        ],
+        "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
+      },
+      {
+        "code": "LIM",
+        "area": "國際線 · 安檢後右轉經免稅區上 4 樓，走廊盡頭右側 · 04:30–00:00",
+        "name": "LATAM Signature Lounge",
+        "kind": "自營",
+        "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
+        "guest": "依下列資格",
+        "links": [
+          705,
+          438
+        ],
+        "rules": [
+          [
+            "LATAM Premium Business",
+            "限本人"
+          ],
+          [
+            "LATAM Pass Black Signature",
+            "可帶 1 位同行者及符合規定的直系家人"
+          ],
+          [
+            "LATAM Pass Black",
+            "可帶 1 位"
+          ]
+        ],
+        "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
+      },
+      {
+        "code": "LIM",
+        "area": "國際線 · 安檢後右轉經免稅區上 4 樓，走廊盡頭右側 · 24 小時",
+        "name": "LATAM Premium Lounge",
+        "kind": "自營",
+        "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。利馬 Platinum 另適用於 LATAM 未營運航線的合格夥伴航班。",
+        "guest": "依下列資格",
+        "links": [
+          705,
+          438
+        ],
+        "rules": [
+          [
+            "LATAM Premium Economy",
+            "限本人"
+          ],
+          [
+            "LATAM Pass Platinum",
+            "可帶 1 位"
+          ]
+        ],
+        "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
+      },
+      {
+        "code": "SCL",
+        "area": "T2 國際線 · 安檢後穿過免稅店左轉上 4 樓 · 標準時間 05:00–00:00，日光節約時間 05:00–翌日 01:00",
+        "name": "LATAM WorldMember Lounge",
+        "kind": "自營",
+        "access": "限 Santander WorldMember、WorldMember Limited 主卡，搭乘 LATAM 或透過 LATAM 購買的合格夥伴航班。",
+        "guest": "可帶 1 位，附卡不適用。",
+        "links": [
+          439
+        ]
+      },
+      {
+        "code": "BOG",
+        "area": "國際線 A1 對面 3 樓 · 24 小時",
+        "name": "LATAM Lounge",
+        "kind": "自營",
+        "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
+        "guest": "依下列資格",
+        "links": [
+          706,
+          438
+        ],
+        "rules": [
+          [
+            "LATAM Premium Business、Premium Economy",
+            "限本人"
+          ],
+          [
+            "LATAM Pass Black Signature",
+            "可帶 1 位同行者及符合規定的直系家人"
+          ],
+          [
+            "LATAM Pass Black、Platinum",
+            "可帶 1 位"
+          ]
+        ],
+        "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
+      },
+      {
+        "code": "GRU",
+        "area": "T3 國際線 · 出境查驗後搭免稅店對面電扶梯上夾層 · 24 小時",
+        "name": "LATAM Lounge",
+        "kind": "自營",
+        "access": "依 LATAM 當日國際線艙等或會籍使用。",
+        "guest": "依下列資格",
+        "links": [
+          707,
+          438
+        ],
+        "rules": [
+          [
+            "LATAM Premium Business、Premium Economy",
+            "限本人"
+          ],
+          [
+            "LATAM Pass Black Signature",
+            "搭 LATAM 自營航班可帶 1 位同行者及符合規定的直系家人"
+          ],
+          [
+            "LATAM Pass Black、Platinum",
+            "可帶 1 位"
+          ],
+          [
+            "Black Signature、Black、Platinum 搭指定夥伴航班",
+            "搭達美、卡達、伊比利或透過 LATAM 購買的適用夥伴航班，限 1 位同班機旅客"
+          ]
+        ],
+        "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
+      },
+      {
+        "code": "EZE",
+        "area": "B 航廈國際線 · 9 號門對面 2 樓 · 配合 LATAM 及達美國際航班",
+        "name": "LATAM Lounge",
+        "kind": "自營",
+        "access": "會籍適用 LATAM 航班及透過 LATAM 購買的合格夥伴航班。",
+        "guest": "依下列資格",
+        "links": [
+          708,
+          438
+        ],
+        "rules": [
+          [
+            "LATAM Premium Business、Premium Economy",
+            "限本人"
+          ],
+          [
+            "LATAM Pass Black Signature",
+            "可帶 1 位同行者及符合規定的直系家人"
+          ],
+          [
+            "LATAM Pass Black、Platinum",
+            "可帶 1 位"
+          ]
+        ],
+        "note": "憑艙等入場須持當日該航段的合格國際線登機證，轉機後搭經濟艙不適用。"
+      },
+      {
+        "code": "MIA",
+        "area": "南航廈 J · J4 對面（機場目錄列 J6 附近）",
+        "name": "LATAM Lounge",
+        "kind": "自營",
+        "access": "LATAM 國際 Premium Business／Premium Economy 本人、Black Signature／Black／Platinum 及合資格 LATAM 購票之夥伴航段；Delta Diamond／Platinum／Gold 及合資格國際航班依館規。指定 LATAM Pass Itaú 與 World Elite 卡另有權益。",
+        "guest": "Black Signature 1位及直系家人；Black／Platinum及合資格Delta會員1位；艙等本人。",
+        "note": "2026/10/6起預計整修約11個月，維持營運但可能局部封閉；官網頁面營業表與FAQ不一致，出發前確認當日開放時間。現場付費成人 USD70 起、2至未滿12歲 USD45 起，含稅，最多3小時，依空位。",
+        "links": [
+          986,
+          987
+        ]
+      }
+    ]
   },
   "G3": {
-   "guide": 440,
-   "stations": [
-    {
-     "code": "GRU",
-     "area": "T2 出發層東側 · 05:00–翌日 01:00",
-     "name": "Lounge GOL Smiles · 國際線",
-     "kind": "自營",
-     "access": "須持本站國際線出發登機證，抵達旅客不能入場。",
-     "guest": "依下列資格",
-     "links": [
-      440
-     ],
-     "rules": [
-      [
-       "Premium Economy、GOL Premium、Business INSIGNIA",
-       "合格票價可免費入場"
-      ],
-      [
-       "Smiles Diamante",
-       "可免費攜伴 1 位"
-      ],
-      [
-       "Smiles Magno",
-       "可帶配偶、子女及另 1 位同行者，子女須出示有效證件"
-      ]
-     ]
-    },
-    {
-     "code": "GRU",
-     "area": "T2 出發層西側 · 06:00–00:00",
-     "name": "Lounge GOL Smiles · 國內線",
-     "kind": "自營",
-     "access": "須持本站國內線出發登機證，抵達旅客不能入場。",
-     "guest": "依下列資格",
-     "links": [
-      440
-     ],
-     "rules": [
-      [
-       "Premium Economy、GOL Premium、Business INSIGNIA",
-       "合格票價可免費入場"
-      ],
-      [
-       "Smiles Diamante",
-       "可免費攜伴 1 位"
-      ],
-      [
-       "Smiles Magno",
-       "可帶配偶、子女及另 1 位同行者，子女須出示有效證件"
-      ]
-     ]
-    },
-    {
-     "code": "GIG",
-     "area": "T2 南指廊 3 樓 · 05:00–23:00",
-     "name": "Lounge GOL Smiles · 國際線",
-     "kind": "自營",
-     "access": "須持本站國際線出發登機證，抵達旅客不能入場。",
-     "guest": "依下列資格",
-     "links": [
-      440
-     ],
-     "rules": [
-      [
-       "Premium Economy、GOL Premium、Business INSIGNIA",
-       "合格票價可免費入場"
-      ],
-      [
-       "Smiles Diamante",
-       "可免費攜伴 1 位"
-      ],
-      [
-       "Smiles Magno",
-       "可帶配偶、子女及另 1 位同行者，子女須出示有效證件"
-      ]
-     ]
-    },
-    {
-     "code": "GIG",
-     "area": "T2 · B36、B37 對面 · 06:00–22:00，週三、五至 23:00",
-     "name": "Lounge GOL Smiles · 國內線",
-     "kind": "自營",
-     "access": "須持本站國內線出發登機證，抵達旅客不能入場。",
-     "guest": "依下列資格",
-     "links": [
-      440
-     ],
-     "rules": [
-      [
-       "Premium Economy、GOL Premium、Business INSIGNIA",
-       "合格票價可免費入場"
-      ],
-      [
-       "Smiles Diamante",
-       "可免費攜伴 1 位"
-      ],
-      [
-       "Smiles Magno",
-       "可帶配偶、子女及另 1 位同行者，子女須出示有效證件"
-      ]
-     ]
-    }
-   ]
+    "guide": 440,
+    "stations": [
+      {
+        "code": "GRU",
+        "area": "T2 出發層東側 · 05:00–翌日 01:00",
+        "name": "Lounge GOL Smiles · 國際線",
+        "kind": "自營",
+        "access": "須持本站國際線出發登機證，抵達旅客不能入場。 最長4小時，可依空位另購。",
+        "guest": "依下列資格",
+        "links": [
+          440,
+          982
+        ],
+        "rules": [
+          [
+            "Premium Economy、GOL Premium、Business INSIGNIA",
+            "合格票價可免費入場"
+          ],
+          [
+            "Smiles Diamante",
+            "可免費攜伴 1 位"
+          ],
+          [
+            "Smiles Magno",
+            "可帶配偶、子女及另 1 位同行者，子女須出示有效證件"
+          ],
+          [
+            "GOL Smiles 聯名卡",
+            "Infinite 主卡不限次＋1人；Platinum 主卡每年2次本人"
+          ],
+          [
+            "LifeMiles Gold／Diamond／Magno",
+            "搭 Avianca 或 GOL，8次共用本人及同行額度"
+          ],
+          [
+            "付費／方案",
+            "DragonPass；其他方案依館方"
+          ]
+        ]
+      },
+      {
+        "code": "GRU",
+        "area": "T2 出發層西側 · 06:00–00:00",
+        "name": "Lounge GOL Smiles · 國內線",
+        "kind": "自營",
+        "access": "須持本站國內線出發登機證，抵達旅客不能入場。 最長4小時，可依空位另購。",
+        "guest": "依下列資格",
+        "links": [
+          440,
+          982
+        ],
+        "rules": [
+          [
+            "Premium Economy、GOL Premium、Business INSIGNIA",
+            "合格票價可免費入場"
+          ],
+          [
+            "Smiles Diamante",
+            "可免費攜伴 1 位"
+          ],
+          [
+            "Smiles Magno",
+            "可帶配偶、子女及另 1 位同行者，子女須出示有效證件"
+          ],
+          [
+            "GOL Smiles 聯名卡",
+            "Infinite 主卡不限次＋1人；Platinum 主卡每年2次本人"
+          ],
+          [
+            "LifeMiles Gold／Diamond／Magno",
+            "搭 Avianca 或 GOL，8次共用本人及同行額度"
+          ],
+          [
+            "付費／方案",
+            "DragonPass；其他方案依館方"
+          ]
+        ]
+      },
+      {
+        "code": "GIG",
+        "area": "T2 南指廊 3 樓 · 05:00–23:00",
+        "name": "Lounge GOL Smiles · 國際線",
+        "kind": "自營",
+        "access": "須持本站國際線出發登機證，抵達旅客不能入場。 最長4小時，可依空位另購。",
+        "guest": "依下列資格",
+        "links": [
+          440,
+          982
+        ],
+        "rules": [
+          [
+            "Premium Economy、GOL Premium、Business INSIGNIA",
+            "合格票價可免費入場"
+          ],
+          [
+            "Smiles Diamante",
+            "可免費攜伴 1 位"
+          ],
+          [
+            "Smiles Magno",
+            "可帶配偶、子女及另 1 位同行者，子女須出示有效證件"
+          ],
+          [
+            "GOL Smiles 聯名卡",
+            "Infinite 主卡不限次＋1人；Platinum 主卡每年2次本人"
+          ],
+          [
+            "LifeMiles Gold／Diamond／Magno",
+            "搭 Avianca 或 GOL，8次共用本人及同行額度"
+          ],
+          [
+            "付費／方案",
+            "DragonPass；Priority Pass"
+          ]
+        ]
+      },
+      {
+        "code": "GIG",
+        "area": "T2 · B36、B37 對面 · 06:00–22:00，週三、五至 23:00",
+        "name": "Lounge GOL Smiles · 國內線",
+        "kind": "自營",
+        "access": "須持本站國內線出發登機證，抵達旅客不能入場。 最長4小時，可依空位另購。",
+        "guest": "依下列資格",
+        "links": [
+          440,
+          982
+        ],
+        "rules": [
+          [
+            "Premium Economy、GOL Premium、Business INSIGNIA",
+            "合格票價可免費入場"
+          ],
+          [
+            "Smiles Diamante",
+            "可免費攜伴 1 位"
+          ],
+          [
+            "Smiles Magno",
+            "可帶配偶、子女及另 1 位同行者，子女須出示有效證件"
+          ],
+          [
+            "GOL Smiles 聯名卡",
+            "Infinite 主卡不限次＋1人；Platinum 主卡每年2次本人"
+          ],
+          [
+            "LifeMiles Gold／Diamond／Magno",
+            "搭 Avianca 或 GOL，8次共用本人及同行額度"
+          ],
+          [
+            "付費／方案",
+            "DragonPass；Priority Pass；LoungeKey（限國內）"
+          ]
+        ]
+      }
+    ]
   },
   "AD": {
-   "guide": 441,
-   "stations": [
-    {
-     "code": "VCP",
-     "area": "坎皮納斯維拉科波斯 · 國際線出境區",
-     "name": "Azul Lounge",
-     "kind": "自營",
-     "access": "Azul Fidelidade 依會員權益提供免費入場。請先在 Azul App 確認適用資格，另可依現場名額購買單次券。",
-     "guest": "攜伴及收費依當日適用方案。",
-     "links": [
-      441,
-      704
-     ]
-    }
-   ]
+    "guide": 441,
+    "stations": [
+      {
+        "code": "VCP",
+        "area": "坎皮納斯維拉科波斯 · 國際線出境區",
+        "name": "Azul Lounge",
+        "kind": "自營",
+        "access": "國際線 Azul 商務艙及 Diamante Unique 會員（當日 Azul 實際執飛 VCP 國際出發）可免費使用；2026/4/1 起一般 Diamante 與 Itaú 指定卡不再免費。United Premier Gold／Platinum／1K 搭 Azul 實際執飛合資格航班亦可入場。付費及其他夥伴依館方。",
+        "guest": "Diamante Unique 本人，子女依優惠價格另購。",
+        "links": [
+          441,
+          704,
+          983
+        ]
+      }
+    ]
   },
   "VA": {
    "guide": 796,
@@ -37514,7 +45152,8 @@ const loungeGuide = {
      "links": [
       796,
       801,
-      443
+      443,
+      1061
      ],
      "rules": [
       [
@@ -37538,7 +45177,7 @@ const loungeGuide = {
        "使用單次券，每人 1 張。同行者須搭乘當日維珍澳洲航班。"
       ]
      ],
-     "note": "有空位時，商務艙、Velocity Gold 以上或貴賓室會員也可於抵達後使用至落地後 60 分鐘。金卡以上受邀賓客可以不搭機，但須與會員同進同出。未滿 2 歲免費。"
+     "note": "有空位時，商務艙、Velocity Gold 以上或貴賓室會員也可於抵達後使用至落地後 60 分鐘。金卡以上受邀賓客可以不搭機，但須與會員同進同出。未滿 2 歲免費。 國內館預計 2027 年中完成改裝；Priority Entry 不再恢復。"
     },
     {
      "code": "PER",
@@ -37550,7 +45189,8 @@ const loungeGuide = {
      "links": [
       796,
       802,
-      443
+      443,
+      1061
      ],
      "rules": [
       [
@@ -37574,7 +45214,7 @@ const loungeGuide = {
        "使用單次券，每人 1 張。同行者須搭乘當日維珍澳洲航班。"
       ]
      ],
-     "note": "有空位時，商務艙、Velocity Gold 以上或貴賓室會員也可於抵達後使用至落地後 60 分鐘。金卡以上受邀賓客可以不搭機，但須與會員同進同出。未滿 2 歲免費。"
+     "note": "有空位時，商務艙、Velocity Gold 以上或貴賓室會員也可於抵達後使用至落地後 60 分鐘。金卡以上受邀賓客可以不搭機，但須與會員同進同出。未滿 2 歲免費。 Beyond 邀請制獨立館預計 2027 年初重開，非此一般會員館。"
     },
     {
      "code": "CBR",
@@ -37611,6 +45251,42 @@ const loungeGuide = {
       ]
      ],
      "note": "有空位時，商務艙、Velocity Gold 以上或貴賓室會員也可於抵達後使用至落地後 60 分鐘。金卡以上受邀賓客可以不搭機，但須與會員同進同出。未滿 2 歲免費。"
+    },
+    {
+     "code": "SYD",
+     "name": "Virgin Australia Beyond Lounge",
+     "area": "邀請制獨立館，依會員指引",
+     "kind": "自營",
+     "access": "僅限 Virgin Australia 邀請的 Beyond 會員；一般高階會籍或商務艙不能單憑資格入場。",
+     "guest": "依 Beyond 會員條款。",
+     "links": [
+      1061,
+      1062
+     ]
+    },
+    {
+     "code": "MEL",
+     "name": "Virgin Australia Beyond Lounge",
+     "area": "邀請制獨立館，依會員指引",
+     "kind": "自營",
+     "access": "僅限 Virgin Australia 邀請的 Beyond 會員；一般高階會籍或商務艙不能單憑資格入場。",
+     "guest": "依 Beyond 會員條款。",
+     "links": [
+      1061,
+      1062
+     ]
+    },
+    {
+     "code": "BNE",
+     "name": "Virgin Australia Beyond Lounge",
+     "area": "邀請制獨立館，依會員指引",
+     "kind": "自營",
+     "access": "僅限 Virgin Australia 邀請的 Beyond 會員；一般高階會籍或商務艙不能單憑資格入場。",
+     "guest": "依 Beyond 會員條款。",
+     "links": [
+      1061,
+      1062
+     ]
     }
    ]
   },
@@ -37619,7 +45295,7 @@ const loungeGuide = {
    "stations": [
     {
      "code": "PPT",
-     "area": "法阿機場國際候機區 1 樓，免稅店旁",
+     "area": "法阿機場國際候機區 1 樓，免稅店旁 · 航班起飛前 3 小時開放",
      "name": "Air Tahiti Nui Lounge",
      "kind": "自營",
      "access": "Poerava 商務艙或持當站有效 Lounge Pass，依當日出發航班入場。",
@@ -37691,7 +45367,46 @@ const loungeGuide = {
        "依訂位可購選項，按人計費"
       ]
      ],
-     "note": "共掛航班由實際承運人確認資格，請依當日邀請入場。"
+     "note": "目前依 Qantas 共掛實際承運及邀請；Air Tahiti Nui 自營 Lounge Pass 規則不得直接套用共掛。"
+    },
+    {
+     "code": "LAX",
+     "name": "Star Alliance Lounge",
+     "area": "TBIT 中庭時鐘塔 6 樓",
+     "kind": "合約",
+     "access": "Poerava 商務艙、Club Tiare GOLD 或有效 Lounge Pass；依指定 TN 自營當日航班。",
+     "guest": "Club Tiare GOLD 可帶同班 1 人；Lounge Pass 按人購買。",
+     "links": [
+      1043,
+      1044
+     ]
+    },
+    {
+     "code": "CDG",
+     "name": "Extime Lounge",
+     "area": "國際出境後，依當日邀請指定位置",
+     "kind": "合約",
+     "access": "Poerava 商務艙、Club Tiare GOLD 或有效 Lounge Pass；依指定 TN 自營當日航班。",
+     "guest": "Club Tiare GOLD 可帶同班 1 人；Lounge Pass 按人購買。",
+     "links": [
+      1043,
+      1045
+     ],
+     "note": "2027/3/16 航廈重新編號為 T4。"
+    },
+    {
+     "code": "NRT",
+     "name": "JAL Sakura Lounge",
+     "area": "T2 安檢後 2、3 樓，依邀請指定館",
+     "kind": "合約",
+     "access": "Poerava 商務艙、Club Tiare GOLD 或有效 Lounge Pass；依指定 TN 自營當日航班。",
+     "guest": "Club Tiare GOLD 可帶同班 1 人；Lounge Pass 按人購買。",
+     "links": [
+      1043,
+      1046,
+      1047
+     ],
+     "note": "成田航線 2027 年 7–10 月季節停飛；最後一班成田出發 7/6。"
     }
    ]
   },
@@ -37842,6 +45557,60 @@ const loungeGuide = {
       ]
      ],
      "note": "出發前最晚 24 小時預購，依空位供應。未成年人須有成人陪同，滿 2 歲同價。"
+    },
+    {
+     "code": "SIN",
+     "name": "Marhaba Lounge",
+     "area": "T3 國際出境區",
+     "kind": "合約",
+     "access": "Business Hibiscus 商務艙、合格 Aircalin 訂戶、Flying Blue Gold／Platinum；SB 自營暨班號合格經濟艙／豪經艙可加購。",
+     "guest": "同行者依當日機票及會籍資格。",
+     "links": [
+      445,
+      446,
+      1048
+     ]
+    },
+    {
+     "code": "CDG",
+     "name": "Prime Class Lounge",
+     "area": "T2AC 國際線",
+     "kind": "合約",
+     "access": "Business Hibiscus 商務艙、合格 Aircalin 訂戶、Flying Blue Gold／Platinum；SB 自營暨班號合格經濟艙／豪經艙可加購。",
+     "guest": "同行者依當日機票及會籍資格。",
+     "links": [
+      445,
+      446,
+      1049
+     ]
+    },
+    {
+     "code": "BKK",
+     "name": "Miracle Business Lounge",
+     "area": "Satellite 1 國際線",
+     "kind": "合約",
+     "access": "Business Hibiscus 商務艙、合格 Aircalin 訂戶、Flying Blue Gold／Platinum；SB 自營暨班號合格經濟艙／豪經艙可加購。",
+     "guest": "同行者依當日機票及會籍資格。",
+     "links": [
+      445,
+      446,
+      1050
+     ],
+     "note": "SB500／501 曼谷轉機免費指定 Miracle Business Lounge；當站付費通行可選 Business 或 First。"
+    },
+    {
+     "code": "BKK",
+     "name": "Miracle First Class Lounge",
+     "area": "Satellite 1 國際線",
+     "kind": "付費",
+     "access": "持該站有效 Aircalin 付費 Lounge Access；可選 Miracle Business 或 First。",
+     "guest": "同行者依當日機票及會籍資格。",
+     "links": [
+      445,
+      446,
+      446
+     ],
+     "note": "當站加購通行券可選此館；SB500／501 免費轉機指定 Business Lounge。"
     }
    ]
   },
@@ -37857,7 +45626,8 @@ const loungeGuide = {
      "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       447,
-      722
+      722,
+      1042
      ],
      "rules": [
       [
@@ -37877,13 +45647,14 @@ const loungeGuide = {
     },
     {
      "code": "TNR",
-     "area": "C 航廈國際出發層，證照查驗後",
+     "area": "Terminal C 國際線出境查驗後",
      "name": "Primeclass Lounge",
      "kind": "合約",
      "access": "模里西斯航空商務艙及 Kestrelflyer 金卡會員免費入場。",
      "guest": "同行者須另具資格或取得航空公司邀請。",
      "links": [
-      723
+      723,
+      1042
      ]
     },
     {
@@ -37894,21 +45665,111 @@ const loungeGuide = {
      "access": "模里西斯航空商務艙及 Kestrelflyer 金卡會員免費入場。",
      "guest": "同行者須另具資格或取得航空公司邀請。",
      "links": [
-      723
+      723,
+      1042
      ]
     },
     {
      "code": "JNB",
-     "area": "出境後左轉往 A7–A18，經法航館後搭電扶梯至左側 · 06:00–22:00",
+     "area": "國際線出境後，往 A7–A18、經法航館搭電扶梯 · 06:00–22:00",
      "name": "Shongololo Lounge",
      "kind": "合約",
      "access": "模里西斯航空商務艙及 Kestrelflyer 金卡會員免費入場。",
      "guest": "同行者須另具資格或取得航空公司邀請。",
      "links": [
       723,
-      724
+      724,
+      1042
      ],
      "note": "最多停留 4 小時，未滿 2 歲免費。"
+    },
+    {
+     "code": "DEL",
+     "name": "Encalm Prive",
+     "area": "T3 國際線 3 樓，出境安檢後 · 24 小時",
+     "kind": "合約",
+     "access": "Air Mauritius 商務艙及 Kestrelflyer 金卡免費。",
+     "guest": "同行者依當日機票及會籍資格。",
+     "links": [
+      1042
+     ]
+    },
+    {
+     "code": "MAA",
+     "name": "Travel Club Lounge",
+     "area": "T2 國際線安檢及出境後 3 樓 · 24 小時",
+     "kind": "合約",
+     "access": "持 Air Mauritius 或指定合作航空有效貴賓室邀請券。",
+     "guest": "同行者依當日機票及會籍資格。",
+     "links": [
+      1042
+     ]
+    },
+    {
+     "code": "KUL",
+     "name": "Malaysia Airlines International Golden Lounge",
+     "area": "KLIA Satellite 2 樓夾層 · 24 小時",
+     "kind": "合約",
+     "access": "Air Mauritius 商務艙及 Kestrelflyer 金卡免費。",
+     "guest": "同行者依當日機票及會籍資格。",
+     "links": [
+      1042
+     ]
+    },
+    {
+     "code": "LGW",
+     "name": "Clubrooms from No. 1 Lounges",
+     "area": "北航廈",
+     "kind": "合約",
+     "access": "Air Mauritius 商務艙及 Kestrelflyer 金卡免費。",
+     "guest": "同行者依當日機票及會籍資格。",
+     "links": [
+      1042
+     ]
+    },
+    {
+     "code": "BOM",
+     "name": "Adani Lounge - West Wing",
+     "area": "安檢及出境查驗後，65／66 門附近 · 24 小時",
+     "kind": "合約",
+     "access": "持 Air Mauritius 或指定合作航空有效貴賓室邀請券。",
+     "guest": "同行者依當日機票及會籍資格。",
+     "links": [
+      1042
+     ]
+    },
+    {
+     "code": "CDG",
+     "name": "Air France Lounge",
+     "area": "T2E Hall L，非申根安檢後上層 · 05:30–23:00",
+     "kind": "合約",
+     "access": "Air Mauritius 商務艙及 Kestrelflyer 金卡免費。",
+     "guest": "同行者依當日機票及會籍資格。",
+     "links": [
+      1042
+     ]
+    },
+    {
+     "code": "PER",
+     "name": "Aspire Lounges",
+     "area": "T1",
+     "kind": "合約",
+     "access": "Air Mauritius 商務艙及 Kestrelflyer 金卡免費。",
+     "guest": "同行者依當日機票及會籍資格。",
+     "links": [
+      1042
+     ]
+    },
+    {
+     "code": "GVA",
+     "name": "Aspire Crystal Lounge",
+     "area": "東翼 · 07:00–21:00，依營運調整",
+     "kind": "合約",
+     "access": "Air Mauritius 商務艙及 Kestrelflyer 金卡免費。",
+     "guest": "同行者依當日機票及會籍資格。",
+     "links": [
+      1042
+     ]
     }
    ]
   },
@@ -37920,11 +45781,14 @@ const loungeGuide = {
      "area": "國際航廈出發區 · 24 小時",
      "name": "SLOW International",
      "kind": "合約",
-     "access": "須搭乘 Airlink 合格航班。以登機時間計算，登機前 90 分鐘起可入場。",
+     "access": "持 Airlink 合格區域航班；12 月版訂位條款列國際館無入場時間限制，會員 FAQ 另列起飛前 2 小時。",
      "guest": "依下列資格",
      "links": [
       448,
-      726
+      726,
+      1023,
+      1024,
+      1025
      ],
      "rules": [
       [
@@ -37936,11 +45800,11 @@ const loungeGuide = {
        "限 Y 艙"
       ],
       [
-       "Skybucks Emerald",
-       "依會籍及當日航班資格"
+       "Skybucks Emerald／Black",
+       "依會籍及當日合格航班；會員 FAQ 另列起飛前 2 小時"
       ]
      ],
-     "note": "國際館不適用國內線尖峰限制。同行者須另具資格。"
+     "note": "國際館不適用國內線尖峰限制。同行者須另具資格。 未滿 2 歲兒童免費；以當日指定館入場指引為準。"
     },
     {
      "code": "JNB",
@@ -37951,7 +45815,10 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       448,
-      726
+      726,
+      1023,
+      1024,
+      1025
      ],
      "rules": [
       [
@@ -37963,11 +45830,11 @@ const loungeGuide = {
        "限 Y 艙"
       ],
       [
-       "Skybucks Emerald",
-       "依會籍及當日航班資格"
+       "Skybucks Emerald／Black",
+       "依會籍及當日合格航班；會員 FAQ 另列起飛前 2 小時"
       ]
      ],
-     "note": "尖峰時段另有限制，週一至五 05:00–07:00、13:00–17:30 及週日 15:00–17:30。同行者須另具資格。"
+     "note": "尖峰時段另有限制，週一至五 05:00–07:00、13:00–17:30 及週日 15:00–17:30。同行者須另具資格。 未滿 2 歲兒童免費；以當日指定館入場指引為準。"
     },
     {
      "code": "CPT",
@@ -37978,7 +45845,10 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       448,
-      726
+      726,
+      1023,
+      1024,
+      1025
      ],
      "rules": [
       [
@@ -37990,11 +45860,11 @@ const loungeGuide = {
        "限 Y 艙"
       ],
       [
-       "Skybucks Emerald",
-       "依會籍及當日航班資格"
+       "Skybucks Emerald／Black",
+       "依會籍及當日合格航班；會員 FAQ 另列起飛前 2 小時"
       ]
      ],
-     "note": "尖峰時段另有限制，週一至五 05:00–07:00、13:00–17:30 及週日 15:00–17:30。同行者須另具資格。"
+     "note": "尖峰時段另有限制，週一至五 05:00–07:00、13:00–17:30 及週日 15:00–17:30。同行者須另具資格。 未滿 2 歲兒童免費；以當日指定館入場指引為準。"
     },
     {
      "code": "DUR",
@@ -38005,7 +45875,10 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       448,
-      726
+      726,
+      1023,
+      1024,
+      1025
      ],
      "rules": [
       [
@@ -38017,11 +45890,11 @@ const loungeGuide = {
        "限 Y 艙"
       ],
       [
-       "Skybucks Emerald",
-       "依會籍及當日航班資格"
+       "Skybucks Emerald／Black",
+       "依會籍及當日合格航班；會員 FAQ 另列起飛前 2 小時"
       ]
      ],
-     "note": "尖峰時段另有限制，週一至五 05:00–07:00、13:00–17:30 及週日 15:00–17:30。同行者須另具資格。"
+     "note": "尖峰時段另有限制，週一至五 05:00–07:00、13:00–17:30 及週日 15:00–17:30。同行者須另具資格。 未滿 2 歲兒童免費；以當日指定館入場指引為準。"
     }
    ]
   },
@@ -38034,9 +45907,11 @@ const loungeGuide = {
      "name": "Dream Lounge",
      "kind": "自營",
      "access": "盧安達航空商務艙或符合資格的 DreamMiles 菁英會員。其他旅客可至館內櫃檯詢問付費入場，視空位供應。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "guest": "Diamond 本人加 1 位同行；Gold 本人。Emerald／Silver 可用哩程兌換，依當班資格。",
      "links": [
-      449
+      449,
+      1038,
+      1039
      ]
     },
     {
@@ -38049,12 +45924,14 @@ const loungeGuide = {
      "links": [
       241,
       718,
-      719
+      719,
+      1040,
+      1041
      ],
      "rules": [
       [
        "成人入場券",
-       "前 3 小時 40 美元，3–6 小時 75 美元，6–9 小時 110 美元，9–12 小時 140 美元"
+       "依肯亞航空當地公布的計時方案；各地頁面價格與計時不同，購買前確認櫃檯。"
       ],
       [
        "兒童及嬰兒",
@@ -38072,12 +45949,14 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       241,
-      718
+      718,
+      1040,
+      1041
      ],
      "rules": [
       [
        "成人入場券",
-       "前 3 小時 40 美元，3–6 小時 75 美元，6–9 小時 110 美元，9–12 小時 140 美元"
+       "依肯亞航空當地公布的計時方案；各地頁面價格與計時不同，購買前確認櫃檯。"
       ],
       [
        "兒童及嬰兒",
@@ -38213,6 +46092,28 @@ const loungeGuide = {
       597
      ],
      "note": "此處列的是加購方案。會員或商務艙免費入場請另確認當班指定館別。"
+    },
+    {
+     "code": "HAN",
+     "name": "Song Hong Premium Lounge",
+     "area": "T2 國際出境區 3 樓，近 4、9 門",
+     "kind": "合約",
+     "access": "當日越竹實際營運國際航班，依合格商務艙、會員及報到邀請；不可沿用國內加購權益。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1059
+     ]
+    },
+    {
+     "code": "SGN",
+     "name": "SASCO Rose Business Lounge",
+     "area": "T2 國際出境區 2 樓，近 8 門",
+     "kind": "合約",
+     "access": "當日越竹實際營運國際航班，依合格商務艙、會員及報到邀請；不可沿用國內加購權益。",
+     "guest": "依當日航空公司邀請或本人資格。",
+     "links": [
+      1059
+     ]
     }
    ]
   },
@@ -38226,11 +46127,12 @@ const loungeGuide = {
      "kind": "夥伴",
      "access": "持當日東航或上海航空頭等艙或商務艙登機證。",
      "guest": "僅本人",
-     "note": "本廳僅依艙等入場。",
+     "note": "本廳僅依艙等入場。 僅憑頭等／商務艙登機證入場，不是僅憑天合超級菁英就可用。",
      "links": [
       290,
       601,
-      924
+      924,
+      290
      ]
     },
     {
@@ -38268,7 +46170,8 @@ const loungeGuide = {
       600,
       290,
       598,
-      599
+      599,
+      1136
      ],
      "rules": [
       [
@@ -38284,7 +46187,7 @@ const loungeGuide = {
        "限本人，預定起飛前 3 小時起至登機結束可用"
       ]
      ],
-     "note": "會員須使用符合卡級的區域。S1 衛星廳另有館別。"
+     "note": "會員須使用符合卡級的區域。S1 衛星廳另有館別。 過夜休息服務位於同館4樓區域，需看預訂資格，非另一實體貴賓室。"
     },
     {
      "code": "PVG",
@@ -38383,6 +46286,17 @@ const loungeGuide = {
       ]
      ],
      "note": "昆明不提供額外攜帶 1 位未滿 12 歲兒童的名額。兩家航空公司的頁面列出不同登機門，請依現場指引前往。"
+    },
+    {
+     "code": "CKG",
+     "name": "四川航空貴賓休息室",
+     "area": "T3A 國內線安檢後下電扶梯右轉約150公尺，首班前90分鐘至末班前30分鐘",
+     "kind": "自營",
+     "access": "四川航空合格兩艙旅客或具貴賓休息室會籍資格，依實際航班。",
+     "guest": "依票面及會員資格。",
+     "links": [
+      1139
+     ]
     }
    ]
   },
@@ -38393,14 +46307,16 @@ const loungeGuide = {
      "code": "RIX",
      "name": "Primeclass Business Lounge",
      "kind": "合約",
-     "area": "安檢後 · 轉機中心旁，往 C 登機門方向",
+     "area": "安檢後 · 轉機中心旁，往 C 登機門方向 · 05:00–23:00",
      "access": "持當日 airBaltic 機票並搭乘該公司自營航班的商務艙旅客或 airBaltic Club VIP 會員。每次最多 3 小時。",
      "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
       608,
       609,
       610,
-      611
+      611,
+      608,
+      610
      ],
      "note": "憑 VIP 會員身分入場，須同時出示有效登機證與 VIP 卡。"
     },
@@ -38412,6 +46328,7 @@ const loungeGuide = {
      "access": "持當日 airBaltic 機票並搭乘該公司自營航班的商務艙旅客或 airBaltic Club VIP 會員。每次最多 3 小時。",
      "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
+      608,
       608
      ]
     },
@@ -38423,6 +46340,7 @@ const loungeGuide = {
      "access": "持當日 airBaltic 機票並搭乘該公司自營航班的商務艙旅客或 airBaltic Club VIP 會員。每次最多 3 小時。",
      "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
+      608,
       608
      ],
      "note": "限當日合格自營航班。國際線 Aspire Lounge 的信用卡權益另計。"
@@ -38435,6 +46353,7 @@ const loungeGuide = {
      "access": "持當日 airBaltic 機票並搭乘該公司自營航班的商務艙旅客或 airBaltic Club VIP 會員。每次最多 3 小時。",
      "guest": "免費攜伴名額請洽當班航空公司。",
      "links": [
+      608,
       608
      ]
     }
@@ -38445,7 +46364,7 @@ const loungeGuide = {
   "5J": {
    "TPE": {
     "title": "機場另購",
-    "text": "第一航廈出境區 4 樓 D 區的環亞貴賓室提供自費入場。此為館方服務，搭乘宿霧太平洋不保證入場。",
+    "text": "宿霧航空官方列第一航廈；出境4樓D區環亞 The Blossom 24小時，須完成報到並持有效登機證。未滿2歲免費，其他旅客可按館方方案另購，不是宿霧航空票價權益。",
     "links": [
      95,
      94
@@ -38455,37 +46374,44 @@ const loungeGuide = {
   "VJ": {
    "TPE": {
     "title": "報到時詢問指定館別",
-    "text": "持 SkyBoss 等合格機票的旅客，請在第一航廈越捷報到櫃檯詢問當班指定館別，再依邀請前往。",
+    "text": "越捷官方航廈表列 T1；貴賓室表所載 Tiger Lounge（3樓C區）與現行機場館名不一致，持合格 SkyBoss／Business 機票請在第一航廈越捷櫃檯領取當班指定館邀請。",
     "links": [
      486,
      467,
      468,
      469,
-     583
+     583,
+     590,
+     995
     ]
    },
    "RMQ": {
     "title": "未提供貴賓室",
-    "text": "越捷的機場表將此站列為無貴賓室服務。持有其他入場憑證的旅客，請另向發卡機構或館方確認。",
+    "text": "越捷正式貴賓室表列本站無貴賓室服務，航廈表列T2。其他信用卡或獨立入場資格請依館方規定。",
     "links": [
      486,
-     467
+     467,
+     590,
+     995
     ]
    },
    "TNN": {
     "title": "未提供貴賓室",
-    "text": "越捷的機場表將此站列為無貴賓室服務。持有其他入場憑證的旅客，請另向發卡機構或館方確認。",
+    "text": "越捷正式貴賓室表列本站無貴賓室服務，航廈表列國際航廈。其他信用卡或獨立入場資格請依館方規定。",
     "links": [
      486,
-     467
+     467,
+     590,
+     995
     ]
    },
    "HIJ": {
     "title": "Maple Lounge 整修暫停開放",
-    "text": "廣島機場國際線 2 樓 Maple Lounge 自 2026 年 8 月 17 日起整修，公告停用至 2027 年 2 月 28 日。當日替代安排請洽航空公司。",
+    "text": "廣島機場國際線2樓 Maple Lounge 自2026/8/17整修至2027/2/28，正式公告符合邀請的旅客於報到櫃檯領指定店家購物券，而非館內休息。竣工日期可能調整，請依當日機場公告。",
     "links": [
      518,
-     468
+     468,
+     992
     ],
     "through": "2027-02-28",
     "afterTitle": "Maple Lounge 整修後入場安排",
@@ -38493,45 +46419,57 @@ const loungeGuide = {
    },
    "XIY": {
     "title": "未提供貴賓室",
-    "text": "越捷貴賓室名單將此站列為未提供服務。其他入場憑證請另向館方確認。",
+    "text": "越捷正式貴賓室表列本站無貴賓室服務，航廈表列T5。其他信用卡或獨立入場資格請依館方規定。",
     "links": [
-     468
+     468,
+     590,
+     995
     ]
    },
    "TAE": {
     "title": "未提供貴賓室",
-    "text": "越捷貴賓室名單將此站列為未提供服務。其他入場憑證請另向館方確認。",
+    "text": "越捷正式貴賓室表列本站無貴賓室服務，航廈表列國際航廈。其他信用卡或獨立入場資格請依館方規定。",
     "links": [
-     468
+     468,
+     590,
+     995
     ]
    },
    "DEL": {
     "title": "報到航廈與入場邀請",
-    "text": "請到機票所列航廈的越捷櫃檯報到，再依當班邀請前往指定貴賓室。",
+    "text": "越捷航廈表列 T3 國際線，而其貴賓室表寫 Encalm Hospitality Private Lounge T1 3樓；Encalm 官方館方確認國際 Privé 在 T3 3樓（T1為國內館）。請依越捷實際邀請，不前往錯誤航廈。",
     "links": [
      583,
-     468
+     468,
+     590,
+     995,
+     996
     ]
    },
    "KIX": {
     "title": "國際線貴賓室位置",
-    "text": "國際線 KIX Lounge Kansai 位於第一航廈 3 樓，國內線另有名稱相近的館別。請依越捷當班邀請前往。",
+    "text": "越捷航廈表列 T1；國際 KIX Lounge Kansai 位於T1安檢後3樓中央（原越捷清單位置不同），營運由安檢開放至最後合格定期航班出發。國內有同名館，不得跨用。依當班邀請。",
     "links": [
      468,
-     99
+     99,
+     590,
+     995,
+     998
     ]
    },
    "HKG": {
     "title": "環亞貴賓室入場邀請",
-    "text": "1 號登機門附近為 Plaza Premium First。入場前請查看越捷當班邀請是否涵蓋 First 館。",
+    "text": "越捷官方列6樓1號門附近環亞，館方現行名錄於1號門有24小時 Plaza Premium Lounge 與 Plaza Premium First（06:30–翌日01:00）兩種。依當班邀請確認，勿將一般館與First混同。",
     "links": [
      468,
-     585
+     585,
+     590,
+     997
     ]
    },
    "BNE": {
     "title": "Plaza Premium Lounge 整修暫停開放",
-    "text": "國際航廈 3 樓、77 號登機門附近的環亞館公告整修至 2027 年 1 月 20 日。持 SkyBoss 合格機票，請在越捷報到時詢問當班替代安排。",
+    "text": "國際航廈出境3樓、77號門附近環亞館，館方公告2026/10/18–2027/1/20整修閉館；機場一般營業時間表仍存在，不代表整修期間開放。持合格票種者於越捷櫃檯確認當班替代安排。",
     "links": [
      806,
      468,
@@ -38556,7 +46494,7 @@ const loungeGuide = {
    },
    "CJJ": {
     "title": "入場資格請洽航空公司",
-    "text": "清州機場公布的可依航空櫃檯電話為 +82 43-210-6521。指定館別及入場資格請洽當班航空公司。",
+    "text": "清州機場公布的可依航空櫃檯電話為 1899-2299（韓國境內客服）。指定館別及入場資格請洽當班航空公司。",
     "links": [
      507,
      470
@@ -38578,7 +46516,7 @@ const loungeGuide = {
   "NZ": {
    "HBA": {
     "title": "整修暫停開放",
-    "text": "荷巴特機場 Qantas Club 整修中。澳航與紐航列出的預計復業時間不同，請先查澳航最新開放公告。",
+    "text": "澳航館方公告暫停至 2027 年初，紐航合作館頁列整修至 2027 年 5 月；日期有差異，實際復業及合作權益須分別以兩方最新公告確認。",
     "links": [
      156,
      475
@@ -38599,12 +46537,13 @@ const loungeGuide = {
     "text": "第二航廈的 SilverKris 銀刃貴賓室因機場改建停止營運。搭乘新航自營航班的合格商務艙旅客、PPS Club 與 KrisFlyer 菁英金卡會員改用 4 樓環亞貴賓室，請按當班邀請前往 A 或 A1 區。",
     "links": [
      503,
-     504
+     504,
+     102
     ]
    },
    "CNS": {
     "title": "Escape Lounge 已永久關閉",
-    "text": "國際航廈 3 號登機門附近的 Escape Lounge 已結束營業。請在新航報到時確認當班替代安排。國內線 T2 的 Qantas Club 另有入場資格。",
+    "text": "新航部分地區頁仍列國際線 3 號門附近 Escape Lounge，但營運商公告已永久關閉。新航報到時確認替代安排；國內線 T2 Qantas Club 另有資格。",
     "links": [
      809,
      473
@@ -38651,7 +46590,7 @@ const loungeGuide = {
   "3C": {
    "AKL": {
     "title": "航廈限制",
-    "text": "查塔姆航空從奧克蘭國內航廈 A 區辦理報到。機場的 Strata Lounge 位於國際線出境區，搭國內線不能直接前往。",
+    "text": "查塔姆航空從奧克蘭國內航廈 A 區辦理報到。Strata Lounge 位於國際航廈安檢後，04:30–翌日00:30，限國際出發，搭國內線不能前往；國際旅客可另購4或8小時，不是查塔姆航空權益。",
     "links": [
      487,
      488
@@ -38661,16 +46600,17 @@ const loungeGuide = {
   "F9": {
    "DEN": {
     "title": "機場另購",
-    "text": "丹佛機場 A 登機區的 Capital One Lounge 列有單次付費入場方案，視當日容量及現場條件而定。 此為機場另售的付費服務。",
+    "text": "丹佛 A 登機區 A34 附近夾層的 Capital One Lounge 可於起飛前 3 小時內持當日已劃位登機證購票入場，機場列單次 90 美元起，視容量。此為獨立付費服務，不是 Frontier 會籍權益。",
     "links": [
-     489
+     489,
+     1001
     ]
    }
   },
   "FD": {
    "DMK": {
     "title": "機場另購",
-    "text": "曼谷廊曼國際線第一航廈管制區有 Miracle Lounge、The Coral Executive Lounge。國內線第二航廈另設館別，不能跨區使用。 此為機場另售的付費服務。",
+    "text": "廊曼 T1 國際線安檢後 Miracle No. 1（05:30–19:30）、No. 2（05:30–23:00）及 Coral Executive（05:00–01:00）可另洽付費入場；T2 國內線另設館別。機場及營運商公布時間可能調整，不可跨區使用。",
     "links": [
      490,
      491
@@ -38689,9 +46629,10 @@ const loungeGuide = {
   "LM": {
    "GLA": {
     "title": "機場另購",
-    "text": "洛根航空表示在格拉斯哥沒有自營館。另有機場 UpperDeck Lounge，須獨立確認入場與付費方式，機票本身不保證入場。 此為機場另售的付費服務。",
+    "text": "洛根航空表示在格拉斯哥沒有自營館。UpperDeck Lounge 位於主航廈安檢後，可另購最多 3 小時，請依機場預約時段及當日容量。機票本身不保證入場。",
     "links": [
-     493
+     493,
+     1002
     ]
    }
   },
@@ -38707,17 +46648,18 @@ const loungeGuide = {
   "PD": {
    "YYZ": {
     "title": "機場另購",
-    "text": "多倫多皮爾遜機場第三航廈的 Plaza Premium Lounge 有單次使用方案。應依國內、國際或美國出境區選館，不適用市區的 YTZ 機場。 此為機場另售的付費服務。",
+    "text": "多倫多皮爾遜 T3：Porter 航班由 T3 出發，C32 附近環亞館為國內及非美國國際區，05:30–01:00，機場列 2 小時 CAD 65 起、未稅。美國預先通關後須另選適用館別；不適用 YTZ。此為機場另購，不是 Porter 會籍權益。",
     "links": [
      495,
-     496
+     496,
+     1003
     ]
    }
   },
   "SL": {
    "DMK": {
     "title": "機場另購",
-    "text": "曼谷廊曼國際線第一航廈管制區有 Miracle Lounge、The Coral Executive Lounge。國內線第二航廈另設館別，不能跨區使用。 此為機場另售的付費服務。",
+    "text": "廊曼 T1 國際線安檢後 Miracle No. 1（05:30–19:30）、No. 2（05:30–23:00）及 Coral Executive（05:00–01:00）可另洽付費入場；T2 國內線另設館別。機場及營運商公布時間可能調整，不可跨區使用。",
     "links": [
      490,
      491
@@ -38727,7 +46669,7 @@ const loungeGuide = {
   "TW": {
    "ICN": {
     "title": "機場另購",
-    "text": "若由仁川第一航廈國際線出發，可向 Matina Lounge 東翼館另購入場，位置在 4 樓、11 號登機門附近。請先核對航廈及開放時段，機票本身不保證入場。",
+    "text": "如由仁川 T1 國際線出發，可另購東翼 Matina Lounge（4 樓、11 號門附近，營運頁列 06:00–22:00，供餐至 21:30）。請核對當班航廈及容量，機票不保證入場。",
     "links": [
      497,
      498
@@ -38737,7 +46679,7 @@ const loungeGuide = {
   "YP": {
    "ICN": {
     "title": "機場另購",
-    "text": "若由仁川第一航廈國際線出發，可向 Matina Lounge 東翼館另購入場，位置在 4 樓、11 號登機門附近。請先核對航廈及開放時段，機票本身不保證入場。",
+    "text": "如由仁川 T1 國際線出發，可另購東翼 Matina Lounge（4 樓、11 號門附近，營運頁列 06:00–22:00，供餐至 21:30）。請核對當班航廈及容量，機票不保證入場。",
     "links": [
      499,
      498
@@ -38757,7 +46699,7 @@ const loungeGuide = {
   "ZE": {
    "ICN": {
     "title": "機場另購",
-    "text": "若由仁川第一航廈國際線出發，可向 Matina Lounge 東翼館另購入場，位置在 4 樓、11 號登機門附近。請先核對航廈及開放時段，機票本身不保證入場。",
+    "text": "如由仁川 T1 國際線出發，可另購東翼 Matina Lounge（4 樓、11 號門附近，營運頁列 06:00–22:00，供餐至 21:30）。請核對當班航廈及容量，機票不保證入場。",
     "links": [
      502,
      498
@@ -38767,7 +46709,7 @@ const loungeGuide = {
   "TR": {
    "SIN": {
     "title": "機場另購",
-    "text": "樟宜第一航廈出境區的 Plaza Premium Lounge 可自費入場，座位依現場供應。單憑 ScootPlus 或星盟金卡不含新航 SilverKris 入場資格。",
+    "text": "樟宜第一航廈出境區的 Plaza Premium Lounge 可自費入場，依容量。單憑 ScootPlus、PPS 或星盟金卡不含 SilverKris 資格；Solitaire PPS 例外，可用 T2 頭等區並攜同班機一人。",
     "links": [
      91,
      92,
@@ -38779,21 +46721,23 @@ const loungeGuide = {
   "FR": {
    "DUB": {
     "title": "機場另購",
-    "text": "瑞安機票未含貴賓室。安檢後可向都柏林機場另購 The Martello Lounge（兩航廈連通道）或 The Phoenix Lounge（第一航廈）入場服務，按人計費。",
+    "text": "瑞安機票本身不含貴賓室。安檢後可另購 The Martello Lounge（兩航廈連通道，04:00–20:30，網訂EUR39起／現場55）、The Phoenix Lounge（T1，04:00–21:00，網訂EUR35起／現場45）；可於入場前2小時預約，Phoenix 最長停留2小時。",
     "links": [
      383,
      394,
-     395
+     395,
+     382
     ]
    }
   },
   "CI": {
    "HIJ": {
     "title": "Maple Lounge 整修暫停開放",
-    "text": "廣島機場國際線 2 樓 Maple Lounge 自 2026 年 8 月 17 日起整修，公告停用至 2027 年 2 月 28 日。當日替代安排請洽航空公司。",
+    "text": "廣島機場國際線2樓 Maple Lounge 自2026/8/17整修至2027/2/28，正式公告符合邀請的旅客於報到櫃檯領指定店家購物券，而非館內休息。竣工日期可能調整，請依當日機場公告。",
     "links": [
      518,
-     860
+     860,
+     992
     ],
     "through": "2027-02-28",
     "afterTitle": "Maple Lounge 整修後入場安排",
@@ -38801,25 +46745,28 @@ const loungeGuide = {
    },
    "KOJ": {
     "title": "入場安排與聯盟資格",
-    "text": "本站不適用天合聯盟 Elite Plus 貴賓室禮遇。其他入場資格與當班安排請在報到時向華航確認。",
+    "text": "華航既有站別規則不適用天合聯盟 Elite Plus 一般入場禮遇；鹿兒島機場國際線1樓團體休息室屬付費預約貸室，不等於華航或聯盟免費館。其他資格依當班邀請。",
     "links": [
-     860
+     860,
+     994
     ]
    },
    "KMJ": {
     "title": "入場安排與聯盟資格",
-    "text": "本站不適用天合聯盟 Elite Plus 貴賓室禮遇。其他入場資格與當班安排請在報到時向華航確認。",
+    "text": "華航既有站別規則不適用天合聯盟 Elite Plus 一般入場禮遇；熊本機場另設3樓候機區 Lounge ASO，06:30至末班機，依合資格航司邀請或指定卡方案，請在華航報到櫃檯依當班安排確認。",
     "links": [
-     860
+     860,
+     993
     ]
    }
   },
   "CA": {
    "HIJ": {
     "title": "Maple Lounge 整修暫停開放",
-    "text": "廣島機場國際線 2 樓 Maple Lounge 自 2026 年 8 月 17 日起整修，公告停用至 2027 年 2 月 28 日。當日替代安排請洽航空公司。",
+    "text": "廣島機場國際線2樓 Maple Lounge 自2026/8/17整修至2027/2/28，正式公告符合邀請的旅客於報到櫃檯領指定店家購物券，而非館內休息。公告發布時國航航班暫停，恢復營運與替代安排依機場最新公告。",
     "links": [
-     518
+     518,
+     992
     ],
     "through": "2027-02-28",
     "afterTitle": "Maple Lounge 整修後入場安排",
@@ -38829,9 +46776,10 @@ const loungeGuide = {
   "MU": {
    "HIJ": {
     "title": "Maple Lounge 整修暫停開放",
-    "text": "廣島機場國際線 2 樓 Maple Lounge 自 2026 年 8 月 17 日起整修，公告停用至 2027 年 2 月 28 日。當日替代安排請洽航空公司。",
+    "text": "廣島機場國際線2樓 Maple Lounge 自2026/8/17整修至2027/2/28，正式公告符合邀請的旅客於報到櫃檯領指定店家購物券，而非館內休息。竣工日期可能調整，請依當日機場公告。",
     "links": [
-     518
+     518,
+     992
     ],
     "through": "2027-02-28",
     "afterTitle": "Maple Lounge 整修後入場安排",
@@ -38850,24 +46798,25 @@ const loungeGuide = {
   },
   "NH": {
    "DEL": {
-    "title": "印度航空館不開放給全日空旅客",
-    "text": "印度航空貴賓室雖已於 2026 年 2 月 16 日重新開放，全日空仍公告本公司執飛航班不適用，請使用指定的 Encalm Privé Lounge。",
+    "title": "全日空現行德里指定館",
+    "text": "全日空現行官方頁列 Encalm Privé 以及 Maharaja Lounge；兩館可用資格不同，豪華經濟艙單憑機票僅適用 Encalm Privé。符合商務艙或指定會籍條件的全日空及星盟成員執飛航班可使用 Maharaja Lounge。",
     "links": [
-     547
+     547,
+     858
     ]
    }
   },
   "BT": {
    "AMS": {
     "title": "暫停提供貴賓室",
-    "text": "airBaltic 將此站列為暫停服務，出發前請再確認開放狀況。",
+    "text": "airBaltic 現行商務貴賓室名單將 AMS 列為暫停提供。一般當日 BT 票且實際執飛商務艙／VIP 會員最多3小時入場的通則，此站暫不適用。",
     "links": [
      608
     ]
    },
    "AYT": {
     "title": "未提供貴賓室",
-    "text": "airBaltic 將此站列為未提供服務。",
+    "text": "airBaltic 現行商務貴賓室名單將 AYT 列為未提供。BT 商務艙或VIP會籍並不保證本站有貴賓室。",
     "links": [
      608
     ]
@@ -38876,46 +46825,54 @@ const loungeGuide = {
   "6E": {
    "IST": {
     "title": "Stretch+ 票價含入場",
-    "text": "IndiGo 的國際線票價表列此站適用 Stretch+ 免費入場，Stretch 未含此項。指定館別、航廈及攜伴請於報到時確認。",
+    "text": "IndiGo 國際票價表列此站 Stretch+ 免費入場；一般 Stretch 不含。實際館別、適用時段及同行人依當班邀請。",
     "links": [
-     613
+     613,
+     988
     ]
    },
    "MAN": {
     "title": "Stretch+ 票價含入場",
-    "text": "IndiGo 的國際線票價表列此站適用 Stretch+ 免費入場，Stretch 未含此項。指定館別、航廈及攜伴請於報到時確認。",
+    "text": "IndiGo 國際票價表列此站 Stretch+ 免費入場；一般 Stretch 不含。但指定由 Norse 濕租執飛的班機，官方另列 Stretch 貴賓室服務，依實際航班及當班邀請。實際館別、適用時段及同行人依當班邀請。",
     "links": [
-     613
+     613,
+     988,
+     989
     ]
    },
    "AMS": {
     "title": "Stretch+ 票價含入場",
-    "text": "IndiGo 的國際線票價表列此站適用 Stretch+ 免費入場，Stretch 未含此項。指定館別、航廈及攜伴請於報到時確認。",
+    "text": "IndiGo 國際票價表列此站 Stretch+ 免費入場；一般 Stretch 不含。但指定由 Norse 濕租執飛的班機，官方另列 Stretch 貴賓室服務，依實際航班及當班邀請。實際館別、適用時段及同行人依當班邀請。",
     "links": [
-     613
+     613,
+     988,
+     989
     ]
    },
    "ATH": {
     "title": "Stretch+ 票價含入場",
-    "text": "IndiGo 的國際線票價表列此站適用 Stretch+ 免費入場，Stretch 未含此項。指定館別、航廈及攜伴請於報到時確認。",
+    "text": "IndiGo 國際票價表列此站 Stretch+ 免費入場；一般 Stretch 不含。實際館別、適用時段及同行人依當班邀請。",
     "links": [
-     613
+     613,
+     988
     ]
    },
    "LHR": {
     "title": "Stretch+ 票價含入場",
-    "text": "IndiGo 的國際線票價表列此站適用 Stretch+ 免費入場，Stretch 未含此項。指定館別、航廈及攜伴請於報到時確認。",
+    "text": "IndiGo 國際票價表列此站 Stretch+ 免費入場；一般 Stretch 不含。實際館別、適用時段及同行人依當班邀請。",
     "links": [
-     613
+     613,
+     988
     ]
    }
   },
   "QF": {
    "EMD": {
-    "title": "區域貴賓室暫停開放",
-    "text": "報到櫃檯旁的 Regional Lounge 暫停服務，復業時間依澳航公告。",
+    "title": "區域貴賓室已恢復營業",
+    "text": "現行澳航館頁列報到櫃檯旁 Regional Lounge 正常營業時間：每班澳航自營航班起飛前 1 小時至末班機出發。",
     "links": [
-     757
+     757,
+     1000
     ]
    },
    "HBA": {
@@ -38945,7 +46902,7 @@ const loungeGuide = {
   "PR": {
    "BNE": {
     "title": "Plaza Premium Lounge 整修暫停開放",
-    "text": "國際航廈 3 樓、77 號登機門附近的環亞館公告整修至 2027 年 1 月 20 日。已預購 myPAL Lounge 者，請向菲航確認當班安排。",
+    "text": "國際航廈出境3樓、77號門附近環亞館，館方公告2026/10/18–2027/1/20整修閉館；機場一般營業時間表仍存在，不代表整修期間開放。已購 myPAL Lounge 者請向菲航確認當班安排。",
     "links": [
      806,
      807,
@@ -38966,7 +46923,7 @@ const loungeGuide = {
   "EK": {
    "DXB": {
     "title": "C 指廊頭等艙館暫停開放",
-    "text": "阿聯酋航空請符合資格的旅客改往 T3 的 B 指廊頭等艙館。請預留往返登機門的時間。",
+    "text": "阿聯酋航空 T3 C 指廊頭等艙館目前關閉，符合資格旅客改往 B 指廊頭等艙館。C9 附近 Emirates Lounge 與商務館屬不同設施；請預留往返登機門時間。",
     "links": [
      221
     ]
@@ -38975,7 +46932,7 @@ const loungeGuide = {
   "EY": {
    "AUH": {
     "title": "赴美預先通關貴賓室暫停開放",
-    "text": "請在出發前向阿提哈德確認當日是否開放。符合資格的赴美旅客可先使用 C、D 指廊間的指定館，再前往美國預先通關區，並預留通關時間。",
+    "text": "阿提哈德規劃旅程 FAQ 仍載赴美預先通關館暫停、符合資格旅客可先用指定頭等或商務館；專頁另列通關館資格，實際營運以航班當日安排。赴美 T A 預先通關一般起飛前2小時抵達（商務／頭等／The Residence 前90分鐘），起飛前1小時關閉。",
     "links": [
      842,
      843

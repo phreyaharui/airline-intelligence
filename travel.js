@@ -140,9 +140,14 @@ const travel = {
         "未列明"
       ],
       [
-        "星盟頭等艙、商務艙",
+        "星盟頭等艙",
+        "The Infinity；2027/1/1 起陪同者須搭同班機",
+        "1 人（依星盟規則）"
+      ],
+      [
+        "星盟商務艙",
         "The Infinity",
-        "未列明"
+        "本人（依艙等）"
       ],
       [
         "銀卡 · 外站",
@@ -165,7 +170,7 @@ const travel = {
         "2 人，同班機"
       ]
     ],
-    "loungeNote": "已具入場資格的銀卡、金卡及鑽石卡搭乘長榮航班，可視空位扣 5,000 哩，另邀 1 位同班旅客使用自營館。桃園 04:30 至 09:30 暫停扣哩攜伴，免費名額依原卡級。",
+    "loungeNote": "長榮或立榮自營國際線且預訂其班號，或長榮執飛且預訂星盟／優連夥伴聯營班號，適用上述會員待遇。長榮執飛但預訂其他非上述夥伴聯營班號時，銀卡不享會籍入場，金卡、鑽石卡均限攜 1 位同班旅客（含孩童）。已具資格的銀卡以上會員搭長榮航班可視空位扣 5,000 哩另邀 1 位同班旅客使用自營館；桃園 04:30–09:30 暫停扣哩攜伴，免費名額依原卡級。",
     "loungeSources": [
       [
         "會員禮遇",
@@ -305,7 +310,7 @@ const travel = {
     "loungeRows": [
       [
         "頭等艙",
-        "ANA SUITE LOUNGE，同行者須搭乘 ANA 集團或星盟成員自營航班",
+        "ANA SUITE LOUNGE，同行者須搭乘 ANA 集團或星盟成員自營航班；2027/1/1 起限同班機",
         "1 人"
       ],
       [
@@ -334,8 +339,23 @@ const travel = {
         "限本人"
       ],
       [
-        "經濟艙付費入場",
-        "限成田、羽田及檀香山出發的指定 ANA 國際線，須為 NH 班號且由全日空執飛",
+        "合資格星盟付費貴賓室會員",
+        "羽田 ANA LOUNGE，依付費會員計畫及指定館資格",
+        "1 人"
+      ],
+      [
+        "ANA Million Miler 貴賓室入場卡",
+        "搭乘 ANA 自營航班，依指定館資格",
+        "1 人，同班機"
+      ],
+      [
+        "經濟艙預購付費入場",
+        "NH 班號及 ANA 執飛（非共掛、非酬賓票），205 票號（墨西哥除外）；Y/B/M/U/H/Q/V/W/S 艙，起飛前 24 小時預購。成田、羽田 JPY 8,800；檀香山 USD 80",
+        "逐人付費，隨行嬰兒免費"
+      ],
+      [
+        "經濟艙機場付費入場",
+        "成田、羽田櫃檯至登機前，NH 班號及 ANA 執飛；Y/B/M/U/H/Q/V/W/S/L/K/X 艙，JPY 13,200，不限制票號；檀香山不提供現場購買",
         "逐人付費，隨行嬰兒免費"
       ]
     ],
@@ -349,15 +369,27 @@ const travel = {
         "https://cad.www.ana.co.jp/en/jp/guide/lounge/international/hnd/"
       ],
       [
+        "2027/1/1 頭等艙攜伴規則 · ANA",
+        "https://www.ana.co.jp/ja/tw/travel-information/lounges/san-francisco/"
+      ],
+      [
         "尊榮會員各館資格",
         "https://cad.www.ana.co.jp/en/jp/amc/premium/service/priority-flight/detail/"
       ],
       [
         "付費入場與兒童收費",
-        "https://www.ana.co.jp/en/it/plan-book/additional-services/paid-lounge-access/"
+        "https://cad.www.ana.co.jp/en/jp/guide/lounge/international/optional_svc/"
+      ],
+      [
+        "舊金山 United Polaris 入場限制",
+        "https://cad.www.ana.co.jp/en/jp/guide/lounge/international/sfo/"
+      ],
+      [
+        "芝加哥 United Polaris 入場限制",
+        "https://cad.www.ana.co.jp/en/eur/travel-information/lounges/chicago/"
       ]
     ],
-    "loungeNote": "以 ANA 集團或星盟成員自營航班為例。白金、鑽石會員可依規定用哩程或升等點數兌換第 2 至 4 位同行者的入場資格。經濟艙付費入場依購買管道及訂位艙等限制，兒童同成人價，ANA SUITE LOUNGE 不適用。",
+    "loungeNote": "以 ANA 集團或星盟成員自營航班為例。白金、鑽石會員可依規定用哩程或升等點數兌換第 2 至 4 位同行者的入場資格。經濟艙付費入場兒童同成人價，ANA SUITE LOUNGE 不適用。ANA Business Basic 或 United Base 票種不得進入舊金山／芝加哥 United Polaris Lounge，其他館依機場及資格確認；不得將此限制套用至 ANA 自營館。",
     "loungeReviewed": "2026-12-20"
   },
   "SQ": {
@@ -510,6 +542,21 @@ const travel = {
         "新航頭等艙、套房攜伴",
         "與同行者一同使用 SilverKris Lounge 頭等艙區",
         "1 人，同班機"
+      ],
+      [
+        "Solitaire PPS 搭酷航",
+        "樟宜 T2 SilverKris 頭等艙區（依營業時間）",
+        "1 人，同班機"
+      ],
+      [
+        "PPS、KrisFlyer 金卡、星盟金卡或 Scoot Plus 搭酷航",
+        "不能只憑該會籍或 Scoot Plus 進入上述貴賓室",
+        "不適用"
+      ],
+      [
+        "新航頭等艙／套房或 Solitaire PPS 抵達樟宜",
+        "新航實際執飛抵達；頭等艙／套房可用 The Private Room 或 SilverKris 頭等艙區；Solitaire PPS 可用 SilverKris 頭等艙區",
+        "抵達禮遇限本人"
       ]
     ],
     "loungeSources": [
@@ -520,10 +567,14 @@ const travel = {
       [
         "入場及攜伴對照表 · PDF",
         "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/flying-withus/lounge/SilverKris-Lounge-and-KrisFlyer-Gold-Lounge-Access.pdf"
+      ],
+      [
+        "PPS 各航司禮遇",
+        "https://www.singaporeair.com/en_UK/us/ppsclub-krisflyer/ppsclub/ppsclub-privileges/ppsclub-privileges-airlines/"
       ]
     ],
-    "loungeNote": "以樟宜出發航班為例。商務艙旅客如另有適用會籍，可依會籍規定攜伴。由酷航執飛的聯營航班另有規定。",
-    "loungeReviewed": "2026-12-20"
+    "loungeNote": "以樟宜為例：星盟其他航司執飛航班，PPS／Solitaire PPS 金卡禮遇按實際艙等：經濟或優選經濟使用 KrisFlyer Gold，商務使用 SilverKris 商務區；星盟頭等可使用 SilverKris 頭等區。會員攜伴須同班，The Private Room 不接受同行賓客；新航商務艙僅憑機票限本人。酷航執飛的新航共掛航班僅 Solitaire PPS 享該特例。T2 館整修期間請依現場營運安排。",
+    "loungeReviewed": "2026-12-31"
   },
   "TG": {
     "scope": "亞洲區內國際線 · 計件制",
@@ -605,8 +656,13 @@ const travel = {
     "loungeRows": [
       [
         "皇家風蘭金卡、白金卡、星空聯盟金卡",
-        "搭乘星盟航班，可邀符合資格的同行者",
-        "1 人"
+        "搭乘星盟航班，使用具星盟金卡標誌館",
+        "1 人，同班機"
+      ],
+      [
+        "皇家風蘭白金卡",
+        "搭乘泰航實際執飛國際線，不限艙等，使用曼谷 Royal First Lounge 或其他泰航頭等館（如有）",
+        "1 人，同一泰航航班"
       ],
       [
         "皇家商務艙",
@@ -615,8 +671,13 @@ const travel = {
       ],
       [
         "皇家頭等艙",
-        "曼谷 Royal First Lounge，同行者須同日搭乘星盟國際線",
-        "1 人"
+        "曼谷 Royal First Lounge；2027/1/1 起星盟頭等艙同行須同班機",
+        "1 人，2026 年須同日合資格星盟國際線"
+      ],
+      [
+        "United Club／Maple Leaf Club Worldwide 付費會籍",
+        "搭當日星盟航班，指定泰航 Royal Silk／Royal Orchid 館",
+        "依合資格付費會籍可帶 1 人"
       ]
     ],
     "loungeSources": [
@@ -627,9 +688,18 @@ const travel = {
       [
         "泰航各站與入場資格",
         "https://www.thaiairways.com/en-hk/content/ground-services/lounges/"
+      ],
+      [
+        "皇家風蘭卡籍權益",
+        "https://www.thaiairways.com/en-th/content/status-and-benefits/"
+      ],
+      [
+        "泰航各站與星盟付費會籍",
+        "https://www.thaiairways.com/en-gb/content/ground-services/lounges/"
       ]
     ],
-    "loungeReviewed": "2026-12-20"
+    "loungeReviewed": "2026-12-31",
+    "loungeNote": "泰航及星盟會員依實際航班與指定館別入場。若為星盟 Connecting Partner 航班，須與星盟成員接續航班的合資格行程。當日或翌日 05:00 前依營業時間（並須符合航班資格）。"
   },
   "UA": {
     "scope": "高雄往返東京成田",
@@ -718,8 +788,8 @@ const travel = {
     "venue": "聯合航空 · Polaris 北極星貴賓室與 United Club",
     "loungeRows": [
       [
-        "Polaris 標準／彈性票",
-        "聯航北極星貴賓室。合格行程的出發、轉機及抵達站，含指定美國跨洲與夏威夷航班",
+        "Polaris 合格非 Base 票價",
+        "聯航北極星貴賓室；長程國際線合資格行程，以及 2026 年起分階段推出的指定美國跨洲／夏威夷 Polaris 標準或彈性票。出發、轉機及抵達站仍須有管制區通行資格",
         "限本人"
       ],
       [
@@ -729,12 +799,12 @@ const travel = {
       ],
       [
         "指定夥伴長程頭等艙",
-        "全日空、漢莎、瑞航。限從該站搭長程國際線出發時使用 Polaris",
+        "依出發站公布的合作航司與長程國際航班資格使用 Polaris",
         "1 人，同班機"
       ],
       [
         "指定夥伴長程商務艙",
-        "全日空、紐航、ITA，及漢莎、瑞航、奧航、布魯塞爾航空合格 Basic 或 Flex。限長程國際線出發站的 Polaris",
+        "全日空 Business Basic、漢莎 Business Light 等不符合；須核對實際出發站與票價類別，不可只憑商務艙",
         "限本人"
       ],
       [
@@ -800,9 +870,18 @@ const travel = {
       [
         "United Club 攜伴規定",
         "https://awardwallet.com/airlines/united-mileageplus/united-club-access"
+      ],
+      [
+        "全日空 · 舊金山館別與票種限制",
+        "https://www.ana.co.jp/ja/tw/travel-information/lounges/san-francisco/"
+      ],
+      [
+        "漢莎 · 貴賓室入場規則",
+        "https://www.lufthansa.com/hk/en/admission-rules"
       ]
     ],
-    "loungeNote": "星盟金卡、United Club 會籍或單次券都不能單獨進入 Polaris。自 2026 年 4 月 14 日起，單憑長榮或新航商務艙也不含 Polaris。轉機或抵達時仍須能進入所在管制區。"
+    "loungeNote": "星盟金卡、United Club 會籍或單次券都不能單獨進入 Polaris。自 2026 年 4 月 14 日起，單憑長榮或新航商務艙也不含 Polaris。轉機或抵達時仍須能進入所在管制區。",
+    "loungeReviewed": "2026-12-31"
   },
   "CI": {
     "scope": "華航自營國際線 · 一般個人機票",
@@ -971,7 +1050,7 @@ const travel = {
         "未列明"
       ]
     ],
-    "loungeNote": "扣哩適用桃園、高雄、曼谷、東京成田及舊金山自營館。會員與受邀人皆須搭乘當日華航或華信自營國際線出境。當天到館申請，視容量受理。未滿 2 歲同行嬰兒免扣哩，滿 2 歲比照成人。",
+    "loungeNote": "華夏會籍自家待遇限華航或華信自營國際航班，與他航共用班號不適用；天合聯盟另依聯盟規則。扣哩適用桃園、高雄、曼谷、東京成田及舊金山自營館。會員與受邀人皆須搭乘當日華航或華信自營國際線出境。當天到館申請，視容量受理。未滿 2 歲同行嬰兒免扣哩，滿 2 歲比照成人。",
     "loungeSources": [
       [
         "桃園貴賓室",
@@ -1000,6 +1079,10 @@ const travel = {
       [
         "曼谷機場",
         "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+      ],
+      [
+        "金卡自營國際線及共用班號",
+        "https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits/gold.html"
       ]
     ],
     "loungeReviewed": "2026-12-20"
@@ -1084,27 +1167,61 @@ const travel = {
     "venue": "出發航廈 · 法航貴賓室",
     "loungeRows": [
       [
-        "Flying Blue 金卡、白金卡",
-        "受邀者須同搭法航、荷航或天合聯盟航班，一同報到，視座位而定",
-        "1 人"
+        "Flying Blue 金卡",
+        "法航／荷航及天合合資格航班，指定館",
+        "1 人，成人或兒童"
+      ],
+      [
+        "Flying Blue 白金卡",
+        "法航／荷航指定館",
+        "1 人及未滿18歲同行子女不限人數"
       ],
       [
         "Flying Blue Ultimate",
-        "符合入場條件時可免費攜伴",
-        "最多 8 人"
+        "法航／荷航自營館，依資格",
+        "最多 8 位同行"
+      ],
+      [
+        "天合聯盟 Elite Plus",
+        "符合聯盟及指定館條件，出發前 3 小時或轉機期間",
+        "1 位同班旅客"
+      ],
+      [
+        "La Première",
+        "指定頭等艙禮遇",
+        "1 人及未滿12歲同行兒童不限人數"
       ],
       [
         "商務艙 Standard、Flex",
         "票價含本人入場",
         "限本人"
+      ],
+      [
+        "商務 Light、Premium、經濟、銀卡／Explorer",
+        "依館別容量及付費 Lounge Option，銀卡指定提前購買享25%折扣",
+        "另購"
       ]
     ],
     "loungeSources": [
       [
         "貴賓室",
         "https://wwws.airfrance.us/information/prepare/salons"
+      ],
+      [
+        "法航 · 貴賓室完整入場條件",
+        "https://armenia.airfrance.com/information/prepare/salons"
+      ],
+      [
+        "法航 · 付費服務條款",
+        "https://armenia.airfrance.com/information/legal/edito-option-salon"
+      ],
+      [
+        "Flying Blue · 各卡級對照",
+        "https://www.flyingblue.com/en/programme/more-info/tier-benefits"
       ]
-    ]
+    ],
+    "loungeNote": "限出發航廈的館別，受邀同行者須一同至接待櫃檯並搭法航、荷航或天合合資格航班。天合菁英加級同行必須同班，Ultimate 的八人權益不是所有天合聯盟館。無成人陪伴未成年人不可入場。付費選項一般可於起飛前3小時使用。",
+    "loungeReviewed": "2026-12-31"
   },
   "KL": {
     "scope": "荷航經濟艙",
@@ -1206,22 +1323,40 @@ const travel = {
       ],
       [
         "天合聯盟 Elite Plus",
-        "同日轉機時，於起飛前 3 小時內入場",
-        "1 人，同班機"
+        "起飛前3小時內；轉機期間可入場（不限制3小時）",
+        "同班1人"
       ],
       [
-        "商務艙 Standard、Flex",
-        "憑艙等及票種入場",
-        "未列明"
+        "商務艙 Standard／Flex",
+        "憑合資格艙等及票種；Light 不自動含入場",
+        "本人"
+      ],
+      [
+        "付費入場",
+        "依容量開放；起飛前3小時；線上訂票／My Trip／報到購買",
+        "按人，Silver 預購25%折扣"
       ]
     ],
     "loungeSources": [
       [
         "皇冠貴賓室",
         "https://www.klm.com/information/airport/crown-lounges"
+      ],
+      [
+        "全球合作館",
+        "https://www.klm.com/information/airport/worldwide-lounges"
+      ],
+      [
+        "付費條款",
+        "https://www.klm.com/information/legal/extra-options/paid-lounge-access?showredirectnotice=us"
+      ],
+      [
+        "Flying Blue 會籍權益",
+        "https://oman.klm.com/information/flying-blue/program/benefits"
       ]
     ],
-    "loungeNote": "適用於搭乘荷航自營航班或天合聯盟執飛的國際線，限出發或轉機當日。"
+    "loungeNote": "同日出發或轉機、KLM 實際執飛或天合聯盟國際航班；Flying Blue Gold、Platinum、Ultimate 與符合條件同行可早於3小時入場。Gold/Platinum 子女及合作航班另依 Flying Blue 條款。",
+    "loungeReviewed": "2026-12-31"
   },
   "DL": {
     "scope": "美國國內線 · Delta Main",
@@ -1307,6 +1442,41 @@ const travel = {
         "純美國國內行程",
         "不適用上述會員禮遇",
         "不適用"
+      ],
+      [
+        "達美金／白金／鑽石搭 Delta First",
+        "當日至墨西哥、加拿大、中美洲的合資格 Delta First 或合作方同等艙等",
+        "1 人亦須同等艙等"
+      ],
+      [
+        "Delta One／天合高階艙等",
+        "當日國內 Delta One、當日國際 Delta One 或其國內轉機；其他天合國際頭等／商務全航段須確認在兩艙",
+        "限本人"
+      ],
+      [
+        "Delta Sky Club Executive／終身會籍",
+        "Sky Club；合資格當日 Delta／夥伴（終身會員可搭任一航空）",
+        "2 人或配偶／伴侶及未滿21歲子女；另加2位每人USD50或5,000哩"
+      ],
+      [
+        "Delta Sky Club Individual",
+        "Sky Club，當日 Delta 或合資格夥伴航班；僅 Medallion 可新購／續會",
+        "最多2人或配偶／伴侶及未滿21歲子女，每人USD50或5,000哩"
+      ],
+      [
+        "LATAM 合作禮遇",
+        "LATAM 商務，或 LATAM Black Signature／Black／Platinum 任意艙等；當日 Delta／LATAM 國際或相應轉機",
+        "商務票本人；符合會員1人"
+      ],
+      [
+        "WestJet 合作禮遇",
+        "WestJet 商務，當日 Delta／WestJet 國際或轉機；WestJet Gold／Platinum 限美加跨境 Delta／WestJet 實際執飛",
+        "商務票本人；符合會員1人"
+      ],
+      [
+        "Delta One Lounge（獨立於 Sky Club）",
+        "當日 Delta One 出發／抵達且可進入管制區；或指定夥伴兩艙班出發／轉機；Delta 360 另含 Delta First（不含 First Basic）。2027/1/19 起 Basic Business 不適用",
+        "未滿2歲免費；一般無同行，Delta 360 可付費攜家屬或2人，每人USD100或10,000哩，同日 Delta 實際執飛"
       ]
     ],
     "loungeSources": [
@@ -1321,10 +1491,14 @@ const travel = {
       [
         "達美各站貴賓室",
         "https://www.delta.com/us/en/delta-sky-club/locations"
+      ],
+      [
+        "達美 · Sky Club 館規",
+        "https://www.delta.com/us/en/delta-sky-club/house-rules"
       ]
     ],
-    "loungeNote": "以上為 Delta Sky Club 規則。Delta One Lounge 另核對當日票種，國際夥伴貴賓室依各站規定。",
-    "loungeReviewed": "2026-12-20"
+    "loungeNote": "Sky Club：一般起飛前3小時，轉機及延誤例外；Delta 360 與既有終身會籍不受3小時限制。美國與加勒比間不算此處合格國際旅行。達美金／白金／鑽石在合作方營運或天合聯盟品牌館可依聯盟規則使用任意艙等；日本發行 Delta SkyMiles Amex Gold 的達美金以上可用國際行程特例（非 Main Basic）。Main Basic／合作方同等經濟 Light 不可用 Sky Club；2027/1/19 起 Comfort Basic、First Basic、Premium Select Basic、Basic Business 另需有效入場憑證，如會籍或合格未過期單次券（不再販售），信用卡另依其條款。Delta One Lounge 不接受 Sky Club 會籍、信用卡或日票；2027/1/19 起 Basic Business 禁入，Delta 360 攜伴亦排除 Basic。",
+    "loungeReviewed": "2026-12-31"
   },
   "VN": {
     "scope": "台灣出發前往越南",
@@ -1401,8 +1575,8 @@ const travel = {
     "loungeRows": [
       [
         "Lotusmiles 金卡",
-        "搭乘越航自營航班，僅憑會籍的免費攜伴",
-        "未列明"
+        "搭乘越航自營航班可本人免費入指定館",
+        "限本人；可另扣哩邀請"
       ],
       [
         "Lotusmiles 白金卡",
@@ -1410,9 +1584,19 @@ const travel = {
         "1 人"
       ],
       [
-        "商務艙",
-        "搭乘越航自營航班",
-        "未列明"
+        "商務艙或付費升等商務艙",
+        "搭乘越航自營航班，可本人免費入指定館",
+        "未列免費攜伴"
+      ],
+      [
+        "天合聯盟 Elite Plus",
+        "合資格天合國際線；越南境內國內館需符合越南轉機條件：24 小時內銜接兩天合執飛航班",
+        "1 人，轉機國內館同行須搭越航；聯盟同行規則須同班"
+      ],
+      [
+        "付費電子券",
+        "指定商務艙貴賓室，可購券贈他人，有效期發出後 6 個月",
+        "按券資格"
       ],
       [
         "Lotusmiles 百萬哩會員",
@@ -1435,7 +1619,7 @@ const travel = {
         "https://www.vietnamairlines.com/us/en/lotusmiles/redeem-mile/other-redemption/business-lounge"
       ]
     ],
-    "loungeNote": "扣哩攜伴與免費名額分開計算。受讓人名單內每人國內線 2,500 哩、國際線 4,500 哩，名單外加收 20%。",
+    "loungeNote": "扣哩攜伴與免費名額分開計算。越南境內館受讓人名單內每人國內線 2,500 哩、國際線 4,500 哩，名單外加收 20%。入場出示旅行證件、登機證及實體或 App 會員卡。貴賓室服務不等於 SkyPriority 或接駁車。",
     "loungeReviewed": "2026-12-20"
   },
   "CX": {
@@ -1515,29 +1699,46 @@ const travel = {
         "https://www.cathaypacific.com/cx/zh_TW/book-a-trip/book-flights/new-economy-fares.html"
       ]
     ],
-    "venue": "國泰自營商務艙貴賓室",
+    "venue": "國泰自營頭等艙及商務艙貴賓室",
     "loungeRows": [
       [
         "國泰銀卡",
-        "國泰銷售且執飛的航班",
+        "商務艙貴賓室，2026 年國泰銷售且執飛；2027/1/1 起條款改為國泰銷售或執飛航班",
         "限本人"
       ],
       [
         "國泰金卡",
-        "國泰或寰宇一家成員銷售且執飛的航班",
+        "商務艙貴賓室，國泰或寰宇一家合資格航班",
         "1 人"
       ],
       [
         "國泰鑽石卡",
-        "國泰或寰宇一家成員銷售且執飛的航班",
-        "2 人"
+        "頭等艙／商務艙貴賓室，國泰或寰宇一家合資格航班",
+        "國泰自營館 2 人；其他聯盟館依聯盟規則"
+      ],
+      [
+        "國泰 Diamond Exec（2027/1/1 起）",
+        "頭等艙／商務艙貴賓室；國泰及寰宇一家合資格航班",
+        "國泰航班 2 人；寰宇一家航班請按館別確認，官方 FAQ 列 1 人"
       ]
     ],
-    "loungeNote": "同行者須在同一筆訂位，或同日搭乘相同航線，並與會員一起入場。符合資格且年滿 18 歲的會員攜帶未滿 2 歲孩童，不計入攜伴名額。",
+    "loungeNote": "2027/1/1 起國泰自營館條款第 13 條：金卡、鑽石與 Diamond Exec 適用國泰銷售或執飛、或寰宇一家銷售且執飛之航班。第 13.3 條列國泰自營館鑽石與 Diamond Exec 兩名同行；其他聯盟館通常一名。同行者須同一訂位或同日相同航線的合資格航班且同時入場；符合資格且超過 18 歲會員攜帶未滿 2 歲孩童不計名額。國泰銷售且紐航執飛香港往返奧克蘭，銀卡本人、金卡一名、鑽石及 Diamond Exec 兩名可入紐航商務館；後三者符合條件亦可使用基督城或威靈頓經奧克蘭國內館。2027 起綠卡 200 分及金／鑽中途貴賓室券取消；銀卡 450 分仍有兩張，與國泰會員同飛；2026 已發券保留自發出起 12 個月。",
     "loungeSources": [
       [
         "會員與攜伴條款",
         "https://www.cathaypacific.com/content/dam/cx/membership/tncs/cathay-membership-programme-tncs-20260817_en.pdf#page=9"
+      ],
+      [
+        "2027 會員使用條款第13、23條",
+        "https://www.cathaypacific.com/content/dam/focal-point/cx/membership/programme-update/Cathay-membership-programme-conditions-of-use-2027-enWW.pdf"
+      ],
+      [
+        "Diamond Exec 官方問答",
+        "https://www.cathaypacific.com/cx/en_TW/faqs/cathay-membership-programme/programme-updates-in-2027/diamond-exec/what-are-the-benefits-of-diamond-exec-status.html"
+      ],
+      [
+        "2027 年度變更",
+        "https://www.cathaypacific.com/cx/en_TW/membership/programme-update/terms-and-conditions-key-changes-2027.html"
       ]
     ],
     "loungeReviewed": "2026-12-20"
@@ -1629,8 +1830,8 @@ const travel = {
     "loungeRows": [
       [
         "JMB Crystal",
-        "單憑此卡級無法使用出發貴賓室",
-        "不適用"
+        "現行無國際館入場；國內 Sakura 活動券2026年度6次至2027/3/31，2027年度3次",
+        "現行國內券本人"
       ],
       [
         "JMB Sapphire、JAL Global Club",
@@ -1679,10 +1880,26 @@ const travel = {
       [
         "羽田櫻花貴賓室",
         "https://www.jal.co.jp/ja-jp/jal-experience/lounge/hnd-sakura.html"
+      ],
+      [
+        "會員陪同及兒童",
+        "https://www.jal.co.jp/jp/en/jalmile/jgc/lounge.html"
+      ],
+      [
+        "國際與日本國內線轉機",
+        "https://www.jal.co.jp/jp/en/inter/service/lounge/topics/transit/index.html"
+      ],
+      [
+        "國際線各艙等（英文）",
+        "https://www.jal.co.jp/jp/en/inter/service/lounge/member/class.html"
+      ],
+      [
+        "2027 e券及同行哩程改制公告",
+        "https://www.jal.co.jp/jp/ja/info/2026/jmb/lounge_coupon/"
       ]
     ],
-    "loungeNote": "以上以日航自營航班為例。符合資格的會員可另用貴賓室使用券邀請第 2、3 位同行者進入 Sakura Lounge，頭等艙貴賓室不適用此券。",
-    "loungeReviewed": "2026-12-20"
+    "loungeNote": "以上以日航自營航班為例。符合資格的會員可另用貴賓室使用券邀請第 2、3 位同行者進入 Sakura Lounge，頭等艙貴賓室不適用此券。國際線未滿 2 歲不計同行名額，國內線未滿 3 歲不計。其他航司執飛共掛班依實際執飛航司政策；經濟艙共掛不適用。日航國際線頭等／商務與日本國內線當日轉機（含符合條件次日 06:00 前）可用兩段出發館；豪經／Flex Y 僅國際線出發館。轉接寰宇一家國際頭等／商務，限同機場轉機可用日本國內線館。羽田 TIAT 淋浴室屬日航特定抵達禮遇，不屬聯盟權益。 官方公告預計2027/6起，電子券採每人1張（最多4張）並可用國內、國際 Sakura，海外合作館及頭等／Diamond Premier 不適用；不同券及會籍／艙等權益不得併用。第二、三位同行者哩程券國內2,000不變、國際由2,000調為3,000；JMB Crystal 國內1,000不變。JMB elite／CLUB EST／Crystal／LEXUS／Luxury Card 年度券數另按公告生效日。確切日期待公布。",
+    "loungeReviewed": "2026-12-31"
   },
   "BA": {
     "scope": "英航自營經濟艙",
@@ -1763,18 +1980,62 @@ const travel = {
     "venue": "英航 · 指定貴賓室",
     "loungeRows": [
       [
-        "英航銀卡、金卡",
-        "搭乘英航或寰宇一家成員執飛的定期航班，受邀者也須搭英航或聯盟航班",
+        "英航銀卡／寰宇一家藍寶石",
+        "英航／聯盟合資格定期航班，商務艙館",
+        "1 人，須英航／聯盟合資格航班"
+      ],
+      [
+        "英航金卡／寰宇一家綠寶石",
+        "英航／聯盟合資格定期航班，頭等或商務艙館",
+        "1 人，須英航／聯盟合資格航班"
+      ],
+      [
+        "英航 Club Europe／Club World／First",
+        "定期航班指定館；頭等艙可用指定頭等館及 Concorde Room",
+        "依頭等／聯盟資格"
+      ],
+      [
+        "Concorde Room（LHR T5）",
+        "英航 First；英航金卡達 70,000 Tier Points 且英航指定消費取得至少 56,000；往後每年 45,000／36,000 門檻可於符合英航或聯盟航班時續享",
+        "符合條件會員 1 人"
+      ],
+      [
+        "Chelsea Lounge（JFK T8）",
+        "金／銀卡搭 First；或上列額外金卡門檻並搭英航長程或美航長程、橫跨美國及國際短程，其他聯盟航司不適用",
+        "符合條件會員 1 人"
+      ],
+      [
+        "英航金卡共掛特例",
+        "ba.com 訂 Aer Lingus／Vueling 等合資格共掛航班可用英航頭等／商務館",
+        "限本人"
+      ],
+      [
+        "合作會籍",
+        "AerClub Platinum／Concierge 搭英航執飛跨大西洋；南航明珠鉑金／金卡搭英航服務並出示 APP 電子卡，指定商務館",
         "1 人"
+      ],
+      [
+        "抵達貴賓室",
+        "英航金卡搭 First、Club World、World Traveller Plus 或 World Traveller；銀卡搭 First、Club World",
+        "限本人"
       ]
     ],
-    "loungeNote": "Concorde Room 另有入場門檻。",
+    "loungeNote": "各館容量以現場為準；頭等館餐飲服務可能另限頭等艙旅客。英航於 2027/1/4 起將皇家約旦航空 Gold Sparrow 認定為寰宇一家紅寶石而非藍寶石，不再僅憑該會籍進館。",
     "loungeSources": [
       [
         "貴賓室",
         "https://www.britishairways.com/content/the-british-airways-club/about-the-club/tiers-and-benefits/lounge-access"
+      ],
+      [
+        "英航 · 頭等貴賓室",
+        "https://www.britishairways.com/content/information/lounges/first"
+      ],
+      [
+        "英航 · 寰宇一家禮遇",
+        "https://www.britishairways.com/content/information/partners-and-alliances/oneworld/frequent-flyer-benefits"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   },
   "QR": {
     "scope": "亞洲往返杜哈經濟艙",
@@ -1867,23 +2128,43 @@ const travel = {
     "loungeRows": [
       [
         "Privilege Club 銀卡",
-        "指定貴賓室，另有杜哈同行券每年 2 張",
+        "指定銀卡館；杜哈同行券每年 2 張",
         "限本人"
       ],
       [
         "Privilege Club 金卡",
-        "指定貴賓室，另有杜哈同行券每年 4 張",
+        "杜哈金卡館；杜哈同行券每年 4 張",
         "1 人"
       ],
       [
         "Privilege Club 白金卡",
-        "指定貴賓室，另有杜哈同行券每年 5 張",
-        "2 人"
+        "杜哈白金卡館；合資格商務艙可用 Al Safwa，含白金的 Business Lite 例外；另有杜哈同行券每年 5 張",
+        "2 人；Al Safwa 攜伴亦須持 QR 合格商務艙票"
       ],
       [
-        "Premium Lounge",
-        "仍須持符合資格的機票",
-        "未列明"
+        "First Elite",
+        "杜哈 Al Safwa、Al Mourjan 與指定抵達館",
+        "依艙等及會籍"
+      ],
+      [
+        "Business Classic／Comfort／Elite",
+        "Al Mourjan South 或 The Garden 及指定抵達館；Al Safwa 可另購，白金例外",
+        "限本人"
+      ],
+      [
+        "Business Lite",
+        "不含一般商務艙館；合格會籍可用指定會員館，白金另享 Al Safwa 例外",
+        "依會籍"
+      ],
+      [
+        "寰宇一家綠寶石／藍寶石",
+        "杜哈指定 Platinum／Gold 會員館，不等於 Al Safwa 或 Al Mourjan",
+        "1 人"
+      ],
+      [
+        "指定付費館",
+        "依票種購買指定館，杜哈單次最長 6 小時；並非所有票種皆可購買所有館",
+        "按每人付費"
       ]
     ],
     "loungeSources": [
@@ -1894,9 +2175,26 @@ const travel = {
       [
         "各級會籍與杜哈同行券",
         "https://www.qatarairways.com/en-qa/Privilege-Club/member_benefits.html"
+      ],
+      [
+        "卡達 · 會員分級與攜伴",
+        "https://www.qatarairways.com/en-mt/Privilege-Club/member_benefits.html"
+      ],
+      [
+        "卡達 · 各票價／會籍館別及付費表",
+        "https://www.qatarairways.com/tradeportal/en-th/ancillaryservices/Lounge-Services.html"
+      ],
+      [
+        "卡達 · Al Mourjan",
+        "https://www.qatarairways.com/en/lounges/al-mourjan.html"
+      ],
+      [
+        "卡達 · The Garden",
+        "https://www.qatarairways.com/en-ae/lounges/al-mourjan-garden.html"
       ]
     ],
-    "loungeNote": "以會籍攜伴或兌換杜哈同行券時，雙方均須搭乘卡達航空銷售且執飛的航班，起飛時間相差不得超過 3 小時。使用同行券時會員須在場。Premium Lounge 另有票種限制。"
+    "loungeNote": "卡達會員攜伴或杜哈同行券須搭乘 QR 銷售且實際執飛的航班，雙方起飛時間相差不逾 3 小時，兌換時會員在場。QR 高端館（倫敦、巴黎、曼谷、新加坡等）依合格頭等／商務票種，不能只憑聯盟會籍。杜哈付費規則與抵達館另有票號、票種限制。",
+    "loungeReviewed": "2026-12-31"
   },
   "QF": {
     "scope": "澳洲往返亞洲 · 經濟艙",
@@ -1983,21 +2281,31 @@ const travel = {
     "loungeRows": [
       [
         "澳航金卡",
-        "國際商務艙貴賓室，搭乘當日 QF 自營國際線",
-        "成人 1 人，另最多 2 名兒童"
+        "Qantas Club／Regional／International Business；合格 QF、國內JQ、寰宇或指定夥伴（航班依館）",
+        "QF合格航班1位成人及最多2位4–17歲兒童"
       ],
       [
         "澳航 Platinum",
-        "澳航國際線貴賓室，持 QF 班號機票",
-        "成人 1 人，另最多 2 名兒童"
+        "Qantas Domestic Business／International First 等指定館；合格當日澳航、國內JQ、寰宇或指定夥伴；指定國內抵達亦可用",
+        "QF合格航班1位成人及最多2位4–17歲兒童"
       ],
       [
         "澳航 Platinum One",
-        "澳航國際線貴賓室，持 QF 班號機票",
-        "成人 1 人，另最多 2 名兒童"
+        "按 Platinum 高階館，國際 JQ 仍依專屬頁可用指定澳航國際館；指定國內抵達亦可用",
+        "QF合格航班1成人及2位4–17歲兒童，JQ國際1位合格同行"
+      ],
+      [
+        "寰宇藍寶石／綠寶石",
+        "依聯盟合格航班及商務／頭等館；藍寶石不含澳航國內 Business Lounge",
+        "1人"
+      ],
+      [
+        "Qantas Club 付費會籍",
+        "指定QF／國內JQ與各館合作條款；Flexible不含一般合作館",
+        "依會籍類型"
       ]
     ],
-    "loungeNote": "兒童限 4 至 17 歲。成人同行者須搭乘同日符合該卡級規定的航班，適用的合作航空公司依卡級而異。",
+    "loungeNote": "自2026/7/1起，Gold／Platinum／Qantas Club搭國際JQ班號不再憑會籍入場；QF共掛、JQ國內、Business Max或Platinum One專屬資格另依規定。澳航自營兒童規則限符合條件的QF銷售且執飛；寰宇一般1人，未滿2歲不計。EK、MU（澳中航線或指定中國國內）、NZ、LA等合作館依各站及票號；Platinum及Platinum One的澳航國內抵達館可按合資格當日航班使用。",
     "loungeSources": [
       [
         "金卡權益",
@@ -2026,9 +2334,17 @@ const travel = {
       [
         "寰宇一家攜伴條款",
         "https://www.oneworld.com/airport-lounges"
+      ],
+      [
+        "澳航 · 現行入場總表",
+        "https://www.qantas.com/en-au/at-the-airport/lounges/access"
+      ],
+      [
+        "澳航 · Platinum 抵達",
+        "https://www.qantas.com/en-us/frequent-flyer/status-tiers/platinum"
       ]
     ],
-    "loungeReviewed": "2026-12-21"
+    "loungeReviewed": "2026-12-31"
   },
   "JX": {
     "scope": "星宇自營國際線 · 一般個人機票",
@@ -2190,7 +2506,7 @@ const travel = {
         "依當站確認"
       ]
     ],
-    "loungeNote": "限星宇實際營運航班，同行者須與會員搭同一航班。自 2027/1/1 起，COSMILE 7.0.0 擴大自營館會員適用至台中、高雄，舊站頁與新制不一致時請依生效日期及現場安排。",
+    "loungeNote": "限星宇實際營運航班，訂位／開票時輸入 COSMILE 卡號，依搭機日卡級享禮遇（2024/5/1 起團體票價產品也適用）；同行者須同班機，入場出示登機證及必要時會員卡。自 2027/1/1 起自營館會員適用至台中、高雄；台中不開放自費入場，高雄商務艙同行者視空間可自費（費用未公開）。容量不足另安排，依各機場規範及生效日期。",
     "loungeSources": [
       [
         "桃園第二航廈",
@@ -2323,6 +2639,26 @@ const travel = {
         "Skywards 白金卡",
         "杜拜頭等艙、商務艙貴賓室及外站指定阿聯酋航空貴賓室",
         "成人 1 人，另最多 2 名兒童"
+      ],
+      [
+        "頭等艙／商務 Saver、Flex、Flex Plus",
+        "杜拜頭等或商務館及指定海外 EK 館，Business Special、豪經、經濟需自費（另有合資格會籍除外）",
+        "單憑艙等依適用館規"
+      ],
+      [
+        "搭 flydubai 的 Skywards 金／白金",
+        "DXB T2 flydubai 商務館、外站指定 flydubai 館；DXB T3 B/C 金卡用 EK 商務館、白金用 EK 頭等館",
+        "T2／海外 flydubai 館本人；T3 金1名成人或兒童，白金1成人及2名未滿17歲兒童"
+      ],
+      [
+        "搭澳航實際執飛的 Skywards 金／白金",
+        "金卡澳航 Club 國內館及澳歐亞洲國際商務館；白金另可用國內高階館及適用國際頭等館",
+        "金1成人；白金1成人及2名未滿17歲兒童，同班"
+      ],
+      [
+        "Skywards 金／白金加拿大合作",
+        "往返 DXB–加拿大 YYZ／YUL 的 EK 或 AC 實際執飛行程及相應轉接，可用 Maple Leaf Lounge",
+        "金1成人或兒童；白金1成人及2名未滿17歲兒童，同班"
       ]
     ],
     "loungeSources": [
@@ -2333,9 +2669,14 @@ const travel = {
       [
         "杜拜及海外貴賓室攜伴",
         "https://www.emirates.com/us/english/experience/our-lounges/paid-lounge-access/"
+      ],
+      [
+        "Skywards · 計畫規則及合作館",
+        "https://www.emirates.com/english/skywards/emirates-skywards-programme-rules/"
       ]
     ],
-    "loungeNote": "會員與同行者須搭乘同一班阿聯酋航空或澳洲航空執飛、掛 EK 班號的航班。金卡可帶 1 名成人或兒童，白金卡的兒童名額適用未滿 17 歲者。杜拜商務艙 Special 票本身不含免費入場。"
+    "loungeNote": "會員與同行者須搭乘同一班阿聯酋航空或澳洲航空執飛、掛 EK 班號的航班。金卡可帶 1 名成人或兒童，白金卡的兒童名額適用未滿 17 歲者。杜拜商務艙 Special 票本身不含免費入場。 杜拜及指定外站一般可付費入館最多4小時，未滿2歲免費、2–11歲半價；每4小時超時另計，付款入場後不退費。杜拜商務館 USD175（會員150）、頭等300（會員250）、商務升頭等175（會員150），指定海外155（會員125），皆未稅。曼谷與香港付費服務需管理訂位或客服查詢；香港可否加購依當班確認。會員不適用其他航司執飛的一般 EK 共掛，澳航共掛例外；專屬合作條款另列。",
+    "loungeReviewed": "2026-12-31"
   },
   "EY": {
     "scope": "國際線經濟艙",
@@ -2428,7 +2769,7 @@ const travel = {
     "loungeRows": [
       [
         "商務艙 Comfort、Deluxe",
-        "含商務艙館。Value 一般須另付費，GuestSeat 依兌換條件",
+        "含商務艙館；2025/3/4 起出票或重開的 Value 一般須付費，2025/11/13 起 Promo 同樣按票價類型；酬賓票按實際兌換票種（Saver Award 等）",
         "依票種"
       ],
       [
@@ -2439,7 +2780,7 @@ const travel = {
       [
         "Etihad Guest 銀卡",
         "阿布達比商務艙館，依自選權益",
-        "依當站確認"
+        "選定本人使用"
       ],
       [
         "Etihad Guest 金卡",
@@ -2452,14 +2793,19 @@ const travel = {
         "同筆訂位 1 人"
       ],
       [
-        "Etihad Guest 鑽石卡",
-        "阿布達比頭等艙館，依自選權益",
-        "同筆訂位 2 人"
+        "Etihad Guest Emerald（最高卡級）",
+        "阿布達比及合資格外站館依現行會員條款和預選權益",
+        "同行名額依帳戶權益與同班資格"
       ],
       [
         "經濟艙",
         "指定機場可付費入場",
         "依當站確認"
+      ],
+      [
+        "升等後的貴賓室",
+        "競標或哩程升等成功，僅升等航段按新艙等及現場館別提供",
+        "依合資格艙等"
       ]
     ],
     "loungeSources": [
@@ -2478,9 +2824,21 @@ const travel = {
       [
         "阿提哈德 · 入口與赴美預先通關館公告",
         "https://www.etihad.com/en-ae/help/faq/plan-your-trip"
+      ],
+      [
+        "Etihad Guest · 現行卡級與權益",
+        "https://www.etihad.com/en-tw/etihadguest/tiers-and-benefits"
+      ],
+      [
+        "阿提哈德 · 付費與升等法律條款",
+        "https://www.etihad.com/en/legal/terms-and-conditions"
+      ],
+      [
+        "Etihad Guest · 兌換票新名稱",
+        "https://www.etihad.com/en-us/news/etihad-guest-introduces-full-flexible-option-across-every-seat-onboard-and-rebrands-guestseat-to-saver-award"
       ]
     ],
-    "loungeNote": "阿布達比兩館入口在 A 航廈 C、D 指廊之間。另購入場限預定起飛前 4 小時內。"
+    "loungeNote": "會員禮遇限阿提哈德實際營運航班；金卡以上可用全球指定館但不含天合或寰宇一家館，金卡經濟艙不得入 AUH 美國預清關或抵達館；同行同班，阿布達比 FAQ 要求同訂位。自選／Beyond 權益須於抵達機場前選定。阿布達比兩館入口在 A 航廈 C、D 指廊之間。付費入場限起飛前4小時，未滿2歲免費、2–11歲半價、12歲起成人費；僅 EY 實際飛，購買頭等館須持確認商務票，同筆訂位方可代購。"
   },
   "PR": {
     "scope": "桃園往返菲律賓",
@@ -2578,7 +2936,7 @@ const travel = {
       [
         "Mabuhay Miles Elite",
         "出示有效會員證及當日搭機資料",
-        "未列明"
+        "限本人"
       ],
       [
         "Mabuhay Miles Premier Elite",
@@ -2734,8 +3092,8 @@ const travel = {
         "https://flyerbonus.bangkokair.com/flyerbonus/type-of-membership/premier-lounge-access-conditions"
       ]
     ],
-    "loungeNote": "上述兩卡適用指定 Blue Ribbon Club Lounge。Premier Plus 同行者須一同入場並出示登機證，未滿 2 歲嬰兒不占名額。兌換券自開立日起 180 天內有效。入場須出示兌換券及登機證，仍視現場名額而定。",
-    "loungeReviewed": "2026-12-19"
+    "loungeNote": "指定 Blue Ribbon Club 館：曼谷 BKK 國內／國際、DMK 國內、蘇梅國內／國際、清邁國內、普吉國內。Premier Plus 同班1人須一起入場、未滿2歲嬰兒不計；Premier 本人。須持 PG 實際執飛當日出發登機證及有效同名會員卡。兌換券180天內有效，視空位。",
+    "loungeReviewed": "2026-12-31"
   },
   "IT": {
     "scope": "台灣虎航 · 每人每航段",
@@ -2817,6 +3175,11 @@ const travel = {
         "不適用"
       ],
       [
+        "tigerclub 會員",
+        "公開會員權益未列固定貴賓室禮遇；個別活動另依公告",
+        "未列明"
+      ],
+      [
         "機場貴賓室會籍或信用卡",
         "請向發卡方確認適用航廈及條件",
         "另查收費"
@@ -2825,7 +3188,11 @@ const travel = {
     "loungeSources": [
       [
         "票價組合比較",
-        "https://static.tigerairtw.com/www/events/newservice_EN/index.html"
+        "https://static.tigerairtw.com/www/events/TTWprice_zh-tw/index.html"
+      ],
+      [
+        "tigerclub 會員權益",
+        "https://www.tigerairtw.com/zh-tw/support/tigerclub"
       ]
     ]
   },
@@ -2991,14 +3358,19 @@ const travel = {
     "venue": "新加坡樟宜機場 · 酷航",
     "loungeRows": [
       [
-        "星空聯盟金卡、ScootPlus",
+        "PPS Club、KrisFlyer 金卡、星空聯盟金卡或 ScootPlus",
         "搭酷航時，單憑會籍或該機票無法使用新航 SilverKris 貴賓室",
         "不適用"
       ],
       [
+        "Solitaire PPS Club",
+        "搭酷航經濟艙或 ScootPlus，樟宜 T2 SilverKris 頭等艙區及其他設有此館的機場，視營業時間",
+        "1 人，同班機"
+      ],
+      [
         "付費入場",
         "第一航廈出境後的環亞貴賓室，視現場名額而定",
-        "按人購買，2 至 11 歲隨行兒童現場價七折"
+        "按人購買，2 至 11 歲隨行兒童現場價七折；未滿 2 歲免費"
       ]
     ],
     "loungeSources": [
@@ -3102,9 +3474,13 @@ const travel = {
       [
         "通行證使用方式",
         "https://www.hkexpress.com/zh-tw/plan/extras/u-first"
+      ],
+      [
+        "延誤保障條款 · PDF",
+        "https://www.hkexpress.com/-/media/Plan/Extras/HK%20Express%20Priority/TNC/hk-express-flight-delay-protection_benefit-booklet_en.pdf"
       ]
     ],
-    "loungeNote": "同筆訂單的旅客須選擇相同保障。每個航班共用一個 QR Code，產生後 6 個月內限用一次，不可拆分。",
+    "loungeNote": "須於起飛至少 48 小時前預訂合資格 UO 自營航班並網上加購優先服務+，完成報到並持有效登機證。延誤後依通知 7 天內選擇；同訂位同班旅客須選同一保障。貴賓室券發出後 6 個月內限用一次，不得超過券面人數，兒童依館方。現金 HK$80 替代選項僅限香港出發且有本人香港港幣銀行帳戶。",
     "loungeReviewed": "2026-12-19"
   },
   "JQ": {
@@ -3183,12 +3559,22 @@ const travel = {
     "loungeRows": [
       [
         "商務艙搭配 Max 套票",
-        "適用的 JQ 或 QF 班號國際線，例如雪梨的澳航國際貴賓室",
-        "未列明"
+        "JQ 或 QF 班號國際線，指定 OOL/MEL/SYD/DPS/SIN/BKK/HKT/ICN 館，由報到開始至登機開始",
+        "合格票持有人"
+      ],
+      [
+        "澳航 Gold／Platinum 與 Qantas Club",
+        "2026/7/1起國際 JQ 班號不再單憑上述會籍入澳航館；可改 QF 共掛、國內 JQ、或合格 Business Max",
+        "依澳航會籍及票種"
+      ],
+      [
+        "Platinum One",
+        "澳航專屬會籍頁另列 JQ 國際航班入澳航國際館資格",
+        "1人，當日合格航班"
       ],
       [
         "抵達或轉機",
-        "抵達後及未購買該套票的轉機航段不適用",
+        "抵達後及未購買 Business Max 的轉機航段不適用該票價權益",
         "不適用"
       ]
     ],
@@ -3196,9 +3582,18 @@ const travel = {
       [
         "商務艙 Max 貴賓室",
         "https://www.jetstar.com/au/en/help/lounge-access-for-business-max-passengers"
+      ],
+      [
+        "澳航 · 2026/7/1 捷星國際線規則",
+        "https://www.qantas.com/en-au/at-the-airport/lounges/access"
+      ],
+      [
+        "澳航 · Platinum One",
+        "https://www.qantas.com/en-au/frequent-flyer/status-tiers/platinum-one/lounge-access"
       ]
     ],
-    "loungeReviewed": "2026-12-21"
+    "loungeReviewed": "2026-12-31",
+    "loungeNote": "各館依當日可用容量。ICN T1 28號門附近寰宇一家館；BKK F區3樓 AF/KLM、HKT 國際4樓 Coral。"
   },
   "A3": {
     "scope": "歐洲線經濟艙",
@@ -3294,22 +3689,47 @@ const travel = {
     "venue": "雅典機場 · 愛琴海航空",
     "loungeRows": [
       [
+        "Miles+Bonus 銀卡",
+        "4 張指定館券，雅典非申根、塞薩洛尼基及拉納卡；搭 A3/Olympic/星盟",
+        "每券本人及1位同班賓客；追加賓客每人再扣1券"
+      ],
+      [
         "Miles+Bonus 金卡",
-        "非申根區使用愛琴海航空貴賓室",
-        "1 人，同班機"
+        "雅典非申根、塞薩洛尼基、拉納卡愛琴海航空貴賓室",
+        "1 人，同班、同時入場"
       ],
       [
         "Miles+Bonus 金卡攜伴",
-        "從 B 區搭申根航班，兩人改至 Goldair Handling Lounge",
-        "1 人，同班機"
+        "雅典 B 區申根、現因容量改至 Goldair Handling Lounge；第二館預期2027年初開幕",
+        "1 人，同班"
+      ],
+      [
+        "Miles+Bonus 白金卡",
+        "雅典、塞薩洛尼基及拉納卡愛琴海航空館；搭 A3/Olympic/星盟",
+        "同訂位最多8人，或同班不同訂位最多3人；全員同時入場"
+      ],
+      [
+        "金卡／白金卡星盟禮遇",
+        "其他適用星盟館",
+        "1 人，同班"
       ]
     ],
     "loungeSources": [
       [
         "金卡行李與貴賓室",
         "https://en.aegeanair.com/milesandbonus/about-the-program/gold/"
+      ],
+      [
+        "Miles+Bonus · 銀卡",
+        "https://en.aegeanair.com/milesandbonus/about-the-program/silver/"
+      ],
+      [
+        "Miles+Bonus · 白金卡",
+        "https://en.aegeanair.com/milesandbonus/about-the-program/platinum/"
       ]
-    ]
+    ],
+    "loungeNote": "愛琴海航空自營館未滿2歲嬰兒可免費隨合資格成人入場。銀卡券在升等／續卡時提供，限會籍效期內；雅典第二座申根館尚未開幕，金卡陪同暫維持 Goldair Handling。",
+    "loungeReviewed": "2026-12-31"
   },
   "AC": {
     "scope": "加拿大往返亞洲或歐洲的經濟艙",
@@ -3407,14 +3827,62 @@ const travel = {
         "星空聯盟金卡",
         "出示會員卡及當日合格機票或登機證，可免費攜伴",
         "1 人，同班機"
+      ],
+      [
+        "Aeroplan 50K、75K、Super Elite",
+        "楓葉貴賓室，合資格當日出發；加航實際執飛抵達可使用加拿大、美國國內館",
+        "伴侶、另 1 位賓客及最多 5 名未滿25歲且經濟依賴的家庭子女"
+      ],
+      [
+        "Aeroplan 25K、35K",
+        "無不限次會籍入場；2026 起一次性券由 Milestone Benefits 獲取",
+        "券按條款"
+      ],
+      [
+        "頭等／商務艙",
+        "合資格加航或合作航班，指定館；EK 頭等及商務艙可用 YYZ／YUL 國際館",
+        "加航楓葉館額外客人付費"
+      ],
+      [
+        "Signature Suite",
+        "YYZ/YVR 加航執飛往歐洲、亞洲、南美、澳紐，原出票 J/C/D/Z/P 或指定高階酬賓票；R 艙、Standard 酬賓票、升等及合作方出票的酬賓票除外",
+        "限本人"
+      ],
+      [
+        "Signature Suite 合作禮遇",
+        "YYZ/YVR Lufthansa Group HON Circle 搭指定加航或 Lufthansa 集團實際執飛國際航班；LH/LX 國際頭等艙亦可；YYZ 另有 Emirates 實際執飛頭等",
+        "HON Circle、LH/LX 頭等可帶1位同班及未滿2歲兒童"
+      ],
+      [
+        "付費楓葉俱樂部",
+        "Canada、North America Plus、Worldwide 會籍依區域；合資格航班",
+        "Worldwide 可帶 1 人"
       ]
     ],
     "loungeSources": [
       [
         "楓葉貴賓室",
         "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html"
+      ],
+      [
+        "Aeroplan · 現行核心禮遇",
+        "https://www.aircanada.com/ca/en/aco/home/aeroplan/status/tiers.html"
+      ],
+      [
+        "Aeroplan · 2026 額外券及會員條件",
+        "https://www.aircanada.com/tw/en/aco/home/aeroplan/status/benefits.html"
+      ],
+      [
+        "Aeroplan · 35K 2023 變更公告",
+        "https://www.aircanada.com/ca/en/aco/home/aeroplan/news/updates-to-aeroplan-elite-status.html"
+      ],
+      [
+        "Signature Suite · 各站資格",
+        "https://www.aircanada.com/co/en/ado/home/fly/premium-services/signature-suite.html"
       ]
-    ]
+    ],
+    "loungeNote": "一般出發前 3 小時可進入；轉機不限 3 小時，航班延誤以原起飛時間起算。楓葉館額外賓客通常 59 CAD／USD／EUR／GBP 依館址另加稅。合資格豪經、Latitude、Comfort、Flex 票可於至少起飛前 24 小時加購（49／49／59／79 加幣，現場不可買）。特定加拿大往返或轉接杜拜航線 EK Gold／Platinum 享 YYZ/YUL 楓葉館；Virgin Australia Velocity Gold／Platinum／Beyond 符合加航或維珍澳洲執飛航班可用楓葉館及 Café。高端 Aeroplan 聯名卡及指定 Chase 卡資格另見信用卡分類；部分攜伴優惠有期限。",
+    "loungeReviewed": "2026-12-31"
   },
   "CA": {
     "scope": "台灣往返中國大陸",
@@ -3516,6 +3984,26 @@ const travel = {
         "鳳凰知音金卡、白金卡、其他星空聯盟金卡",
         "搭乘星盟成員自營航班",
         "1 人，同班機"
+      ],
+      [
+        "頭等艙及鳳凰知音白金卡",
+        "國航自營頭等艙館（國航系或星盟實際執飛）；簽約頭等艙館限國航實際執飛",
+        "星盟金卡身分可帶 1 位同班旅客"
+      ],
+      [
+        "國航自營公務艙／會員／混艙館",
+        "合格頭等、公務艙、白金、金卡、星盟金卡；星盟指定付費會籍亦可",
+        "星盟金卡可帶同班 1 人"
+      ],
+      [
+        "國航自營頭等＋公務艙合館",
+        "合格頭等、公務艙或鳳凰知音白金，不含僅持金卡",
+        "依資格"
+      ],
+      [
+        "國航自營國際抵達館（有設館時）",
+        "限國航實際執飛頭等、公務艙或鳳凰知音白金／金卡",
+        "依館規"
       ]
     ],
     "loungeSources": [
@@ -3524,7 +4012,8 @@ const travel = {
         "https://m.airchina.com.cn/c/invoke/zyxxsRules%40pg"
       ]
     ],
-    "loungeReviewed": "2026-12-20"
+    "loungeReviewed": "2026-12-31",
+    "loungeNote": "簽約館資格與自營館不同：國航簽約頭等館限國航實際執飛頭等或鳳凰知音白金；公務艙／混艙館限國航實際執飛頭等、公務艙、白金、金卡或星盟金卡，不含星盟付費會籍。銀卡哩程兌換僅適用國航自營指定館。"
   },
   "AI": {
     "scope": "新加坡或香港飛往印度的經濟艙",
@@ -3609,11 +4098,26 @@ const travel = {
     "loungeRows": [
       [
         "Maharaja Club 金卡、白金卡",
-        "搭乘印度航空銷售且自營的航班",
-        "1 人，同班機"
+        "搭印度航空銷售且實際執飛航班，經濟／豪經僅 DEL、BOM、BLR 國內國際館與指定星盟館；合資格星盟館另按聯盟規則",
+        "1 人，同日同班"
+      ],
+      [
+        "頭等／商務艙",
+        "依原艙等資格入指定館，會員無須另以卡級入場",
+        "按館別及星盟條件"
+      ],
+      [
+        "Cabin Upgrade Voucher",
+        "機場使用升等券仍依原艙等貴賓室資格；客服中心使用升等券依新艙等",
+        "按艙等及館別"
+      ],
+      [
+        "Air India Express",
+        "IX 實際執飛或其共掛航班不提供此會員貴賓室",
+        "不適用"
       ]
     ],
-    "loungeNote": "轉機時須確認下一段航班資格。",
+    "loungeNote": "會員資格限出發或下一段亦為印度航空銷售且執飛的轉機；合資格星盟館依聯盟入場規則。印度航空會員指定星盟館包括曼谷、法蘭克福、普吉、羽田、仁川、倫敦希斯洛、墨爾本、舊金山、JFK、上海、新加坡、雪梨、多倫多、溫哥華、蘇黎世；其他依星盟合資格館。不得推定所有簽約館均接待經濟艙金卡。",
     "loungeSources": [
       [
         "會員貴賓室條款",
@@ -3626,8 +4130,13 @@ const travel = {
       [
         "印度航空 · 班加羅爾館別",
         "https://www.airindia.com/in/en/experience/airport/lounge-finder.html?airportCode=BLR"
+      ],
+      [
+        "Maharaja Club · 會員問答",
+        "https://www.airindia.com/in/en/maharaja-club/faqs.html"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   },
   "NZ": {
     "scope": "台北往返紐西蘭 · 經濟艙",
@@ -3720,14 +4229,39 @@ const travel = {
     "venue": "紐西蘭航空 · 國際線、國內線及區域線 Koru Lounge",
     "loungeRows": [
       [
-        "Koru Gold",
-        "視當日空間而定，合作貴賓室另計",
-        "1 人，另最多 3 名 3 至 17 歲兒童"
+        "Koru Silver",
+        "自營國內／區域／國際館持有效券，每年2張，依空位；夥伴館不適用",
+        "每券每人"
       ],
       [
-        "Koru Platinum、Black",
-        "自營國際 Koru Lounge，依當日空間開放",
-        "3 人，另最多 3 名 3 至 17 歲兒童"
+        "Koru Gold",
+        "合格自營國內／區域／國際 Koru Lounge",
+        "1人，另最多3位3–17歲兒童"
+      ],
+      [
+        "Koru Platinum／Black",
+        "自營國內及國際館、AKL／WLG 區域館3位；其他區域館1位",
+        "另最多3位3–17歲兒童；CHC Regional Express 不允許2歲以上同行"
+      ],
+      [
+        "Koru Club／Platinum Nominee／Black Nominee",
+        "紐航票號且實際執飛自營館；Koru Club 可另購額外同行",
+        "1人，另最多3位3–17歲兒童"
+      ],
+      [
+        "Koru Family Nominee",
+        "紐航票號且實際執飛指定館",
+        "自營國內／區域依表列兒童條件；國際與合作館本人為主"
+      ],
+      [
+        "Business Premier／同票國內銜接",
+        "086票號、NZ銷售且實際執飛的同票國際商務銜接，經濟艙國內段亦可用",
+        "商務艙本人"
+      ],
+      [
+        "合作館資格",
+        "當日 NZ 開票且合格承運；僅出發、起飛前3小時。Gold/Platinum/Black多為1人；兒童計入同行限額；Silver券及Club Extra Guest不可用",
+        "依合作站表"
       ]
     ],
     "loungeSources": [
@@ -3748,8 +4282,8 @@ const travel = {
         "https://www.airnewzealand.com/koru/tier-benefits/koru-lounges/domestic-lounges"
       ]
     ],
-    "loungeNote": "夥伴貴賓室另依各站規則，兒童計入攜伴名額。",
-    "loungeReviewed": "2026-12-21"
+    "loungeNote": "國內暨區域自營館起飛前4小時入場；區域 CHC Regional Express 限本人（2歲以下幼兒依容量）。國際自營兒童3–17歲、2歲以下依館內空間。桃園 J The Infinity；金／白金／Black The Star 1人；Club及指定 Nominee 搭NZ實際執飛可用The Club，Family Nominee 本人。",
+    "loungeReviewed": "2026-12-31"
   },
   "OS": {
     "scope": "歐洲線經濟艙",
@@ -3829,32 +4363,46 @@ const travel = {
       [
         "HON Circle 會員",
         "HON Circle Lounge，持當日奧航或星盟航班登機證",
-        "同班機 2 人及未滿 18 歲子女"
+        "2人及未滿18歲自家子女"
       ],
       [
         "Miles & More Senator",
         "Senator Lounge，持當日奧航或星盟航班登機證",
-        "同班機 1 人及未滿 18 歲子女"
+        "1人及未滿18歲自家子女"
       ],
       [
         "星空聯盟金卡",
-        "Senator Lounge，出示會員卡及當日奧地利航空或星盟航班登機證",
+        "Senator Lounge，當日星盟航班",
         "1 人，同班機"
       ],
       [
-        "一般旅客",
-        "Business Lounge，持維也納當日出發登機證，可視空位現場購券",
-        "一人一券，不可轉讓"
+        "Frequent Traveller",
+        "合資格奧航／星盟／Lufthansa Group Business Lounge；Eurowings SMART 或依指定票種",
+        "本人"
+      ],
+      [
+        "合格商務艙",
+        "Business Lounge；維也納銜接德國或瑞士出發 Lufthansa／SWISS 頭等艙另有 HON 館禮遇",
+        "一般商務本人；符合頭等連接2人及未滿18歲自家子女"
+      ],
+      [
+        "一般旅客／豪華經濟艙",
+        "維也納 Business Lounge 視空位購券 EUR49 起，奧航豪華經濟艙享20%優惠",
+        "一人一券"
       ]
     ],
     "loungeSources": [
       [
         "維也納貴賓室",
         "https://www.austrian.com/us/en/lounges-vienna-airport"
+      ],
+      [
+        "奧航 · 維也納入場及 Eurowings",
+        "https://www.austrian.com/ge/en/lounges-vienna-airport"
       ]
     ],
-    "loungeReviewed": "2026-12-19",
-    "loungeNote": "Business Lounge 現場購券 39 歐元起，依航空公司與艙等計價。限信用卡付款，不可退款。"
+    "loungeReviewed": "2026-12-31",
+    "loungeNote": "非申根 G 區施工期間由 G 登機門、奧航服務中心對面直接進入；D 區另有 Business 館。現場僅刷卡；價格依航空公司及艙等。"
   },
   "AV": {
     "scope": "哥倫比亞國內線 · 經濟艙",
@@ -3952,14 +4500,34 @@ const travel = {
     "venue": "出發機場 · Avianca VIP Lounge",
     "loungeRows": [
       [
-        "LifeMiles Gold、Diamond",
-        "合格星盟或 Avianca 集團出發航班，出示當日登機證及附照片證件",
-        "每位同行者扣 1 次入場額度，最多 2 名未滿 18 歲兒童免費"
+        "Avianca 集團國際商務艙",
+        "出發站國際 VIP／Diamond VIP 館、當日登機證及政府核發照片證件",
+        "未滿2歲嬰兒不限"
+      ],
+      [
+        "LifeMiles Red Plus／Silver",
+        "會員有效期分別1／2次，Red Plus 不含 Miami",
+        "Red Plus 無；Silver 1次"
+      ],
+      [
+        "LifeMiles Gold",
+        "有效期20次，普通 VIP 館",
+        "8次同行額度；另最多2名未滿18歲子女免費"
+      ],
+      [
+        "LifeMiles Diamond",
+        "不限次，含 Diamond VIP 館",
+        "12次同行額度；另最多2名未滿18歲子女免費"
       ],
       [
         "LifeMiles Magno",
-        "需符合該站會籍入場資格",
-        "每次最多 4 人，含最多 2 名未成年同行者"
+        "不限次，含 Diamond 館；Miami 資格須依館方確認",
+        "不限同行額度，每次最多4人（含未成年）"
+      ],
+      [
+        "LifeMiles Gold／Diamond／Magno 合作館",
+        "另有合作館額度2／3／3次；搭 Avianca 或 GOL 可用 GRU/GIG GOL Smiles 額度8次",
+        "同行使用同一額度"
       ]
     ],
     "loungeSources": [
@@ -3970,8 +4538,14 @@ const travel = {
       [
         "Avianca 各站及資格",
         "https://www.avianca.com/en/avianca-experience/at-the-airport/vip-lounges"
+      ],
+      [
+        "LifeMiles 會員權益及正式條款",
+        "https://www.lifemiles.com/landing/partners/airline/AV-elite?cuid=2fbaafdf235d64d5ca88b6c4f86bd057"
       ]
-    ]
+    ],
+    "loungeNote": "會員及同行須持相同出發站及日期的 Avianca／星盟合格登機證，無須同一訂位；未滿2歲嬰兒不扣額度。Gold 以上另可依星盟金卡規則使用聯盟館。Miami 官網摘要只列 Silver/Gold/Diamond，會員條款僅明列 Red Plus 排除。",
+    "loungeReviewed": "2026-12-31"
   },
   "SN": {
     "scope": "歐洲線經濟艙",
@@ -4050,17 +4624,42 @@ const travel = {
     "loungeRows": [
       [
         "商務艙",
-        "搭乘布魯塞爾航空自營航班，限當日使用",
-        "未列明"
+        "非洲非申根線早上 Sunrise：SN／星盟實際執飛；申根暫代館限 SN、漢莎集團（含 ITA）或 LOT 實際執飛",
+        "限本人"
+      ],
+      [
+        "Miles & More HON Circle／Senator",
+        "指定館依當日出發航班；HON 同班 2 人及未滿 18 歲子女，Senator 同班 1 人及未滿 18 歲子女",
+        "按會員級別"
+      ],
+      [
+        "Miles & More Frequent Traveller",
+        "指定館與航司；The View 不適用",
+        "限本人"
+      ],
+      [
+        "星空聯盟金卡",
+        "指定館；申根暫代館限官方列明符合資格的航司／航班",
+        "1 人，同班機；未滿 2 歲同班嬰兒可另入"
+      ],
+      [
+        "付費入場",
+        "非申根非洲線早上 Sunrise 依資格可自費；The Loft 裝修期間申根暫代館不售入場",
+        "按每人付款"
       ]
     ],
-    "loungeNote": "申根區航班與非洲線的場館和時段不同，出發前請依登機區確認。",
+    "loungeNote": "THE LOFT 裝修期間，申根區改用 Pop-Up Loft（05:00–21:00）及 Sunrise（15:00–20:45）；非申根非洲線 Sunrise 08:00–13:00，另有 The View。請依當日區域與修改後資格，不能將暫代館當成所有星盟商務艙皆可入。",
     "loungeSources": [
       [
         "布魯塞爾貴賓室",
         "https://www.brusselsairlines.com/be/en/extra-services/lounges/brussels-airport-lounges"
+      ],
+      [
+        "布魯塞爾航空 · 裝修及臨時資格",
+        "https://www.brusselsairlines.com/in/en/extra-services/lounges/brussels-airport-lounges"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   },
   "CM": {
     "scope": "國際線 · 經濟艙",
@@ -4152,19 +4751,24 @@ const travel = {
     "venue": "巴拿馬城 PTY · Copa Club",
     "loungeRows": [
       [
-        "星空聯盟金卡",
-        "第 2 航廈",
-        "未列明"
+        "ConnectMiles Gold／Platinum／Presidential、星空金卡",
+        "Copa Club 指定館，合格國際星盟航班",
+        "星盟金卡同班1人"
       ],
       [
-        "商務艙",
-        "第 2 航廈",
-        "未列明"
+        "合格商務艙",
+        "Copa 或星盟國際商務艙，競標／購買升等含 Copa Club",
+        "本人"
       ],
       [
-        "單次入場券",
-        "第 1、2 航廈擇一，限本人使用",
-        "可帶未滿 2 歲嬰兒"
+        "Priority Pass",
+        "依卡片發行及館方資格",
+        "依發行方案"
+      ],
+      [
+        "單次券",
+        "Copa 執飛230票號；起飛前4小時內，PTY T1／T2二選一，限本人",
+        "未滿2歲嬰兒可同行"
       ]
     ],
     "loungeSources": [
@@ -4175,8 +4779,22 @@ const travel = {
       [
         "單次入場券",
         "https://www.copaair.com/assets/Launching-of-Copa-Club-Digital-Passes-through-the-Mobile-App.pdf/#page=1"
+      ],
+      [
+        "單次券官方 FAQ",
+        "https://help.copaair.com/hc/en-us/articles/360051948433-How-can-I-access-the-Copa-Club-with-Priority-Pass-or-a-Single-Visit-Pass"
+      ],
+      [
+        "升等 FAQ",
+        "https://help.copaair.com/hc/en-us/articles/360051189394-What-is-the-Business-Class-Upgrade-Program"
+      ],
+      [
+        "T2 貴賓室資格 p36",
+        "https://www.copaair.com/assets/COPA_Disen%CC%83o%20Memoria%202022_EN_HQ.pdf#page=36"
       ]
-    ]
+    ],
+    "loungeNote": "單次券適用指定巴拿馬、哥倫比亞、瓜地馬拉館。現場費用官方 FAQ 為0–4h USD40、4–8h USD50、8–12h USD80，另計當地稅；APP 數位券以實際購入條件為準。",
+    "loungeReviewed": "2026-12-31"
   },
   "OU": {
     "scope": "歐洲線 FlyEasy 經濟艙",
@@ -4242,16 +4860,16 @@ const travel = {
     "loungeRows": [
       [
         "星空聯盟金卡",
-        "搭乘克羅埃西亞航空",
-        "1 人"
+        "指定星盟館（札格瑞布機場 Primeclass），出示合資格登機證",
+        "1 人，同班機"
       ],
       [
         "商務艙",
-        "須符合入場資格",
-        "未列明"
+        "憑合格艙等使用指定館；非申根區出發須在護照查驗前入場",
+        "依館規"
       ]
     ],
-    "loungeNote": "非申根區旅客須在查驗護照前入場。",
+    "loungeNote": "札格瑞布機場現行設施頁列 Primeclass 館；較早入場 PDF 不足以證明所有現行票價與名單，請以當日航司邀請與聯盟資格確認。",
     "loungeSources": [
       [
         "札格瑞布機場貴賓室",
@@ -4260,8 +4878,13 @@ const travel = {
       [
         "機場會員與攜伴規則",
         "https://www.zagreb-airport.hr/UserDocsImages/dokumenti/Terms%20of%20use%20-%20Prime%20Class%20Lounge.pdf#page=2"
+      ],
+      [
+        "札格瑞布機場 · Primeclass 現行設施",
+        "https://www.zagreb-airport.hr/putnici/u-zracnoj-luci/sadrzaji-i-usluge/primeclass-cekaonica-poslovne-klase/198"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   },
   "MS": {
     "scope": "國際線 Economy Flex",
@@ -4354,12 +4977,12 @@ const travel = {
       [
         "星空聯盟金卡",
         "起飛前使用有星盟金卡標誌的指定貴賓室",
-        "未列明"
+        "合資格同班1人（依星盟規則）"
       ],
       [
         "國際線商務艙",
         "可憑艙等入場",
-        "未列明"
+        "本人"
       ],
       [
         "Economy Flex",
@@ -4375,9 +4998,18 @@ const travel = {
       [
         "埃及航空各館",
         "https://www.egyptair.com/en/fly/lounges/Pages/default.aspx"
+      ],
+      [
+        "埃及航空阿拉伯文館別",
+        "https://www.egyptair.com/ar/fly/lounges/Pages/default.aspx"
+      ],
+      [
+        "EgyptAir Plus 官方會員入口",
+        "https://www.egyptairplus.com/"
       ]
     ],
-    "loungeNote": "T3 分國際線與國內線。T2 出發及季節性航廈分別使用指定 CAC 館及 Loloa 館。"
+    "loungeNote": "T3 分國際線與國內線。T2 出發及季節性航廈分別使用指定 CAC 館及 Loloa 館。 CAI 航空官網列國際商務艙及星盟金卡適用；EgyptAir Plus 自有各會籍特殊加碼、銀卡及兒童規定依有效會員條款及當班館別。",
+    "loungeReviewed": "2026-12-31"
   },
   "ET": {
     "scope": "國際線經濟艙常見額度",
@@ -4457,27 +5089,27 @@ const travel = {
       [
         "國際線商務艙",
         "Cloud Nine Lounge",
-        "依當站確認"
+        "憑下一段自 ADD 出發的 Cloud Nine 登機證"
       ],
       [
         "ShebaMiles 白金卡",
         "ShebaMiles Platinum Lounge",
-        "依當站確認"
+        "其他出發站按會員 1 人規則；ADD 依當站"
       ],
       [
         "ShebaMiles 金卡或其他星空聯盟金卡",
         "Star Alliance Gold Lounge",
-        "依當站確認"
+        "一般星盟館 1 同班；ADD 自營館依當站"
       ],
       [
         "ShebaMiles 銀卡",
         "ShebaMiles Silver Lounge",
-        "依當站確認"
+        "限搭衣索比亞航空，本人"
       ],
       [
-        "其他旅客",
-        "可洽詢付費入場",
-        "依當站確認"
+        "付費貴賓室券",
+        "ADD T2 指定 Cloud Nine／Platinum/Gold 館，網站／APP／票務／機場購買",
+        "按票券"
       ]
     ],
     "loungeSources": [
@@ -4488,9 +5120,21 @@ const travel = {
       [
         "各館入場資格",
         "https://www.ethiopianairlines.com/services/services-at-the-airport/lounges-at-addis-ababa"
+      ],
+      [
+        "ShebaMiles · 各卡級禮遇",
+        "https://shebamiles.ethiopianairlines.com/status-and-benefits/program-benefits"
+      ],
+      [
+        "ShebaMiles · 會員條款",
+        "https://shebamiles.ethiopianairlines.com/support/terms-and-conditions"
+      ],
+      [
+        "付費入場 · 條款",
+        "https://www.ethiopianairlines.com/docs/globallibraries/default-document-library/lounge-access-terms-and-conditions.pdf"
       ]
     ],
-    "loungeNote": "阿迪斯阿貝巴 T2 自預計起飛前 5 小時開放入場。憑商務艙使用 Cloud Nine 時須出示本站出發的商務艙登機證。"
+    "loungeNote": "阿迪斯阿貝巴 T2 自預計起飛前 5 小時開放入場。憑商務艙使用 Cloud Nine 時須出示本站出發的商務艙登機證。 Cloud Nine 轉機者下一段經濟艙不符資格，即使抵達為商務。ShebaMiles 鉑金／金卡搭 ET 或星盟可用指定館，出發站如非獨立會員館可用頭等或商務館；一般 ET 自營館攜同日同航廈 ET 旅客並同入場，星盟品牌館須同班。ADD 攜伴依當站規定；付費券可隨航班改日（視名額），主動取消不退款，非自願取消／改道／時間變更等依條款退款。"
   },
   "AZ": {
     "scope": "歐洲線經濟艙",
@@ -4571,14 +5215,44 @@ const travel = {
     "venue": "ITA 航空 · 指定貴賓室",
     "loungeRows": [
       [
-        "星空聯盟金卡",
-        "搭乘 ITA 自營航班，限出發日使用",
-        "1 人，同班機"
+        "ITA／Lufthansa Group／星盟商務艙",
+        "ITA 自營館依合格實際執飛航班；ITA 商務艙亦含國際商務銜接國內經濟艙的自營／簽約館",
+        "本人"
+      ],
+      [
+        "Lufthansa Group／星盟頭等艙",
+        "ITA 自營館；Lufthansa Group 頭等另有2位及未滿18歲子女",
+        "星盟頭等依同班1人"
+      ],
+      [
+        "Miles & More HON Circle",
+        "ITA自營館：ITA／LH Group抵達或出發2人+未滿18歲子女；其他星盟依1人；ITA執飛簽約館1人、LH Group合作館2人+子女",
+        "依各館規則"
+      ],
+      [
+        "Miles & More Senator",
+        "ITA／LH Group自營館1人+未滿18歲子女；其他星盟或ITA簽約館1人；ITA執飛LH Group合作館1人+子女",
+        "依各館規則"
       ],
       [
         "Miles & More Frequent Traveller",
-        "適用的自營貴賓室",
+        "ITA自營館合格ITA／LH Group／星盟實際執飛；Edelweiss WK不適用，Eurowings EW限SMART；ITA執飛可用指定LH Group夥伴館",
         "限本人"
+      ],
+      [
+        "星空聯盟金卡",
+        "星盟實際執飛可用ITA自營館；ITA執飛亦可用簽約／指定夥伴館",
+        "1 人，同班機"
+      ],
+      [
+        "Air Canada Maple Leaf Club Worldwide／United Club",
+        "合格星盟航班可用ITA自營館，不含一般簽約館",
+        "1人，依同班規則"
+      ],
+      [
+        "ITA American Express Oro／Platinum／Centurion",
+        "限ITA銷售且執飛、自營館；Oro每年2張、Platinum主或附卡及Centurion可攜伴",
+        "Oro本人；Platinum／Centurion1人"
       ]
     ],
     "loungeSources": [
@@ -4587,7 +5261,8 @@ const travel = {
         "https://www.ita-airways.com/gb/en/book-and-prepare/travel-information/at-the-airport/lounges/lounges-admission"
       ]
     ],
-    "loungeReviewed": "2026-12-20"
+    "loungeReviewed": "2026-12-31",
+    "loungeNote": "ITA 自營館 FCO Hangar／Piazza di Spagna、LIN Runway、CTA Piazza Bellini；簽約與漢莎集團合作館資格分開。一般出發當日及同班攜伴；HON／Senator 的特定抵達例外按官方表。"
   },
   "LO": {
     "scope": "歐洲線經濟艙",
@@ -4667,17 +5342,55 @@ const travel = {
     "venue": "華沙蕭邦機場 · Polonez、Mazurek",
     "loungeRows": [
       [
-        "星空聯盟金卡",
-        "持當日自華沙出發的星盟自營航班登機證",
-        "1 人，同班機"
+        "HON Circle",
+        "同日華沙出發星盟航班；Polonez Gold",
+        "1位同班及配偶、自有子女"
+      ],
+      [
+        "Senator／星空金卡",
+        "同日華沙出發星盟航班；Polonez Gold",
+        "1位同班；非星盟執飛 LO 代碼共享不能攜伴"
+      ],
+      [
+        "Frequent Traveller",
+        "LOT、LH、OS、SN、LX、OU 實際執飛指定航班，普通商務館",
+        "本人"
+      ],
+      [
+        "星盟商務艙",
+        "合格商務艙；同張全程商務票含轉國內經濟／中程豪經亦可依條件入場",
+        "本人"
+      ],
+      [
+        "付費入場",
+        "LO 實際執飛且 LO 開票之合格國際航班；國內線不適用，Polonez Gold不適用",
+        "本人"
       ]
     ],
     "loungeSources": [
       [
         "華沙貴賓室",
         "https://www.lot.com/us/en/legal-documents/rules-of-entry-to-lot-business-lounges"
+      ],
+      [
+        "LOT WAW 現行規則",
+        "https://www.lot.com/pl/en/legal-documents/rules-of-entry-to-lot-business-lounges"
+      ],
+      [
+        "Polonez Gold 規則",
+        "https://www.lot.com/th/en/legal-documents/rules-of-entry-to-polonez-gold-lounge"
+      ],
+      [
+        "Polonez 2025 改造及資格",
+        "https://pressoffice.lot.com/395499-comfort-elegance-and-more-space-lot-polish-airlines-unveils-the-redesigned-polonez-business-lounge"
+      ],
+      [
+        "付費額外服務條款",
+        "https://www.lot.com/hr/en/regulations/e-service/terms-and-conditions-of-lot-extra-services"
       ]
-    ]
+    ],
+    "loungeNote": "WAW 入場前4小時、每日停留最長4小時（超時可能 PLN150），同日轉機及翌日最遲05:00續程例外；未滿2歲免費（須合資格成人陪同）。只接受實體卡或會員APP，非截圖／PDF。包機經濟／豪經不得單憑星盟會籍入場。ORD 單次券另限 LO 自營長程經濟或豪經。",
+    "loungeReviewed": "2026-12-31"
   },
   "LH": {
     "scope": "歐洲線經濟艙",
@@ -4759,22 +5472,62 @@ const travel = {
     "venue": "漢莎航空 · 當日星盟航班",
     "loungeRows": [
       [
-        "星空聯盟金卡",
-        "Senator 或 Business Lounge，須一起進出",
-        "1 人，同班機"
+        "LH／LX 頭等艙",
+        "自營頭等館、Senator、Business；FRA First Class Terminal 限同日確認 LH/LX 頭等航段",
+        "自營2位及未滿18歲子女；星盟／簽約館1位"
+      ],
+      [
+        "其他星盟頭等艙",
+        "Senator／Business；FRA/MUC頭等館僅國航頭等旅客",
+        "1位"
       ],
       [
         "商務艙",
-        "憑機票使用 Business Lounge",
-        "限本人"
+        "Business Lounge；Business Light 不含 United Polaris",
+        "本人"
+      ],
+      [
+        "HON Circle",
+        "LH集團、星盟、指定共掛；頭等／Senator／Business，FRA FCT另按執飛清單",
+        "自營2位及未滿18歲子女，合作館1位"
+      ],
+      [
+        "Senator",
+        "LH集團、星盟、指定共掛；Senator／Business",
+        "自營1位及未滿18歲子女，合作館1位"
+      ],
+      [
+        "Frequent Traveller",
+        "集團、星盟及指定共掛 Business；EW BASIC除外",
+        "本人"
+      ],
+      [
+        "星空金卡",
+        "星盟航班；EN/EW/4Y指定 UA/AC 金，EN/EW 亦NH金",
+        "同班1人"
+      ],
+      [
+        "豪華經濟／經濟",
+        "可另購館別；豪經含指定優惠",
+        "本人"
       ]
     ],
     "loungeSources": [
       [
         "漢莎貴賓室",
         "https://www.lufthansa.com/ge/en/admission-rules.html"
+      ],
+      [
+        "漢莎完整出發、抵達、同行及簽約館",
+        "https://www.lufthansa.com/hk/en/admission-rules"
+      ],
+      [
+        "漢莎館別與付費",
+        "https://www.lufthansa.com/xx/en/during-your-trip/lounges"
       ]
-    ]
+    ],
+    "loungeNote": "同日合格登機證；同行須同一航班、一起進出。未滿18歲須由家長／監護人陪同。第三方簽約館限 LH 實際執飛，頭等、商務、HON、Senator、星盟金。抵達禮遇：LH/LX頭等可用指定館（不含FCT）；LH集團長程商務等依 Welcome Lounge條款，HON/SEN按當日LH/OS/LX等航班，UA Global Services亦須UA登機證；普通星盟金不含抵達。",
+    "loungeReviewed": "2026-12-31"
   },
   "ZH": {
     "scope": "台灣往返中國大陸經濟艙",
@@ -4861,27 +5614,36 @@ const travel = {
     "loungeRows": [
       [
         "鳳凰知音銀卡",
-        "搭乘深航，國際廳免費，國內廳須兌換 3,000 公里",
-        "未列明"
+        "搭乘深航或國航，尊鵬閣國際廳免費，國內廳兌換 3,000 公里",
+        "限本人"
       ],
       [
         "鳳凰知音金卡、白金卡、星空聯盟金卡",
         "憑合格會籍入場",
+        "星盟金卡按聯盟合資格航班可帶同班 1 人"
+      ],
+      [
+        "深航／國航商務艙",
+        "憑艙等入場",
         "未列明"
       ],
       [
-        "深航商務艙",
-        "憑艙等入場",
-        "未列明"
+        "指定星盟付費貴賓室會籍",
+        "按尊鵬閣官方資格及星盟航班條件",
+        "依計畫條款"
       ]
     ],
     "loungeSources": [
       [
         "尊鵬閣",
         "https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/BoadingServices/KingLoungeIntroduction/KingLoungeIntroduction_en?language_id=102"
+      ],
+      [
+        "尊鵬閣 · 繁體中文版",
+        "https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/BoadingServices/KingLoungeIntroduction/KingLoungeIntroduction_zh?language_id=105"
       ]
     ],
-    "loungeReviewed": "2026-12-20"
+    "loungeReviewed": "2026-12-31"
   },
   "SA": {
     "scope": "非洲境內國際線經濟艙",
@@ -4971,37 +5733,52 @@ const travel = {
     "loungeRows": [
       [
         "自營商務艙",
-        "Premium 出發館，或約翰尼斯堡自營國際線抵達館",
+        "Premium 出發館，或約翰尼斯堡自營國際線抵達館；限南非航空實際執飛",
         "限本人"
       ],
       [
         "Voyager 銀卡",
-        "Premium 出發館，國際線限自營航班",
+        "國內 Premium 出發館（南非航空銷售或執飛）；國際出發限南非航空實際執飛",
         "限本人"
       ],
       [
-        "Voyager 金卡",
-        "Premium 出發館",
-        "1 人，抵達館限本人"
+        "Voyager 金卡／Elect Gold",
+        "自營 Premium 出發館，南非航空銷售或執飛；約翰尼斯堡合格抵達館",
+        "1 人；抵達館本人"
       ],
       [
-        "Voyager 白金卡、終身白金卡",
-        "指定 Premium 及 Platinum 出發館",
-        "白金 2 人、終身白金 3 人，抵達館限 1 人"
+        "Voyager 白金／Elect Platinum／終身白金",
+        "合資格自營 Platinum 或 Premium 出發館；南非航空銷售或執飛",
+        "白金 2 人、終身白金 3 人；抵達館 1 人；簽約館依會員條款"
       ],
       [
         "星空聯盟金卡",
         "指定 Premium 出發館，須搭乘星盟航班",
-        "同班機 1 人"
+        "1 人，同班機"
+      ],
+      [
+        "Velocity Gold／Platinum／The Club",
+        "搭乘南非航空，指定國內館及約翰尼斯堡抵達館",
+        "1 人"
+      ],
+      [
+        "指定銀行信用卡",
+        "Discovery Purple 可入指定 Platinum 館；Discovery Platinum／Black／Purple 可入指定 Premium 館（指定卡規可不限航空）；其他 Investec、Nedbank、Ecobank 依卡別、館別和航班",
+        "Discovery 指定出發館 4 人；Purple 抵達館本人；其他依各卡規"
       ]
     ],
     "loungeSources": [
       [
         "各館入場與攜伴人數",
         "https://www.flysaa.com/manage-fly/before-flying/at-the-airport/lounges"
+      ],
+      [
+        "南非航空 · Voyager Platinum",
+        "https://voyager.flysaa.com/web/voyager/platinum-membership-benefits"
       ]
     ],
-    "loungeNote": "約翰尼斯堡國際抵達館的航空公司資格限南非航空自營抵達航班。"
+    "loungeNote": "約翰尼斯堡國際抵達館的航空公司資格限南非航空實際執飛抵達；信用卡方案的同行、航班及館別限制不可跨用。簽約館與自營館的攜伴不同（Voyager 白金簽約館 1 人）。",
+    "loungeReviewed": "2026-12-31"
   },
   "LX": {
     "scope": "歐洲線經濟艙",
@@ -5084,17 +5861,58 @@ const travel = {
     "venue": "瑞航 · Senator 或 Business Lounge",
     "loungeRows": [
       [
-        "星空聯盟金卡",
-        "出示當日星盟航班登機證及金卡，須一起進出",
-        "1 人，同班機"
+        "LX／LH 頭等艙",
+        "First／Senator／Business／Alpine",
+        "自營與Arrival Lounge 2位及未滿18歲子女；簽約／星盟1位"
+      ],
+      [
+        "其他星盟頭等艙",
+        "依適用自營及星盟館",
+        "1位"
+      ],
+      [
+        "LX 商務艙",
+        "Business／Alpine；Business Light 不含 UA Polaris",
+        "本人"
+      ],
+      [
+        "HON Circle",
+        "同日合資格集團／星盟登機證，含指定頭等館",
+        "自營及Arrival 2位及未滿18歲子女；合作1位"
+      ],
+      [
+        "Senator",
+        "Senator／Business／Alpine；合資格集團／星盟航班",
+        "自營1位及未滿18歲子女，抵達使用出發館本人；Arrival館1位及子女，合作館1位"
+      ],
+      [
+        "Frequent Traveller",
+        "Business，集團／星盟適用航班；EW Basic除外",
+        "本人"
+      ],
+      [
+        "星盟金卡",
+        "Senator／Business，非 Alpine",
+        "同班1位"
+      ],
+      [
+        "星盟商務艙",
+        "Business，GVA Air Dolomiti 商務艙亦適用",
+        "本人"
       ]
     ],
     "loungeSources": [
       [
         "瑞航貴賓室",
         "https://www.swiss.com/mk/en/fly/airport/lounges/admission-rules"
+      ],
+      [
+        "SWISS 完整入場及同行表",
+        "https://www.swiss.com/hk/en/fly/airport/lounges/admission-rules"
       ]
-    ]
+    ],
+    "loungeNote": "同行須持同班登機證且共同進出，未滿18歲須成人陪同。第三方簽約館限 LX 實際執飛，GVA Air France Lounge限 LX 飛法國的頭等／商務／HON／Senator，不含僅星盟金。抵達館另限指定頭等／商務、HON、Senator、FTL及 UA 星盟金，按航空與登機證。",
+    "loungeReviewed": "2026-12-31"
   },
   "TP": {
     "scope": "歐洲線經濟艙",
@@ -5187,19 +6005,29 @@ const travel = {
     "venue": "里斯本 · TAP Premium Lounge Tejo、Atlântico",
     "loungeRows": [
       [
-        "TAP Miles&Go 金卡",
-        "搭乘 TAP 或星空聯盟自營航班",
-        "1 人，同班機"
+        "TAP Miles&Go 銀卡",
+        "TAP 實際執飛洲際線指定館；由里斯本出發往葡萄牙本土、離島、歐洲及北非，每會籍年度可入里斯本館 4 次",
+        "限本人"
+      ],
+      [
+        "TAP Miles&Go 金卡／Navigator",
+        "TAP 或星盟合格航班；里斯本 Tejo／Atlântico 及其他指定館",
+        "同班 1 人"
       ],
       [
         "星空聯盟金卡",
-        "憑合格會籍入場",
-        "未列明"
+        "持當日星盟航班登機證，指定接受金卡的館",
+        "1 人，同班機"
       ],
       [
         "商務艙",
-        "憑艙等入場",
-        "未列明"
+        "憑合格艙等使用指定館",
+        "限本人"
+      ],
+      [
+        "TAP Platinum Visa",
+        "里斯本、波多，TAP／TAP Express 執飛不限票價；訂位先填 TP 會員號碼",
+        "依信用卡條款"
       ]
     ],
     "loungeSources": [
@@ -5211,7 +6039,9 @@ const travel = {
         "金卡權益",
         "https://www.flytap.com/en-fi/miles-and-go/statuses"
       ]
-    ]
+    ],
+    "loungeNote": "銀卡不是星空金卡，TAP 自有館及指定洲際站之特別權益不得套用到所有星盟館。Navigator 里斯本本人另有當日登機證例外，攜伴仍依會員規則。",
+    "loungeReviewed": "2026-12-31"
   },
   "TK": {
     "scope": "國際線經濟艙",
@@ -5304,24 +6134,39 @@ const travel = {
     "venue": "土耳其航空 · 國際線與伊斯坦堡國內線貴賓室",
     "loungeRows": [
       [
+        "國際線商務艙及星盟頭等艙",
+        "伊斯坦堡 E1 Business 館，土航／星盟合格商務艙及頭等艙",
+        "商務本人；頭等 1 人"
+      ],
+      [
         "星空聯盟金卡",
-        "搭乘土航國際線經濟艙",
+        "伊斯坦堡 C1 Miles&Smiles 館；持星盟合格航班登機證",
         "1 人，同班機"
       ],
       [
         "Miles&Smiles Elite、Elite Plus",
-        "搭乘土航國際線經濟艙，也可選擇家庭攜伴",
-        "1 位同班機旅客，或配偶及未滿 25 歲子女"
+        "C1 Miles&Smiles 館；土航本人依會員專屬國際線規則，符合條件的其他星盟航班同行者亦可",
+        "1 人或配偶及未滿 25 歲子女"
+      ],
+      [
+        "指定星盟付費會籍／Elite Corporate",
+        "依伊斯坦堡指定會員館及計畫條款",
+        "1 人"
       ],
       [
         "國內線 Classic Plus、Elite",
-        "伊斯坦堡國內線 Miles&Smiles 館",
-        "Classic Plus 限本人，Elite 可帶 1 人或配偶及子女"
+        "伊斯坦堡 G6/G7 Miles&Smiles 館",
+        "Classic Plus 本人，Elite 1 人或配偶及子女"
       ],
       [
         "國內線商務艙、Elite Plus",
-        "伊斯坦堡國內線 Business 館",
-        "Elite Plus 可帶 1 人或配偶及子女"
+        "伊斯坦堡 Business 館",
+        "商務本人；Elite Plus 1 人或配偶及子女"
+      ],
+      [
+        "AJet 合作禮遇",
+        "Elite／Elite Plus 依指定 AJet 國內及國際館條件",
+        "1 人或家庭"
       ]
     ],
     "loungeSources": [
@@ -5336,8 +6181,22 @@ const travel = {
       [
         "土航 · 國內線分館",
         "https://www.turkishairlines.com/de-int/flights/fly-different/domestic-lounge/"
+      ],
+      [
+        "土航 · 伊斯坦堡 FAQ",
+        "https://www.turkishairlines.com/en-us/istanbul-airport/faq"
+      ],
+      [
+        "土航 · 會員禮遇",
+        "https://www.turkishairlines.com/en-int/miles-and-smiles/miles-features/benefits-and-privileges"
+      ],
+      [
+        "土航 · 入場條款",
+        "https://www.turkishairlines.com/en-tr/any-questions/lounge/terms-and-conditions/"
       ]
-    ]
+    ],
+    "loungeNote": "各站入場及土航家庭攜伴為航司特別規定；不以一般星盟金卡取代。伊斯坦堡國內線付費館起始旅程最多 4 小時、轉機最多 6 小時。",
+    "loungeReviewed": "2026-12-31"
   },
   "AR": {
     "scope": "阿根廷國內線 · 經濟艙",
@@ -5430,7 +6289,17 @@ const travel = {
       [
         "商務艙、豪華經濟艙",
         "搭乘阿根廷航空國際或區域航班",
-        "未列明"
+        "本人"
+      ],
+      [
+        "SkyTeam 商務艙或 Elite Plus",
+        "合資格聯盟國際／指定轉機航班",
+        "商務本人、Elite Plus 同班1人"
+      ],
+      [
+        "Aerolíneas Plus Oro",
+        "同一訂位本人及最多2名同行，起飛至少4小時前客服購買或館櫃檯視空位",
+        "USD40／人"
       ]
     ],
     "loungeSources": [
@@ -5438,7 +6307,8 @@ const travel = {
         "Salón Cóndor",
         "https://www.aerolineas.com.ar/salon-condor"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   },
   "AM": {
     "scope": "墨西哥國內線 · Básica",
@@ -5515,18 +6385,28 @@ const travel = {
     "loungeRows": [
       [
         "Platino",
-        "符合資格的票種，同一筆訂位須含國際航段",
+        "同一筆訂位須含至少一個國際航段（抵達或出發），合資格票種",
         "1 人，同行程"
       ],
       [
         "Titanio",
-        "符合資格的票種，同一筆訂位須含國際航段",
+        "同一筆訂位須含至少一個國際航段（抵達或出發），合資格票種",
         "2 人，同行程"
       ],
       [
         "Básica 的 V 艙",
         "未含這項會員禮遇",
         "不適用"
+      ],
+      [
+        "合格國際線 Premier／Premier One",
+        "出示當日國際線出發登機證；共掛須為相當頭等艙",
+        "本人；依票種條款"
+      ],
+      [
+        "商務艙升等及 O 艙",
+        "會員頁註明升等不包含 Premier 館",
+        "依其他獨立資格"
       ]
     ],
     "loungeSources": [
@@ -5537,9 +6417,22 @@ const travel = {
       [
         "Premier 入場條件",
         "https://www.vuela.aeromexico.com/branded-fares/premier-one/"
+      ],
+      [
+        "Premier 票價條款",
+        "https://www.vuela.aeromexico.com/familias-tarifarias/premier/"
+      ],
+      [
+        "會員禮遇註6及升等限制",
+        "https://www.aeromexico.com/es-gt/aeromexico-rewards/conoce"
+      ],
+      [
+        "2026/12 公司公告 p74",
+        "https://ir.aeromexico.com/static-files/ec236634-a1ec-4e26-8c48-8f055e7145a9#page=74"
       ]
     ],
-    "loungeNote": "2026 年 9 月 1 日起購買的墨西哥國內線機票，單憑 Premier 艙等不含貴賓室。"
+    "loungeNote": "2026/9/1 起購買的墨西哥國內線 Premier、Premier One 各種 Básica、Clásica、Flex 皆不含艙等入場。獨立信用卡及天合聯盟資格依各計畫、館別。",
+    "loungeReviewed": "2026-12-31"
   },
   "UX": {
     "scope": "中短程國際線經濟艙",
@@ -5619,23 +6512,37 @@ const travel = {
     "venue": "Air Europa · 出發及轉機機場指定貴賓室",
     "loungeRows": [
       [
-        "SUMA 金卡、白金卡、天合聯盟 Elite Plus",
-        "搭乘聯盟國際線或當日轉接該航班",
-        "1 人"
+        "SUMA 金卡、白金卡",
+        "搭乘天合國際線或同日銜接國際線；出發或合格轉機的實際承運航司指定館",
+        "1 人，Air Europa 專屬條款限同班 UX 實際執飛"
+      ],
+      [
+        "天合聯盟 Elite Plus",
+        "依聯盟國際線或同日轉接航班，純國內線僅限聯盟指定館；Air Europa 自身館頁列國際線或同日銜接",
+        "1 人，同班機"
       ],
       [
         "商務艙",
-        "憑艙等入場",
-        "未列明"
+        "合資格國內或國際出發及轉機指定館",
+        "限本人"
       ]
     ],
-    "loungeNote": "會員攜伴時，兩人須搭乘同一班 Air Europa 自營航班。",
+    "loungeNote": "西班牙國內機場指定館一般限出發前 3 小時，延誤可延長。國際站依各館合約；Air Europa 館頁與一般 FAQ 的攜伴文字並不完全一致，以指定館較嚴格的承運條件為準。",
     "loungeSources": [
       [
         "貴賓室",
         "https://www.aireuropa.com/es/en/aea/aexperience/salas-vip.html"
+      ],
+      [
+        "Air Europa · SUMA Gold",
+        "https://www.aireuropa.com/es/en/aea/suma/our-program/cards-and-benefits/suma-gold.html"
+      ],
+      [
+        "Air Europa · FAQ",
+        "https://www.aireuropa.com/ch/en/aea/faq.html"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   },
   "MU": {
     "scope": "台灣往返中國大陸",
@@ -5747,9 +6654,14 @@ const travel = {
       [
         "會員貴賓室權益",
         "https://easternmiles.ceair.com/member/huiyuanshouce/app/zlxz/vipRight2.html"
+      ],
+      [
+        "東航 · 東方小飛人禮遇",
+        "https://ecactivity.ceair.com/UI/BASIS184/pc/index.html?id=3192"
       ]
     ],
-    "loungeReviewed": "2026-12-20"
+    "loungeReviewed": "2026-12-31",
+    "loungeNote": "限 MU 或 FM 銷售且由 MU 或 FM 實際執飛的當日出發航班，登入電子會員卡。終身／成就／恒久／一般白金適用白金規則，尊享／恒久／一般金銀各按其級別。東方小飛人須滿 2 歲、未滿 12 歲，依規註冊並出示電子會籍，與符合資格的會員搭同班機；2026/11/1 起依新版兒童規則。 中聯航 KN 當日出發（KN/KN、KN/MU 或 FM、MU 或 FM/KN）亦按東上聯條款，限始發站設有東航自營館兒童豁免。澳航合作中澳、新加坡–澳洲等指定航線，另依東航會員手冊澳航專屬條款。"
   },
   "GA": {
     "scope": "國際線經濟艙，2026 年 9 月 1 日起開票",
@@ -5840,6 +6752,11 @@ const travel = {
         "1 人，同班機"
       ],
       [
+        "GarudaMiles Gold Privilege（付費方案）",
+        "雅加達 CGK T3 或峇里島 DPS 國內／國際 Garuda Executive Lounge 5 次免費入場；不適用 Citilink 或非天合航空",
+        "依所持付費方案，非一般金卡免費權益"
+      ],
+      [
         "GarudaMiles 白金卡或天合聯盟 Elite Plus",
         "雅加達、峇里島 Garuda Executive Lounge，搭印尼鷹航國內線，不限艙等",
         "1 人，同班機"
@@ -5867,10 +6784,18 @@ const travel = {
       [
         "GarudaMiles 白金卡入場與攜伴",
         "https://www.garuda-indonesia.com/static/en/garudamiles/tentang-garudamiles/garudamiles-regular.html?lang=en&loc=id"
+      ],
+      [
+        "GarudaMiles Gold Privilege",
+        "https://www.garuda-indonesia.com/static/en/garudamiles/tentang-garudamiles/goldprivilege.html"
+      ],
+      [
+        "GarudaMiles 會員權益對照",
+        "https://www.garuda-indonesia.com/static/en/garudamiles/tentang-garudamiles/benefit-comparison.html?lang=en&loc=garuda&v=590d3082-5a6f-4375-af6a-2d25d0eceb83"
       ]
     ],
     "loungeReviewed": "2026-12-20",
-    "loungeNote": "雅加達、峇里島兩站，白金卡持印尼鷹航機票可於起飛前 4 小時入場。搭其他天合聯盟成員航班則依 Elite Plus 資格，起飛前 3 小時入場。"
+    "loungeNote": "雅加達、峇里島兩站，白金卡持印尼鷹航機票可於起飛前 4 小時入場；搭其他天合聯盟成員航班依 Elite Plus 資格為起飛前 3 小時。搭 Citilink 或非天合聯盟航班不適用白金及 Gold Privilege 禮遇；國內 CGK／DPS 同班共掛可依實際航班判定。"
   },
   "KQ": {
     "scope": "非洲往返亞洲經濟艙",
@@ -5950,28 +6875,47 @@ const travel = {
     "venue": "奈洛比 · Pride、Simba、Asante、Msafiri",
     "loungeRows": [
       [
-        "肯亞航空商務艙或合格 Elite Plus 會員",
-        "國際線指定館",
-        "依會籍及當日航班"
+        "肯亞航空商務艙",
+        "合格 KQ 航班使用指定館",
+        "限本人"
       ],
       [
-        "國際線付費入場",
-        "前 3 小時 40 美元，3–6 小時 75 美元，6–9 小時 110 美元，9–12 小時 140 美元",
-        "2–12 歲半價，未滿 2 歲免費"
+        "Asante Gold／Platinum、SkyTeam Elite Plus",
+        "合格國際線；2025/4/1 起肯亞航空國內指定館亦適用",
+        "Asante Gold／Platinum 1人；聯盟按同班規則"
       ],
       [
-        "Msafiri 國內線付費入場",
-        "T1D，前 3 小時 25 美元，Elite Plus 邀請優惠 10 美元",
-        "2–12 歲 10 美元，未滿 2 歲免費"
+        "Asante 入門／Silver",
+        "指定 Simba／Pride 付費入場享10%／最高15%優惠；依會員兌換條款",
+        "按每人資格"
+      ],
+      [
+        "Pride／Simba／Asante 付費入場",
+        "0–3小時 USD40、3–6小時75、6–9小時110、9–12小時140",
+        "2–12歲半價，未滿2歲免費"
+      ],
+      [
+        "Msafiri 國內線付費",
+        "NBO T1D，0–3小時 USD25；Elite Plus 額外邀賓優惠10美元",
+        "2–12歲10美元，未滿2歲免費"
       ]
     ],
     "loungeSources": [
       [
         "奈洛比貴賓室",
         "https://www.kenya-airways.com/en-ae/experience/at-the-airport/lounge-services/"
+      ],
+      [
+        "Asante · 會員分級",
+        "https://asante.kenya-airways.com/pages/benefit"
+      ],
+      [
+        "肯亞航空 · 報到與會員攜伴",
+        "https://www.kenya-airways.com/en-za/book-manage/post-booking/check-in/"
       ]
     ],
-    "loungeReviewed": "2026-12-19"
+    "loungeReviewed": "2026-12-31",
+    "loungeNote": "付費館限 KQ、SkyTeam 及 KQ 夥伴航班旅客，依空位、不得轉讓／退款。NBO T1A Pride／Simba、T1C Asante、T1D Msafiri；VVIP 包厢另外收費。"
   },
   "KE": {
     "scope": "台灣往返韓國",
@@ -6079,6 +7023,21 @@ const travel = {
         "天合聯盟 Elite Plus",
         "當日搭乘天合聯盟國際線",
         "1 人，同班機"
+      ],
+      [
+        "大韓航空頭等艙",
+        "頭等艙館；無頭等專館時使用 Prestige",
+        "依適用館別／頭等條款"
+      ],
+      [
+        "大韓航空 Prestige 商務艙",
+        "Prestige Lounge；Select／Premium／Million Miler 乘坐大韓商務可使用指定更高級館（仁川、洛杉磯 Miler Club；紐約頭等館）",
+        "單憑商務艙依館規"
+      ],
+      [
+        "SKYPASS 會員哩程入場",
+        "可兌換指定大韓直營 Prestige Lounge",
+        "另扣哩程，需符合條件"
       ]
     ],
     "loungeSources": [
@@ -6097,8 +7056,14 @@ const travel = {
       [
         "Million Miler",
         "https://www.koreanair.com/contents/skypass/benefits/tier/million-miler"
+      ],
+      [
+        "Morning Calm 會員權益",
+        "https://www.koreanair.com/contents/skypass/benefits/tier/morning-calm?hl=zh-hk"
       ]
-    ]
+    ],
+    "loungeNote": "貴賓室使用限當日出發站，須出示登機證。Select、Premium、Million Miler 與天合 Elite Plus 依登機證上會員號碼判定，現場不可更換；未滿 2 歲嬰幼兒免費，滿 2 歲按成人條件計算。Morning Calm 可預約，仍依座位供應。",
+    "loungeReviewed": "2026-12-31"
   },
   "ME": {
     "scope": "貝魯特往返巴黎 · 經濟艙",
@@ -6169,9 +7134,14 @@ const travel = {
     "venue": "中東航空 · 指定貴賓室",
     "loungeRows": [
       [
-        "卡面標示天合聯盟 Elite Plus",
-        "搭乘天合聯盟成員執飛的合格國際線",
-        "1 人，同班機"
+        "天合聯盟 Elite Plus（Cedar Miles Gold／Platinum 對應）",
+        "合格國際航班及指定聯盟貴賓室，按最新聯盟出發／轉機規則",
+        "同班1人"
+      ],
+      [
+        "MEA 商務艙",
+        "依當班邀請及指定館",
+        "本人"
       ]
     ],
     "loungeSources": [
@@ -6182,8 +7152,22 @@ const travel = {
       [
         "貴賓室同行規定",
         "https://enews.vietnamairlines.com/2025/03/changes-to-skyteam-lounge-access-policy/"
+      ],
+      [
+        "貝魯特機場 · 航空貴賓室",
+        "https://beirutairport.gov.lb/_page.php?page_id=3"
+      ],
+      [
+        "Cedar Miles 官網",
+        "https://cedarmiles.mea.com.lb/"
+      ],
+      [
+        "MEA 聯盟會員權益",
+        "https://www.mea.com.lb/english/cedar-miles-pages/benefits/skyteam-benefits"
       ]
-    ]
+    ],
+    "loungeNote": "BEY Cedar Lounge 位於離境免稅區上方二樓。Silver 的 Beirut Lounge 與 Cedar Lounge 不同，現行指定館請依航空通知；Cedar Miles 自有額外權益與聯盟權益不可混同。",
+    "loungeReviewed": "2026-12-31"
   },
   "SK": {
     "scope": "歐洲區內經濟艙",
@@ -6261,21 +7245,46 @@ const travel = {
     "loungeRows": [
       [
         "EuroBonus 金卡、鑽石卡",
-        "當日自該機場出發的 SAS 或天合聯盟登機證",
-        "同班機 1 人，或最多 4 位合格家人"
+        "SAS／天合合格當日出發；自營館家庭禮遇",
+        "同班機 1 人，或最多 4 位直系家人（配偶、伴侶、父母、子女）"
       ],
       [
-        "天合聯盟 Elite Plus、商務艙",
-        "當日自該機場出發的 SAS 或天合聯盟登機證",
-        "未列明"
+        "天合聯盟 Elite Plus",
+        "合格當日出發航班，國內線依指定館",
+        "1 人，同班機"
+      ],
+      [
+        "商務艙／國內線 Premium",
+        "SAS 合格艙等自營館；指定合作館依實際航班",
+        "限本人"
+      ],
+      [
+        "指定抵達館",
+        "SAS 實際執飛：從亞洲或北美直接抵達的商務艙／金卡，或任何 SAS 航班抵達的鑽石卡",
+        "依當地通關與館規"
+      ],
+      [
+        "經濟艙／歐洲以外 Premium 加購",
+        "指定 SAS 館，起飛前 3 小時；現場依空位",
+        "每人付費，未滿 2 歲免費"
       ]
     ],
     "loungeSources": [
       [
         "貴賓室",
         "https://www.flysas.com/en/travel-info/at-the-airport/lounges"
+      ],
+      [
+        "SAS · 加購貴賓室",
+        "https://www.flysas.com/en/travel-extras/lounge-access"
+      ],
+      [
+        "SAS · 新航雙邊禮遇",
+        "https://www.flysas.com/en/eurobonus/partners/airlines/singapore-airlines/"
       ]
-    ]
+    ],
+    "loungeNote": "SAS 包機不適用；合作館的 Gold、Diamond、Elite Plus 搭 SAS 可帶 1 人，不直接套用自營館家庭規則。另與新航有雙邊 SilverKris 禮遇，EuroBonus 金／鑽石搭新航同班可帶 1 人。",
+    "loungeReviewed": "2026-12-31"
   },
   "SV": {
     "scope": "印尼市場國際線 Guest Class",
@@ -6452,21 +7461,27 @@ const travel = {
     "loungeRows": [
       [
         "天合聯盟 Elite Plus",
-        "須符合資格，航班由天合聯盟成員執飛",
+        "合格國際線或銜接航班；純國內線限指定館",
         "1 人，同班機"
       ],
       [
         "商務艙",
-        "憑艙等入場",
-        "未列明"
+        "布加勒斯特 OTP 等合格出發站憑艙等入場",
+        "限本人"
       ]
     ],
     "loungeSources": [
       [
         "貴賓室",
         "https://www.tarom.ro/en/access-business-lounge/"
+      ],
+      [
+        "TAROM · 貴賓室與天合國內線規則",
+        "https://www.tarom.ro/en/access-business-lounge"
       ]
-    ]
+    ],
+    "loungeNote": "2025/4/1 起天合指定國內線館適用 Elite Plus；一般出發入場限起飛前 3 小時，合格同日或 24 小時內銜接另依聯盟條款。",
+    "loungeReviewed": "2026-12-31"
   },
   "VS": {
     "scope": "維珍航空自營經濟艙",
@@ -6545,22 +7560,45 @@ const travel = {
     "loungeRows": [
       [
         "Flying Club 金卡",
-        "搭乘維珍或達美國際線",
-        "1 人，同班機"
+        "合格維珍／達美國際線，或依合作站別接受的航班；Clubhouse 與合作館的名單不同",
+        "同班機 1 人"
       ],
       [
-        "Upper Class",
-        "憑機票入場",
+        "Upper Class／合格 Delta One",
+        "指定 Clubhouse 憑艙等入場",
         "限本人"
+      ],
+      [
+        "天合聯盟 Elite Plus",
+        "希斯洛 T3 一般聯盟會籍使用 No1 Lounge；Clubhouse 須另符合指定維珍、達美、法荷等票種／會籍",
+        "依指定館"
+      ],
+      [
+        "經濟艙／Premium",
+        "可預訂指定付費館，不代表可用 Clubhouse",
+        "按每人付費"
       ]
     ],
-    "loungeNote": "自起飛前 3 小時開放入場。",
+    "loungeNote": "希斯洛與紐約 JFK Clubhouse 一般從起飛前 3 小時起入場；合格同日國際轉機須同一行程，館別及攜伴以各站資格表為準。倫敦夜航 Upper Class 抵達另有 Revivals。",
     "loungeSources": [
       [
         "希斯洛貴賓室",
         "https://www.virginatlantic.com/experience/upper-class/clubhouse-airport-lounges/london-heathrow-clubhouse"
+      ],
+      [
+        "維珍 · 會員等級",
+        "https://www.virginatlantic.com/en-US/flying-club/membership-tiers"
+      ],
+      [
+        "維珍 · 貴賓室加購",
+        "https://www.virginatlantic.com/experience/upgrades-and-extras/airport-lounges"
+      ],
+      [
+        "維珍 · JFK Clubhouse",
+        "https://www.virginatlantic.com/experience/upper-class/clubhouse-airport-lounges/new-york-jfk-clubhouse"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   },
   "MF": {
     "scope": "廈航自營國際及兩岸航線",
@@ -6658,23 +7696,23 @@ const travel = {
     "loungeRows": [
       [
         "白鷺銀卡",
-        "廈門、福州等指定機場的集團自營貴賓室",
+        "廈門、福州、泉州、杭州、虹橋、天津、石家莊、南昌廈航集團自營貴賓室",
         "限本人"
       ],
       [
         "白鷺金卡",
-        "憑會籍入場",
+        "廈航集團自營或簽約貴賓室",
         "限本人"
       ],
       [
         "白鷺白金卡",
-        "憑會籍入場",
-        "1 人，同班機"
+        "廈航集團自營或簽約貴賓室",
+        "當日同班1人"
       ],
       [
         "白鷺黑鑽卡",
-        "憑會籍入場",
-        "2 人，同班機"
+        "廈航集團自營或簽約貴賓室",
+        "當日同班2人"
       ]
     ],
     "loungeSources": [
@@ -6683,7 +7721,8 @@ const travel = {
         "https://cdn-mfemas.xiamenair.com/cms_mobile/newMemberHandbook/fourth/two.html"
       ]
     ],
-    "loungeReviewed": "2026-12-20"
+    "loungeReviewed": "2026-12-31",
+    "loungeNote": "依白鷺會員手冊2026年7月版，限 MF／NS／RY 班號且由廈門、河北或江西航空實際執飛、當日出港航班；館別服務級距視站點條件。"
   },
   "AS": {
     "scope": "美國本土國內線 · Main 與 Saver",
@@ -6768,19 +7807,49 @@ const travel = {
     "venue": "阿拉斯加航空 · Alaska Lounge",
     "loungeRows": [
       [
-        "寰宇一家藍寶石、綠寶石",
-        "持國泰、日航等計畫會籍搭乘合格航班，報到前須將會員號碼加入訂位",
-        "1 人"
+        "Alaska Lounge／Lounge+ 會員",
+        "18歲以上會員，Alaska 自營館及 HNL Plumeria；Lounge+ 另享指定合作館。限 AS、HA、寰宇或合格夥伴當日登機證",
+        "伴侶及未滿21歲子女，或最多2位熟識賓客；幼兒未滿2歲免費"
+      ],
+      [
+        "Alaska／Hawaiian 付費或酬賓頭等／商務艙",
+        "AS／HA 實際執飛當日至少一段2,000英里合格票（C/D/E/J/I），自營或 Plumeria；Club 49 赴經離阿拉斯加例外",
+        "限本人"
+      ],
+      [
+        "短程／U艙升等",
+        "美加墨 AS 升等U艙不含免費館；短程付費或酬賓合格頭等、升等可購USD40單次券",
+        "每人1券"
+      ],
+      [
+        "其他寰宇藍寶石、綠寶石",
+        "持國泰、日航等計畫會籍，合格航班包含國內；報到前須登錄具資格會籍號碼",
+        "1人"
       ],
       [
         "Atmos Gold／Platinum／Titanium",
-        "搭寰宇一家航班往返美國、加拿大及墨西哥以外的地點",
-        "1 人"
+        "寰宇航班往返美加墨以外地點",
+        "1人"
       ],
       [
         "AAdvantage 藍寶石、綠寶石",
-        "搭寰宇一家航班往返美、加、墨及加勒比地區以外地點，另含墨西哥城",
-        "1 人"
+        "寰宇航班往返美加墨及加勒比地區以外（墨西哥城例外）",
+        "1人"
+      ],
+      [
+        "其他寰宇合資格國際頭等或商務艙",
+        "至少一國際段且頭等或商務票須在該國際段；美航指定 JFK–LAX／SFO 頭等另有例外",
+        "國際頭等1人；商務本人"
+      ],
+      [
+        "Admirals Club／Citi Executive 主卡、ConciergeKey",
+        "合格 AA／AS／HA 銷售且執飛；Citi Executive 附卡不適用，單人資格會籍亦不適用",
+        "配偶／伴侶與未滿18歲子女或2位賓客"
+      ],
+      [
+        "Atmos Summit／Business 單日券",
+        "Alaska Lounge，不含 HNL Plumeria；一般單次券按指定出發館及3小時限制",
+        "一人一券"
       ]
     ],
     "loungeSources": [
@@ -6793,8 +7862,8 @@ const travel = {
         "https://www.alaskaair.com/en-gb/content/airport-lounge/location-and-hours"
       ]
     ],
-    "loungeNote": "報到前須將適用會員號碼加入訂位紀錄。",
-    "loungeReviewed": "2026-12-20"
+    "loungeNote": "Alaska Lounge 須在報到前附上符合資格的會籍號碼，單憑會籍卡不足。付費會員的額外同行券優惠USD40，合作館限制各異。",
+    "loungeReviewed": "2026-12-31"
   },
   "AA": {
     "scope": "美國往返日本 · 經濟艙",
@@ -6883,29 +7952,67 @@ const travel = {
     "venue": "美國航空 · Admirals Club",
     "loungeRows": [
       [
-        "寰宇一家藍寶石、綠寶石",
-        "持國泰、日航等計畫會籍，搭乘聯盟成員掛班號並執飛的航班",
-        "1 人，須搭聯盟航班"
+        "Admirals Club 年費／終身會籍、Citi Executive 主卡、ConciergeKey、合格 AirPass",
+        "美航、寰宇一家或愛爾蘭航空銷售或執飛之合資格當日出發／抵達，另依夥伴館承運限制",
+        "配偶／伴侶及未滿18歲子女，或最多2位賓客"
+      ],
+      [
+        "國際頭等／商務艙及指定 Flagship 跨洲、夏威夷",
+        "合資格美航／寰宇／愛爾蘭航空航線；Admirals Club 涵蓋含加拿大、加勒比、中美洲、墨西哥等指定國際線；Flagship 航線清單另有較窄限制",
+        "國際頭等1人；其他合格艙等本人"
       ],
       [
         "AAdvantage Platinum、Platinum Pro、Executive Platinum",
-        "搭美航、寰宇一家或愛爾蘭航空銷售及執飛的指定國際線，含部分美加、美墨航線",
-        "1 人，須搭寰宇一家航班"
+        "Admirals Club：合格指定國際線，含美加、美墨等；Flagship：合格長程國際線，美國往返亞洲、澳洲、歐洲、中東、紐西蘭及指定南美航線",
+        "1人，搭合格寰宇航班"
       ],
       [
         "Atmos Gold、Platinum、Titanium",
-        "美國往返亞洲、澳洲、中美洲、歐洲、紐西蘭或南美洲，另含指定美國國內 Flagship 航線",
-        "1 人，須搭寰宇一家航班"
+        "Admirals Club：美國往返亞洲、澳洲、中美洲、歐洲、紐西蘭或南美洲及指定 Flagship 跨洲；Flagship 依其較窄長程國際線資格",
+        "1人"
+      ],
+      [
+        "其他寰宇藍寶石、綠寶石（不含 AAdvantage／Atmos）",
+        "合資格聯盟銷售且執飛航班，含國內線；Admirals Club 或 Flagship 依館規",
+        "1人"
+      ],
+      [
+        "ConciergeKey（Flagship）",
+        "當日 AA／寰宇／愛爾蘭航空銷售且實際執飛合格航班",
+        "配偶／伴侶及未滿18歲子女，或2人"
+      ],
+      [
+        "Admirals Club 單日券",
+        "合格航班，USD79 或7,900哩，依空位",
+        "按單日券規則"
+      ],
+      [
+        "Flagship 單次券",
+        "指定館現場 USD150 或15,000哩；限購買當日該館一次、購買者須滿21歲",
+        "限本人"
+      ],
+      [
+        "Flagship Dining",
+        "限指定 Flagship First、Business Plus 或表列 Business 合格航班",
+        "依餐廳資格，不等於一般 Flagship 入場"
       ]
     ],
     "loungeSources": [
       [
         "Admirals Club",
         "https://www.aa.com/web/i18n/travel-info/clubs/admirals-club-access.html"
+      ],
+      [
+        "美航 · Flagship 入場",
+        "https://www.aa.com/web/i18n/travel-info/clubs/flagship-lounge.html"
+      ],
+      [
+        "美航 · 會員號碼公告",
+        "https://www.aa.com/pubcontent/en_US/aadvantage-program/aadvantage-program-updates.html"
       ]
     ],
-    "loungeNote": "Admirals Club 自營館適用。旅客與受邀者須一同入場，超過 2 歲的兒童計入名額。搭阿拉斯加航空自美國前往加拿大、加勒比地區或墨西哥，不適用上列 AAdvantage 禮遇。適用的抵達或出發航班須在到訪前後 24 小時內。",
-    "loungeReviewed": "2026-12-19"
+    "loungeNote": "會籍須於訂位紀錄登錄符合資格的號碼並顯示於登機證；近期美航公告不接受單獨出示會籍卡取代。Admirals Club 國際艙等／AAdvantage 赴加拿大、加勒比或墨西哥若由阿拉斯加實際執飛不適用；出發／抵達在到訪前後24小時。Flagship 國際線不含玻利維亞、哥倫比亞、厄瓜多、蓋亞那、秘魯、蘇利南、委內瑞拉；同日或次日06:00前。持會員、艙等及單次券的兒童規則互有不同。",
+    "loungeReviewed": "2026-12-31"
   },
   "FJ": {
     "scope": "澳洲往返斐濟 · 經濟艙",
@@ -6997,13 +8104,18 @@ const travel = {
     "loungeRows": [
       [
         "斐濟航空商務艙",
-        "FJ 班號及自營國際線，楠迪 Premier 或指定商務艙館",
+        "FJ 班號且自營國際線，楠迪 Premier 或指定商務艙館",
         "限本人"
       ],
       [
-        "寰宇一家藍寶石、綠寶石",
-        "寰宇一家成員銷售且執飛的合格航班，綠寶石可使用指定頭等艙館",
-        "1 人，亦須搭乘聯盟合格航班"
+        "AAdvantage Platinum、Platinum Pro、Executive Platinum",
+        "2025/4/1 起 Fiji Airways 加入 AAdvantage；搭合資格國際航班使用指定館",
+        "依寰宇及當班館規"
+      ],
+      [
+        "寰宇藍寶石、綠寶石",
+        "寰宇成員銷售且執飛的合格航班；綠寶石可入指定頭等艙館",
+        "1人，亦須搭乘聯盟合格航班"
       ]
     ],
     "loungeSources": [
@@ -7026,9 +8138,18 @@ const travel = {
       [
         "澳航與斐濟航空 · 航線與共掛班號",
         "https://www.qantas.com/en-tw/where-we-fly/partner-airlines/fiji-airways"
+      ],
+      [
+        "美航 · Fiji Airways 現行會籍禮遇",
+        "https://www.aa.com/web/i18n/travel-info/partner-airlines/fiji-airways.html"
+      ],
+      [
+        "美航 · 加入 AAdvantage 公告",
+        "https://news.aa.com/news/news-details/2025/American-Airlines-expands-its-AAdvantage-partnerships-as-Fiji-Airways-joins-the-award-winning-travel-rewards-program-AADV-03/default.aspx"
       ]
     ],
-    "loungeReviewed": "2026-12-21"
+    "loungeReviewed": "2026-12-31",
+    "loungeNote": "Fiji Airways 2025/4/1 起為寰宇正式成員；舊 oneworld connect Tabua 規則不可直接套用現行制度。獨立付費 Tabua Club 新方案以合約為準。"
   },
   "AY": {
     "scope": "芬航經濟艙",
@@ -7109,18 +8230,38 @@ const travel = {
     "loungeRows": [
       [
         "Finnair Plus 金卡",
-        "同行者須搭寰宇一家銷售且執飛航班，從同一申根或非申根區域出發並一同入場",
-        "1 人及未滿 18 歲子女"
+        "HEL 申根或非申根 Business Lounge；AY 班號共掛亦可按自有會員禮遇入場",
+        "1人及未滿18歲子女"
       ],
       [
-        "商務艙 Classic、Flex、Saver",
-        "Saver 適用日本出發至歐洲的指定行程",
-        "僅本人"
+        "Finnair Plus Platinum",
+        "HEL Platinum Corner／Platinum Wing，或 Business Lounge",
+        "1人及未滿18歲子女"
       ],
       [
-        "Business Light",
-        "票價未含入場權",
-        "不適用"
+        "Finnair Plus Platinum Lumo",
+        "HEL Platinum Corner／Platinum Wing，或 Business Lounge",
+        "4人及未滿18歲子女"
+      ],
+      [
+        "寰宇綠寶石／藍寶石",
+        "綠寶石可用 Platinum Corner／Wing，藍寶石用 Business Lounge；合格航班",
+        "1人"
+      ],
+      [
+        "商務艙 Classic／Flex／Saver",
+        "Saver 僅日本出發至歐洲的合格行程，HEL Business Lounge",
+        "限本人"
+      ],
+      [
+        "Business Light／一般票價及Silver",
+        "不含一般免費館；可加購 Business Lounge，Silver 數位通路享折扣；起飛前3小時",
+        "按人購買"
+      ],
+      [
+        "Platinum Corner 加購升級",
+        "持 Classic／Flex／Saver 或 Finnair Plus Gold 可於館櫃檯加購：成人EUR30或4,800 Avios，兒童EUR15或2,400 Avios；非申根 Platinum Wing 不出售",
+        "按人購買"
       ]
     ],
     "loungeSources": [
@@ -7129,7 +8270,8 @@ const travel = {
         "https://www.finnair.com/en/smooth-travelling-at-helsinki-airport/finnair-lounges-at-helsinki-airport"
       ]
     ],
-    "loungeReviewed": "2026-12-20"
+    "loungeReviewed": "2026-12-31",
+    "loungeNote": "所有聯盟會員賓客皆須搭乘 AY 或寰宇成員銷售且執飛航班，與會員在同一申根／非申根區域出發及一起進入；未滿2歲免費，未滿18歲須成人陪同。自有 Gold／Platinum／Lumo 可搭 AY 銷售的非寰宇共掛航班入 HEL 自營館。"
   },
   "HA": {
     "scope": "夏威夷島際線 · AS 班號",
@@ -7219,13 +8361,23 @@ const travel = {
     "loungeRows": [
       [
         "Alaska Lounge、Lounge+ 會籍",
-        "本人及同行者須持當日合格登機證，會員全程陪同",
+        "Lounge／Lounge+ 在 Plumeria 須持當日 Alaska 或 Hawaiian 出發登機證（館別專屬條款）；其他 Alaska Lounges 另適用指定聯盟與夥伴",
         "配偶或伴侶及未滿 21 歲子女，或 2 位旅客"
       ],
       [
-        "付費或酬賓頭等艙",
-        "當日至少有 1 段符合 2,000 哩門檻的航班，單飛島際線不符",
-        "未列明"
+        "付費或酬賓頭等／商務",
+        "AS／HA 實際執飛同日至少一段2,000哩；孤立島際線不符。Club49 特定阿拉斯加航段例外",
+        "本人"
+      ],
+      [
+        "Atmos Gold／Platinum／Titanium",
+        "搭 oneworld 航班往返美／加／墨以外目的地，含經濟艙；聯盟及指定館例外",
+        "1位聯盟合格旅客"
+      ],
+      [
+        "短程頭等或指定升等（U）",
+        "無合格長程航段不自動免費；AS 指定單次券 USD40",
+        "依個人／館別"
       ]
     ],
     "loungeSources": [
@@ -7236,8 +8388,18 @@ const travel = {
       [
         "阿拉斯加航空貴賓室名單",
         "https://www.alaskaair.com/en-gb/content/airport-lounge/location-and-hours"
+      ],
+      [
+        "Hawaiian · Atmos 與 oneworld",
+        "https://www.hawaiianairlines.com/content/partners/oneworld"
+      ],
+      [
+        "HNL 館別專屬條款",
+        "https://www.hawaiianairlines.com/content/airport-lounge/location-and-hours"
       ]
-    ]
+    ],
+    "loungeNote": "Alaska Lounge／Lounge+ 會員可帶配偶/伴侶及未滿21歲子女，或2名旅客；未滿2歲免收，額外旅客單次USD40依館別。一律以當日合格登機證為準。Premier Club 與 Plumeria 及 Alaska Lounge 是不同館型。",
+    "loungeReviewed": "2026-12-31"
   },
   "IB": {
     "scope": "自營中短程經濟艙",
@@ -7326,23 +8488,64 @@ const travel = {
     "venue": "Iberia 貴賓室",
     "loungeRows": [
       [
-        "Iberia Club 金卡（Oro）",
-        "搭乘 Iberia 集團自營航班，同行者須持當日合格登機證",
-        "1 人"
+        "Iberia Club Oro",
+        "Iberia 集團執飛或 Iberia 銷售；非 oneworld 執飛限集團有營運的機場",
+        "1位合格當日旅客；集團執飛另可帶未滿18歲子女"
       ],
       [
-        "中短程經濟艙",
-        "票價未含入場權",
-        "不適用"
+        "Platino／Platino Prime／Infinita",
+        "Iberia 集團執飛或 Iberia 銷售；Vueling MAD／BCN特定自營航班",
+        "1位；集團執飛另可帶同行子女；VY同行須同班"
+      ],
+      [
+        "Infinita Prime",
+        "IB 銷售且集團執飛最多4位，IB 銷售非聯盟執飛1位",
+        "集團執飛同行子女可依館規；指定 Vueling 自營航班1位同班"
+      ],
+      [
+        "商務艙",
+        "合格 Iberia 商務艙出發",
+        "本人"
+      ],
+      [
+        "MAD T4 Emerald Lounge Sorolla",
+        "Platino／Platino Prime／Infinita／Infinita Prime／Singular，中短程 H/J/K/M 登機門",
+        "依實際館規"
+      ],
+      [
+        "寰宇一家 Sapphire／Emerald",
+        "依聯盟合格航班及指定館",
+        "1位"
       ]
     ],
-    "loungeNote": "同行未滿 18 歲子女另依各站規定。",
+    "loungeNote": "各館攜伴及兒童政策可異；LEVEL 航班排除個別 Iberia 會員權益，不能將 Sorolla 當作所有 Emerald 會員皆可用。",
     "loungeSources": [
       [
         "金卡貴賓室",
         "https://www.iberia.com/gb/iberia-club/gold/"
+      ],
+      [
+        "Platino Prime",
+        "https://www.iberia.com/us/en/iberia-club/platino-prime/"
+      ],
+      [
+        "Platino",
+        "https://www.iberia.com/qa/iberia-club/platinum/"
+      ],
+      [
+        "Infinita",
+        "https://www.iberia.com/cl/en/iberia-club/infinita/"
+      ],
+      [
+        "Infinita Prime",
+        "https://www.iberia.com/fi/en/iberia-club/infinita-prime/"
+      ],
+      [
+        "Sorolla 2026/9 開幕",
+        "https://grupo.iberia.com/news/08092026/iberia-elevates-the-premium-experience-with-the-opening-of-the-emerald-lounge-sorolla"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   },
   "MH": {
     "scope": "台灣往返馬來西亞",
@@ -7512,7 +8715,7 @@ const travel = {
         "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html"
       ]
     ],
-    "loungeNote": "一般限預定起飛前 3 小時入場，轉機看下一班航班。商務套房旅客及 Enrich 白金會員轉機不受此時限，抵達時可短暫使用一次。現場購券時，2 至 12 歲兒童半價，未滿 2 歲由合格成人陪同免費。",
+    "loungeNote": "一般限出發當日、預定起飛前 3 小時入場，轉機看下一班航班。商務套房旅客及 Enrich 白金會員轉機不受此時限，抵達時可短暫使用一次；不得過夜。現場購券時，2 至 12 歲兒童半價，未滿 2 歲由合格成人陪同免費。符合資格的寰宇一家頭等／商務艙、共掛及聯營夥伴旅客可依指定館規使用。",
     "loungeReviewed": "2026-12-19"
   },
   "WY": {
@@ -7595,26 +8798,26 @@ const travel = {
     "loungeRows": [
       [
         "Sindbad 銀卡",
-        "國際線可使用商務艙館。馬斯喀特限起飛前 3 小時，純國內線經濟艙不適用",
-        "未列明"
+        "限阿曼航空國際線指定商務艙館；馬斯喀特起飛前3小時；薩拉拉及海塞卜純國內經濟艙不適用",
+        "限本人"
       ],
       [
         "Sindbad 金卡",
-        "相當於寰宇一家藍寶石，限本人與受邀者皆搭乘聯盟成員銷售且執飛的合格航班",
-        "1 人"
+        "寰宇藍寶石；阿曼航空國際線或符合國際接國內雙段皆 WY 執飛，MCT 前3小時",
+        "聯盟合格航班1人"
       ],
       [
-        "商務艙",
-        "憑艙等入場",
-        "未列明"
+        "商務艙／Business Studio",
+        "憑合格票種使用指定館；MCT Business Studio 專用館另有門檻",
+        "限本人"
       ],
       [
-        "其他旅客",
-        "曼谷館可洽付費入場",
-        "未列明"
+        "Sindbad 哩程兌換",
+        "MCT 商務館8,000哩、SLL商務館3,500哩、BKK商務館5,100哩；兌換當日單次有效，不可退回",
+        "本人或依兌換規則"
       ]
     ],
-    "loungeNote": "馬斯喀特的 Business Studio 館限持該票種的旅客。銀卡的國際線商務艙館禮遇由阿曼航空提供。",
+    "loungeNote": "銀／金卡搭純阿曼國內線僅商務艙可使用，經濟艙國際／國內銜接雙段均須 WY 實際執飛；員工 AD/ID 票不適用。MCT 經濟艙會籍入場逾3小時另付費。",
     "loungeSources": [
       [
         "曼谷貴賓室",
@@ -7633,7 +8836,7 @@ const travel = {
         "https://services.omanair.com/om/en/faqs-general-questions"
       ]
     ],
-    "loungeReviewed": "2026-12-19"
+    "loungeReviewed": "2026-12-31"
   },
   "AT": {
     "scope": "國際線經濟艙",
@@ -7728,18 +8931,41 @@ const travel = {
     "venue": "摩洛哥皇家航空自營貴賓室",
     "loungeRows": [
       [
-        "Safar Flyer 金卡、白金卡",
-        "憑合格會籍入場",
-        "1 人"
+        "Safar Flyer Gold／Platinum／Ambassador",
+        "摩洛哥皇家航空自營及指定合作館；Safar Flyer 禮遇限 AT 銷售且執飛",
+        "Gold／Platinum 1人；Ambassador 依身分"
+      ],
+      [
+        "商務艙",
+        "AT 商務艙出發登機證",
+        "本人"
+      ],
+      [
+        "寰宇一家 Sapphire／Emerald",
+        "聯盟銷售且執飛的合資格航班，商務館；Emerald 另可用頭等館（依聯盟例外）",
+        "1位合資格旅客"
       ]
     ],
-    "loungeNote": "寰宇一家夥伴貴賓室另依各館規定。",
+    "loungeNote": "皇家航空本身攜伴與 oneworld 夥伴規則分開適用。",
     "loungeSources": [
       [
         "貴賓室與同行者",
         "https://www.royalairmaroc.com/lr-en/access-to-lounge-areas"
+      ],
+      [
+        "Royal Air Maroc 自營館",
+        "https://www.royalairmaroc.com/ma-en/royal-air-maroc-lounges"
+      ],
+      [
+        "Safar Flyer Platinum 條款",
+        "https://www.royalairmaroc.com/ca-en/platinum-benefits"
+      ],
+      [
+        "聯盟館別",
+        "https://www.royalairmaroc.com/jo-en/our-oneworld-partner-lounges"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   },
   "RJ": {
     "scope": "安曼往返亞洲一般經濟艙",
@@ -7817,8 +9043,8 @@ const travel = {
     "loungeRows": [
       [
         "Royal Club 銀卡",
-        "可用 1,500 哩兌換，或另行付費",
-        "未列明"
+        "搭乘合格約航航班可用 1,500 哩兌換 Crown Lounge 或依規付費",
+        "限兌換者"
       ],
       [
         "Royal Club 金卡、白金卡",
@@ -7827,17 +9053,35 @@ const travel = {
       ],
       [
         "商務艙",
-        "憑艙等入場",
-        "未列明"
+        "憑合格艙等入場",
+        "限本人"
+      ],
+      [
+        "指定信用卡／自費",
+        "依館方方案及信用卡計畫條件",
+        "按各方案"
       ]
     ],
     "loungeSources": [
       [
         "安曼貴賓室",
         "https://www.rj.com/en/fly-rj/crown-class/crown-lounge"
+      ],
+      [
+        "約航 · Crown Lounge",
+        "https://rjprod-cd.rj.com/en/fly-rj/crown-class/crown-lounge"
+      ],
+      [
+        "約航 · Silver Jay",
+        "https://rjprod-cd.rj.com/en/royal-club/welcome-to-royal-club/silver-jay"
+      ],
+      [
+        "約航 · Gold Sparrow",
+        "https://rjprod-cd.rj.com/en/royal-club/welcome-to-royal-club/gold-sparrow"
       ]
     ],
-    "loungeNote": "商務艙可在起飛前 6 小時內使用，其他艙等限起飛前 3 小時內。"
+    "loungeNote": "安曼 Crown Lounge 商務艙可在起飛前 6 小時內使用，其他艙等限起飛前 3 小時。2027/1/4 起，單憑 Royal Club Gold Sparrow 搭英航實際執飛航班不享 Sapphire 專屬禮遇。",
+    "loungeReviewed": "2026-12-31"
   },
   "UL": {
     "scope": "國際線經濟艙",
@@ -7935,15 +9179,34 @@ const travel = {
         "FlySmiLes 白金卡",
         "指定商務艙或頭等艙貴賓室",
         "1 人"
+      ],
+      [
+        "FlySmiLes 銀卡（指定聯名卡）",
+        "官方會員表列本人免費入場，屬航司／聯名卡特別權益，非寰宇聯盟銀卡；適用館及券依聯名卡條件",
+        "限本人"
+      ],
+      [
+        "合格頭等艙／商務艙",
+        "寰宇成員銷售且執飛的合資格航班，指定對應館",
+        "頭等 1 人；商務本人"
       ]
     ],
-    "loungeNote": "會員與同行者均須搭乘寰宇一家成員銷售且執飛的合格航班。",
+    "loungeNote": "會籍攜伴雙方均須搭乘寰宇一家成員銷售且執飛的合格航班，通則不要求同班。銀卡聯名權益不能推定在所有聯盟站通用。卡達 Premium 館非僅憑會籍可用，澳航國內商務館非藍寶石資格。",
     "loungeSources": [
       [
         "聯盟貴賓室",
         "https://www.srilankan.com/en_uk/oneworld/ffp-lounge-access"
+      ],
+      [
+        "斯航 · 聯盟與各級會員表",
+        "https://www.srilankan.com/ja_jp/oneworld/frequent-flyer-benefits"
+      ],
+      [
+        "斯航 · 聯名卡貴賓室券公告",
+        "https://www.srilankan.com/en_uk/corporate/news-details/579"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   },
   "B7": {
     "scope": "台灣國內線 · 經濟艙",
@@ -8026,8 +9289,18 @@ const travel = {
     "loungeRows": [
       [
         "無限萬哩遊銀卡",
-        "桃園出發，預訂並搭乘長榮或立榮國際線可使用 The Club",
+        "預訂 BR／B7 班號並搭乘長榮／立榮自營國際線，桃園 The Club、高雄或曼谷不限艙等，其他外站限豪經艙票或已用哩程／電子憑證確認升等",
         "限本人"
+      ],
+      [
+        "無限萬哩遊金卡",
+        "符合上述航班條件的指定館",
+        "1 人同班機；桃園、高雄另含未滿 12 歲孩童，其他站孩童計入名額"
+      ],
+      [
+        "無限萬哩遊鑽石卡",
+        "符合上述航班條件的指定館，洛杉磯與巴黎另限 1 位",
+        "2 人同班機；桃園、高雄另含未滿 12 歲孩童，其他站孩童計入名額"
       ],
       [
         "台灣國內線",
@@ -8164,7 +9437,7 @@ const travel = {
         "1 人"
       ]
     ],
-    "loungeNote": "華夏會員的國際線禮遇不直接適用於台灣國內線。",
+    "loungeNote": "華夏自家會籍待遇限華航或華信自營國際航班，與他航共用班號不適用；不直接適用台灣國內線。華夏卡本人可於桃園、高雄、曼谷、成田、舊金山指定華航自營館以 5,000 哩兌商務區；金卡以上可扣哩另邀同行（商務區每人 5,000 哩；翡翠及晶鑽卡專屬區每人 10,000 哩），當天申請視容量，會員與賓客均須搭當日華航或華信自營國際線，未滿 2 歲嬰兒免扣哩。",
     "loungeSources": [
       [
         "自營國際線條件",
@@ -8241,16 +9514,21 @@ const travel = {
     "loungeRows": [
       [
         "ANA 鑽石、白金、Super Flyers 會員",
-        "限 NH 班號的日本國內線共掛航班，出發航廈須有適用的 ANA LOUNGE",
-        "1 人，同班機"
+        "限 NH 班號且由 AIRDO 實際執飛的日本國內航班；依會員及出發站可用 ANA LOUNGE／合格共用館",
+        "合格會員可攜 1 人；未滿 2 歲不計"
       ],
       [
-        "HD 班號",
-        "單憑此資格無法使用上述禮遇",
+        "ANA SUITE LOUNGE 使用券",
+        "符合 NH 共掛及各出發站條件可用指定館；ANA ARRIVAL LOUNGE 例外限 ANA 集團實際執飛",
+        "按券及會籍"
+      ],
+      [
+        "HD 自售班號",
+        "單憑此班號或航空公司自身會籍不享上述 ANA 禮遇",
         "不適用"
       ]
     ],
-    "loungeNote": "適用於由 AIRDO 執飛的航班。其他會員或持券旅客依全日空規定。單憑 NH 班號不保證入場。",
+    "loungeNote": "須完成報到、當日出發；若共掛航班由沒有 ANA 貴賓室的航廈出發則不適用。名古屋中部國內共用館 2026/9/7 起改 Plaza Premium。ANA 自售付費貴賓室服務限 ANA 實際執飛。",
     "loungeSources": [
       [
         "ANA 共掛班號",
@@ -8269,7 +9547,7 @@ const travel = {
         "https://www.ana.co.jp/en/jp/guide/lounge/domestic/enter/"
       ]
     ],
-    "loungeReviewed": "2026-12-19"
+    "loungeReviewed": "2026-12-31"
   },
   "6J": {
     "scope": "日本國內線 · Solaseed Air 班號",
@@ -8336,16 +9614,21 @@ const travel = {
     "loungeRows": [
       [
         "ANA 鑽石、白金、Super Flyers 會員",
-        "限 NH 班號的日本國內線共掛航班，出發航廈須有適用的 ANA LOUNGE",
-        "1 人，同班機"
+        "限 NH 班號且由 Solaseed Air 實際執飛的日本國內航班；依會員及出發站可用 ANA LOUNGE／合格共用館",
+        "合格會員可攜 1 人；未滿 2 歲不計"
       ],
       [
-        "6J 班號或 Solaseed Smile Club 會籍",
-        "單憑此資格無法使用上述禮遇",
+        "ANA SUITE LOUNGE 使用券",
+        "符合 NH 共掛及各出發站條件可用指定館；ANA ARRIVAL LOUNGE 例外限 ANA 集團實際執飛",
+        "按券及會籍"
+      ],
+      [
+        "6J 自售班號",
+        "單憑此班號或航空公司自身會籍不享上述 ANA 禮遇",
         "不適用"
       ]
     ],
-    "loungeNote": "適用於由 Solaseed Air 執飛的航班。其他會員或持券旅客依全日空規定。單憑 NH 班號不保證入場。",
+    "loungeNote": "須完成報到、當日出發；若共掛航班由沒有 ANA 貴賓室的航廈出發則不適用。名古屋中部國內共用館 2026/9/7 起改 Plaza Premium。ANA 自售付費貴賓室服務限 ANA 實際執飛。",
     "loungeSources": [
       [
         "ANA 共掛班號",
@@ -8364,7 +9647,7 @@ const travel = {
         "https://www.ana.co.jp/en/jp/guide/lounge/domestic/enter/"
       ]
     ],
-    "loungeReviewed": "2026-12-19"
+    "loungeReviewed": "2026-12-31"
   },
   "EN": {
     "scope": "多洛米蒂航空自售歐洲線經濟艙",
@@ -8442,13 +9725,38 @@ const travel = {
     "loungeRows": [
       [
         "星空聯盟金卡",
-        "憑聯合航空、加拿大航空或全日空核發的金卡進 Business Lounge",
+        "MUC/FRA 漢莎商務館：101票號 Air Dolomiti 商務票，或 UA/AC/NH 星盟金卡；不含 Senator／頭等館。",
         "同班機 1 人"
       ],
       [
         "多洛米蒂航空商務艙",
         "Business Lounge，票號須以 101 開頭",
         "僅本人"
+      ],
+      [
+        "Miles & More Frequent Traveller",
+        "MUC/FRA/MXP 漢莎商務館；其他站 FTL 不適用",
+        "本人"
+      ],
+      [
+        "Miles & More Senator",
+        "MUC/FRA 商務或 Senator 館；其他合資格站指定館",
+        "漢莎 MUC/FRA/MXP 1 同班及未滿18歲子女；簽約館1 同班"
+      ],
+      [
+        "HON Circle",
+        "FRA 商務、Senator、頭等館；其他合資格站指定館",
+        "漢莎 MUC/FRA/MXP 1 同班及配偶／伴侶、未滿18歲子女；簽約館1 同班"
+      ],
+      [
+        "FRA 接駁漢莎頭等艙",
+        "下一段 Lufthansa First，搭 Air Dolomiti 接駁，可用 First Class Terminal 或 T1 A/B 頭等館",
+        "依頭等規則"
+      ],
+      [
+        "MIL MXP",
+        "僅 LH／UA／AC／NH 核發星盟金卡的合資格乘客用漢莎館；FTL 搭 Air Dolomiti 亦可",
+        "合資格星盟金卡同班1人"
       ]
     ],
     "loungeSources": [
@@ -8456,7 +9764,9 @@ const travel = {
         "各機場貴賓室例外",
         "https://www.airdolomiti.eu/services/lounges"
       ]
-    ]
+    ],
+    "loungeNote": "需持當日 Air Dolomiti 實際執飛航班登機證，包機不適用。其他機場一般 HON、SEN、星盟金及商務艙可使用指定館；嬰兒不佔同行名額。MUC 另列 ITA VOLARE Premium、Executive、Executive per sempre（需核對有效會籍及當日適用）。Genoa 自2025/6/1整修暫停，Verona 2026/3/1重開。",
+    "loungeReviewed": "2026-12-31"
   },
   "WA": {
     "scope": "KL 班號歐洲區內經濟艙",
@@ -8550,21 +9860,40 @@ const travel = {
     "loungeRows": [
       [
         "Flying Blue 金卡、白金卡",
-        "依目的地使用對應貴賓室",
+        "合格 KLM／KLM Cityhopper 或天合航班，依出發區使用 Crown／指定館",
         "1 人，同班機"
       ],
       [
+        "Flying Blue Ultimate",
+        "KLM／法航自營館依計畫與條件",
+        "最多 8 人，同班機"
+      ],
+      [
         "商務艙 Standard、Flex",
-        "票價含本人入場，依目的地選館",
-        "未列明"
+        "票價含本人入場，依出發區選館；Business Light 不含一般免費館",
+        "限本人"
+      ],
+      [
+        "天合聯盟 Elite Plus",
+        "合格聯盟國際線、轉機或指定國內線，依館資格",
+        "1 人，同班機"
       ]
     ],
     "loungeSources": [
       [
         "皇冠貴賓室",
         "https://www.klm.com/information/airport/crown-lounges"
+      ],
+      [
+        "KLM · 全球貴賓室",
+        "https://www.klm.com/information/airport/worldwide-lounges"
+      ],
+      [
+        "KLM · Flying Blue",
+        "https://www.klm.com/information/flying-blue/status-and-xp"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   },
   "JC": {
     "scope": "日本國內線 · JL 班號普通席",
@@ -8647,16 +9976,21 @@ const travel = {
     "loungeRows": [
       [
         "JMB Crystal",
-        "須另使用貴賓室券",
-        "未列明"
+        "現行國內櫻花館使用券：2026年度活動6次（至2027/3/31），2027年度活動3次；不含共用館",
+        "現行本人"
       ],
       [
-        "JMB Sapphire、Diamond、JGC Premier、JAL Global Club",
-        "持 JL 班號從設有適用貴賓室的機場出發",
-        "櫻花貴賓室 1 人，第 2、3 位可用券"
+        "JMB Sapphire／JGC",
+        "持合格 JL 班號，設有適用館的機場",
+        "櫻花館1人；另可用哩程券帶第2、3位"
+      ],
+      [
+        "JMB Diamond／JGC Premier",
+        "指定 Diamond Premier 或櫻花館，持合格 JL 班號",
+        "1人；櫻花館另可用券帶第2、3位"
       ]
     ],
-    "loungeNote": "僅適用 JL 班號。其他集團的共掛班號不適用。",
+    "loungeNote": "限 JL 集團合資格班號；僅出發、不得重複計算 FLY ON 與 JGC，國內線未滿3歲不計同行名額。札幌丘珠與新千歲不同機場。預計2027/6起統一e券，每人扣1張、每次最多4張，國內／國際 Sakura 可用，海外合作館及頭等／Diamond Premier 不適用；部分活動券不含國內共用館。確切生效日待公告。",
     "loungeSources": [
       [
         "日航國內線入場資格",
@@ -8665,8 +9999,17 @@ const travel = {
       [
         "機場貴賓室一覽",
         "https://www.jal.co.jp/ja-tw/jal-experience-dom/lounge/features.html"
+      ],
+      [
+        "JAL FLY ON 貴賓室禮遇",
+        "https://www.jal.co.jp/jp/ja/jalmile/flyon/status-service/lounge/"
+      ],
+      [
+        "2027 e券改制公告",
+        "https://www.jal.co.jp/jp/ja/info/2026/jmb/lounge_coupon/"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   },
   "HC": {
     "scope": "日本國內線 · JL 班號普通席",
@@ -8749,16 +10092,21 @@ const travel = {
     "loungeRows": [
       [
         "JMB Crystal",
-        "須另使用貴賓室券",
-        "未列明"
+        "現行國內櫻花館使用券：2026年度活動6次（至2027/3/31），2027年度活動3次；不含共用館",
+        "現行本人"
       ],
       [
-        "JMB Sapphire、Diamond、JGC Premier、JAL Global Club",
-        "持 JL 班號從設有適用貴賓室的機場出發",
-        "未列明"
+        "JMB Sapphire／JGC",
+        "持合格 JL 班號，設有適用館的機場",
+        "櫻花館1人；另可用哩程券帶第2、3位"
+      ],
+      [
+        "JMB Diamond／JGC Premier",
+        "指定 Diamond Premier 或櫻花館，持合格 JL 班號",
+        "1人；櫻花館另可用券帶第2、3位"
       ]
     ],
-    "loungeNote": "僅適用 JL 班號。札幌丘珠與新千歲為不同機場，請確認出發地。",
+    "loungeNote": "限 JL 集團合資格班號；僅出發、不得重複計算 FLY ON 與 JGC，國內線未滿3歲不計同行名額。札幌丘珠與新千歲不同機場。預計2027/6起統一e券，每人扣1張、每次最多4張，國內／國際 Sakura 可用，海外合作館及頭等／Diamond Premier 不適用；部分活動券不含國內共用館。確切生效日待公告。",
     "loungeSources": [
       [
         "日航國內線入場資格",
@@ -8767,8 +10115,17 @@ const travel = {
       [
         "機場貴賓室一覽",
         "https://www.jal.co.jp/ja-tw/jal-experience-dom/lounge/features.html"
+      ],
+      [
+        "JAL FLY ON 貴賓室禮遇",
+        "https://www.jal.co.jp/jp/ja/jalmile/flyon/status-service/lounge/"
+      ],
+      [
+        "2027 e券改制公告",
+        "https://www.jal.co.jp/jp/ja/info/2026/jmb/lounge_coupon/"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   },
   "QL": {
     "scope": "澳洲國內線 · QantasLink",
@@ -8847,21 +10204,31 @@ const travel = {
     "loungeRows": [
       [
         "Qantas Club 1 年或 2 年會籍",
-        "當日下一段為 QF 班號，同行者須搭乘當日合格航班",
-        "1 人"
+        "當日合資格 QF 或澳洲國內 JQ 航班及指定夥伴；同行者須搭乘當日合資格航班",
+        "1 位成人；兒童依館規"
       ],
       [
         "Flexible 會籍",
-        "不能邀賓",
-        "限本人"
+        "限澳航自營指定館，不含一般合作館；合格 QF／JQ 航班",
+        "無成人攜伴；4–17 歲最多 2 位，0–3 歲免費"
       ]
     ],
     "loungeSources": [
       [
         "Qantas Club",
         "https://www.qantas.com/en-tw/at-the-airport/lounges/qantas-club/access"
+      ],
+      [
+        "澳航 · Qantas Club 入場",
+        "https://www.qantas.com/en-au/at-the-airport/lounges/qantas-club/access"
+      ],
+      [
+        "澳航 · Flexible 2026/7/1 起條款",
+        "https://www.qantas.com/en-au/at-the-airport/lounges/qantas-club/flexible-membership-terms-post-jul-2026"
       ]
-    ]
+    ],
+    "loungeNote": "Flexible 規則自 2026/7/1 更新。合作館及國際線地點另依澳航表列資格。",
+    "loungeReviewed": "2026-12-31"
   },
   "CZ": {
     "scope": "台灣往返中國大陸",
@@ -8961,14 +10328,14 @@ const travel = {
         "2 人"
       ]
     ],
-    "loungeNote": "同行者須當日搭乘南航航班，並與會員一同入場。",
+    "loungeNote": "限南航銷售且實際執飛之合資格航班，同行者須當日搭乘南航航班，並與會員同時入場；銀卡本人、金卡 1 人、鉑金 2 人。",
     "loungeSources": [
       [
         "會員貴賓室權益",
         "https://www.csair.com/newh5/en/membermanual/level/benefits/"
       ]
     ],
-    "loungeReviewed": "2026-12-20"
+    "loungeReviewed": "2026-12-31"
   },
   "HU": {
     "scope": "台灣往返中國大陸經濟艙（品牌票價）",
@@ -9057,19 +10424,41 @@ const travel = {
     "venue": "桃園機場第 2 航廈 · 海航合作貴賓室",
     "loungeRows": [
       [
-        "依當班邀請",
-        "環亞茶嶼軒（A 區）或山雲軒（A1 區）",
-        "未列明"
+        "金鵬白金卡／金卡",
+        "購買金鵬成員航空實際執飛航班且持有效會籍；依自營與簽約站別",
+        "白金2位、金卡1位同行程旅客；自營館可要求同日同班"
+      ],
+      [
+        "金鵬銀卡",
+        "部分指定航司與自營／冠名館依規則，本人",
+        "限本人"
+      ],
+      [
+        "合格公務艙",
+        "指定自營或簽約館，依出港票種與當班邀請",
+        "依館規"
       ]
     ],
-    "loungeNote": "桃園站適用卡級及攜伴人數依海航當班邀請而定。",
+    "loungeNote": "自2025/4/15起原則使用電子會籍卡，舊實體卡有效期間仍可使用；出示登機證及同名有效會籍。桃園站環亞茶嶼軒A區或山雲軒A1區，銀卡資格仍依當班。",
     "loungeSources": [
       [
         "合作貴賓室",
         "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=TW&LANGUAGE=TW&PAGE=AIST&SITE=CBHZCBHZ"
+      ],
+      [
+        "海航 · 金鵬會員權益",
+        "https://m.hnair.com/cms/hysc/bzfw/zxyhfw/"
+      ],
+      [
+        "海航 · 自營與冠名貴賓室",
+        "https://www.hnair.com/dachenghaihang/gbxxs/jnqtdqxxs/"
+      ],
+      [
+        "金鵬 · 電子卡公告",
+        "https://ffp.hnair.com/FFPClub/cn/jpjh/jlbxw/xwgg/202503/t20250321_74043.html"
       ]
     ],
-    "loungeReviewed": "2026-12-20"
+    "loungeReviewed": "2026-12-31"
   },
   "AK": {
     "scope": "馬來西亞亞航 AK 國際線",
@@ -9151,17 +10540,17 @@ const travel = {
     "venue": "馬來西亞亞航 · 延誤保障",
     "loungeRows": [
       [
-        "Low Fare",
-        "票價不含貴賓室",
+        "Low Fare／Value Pack Lite／Value Pack／Premium Flex",
+        "機票本身無一般免費貴賓室；亞航 X Premium Flatbed 不提供於 AK",
         "不適用"
       ],
       [
-        "Value Pack、Premium Flex",
-        "須含 Tune Protect 延誤保障，原訂起飛至少 3 小時前為每位旅客登記",
-        "一人一券，不可轉讓"
+        "合資格 Tune Protect Delay Lounge Pass",
+        "限保險明列本服務的產品；獨立登記碼，原訂起飛至少3小時前註冊（明訂自動登記的產品例外）；起飛前24小時內公布且延誤至少2小時",
+        "每人獨立券，不可轉讓"
       ]
     ],
-    "loungeNote": "延誤須達 2 小時且符合亞航的 24 小時通知條件，才能取得貴賓室通行證。 同行旅客即使在同一筆訂單，也須各自取得有效憑證。兒童依各館規定。",
+    "loungeNote": "符合條件由系統發送 LoungeKey QR，單次使用，發券起30天有效，可於參與館依館規使用。取消、改期非合格延誤，改航班須重登記；不得以自費入場求補償。亞航 X Premium Flatbed 指定 KUL／MEL 館不屬 AK 禮遇。",
     "loungeSources": [
       [
         "票價權益",
@@ -9182,9 +10571,13 @@ const travel = {
       [
         "Tune Protect 延誤保障條款",
         "https://s3.ap-southeast-1.amazonaws.com/tuneprotect.com/airasia/tpaa/TuneProtect_DLP_TnC.pdf#page=3"
+      ],
+      [
+        "AirAsia · 座位與 Flatbed 適用航司",
+        "https://support.airasia.com/s/article/All-You-Need-To-Know-About-Our-Seat-Policy?language=zh_TW"
       ]
     ],
-    "loungeReviewed": "2026-12-19"
+    "loungeReviewed": "2026-12-31"
   },
   "5J": {
     "scope": "宿霧太平洋 5J 自營航班",
@@ -9263,10 +10656,14 @@ const travel = {
       [
         "桃園付費貴賓室",
         "https://www.plazapremiumlounge.com/en-uk/find/china-regions/taiwan/taipei/taiwan-taoyuan-international-airport/international-departures-terminal-one-zone-d"
+      ],
+      [
+        "宿霧航空 · 票價組合",
+        "https://help.cebupacificair.com/article/cebu-pacific-fare-bundles-120434"
       ]
     ],
-    "loungeReviewed": "2026-12-20",
-    "loungeNote": "由環亞貴賓室另售，機票未含入場服務。"
+    "loungeReviewed": "2026-12-31",
+    "loungeNote": "GO Basic／GO Easy／GO Flexi 票價組合未列一般免費館；機場另售環亞入場不等同航空權益。桃園出境須核對實際航廈。"
   },
   "7C": {
     "scope": "台灣往返韓國國際線",
@@ -9458,13 +10855,18 @@ const travel = {
     "loungeRows": [
       [
         "SkyJoy Diamond",
-        "限越南國內航班，且出發機場提供越捷貴賓室服務",
+        "限越捷執飛的越南國內航班，機場須提供服務；完成 SkyJoy eKYC、訂位填會員號碼，入場出示登機證及 App",
         "未列明"
       ],
       [
-        "SkyBoss",
-        "可在提供服務的機場使用指定貴賓室",
-        "未列明"
+        "SkyBoss、Business",
+        "可在提供服務的機場於起飛前 3 小時內使用指定貴賓室；泰國國內線不適用",
+        "依票種、航線及指定優惠"
+      ],
+      [
+        "SkyJoy Lounge Privilege Package（Red、Silver、Gold）",
+        "以 SkyPoint 兌換後 30 天內啟用；限越捷實際執飛越南國內線，起飛前 3 小時，權益至啟用當日 23:59。須完成身分驗證並錄入會員號碼、出生日期",
+        "僅啟用者本人；不可轉讓或退款"
       ],
       [
         "台中 RMQ、台南 TNN",
@@ -9497,6 +10899,18 @@ const travel = {
       [
         "胡志明市與河內航線攜伴優惠",
         "https://www.vietjetair.com/en/pages/hot-deals-1697696866958/skyboss-business---wings-for-leaders-1767085477750"
+      ],
+      [
+        "SkyJoy 機場會員權益操作",
+        "https://skyjoy.vietjetair.com/en/guide-to-airport-priority-perks-for-skyjoy-members/"
+      ],
+      [
+        "SkyJoy 2026/11/27 貴賓室兌換方案",
+        "https://skyjoy.vietjetair.com/en/lounge-privileges-a-first-class-start-to-your-journey/"
+      ],
+      [
+        "越捷官方貴賓室名單",
+        "https://www1.vietjetair.com/en/pages/luxury-service-1689910019892/luxury-lounge-1607076580222"
       ]
     ],
     "loungeNote": "上述攜伴優惠限提供服務的機場。Business 自 2026 年 1 月 1 日起至另行通知，SkyBoss 只計 2026 年 1 月至 6 月完成訂購及付款的票。",
@@ -9594,7 +11008,8 @@ const travel = {
         "https://www.dublinairport.com/enhance-your-journey/lounges/the-phoenix-lounge"
       ]
     ],
-    "loungeReviewed": "2026-12-19"
+    "loungeReviewed": "2026-12-31",
+    "loungeNote": "Basic／Regular／Plus／Family Plus／Flexi Plus 官方票價均未列免費館；Fast Track 不等於貴賓室。指定機場可依館方條件另購。"
   },
   "U2": {
     "scope": "歐洲航線",
@@ -9662,18 +11077,24 @@ const travel = {
     "venue": "易捷航空 · 指定出發機場",
     "loungeRows": [
       [
-        "Inclusive Plus",
-        "英國指定機場起飛前最多 3 小時，米蘭與法國指定機場登機前最多 2 小時。",
-        "依當站確認"
+        "Inclusive Plus（原 FLEXI）",
+        "英國 BHX／BRS／EDI／JER／LGW 北航廈／LTN／MAN T2／STN 指定館起飛前最多 3 小時；MXP T2、LIN 登機前最多 2 小時；TLS 限 ORY、LYS 航線，NCE 限 ORY 航線，登機前 2 小時",
+        "限持該票本人"
+      ],
+      [
+        "其他票價／easyJet Plus",
+        "可自費加購指定館，Plus 本身不包含一般免費入場",
+        "每人付費"
       ]
     ],
-    "loungeNote": "適用地點包括倫敦蓋威克機場北航廈的 My Lounge。",
+    "loungeNote": "Inclusive Plus 僅於出發前 3 個月內經旅行通路販售，受航班與館內容量限制；未使用不得退費。憑本人登機證。",
     "loungeSources": [
       [
         "票價與貴賓室",
         "https://www.easyjet.com/en/help/booking-and-check-in/our-routes-fares-and-products"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   },
   "WN": {
     "scope": "美國本土航線",
@@ -9775,12 +11196,13 @@ const travel = {
         "不適用"
       ]
     ],
-    "loungeNote": "首批據點包括奧斯汀、巴爾的摩、檀香山及納許維爾。",
+    "loungeNote": "奧斯汀、納許維爾預計 2027 年末開業，巴爾的摩與檀香山預計 2028 年，丹佛預計 2029 年；整體至少規劃 11 間。2027 年將推出 Chase 發行的高階 Rapid Rewards 信用卡提供入場資格；完整條款尚未公布。",
     "loungeSources": [
       [
         "貴賓室計畫",
-        "https://newsroom.southwest.com/news-and-stories/news-release/southwest-airlines-first-ever-lounges-to-debut-in-austin-baltimore-honolulu-and-MCITWQHOTTAVHDDKZ2TMPZFYBAGE"
+        "https://newsroom.southwest.com/news-and-stories/news-release/southwest-icon-lounge-is-denver-bound-planned-as-the-largest-airline-lounge-in-t-MCGMSAXEFS7JFA5LQCG4GBNJ6WMY"
       ]
-    ]
+    ],
+    "loungeReviewed": "2026-12-31"
   }
 };

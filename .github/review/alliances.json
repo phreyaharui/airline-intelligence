@@ -1,0 +1,38 @@
+{
+  "one": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方聯盟條款及美航更新核對；補日期、長程銜接、2歲以下幼兒及抵達館例外。",
+    "sources": [
+      "https://www.oneworld.com/airport-lounges",
+      "https://www.aa.com/pubcontent/en_US/aadvantage-program/aadvantage-program-updates.html"
+    ],
+    "hash": "0e51a1b230a14e22f43acb7dd5837105ba75d8d6a131604d612e12828071a559"
+  },
+  "star": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "ANA頭等攜伴2027/1/1同班機、金卡同班、付費計畫及指定館範圍核正；聯盟正式頁未能直接開啟，各國內線及付費會員合作館例外待複查。",
+    "sources": [
+      "https://www.ana.co.jp/en/jp/guide/lounge/international/lax/",
+      "https://www.aircanada.com/us/en/ado/home/aeroplan/news/star-alliance-lounges.html",
+      "https://www.ana.co.jp/ja/tw/travel-information/lounges/san-francisco/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/international/hnd/",
+      "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "https://www.aircanada.com/content/dam/aircanada/portal/html/dailog-box/booking-flow/mll_terms_en.html"
+    ],
+    "hash": "0406d2246d74d3838434fa5bbee583f82e3f746571c3d9c5cd41ab271ca1633c"
+  },
+  "sky": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "TAROM 官方確認指定國內館、3小時及轉機例外；各館名單另逐站清查。",
+    "sources": [
+      "https://www.klm.com/information/airport/crown-lounges",
+      "https://www.delta.com/us/en/skymiles/program-resources/program-rules?staticurl=t",
+      "https://www.tarom.ro/en/access-business-lounge"
+    ],
+    "hash": "d2415d413afded2be09bc0b3d614c37c55f887e0d19f3d205e57b7e20e818201"
+  }
+}

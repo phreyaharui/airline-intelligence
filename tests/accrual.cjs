@@ -167,6 +167,10 @@ assert.match(run("allianceBenefitsContent(profileById.get('JL'),'Sapphire')"),/1
 assert.match(run('networkLoungePolicies.one.scope'),/會員號碼/);
 assert.doesNotMatch(run('networkLoungePolicies.star.scope'),/會員號碼/);
 assert.doesNotMatch(run('networkLoungePolicies.sky.scope'),/會員號碼/);
+assert.match(run('networkLoungePolicies.star.rows[1][1]'),/2027\/1\/1.*同班機/);
+assert.match(run('networkLoungePolicies.star.rows[1][2]'),/1 人.*同班機/);
+assert.match(run('networkLoungePolicies.one.scope'),/06:00.*未滿 2 歲.*超過 5 小時/);
+assert.equal(run("Object.values(loungeGuide.records).flatMap(r=>r.stations).filter(r=>r.code==='ICN' && r.name==='Star Alliance Lounge' && r.rules?.some(([who,rule])=>who==='國際線頭等艙' && rule.includes('2027/1/1 起限同班機'))).length"),13);
 console.log('PASS seven alliance benefit profiles, 259 cards, explicit no-status and unknown');
 
 
@@ -481,9 +485,9 @@ for(const [id,code,title] of [
  ['PR','GES','Mabuhay Lounge 暫停開放'],['MH','CAN','馬航廣州航班使用 T2'],
  ['6E','LHR','Stretch+ 票價含入場'],['BT','AMS','暫停提供貴賓室'],['VJ','HIJ','整修暫停開放'],['VJ','DEL','報到航廈與入場邀請'],['VJ','KIX','國際線貴賓室位置'],
  ['5J','TPE','機場另購'],['VJ','TPE','報到時詢問指定館別'],['VJ','TNN','未提供貴賓室'],
- ['SQ','CNS','永久關閉'],['QF','EMD','區域貴賓室暫停開放'],['QF','HBA','整修暫停開放'],
+ ['SQ','CNS','永久關閉'],['QF','HBA','整修暫停開放'],
  ['VJ','BNE','整修暫停開放'],['PR','BNE','整修暫停開放'],
- ['NZ','HBA','整修暫停開放'],['SQ','DRW','暫停提供貴賓室'],['TR','SIN','機場另購'],
+ ['NZ','HBA','整修暫停開放'],['SQ','DRW','暫停提供貴賓室'],
  ['FR','DUB','機場另購'],['RF','CJJ','入場資格請洽航空公司'],['GJ','HGH','入場券與攜伴']
 ]){
  run('topic=2; section="all"; sel.value=""; selectedAirport=""');
@@ -492,6 +496,11 @@ for(const [id,code,title] of [
  assert.ok(html().includes(title)&&!html().includes('class="empty"'),id+' '+code);
  assert.ok(run('stationView("'+id+'","'+code+'")').includes(title));
 }
+// Scoot is not a general lounge-access carrier, but the official Solitaire PPS exception is real.
+assert.match(roomHTML('TR','SIN'), /Solitaire PPS Club.*同班/);
+assert.match(run('stationView("TR","SIN")'), /機場另購/);
+assert.match(roomHTML('D7','KUL'), /機場櫃檯升等不適用/);
+assert.match(roomHTML('D7','KUL'), /L8 登機門旁/);
 assert.ok(run('Object.entries(stationAdvisories).every(([id,notices])=>loungeCarriers.some(a=>a.id===id)&&Object.entries(notices).every(([c,n])=>airportCodes.includes(c)&&n.links.length&&n.links.every(i=>new URL(loungeRefs[i][1]).protocol==="https:")))'));
 for(const query of ['新航桃園銀刃貴賓室','SQ TPE SilverKris Lounge','桃園銀刃']){
  run('topic=2; section="all"; sel.value=""; selectedAirport=""');
@@ -505,7 +514,10 @@ assert.doesNotMatch(roomHTML('SQ','TPE'),/SilverKris Lounge 頭等艙區/);
 assert.match(roomHTML('SQ','SIN'),/T2、T3 各有一館/);
 assert.match(roomHTML('NH','GMP'),/Korean Air Lounge B.*34 號登機門.*4 樓/);
 assert.match(roomHTML('NH','JFK'),/Aer Lingus Lounge.*HORIZONS T6 LOUNGE/);
-assert.doesNotMatch(roomHTML('NH','DEL'),/Air India Lounge/);
+assert.match(roomHTML('NH','DEL'),/Encalm Privé Lounge.*Air India Maharaja Lounge/);
+assert.match(run('stationView("NH","DEL")'),/豪華經濟艙單憑機票僅適用 Encalm Privé/);
+assert.match(roomHTML('QF','EMD'),/Regional Lounge/);
+assert.match(run('stationView("QF","EMD")'),/已恢復營業/);
 assert.match(roomHTML('NH','SFO'),/Basic.*NH107/);
 assert.match(roomHTML('VJ','SGN'),/Le Saigonnais.*國內線.*Apricot.*國際線/);
 assert.match(roomHTML('VJ','HAN'),/T1 · 國內線.*T2 · 國際線/);
@@ -640,8 +652,8 @@ assert.match(roomHTML('BR','VIE'),/非申根 G 區 3 樓.*奧航服務中心/);
 assert.match(roomHTML('NH','VIE'),/G 區 3 樓/);
 assert.match(roomHTML('BR','MUC'),/H24.*L11/);
 assert.match(roomHTML('BR','LHR'),/B46.*B36/);
-assert.match(roomHTML('NZ','LHR'),/No1 Lounge Heathrow.*舊金山.*NZ 班號.*洛杉磯.*銜接紐航自營/);
-assert.doesNotMatch(roomHTML('NZ','LHR'),/Club Aspire|My Lounge/);
+assert.match(roomHTML('NZ','LHR'),/My Lounge.*原 Club Aspire.*舊金山.*NZ 班號.*洛杉磯.*銜接紐航自營/);
+assert.match(roomHTML('NZ','LHR'),/Lounge D/);
 assert.match(roomHTML('VS','LHR'),/Clubhouse.*Revivals Lounge.*No1 Lounge/);
 assert.match(roomHTML('KL','AMS'),/Crown Lounge 25.*Crown Lounge 52/);
 assert.match(roomHTML('AF','CDG'),/T2E K.*T2E L.*T2E M.*17:00.*T2F.*T2G/);
@@ -665,7 +677,7 @@ assert.match(roomHTML('AA','DCA'),/D36 館整修暫停開放/);
 assert.match(roomHTML('AA','JFK'),/Chelsea Lounge.*Greenwich Lounge.*Admirals Club/);
 assert.match(roomHTML('UA','IAD'),/C18 附近.*C17 附近.*E14、E16/);
 assert.match(roomHTML('DL','BOS'),/不接受法航、荷航商務艙/);
-for(const [id,airport,count] of [['AC','YYZ',5],['DL','SEA',3],['DL','ATL',8],['AS','SEA',3],['AA','DFW',5],['AA','PHX',3],['UA','IAD',5]]){
+for(const [id,airport,count] of [['AC','YYZ',6],['DL','SEA',3],['DL','ATL',8],['AS','SEA',3],['AA','DFW',5],['AA','PHX',3],['UA','IAD',5]]){
  assert.equal(run('roomList("'+id+'").filter(r=>r.code==="'+airport+'").length'),count,id+' '+airport);
 }
 console.log('PASS North American contract access, guest rules and separate concourses');
@@ -714,13 +726,13 @@ assert.match(roomHTML('HU','CAI'),/3E.*指廊/);
 console.log('PASS African lounge locations, transfers, guest access and airline hours');
 
 // Oceania: terminal-specific permissions and closures must survive filtering.
-for(const [id,airport,count] of [['QF','SYD',4],['QF','MEL',4],['QF','PER',4],['QF','BNE',3],['QF','ADL',2],['QF','HBA',0],['QF','EMD',0],['SQ','CNS',0],['SQ','WSI',1],['NZ','AKL',4],['NZ','CHC',3],['NZ','WLG',2],['NZ','ZQN',1],['VA','BNE',1],['FJ','NAN',1],['CX','MEL',2]]){
+for(const [id,airport,count] of [['QF','SYD',4],['QF','MEL',4],['QF','PER',4],['QF','BNE',3],['QF','ADL',2],['QF','HBA',0],['QF','EMD',1],['SQ','CNS',0],['SQ','WSI',1],['NZ','AKL',4],['NZ','CHC',3],['NZ','WLG',2],['NZ','ZQN',1],['VA','BNE',2],['FJ','NAN',1],['CX','MEL',2]]){
  assert.equal(run('roomList("'+id+'").filter(r=>r.code==="'+airport+'").length'),count,id+' '+airport);
 }
 assert.match(run('stationInfo("SQ","CNS").title'),/永久關閉/);
 for(const id of ['VJ','PR']){
  assert.equal(run('roomList("'+id+'").filter(r=>r.code==="BNE").length'),0);
- assert.match(run('stationInfo("'+id+'","BNE","2027-01-20").text'),/1 月 20 日/);
+ assert.match(run('stationInfo("'+id+'","BNE","2027-01-20").text'),/1 月 20 日|2027\/01\/20|2027\/1\/20/);
  assert.match(run('stationInfo("'+id+'","BNE","2027-01-21").title'),/整修後安排/);
 }
 assert.match(roomHTML('QF','SYD'),/Qantas Club.*國內線 T3.*Qantas Domestic Business Lounge.*藍寶石.*Qantas Sydney International Lounge.*Qantas First Lounge/);
@@ -733,7 +745,7 @@ assert.match(roomHTML('BR','BNE'),/19:30–翌日 01:00.*20:30–23:30/);
 console.log('PASS Oceania lounge locations, guest rules, opening hours and closures');
 
 // Carrier-specific invitations remain separate from card-network entry.
-for(const [id,code,n] of [['QR','DOH',7],['EK','DXB',2],['EY','AUH',2],['TK','IST',4],['WY','MCT',2],['MH','KUL',3],['AI','DEL',3],['AI','BLR',2],['SV','JED',1]]){
+for(const [id,code,n] of [['QR','DOH',9],['EK','DXB',2],['EY','AUH',2],['TK','IST',4],['WY','MCT',3],['MH','KUL',3],['AI','DEL',3],['AI','BLR',2],['SV','JED',1]]){
   assert.equal(run('roomList("'+id+'").filter(r=>r.code==="'+code+'").length'),n,id+' '+code);
 }
 assert.match(roomHTML('EK','DXB'),/Special.*C 指廊頭等艙館暫停開放.*B 指廊/);

@@ -1,9 +1,9 @@
 {
   "JL.HND": {
     "state": "done",
-    "date": "2026-12-24",
+    "date": "2026-12-31",
     "due": "2027-01-04",
-    "note": "確認北翼 10/8 重開、南翼整修及收費櫻花館暫停；券或扣哩可能因擁擠暫停，該類入場者不具替代券資格，2027 重新核對營業時間。",
+    "note": "北翼開放；南翼整修至 2027/5、6 月預計復業；付費暫停，替代券與入館互斥，已核對正式公告。",
     "sources": [
       "https://www.jal.co.jp/jp/en/dom/service/lounge/hnd-renovation/",
       "https://press.jal.co.jp/en/release/202610/009751.html",
@@ -13,8 +13,8 @@
   },
   "VN.SGN": {
     "state": "done",
-    "date": "2026-12-24",
-    "note": "SGN T3 報到專區與兩個安檢後館別分開。",
+    "date": "2026-12-31",
+    "note": "2025/10/15 起 T3 安檢前報到 Lounge；安檢後 4F Gate13 Premier 限累計百萬會員，Gate10 Lotus 為商務/金/白金等合格者。",
     "sources": [
       "https://enews.vietnamairlines.com/2025/10/launch-of-the-check-in-lounge-service-at-tan-son-nhat-airport/",
       "https://enews.vietnamairlines.com/2025/05/lotus-lounge-terminal-t3-tan-son-nhat-airport/"
@@ -23,179 +23,225 @@
   },
   "JL": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "國內線補 10 筆並複查 4 館，國際線和其他國內共用館未全面複查；續查。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "10/19貴賓券名錄對比各站：SYD/MEL/HEL/HNL/FRA新增10館；FRA 5月遷T3，KIX英日文名稱差異，羽田時段及頭等入口分開。HNL Hale舊停用公告與券名錄待確認，其餘外站待逐館。",
     "sources": [
+      "https://www.jal.co.jp/jp/en/inter/service/lounge/hnd/first/index.html",
+      "https://www.jal.co.jp/jp/en/inter/service/lounge/hnd/sakura/index.html",
+      "https://www.jal.co.jp/jp/en/inter/service/optional/lounge/index.html",
+      "https://www.jal.co.jp/world/shared/jalmile/flyon/pdf_sites/lounge-list_261019.pdf#page=1",
+      "https://www.jal.co.jp/jp/ja/jmb/lsp/jgc/common/pdf_sites/lounge-list_261019.pdf#page=1",
       "https://www.jal.co.jp/jp/en/dom/service/lounge/hnd/first.html",
       "https://www.jal.co.jp/jp/en/dom/service/lounge/hnd/sakura.html",
-      "https://www.jal.co.jp/jp/en/dom/service/lounge/spk/diamond.html",
-      "https://www.jal.co.jp/jp/en/dom/service/lounge/itm/diamond.html",
-      "https://www.jal.co.jp/jp/en/dom/service/lounge/fuk/diamond.html",
-      "https://www.jal.co.jp/jp/en/dom/service/lounge/oka/diamond.html",
-      "https://www.jal.co.jp/jp/en/dom/service/lounge/nrt/",
-      "https://www.jal.co.jp/jp/en/dom/service/lounge/sdj/",
-      "https://www.jal.co.jp/jp/en/dom/service/lounge/hij/",
-      "https://www.jal.co.jp/jp/en/dom/service/lounge/okj/"
+      "https://www.jal.co.jp/jp/en/inter/service/lounge/syd/",
+      "https://www.jal.co.jp/jp/en/inter/service/lounge/mel/",
+      "https://www.jal.co.jp/jp/en/inter/service/lounge/hel/",
+      "https://www.jal.co.jp/jp/en/inter/service/lounge/hnl/sakura/",
+      "https://www.jal.co.jp/jp/en/inter/service/lounge/fra/index.html",
+      "https://www.jal.co.jp/jp/en/info/2026/inter/260218/"
     ],
-    "hash": "29ea18b6300da2660dbab0e8ca75228537152efa4a543f8d2f69312747ffff1f"
+    "hash": "b575614043c29d5e9d91bae75798c39dda33b8b781ada6fb391c85e9b2844d3f"
   },
   "AC": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "加航加拿大目錄新增7館；YUL國內館官網名錄有暫停與現存矛盾，YHZ暫停不列。Chase與一日卡資格另有地域限制，其他合作海外館仍有缺漏。",
     "sources": [
-      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
-      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+      "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "https://www.mapleleafclub.ca/en/service/lounges-canada/",
+      "https://flyyeg.com/shop-dine-relax/store-directory/maple-leaf-lounge/",
+      "https://yxe.ca/services/",
+      "https://www.ywg.ca/en/passengers/at-ywg/dining/view-restaurant/16/maple-leaf-lounge/",
+      "https://www.chase.com/sapphire-cards/lounges?CID=AOO"
     ],
-    "hash": "602db6798f5b57b9cb52e5f2774ce98d22f275de3a33a74d5c607284652a69ca"
+    "hash": "a83220aef9623bc53c8db6e3bc81e4a67673575f4ae05d77fa0a0adba03f0ee4"
   },
   "CA": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方14國內站及PEK/PVG國際付費館核對；CAN T3紫宸動線有兩官方描述，保留；其他國際外站仍有缺。",
     "sources": [
-      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
-      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+      "https://webresource.airchina.com.cn/zh-TW/content/cpjy/zyxxs/",
+      "https://webresource.airchina.com.cn/zh-CN/content/travel_info/preparing/conditions/destination/china/can/"
     ],
-    "hash": "d358efdfd1ad962af1fa93f2fb3b53954527b8cc32f590eb09a52a8adec86f80"
+    "hash": "9ee190c6f4180863cc2c55d5481cb11d11c3e6ab389549674152104ecc99c610"
   },
   "AI": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "SFO 5/21 啟用、JFK T4 及2028 T6計畫、BOM Adani 新增；外站搜尋為互動選單，有些資料不可直接取得。",
     "sources": [
-      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
-      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+      "https://www.airindia.com/in/en/maharaja-club/terms-conditions.html",
+      "https://www.airindia.com/in/en/newsroom/press-release/Air-India-debuts-its-first-signature-Maharaja-Lounge-at-San-Franciso.html",
+      "https://www.airindia.com/in/en/experience/airport/lounge-services/lounge-finder.html?airportCode=JFK",
+      "https://www.airindia.com/in/en/newsroom/press-release/Air-India-selects-new-JFK-terminal-6-for-future-operations.html",
+      "https://www.airindia.com/in/en/experience/airport/lounge-services/lounge-finder.html?airportCode=BOM"
     ],
-    "hash": "f3e88a3f57be1d297c755f893189c6dc6065854a98752259a1ea438d56c067b0"
+    "hash": "daffac8bb478d7a8de8c5edbe5748ba865cd5248d8e75ca517cfbe6d5bfc70e7"
   },
   "BR": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "北美官方十站列表逐項比較；DFW 11/1 兩館恢復、YVR 時段、YYZ 舊期時段；桃園及會籍權益吻合。YYZ 冬季新時間及其他地區仍需補核。",
     "sources": [
-      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
-      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/lounges/taiwan-taoyuan-international-airport/the-garden/",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/diamond-card/",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/silver-card/",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/gold-card/",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/lounges/partner-lounges/north-america/",
+      "https://www.evaair.com/en-global/fly-prepare/at-the-airport/lounges/partner-lounges/north-america/"
     ],
-    "hash": "3d78fcb3ee569bfd4c03b0e795ba3756513653c6a36cca4ee6660dbd7e604d2a"
+    "hash": "43adcbc8de7f5937b66d262c8b17ec3ee1a3f9afa4783dfb2666841e6f0b1bf3"
   },
   "ET": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "ADD官方四館逐一吻合；Cloud Nine須續程商務、5小時上限。付費券僅ADD指定館，海外合作館仍不完整。",
     "sources": [
-      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
-      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+      "https://www.ethiopianairlines.com/services/services-at-the-airport/lounges-at-addis-ababa",
+      "https://www.ethiopianairlines.com/lounge-access"
     ],
-    "hash": "6e40c24d228e70c7870474ed3d0544e78e4ba68dea07b16a97274c10a0e7fcf3"
+    "hash": "41bfada59e4a037b54d77a20e9c26d367ab1654127e13cc35bf569ce97625fb4"
   },
   "LH": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方頭等館及FRA Welcome抵達資格補；JFK、全球外站各館和UA Polaris權限仍需航點對讀。",
     "sources": [
-      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
-      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+      "https://www.lufthansa.com/ae/en/during-your-trip/lounges",
+      "https://www.lufthansa.com/ge/en/admission-rules.html",
+      "https://www.lufthansa.com/us/en/first-class-lounges",
+      "https://www.lufthansa.com/xx/en/arrival-services"
     ],
-    "hash": "cc9add8c3dcf98ed54333420c4e67de6e5b97755ea72f9ee418b20d9b64bd57a"
+    "hash": "fe993189db57a72092922717ba00f21dc7a8c098e53c67e6addce857797fd591"
   },
   "LO": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "華沙Polonez/Mazurek/Gold及ORD現場館，星空金/長途商務與購券例外補；他航合作站、Gold詳盡陪同規則待確認。",
     "sources": [
-      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
-      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+      "https://www.lot.com/us/en/journey/additional-services/executive-lounges",
+      "https://www.lot.com/pl/en/journey/additional-services/executive-lounges/lot-business-lounge-in-chicago",
+      "https://www.lot.com/pl/en/journey/additional-services/executive-lounges/lot-business-lounge-polonez",
+      "https://www.lot.com/pl/en/journey/additional-services/executive-lounges/lot-business-lounge-mazurek",
+      "https://www.lot.com/us/en/journey/additional-services/executive-lounges/lot-polonez-gold-lounge",
+      "https://www.lot.com/pl/en/legal-documents/rules-of-entry-to-polonez-gold-lounge"
     ],
-    "hash": "d3b8183798e44aeb8ff8c8432fd4e502bbe5d23981c6611a35fd88a732bd40a3"
+    "hash": "4330a10159a2a34f36f3c79bd374476e0b59382855bcd2206a7a706a9cf5404f"
   },
   "LX": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "GVA三自營館及C門Aspire Crystal，官方入場及同班規則；JFK新航廈與各世界外站、ZRH時段需逐個核。",
     "sources": [
-      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
-      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+      "https://www.swiss.com/ch/en/fly/airport/lounges-zurich",
+      "https://www.swiss.com/us/en/fly/airport/lounges/lounges-geneva",
+      "https://www.swiss.com/fr/en/fly/airport/lounges/admission-rules"
     ],
-    "hash": "68fd19a8d6e2fa2133cb45b876fe89f8edd7bbaa84fd3338880a00104642025e"
+    "hash": "508d6a520b6addacf0c5379c6f1122d93c6b743b06b49beca171f30bb1a63c74"
   },
   "SQ": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。 樟宜 T2 商務與金卡館整修，金卡館各語系頁面營運資訊有出入。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "桃園11月已轉環亞，樟宜T2金卡館語系矛盾仍保留；墨爾本12月計畫未見已啟用證明，伯斯時段更新並保留語系差異。",
     "sources": [
-      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
-      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+      "https://www.singaporeair.com/en_UK/tw/flying-withus/before-the-flight/lounges/silverkris/",
+      "https://www.singaporeair.com/en_UK/us/flying-withus/before-the-flight/lounges/silverkris/",
+      "https://silverkris.singaporeair.com/exclusives/journey-with-sia/singapore-airlines/singapore-airlines-in-2026-new-routes-better-lounges-and-more/",
+      "https://www.singaporeair.com/en_UK/sg/flying-withus/before-the-flight/lounges/krisflyergold/",
+      "https://www.singaporeair.com/pt_BR/br/flying-withus/before-the-flight/lounges/krisflyergold/"
     ],
-    "hash": "c5f0e1694daa29d91b421aef6d594b44e5ec43b3960e2aff0e748c972c0c2261"
+    "hash": "b77dc089b60404ac7c83677b7d39d008808633d50552b2e15e9d4534299d3130"
   },
   "ZH": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "補南京、瀋陽、南寧及泉州6/16改入機場館；深圳官網現行銀卡3000哩國內、國際免費，舊T3規則不同；西安與其他站待精查。",
     "sources": [
-      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
-      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+      "https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/BoadingServices/KingLoungeIntroduction/KingLoungeIntroduction_en?language_id=102",
+      "https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/BoadingServices/KingLoungeIntroduction/KingLoungeIntroduction_zh?language_id=105",
+      "https://www.shenzhenair.com/szair_B2C/getMsgInfo.action?msgId=8a8de1909ed8a9ac019ed9810bc70007"
     ],
-    "hash": "4c2e0445751597d14d76ee3a71ade4bf8de868152b5344f255b1551f89e7f373"
+    "hash": "585d74f3b9f93343cfcb9b65b53f583667606436ac6f14fb046030fbfd7e22d7"
   },
   "TG": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "泰航目錄補 BKK 商業館、CNX 兩國內外、HKT 國內、DAC KTM KUL SIN HKG 三環亞館；HKT北館暫停。泰航官網仍載 WE 舊資料，香港自營館未見機場支持，未新增。",
     "sources": [
-      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
-      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+      "https://www.thaiairways.com/en-th/content/ground-services/lounges/"
     ],
-    "hash": "946efc35d4e836ce11a6757c15f21d8492f3feadec99529cb44a7861059efbde"
+    "hash": "e69357975c39c1f215b394a6a8b5a3eb40f4ad256a7498fc87025511b0f14364"
   },
   "TK": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "全球土航自營目錄核對9個城市，補MIA兩館、VKO，香港及既有館營業時間更新；全球合約館仍有缺漏待核。",
     "sources": [
-      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
-      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+      "https://www.turkishairlines.com/en-th/flights/fly-different/international-lounge/",
+      "https://www.turkishairlines.com/en-gb/press-room/news-press-release/turkish-airlines-opens-ninth-overseas-lounge-in-hong-kong/",
+      "https://www.turkishairlines.com/en-ch/flights/fly-different/international-lounge/",
+      "https://www.turkishairlines.com/en-tr/any-questions/lounge/terms-and-conditions/",
+      "https://www.turkishairlines.com/en-br/press-room/news-press-release/turkish-airlines-opens-ninth-overseas-lounge-in-hong-kong/",
+      "https://www.turkishairlines.com/en-gr/any-questions/lounge/terms-and-conditions/"
     ],
-    "hash": "0c01e3743f117df0d1e8486a73e84d1d496921f40101096b984bebffd227443f"
+    "hash": "74b515d1ed240d696d9f60ab45fab0f843264754ddcbf5557494d3f19ea190bb"
   },
   "UA": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "仁川 T1 新星盟共用館已核實；本次未逐館複查其他機場。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "DEN四個服務點一致（3個Club及1個Fly）；IAH B North 10/22啟用，12/16報到廳恢復。聯航完整線上名錄與其餘站仍需核。",
     "sources": [
-      "https://www.evaair.com/en-global/about-eva-air/news/star-alliance-press-releases/2026-12-17-star-alliance-news.html",
-      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=ICN"
+      "https://www.flydenver.com/at-the-airport/lounge-areas/",
+      "https://www.fly2houston.com/airport-business/newsroom/press-releases/item/united-airlines-terminal-b-north-opens-at-iah/",
+      "https://www.fly2houston.com/airport-business/newsroom/press-releases/item/houston-airports-expects-3-3-million-holiday-travelers-as-iah-terminal-b-lobby-reopens/"
     ],
-    "hash": "86e87f2809addd881d53cfca7d78cb030df65bf1bcd9c7fea0570219374b36c7"
+    "hash": "5f99d0cb227fa9b0f41ff7ff9f8a85623a9495e98307851c70b680d6445784c8"
   },
   "MH": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "吉隆坡三館主白金卡、金卡及提名白金卡攜伴資格已覆核，其他外站未重新逐館覆核。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "增32館；廣州官方航班在T2但合作館列表寫T1，保留原提示不新增；ATQ ATO、CCU錯址及澳洲等各語系差異仍待確認。",
     "sources": [
-      "https://enrich.malaysiaairlines.com/EnrichUpdates2026.html",
-      "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html",
-      "https://www.malaysiaairlines.com/tw/zh_tw/experience/lounge.html"
+      "https://www.malaysiaairlines.com/my/en/experience/lounge/lounge-partners.html",
+      "https://www.malaysiaairlines.com/tw/zh_tw/experience/lounge/lounge-partners.html",
+      "https://www.malaysiaairlines.com/hk/zh_hk/experience/lounge/lounge-partners.html",
+      "https://www.malaysiaairlines.com/my/en/experience/lounge/lounge-partners.html?id=35"
     ],
-    "hash": "45539def9879149108a21f3631e36e3ef276fa3c693f955ce37131a54e8d0185"
+    "hash": "cea41abbbb8ccd61a0f68d6d4dcb63cd4522db2f1b71bc998f75a2343f2128cd"
   },
   "CX": {
     "state": "issue",
-    "date": "2026-12-24",
-    "note": "香港寰宇堂商務館與成田替代館查證，新會籍 2027/1/1 生效；其他站及新制各站映射未全面覆核。",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "補 CTS Royal 4F 依國泰邀請；前輪已核 HKG 寰宇堂與 NRT，2027/1/1 新會籍及其餘站尚未全面核對。",
     "sources": [
-      "https://news.cathaypacific.com/cathay-pacific-unveils-aria-studio-redefining-the-customer-experience-as-part-of-its-continued-investment-in-the-future-vajmi8",
-      "https://www.cathaypacific.com/cx/zh_TW/destinations/lounges/tokyo-nrt/japan-airlines-sakura-lounge.html",
-      "https://www.cathaypacific.com/cx/zh_TW/destinations/lounges/tokyo-nrt/japan-airlines-first-class-lounge.html"
+      "https://www.cathaypacific.com/cx/en_GB/destinations/lounges/sapporo-cts/royal-lounge-airside.html",
+      "https://www.hokkaido-airports.com/ja/new-chitose/service/waitingroom-lounge/inter-lounge/"
     ],
-    "hash": "fa30a698f34b2acc223b90da072253ca228abb4abfbb3c536c49f57379ef8da6"
+    "hash": "8fdf73338f4862e8dd758c24c0f91d9afdebdefd88f9126159a6a433157ed41e"
   },
   "CX.HKG": {
-    "state": "done",
-    "date": "2026-12-24",
+    "state": "issue",
+    "lastDone": "2026-12-24",
+    "date": "2026-12-31",
     "due": "2027-01-04",
-    "note": "寰宇堂商務館仍閉館，預計 2027 年重開；新會籍 1/1 起生效，實際館別限制仍須確認。",
+    "note": "商務寰宇堂仍閉館、2027重開；頭等館限制及Diamond Exec生效待元旦實務驗證。",
     "sources": [
       "https://www.cathaypacific.com/cx/en_IN/destinations/lounges/hong-kong-hkg/the-wing.html",
       "https://news.cathaypacific.com/cathay-pacific-unveils-aria-studio-redefining-the-customer-experience-as-part-of-its-continued-investment-in-the-future-vajmi8",
@@ -205,23 +251,25 @@
     "hash": "a6fbbdb6561805de1dd997e2dd1023bc8ebbbd3a4d19d2ae369151e3c9b98e02"
   },
   "CX.NRT": {
-    "state": "done",
-    "date": "2026-12-24",
+    "state": "issue",
+    "lastDone": "2026-12-24",
+    "date": "2026-12-31",
     "due": "2027-01-04",
-    "note": "國泰自營館依最新公告仍整修，2027 年計畫重開；兩個日航替代館的時間、樓層、資格已校對。",
+    "note": "國泰成田仍暫停，日航兩替代館；Diamond Exec元旦後個別邀請與攜伴待核。",
     "sources": [
       "https://www.cathaypacific.com/cx/zh_TW/destinations/lounges/tokyo-nrt/cathay-pacific-lounge.html",
       "https://news.cathaypacific.com/cathay-pacific-unveils-aria-studio-redefining-the-customer-experience-as-part-of-its-continued-investment-in-the-future-vajmi8",
       "https://www.cathaypacific.com/cx/zh_TW/destinations/lounges/tokyo-nrt/japan-airlines-first-class-lounge.html",
-      "https://www.cathaypacific.com/cx/zh_TW/destinations/lounges/tokyo-nrt/japan-airlines-sakura-lounge.html"
+      "https://www.cathaypacific.com/cx/zh_TW/destinations/lounges/tokyo-nrt/japan-airlines-sakura-lounge.html",
+      "https://www.cathaypacific.com/cx/zh_TW/faqs/cathay-membership-programme/programme-updates-in-2027/diamond-exec/what-are-the-benefits-of-diamond-exec-status.html"
     ],
     "hash": "f72a78de2d99b5fafca205d3674751fa0a2f15c12942f74093fc799bcd3247f5"
   },
   "SQ.SIN": {
     "state": "issue",
-    "date": "2026-12-24",
+    "date": "2026-12-31",
     "due": "2027-01-04",
-    "note": "T2 金卡館英文頁與葡文頁有出入，未確認實際每日營運；商務館預計 2027 年中全面開放。",
+    "note": "新航英文列T2開放、葡文仍閉館，官網語系衝突；商務館2027年中目標不變。",
     "sources": [
       "https://silverkris.singaporeair.com/exclusives/journey-with-sia/singapore-airlines/singapore-airlines-in-2026-new-routes-better-lounges-and-more/",
       "https://www.singaporeair.com/en_UK/sg/flying-withus/before-the-flight/lounges/krisflyergold/",
@@ -232,14 +280,1890 @@
   },
   "PR": {
     "state": "issue",
-    "date": "2026-12-24",
+    "date": "2026-12-31",
     "due": "2027-01-04",
-    "note": "MNL T2 國內線南北翼分流、同班攜伴及南翼付費規則已查；其他站未全面複查。",
+    "note": "依myPAL價格及館表新增12個合作館；BNE環亞整修至2027/1/20不列，SFO、KUL、TIAT名稱矛盾，SGN Hafa Adai疑誤不列。",
     "sources": [
+      "https://www.philippineairlines.com/ph/en/mypal-travel-boost/mypal-lounge.html",
       "https://www.philippineairlines.com/th/en/mypal-travel-boost/mypal-lounge.html",
-      "https://www.philippineairlines.com/us/en/before-you-fly/at-the-airport/domestic-lounge.html",
-      "https://www.philippineairlines.com/id/en/mypal-travel-boost/mypal-lounge.html"
+      "https://www.philippineairlines.com/us/en/before-you-fly/at-the-airport/pal-airport-terminal-international.html"
     ],
-    "hash": "8a1ae3773a0d89597001f014340450fc05a913a486a8bcff2ec2dda1891911f4"
+    "hash": "092c41f462f4388b2846072562162457e7395c4bb36f8b8df9b58b62308fa677"
+  },
+  "D7": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "航空官方12/1新合作館完整清單僅KUL P/Q及L8兩館、MEL The House Aspire；補KUL第二館，三館入場流程一致，MEL機場館方確認。",
+    "sources": [
+      "https://support.airasia.com/s/article/airasia-x-premium-flatbed-lounge-access?language=en_GB",
+      "https://www.airasia.com/aa/about-us/en/gb/premium-flatbed-lounge.html",
+      "https://www.airasia.com/aa/about-us/en/gb/premium-lounge.html",
+      "https://www.melbourneairport.com.au/aspire-lounge"
+    ],
+    "hash": "90d84c6ab13892a3909899045b0245b7d04dc081009594fac314947976670f79"
+  },
+  "BX": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "釜山金海唯一自營館官方台灣頁確認3樓，06–22、21:30現場與PP/LK停止入場、兒童及票價。",
+    "sources": [
+      "https://www.airbusan.com/content/common/service/lounge",
+      "https://www.airbusan.com/content/common/service/loungePurchase",
+      "https://tw.airbusan.com/content/common/service/loungePurchase"
+    ],
+    "hash": "c56b18addda310ac5e433e3c92c9937a68141c6e3894ae37ead156741294de58"
+  },
+  "TR.SIN": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "新航資格PDF Solitaire PPS 酷航例外，樟宜環亞官網提供付費替代；已補例外。",
+    "sources": [
+      "https://www.singaporeair.com/en_UK/us/flying-withus/before-the-flight/lounges/silverkris/",
+      "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/flying-withus/lounge/SilverKris-Lounge-and-KrisFlyer-Gold-Lounge-Access.pdf",
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/plaza-premium-lounge.html",
+      "https://www.flyscoot.com/en/book/flying-with-us/scootplus"
+    ],
+    "hash": "7994f23b65c29175307af8377a64b68e5e5cccdf858918fce5954bdd71d9d2a0"
+  },
+  "TR": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "樟宜T2 SilverKris 頭等館與付費環亞證實，已補站點，其他地區Solitaire可用新航頭等館仍須按酷航航點及實際營運核對。",
+    "sources": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/plaza-premium-lounge.html",
+      "https://www.singaporeair.com/en_UK/us/flying-withus/before-the-flight/lounges/silverkris/",
+      "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/flying-withus/lounge/SilverKris-Lounge-and-KrisFlyer-Gold-Lounge-Access.pdf"
+    ],
+    "hash": "c9d11c055270131be8205178f13c3fd4ddb319c7c58641a9d810eaaa678ef3ac"
+  },
+  "MM": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "機場官網列KIX航空貴賓室T1國際線，樂桃官方T2全航線及三票種無自營／合約權益；無館別資料合理。",
+    "sources": [
+      "https://www.kansai-airport.or.jp/en/service/lounge/airline"
+    ],
+    "hash": "1b94b02971acd13463e9154ef3f4a09d861fc558fad62608b11e827902871ff2"
+  },
+  "BI": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "全站官方名單逐項比對，MNL 1/1 First Meridian已標註、漏列ICN OZ及上海商務館補足。上海館確切名稱/樓層、ICN實際分館、BWN電梯修復待查，現有付費價目確認。",
+    "sources": [
+      "https://www.flyroyalbrunei.com/taipei/en/information/international-airport-lounges/",
+      "https://www.flyroyalbrunei.com/singapore/en/experience/sky-lounge/",
+      "https://www.flyroyalbrunei.com/brunei/en/royal-skies/membership-tier/compare-the-tiers/",
+      "https://www.flyroyalbrunei.com/australia/en/terminal-relocation-for-rb-flight-at-ninoy-aquino-international-airport/"
+    ],
+    "hash": "0d795c38a6b6c90058c1adb3b0c373ad76207617bef284a871bdeb8f00147d1f"
+  },
+  "HX": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "香港機場及港航均列 T1 中場 7 樓、201–230 門、06:30–02:30；更新實際使用條件。",
+    "sources": [
+      "https://content.hongkongairlines.com/en_HK/airport-information/hong-kong/lounge",
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/airline-lounges"
+    ],
+    "hash": "fd04baa5077ec85257075ea0fb2554e901e63aca24b76c16e13c288076d9d17b"
+  },
+  "NX": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "澳門機場營運方確認自營館在離境管制區 2 樓、05:30–23:00，至末班；卡級另列 access:NX。",
+    "sources": [
+      "https://www.macau-airport.com/zh/lounge-details"
+    ],
+    "hash": "ff602230d5deb0faf1e8190c922d602e626009ece36a8fabcb075322730b2ea3"
+  },
+  "FZ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "T2自營館已更正；官網另列全球指定站點，外站館名逐項待查。",
+    "sources": [
+      "https://www.flydubai.com/en/flying-with-us/business-class/business-class-lounge/"
+    ],
+    "hash": "9b9118de3a6c9494ab627bcd6b5dc49b613a4b6d1ce5a7a8f0922e0b8bbbfb97"
+  },
+  "DD": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "DMK T2國內線、04–21、位於41–46與50–56門之間。",
+    "sources": [
+      "https://www.nokair.com/en/travel-info/nok-air-lounge"
+    ],
+    "hash": "65960accab258ed7c44d045029462007120077abef3e05b2edd5cccab9fdb935"
+  },
+  "AD": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "VCP自營館入場已修正；官網專屬場館頁未能取得當期時間/付費費率。",
+    "sources": [
+      "https://www.viracopos.com/en_us/passager/",
+      "https://www.voeazul.com.br/br/pt/programa-fidelidade/regulamento/niveis.html"
+    ],
+    "hash": "975113241e323cf3cbaeae27748370fc5a91a8267d0073e1bfdada5d2dea1015"
+  },
+  "AR": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "EZE Cóndor官方資格全部核對；Oro同PNR每人40、至少4h前或現場購買。",
+    "sources": [
+      "https://www.aerolineas.com.ar/salon-condor"
+    ],
+    "hash": "16ef7fbd1eec9ec99c291277e5821439853908f9759c6875a1edb076de5dfbd6"
+  },
+  "B6": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "JFK T5 526、BOS C25均05–22；更新合格艙票、付費、同行與嬰兒。",
+    "sources": [
+      "https://www.jetblue.com/bluehouse",
+      "https://www.jetblue.com/bluehouse/terms-and-conditions"
+    ],
+    "hash": "357d98dd484da6beaa5bbe24203a465b4e22c5ef6598e120b8ea4780a540dc2f"
+  },
+  "G3": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "GRU/GIG四館位置時間核實；加入4h及分館入場方案與聯名卡條款。",
+    "sources": [
+      "https://www.voegol.com.br/pt-br/servicos-gol/lounge-gol-smiles",
+      "https://www.voegol.com.br/pt/servicos-gol/cartao-de-credito-gol-smiles/"
+    ],
+    "hash": "7a1b1a6783ebb6dbb87d6937abec0b1e865e5e7452dd75caaf3f677ff7381551"
+  },
+  "KU": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "補KWI T4 Elite/Oasis/Al Mubarakiya三館及入場條件，精確位置時間/外站清單待核。",
+    "sources": [
+      "https://www.kuwaitairways.com/en/information/pages/products-services.aspx",
+      "https://kuwaitairways.com/en/Oasis/Pages/TierBenefits.aspx"
+    ],
+    "hash": "506769517fba9e8f1e8731e44677e824a4e9bdb2593c9bcf8bda52cdd6e19986"
+  },
+  "IB": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新MAD Sorolla館已補；其他各站尚未全數核查，不能視為完整館別審核。",
+    "sources": [
+      "https://grupo.iberia.com/news/08092026/iberia-elevates-the-premium-experience-with-the-opening-of-the-emerald-lounge-sorolla"
+    ],
+    "hash": "c0bf821925b0208095fdfcdb1c95ed7cfeaaeb8bbff583478c0b02bb0f022d32"
+  },
+  "LA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "SCL/LIM/GRU/BOG/EZE現行官方頁已閱，補MIA新館/整修11個月；MIA詳細時刻和FAQ矛盾，依當日館方。",
+    "sources": [
+      "https://www.latamairlines.com/us/en/experience/airport/lounges-and-facilities/santiago",
+      "https://www.latamairlines.com/uy/en/experience/airport/lounges-and-facilities/lima",
+      "https://www.latamairlines.com/br/pt/experiencia/aeroporto/lounges-e-salas/bogota",
+      "https://www.latamairlines.com/pe/es/experiencia/aeropuerto/lounges-y-salones/lounge-sao-paulo",
+      "https://www.latamairlines.com/ar/es/experiencia/aeropuerto/lounges-y-salones/lounge-buenos-aires",
+      "https://www.latamairlines.com/br/pt/experiencia/aeroporto/lounges-e-salas/miami",
+      "https://www.miami-airport.com/clubs-and-lounges.asp"
+    ],
+    "hash": "3f8939b9b603485b88b861b8992a964150988228b08c79a148656c0e7cd37002"
+  },
+  "NU": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "TPE梅苑與OKA琉輪已由JTA航線官網確認；NU國內館別逐站及TPE/OKA攜伴仍待精查。",
+    "sources": [
+      "https://www.jal.co.jp/tw/zhtw/offers/okinawa-jta/",
+      "https://www.jal.co.jp/jp/en/inter/service/lounge/tpe/index.html"
+    ],
+    "hash": "f852c3178de8cb1d205e4f2bfe1fb2977e1b167a0972200641a2626b8cb920d3"
+  },
+  "3C.AKL": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "AKL 3C國內航廈A區；Strata限國際安檢後，館方4h/8h、04:30–00:30。",
+    "sources": [
+      "https://www.airchathams.co.nz/book-and-manage/faqs",
+      "https://www.prod.aucklandairport.co.nz/eat-and-relax/strata-lounge"
+    ],
+    "hash": "4cad590e0675c1ed2c53958688aba443e166f734423f64050c86038eaf902518"
+  },
+  "5J.TPE": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "5J T1與The Blossom D區4F、24h、未滿2歲免費，獨立館不等於5J權益。",
+    "sources": [
+      "https://help.cebupacificair.com/article/cebu-pacific-destinations-airports-and-terminal-numbers-120302",
+      "https://www.plazapremiumlounge.com/en-uk/find/china-regions/taiwan/taipei/taiwan-taoyuan-international-airport/international-departures-terminal-one-zone-d"
+    ],
+    "hash": "c2ca84e9e16e1c9edba36466fb6d6a430190669a92587bc57c1c748a1797b2cf"
+  },
+  "5J": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "宿霧無自營或免費票價館，既有紀錄無館別，TPE獨立自費另查。",
+    "sources": [
+      "https://www.plazapremiumlounge.com/en-uk/find/china-regions/taiwan/taipei/taiwan-taoyuan-international-airport/international-departures-terminal-one-zone-d"
+    ],
+    "hash": "09d094b447c62e079158787d58fb58863313a61c25100301feaa67efc254c033"
+  },
+  "FR.DUB": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "Martello/Phoenix位置、時段、現場網訂費用、預約與Phoenix2h已核。",
+    "sources": [
+      "https://help.ryanair.com/hc/en-us/articles/12888555638161-What-are-Ryanair-s-fare-bundle-options",
+      "https://www.dublinairport.com/enhance-your-journey/lounges/the-martello-lounge",
+      "https://www.dublinairport.com/enhance-your-journey/lounges/the-phoenix-lounge",
+      "https://www.dublinairport.com/enhance-your-journey/lounges/faqs"
+    ],
+    "hash": "5e69bd4d33c6cf64a822c6be77f3cdaa18a2ac64d386a2eae8cfba75cb612d7f"
+  },
+  "FR": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方票價全類無自營/免費館，DUB獨立館另查。",
+    "sources": [
+      "https://help.ryanair.com/hc/en-us/articles/12888555638161-What-are-Ryanair-s-fare-bundle-options"
+    ],
+    "hash": "c8ce411f5573279e80dc9a6bdca69f57c64d7697a789c5a4a53bf20f2360a832"
+  },
+  "AK": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "AK無自營/指定艙等免費館紀錄；Tune Protect保險券屬獨立LoungeKey，已與票價分開。",
+    "sources": [
+      "https://support.airasia.com/s/article/AirAsia-Travel-Insurance-Delay-Lounge-Pass?language=en_GB"
+    ],
+    "hash": "599838e2029bebbcf665372aa65a82a37e03bd3f58f97d76bc8166f42857ab7b"
+  },
+  "6E.AMS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方Stretch+表列站別，Norse濕租頁另列Stretch可入；實際館名、運營區、攜伴未公布。",
+    "sources": [
+      "https://www.goindigo.in/indigo-stretch.html",
+      "https://www.goindigo.in/indigo-norse-airlines.html?loginPopup=true"
+    ],
+    "hash": "6f32d47fc523a2797a1c4709b11e49162add7f3e1c0161ff0a3a598f2096a239"
+  },
+  "6E.MAN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方Stretch+表列站別，Norse濕租頁另列Stretch可入；實際館名、運營區、攜伴未公布。",
+    "sources": [
+      "https://www.goindigo.in/indigo-stretch.html",
+      "https://www.goindigo.in/indigo-norse-airlines.html?loginPopup=true"
+    ],
+    "hash": "9b4bf85a98240cb40743c6b5be98bc0b3ca7f6f1d4ae4adf0aac1e820b24b256"
+  },
+  "6E.ATH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方票價表核對Stretch+入場；實際指定館、航廈、開放時間與攜伴尚未公開。",
+    "sources": [
+      "https://www.goindigo.in/indigo-stretch.html"
+    ],
+    "hash": "075f59aa49ed15058bd7dacbc8caf9b6d0583b6ff80c82d65886bce7eb865671"
+  },
+  "6E.IST": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方票價表核對Stretch+入場；實際指定館、航廈、開放時間與攜伴尚未公開。",
+    "sources": [
+      "https://www.goindigo.in/indigo-stretch.html"
+    ],
+    "hash": "eb04b89f5e1812834367a07f2794053f80a65441743f50ddb61ec04761fc8526"
+  },
+  "6E.LHR": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方票價表核對Stretch+入場；實際指定館、航廈、開放時間與攜伴尚未公開。",
+    "sources": [
+      "https://www.goindigo.in/indigo-stretch.html"
+    ],
+    "hash": "de9738f627a53b8dd118ff9a53159bdd51b259557ece645e9123508107c18d67"
+  },
+  "6J": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "羽田唯一現列館北南營業時間和NH共掛資格確認，尚需羽田外6J共掛可用館名單。",
+    "sources": [
+      "https://www.ana.co.jp/en/jp/guide/lounge/domestic/hnd-hnd/",
+      "https://www.solaseedair.jp/service/airport/hnd.html",
+      "https://www.ana.co.jp/en/jp/guide/lounge/domestic/hnd-south/"
+    ],
+    "hash": "54c15b7289cd27b22c6b4bd21639a67516c67633d418d981604f509c12556423"
+  },
+  "HD": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "羽田北南館全核，其餘AIRDO共掛站名及館別仍須逐站。",
+    "sources": [
+      "https://www.ana.co.jp/en/jp/guide/lounge/domestic/hnd-hnd/",
+      "https://www.airdo.jp/zh-tw/departure/airport/haneda/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/domestic/hnd-south/"
+    ],
+    "hash": "435fea765590ba3b1561e661c90fd7bff94ce7164a2910f110a894ac13e774b0"
+  },
+  "JQ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方Business Max全8站（OOL/MEL/SYD/DPS/SIN/BKK/HKT/ICN）名址逐一吻合；入場至登機，續程/抵達除外。",
+    "sources": [
+      "https://www.jetstar.com/au/en/help/lounge-access-for-business-max-passengers"
+    ],
+    "hash": "8e18fd44f649924351078c3a401f47f805304ab07a2b21763bf5ab0efe1a96b0"
+  },
+  "KQ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "NBO自營4館全核及Gold/Platinum同行與付費時段，部分館24h和付費05:00-00:01差異；外站館未完整列。",
+    "sources": [
+      "https://www.kenya-airways.com/en-ae/experience/at-the-airport/lounge-services/",
+      "https://asante.kenya-airways.com/pages/benefit"
+    ],
+    "hash": "58adc117630a43ebad8efd768e54bac1828ae04edf7e765984836c1320bb0037"
+  },
+  "PG": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "7間BRC與4間Boutique位置時間確認，新增6館；DMK Boutique標題缺失及USM/其他機場Courtesy待核。",
+    "sources": [
+      "https://blog.bangkokair.com/en/bangkok-airways-boutique-lounge/",
+      "https://blog.bangkokair.com/en/bangkok-airways-blue-ribbon-lounge/",
+      "https://flyerbonus.bangkokair.com/flyerbonus/type-of-membership/premier-lounge-access-conditions"
+    ],
+    "hash": "caac70d9a98a2c30b55167e583228c7f381fad7f65de7105f1d5e7626c4e8a0b"
+  },
+  "CA.HIJ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "廣島2026/8/7正式公告整修8/17–2027/2/28，合資格旅客報到時領購物券；國航公告時停航。",
+    "sources": [
+      "https://www.hij.airport.jp/tw/service/lounge_intl.html",
+      "https://www.hij.airport.jp/tw/news/2026/08/temporary-store-maple.html"
+    ],
+    "hash": "bfe9555197fad75782e4120b076b7e570f0aad1edffb58aab3560ffd1756150f"
+  },
+  "CI.HIJ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "廣島2026/8/7正式公告整修8/17–2027/2/28，合資格旅客報到時領購物券；國航公告時停航。",
+    "sources": [
+      "https://www.hij.airport.jp/tw/service/lounge_intl.html",
+      "https://www.hij.airport.jp/tw/news/2026/08/temporary-store-maple.html"
+    ],
+    "hash": "ee3734bb68f0be9c0db22d15dff4fffcc2d47d52b1d62c73f9ccec0efcb402ab"
+  },
+  "MU.HIJ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "廣島2026/8/7正式公告整修8/17–2027/2/28，合資格旅客報到時領購物券；國航公告時停航。",
+    "sources": [
+      "https://www.hij.airport.jp/tw/service/lounge_intl.html",
+      "https://www.hij.airport.jp/tw/news/2026/08/temporary-store-maple.html"
+    ],
+    "hash": "9634e465d15fd6dcc2326e8c44de3bef3e144f5919f26624889051b66b194ce1"
+  },
+  "VJ.HIJ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "廣島正式公告2026/8/17至2027/2/28關閉，合資格旅客購物券替代。",
+    "sources": [
+      "https://www.hij.airport.jp/tw/service/lounge_intl.html",
+      "https://www.hij.airport.jp/tw/news/2026/08/temporary-store-maple.html"
+    ],
+    "hash": "0c104021aa7179dc5b0c309cbdacc37c5d07b7590bbd005e0e5fba1c6958e98f"
+  },
+  "BT.AMS": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "BT官方現行名單AMS暫停，商務/VIP通則3h不適用。",
+    "sources": [
+      "https://www.airbaltic.com/en/extra-services/business-lounge"
+    ],
+    "hash": "4f9cb30d51572b355b870bd39895229fcc055a094413f264be65fb40b49c51bf"
+  },
+  "BT.AYT": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "BT官方現行名單AYT無館服務，不同於暫停。",
+    "sources": [
+      "https://www.airbaltic.com/en/extra-services/business-lounge"
+    ],
+    "hash": "68195562d405593ff80ef0b59758e79eee9930bf8e0b12e60c8a07959ff2cbf8"
+  },
+  "EK.DXB": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方2026/12/31頁仍顯示C頭等館關閉，改B頭等；C9一般館不同。",
+    "sources": [
+      "https://www.emirates.com/us/english/experience/our-lounges/paid-lounge-access/"
+    ],
+    "hash": "a368ff88d887f32b51e004e280db2e2503fa51028dea7ecba81c9aa0a1f7355b"
+  },
+  "EY.AUH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "FAQ仍列暫停而赴美專頁仍列開放資格；保留衝突，確認一般2h/高階90min、1h截止。",
+    "sources": [
+      "https://www.etihad.com/en-ae/help/faq/plan-your-trip",
+      "https://www.etihad.com/en-us/abu-dhabi/us-cbp-preclearance"
+    ],
+    "hash": "9900d6168b0aa3dc038a933ee39a64251ab03813a1071dbbd6ea2bd4e038f0b8"
+  },
+  "CI.KMJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "機場設施已核；華航動態站點表未能展示，既有聯盟例外待補證。",
+    "sources": [
+      "https://www.kumamoto-airport.co.jp/zh-TW/facilities/lounge/"
+    ],
+    "hash": "8ff2a88ce7a58f014fbc810e5138f28ab2b7bba3d44db12429b382c5300adeeb"
+  },
+  "CI.KOJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "機場設施已核；華航動態站點表未能展示，既有聯盟例外待補證。",
+    "sources": [
+      "https://www.koj-ab.co.jp/service/international-grouplounge.html"
+    ],
+    "hash": "9e6bcb100c666d9b22815d2969548342178810207e2b4542472908aaacf2b855"
+  },
+  "VJ.RMQ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "越捷官方 SkyBoss 全站館別表明列不供應，並核對現行航廈表；不代表機場沒有第三方付費館。",
+    "sources": [
+      "https://seo.vietjetair.com/en/pages/luxury-service-1689910019892/luxury-lounge-1607076580222",
+      "https://seo.vietjetair.com/en/pages/to-have-a-good-flight-1599448842652/airports-and-terminals-operated-by-vietjet-1794198027254"
+    ],
+    "hash": "6bc557fd23493d2aaebe9460205800bc7335d9611c6b176220ac2e103b32ee0d"
+  },
+  "VJ.TNN": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "越捷官方 SkyBoss 全站館別表明列不供應，並核對現行航廈表；不代表機場沒有第三方付費館。",
+    "sources": [
+      "https://seo.vietjetair.com/en/pages/luxury-service-1689910019892/luxury-lounge-1607076580222",
+      "https://seo.vietjetair.com/en/pages/to-have-a-good-flight-1599448842652/airports-and-terminals-operated-by-vietjet-1794198027254"
+    ],
+    "hash": "f7367945644bf1dec9b605a9e082bed2b879381e289eea9e6286b58804bbbdaf"
+  },
+  "VJ.XIY": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "越捷官方 SkyBoss 全站館別表明列不供應，並核對現行航廈表；不代表機場沒有第三方付費館。",
+    "sources": [
+      "https://seo.vietjetair.com/en/pages/luxury-service-1689910019892/luxury-lounge-1607076580222",
+      "https://seo.vietjetair.com/en/pages/to-have-a-good-flight-1599448842652/airports-and-terminals-operated-by-vietjet-1794198027254"
+    ],
+    "hash": "d81691eb9084885f10fe9d48d4dd5d50659f5c86fbe2e6b22e0b0d270f975a02"
+  },
+  "VJ.TAE": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "越捷官方 SkyBoss 全站館別表明列不供應，並核對現行航廈表；不代表機場沒有第三方付費館。",
+    "sources": [
+      "https://seo.vietjetair.com/en/pages/luxury-service-1689910019892/luxury-lounge-1607076580222",
+      "https://seo.vietjetair.com/en/pages/to-have-a-good-flight-1599448842652/airports-and-terminals-operated-by-vietjet-1794198027254"
+    ],
+    "hash": "1e2dde29d6ce553b7ff43802cdab7957e1a30195bb4e70b1941ffd1babb274b5"
+  },
+  "VJ.TPE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "現行 T1；館別表 Tiger Lounge 名稱與當前機場館名不符，須依邀請。",
+    "sources": [
+      "https://seo.vietjetair.com/en/pages/luxury-service-1689910019892/luxury-lounge-1607076580222",
+      "https://seo.vietjetair.com/en/pages/to-have-a-good-flight-1599448842652/airports-and-terminals-operated-by-vietjet-1794198027254"
+    ],
+    "hash": "6292fd8cba0deb4bfdc3a762a5e6b1b42683aec234c43f9f3fca315b27c7493a"
+  },
+  "VJ.DEL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "航空館別列 T1，現行國際航班 T3；營運商 Encalm Privé 位於 T3，不保證越捷指派。",
+    "sources": [
+      "https://seo.vietjetair.com/en/pages/luxury-service-1689910019892/luxury-lounge-1607076580222",
+      "https://seo.vietjetair.com/en/pages/to-have-a-good-flight-1599448842652/airports-and-terminals-operated-by-vietjet-1794198027254",
+      "https://encalm.com/services/encalmprive"
+    ],
+    "hash": "3ea10791d8e0895b740474e90b0d2e4d7963c86ed95b2f764db66ff2d94bbdbb"
+  },
+  "VJ.KIX": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "航空館別位置與機場國際線 KIX Lounge Kansai 不一致，不將國內線同名館混用。",
+    "sources": [
+      "https://seo.vietjetair.com/en/pages/luxury-service-1689910019892/luxury-lounge-1607076580222",
+      "https://seo.vietjetair.com/en/pages/to-have-a-good-flight-1599448842652/airports-and-terminals-operated-by-vietjet-1794198027254",
+      "https://www.kansai-airport.or.jp/tw/service/business/kixlounge"
+    ],
+    "hash": "6d0bab73802f7d990db8183736d4cbf1f20c7fe862a4f4c75cfa83ddc48b04c6"
+  },
+  "VJ.HKG": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "航空寫 Gate 1 Plaza Premium，營運商同區有一般及 First，未明列票種對應館別。",
+    "sources": [
+      "https://seo.vietjetair.com/en/pages/luxury-service-1689910019892/luxury-lounge-1607076580222",
+      "https://www.plazapremiumlounge.com/en-UK/find/china-regions/hong-kong/hong-kong/hong-kong-international-airport"
+    ],
+    "hash": "21e620bab8abc49c4cf49165ac473a00fe75f6e0f38a56db725ab15f2bcc218f"
+  },
+  "VJ.BNE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "指定館整修至 2027/01/20；替代館未證實。",
+    "sources": [
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/australia/brisbane/brisbane-airport/international-departures-near-gate-seventy-seven",
+      "https://seo.vietjetair.com/en/pages/luxury-service-1689910019892/luxury-lounge-1607076580222",
+      "https://www.bne.com.au/passenger/shop-dine-explore/lounges/plaza-premium-lounge"
+    ],
+    "hash": "451bab1adb58921f223dd52e6359ff919b478327314054adec4aa88f900d0e6a"
+  },
+  "PR.BNE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "指定館整修至 2027/01/20；PR myPAL 頁只提供 JS 外殼，替代館未證實。",
+    "sources": [
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/australia/brisbane/brisbane-airport/international-departures-near-gate-seventy-seven",
+      "https://www.philippineairlines.com/id/en/mypal-travel-boost/mypal-lounge.html",
+      "https://www.bne.com.au/passenger/shop-dine-explore/lounges/plaza-premium-lounge"
+    ],
+    "hash": "591f2fecf3bcdccd3354eee3268e4332c3e0a2f70d98daaa488a1656213b3660"
+  },
+  "VJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "已讀官方完整表，新增 BOM、NQZ、TFU（官方站名與 IATA 不一致，依實際航班）、SIN T4、SGN T1；DEL、KIX、HKG、BNE、DAD、FUK、NGO、HKT 等仍有館別/航廈矛盾，保留條件。",
+    "sources": [
+      "https://www.vietjetair.com/en/pages/all-vietjet-domestic-flights-will-check-in-at-hall-a-terminal-1-tan-son-nhat-airport-1767949632198",
+      "https://seo.vietjetair.com/en/pages/luxury-service-1689910019892/luxury-lounge-1607076580222",
+      "https://newweb.vietjetair.com/zh-tw/pages/%E8%AE%93%E9%A3%9B%E8%A1%8C%E6%9B%B4%E6%84%89%E5%BF%AB-1791364472446/vietjet-%E7%87%9F%E9%81%8B%E8%88%AA%E7%B7%9A%E7%9A%84%E6%A9%9F%E5%A0%B4%E8%88%87%E8%88%AA%E5%BB%88-1794197953441",
+      "https://www.vietjetair.com/en/destinations/page/14"
+    ],
+    "hash": "51eeef44c07fd4608a99b47767e3c717bd6a9160029725964505fed0b977f699"
+  },
+  "NH.DEL": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "現行 ANA 官方頁已增 Maharaja Lounge；新增館別、商務/指定會籍資格，豪經限 Encalm Privé。",
+    "sources": [
+      "https://www.ana.co.jp/en/jp/guide/lounge/international/del/",
+      "https://www.airindia.com/in/en/experience/airport/lounge-services/lounge-finder.html?airportCode=DEL"
+    ],
+    "hash": "6161de52ed752ac57bffca4f519e7ec69da083e18a67cf2d05c38a9015e683c3"
+  },
+  "QF.EMD": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "澳航館頁明載正常營業時間；移除過時暫停告示並恢復館別。",
+    "sources": [
+      "https://www.qantas.com/en-au/at-the-airport/lounges/locations/emerald-regional",
+      "https://www.qantas.com/en-au/at-the-airport/lounges"
+    ],
+    "hash": "4ad5b51d1f04cf5c1df165a638e05124f4d226d6bc8e381abc6ce1d53853caf3"
+  },
+  "QF.HBA": {
+    "state": "done",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "澳航營運商官網仍列暫停至 2027 年初，未公布確切日。",
+    "sources": [
+      "https://www.qantas.com/en-au/at-the-airport/lounges/locations/hobart-qantas-club"
+    ],
+    "hash": "89d39471f59934a44849f1d4481db3797d561ead9082439f9591cfb2fea9b2fd"
+  },
+  "NZ.HBA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "紐航列整修至 2027 年 5 月，澳航列 2027 年初；目前同為關閉，日後待兩方同步。",
+    "sources": [
+      "https://www.airnewzealand.com/koru/tier-benefits/koru-lounges/partner-lounges",
+      "https://www.qantas.com/en-au/at-the-airport/lounges/locations/hobart-qantas-club"
+    ],
+    "hash": "88a3bdf89a537f5738b59d22cc31060f2c6a679402537146910fa246a34257b5"
+  },
+  "VA.NAN": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "航空機場指南明列沒有自營及第三方合作館。",
+    "sources": [
+      "https://www.virginaustralia.com/us/en/travel-info/at-the-airport/guides/international/nadi-fiji/"
+    ],
+    "hash": "284997db57c92f8b6a003286d1f55530728bb050e4d0c07afa8a1a0d6ec284b4"
+  },
+  "VA.ZQN": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "航空機場指南明列沒有自營及第三方合作館。",
+    "sources": [
+      "https://www.virginaustralia.com/us/en/travel-info/at-the-airport/guides/international/queenstown/"
+    ],
+    "hash": "1c9cc79cfbda9c4e2955d220281a1ba00e63f7b446df2522278eb83cf2c40d32"
+  },
+  "SQ.DRW": {
+    "state": "done",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方中英文頁均列館暫不可用，未宣布替代。",
+    "sources": [
+      "https://www.singaporeair.com/en_UK/id/flying-withus/before-the-flight/lounges/partner/",
+      "https://www.singaporeair.com/zh_TW/tw/flying-withus/before-the-flight/lounges/partner/"
+    ],
+    "hash": "21ae9717d7066e1d872e505fabd928345ca1be7498639b8712502c713185e944"
+  },
+  "SQ.CNS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "營運商列永久關閉；新航英文官方合作表仍列舊館，保留關閉並等待替代安排。",
+    "sources": [
+      "https://escapelounges.com/au/airport-lounges/cairns/",
+      "https://www.singaporeair.com/en_UK/id/flying-withus/before-the-flight/lounges/partner/"
+    ],
+    "hash": "56a2ff263fc2165c727019e5b4ece71467d5c1f14c44602fea85b203679191e6"
+  },
+  "JX.SHI": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "星宇現行機場頁明確尚無 VIP 貴賓室。",
+    "sources": [
+      "https://www.starlux-airlines.com/en-NZ/check-in-fly/travel-information/airport-and-transportation/northeast-asia/japan/Shimojishima%20"
+    ],
+    "hash": "1c4528cc831fa2e0ad440cce8cd8feab97441c2b344872aa17040f5dbcc2ea1e"
+  },
+  "JX.KHH": {
+    "state": "done",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方開航及機場頁、2027 新手冊交叉核對；1/1 仍為預定，實際開站後複核。",
+    "sources": [
+      "https://latestnews.starlux-airlines.com/zh-TW/about-us/travel-advisories/advisories/latest-news/from-kaohsiung-to-kobe-okinawa",
+      "https://www.starlux-airlines.com/zh-TW/check-in-fly/travel-information/airport-and-transportation/taiwan/kaohsiung",
+      "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=16"
+    ],
+    "hash": "b04f6ed8dca4d6f6c96c60f79b8498eec9930d839405c317238f0ba55169d754"
+  },
+  "F9.DEN": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "機場館頁與現行文章核對 A34、單次 90 美元起、起飛前 3 小時。",
+    "sources": [
+      "https://www.flydenver.com/relax/capital-one-plaza-premium-lounge/",
+      "https://www.flydenver.com/blog/the-plaza-premium-lounge-in-partnership-with-capital-one-at-den-what-to-know-before-you-go/"
+    ],
+    "hash": "72e6fcaec90141d37cc854c8995b291a00084368f0147cf0482391952cc9366d"
+  },
+  "HB.HKG": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "機場自費館清單驗證，T1 Gate 1/35/60 等與 T2 陸側分離；不等同 HB 票價權益。",
+    "sources": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/pay-in-corporate-lounges"
+    ],
+    "hash": "01093ae65686cbe4a8626b29138328b4a2eb67c16185e158206a2296d402ae38"
+  },
+  "LM.GLA": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "航司無自營，機場付費 UpperDeck 安檢後，可停留三小時。",
+    "sources": [
+      "https://www.loganair.co.uk/en-gb/flights-from-glasgow",
+      "https://www.glasgowairport.com/at-the-airport/airport-services/upperdeck-lounge/"
+    ],
+    "hash": "1f4abf30b2657b50a099a36848cf6f6ab1a2198ef81cae7c4e316eb86c2f7b65"
+  },
+  "PD.YYZ": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "機場航空公司名單 PD T3，C32 付費館為 CAN/INTL；美國出境區另查。",
+    "sources": [
+      "https://www.torontopearson.com/en/shop-dine-relax/toronto-airport-relax/plaza-premium-lounge-t3-after-can-intl-c32",
+      "https://www.torontopearson.com/en/airlines"
+    ],
+    "hash": "a8bc99328bfa4f836c364cca8ede6686c6368be5ed2a29d84414da84b660efe0"
+  },
+  "TG.BKK": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "泰航地服及正式館頁列 Orchid Access 為 E 東 3F Gate E1，所有航司與艙等皆可購票。",
+    "sources": [
+      "https://www.thaiairways.com/thaigroundservices/services/commercial-lounge-services/",
+      "https://www.thaiairways.com/en-hk/content/ground-services/lounges/"
+    ],
+    "hash": "a66667f7d530c71f772fdb352a5f14b444010e783d5c9b7b204b53a3ebf927a9"
+  },
+  "TW.ICN": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "航司現行航廈表與館方位置核對；獨立付費而非會員待遇。",
+    "sources": [
+      "https://www.trinityairways.com/app/serviceInfo/airportCounter?airportCode=ICN&langCode=en-US&regionCode=US",
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/south-korea/seoul/incheon-international-airport/matina-lounge-east-wing"
+    ],
+    "hash": "e76032878b80c95ff5328ec4fc61e95ff7a2194623ba8b9cc1beb1d96182d1ff"
+  },
+  "YP.ICN": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "航司現行機場頁、館方 Matina T1 4F Gate11，付費館非一般票價權益。",
+    "sources": [
+      "https://www.airpremia.com/a/en/support/airport/webview/ICN",
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/south-korea/seoul/incheon-international-airport/matina-lounge-east-wing"
+    ],
+    "hash": "1718f3ddf1cd695e79b3374afaea910160ccee0e71af2ca12e5dcb092a58b3b6"
+  },
+  "ZE.ICN": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "機場及館方頁列 T1 東翼 Matina 館，僅獨立付費資訊，未稱航司提供。",
+    "sources": [
+      "https://iasc.airport.kr/ap_en/1546/subview.do",
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/south-korea/seoul/incheon-international-airport/matina-lounge-east-wing"
+    ],
+    "hash": "a9732cdfc621f620bcec0dbd72f796a9ca257c53524ebef81ab229d722244ee1"
+  },
+  "FD.DMK": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "機場及營運商核對兩航廈館別、國際線三館及時段；付費獨立於延誤保險。",
+    "sources": [
+      "https://donmueang.airportthai.co.th/service/facility/detail/322",
+      "https://coralthailand.com/destinations/don-mueang-airport.html"
+    ],
+    "hash": "2bcb802c685292ceebd98d68e7fc4939c715ffd352c9f93e65c2cec494497659"
+  },
+  "SL.DMK": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "機場及營運商核對兩航廈館別、國際線三館及時段；不推定航空權益。",
+    "sources": [
+      "https://donmueang.airportthai.co.th/service/facility/detail/322",
+      "https://coralthailand.com/destinations/don-mueang-airport.html"
+    ],
+    "hash": "2bcb802c685292ceebd98d68e7fc4939c715ffd352c9f93e65c2cec494497659"
+  },
+  "Z2.MNL": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方 Z2 國際線移 T1、marhaba West Satellite Gate9 確認獨立付費。",
+    "sources": [
+      "https://newsroom.airasia.com/stories/2026/2/25/airasia-philippines-to-operate-all-international-flights-at-naia-terminal-1-starting-march-29",
+      "https://www.marhabaservices.com/ae/english/global-lounges/manila-terminal-1-lounge.html?referer=widget"
+    ],
+    "hash": "53319e147b192cd7995cb225d26793aaf5ff42d636d16c3514b25e2bdf92f42c"
+  },
+  "SQ.TPE": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方英文日期 2026/11/1 起閉館與 SQ 執飛商務/PPS/菁英金，台灣中文頁列 T2 A/A1，聯盟資格另列。",
+    "sources": [
+      "https://www.singaporeair.com/zh_TW/tw/plan-travel/local-promotions/tw-skl-tpe/",
+      "https://www.singaporeair.com/en_UK/tw/plan-travel/local-promotions/tw-skl-tpe/"
+    ],
+    "hash": "6d5efbe4fb01f8bdab6d86ec75ae3675c08f9fbcfad143c2d18c41710816f768"
+  },
+  "MH.CAN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方 2025/12/22 起全馬航實際承運航班 T2；未明列當班合作館。",
+    "sources": [
+      "https://www.malaysiaairlines.com/cn/zh_CN/mh-media-centre/important-for-you/flights-to-from-guangzhou-baiyun-International-airport.html"
+    ],
+    "hash": "a7bb85887a64a85cb32ba284f90358d012a3edef2e6c8116d6366d0c0434cc1a"
+  },
+  "7G": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方現行 VEGA 全館清單及實際機場頁，HND 4、KKJ 1、FUK 2、TPE 2，共 9 館；限本人，T2 CENTRAL 只適用從 T1 轉接；FOREST、T2 NORTH/PREMIUM、KIX/NGO/UBJ/SDJ 不適用。",
+    "sources": [
+      "https://www.starflyer.jp/mileage/mileage-vega/service.html",
+      "https://www.starflyer.jp/mileage/usemile/detail/coupon_vega_lounge.html",
+      "https://tokyo-haneda.com/service/facilities/lounge.html",
+      "https://www.kitakyu-air.jp/rev-airport-guide/rev-lounge.html",
+      "https://www.fukuoka-airport.jp/service/card-lounge01-s.html",
+      "https://www.fukuoka-airport.jp/service/card-lounge01.html",
+      "https://www.plazapremiumlounge.com/en-uk/find/china-regions/taiwan/taipei/taiwan-taoyuan-international-airport/international-departures-terminal-one-zone-c",
+      "https://www.plazapremiumlounge.com/en-uk/find/china-regions/taiwan/taipei/taiwan-taoyuan-international-airport/international-departures-terminal-one-zone-d"
+    ],
+    "hash": "e925ae37101bac13f64bbab07b52b9cabdf5f9fd4ba1717a64823c5072f82990"
+  },
+  "GF": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "三自營站位置、DXB/LHR 時段、BAH Pearl 替代館及會員規則查核。官方 Other Lounges 城市下拉未返回完整合約館列表，外站未確認。",
+    "sources": [
+      "https://www.gulfair.com/flying-with-us/at-the-airport/falcon-gold-lounge",
+      "https://www.bahrainairport.bh/airport-service/?category=1574&service=1585",
+      "https://www.gulfair.com/en/flying-with-us/at-the-airport/bahrain-falcon-gold-lounge",
+      "https://www.bahrainairport.bh/faq/"
+    ],
+    "hash": "36db412d26246e1cf3af0550f81241e8ed1c7b838e2243784e2cd955b8ca6eea"
+  },
+  "NH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "德里更正、CTS ANA LOUNGE/SUITE 分開且常規館可付費；會員、本人及攜伴條款已校對。其他站尚未全面核查。",
+    "sources": [
+      "https://www.ana.co.jp/ja/jp/guide/lounge/domestic/cts/",
+      "https://www.ana.co.jp/ja/jp/guide/lounge/search/",
+      "https://www.ana.co.jp/ja/jp/guide/lounge/search/class/",
+      "https://www.ana.co.jp/ja/jp/guide/lounge/search/card/",
+      "https://www.ana.co.jp/ja/jp/guide/lounge/domestic/cts-suite/",
+      "https://www.ana.co.jp/en/sg/guide/lounge/domestic/paidservice/ana-lounge/"
+    ],
+    "hash": "432e46d049286999b5f9b3cab388e164141d3c70e8b89b182e288d2beaab8e18"
+  },
+  "IT": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "最新票價組合無貴賓室權益；無自營或固定合作館，更新官方票價指南。",
+    "sources": [
+      "https://www.tigerairtw.com/en-US/article/fee-combination"
+    ],
+    "hash": "8651e797be248133de6c472fe7a23a20fa4eb43f38670338c294ec3a7e63c831"
+  },
+  "U2": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "官方12站完整比對，英國八站3h、義法四站登機前2h，法國限指定航線，資料吻合。",
+    "sources": [
+      "https://www.easyjet.com/en/help/booking-and-check-in/our-routes-fares-and-products"
+    ],
+    "hash": "b4b2f3b35bc433cc394e4aedbe692f0b0d76a38705e5797183f62ad78be6ad0f"
+  },
+  "UO": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "優先服務+僅合資格延誤90分鐘提供通行券或指定現金選擇，無固定直接入場館；名錄依券。",
+    "sources": [
+      "https://www.hkexpress.com/zh-tw/plan-your-trip/hk-express-priority-plus"
+    ],
+    "hash": "b838788ea55f067f7b445bb266781bde186745371302d7da4eaf1539916ee92e"
+  },
+  "7C": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "THE LOUNGE合作付費券官網仍至2026/12/31，非固定免費權益；2027續約與特定館尚無證實。",
+    "sources": [
+      "https://www.jejuair.net/ko/premium/jjmembers/jjmembersPartners.do?dataIndex=3"
+    ],
+    "hash": "e893b9b95852c4a7d6e518d67dd0ce16c26208941b4a05b3faa5c090a8ab1a95"
+  },
+  "GK": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "日航官方GK共掛一票轉機、七個指定出發站、成田T3停用；現有館表吻合。",
+    "sources": [
+      "https://www.jal.co.jp/jp/en/inter/route/feeder/gk/index.html",
+      "https://www.jal.co.jp/jp/en/inter/service/lounge/topics/transit/index.html",
+      "https://www.jal.co.jp/jp/en/dom/service/lounge/ngo/index.html",
+      "https://www.jal.co.jp/jp/en/dom/service/lounge/kix/",
+      "https://www.jal.co.jp/jp/en/dom/service/lounge/spk/sakura.html",
+      "https://www.jal.co.jp/jp/en/dom/service/lounge/fuk/sakura.html",
+      "https://www.jal.co.jp/jp/en/dom/service/lounge/myj/",
+      "https://www.jal.co.jp/jp/en/dom/service/lounge/koj/",
+      "https://www.jal.co.jp/jp/en/dom/service/lounge/oka/sakura.html"
+    ],
+    "hash": "e15eedb3e8a916fd380eaaf366c2cbfcead078f42df84573825a217d0bea0f53"
+  },
+  "HC": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "日航國內館資格未明列HAC；HAC丘珠等九條區域線無日航官方指定館，不新增未證實館。",
+    "sources": [
+      "https://www.jal.co.jp/jp/ja/dom/service/lounge/member/index.html"
+    ],
+    "hash": "78363d0760e00a7f1454a2acab25d0f0192851f67d3eddad9a37d12147f61db0"
+  },
+  "JC": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "對照JAC現行15個航點與日航國內館表，補福岡、伊丹、那霸和松山共7館；另那霸Annex之JAC適用細則待查。",
+    "sources": [
+      "https://www.jal.co.jp/jp/ja/dom/service/lounge/member/index.html",
+      "https://www.jal.co.jp/jp/ja/dom/service/lounge/koj/",
+      "https://www.jac.co.jp/network/",
+      "https://www.jal.co.jp/jp/en/info/2020/dom/200420/",
+      "https://www.jal.co.jp/jp/en/dom/service/lounge/fuk/sakura.html",
+      "https://www.jal.co.jp/jp/en/dom/service/lounge/myj/",
+      "https://www.jal.co.jp/jp/en/dom/service/lounge/oka/sakura.html",
+      "https://www.jal.co.jp/jp/en/dom/service/lounge/itm/sakura.html",
+      "https://www.jal.co.jp/jp/en/dom/service/lounge/itm/diamond.html",
+      "https://www.jal.co.jp/jp/en/dom/service/lounge/fuk/diamond.html",
+      "https://www.jal.co.jp/jp/en/dom/service/lounge/oka/diamond.html"
+    ],
+    "hash": "f59591cd6d7558ddc7d0ba65837be95bf0671cc87397c807688fbbb1686201b6"
+  },
+  "PR.GES": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "菲航官網仍公告修繕至另行通知；無重開日。",
+    "sources": [
+      "https://www.philippineairlines.com/us/en/before-you-fly/at-the-airport/domestic-lounge.html"
+    ],
+    "hash": "3285d2f40f7339c34c218bd0c5cf2fd138fd5e6db5e13f6702107ca8ad0f9c90"
+  },
+  "OD.KUL": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "環亞Contact Pier國際T1目前24h且接受自購；非已確認為航空公司免費權益，原說明正確。",
+    "sources": [
+      "https://www.plazapremiumlounge.com/en-uk/find/asia/malaysia/kuala-lumpur/kuala-lumpur-international-airport"
+    ],
+    "hash": "54bb43d144bc07fab23976b2479edd4b70444dff9b5efa5b7f994a3cc35e1276"
+  },
+  "RF.CJJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "清州機場電話現列1899-2299，舊043-210-6521已改；未見指定免費館。",
+    "sources": [
+      "https://www.airport.co.kr/cheongju/cms/frCon/index.do?CONTENTS_NO=1&MENU_ID=270",
+      "https://www.toe.com.tw/products_detail/59"
+    ],
+    "hash": "fc23bf8ff2e39b0383081c5d9ab3114a392610ea6c2fef0e54e42a7fd620098a"
+  },
+  "RF.TPE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "機場搜尋快照原代理電話仍列，總代理證實；動態機場頁未能重取館別或正式免費資格，維持請洽航司。",
+    "sources": [
+      "https://web.taoyuan-airport.com/airlines",
+      "https://www.toe.com.tw/products_detail/59"
+    ],
+    "hash": "e9a822cc681cb85245c7a8c56304cce306e551efdc48b8c301038b40a2224e7c"
+  },
+  "GJ.HGH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "既有機場網址本輪無法開啟，航司未取得T3持卡/攜伴規則；旅客紀錄不足以確定免費資格，維持向航司確認。",
+    "sources": [
+      "https://www.hzairport.cn/ride/transfer.html"
+    ],
+    "hash": "a14dde42b4f118ae554133aee56ecc5bd9331be36febc25078c58a5cb3723e81"
+  },
+  "WN": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "12/9 最新公告：AUS/BNA 2027 年末，BWI/HNL 2028，DEN 2029；至少 11 館，未營運不列入館別。",
+    "sources": [
+      "https://newsroom.southwest.com/news-and-stories/news-release/southwest-icon-lounge-is-denver-bound-planned-as-the-largest-airline-lounge-in-t-MCGMSAXEFS7JFA5LQCG4GBNJ6WMY"
+    ],
+    "hash": "378c1da8e35cdd792761a3106a9e8516d680c42a792d836838b1757f5cab2009"
+  },
+  "AE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "華信自營國際線與華航共用華夏禮遇，桃園、高雄資料保留。華航機場頁另提 AE1858，尚須按華信當期實際航線查外站指定館，不套用所有 CI 館。",
+    "sources": [
+      "https://www.china-airlines.com/us/zh/prepare-for-the-fly/information/airport-and-vip-lounge",
+      "https://www.china-airlines.com/tw/zh/member/miles/redeem/airport-and-in-flight-services.html",
+      "https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits/gold.html",
+      "https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits/emerald",
+      "https://www.china-airlines.com/tw/zh/member/planning/introduction/membership-benefits/paragon"
+    ],
+    "hash": "7c905047460d4149161d8bf6cc20c31eed669524eaa3556f82e121cda7ccf55f"
+  },
+  "B7": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方確認 BR/B7 自營且自售國際線銀卡及以上權益，TPE 及 KHH 為指定館；其他地區 B7 實際國際航班對應館別仍待核實。",
+    "sources": [
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/silver-card/",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/lounges/taiwan-taoyuan-international-airport/the-club/",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/gold-card/",
+      "https://www.evaair.com/zh-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/diamond-card/",
+      "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/lounges/kaohsiung-international-airport/"
+    ],
+    "hash": "174941ae5976655293c78ae9c49368c98a302b9b779b34c6dfa51224c6cad032"
+  },
+  "4Z": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "12 月 V8 訂位手冊新增 Black 兼 Emerald；國內登機前 90 分，國際無時間限制，但會員 FAQ 另列起飛前 2 小時，保留差異。SLOW 確認 CPT/DUR 無國際館，不把它們列為 SLOW。",
+    "sources": [
+      "https://www.flyairlink.com/slow-lounge-access",
+      "https://www.slow.co.za/",
+      "https://www.flyairlink.com/sites/default/files/files/AirlinkReservationsPolicyV8DEC2026.pdf#page=14",
+      "https://www.flyairlink.com/skybucks/faq",
+      "https://www.slow.co.za/slow/access"
+    ],
+    "hash": "b78ba33821865de074c12f698037877ef6a049492a36d2fdb68dd7c90ca1772f"
+  },
+  "QL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "Alice Springs 官方仍 Gate 9，首次 QF 起飛前 1 小時至末班，1/2 年 Qantas Club 1 位同行；QantasLink 仍有其他地區自營航點，未逐一列齊全部適用澳航館。",
+    "sources": [
+      "https://www.qantas.com/en-tw/at-the-airport/lounges/qantas-club/access",
+      "https://www.qantas.com/en-tw/at-the-airport/lounges/locations/alice-springs-qantas-club",
+      "https://www.qantas.com/en-sg/at-the-airport/lounges/access"
+    ],
+    "hash": "56239e599cb0823fa66df4efafc200bad33cad599742487e6b9d947c668bcab4"
+  },
+  "KC": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方年報與簡報確認 ALA 與 NQZ 自營 Shanyraq；NQZ 2024/7 重開；鑽石 1 攜伴。NQZ 具體樓層與金卡同行未公開，不臆測。",
+    "sources": [
+      "https://ir.airastana.com/media/8df03f68c82898a/air-astana-fy2025-investor-presentation.pdf#page=32",
+      "https://ir.airastana.com/media/8dd129ceffea074/air-astana-presentation_eng_21-11.pdf#page=16",
+      "https://ir.airastana.com/en/about-us/company-news/air-astana-launches-new-diamond-card-status-for-nomad-club/"
+    ],
+    "hash": "38e4cb406aeebeec4f43e83989f8994f958540477a8bcdbc61accc5345b9c61a"
+  },
+  "WA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "KLM Cityhopper 依 KL 票價及實際承運，新增 AMS 非申根 52；其他區域航路外站依 KL 館別，仍待逐站核實。",
+    "sources": [
+      "https://www.klm.com/information/airport/worldwide-lounges",
+      "https://www.klm.com/information/airport/crown-lounges",
+      "https://www.skyteamlounges.com/lounge/ams-klm-crown-lounge-25-schengen",
+      "https://www.klm.com/information/travel-class-extra-options/business-class-seats",
+      "https://www.klm.com/information/ticket-services/partner-airlines/klm-cityhopper-partners",
+      "https://www.skyteamlounges.com/lounge/ams-klm-crown-lounge-52-international",
+      "https://www.schiphol.nl/en/services/schiphol-lounges/"
+    ],
+    "hash": "572ca46368c7923dd40a0cf818d9beb3ca444159229cd76c3c517521604d6521"
+  },
+  "FI": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "補 KEF 申根區、05–17 GMT、Silver/Gold 攜伴；2025/4/1 普通 Saga Premium 外站撤，Flex 仍按站，未取得外站全清單。",
+    "sources": [
+      "https://www.icelandair.com/support/lounge-access/",
+      "https://www.icelandair.com/support/airports/saga-lounge/",
+      "https://www.icelandair.com/support/pre-flight/connecting-at-keflavik/",
+      "https://pixels.icelandair.com/4fab1af0-003b-4530-878e-602c1a7e0492.pdf#page=1",
+      "https://www.icelandair.com/support/on-board/classes-of-service/"
+    ],
+    "hash": "3fd555556fc5fb12935e3b1547a92aacade02132f7f57a4cfa0379596a45d184"
+  },
+  "WB": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "KGL 菁英攜伴依官方總覽與 FAQ；個別錯置會籍頁內容衝突。肯亞航空各區頁 Pride/Simba 付費計時標準不同，移除單一不通用價格；保留合作資格。",
+    "sources": [
+      "https://www.rwandair.com/rw-en/information/prepare-to-fly/dream-lounge",
+      "https://www.rwandair.com/tw-en/loyalty-program/dream-miles",
+      "https://www.rwandair.com/ua-en/help-center/dreammiles/what-are-the-dreammiles-membership-tiers-and-their-benefits",
+      "https://www.kenya-airways.com/en-ae/experience/at-the-airport/lounge-services/",
+      "https://asante.kenya-airways.com/pages/lounge",
+      "https://www.kenya-airways.com/en/experience/at-the-airport/lounge-services/",
+      "https://www.kenya-airways.com/en-sl/experience/at-the-airport/lounge-services/"
+    ],
+    "hash": "cddde1e5820025b109d5ea955527af7216018c921eefdb6f65f7a125608c9093"
+  },
+  "MK": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "Air Mauritius 官方全球指定館 12 間（本土 1、外站 11）；新增 DEL、MAA、KUL、LGW、BOM、CDG、PER、GVA，核對 TNR、CPT、JNB；MAA/BOM 為邀請券，未將金卡直接套用。",
+    "sources": [
+      "https://www.airmauritius.com/en/before-you-fly/customise-your-journey/lounge%20access",
+      "https://www.airmauritius.com/en-gb/flying-with-us/airport-lounges/other-lounges",
+      "https://www.airmauritius.com/en/flying-with-us/airport-lounges/other-lounges",
+      "https://www.prioritypass.com/en-GB/lounges/south-africa/o-r-tambo-international/jnb3-shongololo-lounge"
+    ],
+    "hash": "3ceebddbbda25fe77871d76294a4bf6ea1e088de09b1ce63e7df8f46a7f39a8c"
+  },
+  "TN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增 LAX 星空聯盟、CDG Extime、NRT Sakura、修正 PPT 航班前三小時及 SYD 共掛判斷。SEA 仍需查現行實際航線與指定館；7–10 月 2027 成田季節停飛。",
+    "sources": [
+      "https://www.airtahitinui.com/en/lounge-pass",
+      "https://www.airtahitinui.com/en/airports-and-lounges",
+      "https://www.airtahitinui.com/en/tahiti-international-airport-ppt",
+      "https://uk.airtahitinui.com/sydney-international-airport-syd",
+      "https://us.airtahitinui.com/sites/default/files/medias/files/2026-02/DRX_SQC_CGV%20Lounge%20Pass_V1.6_EN_.pdf#page=1",
+      "https://www.airtahitinui.com/en/los-angeles-international-airport-lax",
+      "https://www.airtahitinui.com/en/paris-charles-de-gaulle-international-airport-cdg",
+      "https://ca.airtahitinui.com/en/narita-international-airport-nrt",
+      "https://www.airtahitinui.com/en/news/corporate/air-tahiti-nui-moves-its-japan-route-seasonal-service"
+    ],
+    "hash": "25cf1ac7956f9189639571445dbb5b38261d53ae17ea133be1ade91ce2c27dc3"
+  },
+  "SB": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "依全站館別與付費入口，新增 SIN Marhaba、CDG Prime Class、BKK Satellite 1 Miracle 商務及頭等（加購），SB500/501 轉機免費商務館，與 NOU 六館既有資料整合。",
+    "sources": [
+      "https://www.aircalin.com/en/lounges",
+      "https://www.aircalin.com/en/lounge-access?rd=1",
+      "https://us.aircalin.com/en/business-hibiscus-class",
+      "https://www.bne.com.au/passenger/shop-dine-explore/lounges/qantas-lounge",
+      "https://www.aircalin.com/en/airports/singapore",
+      "https://www.aircalin.com/en/airports/paris",
+      "https://www.aircalin.com/en/airports/bangkok"
+    ],
+    "hash": "a725e072f5f515d2576781787dd2b01b7f074c3afcfb87e6c0216861b7e69b47"
+  },
+  "EN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "新增 MXP、LIN、GVA、FLR；官方另列多座未公開確切名稱機場，GOA 整修、VRN 2026/3/1 重開、TRN 04:30–21。需逐一核對館名，不以機場常見館推定。",
+    "sources": [
+      "https://www.airdolomiti.eu/services/lounges",
+      "https://www.airdolomiti.eu/airports/milan-malpensa",
+      "https://www.airdolomiti.eu/airport/florence"
+    ],
+    "hash": "0ada9c70852f2334a2a060bbb356d1f96b642fd56a50be1a792de7f5180553ae"
+  },
+  "OU": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "ZAG Primeclass 2樓23門前、05–22、€45，機場官方確認。外站需逐一依 OU 合作館；目前公開名錄不全。",
+    "sources": [
+      "https://www.zagreb-airport.hr/en/passengers/at-the-airport/facilities-services/primeclass-business-lounge/110",
+      "https://www.zagreb-airport.hr/UserDocsImages/dokumenti/Terms%20of%20use%20-%20Prime%20Class%20Lounge.pdf#page=2",
+      "https://www.zagreb-airport.hr/en/passengers/at-the-airport/facilities-services/business-lounge/110"
+    ],
+    "hash": "1b823edc55e75b4f0d7dc80be7b6e65a447f82b3b5124cc87c4fe35041380950"
+  },
+  "RO": {
+    "state": "done",
+    "date": "2026-12-31",
+    "note": "OTP 機場最新確認三館 Dacia 3門、Satelit 9門、Vest 57門全天，依申根區及當班邀請；自費45.76歐/4小時，未擅自承諾全部館。",
+    "sources": [
+      "https://www.tarom.ro/en/access-business-lounge/",
+      "https://bucharestairports.ro/vip/servicii-protocol-henri-coanda/servicii-business-lounge/"
+    ],
+    "hash": "5b959d46e0c7bfaa1080be8fb61c4cd498ff3b22e4696ac80d3d7e7f83dcd636"
+  },
+  "UX": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "MAD T1 Cibeles、T2 Puerta de Alcalá 依航廈及邀請；商務及會籍條件三小時。官方國內與國際清單多站但館名未全部可讀，後續補。",
+    "sources": [
+      "https://www.aireuropa.com/es/en/aea/aexperience/vip-lounges.html",
+      "https://www.aireuropa.com/es/en/aea/aexperience/salas-vip.html",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/cibeles",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/puerta-de-alcala",
+      "https://www.aireuropa.com/es/en/aea/press-releases/mobility-madrid-airport.html"
+    ],
+    "hash": "c518f6960670a2a34e8b21121ede0c34101dd35c640de9151604810d3d8cbcfc"
+  },
+  "DE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方 DE 自營商務指定館已大幅補齊（FRA 五區、德國/歐洲/非洲/亞洲/美洲），仍有部分美洲與中國站無具體館名，待後續查明；不將付費 Holiday Extras 當免費。",
+    "sources": [
+      "https://www.condor.com/en-de/flights-from-frankfurt-main",
+      "https://www.condor.com/en-gb/information-services/flight-extras/airport-lounge/",
+      "https://www.condor.com/en-us/information-services/flight-extras/airport-lounge/"
+    ],
+    "hash": "4c00a40024562cf052102e9939fd6e110d7605840d108bdd1eeaf4af566fd676"
+  },
+  "WS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方加拿大、墨西哥、歐洲、亞洲、加勒比名單增29館，訂票升等/同伴與券限制區分；DUB Gold 官方表與描述矛盾，保守提示；美國 Delta Sky Club 具體站點仍未逐館查核。",
+    "sources": [
+      "https://www.westjet.com/en-gb/airport/lounges/elevation-lounge-access?searchPage=s-searchPage",
+      "https://www.westjet.com/en-gb/rewards/tiers/gold",
+      "https://www.westjet.com/en-gb/rewards/tiers/platinum",
+      "https://www.prioritypass.com/en-GB/lounges/canada/calgary-international/yyc6-elevation-lounge",
+      "https://www.westjet.com/en-ca/airport/lounges",
+      "https://www.westjet.com/en-gb/airport/lounges"
+    ],
+    "hash": "f9c8907fedc5d6a0bc0b19f982d67fbf065b21a90dfb64e09126588c18997148"
+  },
+  "QH": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "國內既有加購券依官網，增 HAN/SGN 國際指定館；其餘國際航站逐一核實當期營運，避免歷史靜態頁誤列。",
+    "sources": [
+      "https://www.bambooairways.com/vn/vi/book/additional-services/business-lounge",
+      "https://www.bambooairways.com/vn/vi/travel-info/airports-and-network/business-lounge",
+      "https://www.bambooairways.com/vn/vi/bamboo-club/discover-bamboo-club/introduction/terms-and-conditions",
+      "https://www.bambooairways.com/tw/vi/travel-info/airports-and-network/airports-info"
+    ],
+    "hash": "2bb28a4b57b5e20e5f5209dd0cca0d54cadc38e23f6740c859702fe210ca7258"
+  },
+  "9C": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方付費產品現列30多城市、空港易行簡訊、起飛當天使用且不可單退；未公布所有館名，不能把機場常見館推為承約館。",
+    "sources": [
+      "https://flights.ch.com/increase/viproom",
+      "https://flights.ch.com/order/individual-order"
+    ],
+    "hash": "3bf340c80692ecffb6e9f8f40db6bc20ba0e0f1867f6285f60f27283b70745f7"
+  },
+  "HO": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "HND 航空合作名單確認吉祥在列，航空券與 PP 時段不同；其餘機場指定館完整清單仍未取得。",
+    "sources": [
+      "https://tokyo-haneda.com/zh-CHT/service/facilities/lounge.html",
+      "https://tokyo-haneda.com/site_resource/service/pdf/lounge_available_airlines_companies_tiat_lounge.pdf#page=1"
+    ],
+    "hash": "d9778fbe8353d831489432455e47989812fa5aafbacacf3c3baecdf97f677f07"
+  },
+  "SC": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "HND 官方名單確認山航在列，航空券入場；其餘航站合作館仍待逐一取得。",
+    "sources": [
+      "https://tokyo-haneda.com/zh-CHT/service/facilities/lounge.html",
+      "https://tokyo-haneda.com/site_resource/service/pdf/lounge_available_airlines_companies_tiat_lounge.pdf#page=1"
+    ],
+    "hash": "d9778fbe8353d831489432455e47989812fa5aafbacacf3c3baecdf97f677f07"
+  },
+  "ME": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "MEA 地勤官網核實 Cedar Lounge；天合 Elite Plus 同班攜伴及出發前限制；MEA 官網逐站清單無法取得，不據第三方推定外站。",
+    "sources": [
+      "https://enews.vietnamairlines.com/2025/03/changes-to-skyteam-lounge-access-policy/",
+      "https://www.meag.com.lb/cedar-lounge"
+    ],
+    "hash": "133f95576f91f0304d8b7114b8003375688dbd75e7fb34bff6bcf2ca58d46226"
+  },
+  "VA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "Beyond 確認 SYD/MEL/BNE 邀請制；PER 2027年初重開未列當前，BNE 國內館2027年中翻修、Priority Entry不恢復。國際伙伴館尚待完整核實。",
+    "sources": [
+      "https://www.virginaustralia.com/jp/en/travel-info/at-the-airport/lounge/",
+      "https://www.virginaustralia.com/jp/en/travel-info/at-the-airport/lounge/domestic/brisbane/",
+      "https://www.virginaustralia.com/au/en/newsroom/2026/11/virgin-australia-announces-major-investment-in-lounge-network-with-invitation-only-beyond-lounge-to-reopen-in-perth/",
+      "https://www.virginaustralia.com/jp/en/travel-info/at-the-airport/lounge/domestic/perth/",
+      "https://www.virginaustralia.com/au/en/newsroom/2022/4/virgin-australia-opens-secret-invitation-only-beyond-lounges/"
+    ],
+    "hash": "ff788c19a17313c4512c9b69d580d8577ba3e76b90127444d416d2d66f5c1525"
+  },
+  "WY": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "MCT Business Studio 限對應票，BKK 自營；MCT/SLL Primeclass 為WY購票旅客自費3小時，不等同商務免費。全球外站合作館尚待逐站確認。",
+    "sources": [
+      "https://services.omanair.com/om/en/lounges",
+      "https://sindbad.omanair.com/terms-and-conditions",
+      "https://sindbad.omanair.com/benefits",
+      "https://www.oneworld.com/airport-lounges",
+      "https://services.omanair.com/om/en/faqs-general-questions",
+      "https://services.omanair.com/au/en/lounges-bangkok",
+      "https://services.omanair.com/om/en/prime-class-lounge"
+    ],
+    "hash": "d91d0c2975b1f7b1ff480298eabfc31b91742b9f5e96f30f21ad959743513fbe"
+  },
+  "CM": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "六間自營皆與官網名錄相符；SDQ 官網門號130與機場北指廊B4不一致，保留提醒與05:30–18:00；單次通行券僅PTY、BOG、GUA。外站合作館另查。",
+    "sources": [
+      "https://www.copaair.com/es-br//descubre-copa-airlines/experiencia-en-aeropuerto/copa-club/",
+      "https://help.copaair.com/hc/en-us/articles/360051948433-How-can-I-access-the-Copa-Club-with-Priority-Pass-or-a-Single-Visit-Pass",
+      "https://www.copaair.com/assets/Launching-of-Copa-Club-Digital-Passes-through-the-Mobile-App.pdf/#page=1",
+      "https://www.copaair.com/en-gs/news/copa-club-at-t2/",
+      "https://aeropuertolasamericas.com/servicios-premium/salas-vip/",
+      "https://www.prioritypass.com/en-GB/lounges/dominican-republic/las-americas-international/sdq4-copa-club"
+    ],
+    "hash": "c07fa392120c11ea21000999f07c381357f83866424a656effc53fc8fcce815a"
+  },
+  "MS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "埃及航空官網CAI 六館開放及位置與現有資料一致；NRT ANA 已列，其他全球合作館需取得國際名錄。",
+    "sources": [
+      "https://www.egyptair.com/en/fly/lounges/Pages/default.aspx",
+      "https://cad.www.ana.co.jp/en/es/travel-information/lounges/narita/",
+      "https://www.narita-airport.jp/en/flight/airline-search/msr/"
+    ],
+    "hash": "15a1482680634d3836b993bf07cce3178718cf84c55f9dfcd57c7e45b7ae6513"
+  },
+  "CI": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "法蘭克福 T3 J 區 4 樓天合館補入，機場 07–20 時段與航空公告相符；歐洲其他站頁僅報到資訊，未取得具體館名。",
+    "sources": [
+      "https://www.china-airlines.com/us/zh/prepare-for-the-fly/information/airport-and-vip-lounge",
+      "https://www.china-airlines.com/us/zh/prepare-for-the-fly/information/airport-and-vip-lounge.html",
+      "https://www.china-airlines.com/us/en/about-china-airlines/media/news/20260916.html",
+      "https://www.frankfurt-airport.com/en/locations/s/skyteam-gln/skyteam-gln-lounge.html"
+    ],
+    "hash": "315bc38be0c3aab5075485c4616e50b2605c79df77dbc55b7e0f8592a9e5099b"
+  },
+  "JX": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "高雄官方機場頁、神戶站與 7.0 手冊再核；台中舊條款與 1/1 生效新制不同，需於 1/1 後核實當日實際營運及各外站。",
+    "sources": [
+      "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=15",
+      "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=16",
+      "https://www.starlux-airlines.com/zh-TW/check-in-fly/travel-information/airport-and-transportation/taiwan/kaohsiung",
+      "https://latestnews.starlux-airlines.com/zh-TW/about-us/travel-advisories/advisories/latest-news/from-kaohsiung-to-kobe-okinawa",
+      "https://www.starlux-airlines.com/en-NZ/check-in-fly/travel-information/airport-and-transportation/northeast-asia/japan/Kobe"
+    ],
+    "hash": "70f887b75d9d0bacca7eea8fc269dae531b76f2caf85322ea828188b6655c812"
+  },
+  "VN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "核對越航官方權益表，外站百萬哩會員僅1位，國內3位；官網各地館名須單站選取，其他外站仍不完整。",
+    "sources": [
+      "https://www.vietnamairlines.com/gb/en/travel-information/airports-transit/lotus-lounge",
+      "https://enews.vietnamairlines.com/2026/02/lotus-lounge-a-new-space-an-elevated-experience-at-noi-bai-t2-terminal/",
+      "https://enews.vietnamairlines.com/2025/05/lotus-lounge-terminal-t3-tan-son-nhat-airport/"
+    ],
+    "hash": "d2aed08b70ef9f81c984776a2d03ee97615e071d1c3831eea7bedf2eddf92066"
+  },
+  "GA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "CGK DPS 自營國內國際均有館，新增 CGK 頭等館、白金時段及可自費方案；Gold Privilege 語系套餐變動及外站館別仍需確認。",
+    "sources": [
+      "https://www.garuda-indonesia.com/static/en/garudamiles/tentang-garudamiles/garudamiles-regular.html?lang=en&loc=id&v=e328636b-b87f-4023-a1a5-69f7e7cfd763",
+      "https://www.garuda-indonesia.com/static/ja/garuda-indonesia-experience/on-ground/premium-service/lounge/index.html?lang=ja&loc=jp&v=5fa27e6b-cbcf-48eb-a427-1a8bae6033e7",
+      "https://www.garuda-indonesia.com/static/en/contact/faq.html?lang=en&loc=id&v=b1d21050-54dd-42fc-af31-dc14df96c7f4",
+      "https://www.garuda-indonesia.com/static/en/garuda-indonesia-experience/first-class/lounge/index.html?lang=en&loc=garuda&v=7a6c22a1-b31a-47a1-abc6-f88bf9a19bfe"
+    ],
+    "hash": "18aaa4af94065944b6b6fab730b19708c340cdf15b8fc699e0708b325106dcba"
+  },
+  "UL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "CMB Serendib 與新補 Serenediva 短程商務館分流；未取得完整外站指定館名清單。",
+    "sources": [
+      "https://www.srilankan.com/en_uk/flying-with-us/serendib-lounge",
+      "https://www.srilankan.com/EN_UK/flying-with-us/business-class"
+    ],
+    "hash": "eda8dbbd3a76813835a3b278928dea098076286fb627ee063737334faecb21f0"
+  },
+  "DL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "BOS法荷商務不入D1、1/19 Basic排除、LAX第二D1一期確認，ATL B18/E15整修中仍營運；外站與各美國站仍未完整逐館。",
+    "sources": [
+      "https://www.delta.com/us/en/delta-sky-club/locations",
+      "https://www.delta.com/us/en/delta-sky-club/access",
+      "https://www.delta.com/us/en/delta-sky-club/delta-one-lounge",
+      "https://www.delta.com/us/en/delta-sky-club/locations?airportCode=SEA",
+      "https://news.delta.com/delta-deepens-investment-lax-phase-1-second-delta-one-lounge-now-open",
+      "https://www.delta.com/us/en/delta-sky-club/locations?airportCode=HNL",
+      "https://www.delta.com/us/en/delta-sky-club/locations?airportCode=MSP"
+    ],
+    "hash": "811d0dbf4a97750ade041ccafe5af1c8e07c27849dcee883bd6fc88b145c4784"
+  },
+  "AA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "單日券$79/7900哩、非所有合作館可用，MIA新館計畫未確認啟用；外站及其他美國館待核。",
+    "sources": [
+      "https://www.aa.com/web/i18n/travel-info/clubs/admirals-club-locations.html",
+      "https://www.aa.com/web/i18n/travel-info/clubs/admirals-club-access.html",
+      "https://www.aa.com/pubcontent/en_US/travel-info/clubs/admirals-club-terms-and-conditions.html",
+      "https://news.aa.com/news/news-details/2026/Serve-sip-relax-American-aces-the-lounge-experience-in-Miami-MKG-LNGE-03/default.aspx",
+      "https://news.aa.com/news/news-details/2026/American-Airlines-warms-up-winter-travel-with-new-lounge-menus-MKG-LNGE-12/default.aspx"
+    ],
+    "hash": "992a5e3cb0e5e12cd6f66130c9a2d09acf9f219782573f0dea910f9aa79e765b"
+  },
+  "NZ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "紐航合作清單與現存館核對：LHR原Club Aspire現My Lounge（Lounge D），非No1；IAH兩館時段、SFO餐券、NRT/TPE配對、AKL整修分期確認。Hobart閉館至2027/5，區域國內館仍需逐館。",
+    "sources": [
+      "https://www.airnewzealand.com/koru/tier-benefits/koru-lounges/partner-lounges",
+      "https://flywith.virginatlantic.com/gb/en/upper-class-cabin-and-seats/clubhouse-airport-lounge/london-heathrow-clubhouse/aspire-lounge.html",
+      "https://www.aspirelounges.com/airport-lounges/london-heathrow-airport-my-lounge-terminal-3/",
+      "https://www.airnewzealand.com/koru/tier-benefits/koru-lounges/international-lounges",
+      "https://www.airnewzealand.com/en-nz/koru/tier-benefits/koru-lounges/international-lounges/auckland-upgrade",
+      "https://www.airnewzealand.com/auckland-international-lounge-upgrade"
+    ],
+    "hash": "89861f499c9bc83325f30e06dfe1f2ea352db5ad2ed72a0544f17d89e0a82f0c"
+  },
+  "EK": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "全球官方免費館補18站；曼徹斯特T2 9/24開館、杜拜B臨時頭等11/18，C仍關閉；付費排除、香港曼谷條款矛盾不混用，各外站確切位置仍需補核。",
+    "sources": [
+      "https://www.emirates.com/us/english/experience/our-lounges/paid-lounge-access/",
+      "https://www.emirates.com/media-centre/emirates-unveils-spectacular-new-first-class-lounge-in-dubai-offering-first-glimpse-of-aed-400-million-transformation/",
+      "https://www.emirates.com/media-centre/emirates-reveals-full-details-of-new-10-million-manchester-airport-lounge/"
+    ],
+    "hash": "ea355ffe3ac9bea456246153b8ed65edd44dc33055cd15a7abaf31bb4de436c2"
+  },
+  "QR": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "巴黎與DOH兩抵達館補入，6小時加購及會籍限制。阿文外站目錄含舊TXL及其他舊館，不能直接整批納入，其他外站需逐站確認。",
+    "sources": [
+      "https://www.qatarairways.com/press-releases/en-WW/223015-qatar-airways-paris-premium-lounge-re-opens/",
+      "https://www.qatarairways.com/en-gb/lounges/paris-premium-lounge.html",
+      "https://www.qatarairways.com/en/legal/ancillary.html",
+      "https://www.qatarairways.com/en/lounges/first-and-business-class-arrival-lounges.html"
+    ],
+    "hash": "2f0fea571578e820ae89dff829e093c294274d59ef55fd3da3ddcdd81ef58b40"
+  },
+  "EY": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "JFK正式合作館名及兩美國站時段、AUH 24h、頂級 Emerald。美國預清關館FAQ暫停但目錄營業時間仍在，保守未列開放；其餘合作館尚待逐站。",
+    "sources": [
+      "https://www.etihad.com/en-ae/plan/fly-with-etihad/lounges",
+      "https://www.etihad.com/en-ae/help/faq/manage",
+      "https://www.etihad.com/en-gb/plan/fly-with-etihad/lounges",
+      "https://www.etihad.com/en-sa/help/faq/manage",
+      "https://www.etihad.com/en-ae/help/faq/plan-your-trip",
+      "https://www.etihad.com/en-us/etihadguest/tiers-and-benefits",
+      "https://www.etihad.com/en/help/faq/plan-your-trip"
+    ],
+    "hash": "e30da85fddb2b7dc8eb4343a25d5c9d0f78345f19b6e87d6c6b4974bc8ca4eb7"
+  },
+  "SA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方九館地點、時間、會籍與澳洲Velocity抵達權益、當地銀行卡另核；部分外站合作未確認。",
+    "sources": [
+      "https://www.flysaa.com/manage-fly/before-flying/at-the-airport/lounges",
+      "https://www.flysaa.com/en/manage-fly/before-flying/at-the-airport/lounges"
+    ],
+    "hash": "de1f547b0d8f8508327c0a0f2eca1f065fdc7be9c2c8cdbe191d5d4866e9c16c"
+  },
+  "RJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "安曼商務6小時、其他3小時、Silver 1500哩，BA 1/4 Sapphire特例；其他合作站點尚待核對。",
+    "sources": [
+      "https://www.rj.com/en/fly-rj/crown-class/crown-lounge",
+      "https://www.prioritypass.com/en-GB/lounges/jordan/queen-alia-international/amm1-crown-lounge",
+      "https://www.rj.com/en/royal-club/welcome-to-royal-club/oneworld-benefits",
+      "https://www.rj.com/en/plan-and-book/rj-a-la-carte"
+    ],
+    "hash": "57e5355684b6e9cb131e908a252f93bac7a5b8d1837fb3b0b03eb5cacc7c8b95"
+  },
+  "AT": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "兩份官方合作館清單補36處，LOS改Zéphyr，AMS/LGW/AGA保留差異，FEZ及YUL館名矛盾暫不增加。個別門位與開放時段待核。",
+    "sources": [
+      "https://www.royalairmaroc.com/lr-en/access-to-lounge-areas",
+      "https://www.royalairmaroc.com/us-en/partners-lounge",
+      "https://www.royalairmaroc.com/int-en/access-to-lounge-areas",
+      "https://www.royalairmaroc.com/ca-en/royal-air-maroc-lounges",
+      "https://www.royalairmaroc.com/ma-en/royal-air-maroc-lounges"
+    ],
+    "hash": "d20fe2df635657df8475af7aa9dc6db74bd6e2b2eb2516c51ffa1c191ef5cbcd"
+  },
+  "SV": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "JED機場館與RUH機場官方館確認，其他沙國國內外館別尚缺正式航空來源。",
+    "sources": [
+      "https://www.kaia.sa/en/Airport-Services/Lounges/Saudia-AlFursan-Lounge",
+      "https://www.kkia.sa/en/services/al-fursan-lounge"
+    ],
+    "hash": "b2d4c72d70f30ab76b76ebafc8afef5c544d985ea2eb4947178a0e9624bed166"
+  },
+  "MF": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "自營廈門、福州、天津、泉州及杭州逐館位置時段基本吻合。長沙白鷺旅客服務中心在航空園區，未當作出發貴賓室；其他合作外站待核。",
+    "sources": [
+      "https://www.xiamenair.com/zh-ph/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-ph%2Fcontents%2F7931.json"
+    ],
+    "hash": "3baf2a10722252ca495a9cfc857dd9e9010369a6cea7da6a5d433f241fee13ce"
+  },
+  "HU": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "國內海航5個自營/冠名站目錄與現有館基本一致；其餘國內及外站新時段仍需逐一比較。",
+    "sources": [
+      "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=OEC&LANGUAGE=CN&PAGE=VLIC&SITE=CBHZCBHZ",
+      "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=INT&LANGUAGE=CN&PAGE=VLIC&SITE=CBHZCBHZ",
+      "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=INT&LANGUAGE=CN&PAGE=HALO&SITE=CBHZCBHZ"
+    ],
+    "hash": "55c332ff811b0e1e4976c527989bfc081c95cee117e494d5b01d0e35a9a93617"
+  },
+  "CZ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "現行預售補杭州兩館、URC北航站木棉閣國內國際、西安T3；舊URC T3不照搬，其他城市及AA合作仍需再查。",
+    "sources": [
+      "https://www.csair.com/cn/tourguide/booking/orders/product/jglvxx/",
+      "https://extint.csair.com/content/payLounge/index.html?country=tw&lang=zh",
+      "https://skypearl.csair.com/en/about/youxiang.html",
+      "https://www.csair.com/cn/tourguide/airport_service/priority_pass/domestic/1hh1pf0mgp26i.shtml",
+      "https://www.csair.com/cn/tourguide/booking/orders/product/jglvxx/index.shtml"
+    ],
+    "hash": "e17fae650df81a92897e262d1d5dc6d5716a82cd4e7a46aa730b3bc11fe07db1"
+  },
+  "MU": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "上海浦東補三個付費可預購館並辨識35內過夜休息，虹橋V21S艙等限制；大興不同語系V/P名稱與暫停標記矛盾，僅補V2/P11；其他外站待核。",
+    "sources": [
+      "https://easternmiles.ceair.com/member/huiyuanshouce/app/zlxz/vipRight2.html",
+      "https://selfservice.ceair.com/static/viproom/pc/dest/vipreserve.html",
+      "https://global.ceair.com/global/static/Announcement/TravelTips/AirportInformation/airportinfo/B_Ariport/",
+      "https://globalgt.ceair.com/global/static/Announcement/TravelTips/AirportInformation/airportinfo/B_Ariport/"
+    ],
+    "hash": "58284f23652ce981aee2000b7354bc983435b83822d7b7f2145ee58600fd3a55"
+  },
+  "FM": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "同一東航會員制度，核實V21S不憑卡入場、PVG35過夜服務同一館。實際FM外站指定館仍未完整獲得。",
+    "sources": [
+      "https://easternmiles.ceair.com/member/huiyuanshouce/app/zlxz/vipRight2.html",
+      "https://selfservice.ceair.com/static/viproom/pc/dest/vipreserve.html"
+    ],
+    "hash": "70f28926e8650e78be64d9bc446d609e43f44d3922e37e3835ad7dddb93ec51b"
+  },
+  "9G": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方價格表新增8國內站與NRT國際館，12現存國際館補價格；越南國內兒童條款各異，其餘現場館位置時段待核。",
+    "sources": [
+      "https://www.sunphuquocairways.com/gl/en/ticket-info/booking-information/fare-rules/taiwan-vietnam",
+      "https://www.sunphuquocairways.com/gl/en/ticket-info/additional-services/business-lounge"
+    ],
+    "hash": "881993a09d4f06871f70100e52e3584ebc17fa158e68ac0c84d927dfd5a84c84"
+  },
+  "BT": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "里加05–23、同日自營商務/VIP最長3小時；AAL/AGA/ALC吻合，AMS暫不供館、AYT無館，完整互動表仍需取得。",
+    "sources": [
+      "https://www.airbaltic.com/en/extra-services/business-lounge",
+      "https://www.airbaltic.com/en/check-in-information/transferring-at-riga-airport"
+    ],
+    "hash": "171907816eaf94558e759906b7d6187a7c21275317a9cecdf81e02179583179a"
+  },
+  "KE": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "自營館預約條件與Morning Calm Select高階館資格補充；國內線不套用國際線Elite Plus，仁川及海外時段仍待逐館重核。",
+    "sources": [
+      "https://www.koreanair.com/contents/plan-your-travel/at-the-airport/lounge?hl=en"
+    ],
+    "hash": "a8d59703b8ea238ceb81f32a9de35a32913b3fa68d833cb68cbb21fcc79f126f"
+  },
+  "3U": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方機場服務表補重慶T3A自營國內館及時段；其他機場及會員分流仍有缺漏。",
+    "sources": [
+      "https://www.sichuanair.com/travel-preparation/check-in-information.html"
+    ],
+    "hash": "17fbb57886fac77f20e1aa7d615afe0787f5f4886997d871febe3329d8f2c0ee"
+  },
+  "QF": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "澳航目錄補亞洲及北美、歐洲中東指定館，羽田日航頭等及Sakura、馬尼拉First Meridian、仁川oneworld；其他合約館逐館時段及不同卡級條件仍需核對。",
+    "sources": [
+      "https://www.qantas.com/en-au/at-the-airport/lounges/locations",
+      "https://www.qantas.com/en-au/at-the-airport/lounges/locations/manila-partner",
+      "https://www.qantas.com/en-au/at-the-airport/lounges/locations/seoul-partner",
+      "https://www.qantas.com/en-au/at-the-airport/lounges/locations/tokyo-haneda-partner",
+      "https://www.qantas.com/en-au/at-the-airport/lounges/locations/tokyo-haneda-first-partner"
+    ],
+    "hash": "e63a5a4b468fcc85cddc768c802067a74f11e178dcca30c4cd3597340e83df42"
+  },
+  "AS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官網7自營館，SEA C跨年兩日休館、ANC恢復正常；新增三站United Club；Lounge+完整AA及Qantas付費會員館別仍待逐館確認。",
+    "sources": [
+      "https://www.alaskaair.com/en-gb/content/airport-lounge/location-and-hours",
+      "https://www.alaskaair.com/content/airport-lounge/policies-and-rules",
+      "https://www.alaskaair.com/en-au/content/airport-lounge/location-and-hours"
+    ],
+    "hash": "0ecc584163fc8d489d29e80e81dd2c02ce3f3c00ff8955a63d6c49736674b04c"
+  },
+  "HA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方機場頁證實夏威夷三島Premier Club、茂宜兩館；寰宇一家明確排除Premier Clubs；新Atmos各島條款及HNL、付費方案須補。",
+    "sources": [
+      "https://www.alaskaair.com/en-gb/content/airport-lounge/location-and-hours",
+      "https://www.alaskaair.com/content/airport-lounge/policies-and-rules",
+      "https://www.hawaiianairlines.com/content/airports/hawaii/kauai/lihue-international",
+      "https://www.oneworld.com/airport-lounge-results?location=LAX",
+      "https://www.hawaiianairlines.com/content/airports/hawaii/hilo/hilo-international-airport",
+      "https://www.hawaiianairlines.com/content/airports/hawaii/kona/kona-international",
+      "https://news.alaskaair.com/guest-experience/hawaiian-airlines-opens-second-premier-club-at-maui-s-kahului-airport/"
+    ],
+    "hash": "7ed7b80aa8422e4eb3f74854e03872200921709259a110871069d6365c2cdc58"
+  },
+  "FJ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "寰宇一家官方證實斐濟及Fiji Link資格，已補來源；無法取得斐濟現行全球指定合作館及Tabua付費會員最新清單。",
+    "sources": [
+      "https://www.oneworld.com/members/fiji-airways",
+      "https://www.oneworld.com/airport-lounges"
+    ],
+    "hash": "eb720028ed5e5eb42a64cda77a22764792398a4d662ff145cee4fd0059f6f3ba"
+  },
+  "AV": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "客服官方條款國際商務票、Diamond、Gold、Silver入場與兒童限制，與新Business Americas國內與Magno宣傳未完全對齊；國內商務票標示不推定，逐站支付條款需核。",
+    "sources": [
+      "https://www.avianca.com/en/avianca-experience/at-the-airport/vip-lounges",
+      "https://ayuda.avianca.com/hc/en-us/articles/37716644900635-How-to-access-avianca-VIP-Lounges-when-flying-in-Business-Class-or-holding-a-Lifemiles-Elite-status",
+      "https://www.avianca.com/es/experiencia-avianca/en-el-aeropuerto/salas-vip",
+      "https://ayuda.avianca.com/hc/es/articles/37716298495515--Cu%C3%A1les-son-los-precios-de-entrada-a-las-Salas-VIP-Avianca"
+    ],
+    "hash": "ea9f1b898f4a4f56ca47598451b95657b21cc35b00c85d51e74809e6b8f61957"
+  },
+  "AM": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "12/9投資人資料第72頁確認9月起國內Premier及純國內Platino/Titanio不含；MEX兩館重新開放及MTY/GDL/MID館補，全站各信用卡及所在區域未逐一明示。",
+    "sources": [
+      "https://www.aeromexico.com/en-us/flying-with-us/salones-premier-airport-lounges",
+      "https://beta.aeromexico.com/es-mx/noticias-am/reapertura-salones-premier",
+      "https://www.vuela.aeromexico.com/branded-fares/premier-one/",
+      "https://ir.aeromexico.com/static-files/ec236634-a1ec-4e26-8c48-8f055e7145a9#page=74",
+      "https://www.aeromexico.com/es-es/vuela-con-nosotros/salones-premier",
+      "https://www.aeromexico.com/en-us/flying-with-us/on-board-experience/clase-premier-business-class"
+    ],
+    "hash": "76d8acde34d9268d86ec19c9f1ca78ae872b33dac4d7cef51d0b9c1d6ea97211"
+  },
+  "AF": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "補CDG 2EK/2F時段、La Première 2026新館、TLS指定館；Orly歷史頁與2026航線是否仍使用及其他外站未全確認。",
+    "sources": [
+      "https://armenia.airfrance.com/information/prepare/salons",
+      "https://corporate.airfrance.com/en/press-releases/air-france-unveils-its-redesigned-la-premiere-lounge-paris-charles-de-gaulle",
+      "https://lounge.airfrance.com/client/loungek/home",
+      "https://lounge.airfrance.com/client/loungef/home",
+      "https://armenia.airfrance.com/information/prepare/salons/tls"
+    ],
+    "hash": "67e8a75dc9659ea5733e6522f3fab0fdd3890fa280e27f8c9bf019dbba3189f1"
+  },
+  "KL": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方四座自營Crown Lounge與相關入場辦法一致，AMS購券及轉機條件補；全球合約館無逐站完整公開表。",
+    "sources": [
+      "https://www.klm.com/information/airport/worldwide-lounges",
+      "https://news.klm.com/klm-crown-lounges-now-open-at-toronto-and-houston-airports/",
+      "https://www.klm.com/information/airport/crown-lounges"
+    ],
+    "hash": "eee704e0d28ef259dff727ae50de9e4aa767673c55a9df10cbfe57027129ccd9"
+  },
+  "BA": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "LGW兩館、LHR T3兩館及T3/T5抵達館、MIA/DXB新館；未逐站核對全部30餘自營館和合作館。",
+    "sources": [
+      "https://www.britishairways.com/content/the-british-airways-club/about-the-club/tiers-and-benefits/lounge-access",
+      "https://www.britishairways.com/content/en/qa/information/airport-information/london-gatwick",
+      "https://www.britishairways.com/content/information/airport-information/london-heathrow-airport/heathrow-t3",
+      "https://www.britishairways.com/content/information/lounges/arrivals",
+      "https://mediacentre.britishairways.com/pressrelease/details/23994"
+    ],
+    "hash": "20a32b20f2e29b623d4f970eefe9bade091def4ca9889e1978fc3206a7460d45"
+  },
+  "OS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "VIE申根／非申根及D館、G區施工入口、官方購券價格與家屬規則；其他國際站查詢表為動態且未全部展開。",
+    "sources": [
+      "https://www.austrian.com/at/en/international-lounges",
+      "https://www.austrian.com/us/en/lounges-vienna-airport",
+      "https://www.austrian.com/ge/en/lounges-vienna-airport"
+    ],
+    "hash": "916499b4c4323fc5fc1df3273251ac72b8b3b066391c1bf224a5f7a14a90d905"
+  },
+  "AY": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "HEL及全球合作館正式同班與兒童、NY／DOH限1人與單艙等例外；全球逐站動態下拉未全面展開。",
+    "sources": [
+      "https://www.finnair.com/hk-en/smooth-travelling-at-helsinki-airport/lounges-around-the-world",
+      "https://www.finnair.com/us-en/smooth-travelling-at-helsinki-airport/lounges-around-the-world",
+      "https://www.finnair.com/en/smooth-travelling-at-helsinki-airport/finnair-lounges-at-helsinki-airport"
+    ],
+    "hash": "f3fec40cbeaaffcf9bc293926379b9b0edb25c4cf44ffb05fd724b3d75a2dc67"
+  },
+  "VS": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方世界指定館與SFO/IAD Clubhouse補18列，自營及合約館按自身規則；Orlando第二館及其餘加勒比館名稱、其他天合會員未全部核實。",
+    "sources": [
+      "https://www.virginatlantic.com/en-US/experience/upper-class/clubhouse-airport-lounges",
+      "https://www.virginatlantic.com/en-us/experience/upper-class/clubhouse-airport-lounges",
+      "https://www.virginatlantic.com/experience/upper-class/clubhouse-airport-lounges/san-francisco-clubhouse",
+      "https://www.virginatlantic.com/en-us/experience/upper-class/clubhouse-airport-lounges/washington-dc-clubhouse"
+    ],
+    "hash": "4ae24d2bef73cffcbd9c31f42ed97f276d2ac6c7e036795552b3b0691117850d"
+  },
+  "TP": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方加購名單補20家，LIS 5/6樓，FLN TP110限週一三；BJL官網購券名與既有Excel不同，國際站免費會員和購券分開待查。",
+    "sources": [
+      "https://www.flytap.com/en-pt/manage-booking/extras/lounges"
+    ],
+    "hash": "083b3a5b7b088ff1f3c937c812f35b2a62625bf9c98973bb6b1b2524327939c1"
+  },
+  "SK": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方SAS全球清單補86列；MXP Elite Plus暫停、BRU翻修且品牌方不接受SAS，不列；TPE新航館過時，合作資格與部分航空舊站資料仍需對讀。",
+    "sources": [
+      "https://www.flysas.com/en/travel-info/at-the-airport/lounges",
+      "https://www.flysas.com/se-en/travel-info/at-the-airport/lounges"
+    ],
+    "hash": "957ad40cd1d15e7e9d634ab74f281f1c6f142d714aa82f8f273a44ace590bf0c"
+  },
+  "AZ": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "ITA自營LIN/CTA及PALERMO、ORY替代館，短程Classic排除；LIN不同地區開門5或6時，IAD及其餘合作館仍需核。",
+    "sources": [
+      "https://www.ita-airways.com/gb/en/book-and-prepare/travel-information/at-the-airport/lounges",
+      "https://www.ita-airways.com/it/en/book-and-prepare/travel-information/at-the-airport/lounges",
+      "https://www.ita-airways.com/it/en/book-and-prepare/travel-information/at-the-airport/lounges/lounges-admission",
+      "https://www.ita-airways.com/it/en/book-and-prepare/travel-information/at-the-airport/lounges/piazza-spagna",
+      "https://www.ita-airways.com/ve/en/book-and-prepare/travel-information/at-the-airport/lounges/runway-linate",
+      "https://www.ita-airways.com/gb/en/book-and-prepare/travel-information/at-the-airport/lounges/piazza-vincenzo-bellini"
+    ],
+    "hash": "778b14226bb0204cdc294b5d9cce2644a65f39458d7a600fada9f26d635d6782"
+  },
+  "A3": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方確認ATH兩自營館、LCA及SKG營業時間；外站合作館動態查詢與金卡優惠券細項尚未全核。",
+    "sources": [
+      "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/",
+      "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounges-info/"
+    ],
+    "hash": "d4709cc7ff9f42f27d90943a70c235c16c4e4d5906badff376e8a4e061b98bb5"
+  },
+  "SN": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "布航THE LOFT翻修增Pop-Up及Sunrise上午非洲下午申根與The View；第三方限制、跨年臨時時段及全球館名還需核。",
+    "sources": [
+      "https://www.brusselsairlines.com/ao/en/extra-services/lounges/worldwide-lounges",
+      "https://www.brusselsairlines.com/gb/en/extra-services/lounges/kinshasa-ndjili-airport-lounge",
+      "https://www.brusselsairlines.com/be/en/extra-services/lounges/brussels-airport-lounges"
+    ],
+    "hash": "80f1b43642de4aec840df404c98486628fb97ffcde5c794b613d5e8c1c37b371"
+  },
+  "EI": {
+    "state": "issue",
+    "date": "2026-12-31",
+    "due": "2027-01-04",
+    "note": "官方證實JFK T6於12/3啟用新館，舊航線頁仍T5；DUB／LHR及AerClub條款；其他合作館與T6逐等級細目待核。",
+    "sources": [
+      "https://www.aerlingus.com/localized/en/modals/aerclub-terms-and-conditions.html",
+      "https://www.aerlingus.com/localized/en/modals/lounge-terms.html",
+      "https://mediacentre.aerlingus.com/news/02122026/a-new-home-in-new-york-aer-lingus-moves-to-jfk-terminal-6-and-unveils-bespoke-new-lounge-concept/02122026"
+    ],
+    "hash": "a97f68a7663f4e425b3fa69ce4db71ad0b3951709dfc201ff5cab5c918c95682"
   }
 }

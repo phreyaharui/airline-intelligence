@@ -4,9 +4,9 @@ const {join}=require('node:path');
 const vm=require('node:vm');
 const assert=require('node:assert/strict');
 const load=name=>readFileSync(join(__dirname,'..',name),'utf8');
-const {guide,plans,findRooms,currentPlan,unionPayTerms,sourceAddress,amexEntry,entryMethod,amexComparison,amexRelated}=vm.runInNewContext(
+const {guide,plans,findRooms,currentPlan,planAt,unionPayTerms,sourceAddress,amexEntry,entryMethod,amexComparison,amexRelated}=vm.runInNewContext(
   ['source-links.js','cards/data.js','cards/cards.js'].map(load).join('\n')+
-  '\n({guide:cardLoungeGuide,plans:accessPlans,findRooms,currentPlan,unionPayTerms,sourceAddress,amexEntry,entryMethod,amexComparison,amexRelated})',{URL});
+  '\n({guide:cardLoungeGuide,plans:accessPlans,findRooms,currentPlan,planAt,unionPayTerms,sourceAddress,amexEntry,entryMethod,amexComparison,amexRelated})',{URL});
 const keys=new Set();
 const checkSource=id=>assert.ok(id && sourceAddress(guide.links[id]),'Missing official link '+id);
 for(const [id,plan] of Object.entries(plans)){
@@ -54,16 +54,32 @@ for(const r of [...guide.rooms,...guide.pending]){
       continue;
     }
     assert.equal(host,{pp:'www.prioritypass.com',mc:'airport.mastercard.com',lk:'www.tw.jcb',jp:'www.tw.jcb',amex:'www.americanexpress.com',amexblack:'www.americanexpress.com',
-      amexeva:r.amexNetwork==='eva'?'www.evaair.com':'www.americanexpress.com',dp:'en.dragonpass.com.cn',
-      visa:'www.youfirst.com.tw',vca:'www.visaairportcompanion.ca',vac:r.code==='GRU'?'www.visa.com.br':'www.visa.com.ar',
+      amexeva:r.amexNetwork==='eva'?'www.evaair.com':'www.americanexpress.com',dp:((r.code==='CTS'&&r.name==='Café Sky Library')||['SPN','NAN','PEN','KTI','USM','CXR','CNX','HKT','CEB','CMB','KHI','ISB','MAA','HYD','CCU','COK','KWI','AMM','RUH','JED','DMM'].includes(r.code)||r.code==='HND'&&!(r.terminal==='T1'&&r.name==='POWER LOUNGE NORTH')||r.code==='ICN'&&!r.name.includes('268')||r.code==='BKK'&&(/Cocoon|Miracle First Class Lounge · D 區|Plaza Premium/.test(r.name))||['DMK','SGN','HAN'].includes(r.code)||r.code==='TPE'&&r.name==='東方宇逸貴賓室'||r.code==='HKG'&&(/1 號閘口|Rhythms|Autus/.test(r.name))||r.code==='SIN'&&!r.name.includes('環亞')||r.code==='MCT'&&r.name==='Primeclass Lounge'||r.code==='MED'&&r.name!=='Madinah Primeclass Lounge'||r.code==='SAW'&&r.terminal==='國內線'||r.code==='ESB'&&r.terminal==='國內線'||r.code==='BLR'&&r.name!=='080 Arrival Lounge'||r.code==='MLE'&&r.name==='Moonimaa Lounge'||r.code==='DAD'&&r.name!=='Vanda Lounge'||r.code==='PQC'&&r.name!=='SH Premium Lounge Phu Quoc 2'||r.code==='KUL'&&(/Sphere|公共區/.test(r.name))||r.code==='DEL'||r.code==='CAN'&&r.name==='Lounge L35'||['AUH','DOH','IST'].includes(r.code)||r.code==='DXB'&&(/Marhaba Lounge · [AB]|Ahlan Business|Ahlan First/.test(r.name))||r.code==='SYD'&&(/出境區|The House/.test(r.name))||r.code==='MEL'&&(/Aspire Lounge|Plaza Premium Lounge/.test(r.name))||['FCO','HEL','ARN','BCN','MAD'].includes(r.code)||r.code==='FRA'&&r.name==='LuxxLounge'||r.code==='MUC'&&r.name==='Airport Lounge Europe'||r.code==='BUD'&&r.name==='Platinum Lounge · 申根'||['SFO','LGA'].includes(r.code)&&r.name==='Air Canada Maple Leaf Lounge'||r.code==='IAD'&&/Air France - KLM|Turkish Airlines/.test(r.name)||r.code==='PUJ'&&r.name.includes('A16')||['MDE','UIO'].includes(r.code)||r.code==='CAI'&&r.name.includes('3F')||['CMN','RAK','TNG','AGA','FEZ','TUN','KGL','EBB','MRU','MPM','GBE'].includes(r.code)||r.code==='NBO'&&/Simba|Mount Kenya|Mara Lounge|Plaza Premium/.test(r.name))?'www.dragonpass.com':'en.dragonpass.com.cn',
+      visa:'www.youfirst.com.tw',cathayuf:'www.youfirst.com.tw',cathayeva:'www.evaair.com',vca:'www.visaairportcompanion.ca',vac:r.code==='GRU'?'www.visa.com.br':'www.visa.com.ar',
       dc:'www.dinersclub.com',dcjp:'www.diners.co.jp',ukr:'www.unionpayintl.com',
       uhk:'loungekey.com',uprestige:'loungekey.com'}[id]);
   }
 }
 const find=(airport='',program='',terminal='',query='',day='2026-12-20')=>
   findRooms(guide,{airport,program,terminal,query},day);
-assert.equal(find().length,guide.rooms.length);
+assert.equal(find().length,guide.rooms.filter(r=>Object.keys(r.methods).some(id=>currentPlan(id,"2026-12-20")&&(!r.methods[id].until||"2026-12-20"<=r.methods[id].until))).length);
 assert.equal(find('TPE').length,9);
+assert.equal(find('CTS','','','', '2026-12-31').length,4);
+assert.equal(find('CTS','amex').length,1);
+assert.equal(find('CTS','amexeva').length,1);
+assert.equal(find('CTS','amexblack').length,0);
+assert.equal(find('CTS','pp')[0].room.name,'Café Sky Library');
+assert.match(find('CTS','pp')[0].room.methods.pp.window,/18:00/);
+assert.equal(find('CTS','dp')[0].room.methods.dp.window,'11:00–17:00');
+assert.equal(find('CTS','pp','','抵達').length,0);
+assert.equal(find('CTS','pp','','國內線').length,1);
+assert.equal(find('AOJ','pp').length,1);
+assert.match(find('AOJ','pp')[0].room.methods.pp.rule,/海外銀行.*3 小時/);
+assert.equal(find('HSG','pp').length,1);
+assert.match(find('HSG','pp')[0].room.methods.pp.rule,/24 小時/);
+assert.equal(find('YGJ','pp','','國內線').length,0);
+assert.equal(find('YGJ','pp','','國際線').length,1);
+
 assert.equal(find('TPE','amex','T2').length,2);
 assert.equal(find('TPE','pp','T2').length,3);
 assert.equal(find('','', '', 'ＴＰＥ 龍騰').length,5);
@@ -80,11 +96,15 @@ assert.ok(!find('HND','amex','','NODOKA').length);
 assert.match(find('HND','pp','T2','Lounge Us')[0].room.note,/4 樓北側/);
 assert.equal(find('SIN','lk','T2').length,0);
 assert.equal(find('SIN','lk','T1','','2026-12-31').length,1);
-assert.equal(find('SIN','lk','','','2027-01-01').length,0);
+assert.equal(find('SIN','lk','','','2027-01-01').length,3);
+assert.match(planAt('lk','2026-12-31').entry,/35 美元/);
+assert.match(planAt('lk','2027-01-01').entry,/38 美元/);
+assert.equal(planAt('lk','2027-01-01').terms,'jcb.renew2027');
+assert.ok(!currentPlan('lk','2028-01-01'));
 assert.ok(find('SIN','pp','T1','','2027-01-01').length);
 assert.equal(find('NRT','jp','','','2027-04-01').length,0);
 assert.ok(find('NRT','jp','','','2027-03-31').length);
-assert.equal(find('','','','JCB','2027-04-01').length,0);
+assert.equal(find('','','','JCB','2027-04-01').length,18);
 assert.equal(find('ZZZ').length,0);
 assert.equal(find('','','','<img src=x>').length,0);
 console.log('Lounge guide checks passed.',guide.rooms.length,'rooms,',Object.keys(guide.airports).length,'airports.');
@@ -102,7 +122,7 @@ assert.equal(find('HNL','jp').length,1);
 assert.equal(find('HNL','','','日本').length,0);
 assert.equal(find('','jp').length,48);
 assert.equal(find('','lk').length,18);
-const lk2027=guide.rooms.filter(r=>r.methods.mc||r.methods.uhk);
+const lk2027=guide.rooms.filter(r=>r.methods.mc||r.methods.uhk||r.methods.lk);
 assert.equal(find('','','','LoungeKey','2027-01-01').length,lk2027.length);
 assert.equal(find('ICN','mc','T1').length,4);
 assert.equal(find('ICN','mc','T2').length,3);
@@ -123,8 +143,8 @@ assert.equal(find('GMP','dp')[0].room.methods.dp.window,'06:30–19:30');
 assert.match(find('GMP','pp')[0].room.methods.pp.rule,/5 小時/);
 assert.equal(find('ICN','pp','T2').length,3);
 assert.equal(find('DAD','dp','T2').length,1);
-assert.equal(find('DAD','pp','T1').length,1);
-assert.equal(find('SYD','dp','T1')[0].room.name.includes('抵達'),true);
+assert.equal(find('DAD','pp','T1').length,2);
+assert.ok(find('SYD','dp','T1').some(x=>x.room.name.includes('抵達')));
 assert.equal(find('SYD','mc','T1')[0].room.name.includes('出境'),true);
 assert.equal(find('AMS','pp','出發大廳 2').length,1);
 assert.match(find('LAX','pp')[0].room.warning,/35/);
@@ -155,7 +175,7 @@ assert.equal(find('TSA','pp')[0].room.hours,'05:30–20:30');
 assert.equal(find('CDG','dp','T1').length,0);
 assert.equal(find('CDG','dp','T2C')[0].room.name,'Salon Paris');
 assert.ok(guide.pending.some(p=>p.code==='CDG'&&p.program==='dp'&&p.terminal==='T1'));
-assert.equal(find('CNX','pp','國內線').length,1);
+assert.equal(find('CNX','pp','國內線').length,2);
 assert.equal(find('CNX','mc','國際線').length,1);
 assert.equal(find('DAD','pp','T2','Vanda')[0].room.methods.pp.window,'09:00–翌日 01:00');
 assert.equal(find('DAD','dp','T2','Vanda')[0].room.methods.dp.window,'06:00–23:59');
@@ -173,7 +193,7 @@ assert.equal(find('TPE','','','Zone A').length,1);
 assert.equal(find('TPE','','','A1 區').length,1);
 assert.equal(find('SIN','','','JCB白金卡').length,find('SIN','lk').length);
 assert.equal(find('HND','','','JCB晶緻卡').length,find('HND','jp').length);
-assert.equal(find('','','','JCB極緻卡','2027-04-01').length,0);
+assert.equal(find('','','','JCB極緻卡','2027-04-01').length,18);
 
 // Never infer a card programme from a partner network, airport or lounge brand.
 assert.equal(find('','','','ＶＩＳＡ').length,84);
@@ -259,8 +279,8 @@ assert.equal(unionPayTerms('lk','2026-12-20'),'');
 assert.equal(find('TPE','uhk','','','2027-10-19').length,5);
 assert.equal(find('TPE','uhk','','','2027-10-20').length,0);
 assert.equal(find('SIN','','','Jewel 銀聯')[0].room.name,'Changi Lounge');
-assert.equal(find('','','','大來卡').length,127);
-assert.equal(find('','','','Diners Club').length,127);
+assert.equal(find('','','','大來卡').length,130);
+assert.equal(find('','','','Diners Club').length,130);
 
 assert.equal(find('HKG','uprestige','','60')[0].room.methods.uprestige.window,'06:00–翌日 01:00');
 for(const id of ['uhk','uprestige']){
@@ -325,6 +345,8 @@ for(const r of guide.rooms){
     const expected=r.code==='TPE'?['amexblack']:[];
     if(!r.name.endsWith('The Infinity'))expected.push('amexeva');
     assert.deepEqual(matches,expected);
+  }else if((['CTS','NGO'].includes(r.code)||r.code==='PEN'&&r.terminal==='國內線')&&r.name.startsWith('Plaza Premium Lounge')){
+    assert.deepEqual(matches,['amex','amexeva']); // CTS issuer confirms Platinum; independent Centurion listing not yet verified.
   }else{
     assert.deepEqual(matches,all?ids:r.amexNetwork==='mexico'?['amexblack','amex']:['amex','amexeva']);
   }
@@ -372,6 +394,13 @@ assert.equal(find('TPE','amexblack').length,8);
 assert.equal(find('TPE','amex').length,4);
 assert.equal(find('TPE','amexeva').length,7);
 assert.equal(find('TPE','amexeva','T2','Garden').length,1);
+assert.equal(find('TPE','amexeva','T2','Star','2027-02-28').length,1);
+assert.equal(find('TPE','amexeva','T2','Club','2027-02-28').length,1);
+assert.equal(find('TPE','amexeva','T2','Star','2027-03-01').length,0);
+assert.equal(find('TPE','amexeva','T2','Club','2027-03-01').length,0);
+assert.equal(find('TPE','amexblack','T2','Star','2027-03-01').length,1);
+assert.equal(find('TPE','amexeva','T2','Garden','2027-03-01').length,1);
+
 assert.equal(find('TPE','amex','','Garden').length,0);
 assert.equal(find('KHH','amexeva').length,1);
 assert.equal(find('KHH','amex').length,0);
@@ -542,10 +571,10 @@ assert.equal(find('MTY','amex').length,2);
 assert.equal(find('MTY','amexeva').length,0);
 assert.equal(find('MEX','amexeva').length,0);
 assert.equal(find('','amexblack').length,66);
-assert.equal(find('','amex').length,68);
-assert.equal(find('','amexeva').length,66);
+assert.equal(find('','amex').length,72);
+assert.equal(find('','amexeva').length,70);
 for(const word of ['AMEX','美國運通','美運','American Express']){
-  assert.equal(find('','','',word).length,73);
+  assert.equal(find('','','',word).length,77);
 }
 for(const [word,id] of [['長白','amexeva'],['長榮簽帳白金','amexeva'],['大白','amex'],['黑卡','amexblack'],['Centurion 卡','amexblack'],['百夫長卡','amexblack']]){
   const list=find('','','',word);
@@ -609,7 +638,7 @@ assert.equal(find('FCO','vca','T1').length,1);
 assert.equal(find('AMS','vca','出發大廳 2')[0].room.methods.vca.window,'06:00–22:00');
 
 // North America: distinguish airport zones, program hours and infant rules.
-for(const [airport,us,dom,intl] of [['YYZ',2,2,1],['YVR',1,2,1],['YYC',1,2,2],['YUL',1,0,1]]){
+for(const [airport,us,dom,intl] of [['YYZ',2,2,2],['YVR',1,2,2],['YYC',1,2,2],['YUL',1,1,1]]){
   for(const [word,n] of [['赴美',us],['transborder',us],['國內線',dom],['國際線',intl]]){
     assert.equal(find(airport,'','',word).length,n,airport+' '+word);
   }
@@ -636,7 +665,7 @@ assert.match(windowAt('dp','2026-12-28T04:59:59Z'),/^04:00.*2026.12.28/);
 assert.match(windowAt('dp','2026-12-28T05:00:00Z'),/^2026.12.28.*07:00–翌日 00:15/);
 assert.match(windowAt('dp','2027-01-05T04:59:59Z'),/00:15/);
 assert.equal(windowAt('dp','2027-01-05T05:00:00Z'),'04:00–22:00');
-assert.equal(windowAt('pp','2026-12-30T14:00:00Z'),'04:00–22:00');
+assert.match(windowAt('pp','2026-12-30T14:00:00Z'),/04:00–15:30、18:30–22:00/);
 console.log('PASS North American departure zones, access programs and holiday windows');
 
 // Admission depends on the departing area and the program, even at the same gate.
@@ -656,7 +685,8 @@ assert.equal(find('NAS','','','加拿大國內線').length,0);
 assert.equal(find('AUA','','','赴美').length,2);
 assert.equal(find('PUJ','mc','A 航廈').length,2);
 assert.equal(find('PUJ','pp','A 航廈').length,1);
-assert.match(find('PUJ','dp','A 航廈')[0].room.warning,/限成人/);
+assert.match(find('PUJ','dp','A 航廈').find(x=>x.room.name.includes('A5/6')).room.warning,/限成人/);
+assert.equal(find('PUJ','dp','A 航廈').length,2);
 assert.match(find('SDQ','pp','B 航廈')[0].room.warning,/聯營/);
 assert.equal(find('BOG','','','國內線').length,4);
 assert.equal(find('BOG','','','國際線').length,4);
@@ -690,7 +720,7 @@ console.log('PASS Latin American and Caribbean flights, children, terminal and a
 const africa=guide.regions['非洲'];
 assert.equal(africa.length,41);
 const africaRooms=guide.rooms.filter(r=>africa.includes(r.code));
-assert.equal(africaRooms.length,105);
+assert.equal(africaRooms.length,108);
 for(const code of africa)assert.ok(find(code).length,code);
 for(const r of africaRooms){
   assert.ok(r.departureZones.length,r.name);
@@ -699,7 +729,7 @@ for(const r of africaRooms){
 assert.equal(find('CAI','pp').length,8);
 assert.equal(find('CAI','amex','T3').length,3);
 assert.equal(find('CAI','amexeva').length,5);
-assert.equal(find('CAI','dp','T3','3F').length,0);
+assert.equal(find('CAI','dp','T3','3F').length,1);
 assert.match(find('CAI','dp','T3','3S')[0].room.methods.dp.rule,/沙烏地/);
 assert.match(rules('CAI','amex','3S'),/3 小時.*未滿 6 歲/);
 assert.match(find('CAI','dp','T2','Premium Lounge').find(x=>x.room.name.includes('AHLEIN')).room.methods.dp.rule,/50%/);
@@ -710,8 +740,8 @@ assert.match(bidvest.methods.pp.rule,/不得入場/);
 assert.match(bidvest.methods.mc.rule,/免費/);
 assert.match(bidvest.methods.dp.rule,/無法直接刷/);
 assert.equal(find('CPT','dp','','國際線').length,2);
-assert.equal(find('NBO','dp','','國內線').length,1);
-assert.equal(find('NBO','dp','','國際線').length,4);
+assert.equal(find('NBO','dp','','國內線').length,2);
+assert.equal(find('NBO','dp','','國際線').length,7);
 assert.equal(find('NBO','amexblack','T1C').length,1);
 assert.equal(find('NBO','amexblack','T1D').length,0);
 assert.equal(find('ADD','pp','T2','A7').length,1);
@@ -721,7 +751,7 @@ assert.equal(find('SEZ','dp','','抵達').length,1);
 assert.equal(find('SEZ','pp','','抵達').length,0);
 assert.equal(find('SEZ','dp','','出發').length,1);
 assert.equal(find('LOS','pp','','入境').length,2);
-assert.equal(find('LOS','pp','','出境').length,3);
+assert.equal(find('LOS','pp','','出境').length,4);
 assert.equal(find('LOS','mc','','Gabfol').length,1);
 assert.equal(find('MBA','pp','','Safari VIP').length,0);
 const airspace=find('ABV','mc','','Airspace')[0].room;
@@ -731,7 +761,7 @@ assert.equal(schedule(airspace,new Date('2026-12-24T22:59:59Z')).hours,airspace.
 assert.match(schedule(airspace,new Date('2026-12-24T23:00:00Z')).hours,/休館/);
 assert.equal(schedule(airspace,new Date('2026-12-25T23:00:00Z')).hours,airspace.hours);
 assert.match(schedule(airspace,new Date('2026-12-31T23:00:00Z')).hours,/休館/);
-assert.equal(find('CMN','dp').length,0);
+assert.equal(find('CMN','dp').length,2);
 assert.equal(guide.pending.filter(r=>r.code==='CMN'&&r.program==='dp').length,2);
 assert.match(find('LVI','mc')[0].room.methods.mc.rule,/12 月 25 日/);
 assert.match(find('VFA','pp','','Dzimbahwe')[0].room.methods.pp.rule,/未滿 12 歲不得/);
@@ -756,10 +786,10 @@ for(const room of oceania){
 }
 assert.equal(find('SYD','','','出境').length,3);
 assert.equal(find('SYD','mc','','抵達').length,1);
-assert.equal(find('SYD','dp','','出發').length,1);
+assert.equal(find('SYD','dp','','出發').length,2);
 assert.equal(find('SYD','amex','T2','國內線').length,1);
 assert.equal(find('SYD','pp','T2','環亞').length,0);
-assert.match(find('SYD','mc','T2')[0].room.hours,/週六 06:00/);
+assert.match(find('SYD','mc','T2')[0].room.hours,/週六 05:30/);
 assert.equal(find('MEL','dp','T2','The House')[0].room.name,'Aspire Lounge');
 assert.equal(find('ADL','','T1','國內線').length,2);
 assert.equal(find('ADL','amex','','國際線').length,1);
@@ -785,9 +815,9 @@ console.log('PASS Oceania card access, terminals, split hours and closures');
 const asiaCodes=['台灣','香港與澳門','日本','韓國','中國','東南亞','南亞','中東與土耳其'].flatMap(k=>guide.regions[k]);
 assert.equal(asiaCodes.length,100);
 const asianRooms=guide.rooms.filter(r=>asiaCodes.includes(r.code));
-assert.equal(asianRooms.length,270);
+assert.equal(asianRooms.length,359);
 for(const r of asianRooms)assert.ok(r.departureZones?.length,r.name);
-for(const [code,dom,intl] of [['HND',7,6],['BKK',2,12],['IST',1,2],['SAW',1,2],['KUL',3,8],['SGN',3,2],['PVG',0,6],['ICN',0,9],['TPE',0,9],['DMK',4,2]]){
+for(const [code,dom,intl] of [['HND',7,6],['BKK',2,14],['IST',1,2],['SAW',1,2],['KUL',4,9],['SGN',4,3],['PVG',8,8],['ICN',0,10],['TPE',0,9],['DMK',4,4]]){
   assert.equal(find(code,'','','國內線').length,dom,code);
   assert.equal(find(code,'','','國際線').length,intl,code);
 }
@@ -805,21 +835,21 @@ assert.match(find('BKK','pp','','Coral D1')[0].room.methods.pp.rule,/2.5 小時/
 assert.match(find('BKK','dp','','Coral D1')[0].room.methods.dp.rule,/3 小時/);
 assert.match(find('HKT','mc','','Blue Ribbon')[0].room.warning,/實際執飛/);
 assert.equal(find('PVG','pp','T1','東航').length,1);
-assert.equal(find('PVG','pp','T2').length,3);
-assert.equal(find('DAC','pp','T1').length,3);
+assert.equal(find('PVG','pp','T2').length,5);
+assert.equal(find('DAC','pp','T1').length,4);
 assert.equal(find('DAC','pp','T2').length,1);
 assert.equal(find('DAC','pp','T1','Balaka')[0].room,find('DAC','pp','T2')[0].room);
 assert.equal(find('DAC','pp','','Balaka').length,1);
 assert.equal(find('DXB','pp','T2').length,1);
 assert.equal(find('DXB','pp','T3').length,6);
-assert.equal(find('DXB','dp','T3').length,3);
+assert.equal(find('DXB','dp','T3').length,4);
 assert.match(find('DXB','pp','T1','Marhaba')[0].room.methods.pp.rule,/不接受兒童/);
 assert.match(find('DXB','mc','T1','Marhaba')[0].room.methods.mc.rule,/未滿 2 歲免費/);
-assert.match(find('AUH','dp')[0].room.methods.dp.rule,/2 小時/);
+assert.match(find('AUH','dp')[0].room.methods.dp.rule,/樓.*D43/);
 assert.match(find('AUH','pp')[0].room.methods.pp.rule,/3 小時/);
 assert.match(find('MCT','pp')[0].room.methods.pp.rule,/未滿 5 歲/);
 assert.match(find('MCT','mc')[0].room.methods.mc.rule,/未滿 6 歲/);
-assert.match(find('IST','dp','國內線')[0].room.methods.dp.rule,/登機時間前 2 小時/);
+assert.match(find('IST','dp','國內線')[0].room.methods.dp.rule,/登機時間前 ?2 ?小時/);
 assert.equal(find('CMB','mc','','Lotus').length,0);
 assert.equal(find('CMB','pp','','Lotus').length,1);
 assert.equal(find('ESB','mc','國際線').length,0);
@@ -836,3 +866,21 @@ assert.equal(japanAt('2027-03-28T01:00:00Z').upcoming,'');
 assert.match(programWindow(chubu,chubu.methods.pp,new Date('2026-12-31T12:00:00Z')),/00:15/);
 assert.equal(programWindow(chubu,chubu.methods.pp,new Date('2027-01-18T01:00:00Z')),'07:00–20:30');
 console.log('PASS Asia and Middle East card access, terminals, departure zones and Japanese seasonal hours');
+
+assert.equal(find("TPE","cathayuf","","","2026-12-31").length,0);
+assert.equal(find("TPE","cathayuf","","","2027-01-01").length,4);
+assert.equal(find("TPE","cathayeva","","","2027-01-01").length,4);
+assert.equal(find("TSA","cathayuf","","","2027-01-01").length,1);
+assert.equal(find("TSA","cathayeva","","","2027-01-01")[0].room.name,"航空公司聯合貴賓室");
+assert.equal(find("KHH","cathayeva","","","2027-01-01").length,1);
+assert.equal(find("TPE","cathayuf","","","2028-01-01").length,0);
+assert.match(plans.cathayuf.entry,/10 次年度免費.*每人.*每日最多 2 次.*NT\$850/);
+assert.ok(find("TPE","cathayuf","","","2027-01-01").every(x=>!x.room.name.includes("長榮航空")));
+assert.equal(find('NGO','amex').length,2);
+assert.equal(find('NGO','amexblack').length,0);
+assert.equal(find('FUK','pp').length,2);
+assert.match(find('NRT','jp','T1')[0].room.place,/5 樓/);
+assert.equal(find('MYJ','jp','','Sky Lounge')[0].room.specialHours['2027-01-01'],'休館');
+assert.match(find('NGS','dcjp')[0].room.methods.dcjp.window,/19:20/);
+assert.match(find('KIX','mc','','NODOKA')[0].room.methods.mc.rule,/3,400/);
+assert.equal(find('HNL','dc').length,2);

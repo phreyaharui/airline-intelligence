@@ -19,30 +19,38 @@ const networkLoungePolicies = {
   scope:'憑聯盟會籍或艙等，於出發當日使用指定館。',
   rows:[
    ['星空聯盟金卡','持星盟成員執飛的出發登機證，使用接受金卡的指定館','1 人，同班機'],
-   ['國際線頭等艙','搭乘合格星盟國際線，同行者也須搭星盟航班。新航 SilverKris 頭等艙貴賓室限同班機','1 人'],
-   ['國際線商務艙','憑合格商務艙登機證使用出發站指定館','限本人']
+   ['國際線頭等艙','搭乘合格星盟國際線；依 ANA 公告，自 2027/1/1 起同行者須與本人搭同班機。此前新航 SilverKris 頭等艙館已限同班機',localToday>='2027-01-01'?'1 人，同班機':'1 人，2027/1/1 起限同班機'],
+   ['國際線商務艙','憑合格商務艙登機證使用出發站指定館','限本人'],
+   ['合資格付費貴賓室會員','僅限適用會員計畫與合作指定館；加拿大航空 Worldwide、North America Plus、Canada 方案的館別範圍不同','依方案及館方條款']
   ],
   sources:[
    ['星盟館入場與攜伴 · 全日空','https://www.ana.co.jp/en/jp/guide/lounge/international/lax/'],
    ['SilverKris 攜伴規則 · 新加坡航空 PDF','https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/flying-withus/lounge/SilverKris-Lounge-and-KrisFlyer-Gold-Lounge-Access.pdf#page=1'],
-   ['星盟金卡同班機規定 · 加拿大航空','https://www.aircanada.com/us/en/ado/home/aeroplan/news/star-alliance-lounges.html']
+   ['星盟金卡同班機規定 · 加拿大航空','https://www.aircanada.com/us/en/ado/home/aeroplan/news/star-alliance-lounges.html'],
+   ['2027/1/1 頭等艙同行者限制 · ANA','https://www.ana.co.jp/ja/tw/travel-information/lounges/san-francisco/'],
+   ['ANA 羽田付費會員與入場資格','https://www.ana.co.jp/en/jp/guide/lounge/international/hnd/'],
+   ['加拿大航空 Maple Leaf Lounge 方案','https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html'],
+   ['加拿大航空付費會員條款','https://www.aircanada.com/content/dam/aircanada/portal/html/dailog-box/booking-flow/mll_terms_en.html']
   ]
  },
  sky:{
   name:'天合聯盟',
-  scope:'憑聯盟會籍或艙等使用指定館。部分出發站限起飛前 3 小時內入場。',
+  scope:'憑聯盟會籍或艙等使用指定館。一般出發限起飛前 3 小時；符合條件的同日或 24 小時內轉機仍依聯盟銜接規則。自 2025/4/1 起 Elite Plus 純國內線資格限指定館，並非所有成員國內線；達美及阿根廷航空另有條件。',
   rows:[
    ['Elite Plus','搭乘成員執飛的合格國際線或其銜接航班。純國內行程限指定館','1 人，同班機'],
    ['頭等艙、商務艙','搭乘含貴賓室權益的國際線票種，使用出發站指定館','依票種']
   ],
   sources:[
-   ['天合聯盟館別與資格','https://www.skyteamlounges.com/'],
-   ['天合聯盟攜伴與轉機 · 越航','https://enews.vietnamairlines.com/2025/03/changes-to-skyteam-lounge-access-policy/']
+   ['天合聯盟國內線及攜伴規則 · 聯盟公告','https://www.skyteam.com/en/about/press-releases/press-releases-2025/changes-to-skyteam-lounge-access-policy'],
+   ['天合聯盟館別與資格 · 荷航','https://www.klm.com/information/airport/crown-lounges'],
+   ['達美 SkyMiles 計畫規則','https://www.delta.com/us/en/skymiles/program-resources/program-rules?staticurl=t'],
+   ['天合聯盟攜伴與轉機 · 越航','https://enews.vietnamairlines.com/2025/03/changes-to-skyteam-lounge-access-policy/'],
+   ['TAROM · 貴賓室與天合國內線規則', 'https://www.tarom.ro/en/access-business-lounge']
   ]
  },
  one:{
   name:'寰宇一家',
-  scope:'本人與同行者均須搭乘寰宇一家成員銷售且執飛的合格航班，通則未限定同班機。'+worldStatusBookingNote,
+  scope:'本人與同行者均須搭乘寰宇一家成員銷售且執飛的合格航班，通則未限定同班機；限出發當天或次日 06:00 前。未滿 2 歲幼兒不計入攜伴名額。合格國際長程（表定超過 5 小時）頭等／商務艙銜接同日或次日 06:00 前的聯盟國內線或短程國際線，可憑長程航班艙等使用指定館；不含抵達館、Spa 或餐前設施。'+worldStatusBookingNote,
   rows:[
    ['綠寶石 Emerald','指定頭等艙、商務艙或會員貴賓室','1 人'],
    ['藍寶石 Sapphire','指定商務艙或會員貴賓室，澳航國內線商務艙館除外','1 人'],
