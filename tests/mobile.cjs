@@ -112,8 +112,8 @@ async function test() {
     await page.fill('#search','VJ TPE');
     assert.equal(await page.locator('#groups .airportRow').count(),0);
     assert.match(await page.innerText('#groups .stationNotice'),/報到時詢問指定館別/);
-    assert.match(await page.innerText('#groups .stationNotice'),/第一航廈越捷報到櫃檯詢問當班指定館別/);
-    assert.doesNotMatch(await page.innerText('#groups .stationNotice'),/Tiger Lounge/);
+    assert.match(await page.innerText('#groups .stationNotice'),/第一航廈越捷櫃檯領取當班指定館邀請/);
+    assert.match(await page.innerText('#groups .stationNotice'),/Tiger Lounge.*與現行機場館名不一致/);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     await tap('#groups .stationNotice summary');
     assert.equal(await page.locator('#groups .stationNotice[open]').count(),0);
@@ -135,7 +135,8 @@ async function test() {
     await page.goto(base+'?topic=lounge&airline=QH&airport=HAN');
     assert.match(await page.innerText('#airportContent'),/First Lounge/);
     await page.selectOption('#chooseStation','SGN');
-    assert.deepEqual(await page.locator('#airportContent .roomKind').allTextContents(),['付費','付費']);
+    assert.deepEqual(await page.locator('#airportContent .roomKind').allTextContents(),['付費','付費','合約']);
+    assert.match(await page.innerText('#airportContent'),/SASCO Rose Business Lounge/);
     await tap('#detail [data-index="1"]');
     assert.match(await page.innerText('#panel1'),/Bamboo Club/);
     await page.goto(base+'?topic=lounge&airline=NZ&airport=HBA');
@@ -144,7 +145,7 @@ async function test() {
     assert.equal(await page.locator('#airportContent .roomCard').count(),0);
     await page.goto(base+'?topic=lounge&airline=RF');
     assert.match(await page.innerText('#panel2'),/入場資格請洽航空公司/);
-    assert.match(await page.innerText('#panel2'),/指定館別與免費入場資格請洽可依航空。桃園第一航廈服務電話/);
+    assert.match(await page.innerText('#panel2'),/指定館別及其他資格請洽可依航空。桃園第一航廈服務電話/);
     assert.equal(await page.locator('#chooseStation').count(),0);
     console.log('PASS Taipei Songshan, Matsuyama and additional service profiles');
     for (const [width,height] of [[320,640],[360,800],[375,667],[390,844],[430,932]]) {

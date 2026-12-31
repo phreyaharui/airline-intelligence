@@ -466,7 +466,9 @@ for(const id of ids){
   assert.equal(find('BOM',id).length,0);
   assert.match(related('BOM',id).notices[0].reason,/Coco Club.*Adani/);
 }
-assert.match(rules('LAS','amexblack','Sidecar'),/僅適用白金及 Delta Reserve/);
+assert.match(rules('LAS','amexblack','Sidecar'),/台灣黑卡當站入場時間仍依館方確認/);
+assert.match(rules('LAS','amexeva','Sidecar'),/1 位同班機旅客.*US\$50.*US\$30.*未滿 2 歲/);
+assert.match(rules('LAS','amex','Sidecar'),/1 位同班機旅客.*US\$50.*US\$30/);
 assert.equal(find('LAS','amexblack','','小型貴賓室')[0].room.hours,'08:00–22:00');
 assert.ok(find('LAS','amex','','Sidecar')[0].room.place.includes('D1'));
 assert.equal(related('','pp','Sidecar').notices.length,0);

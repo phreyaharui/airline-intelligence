@@ -138,10 +138,10 @@ function amexEntry(room,id){
     case 'centurion':
     case 'sidecar': {
       const side=room.amexNetwork==='sidecar';
-      if(black) lines=[blackGuests,side?'起飛前 90 分鐘的限制僅適用白金及 Delta Reserve。':'黑卡攜伴與入場時間依館方黑卡規則辦理。'];
-      else lines=[platinumGuests,side?'含轉機在內，只能在起飛前 90 分鐘內進入 Sidecar。':'出發限預定起飛前 3 小時，同日轉機限下一班起飛前 5 小時內。無法使用黑卡專屬區。'];
+      if(black) lines=side?['Centurion Network 公開規則列最多免費帶 2 位賓客，或攜配偶／同居伴侶及未滿 18 歲子女，兩種名額不可合併。','網路通則列 90 分鐘限制適用白金及 Delta Reserve；台灣黑卡當站入場時間仍依館方確認。']:[blackGuests,'黑卡攜伴與入場時間依館方黑卡規則辦理。'];
+      else lines=side?[platinumGuests,'LAS 台灣館方訪客政策列第 2 位起適用收費：18 歲以上 US$50、2–17 歲 US$30；未滿 2 歲憑嬰兒登機證或年齡證明免費，額外攜伴收費依現場條款。','含轉機在內，只能在起飛前 90 分鐘內進入 Sidecar。']:[platinumGuests,'出發限預定起飛前 3 小時，同日轉機限下一班起飛前 5 小時內。無法使用黑卡專屬區。'];
       lines.push('未滿 18 歲須由家長或監護人陪同。');
-      sources=['ax.centurion',...(side?['ax.directory']:[]),...common];
+      sources=['ax.centurion',...(side?['ax.las','ax.directory']:[]),...common];
       break;
     }
     case 'mexico': {
@@ -197,7 +197,7 @@ function amexEntry(room,id){
 // On small screens every section keeps the card name beside the applicable rule.
 const amexComparison=[
   ['Centurion Lounge','最多免費帶 2 位賓客，或攜家人（配偶或同居伴侶及未滿 18 歲子女）。家人和賓客需由持卡人陪同。','主、附卡各可免費帶 1 位同班機旅客。出發前 3 小時或同日轉機前 5 小時內入場，不含黑卡專區。','適用美國、香港、東京、倫敦及阿姆斯特丹。自 2026.07.08 起適用簽帳白金新制。',['ax.centurion','at.1']],
-  ['Sidecar 小型貴賓室','LAS 可免費帶 2 位賓客，或帶配偶／同居伴侶及未滿 18 歲子女。黑卡不受白金卡的 90 分鐘限制。','LAS 主、附卡各可免費帶 1 位同班機旅客。起飛前 90 分鐘內才能進入，轉機亦同。','LAS 拉斯維加斯 D 指廊已營業，供應小盤料理與飲品。CLT 夏洛特 A 指廊預計 2027 年開幕，規則待公告。',['ax.directory','ax.centurion','at.1','ax.growth']],
+  ['Sidecar 小型貴賓室','Centurion Network 列最多免費帶 2 位賓客，或攜配偶／同居伴侶及未滿 18 歲子女；台灣黑卡當站入場時間依館方確認。','LAS 主、附卡各可免費帶 1 位同班機旅客；第 2 位起館方列成人 US$50、2–17 歲 US$30，未滿 2 歲憑證明免費。起飛前 90 分鐘入場，轉機亦同。','LAS 拉斯維加斯 D 指廊已營業，供應小盤料理與飲品。CLT 夏洛特 A 指廊預計 2027 年開幕，規則待公告。',['ax.las','ax.directory','ax.centurion','at.1','ax.growth']],
   ['澳洲、印度與阿根廷','雪梨、墨爾本列 2 位賓客及持卡人 17 歲以下子女。德里與布宜諾斯艾利斯的攜伴名額依各館規定。','澳洲館的子女額外入場資格依發卡地及館方規定。德里與布宜諾斯艾利斯的攜伴名額依各館規定。','孟買 T2 國內線館暫停營業。美運公告黑卡改至 Coco Club，白金改至 Adani Lounge。',['ax.australia','ax.bomClosed','ax.directory']],
   ['墨西哥與斯德哥爾摩','墨西哥接受有此權益的海外非聯名卡。斯德哥爾摩須另持有效 Access Card。','一般白金可查墨西哥館。斯德哥爾摩須另持有效 Access Card。','墨西哥及瑞典另有聯名卡限制，兩地均不計入長白直接入場館數。',['ax.evaglobal','ax.mexRules','ax.arnLocal','ax.arnPlat']],
   ['環亞 Plaza Premium',plazaBlack+plazaLimits,'直接憑卡限主卡本人免費。附卡、同行者自費，幼兒依館別。不含外帶餐盒。','',plazaRefs],

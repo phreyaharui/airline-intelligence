@@ -2242,14 +2242,17 @@
     "state": "issue",
     "date": "2026-12-31",
     "due": "2027-01-04",
-    "note": "PP T1/T3 逐館時間更新，T3 16–22限流；其他計畫待補。",
+    "note": "PP T1/T3 時段及 T3 限流；台灣美運 LAS Sidecar 訪客政策互動彈窗核對一位同班免費、第2位起費用與90分鐘含轉機；台灣黑卡當站入場時限和其他計畫尚待補證。",
     "sources": [
       "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/harry-reid-international/las3-the-club-las",
       "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LAS3",
+      "https://www.americanexpress.com/en-us/travel/lounges/centurion-network/access/",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/terms",
+      "https://www.americanexpress.com/zh-tw/travel/lounges/the-platinum-card/LAS/Sidecar-by-the-Centurion-Concourse-D-MRDikR6Vki/",
       "https://www.prioritypass.com/en-GB/lounges/united-states-of-america/harry-reid-international/las4-the-club-las",
       "https://airport.mastercard.com/en/lounge-finder/lounge?loungecode=LAS4"
     ],
-    "hash": "332adce8220943d7d0de49e51e50f139e43587dd371e574c75e35a8c38298230"
+    "hash": "7591259b8373ce296fdb2ba1596d6dd57a673f46ef0b254bcf2d3c3417894dbb"
   },
   "CLT": {
     "state": "issue",

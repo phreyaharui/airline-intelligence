@@ -49,6 +49,10 @@ const storageKey='airline-atlas.memory.v1';
    await p.click('#resetFilter');assert.equal(await p.inputValue('#search'),'BR');
    await p.click('#dismissFilter');assert.ok(!await p.locator('#active').isVisible());
    assert.ok(!await p.locator('#filterCount').isVisible());
+   // The dialog's close event moves the shared menu back and restores focus.
+   // Wait for that actual UI transition before simulating a new search action.
+   await p.locator('main.wrap > #menu').waitFor({state:'attached'});
+   await p.locator('#search').click();
    await p.fill('#search','');await visible('#homeQuick');
    assert.equal(await p.locator('#groups .catalogSwitch').count(),0,'low frequency switches now in filter');
    await p.click('#filterButton');await visible('#filterBrandView');
