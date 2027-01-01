@@ -1,7 +1,7 @@
 'use strict';
 // Use one entry per location. Each access method has its own eligibility and hours.
 const cardLoungeGuide = {
-  updated: '2026.12.31',
+  updated: '2027.01.01',
   amexUpdated: '2026.12.31',
   regions: {
     "台灣": [
@@ -1232,6 +1232,11 @@ const cardLoungeGuide = {
     ]
   },
   links: {
+    "jcb.uf.terms": "https://vip.canlead.com.tw/jcb/premium/viproom/",
+    "jcb.uf.list": "https://vip.canlead.com.tw/jcb/premium/viproom/location.aspx",
+    "jcb.uf.2027": "https://www.specialoffers.jcb/zh-tw/services/other/cardoffers27/",
+    "jcb.uf.nrt": "https://www.narita-airport.jp/en/service/lounge/airport/",
+    "jcb.uf.oka": "https://www.naha-airport.co.jp/en/service/pay_area/lounge_ryuwa/",
     "jcb.renew2027": "https://www.specialoffers.jcb/zh-tw/notice/loungekey/97494/",
     "hnd.ppPremium": "https://www.prioritypass.com/en-GB/lounges/japan/haneda/hnd20-power-lounge-premium",
     "hnd.ppNodoka": "https://www.prioritypass.com/zh-Hant-TW/lounges/japan/haneda/hnd22-airport-cafe-lounge-nodoka",
@@ -4004,6 +4009,10 @@ const cardLoungeGuide = {
         "amexblack": {
           "source": "ax.twglobal",
           "rule": "前往 T1 的 B 登機區，依環亞 C 區指標入場。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list",
+          "rule": "JCB 方案館名：The Jade。"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -4068,6 +4077,10 @@ const cardLoungeGuide = {
         "amexblack": {
           "source": "ax.twglobal",
           "rule": "T1 D 區是 The Blossom，往 A 登機區。美運白金限第一航廈出發，轉機旅客不適用。請依分區找館。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list",
+          "rule": "JCB 方案館名：The Blossom。"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -4130,6 +4143,10 @@ const cardLoungeGuide = {
         "amexblack": {
           "source": "ax.twglobal",
           "rule": "The Terroir 位於 T2 A 區，限第二航廈出發旅客。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list",
+          "rule": "JCB 方案館名：The Terroir。"
         }
       },
       "features": "餐飲、Wi-Fi、付費淋浴",
@@ -4197,6 +4214,10 @@ const cardLoungeGuide = {
         "amexblack": {
           "source": "ax.twglobal",
           "rule": "The Crest 位於 T2 A1 區，限出發旅客。請與 A 區的 The Terroir 分開查詢。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list",
+          "rule": "JCB 方案館名：The Crest。"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -4249,6 +4270,9 @@ const cardLoungeGuide = {
         "vca": {
           "source": "ca.N02372",
           "rule": "最多停留 3 小時，未滿 2 歲免費。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "餐飲、Wi-Fi、淋浴",
@@ -4456,6 +4480,9 @@ const cardLoungeGuide = {
         "amexblack": {
           "source": "ax.twglobal",
           "rule": "僅限國際線出發，國內線無法進入。另持 PP 者最晚 20:00 入場。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -4514,6 +4541,10 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.KHH"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list",
+          "rule": "JCB 方案時段 05:30–21:00；實際依機場公告及較早閉館時間。非 GALACTIC Lounge。"
         }
       },
       "features": "餐飲、Wi-Fi、行李寄放",
@@ -4942,6 +4973,9 @@ const cardLoungeGuide = {
             "dom",
             "dep"
           ]
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "無酒精飲料",
@@ -4979,6 +5013,9 @@ const cardLoungeGuide = {
         "dp": {
           "source": "dp.HNDnorthT1",
           "rule": "0–3 歲免費，餐點與酒飲另收費。最多停留 2 小時。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "無酒精飲料",
@@ -5015,6 +5052,9 @@ const cardLoungeGuide = {
           "source": "dp.HNDsouth",
           "rule": "限羽田 T1 國內線出發；請依龍騰 App 當日入場時間與條件。",
           "window": "06:00–21:00"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "無酒精飲料",
@@ -5119,6 +5159,9 @@ const cardLoungeGuide = {
             "dom",
             "dep"
           ]
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "無酒精飲料、付費淋浴",
@@ -5156,6 +5199,9 @@ const cardLoungeGuide = {
         "dp": {
           "source": "dp.HNDnorthT2",
           "rule": "0–3 歲免費，餐點與酒飲另收費。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "無酒精飲料",
@@ -5211,6 +5257,9 @@ const cardLoungeGuide = {
           "source": "dp.HNDtiat",
           "rule": "0–3 歲免費，淋浴間數量有限。",
           "window": "24 小時"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "餐飲、淋浴",
@@ -5293,6 +5342,9 @@ const cardLoungeGuide = {
           "source": "dp.HNDpremium",
           "rule": "0–3 歲免費。",
           "window": "06:30–翌日 00:30"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "departureZones": [
@@ -5380,6 +5432,9 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.NRT"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "飲料、Wi-Fi",
@@ -5419,6 +5474,9 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.NRT"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -5478,6 +5536,9 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.NRT"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "飲料、Wi-Fi",
@@ -5517,6 +5578,9 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.NRT"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "餐飲、Wi-Fi",
@@ -5603,6 +5667,9 @@ const cardLoungeGuide = {
       "methods": {
         "vca": {
           "source": "ca.KIX"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "departureZones": [
@@ -5912,6 +5979,9 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.FUK"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "",
@@ -5938,6 +6008,9 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.FUK"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "",
@@ -5964,6 +6037,9 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.FUK"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "",
@@ -6044,6 +6120,9 @@ const cardLoungeGuide = {
         "dcjp": {
           "source": "dcjp.OKA",
           "rule": "同行者每人 ¥1,100，3–11 歲 ¥550。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "飲料",
@@ -6269,6 +6348,9 @@ const cardLoungeGuide = {
         "dcjp": {
           "source": "dcjp.ITM",
           "rule": "同行者每人 ¥1,253，3–17 歲 ¥622。 未滿 3 歲免費。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "",
@@ -6466,6 +6548,9 @@ const cardLoungeGuide = {
         "dcjp": {
           "source": "dcjp.KOJ",
           "rule": "同行首位 ¥880，第 2 位起每人 ¥1,100。3–11 歲首位免費，第 2 位起每人 ¥550。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "自助飲料、報刊",
@@ -6550,6 +6635,9 @@ const cardLoungeGuide = {
           "source": "dcjp.NGS",
           "rule": "最多停留 2 小時。同行者每人 ¥1,100，4–12 歲 ¥550。",
           "window": "06:45–19:20（館方 20:40 閉館）"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "",
@@ -6658,6 +6746,9 @@ const cardLoungeGuide = {
           "source": "dcjp.TAK",
           "rule": "最多停留 2 小時。同行者每人 ¥1,100，3–11 歲 ¥550。入場時段依館方當日安排。",
           "window": "06:30–19:00（館方 06:00 至末班機安檢截止）"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "插座、USB 充電",
@@ -6839,6 +6930,9 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.ICN"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "餐飲",
@@ -6889,6 +6983,9 @@ const cardLoungeGuide = {
         "dp": {
           "source": "dp.ICNskyWest",
           "rule": "未滿 3 歲免費。21:30–22:00 清潔暫停。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "餐飲",
@@ -6939,6 +7036,9 @@ const cardLoungeGuide = {
         "dp": {
           "source": "dp.ICNmatEast",
           "rule": "未滿 3 歲免費，淋浴依現場排隊，最晚受理 19:30。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "餐飲",
@@ -6983,6 +7083,9 @@ const cardLoungeGuide = {
         "dp": {
           "source": "dp.ICNmatWest",
           "rule": "未滿 3 歲免費，21:30 停止供餐。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "餐飲",
@@ -7025,6 +7128,9 @@ const cardLoungeGuide = {
         "vca": {
           "source": "ca.ICN",
           "rule": "適用航班及航空公司以 Visa Airport Companion 顯示為準。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -7068,6 +7174,9 @@ const cardLoungeGuide = {
         "vca": {
           "source": "ca.ICN",
           "rule": "入場時段以 Visa Airport Companion 顯示為準。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -7205,6 +7314,9 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.GMP"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -7256,6 +7368,9 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.PUS"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -7288,6 +7403,9 @@ const cardLoungeGuide = {
         },
         "vca": {
           "source": "ca.PUS"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -7332,6 +7450,10 @@ const cardLoungeGuide = {
         "pp": {
           "source": "pp.PUSkal",
           "rule": "只限大韓航空或天合聯盟實際承運航班。每位持卡人最多攜伴 2 人（適用時收費），未滿 2 歲免費，兒童須成人陪同。"
+        },
+        "jcbuf": {
+          "source": "jcb.uf.list",
+          "rule": "JCB 方案適用 KAL Lounge；實際入場仍依該館航班及現場限制。"
         }
       },
       "features": "點心飲料、Wi-Fi",
@@ -23750,6 +23872,46 @@ const cardLoungeGuide = {
           "rule": "未滿6歲免費；請預留安檢通關時間。"
         }
       }
+    },
+    {
+      "code": "NRT",
+      "terminal": "T2",
+      "name": "Aspire Lounge",
+      "place": "T2 衛星樓 2 樓，國際線出境安檢後",
+      "hours": "07:30–21:30",
+      "methods": {
+        "jcbuf": {
+          "source": "jcb.uf.list",
+          "rule": "JCB 方案適用此館；請核對現場入場規定。"
+        }
+      },
+      "sources": [
+        "jcb.uf.nrt"
+      ],
+      "departureZones": [
+        "intl",
+        "dep"
+      ]
+    },
+    {
+      "code": "OKA",
+      "terminal": "國際線",
+      "name": "Lounge RYURIN · 琉輪",
+      "place": "國際線出境後 4 樓候機區",
+      "hours": "依館方公告",
+      "methods": {
+        "jcbuf": {
+          "source": "jcb.uf.list",
+          "rule": "JCB 方案適用 Lounge 琉輪；航空公司入場券與此方案分開。"
+        }
+      },
+      "sources": [
+        "jcb.uf.oka"
+      ],
+      "departureZones": [
+        "intl",
+        "dep"
+      ]
     }
   ]
 };

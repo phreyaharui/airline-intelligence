@@ -92,19 +92,15 @@
     "hash": "c0450cb1a6cd8f2be2bb6d4dc551da25e133eb755e2d346b6cce7912b9590658"
   },
   "JX": {
-    "state": "done",
-    "date": "2026-12-31",
-    "note": "重新下載2027 COSMILE 7.0 PDF第15–16頁，確認團體票、同班機、自營館跨年新制與外站；台中不可自費，高雄同行付費視空間，價格未公開。",
+    "state": "issue",
+    "lastDone": "2026-12-31",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "7.0.0 1/1自營館資格生效，實際高雄館營運與自費未核；外站條件並非此輪全查。",
     "sources": [
-      "https://www.starlux-airlines.com/zh-TW/check-in-fly/travel-information/airport-and-transportation/taiwan/taoyuan-international-airport-t2",
-      "https://www.starlux-airlines.com/en-AU/check-in-fly/travel-information/airport-and-transportation/taiwan/taichung",
-      "https://www.starlux-airlines.com/zh-TW/check-in-fly/travel-information/airport-and-transportation",
-      "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Manual%28zh-TW%29_651%29_tcm5-15727.pdf#page=15",
-      "https://www.starlux-airlines.com/zh-TW/check-in-fly/travel-information/airport-and-transportation/taiwan/kaohsiung",
-      "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=15",
-      "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=16"
+      "https://www.kia.gov.tw/FIDS.html"
     ],
-    "hash": "4c3426e26733e77fad5c094ef948ce7070d87f12083e8d84d30093421b8fdcc8"
+    "hash": "010ec36572daace1838e6e9c6bd26bdb04c075a48f81a5d5a2243fbce18652ca"
   },
   "IT": {
     "state": "done",

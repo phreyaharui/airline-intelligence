@@ -55,7 +55,7 @@ for(const r of [...guide.rooms,...guide.pending]){
     }
     assert.equal(host,{pp:'www.prioritypass.com',mc:'airport.mastercard.com',lk:'www.tw.jcb',jp:'www.tw.jcb',amex:'www.americanexpress.com',amexblack:'www.americanexpress.com',
       amexeva:r.amexNetwork==='eva'?'www.evaair.com':'www.americanexpress.com',dp:((r.code==='CTS'&&r.name==='Café Sky Library')||['SPN','NAN','PEN','KTI','USM','CXR','CNX','HKT','CEB','CMB','KHI','ISB','MAA','HYD','CCU','COK','KWI','AMM','RUH','JED','DMM'].includes(r.code)||r.code==='HND'&&!(r.terminal==='T1'&&r.name==='POWER LOUNGE NORTH')||r.code==='ICN'&&!r.name.includes('268')||r.code==='BKK'&&(/Cocoon|Miracle First Class Lounge · D 區|Plaza Premium/.test(r.name))||['DMK','SGN','HAN'].includes(r.code)||r.code==='TPE'&&r.name==='東方宇逸貴賓室'||r.code==='HKG'&&(/1 號閘口|Rhythms|Autus/.test(r.name))||r.code==='SIN'&&!r.name.includes('環亞')||r.code==='MCT'&&r.name==='Primeclass Lounge'||r.code==='MED'&&r.name!=='Madinah Primeclass Lounge'||r.code==='SAW'&&r.terminal==='國內線'||r.code==='ESB'&&r.terminal==='國內線'||r.code==='BLR'&&r.name!=='080 Arrival Lounge'||r.code==='MLE'&&r.name==='Moonimaa Lounge'||r.code==='DAD'&&r.name!=='Vanda Lounge'||r.code==='PQC'&&r.name!=='SH Premium Lounge Phu Quoc 2'||r.code==='KUL'&&(/Sphere|公共區/.test(r.name))||r.code==='DEL'||r.code==='CAN'&&r.name==='Lounge L35'||['AUH','DOH','IST'].includes(r.code)||r.code==='DXB'&&(/Marhaba Lounge · [AB]|Ahlan Business|Ahlan First/.test(r.name))||r.code==='SYD'&&(/出境區|The House/.test(r.name))||r.code==='MEL'&&(/Aspire Lounge|Plaza Premium Lounge/.test(r.name))||['FCO','HEL','ARN','BCN','MAD'].includes(r.code)||r.code==='FRA'&&r.name==='LuxxLounge'||r.code==='MUC'&&r.name==='Airport Lounge Europe'||r.code==='BUD'&&r.name==='Platinum Lounge · 申根'||['SFO','LGA'].includes(r.code)&&r.name==='Air Canada Maple Leaf Lounge'||r.code==='IAD'&&/Air France - KLM|Turkish Airlines/.test(r.name)||r.code==='PUJ'&&r.name.includes('A16')||['MDE','UIO'].includes(r.code)||r.code==='CAI'&&r.name.includes('3F')||['CMN','RAK','TNG','AGA','FEZ','TUN','KGL','EBB','MRU','MPM','GBE'].includes(r.code)||r.code==='NBO'&&/Simba|Mount Kenya|Mara Lounge|Plaza Premium/.test(r.name))?'www.dragonpass.com':'en.dragonpass.com.cn',
-      visa:'www.youfirst.com.tw',cathayuf:'www.youfirst.com.tw',cathayeva:'www.evaair.com',vca:'www.visaairportcompanion.ca',vac:r.code==='GRU'?'www.visa.com.br':'www.visa.com.ar',
+      jcbuf:'vip.canlead.com.tw',visa:'www.youfirst.com.tw',cathayuf:'www.youfirst.com.tw',cathayeva:'www.evaair.com',vca:'www.visaairportcompanion.ca',vac:r.code==='GRU'?'www.visa.com.br':'www.visa.com.ar',
       dc:'www.dinersclub.com',dcjp:'www.diners.co.jp',ukr:'www.unionpayintl.com',
       uhk:'loungekey.com',uprestige:'loungekey.com'}[id]);
   }
@@ -104,7 +104,7 @@ assert.ok(!currentPlan('lk','2028-01-01'));
 assert.ok(find('SIN','pp','T1','','2027-01-01').length);
 assert.equal(find('NRT','jp','','','2027-04-01').length,0);
 assert.ok(find('NRT','jp','','','2027-03-31').length);
-assert.equal(find('','','','JCB','2027-04-01').length,18);
+assert.equal(find('','','','JCB','2027-04-01').length,53);
 assert.equal(find('ZZZ').length,0);
 assert.equal(find('','','','<img src=x>').length,0);
 console.log('Lounge guide checks passed.',guide.rooms.length,'rooms,',Object.keys(guide.airports).length,'airports.');
@@ -193,7 +193,7 @@ assert.equal(find('TPE','','','Zone A').length,1);
 assert.equal(find('TPE','','','A1 區').length,1);
 assert.equal(find('SIN','','','JCB白金卡').length,find('SIN','lk').length);
 assert.equal(find('HND','','','JCB晶緻卡').length,find('HND','jp').length);
-assert.equal(find('','','','JCB極緻卡','2027-04-01').length,18);
+assert.equal(find('','','','JCB極緻卡','2027-04-01').length,53);
 
 // Never infer a card programme from a partner network, airport or lounge brand.
 assert.equal(find('','','','ＶＩＳＡ').length,84);
@@ -817,7 +817,7 @@ console.log('PASS Oceania card access, terminals, split hours and closures');
 const asiaCodes=['台灣','香港與澳門','日本','韓國','中國','東南亞','南亞','中東與土耳其'].flatMap(k=>guide.regions[k]);
 assert.equal(asiaCodes.length,100);
 const asianRooms=guide.rooms.filter(r=>asiaCodes.includes(r.code));
-assert.equal(asianRooms.length,359);
+assert.equal(asianRooms.length,361);
 for(const r of asianRooms)assert.ok(r.departureZones?.length,r.name);
 for(const [code,dom,intl] of [['HND',7,6],['BKK',2,14],['IST',1,2],['SAW',1,2],['KUL',4,9],['SGN',4,3],['PVG',8,8],['ICN',0,10],['TPE',0,9],['DMK',4,4]]){
   assert.equal(find(code,'','','國內線').length,dom,code);
@@ -886,3 +886,18 @@ assert.equal(find('MYJ','jp','','Sky Lounge')[0].room.specialHours['2027-01-01']
 assert.match(find('NGS','dcjp')[0].room.methods.dcjp.window,/19:20/);
 assert.match(find('KIX','mc','','NODOKA')[0].room.methods.mc.rule,/3,400/);
 assert.equal(find('HNL','dc').length,2);
+
+// The separate 2027 JCB U.First campaign is date-scoped, and its selector includes non-lounges. Only matched rooms are listed.
+assert.equal(find('','jcbuf','','','2026-12-31').length,0);
+assert.equal(find('','jcbuf','','','2027-01-01').length,39);
+assert.equal(find('','jcbuf','','','2028-01-01').length,0);
+assert.equal(find('TPE','jcbuf','','','2027-01-01').length,5);
+assert.equal(find('KHH','jcbuf','','','2027-01-01').length,1);
+assert.equal(find('RMQ','jcbuf','','','2027-01-01').length,0);
+assert.equal(find('CTS','jcbuf','','','2027-01-01').length,0);
+assert.equal(find('UKB','jcbuf','','','2027-01-01').length,0);
+assert.equal(find('','jcbuf','','白金','2027-01-01').length,0);
+assert.ok(find('','jcbuf','','JCB 晶緻','2027-01-01').length);
+assert.equal(find('NRT','jcbuf','','','2027-01-01').length,5);
+assert.ok(find('OKA','jcbuf','國際線','','2027-01-01').some(x=>x.room.name.includes('RYURIN')));
+assert.match(plans.jcbuf.entry,/4 次免費.*300 次.*NT\$900/);

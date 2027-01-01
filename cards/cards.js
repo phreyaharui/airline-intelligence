@@ -98,6 +98,12 @@ const accessPlans = {
     tip:'台灣發行的 JCB 金卡、白金卡、晶緻卡本人每期最多免費 6 次，極緻卡 8 次。同行者另計費。',
     entry:'金卡、白金卡、晶緻卡本人本期最多免費 6 次，極緻卡 8 次。出示 JCB 實體卡及同名機票或登機證。一張登機證限用出發或抵達其中一館。同行者及超額使用依各館定價，部分館別不接受超額付費入場。'
   },
+  jcbuf: {
+    label:'JCB 極緻／晶緻卡 · U.First 台日韓', badge:'JCB U.First', terms:'jcb.uf.terms', reviewRefs:['jcb.uf.list','jcb.uf.2027'], aliases:'jcb 晶緻 晶緻卡 極緻 極緻卡 eternity precious ufirst 肯驛 台日韓',
+    from:'2027-01-01', until:'2027-12-31',
+    tip:'台灣發行的極緻卡每手機號碼／每卡每年依申請日最多 4 次免費，活動全體每月共 300 次；晶緻信用卡／簽帳金融卡及極緻卡超額可自費 NT$900/次。須事先線上申請電子卡，限本人。另有餐飲據點，本站只列已確認貴賓室。',
+    entry:'期間以台北時間計，2027/1/1 至 12/31 申請及使用。極緻卡（Eternity）每手機號碼／每卡每年依申請日最多 4 次免費，活動全體每月 300 次，月初 00:00 開放；未完成或取消等訂單名額可能釋回。晶緻信用卡、晶緻簽帳金融卡（Precious）或極緻卡超額每次 NT$900，付費方案無次數上限；正、附卡各自申請，持卡人本人使用，須有效卡且直接刷卡付款，不適用行動錢包。先上網預約及 NT$1 預授權（不請款），24 小時內簡訊核發電子卡，啟用後出示當日登機證、護照與電子卡；電子會員資格一年不等於可超過活動期使用。貴賓室最多停留 2 小時，同日同機場不同貴賓室間隔至少 2 小時；餐飲據點須間隔至少 5 小時。同行另付費，未滿 2 歲原則免費，2 歲起收費，各館規則優先。未公開之入場限制以館方為準。'
+  },
   lk: {
     label:'JCB 白金以上 · LoungeKey', badge:'JCB LoungeKey', terms:'jcb.0', reviewRefs:['jcb.renew2027'], aliases:'lk 白金 晶緻 極緻',
     from:'2026-01-01', until:'2026-12-31',
@@ -247,7 +253,7 @@ function roomMatches(guide,room,words,id){
   return words.every(word=>{
     if(Object.hasOwn(guide.airports,word.toUpperCase())) return word.toUpperCase()===room.code;
     if(/^(?:jcb)?金卡$/.test(word)) return id==='jp';
-    if(/^(?:jcb)?(?:白金|晶緻|極緻)卡?$/.test(word) && (word.startsWith('jcb')||id==='jp'||id==='lk')) return id==='jp'||id==='lk';
+    if(/^(?:jcb)?(?:白金|晶緻|極緻)卡?$/.test(word) && (word.startsWith('jcb')||['jp','lk','jcbuf'].includes(id))) return id==='jp'||id==='lk'||(id==='jcbuf'&&!word.includes('白金'));
     if(room.code==='TPE'&&/^(?:zone)?(?:a1?|c|d)(?:區)?$/.test(word)){
       const zone=word.replace(/^zone/,'').replace(/區$/,'');
       return room.aliases?.some(v=>simplify(v)==='zone'+zone)||false;
@@ -269,11 +275,11 @@ function roomMatches(guide,room,words,id){
       if(/^(國內線?|domestic)$/.test(word))return zones.includes('dom');
       if(/^(國際線?|international)$/.test(word))return zones.includes('intl');
     }
-    if(word==='jcb') return id==='jp'||id==='lk';
+    if(word==='jcb') return ['jp','lk','jcbuf'].includes(id);
     if(word==='lk'||word==='loungekey') return ['lk','mc','uhk','uprestige'].includes(id);
     if(['visa','威士','visa卡'].includes(word)) return ['visa','vca','vac'].includes(id);
     if(['vac','visaairportcompanion'].includes(word)) return id==='vca'||id==='vac';
-    if(word==='ufirst') return id==='visa'||id==='cathayuf';
+    if(word==='ufirst') return ['visa','cathayuf','jcbuf'].includes(id);
     if(word==='visa商務卡') return id==='visa';
     if(['大來','大來卡','大来','diners','dinersclub','dc'].includes(word)) return id==='dc'||id==='dcjp';
     if(['銀聯','銀聯卡','银联','unionpay'].includes(word)) return ['uhk','uprestige','ukr'].includes(id);
@@ -415,7 +421,7 @@ function startGuide(guide, host=null){
     'plazaCEB1':'環亞國內線館公告','plazaCEB2':'環亞國際線館公告',
     'hkg.rhythms':'環亞官網','hkg.autus':'香港航空','sk.icn':'環亞官網','mat.gold':'Walkerhill 官網','jewelSG':'星耀樟宜',
     'jp69':'IASS 官網','ckczs.1':'館別位置（Orico）','hg35.3':'環亞官網','ops.0':'環亞官網','ax.3':'美國運通','nar.0':'IASS 官網','klp.0':'飯店官網',
-    'cu.eva.bank':'國泰世華銀行','cu.eva.air':'長榮航空聯名卡條款','cu.eva.uf':'U.First 專案','cu.eva.list':'U.First 台灣據點','cu.eva.tsa':'長榮航空松山機場資訊','cu.eva.tsaAirport':'松山機場官網','dp.CDG':'龍騰出行','yul.op':'法國航空','LHRtime.0':'美國運通營業時間','LAXtime.1':'美國運通營業時間','JFKtime.0':'美國運通營業時間'
+    'cu.eva.bank':'國泰世華銀行','cu.eva.air':'長榮航空聯名卡條款','cu.eva.uf':'U.First 專案','cu.eva.list':'U.First 台灣據點','jcb.uf.list':'JCB U.First 專屬據點','jcb.uf.nrt':'成田機場館別','jcb.uf.oka':'那霸機場館別','cu.eva.tsa':'長榮航空松山機場資訊','cu.eva.tsaAirport':'松山機場官網','dp.CDG':'龍騰出行','yul.op':'法國航空','LHRtime.0':'美國運通營業時間','LAXtime.1':'美國運通營業時間','JFKtime.0':'美國運通營業時間'
   };
   const external=keys=>keys.map(key=>link(key,sources[key]||(key.startsWith('dp.')?'龍騰出行':'機場官網'))).join(' ');
   const validTime=plan=>plan.applyUntil?
@@ -430,7 +436,7 @@ function startGuide(guide, host=null){
   if(!host) $('date').textContent=guide.updated;
   for(const [label,ids] of [
     ['美國運通（台灣）',amexIds],['國泰世華（台灣）',['cathayuf','cathayeva']],['Visa',['visa','vca','vac']],['Mastercard',['mc']],
-    ['JCB',['jp','lk']],['Diners Club 大來',['dc','dcjp']],
+    ['JCB',['jp','lk','jcbuf']],['Diners Club 大來',['dc','dcjp']],
     ['銀聯 UnionPay',['uhk','uprestige','ukr']],['貴賓室會籍',['pp','dp']]
   ]){
     const group=document.createElement('optgroup');
@@ -631,7 +637,7 @@ function startGuide(guide, host=null){
     const tip=sideQuery&&amexIds.includes(id)?sideTip:
       id==='uprestige'&&day>='2027-02-01'?'限港澳發行的銀聯 Diamond Prestige 主卡本人。2027.02.01–06.30 每卡另有 5 次免費額度，同行者另付費。':plan?.tip;
     $('guide').innerHTML=plan?'<p>'+(expired?(plan.from&&day<plan.from?'本期權益將於 '+plan.from.replaceAll('-','.')+' 起適用。'+tip:'本期權益已不在適用期間，請查閱最新公告。'):plan.applyUntil&&day>plan.applyUntil?'請依簡訊及電子卡顯示的期限確認可用日期。':tip)+
-      (plan.until?' <b>'+validTime(plan)+'</b>':'')+' '+(id==='vac'?link('vipVisa','聖保羅條款')+' '+link('vipEze','布宜諾斯艾利斯條款'):link(sideQuery&&amexIds.includes(id)?'ax.directory':id==='amexeva'?'ax.evatw':plan.terms,'官方說明'))+(id==='vca'?' '+link('vac.ca.list','查完整名錄'):'')+(id==='cathayuf'?' '+link('cu.eva.list','查據點及餐廳'):'')+(id==='pp'?' '+link('at.1','美國運通條款'):'')+'</p>':
+      (plan.until?' <b>'+validTime(plan)+'</b>':'')+' '+(id==='vac'?link('vipVisa','聖保羅條款')+' '+link('vipEze','布宜諾斯艾利斯條款'):link(sideQuery&&amexIds.includes(id)?'ax.directory':id==='amexeva'?'ax.evatw':plan.terms,'官方說明'))+(id==='vca'?' '+link('vac.ca.list','查完整名錄'):'')+(id==='cathayuf'?' '+link('cu.eva.list','查據點及餐廳'):id==='jcbuf'?' '+link('jcb.uf.list','JCB 專屬據點（含餐廳）'):'')+(id==='pp'?' '+link('at.1','美國運通條款'):'')+'</p>':
       (visa?'<p>請依發卡地選擇方案。台灣商務卡適用 U.First，加拿大 VAC 以加拿大發行的指定卡為限。南美專屬館另有入場條件。</p>':
       '<p>時間以機場當地時間為準。免費次數、兒童與攜伴規定依卡別或會籍而異。</p>');
     const filters={airport:ap,program:id,terminal,query};

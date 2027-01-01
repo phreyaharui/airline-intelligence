@@ -200,5 +200,17 @@
       "https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=TSA"
     ],
     "hash": "9ad5db7a1b45a99cd7027dac2cc62b2c6eda0dd809edd8a2abde55e2d75d875b"
+  },
+  "jcbuf": {
+    "state": "issue",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "台日韓新方案申請、電子卡、免費與付費資格已核；官方109筆混合據點中確認39館，名古屋A/B及國內國際環亞、仁川寰宇限制及泛稱Sky Hub、T2西館現有247與機場官網231位置落差待確認，不把餐飲計入。",
+    "sources": [
+      "https://vip.canlead.com.tw/jcb/premium/viproom/",
+      "https://vip.canlead.com.tw/jcb/premium/viproom/location.aspx",
+      "https://www.specialoffers.jcb/zh-tw/services/other/cardoffers27/"
+    ],
+    "hash": "e720fb1a324c16b9ca133987af0fc8ffacb0dc97657ac3ac8953a52f0de93968"
   }
 }

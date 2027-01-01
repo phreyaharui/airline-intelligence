@@ -213,10 +213,12 @@ const airlines = [
       "tiers": "KrisFlyer → Elite Silver → Elite Gold",
       "qual": "連續 12 個月內累積 25,000 或 50,000 Elite miles，分別可取得銀卡或金卡。",
       "earn": "可搭新航、酷航及適用的合作航班累積，KrisFlyer 哩程可換機票或升艙。",
-      "extra": "Elite Gold 對應星空聯盟金卡。另設 PPS Club 與 Solitaire PPS Club，依指定高艙等消費的 PPS Value 認定。",
+      "extra": "Elite Gold 對應星空聯盟金卡。另設 PPS Club 與 Solitaire PPS Club，依指定高艙等消費的 PPS Value 認定。 2027/1/1 起非 PPS 的 KrisFlyer 年度里程碑：符合條件的 Elite miles 達 40,000／75,000／100,000，分別獲 5,000／10,000／20,000 哩兌換折抵券，可用指定新航執飛酬賓票或哩程升等（效期 12 個月、不可疊用）；按達標日認定，2026 已獲權益依原效期。只計新航、酷航及合格非飛行消費，入門／銀卡非飛行最多計 5,000，金卡最多 10,000 Elite miles。PPS 另有獨立規則。",
       "links": [
         "https://www.singaporeair.com/en_UK/us/ppsclub-krisflyer/krisflyer/krisflyer-elite-silver/",
-        "https://www.singaporeair.com/en_UK/us/ppsclub-krisflyer/krisflyer/krisflyer-elite-gold/"
+        "https://www.singaporeair.com/en_UK/us/ppsclub-krisflyer/krisflyer/krisflyer-elite-gold/",
+        "https://www.singaporeair.com/en_UK/bn/ppsclub-krisflyer/krisflyer/krisflyer-milestone-rewards/terms-conditions/",
+        "https://www.singaporeair.com/en_UK/au/ppsclub-krisflyer/programme-updates-2027/"
       ],
       "upgrades": {
         "period": "Elite miles",
@@ -1333,7 +1335,9 @@ const airlines = [
       "https://www.starlux-airlines.com/zh-Global/about-us/media-center/news/2019/news-202191213-3",
       "https://webassets2.starlux-airlines.com/zh-TW/Images/20250908-1-STARLUX-2024-ESG-EC-CH.pdf_tcm5-13135.pdf#page=7",
       "https://www.starlux-airlines.com/zh-TW/about-us/media-center/news/2023/20230427",
-      "https://latestnews.starlux-airlines.com/zh-TW/about-us/travel-advisories/advisories/latest-news/from-kaohsiung-to-kobe-okinawa"
+      "https://latestnews.starlux-airlines.com/zh-TW/about-us/travel-advisories/advisories/latest-news/from-kaohsiung-to-kobe-okinawa",
+      "https://www.kia.gov.tw/FIDS.html",
+      "https://www.city.kobe.lg.jp/a11380/843220492998.html"
     ],
     "registry": "https://www.iata.org/en/about/members/airline-list/starlux-airlines/605/",
     "id": "JX",
@@ -1358,8 +1362,8 @@ const airlines = [
         "10 月 25 日股票上市。"
       ],
       [
-        "2027（預定）",
-        "1 月 1 日高雄開站，每日直飛神戶及沖繩。官方表訂 JX360/361（神戶）、JX362/363（沖繩），最新時刻及實際首航以航空公司為準。"
+        "2027",
+        "1 月 1 日高雄開站，官方表訂每日神戶及沖繩。高雄機場 2027/1/1 當日班機動態確認 JX360 08:58 離站；JX361、362、363 僅列當日表訂，請查機場即時動態。"
       ]
     ],
     "program": {
@@ -1367,15 +1371,19 @@ const airlines = [
       "type": "自有",
       "tiers": "TRAVELER → ADVENTURER → EXPLORER → INSIGHTER",
       "qual": "各階連續 12 個月內，依序累積 30,000、50,000、120,000 卡級哩程，或 25、50、100 個有效航段。",
-      "earn": "搭乘合格航班累積卡級與獎勵哩程。兌換機票可用本人或符合條件的家庭帳戶哩程。 高雄－神戶／沖繩開航活動：2027/1/1–1/31，符合 J/C/D 或 Y/B/H/K/M/L 艙等的往返任一航班，每合格航段加贈 3,000 獎勵哩程（非卡級哩程）；須提供有效會員號碼，依規定成功補登亦適用。",
-      "extra": "晉升後效期 24 個月。三階續卡在效期內依序需 40,000、80,000、200,000 卡級哩程，或 40、80、140 個有效航段。",
+      "earn": "搭乘合格航班累積卡級與獎勵哩程。兌換機票可用本人或符合條件的家庭帳戶哩程。 高雄－神戶／沖繩開航活動：2027/1/1–1/31，符合 J/C/D 或 Y/B/H/K/M/L 艙等的往返任一航班，每合格航段加贈 3,000 獎勵哩程（非卡級哩程）；須提供有效會員號碼，依規定成功補登亦適用。 COSMILE 7.0.0 一般哩程累積排除包機機票；上述活動明列合格付費艙等，不能僅以航線包機分類推定個別票不合格。",
+      "extra": "晉升後效期 24 個月。三階續卡在效期內依序需 40,000、80,000、200,000 卡級哩程，或 40、80、140 個有效航段。 神戶市冬季班表將神戶航線（含高雄 JX360/361、台北及台中指定班號）列為國際包機；一般包機航班不適用酬賓機票或哩程升等，個別班號是否另有例外尚待星宇確認，不可直接套用一般台日哩程表。",
       "links": [
         "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_630_tcm5-10071.pdf#page=9",
         "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Manual%28zh-TW%29_651%29_tcm5-15727.pdf#page=10",
         "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Manual%28zh-TW%29_651%29_tcm5-15727.pdf#page=11",
         "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Manual%28zh-TW%29_651%29_tcm5-15727.pdf#page=15",
         "https://www.starlux-airlines.com/flights/zh-tw/member-specialoffers",
-        "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=16"
+        "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=16",
+        "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=12",
+        "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=17",
+        "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=24",
+        "https://www.city.kobe.lg.jp/a11380/kurashi/access/airport/internationalization.html"
       ],
       "upgrades": {
         "period": "卡級哩程或有效航段",

@@ -1595,7 +1595,7 @@ const awards = {
       "rows": [
         [
           "原票條件",
-          "限已開票的「基本」或「全額」票價，須為星宇班號且由星宇執飛。"
+          "限已開票的「基本」或「全額」票價，須為星宇班號且由星宇執飛。 不適用包機航班。"
         ],
         [
           "基本票價",
@@ -1624,6 +1624,10 @@ const awards = {
         [
           "升等後權益",
           "行李、Wi-Fi、預選座位依升等後艙等的全額票；改退票及未登機費沿用原票。哩程仍依原票，限累積 COSMILE。"
+        ],
+        [
+          "神戶航線適用限制",
+          "神戶市冬季班表將神戶航線（含高雄 JX360/361、台北及台中指定班號）列為國際包機；一般包機航班不適用酬賓機票或哩程升等，個別班號是否另有例外尚待星宇確認，不可直接套用一般台日哩程表。"
         ]
       ],
       "links": [
@@ -1649,7 +1653,7 @@ const awards = {
         ],
         [
           "現行 COSMILE 會員方案（升等表）",
-          "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=24"
+          "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=24"
         ],
         [
           "亞洲兩／四艙等升等標準",
@@ -1670,6 +1674,10 @@ const awards = {
         [
           "A330neo 兩艙等座位圖",
           "https://www.starlux-airlines.com/en-Global/experience/walk-into-starlux/our-fleet/a330neo"
+        ],
+        [
+          "神戶市國際包機冬季時刻表",
+          "https://www.city.kobe.lg.jp/a11380/kurashi/access/airport/internationalization.html"
         ]
       ],
       "chart": {
@@ -1764,7 +1772,7 @@ const awards = {
       "rows": [
         [
           "兌換資格",
-          "可使用本人或符合條件的家庭帳戶獎勵哩程。"
+          "可使用本人或符合條件的家庭帳戶獎勵哩程。 限星宇班號且實際執飛，不適用包機航班。"
         ],
         [
           "轉機與停留",
@@ -1789,13 +1797,17 @@ const awards = {
         [
           "多段或開口",
           "無法於線上選出的開口、中停或混艙行程，須洽星宇客服。酬賓票不可補差額升等。"
+        ],
+        [
+          "神戶航線適用限制",
+          "神戶市冬季班表將神戶航線（含高雄 JX360/361、台北及台中指定班號）列為國際包機；一般包機航班不適用酬賓機票或哩程升等，個別班號是否另有例外尚待星宇確認，不可直接套用一般台日哩程表。"
         ]
       ],
-      "note": "表列星宇自營航班，實際開放艙等依機型及酬賓機位而定。",
+      "note": "表列星宇自營航班，實際開放艙等依機型及酬賓機位而定。 包機航班不適用一般酬賓機票兌換，神戶個別班號例外未確認。",
       "links": [
         [
           "COSMILE 兌換表與行程規則",
-          "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_690_tcm5-17363.pdf#page=16"
+          "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=17"
         ],
         [
           "頭等艙新舊標準",
@@ -1808,6 +1820,10 @@ const awards = {
         [
           "A330neo 兩艙等座位圖",
           "https://www.starlux-airlines.com/en-Global/experience/walk-into-starlux/our-fleet/a330neo"
+        ],
+        [
+          "神戶市國際包機冬季時刻表",
+          "https://www.city.kobe.lg.jp/a11380/kurashi/access/airport/internationalization.html"
         ]
       ],
       "chart": {

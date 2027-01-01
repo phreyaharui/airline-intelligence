@@ -177,13 +177,16 @@
   },
   "TG": {
     "state": "issue",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "due": "2027-01-04",
-    "note": "泰航目錄補 BKK 商業館、CNX 兩國內外、HKT 國內、DAC KTM KUL SIN HKG 三環亞館；HKT北館暫停。泰航官網仍載 WE 舊資料，香港自營館未見機場支持，未新增。",
+    "note": "六館頭等艙及星盟金卡與泰航自家會籍分開；E1地勤24小時與旅客頁時段不同，國內館及其他例外待續查。",
     "sources": [
-      "https://www.thaiairways.com/en-th/content/ground-services/lounges/"
+      "https://www.thaiairways.com/en-th/content/ground-services/lounges/",
+      "https://www.thaiairways.com/en-th/content/status-and-benefits/",
+      "https://cad.www.ana.co.jp/en/se/travel-information/lounges/london/",
+      "https://www.thaiairways.com/thaigroundservices/services/commercial-lounge-services"
     ],
-    "hash": "e69357975c39c1f215b394a6a8b5a3eb40f4ad256a7498fc87025511b0f14364"
+    "hash": "c258e8eec4407819ea0c55ac6a2a19fd230729172a691febf167aedd2e418efa"
   },
   "TK": {
     "state": "issue",
@@ -1652,17 +1655,13 @@
   },
   "JX": {
     "state": "issue",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "due": "2027-01-04",
-    "note": "高雄官方機場頁、神戶站與 7.0 手冊再核；台中舊條款與 1/1 生效新制不同，需於 1/1 後核實當日實際營運及各外站。",
+    "note": "高雄機場1/1確認JX360 08:58離站；JX361/362/363與高雄GALACTIC實際營運、台中館實際入場待確認。",
     "sources": [
-      "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=15",
-      "https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf#page=16",
-      "https://www.starlux-airlines.com/zh-TW/check-in-fly/travel-information/airport-and-transportation/taiwan/kaohsiung",
-      "https://latestnews.starlux-airlines.com/zh-TW/about-us/travel-advisories/advisories/latest-news/from-kaohsiung-to-kobe-okinawa",
-      "https://www.starlux-airlines.com/en-NZ/check-in-fly/travel-information/airport-and-transportation/northeast-asia/japan/Kobe"
+      "https://www.kia.gov.tw/FIDS.html"
     ],
-    "hash": "70f887b75d9d0bacca7eea8fc269dae531b76f2caf85322ea828188b6655c812"
+    "hash": "94f638f29499c6fc5ffdaff411965d97ea73b7eb729277c897b9e17844210175"
   },
   "VN": {
     "state": "issue",
