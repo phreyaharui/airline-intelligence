@@ -1400,11 +1400,20 @@
       "country": "冰島",
       "group": "indie",
       "introOnly": false,
-      "roomRecords": 1,
-      "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 16,
+      "airportCount": 13,
+      "status": "partial",
+      "checked": "2027-01-01",
+      "sources": [
+        "https://www.icelandair.com/support/on-board/classes-of-service/",
+        "https://www.icelandair.com/support/airports/new-york-john-f-kennedy-jfk/",
+        "https://www.jfkairport.com/alerts-advisories/terminal-6-opening",
+        "https://www.icelandair.com/support/airports/frankfurt-fra/",
+        "https://www.icelandair.com/en-gb/support/airports/stockholm-arlanda-arn/",
+        "https://www.cph.dk/en/practical/workspaces-and-lounges/overview"
+      ],
+      "note": "新增15筆12外站；JFK航廈變更、FRA T3、各站費率/卡級分開；CPH Aviator暫停，CDG官方無權益；ARN/YVR/PDX館方時段或命名差異保留，其他航點與同行規則續查。",
+      "evidence": "tests/fi-lounge-review-20270101.md"
     },
     {
       "code": "BT",
@@ -1448,11 +1457,20 @@
       "country": "巴林",
       "group": "indie",
       "introOnly": false,
-      "roomRecords": 3,
-      "airportCount": 3,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 30,
+      "airportCount": 29,
+      "status": "partial",
+      "checked": "2027-01-01",
+      "sources": [
+        "https://www.gulfair.com/flying-with-us/at-the-airport/falcon-gold-lounge",
+        "https://www.gulfair.com/en/destination-guide",
+        "https://www.bahrainairport.bh/airport-service/?category=1574&service=1585",
+        "https://www.gulfair.com/falconflyer/membership-benefits",
+        "https://www.gulfair.com/transparency/fees-and-services",
+        "https://www.hyderabad.aero/travellers/conveniences-relax"
+      ],
+      "note": "官方選單38城市逐站，新增27筆／26座機場，9站名錄/航點或館名衝突保留公告；現行其他航點及館別時段、兒童與單館同行條款續查。",
+      "evidence": "tests/gf-lounge-review-20270101.md"
     },
     {
       "code": "KU",

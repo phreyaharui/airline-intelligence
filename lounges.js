@@ -466,7 +466,11 @@ const loungeGuide = {
   "KBL": "喀布爾",
   "JTR": "聖托里尼",
   "CCJ": "科澤科德",
-  "NCL": "紐卡索"
+  "NCL": "紐卡索",
+  "NJF": "納傑夫",
+  "LYP": "費薩拉巴德",
+  "MUX": "木爾坦",
+  "KRT": "喀土穆"
  },
  "links": [
   [
@@ -5908,6 +5912,126 @@ const loungeGuide = {
   [
    "Priority Pass 華沙 PRELUDIUM 申根館",
    "https://www.prioritypass.com/en-GB/lounges/poland/warsaw-chopin/waw3-preludium-lounge"
+  ],
+  [
+   "海灣航空 · 會員級別貴賓室",
+   "https://www.gulfair.com/falconflyer/membership-benefits"
+  ],
+  [
+   "海灣航空金卡 · 合作館資格",
+   "https://www.gulfair.com/falconflyer/membership/tiers/gold"
+  ],
+  [
+   "海灣航空黑卡 · 合作館資格",
+   "https://www.gulfair.com/falconflyer/membership/tiers/black"
+  ],
+  [
+   "海灣航空 · 各站收費",
+   "https://www.gulfair.com/transparency/fees-and-services"
+  ],
+  [
+   "海灣航空 · 航點",
+   "https://www.gulfair.com/en/destination-guide"
+  ],
+  [
+   "樟宜機場 · SATS Premier",
+   "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/sats-premier-lounge.html?category=amenities"
+  ],
+  [
+   "樟宜機場 · 航司航廈",
+   "https://www.changiairport.com/au/en/help/changi-app/baggage-tracker.html"
+  ],
+  [
+   "海德拉巴機場 · 現行貴賓室名錄",
+   "https://www.hyderabad.aero/travellers/conveniences-relax"
+  ],
+  [
+   "法航 · 巴黎航廈更名",
+   "https://armenia.airfrance.com/information/aeroport/changement-noms-terminaux-cdg"
+  ],
+  [
+   "冰島航空 · Saga 會員禮遇",
+   "https://www.icelandair.com/frequent-flyer/levels/"
+  ],
+  [
+   "冰島航空 · JFK 機場資訊",
+   "https://www.icelandair.com/support/airports/new-york-john-f-kennedy-jfk/"
+  ],
+  [
+   "冰島航空 · FRA 機場資訊",
+   "https://www.icelandair.com/support/airports/frankfurt-fra/"
+  ],
+  [
+   "冰島航空 · BOS 機場資訊",
+   "https://www.icelandair.com/en-gb/support/airports/boston-logan-bos/"
+  ],
+  [
+   "冰島航空 · LHR 機場資訊",
+   "https://www.icelandair.com/en-ca/support/airports/london-heathrow-lhr/"
+  ],
+  [
+   "冰島航空 · CPH 機場資訊",
+   "https://www.icelandair.com/en-gb/support/airports/copenhagen-kastrup-cph/"
+  ],
+  [
+   "冰島航空 · OSL 機場資訊",
+   "https://www.icelandair.com/en-gb/support/airports/oslo-gardermoen-osl/"
+  ],
+  [
+   "冰島航空 · ARN 機場資訊",
+   "https://www.icelandair.com/en-gb/support/airports/stockholm-arlanda-arn/"
+  ],
+  [
+   "冰島航空 · AMS 機場資訊",
+   "https://www.icelandair.com/support/airports/amsterdam-schiphol-ams/"
+  ],
+  [
+   "冰島航空 · YYZ 機場資訊",
+   "https://www.icelandair.com/support/airports/toronto-pearson-yyz/"
+  ],
+  [
+   "冰島航空 · YVR 機場資訊",
+   "https://www.icelandair.com/support/airports/vancouver-yvr/"
+  ],
+  [
+   "冰島航空 · SEA 機場資訊",
+   "https://www.icelandair.com/support/airports/seattle-tacoma-sea/"
+  ],
+  [
+   "冰島航空 · PDX 機場資訊",
+   "https://www.icelandair.com/support/airports/portland-pdx/"
+  ],
+  [
+   "冰島航空 · CDG 機場資訊",
+   "https://www.icelandair.com/support/airports/paris-charles-de-gaulle-cdg/"
+  ],
+  [
+   "甘迺迪機場 · 第六航廈啟用",
+   "https://www.jfkairport.com/alerts-advisories/terminal-6-opening"
+  ],
+  [
+   "法航 · 法蘭克福新館",
+   "https://corporate.airfrance.com/en/press-releases/air-france-unveils-its-new-lounge-frankfurt-airport"
+  ],
+  [
+   "哥本哈根機場 · 暫停館別",
+   "https://www.cph.dk/en/practical/workspaces-and-lounges/overview"
+  ],
+  [
+   "阿蘭達機場 · Pearl C37",
+   "https://www.swedavia.com/arlanda/service/pearl-lounge32"
+  ],
+  [
+   "阿蘭達機場 · SAS E1",
+   "https://www.swedavia.com/arlanda/service/sas-business-scandinavian2/"
+  ],
+  [
+   "Escape Lounge · 波特蘭時段",
+   "https://escapelounges.com/us/airport-lounges/portland/"
+  ],
+  [
+   "環亞 · 溫哥華國際線 D 翼",
+   "https://www.plazapremiumlounge.com/en-uk/find/americas/canada/vancouver/vancouver-international-airport/international-departures-pier-d-gate-67"
   ]
  ],
  "records": {
@@ -48735,6 +48859,238 @@ const loungeGuide = {
       1037
      ],
      "note": "2025/4/1 後訂購 Saga Premium 普通票僅含 KEF 館；北美旅行業通路過渡期至 2025/5/1。Saga Premium Flex 與會籍外站依指定館，非所有機場均有。"
+    },
+    {
+     "code": "JFK",
+     "name": "Horizons Lounge",
+     "area": "T6 · 安檢後夾層 · 10:00–02:00",
+     "kind": "合約",
+     "access": "持合資格 Saga Premium Flex 機票，或符合指定館條件的 Saga Silver／Gold 會員（FI 班號實際執飛定期／包機）。2025/4/1 後購買一般 Saga Premium 只含 KEF，不含此站。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "較舊英國站頁列 T7；機場 2026/12/3 已公告 T7 關閉，依現行 T6。",
+     "links": [
+      1370,
+      1383,
+      428,
+      1037,
+      1369
+     ]
+    },
+    {
+     "code": "FRA",
+     "name": "Air France KLM Lounge",
+     "area": "T3 · 05:00–21:30",
+     "kind": "合約",
+     "access": "持合資格 Saga Premium Flex 機票，或符合指定館條件的 Saga Silver／Gold 會員（FI 班號實際執飛定期／包機）。2025/4/1 後購買一般 Saga Premium 只含 KEF，不含此站。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "法航主管館自2026/9/1開放；冰航指定資格與法航／天合自身入場資格分開。",
+     "links": [
+      1371,
+      1384,
+      428,
+      1037,
+      1369
+     ]
+    },
+    {
+     "code": "BOS",
+     "name": "Air France Lounge",
+     "area": "T E · E4 附近 · 航空公司列 08:00–22:30",
+     "kind": "合約",
+     "access": "持合資格 Saga Premium Flex 機票，或符合指定館條件的 Saga Silver／Gold 會員（FI 班號實際執飛定期／包機）。2025/4/1 後購買一般 Saga Premium 只含 KEF，不含此站。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "時段依館方及當班通知。",
+     "links": [
+      1372,
+      428,
+      1037,
+      1369
+     ]
+    },
+    {
+     "code": "LHR",
+     "name": "Plaza Premium Lounge",
+     "area": "T2 · 轉機櫃檯附近 · 航空公司列 05:00–21:30",
+     "kind": "合約",
+     "access": "持合資格 Saga Premium Flex 機票，或符合指定館條件的 Saga Silver／Gold 會員（FI 班號實際執飛定期／包機）。2025/4/1 後購買一般 Saga Premium 只含 KEF，不含此站。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "時段依館方及當班通知。",
+     "links": [
+      1373,
+      428,
+      1037,
+      1369
+     ]
+    },
+    {
+     "code": "CPH",
+     "name": "SAS Lounge",
+     "area": "T3 · C10 對面 · 航空公司列 05:00–22:30",
+     "kind": "合約",
+     "access": "持合資格 Saga Premium Flex 機票，或符合指定館條件的 Saga Silver／Gold 會員（FI 班號實際執飛定期／包機）。2025/4/1 後購買一般 Saga Premium 只含 KEF，不含此站。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "冰航另列 Aviator Lounge，但機場公告暫停，合格館按報到時通知。",
+     "links": [
+      1374,
+      1385,
+      428,
+      1037,
+      1369
+     ]
+    },
+    {
+     "code": "OSL",
+     "name": "SAS Lounge",
+     "area": "E2 登機門上方 · 航空公司列 05:00–21:30",
+     "kind": "合約",
+     "access": "持合資格 Saga Premium Flex 機票，或符合指定館條件的 Saga Silver／Gold 會員（FI 班號實際執飛定期／包機）。2025/4/1 後購買一般 Saga Premium 只含 KEF，不含此站。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "此站兩館分開，不能任意擇一；依冰航指定館。",
+     "links": [
+      1375,
+      428,
+      1037,
+      1369
+     ]
+    },
+    {
+     "code": "OSL",
+     "name": "OSL Lounge",
+     "area": "E2 登機門上方 · 航空公司列 05:15–20:30",
+     "kind": "合約",
+     "access": "持合資格 Saga Premium Flex 機票，或符合指定館條件的 Saga Silver／Gold 會員（FI 班號實際執飛定期／包機）。2025/4/1 後購買一般 Saga Premium 只含 KEF，不含此站。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "此站兩館分開，不能任意擇一；依冰航指定館。",
+     "links": [
+      1375,
+      428,
+      1037,
+      1369
+     ]
+    },
+    {
+     "code": "ARN",
+     "name": "SAS Lounge",
+     "area": "T5 · E1 上層 · 航空公司列 05:30–22:30",
+     "kind": "合約",
+     "access": "Saga Gold 及符合票種資格者；2025/4/1 後單憑 Saga Premium 普通票不適用外站，需 Saga Premium Flex 或其他獲邀資格。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "機場標示隨 SAS 首班前1小時至末班前30分鐘；與 Mastercard F26 館分開。",
+     "links": [
+      1376,
+      1387,
+      428,
+      1037,
+      1369
+     ]
+    },
+    {
+     "code": "ARN",
+     "name": "Pearl Lounge（Menzies／C37）",
+     "area": "T5 · C37 安檢後 · 06:30–20:00",
+     "kind": "合約",
+     "access": "冰航明列 Saga Silver 可使用 Menzies C37 指定館；其他票種與卡級依當班邀請。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "冰航名錄稱 Menzies Lounge、列至20:30，機場同位置標為 Pearl、列至20:00，依實際邀請。",
+     "links": [
+      1376,
+      1386,
+      428,
+      1037,
+      1369
+     ]
+    },
+    {
+     "code": "AMS",
+     "name": "Star Alliance Lounge 27",
+     "area": "Departure Hall 1 · 3 樓 Panorama Deck · 航空公司列 05:30–21:00",
+     "kind": "合約",
+     "access": "持合資格 Saga Premium Flex 機票，或符合指定館條件的 Saga Silver／Gold 會員（FI 班號實際執飛定期／包機）。2025/4/1 後購買一般 Saga Premium 只含 KEF，不含此站。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "冰航不是星盟成員；此為冰航指定合約入場，不因持星盟會籍自動取得。",
+     "links": [
+      1377,
+      428,
+      1037,
+      1369
+     ]
+    },
+    {
+     "code": "YYZ",
+     "name": "Plaza Premium Lounge（Concourse C）",
+     "area": "T3 · 國際線 C 區 · C33 對面 · 航空公司列 05:30–01:00",
+     "kind": "合約",
+     "access": "持合資格 Saga Premium Flex 機票，或符合指定館條件的 Saga Silver／Gold 會員（FI 班號實際執飛定期／包機）。2025/4/1 後購買一般 Saga Premium 只含 KEF，不含此站。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "依實際飛機停靠區域及指定邀請。",
+     "links": [
+      1378,
+      428,
+      1037,
+      1369
+     ]
+    },
+    {
+     "code": "YYZ",
+     "name": "Plaza Premium Lounge（Infield Concourse）",
+     "area": "Infield Concourse 入口右側 · 航空公司列 15:00–22:00",
+     "kind": "合約",
+     "access": "持合資格 Saga Premium Flex 機票，或符合指定館條件的 Saga Silver／Gold 會員（FI 班號實際執飛定期／包機）。2025/4/1 後購買一般 Saga Premium 只含 KEF，不含此站。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "與 C 區主館不同；依當班登機區及動線。",
+     "links": [
+      1378,
+      428,
+      1037,
+      1369
+     ]
+    },
+    {
+     "code": "YVR",
+     "name": "Plaza Premium Lounge",
+     "area": "國際線 D 區 4 樓 · D67–D68 之間 · 館方 06:30–01:00",
+     "kind": "合約",
+     "access": "持合資格 Saga Premium Flex 機票，或符合指定館條件的 Saga Silver／Gold 會員（FI 班號實際執飛定期／包機）。2025/4/1 後購買一般 Saga Premium 只含 KEF，不含此站。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "冰航列至01:30，館方目前列至01:00；一般館與同區 Plaza Premium First 分開。",
+     "links": [
+      1379,
+      1389,
+      428,
+      1037,
+      1369
+     ]
+    },
+    {
+     "code": "SEA",
+     "name": "Alaska Lounge",
+     "area": "西雅圖主航廈 · 指定分館依當班邀請",
+     "kind": "合約",
+     "access": "持合資格 Saga Premium Flex 機票，或符合指定館條件的 Saga Silver／Gold 會員（FI 班號實際執飛定期／包機）。2025/4/1 後購買一般 Saga Premium 只含 KEF，不含此站。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "冰航僅連結 Alaska Lounge 全館名錄，不能直接推定可使用所有分館。",
+     "links": [
+      1380,
+      428,
+      1037,
+      1369
+     ]
+    },
+    {
+     "code": "PDX",
+     "name": "Escape Lounge",
+     "area": "D 區 · D8–D10 之間 · 館方 06:00–19:00",
+     "kind": "合約",
+     "access": "持合資格 Saga Premium Flex 機票，或符合指定館條件的 Saga Silver／Gold 會員（FI 班號實際執飛定期／包機）。2025/4/1 後購買一般 Saga Premium 只含 KEF，不含此站。",
+     "guest": "依當站邀請；KEF 本館攜伴優惠不適用所有外站。",
+     "note": "冰航頁列04:30–00:00，營運方現行頁列06:00–19:00；以當日較保守的館方時段為準。",
+     "links": [
+      1381,
+      1388,
+      428,
+      1037,
+      1369
+     ]
     }
    ]
   },
@@ -49223,7 +49579,9 @@ const loungeGuide = {
       432,
       433,
       1019,
-      1020
+      1020,
+      1360,
+      1363
      ],
      "rules": [
       [
@@ -49243,7 +49601,7 @@ const loungeGuide = {
        "可免費帶 2 人"
       ]
      ],
-     "note": "一般在起飛前 3–4 小時開放入場，請依當班通知。巴林機場公告自 2026 年 10 月 7 日起整修，原有資格不變，請於報到時確認當日使用館別。"
+     "note": "一般在起飛前 3–4 小時開放入場，請依當班通知。巴林機場公告自 2026 年 10 月 7 日起整修，原有資格不變，請於報到時確認當日使用館別。 原自營館標示的付費方案不推定適用替代館。"
     },
     {
      "code": "DXB",
@@ -49254,7 +49612,9 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       432,
-      433
+      433,
+      1360,
+      1363
      ],
      "rules": [
       [
@@ -49274,7 +49634,7 @@ const loungeGuide = {
        "可免費帶 2 人"
       ]
      ],
-     "note": "一般在起飛前 3–4 小時開放入場，請依當班通知。"
+     "note": "一般在起飛前 3–4 小時開放入場，請依當班通知。 官網付費預購 USD 40.43、現場 USD 42.55；會員亦列 AED 150 或 3,000 哩/人，依交易時價格。"
     },
     {
      "code": "LHR",
@@ -49285,7 +49645,9 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       432,
-      433
+      433,
+      1360,
+      1363
      ],
      "rules": [
       [
@@ -49305,7 +49667,900 @@ const loungeGuide = {
        "可免費帶 2 人"
       ]
      ],
-     "note": "一般在起飛前 3–4 小時開放入場，請依當班通知。"
+     "note": "一般在起飛前 3–4 小時開放入場，請依當班通知。 官網列現場 USD 94.68，無預購價；會員亦列 GBP 40 或 5,000 哩/人，依實際交易。"
+    },
+    {
+     "code": "AUH",
+     "name": "Pearl Lounge",
+     "area": "出境區 1 樓",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "ELQ",
+     "name": "Tasheel Lounge",
+     "area": "出境大廳",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "AMM",
+     "name": "Crown Lounge",
+     "area": "南航廈 3 樓",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "ATH",
+     "name": "Aristotle Onassis Lounge",
+     "area": "A 區管制區 · A9 登機門對面",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "BKK",
+     "name": "Miracle Lounge",
+     "area": "3 樓（航空公司未列明指廊）",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "CAI",
+     "name": "CAA & EAS Lounges",
+     "area": "出境大廳（航空公司未分列個別館）",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "CMB",
+     "name": "Araliya Lounge",
+     "area": "1 樓 · 免稅店旁",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "DMM",
+     "name": "Plaza Premium Lounge",
+     "area": "出境大廳",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "DEL",
+     "name": "Encalm Privé",
+     "area": "轉機區",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "DAC",
+     "name": "Balaka Lounge",
+     "area": "出境大廳 · 出境查驗後",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "DOH",
+     "name": "Oryx Lounge South",
+     "area": "免稅商場南區 2 樓 · 熊造景旁電梯",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "DOH",
+     "name": "Oryx Lounge North",
+     "area": "免稅商場北區 2 樓 · Tudor 店附近",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "FRA",
+     "name": "Priority Lounge",
+     "area": "E 區",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "ISB",
+     "name": "CIP Lounge",
+     "area": "出境候機區",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "IST",
+     "name": "IGA Lounge",
+     "area": "出境查驗後左側",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "JED",
+     "name": "First Class Lounge",
+     "area": "出境大廳（未列明航廈及分館）",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "KWI",
+     "name": "Dasman Lounge",
+     "area": "夾層",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "LHE",
+     "name": "CIP Lounge",
+     "area": "出境大廳",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "LCA",
+     "name": "Swissport Executive Lounge",
+     "area": "出境區 3 樓",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "MXP",
+     "name": "Premium Lounge",
+     "area": "B50 登機門",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "DME",
+     "name": "Airport Business Lounge",
+     "area": "出境大廳",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "BOM",
+     "name": "Adani Lounge",
+     "area": "T2 · 3 樓西翼",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "MUC",
+     "name": "Airport World Lounge",
+     "area": "B 轉機區",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "MCT",
+     "name": "TAV primeclass Lounge",
+     "area": "出境查驗及安檢後",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "NJF",
+     "name": "CIP Lounge",
+     "area": "主航廈安檢後出境區",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "SIN",
+     "name": "SATS Premier Lounge",
+     "area": "T3 · 轉機區 3 樓 · 24 小時",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362,
+      1365,
+      1366
+     ],
+     "note": "官方外站目錄列館名及位置；機場另確認時段及航廈。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
+    },
+    {
+     "code": "TRV",
+     "name": "Ruby Arena",
+     "area": "新國際航廈安檢後候機區",
+     "kind": "合約",
+     "access": "官方指定外站合作館：海灣航空實際執飛的合格 Falcon Gold 商務艙、Falconflyer 銀／金／黑卡。非 GF 實際執飛的共掛票不含此項免費入場。",
+     "guest": "依當站邀請；會員禮遇見下方",
+     "rules": [
+      [
+       "Falcon Gold 商務艙",
+       "依入場邀請"
+      ],
+      [
+       "Falconflyer 銀卡",
+       "憑本人會籍入場"
+      ],
+      [
+       "Falconflyer 金卡",
+       "會員禮遇為同搭 GF 1 位同行者，指定館仍依當班邀請"
+      ],
+      [
+       "Falconflyer 黑卡",
+       "會員禮遇為同搭 GF 2 位同行者，指定館仍依當班邀請"
+      ]
+     ],
+     "links": [
+      432,
+      1360,
+      1361,
+      1362
+     ],
+     "note": "官方外站目錄列館名及位置，未列實際營業時段。 通常自起飛前 3–4 小時開放，實際入場、分館、同行及兒童規則依報到邀請。"
     }
    ]
   },
@@ -52251,6 +53506,114 @@ const loungeGuide = {
     "links": [
      1336,
      1337
+    ]
+   }
+  },
+  "GF": {
+   "BAH": {
+    "title": "Falcon Gold 自營館整修，使用 Pearl Lounge",
+    "text": "巴林機場公告 2026/10/7 起整修；符合資格者使用 Pearl Lounge，既有資格不變。實際復業日期以機場公告為準。",
+    "links": [
+     433,
+     1019,
+     432
+    ]
+   },
+   "MAA": {
+    "title": "清奈指定館名稱請向報到櫃檯確認",
+    "text": "航空公司全球名錄仍列 Oberoi Clipper Lounge（出境區 1 樓）；請於報到時確認實際館名及分館。",
+    "links": [
+     432,
+     1364
+    ]
+   },
+   "HYD": {
+    "title": "合作館名稱與機場現行名錄不同",
+    "text": "海灣航空官方列 Plaza Premium Lounge；海德拉巴機場目前列 Encalm Lounge（國際／國內離境區）。請以 GF 當班通知的指定館為準。",
+    "links": [
+     432,
+     1367
+    ]
+   },
+   "MNL": {
+    "title": "馬尼拉指定館請向報到櫃檯確認",
+    "text": "海灣航空名錄仍列 Pagstop Lounge（4 樓 Hariraya 餐廳旁）；請以當班通知的館名及航廈為準。",
+    "links": [
+     432,
+     1364
+    ]
+   },
+   "COK": {
+    "title": "柯枝站指定館請確認",
+    "text": "官方名錄列 Casino Flight Services（出境區），實際館名、入場動線、營業時間請洽航空公司。",
+    "links": [
+     432,
+     1364
+    ]
+   },
+   "CDG": {
+    "title": "巴黎指定館及動線請確認",
+    "text": "官方列 Air France Lounge（2A 與 2C 之間管制區 2 樓）；現行館名及邀請請洽航空公司。3/16 起機場將更名 2A、2C 為 T3，原位置不變。",
+    "links": [
+     432,
+     1368
+    ]
+   },
+   "LYP": {
+    "title": "費薩拉巴德航班與指定館請確認",
+    "text": "官方舊合作目錄列 CIP Lounge（出境大廳），目前目的地指南未列此站，請先向 GF 確認當班航班及邀請。",
+    "links": [
+     432,
+     1364
+    ]
+   },
+   "MUX": {
+    "title": "木爾坦航班與指定館請確認",
+    "text": "官方合作目錄列 CIP Lounge（出境大廳），目前目的地指南未列此站，請先向 GF 確認當班航班及邀請。",
+    "links": [
+     432,
+     1364
+    ]
+   },
+   "PEW": {
+    "title": "白沙瓦航班與指定館請確認",
+    "text": "官方合作目錄列 Executive Lounge（航廈外、出境大廳旁）；現行 GF 航班、場站及動線請洽航空公司。",
+    "links": [
+     432,
+     1364
+    ]
+   },
+   "KRT": {
+    "title": "喀土穆航班與指定館請確認",
+    "text": "官方合作目錄仍列 Chief Lounge（出境大廳），目前目的地指南未列此站；請先向 GF 確認現行航班與館別營運。",
+    "links": [
+     432,
+     1364
+    ]
+   }
+  },
+  "FI": {
+   "JFK": {
+    "title": "第六航廈已啟用，原第七航廈關閉",
+    "text": "機場公告12/3/2026起新T6啟用，T7已關閉。冰航目前指定 Horizons Lounge，另有個別舊地區頁仍列 T7，請依現行航廈。",
+    "links": [
+     1383,
+     1370
+    ]
+   },
+   "CPH": {
+    "title": "Aviator Lounge 暫停營業公告",
+    "text": "冰航站點仍列 Aviator Lounge T2（週五閉館），但哥本哈根機場現行總覽公告 Carlsberg Aviator Lounge 暫停；請於報到確認替代館，不逕往原址。SAS Lounge 另列。",
+    "links": [
+     1385,
+     1374
+    ]
+   },
+   "CDG": {
+    "title": "目前無航空公司指定貴賓室",
+    "text": "冰島航空目前的巴黎戴高樂機場頁（第一航廈）說明本站未提供貴賓室服務；其他自費或信用卡入場另依館方資格。",
+    "links": [
+     1382
     ]
    }
   }

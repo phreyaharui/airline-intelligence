@@ -1129,16 +1129,18 @@
   },
   "GF": {
     "state": "issue",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "due": "2027-01-04",
-    "note": "三自營站位置、DXB/LHR 時段、BAH Pearl 替代館及會員規則查核。官方 Other Lounges 城市下拉未返回完整合約館列表，外站未確認。",
+    "note": "官方38城市逐站名錄，30筆/29機場，9站名錄與航點/館名未明留公告。新航點未列與各館營業、同行/孩童細則續查。",
     "sources": [
       "https://www.gulfair.com/flying-with-us/at-the-airport/falcon-gold-lounge",
       "https://www.bahrainairport.bh/airport-service/?category=1574&service=1585",
-      "https://www.gulfair.com/en/flying-with-us/at-the-airport/bahrain-falcon-gold-lounge",
-      "https://www.bahrainairport.bh/faq/"
+      "https://www.gulfair.com/falconflyer/membership-benefits",
+      "https://www.gulfair.com/transparency/fees-and-services",
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/sats-premier-lounge.html?category=amenities",
+      "https://www.changiairport.com/au/en/help/changi-app/baggage-tracker.html"
     ],
-    "hash": "36db412d26246e1cf3af0550f81241e8ed1c7b838e2243784e2cd955b8ca6eea"
+    "hash": "179c2c8dc50a53c114d1cbdfd0f53c3f6172d999f02b51bf47238a40405580b2"
   },
   "NH": {
     "state": "issue",
@@ -1382,17 +1384,24 @@
   },
   "FI": {
     "state": "issue",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "due": "2027-01-04",
-    "note": "補 KEF 申根區、05–17 GMT、Silver/Gold 攜伴；2025/4/1 普通 Saga Premium 外站撤，Flex 仍按站，未取得外站全清單。",
+    "note": "新增15筆12外站指定館，JFK T6與FRA T3；各卡票與舊票資格區分。CPH Aviator暫停、CDG無指定館，其他航點、攜伴及館方時段差異續查。",
     "sources": [
       "https://www.icelandair.com/support/lounge-access/",
-      "https://www.icelandair.com/support/airports/saga-lounge/",
-      "https://www.icelandair.com/support/pre-flight/connecting-at-keflavik/",
-      "https://pixels.icelandair.com/4fab1af0-003b-4530-878e-602c1a7e0492.pdf#page=1",
-      "https://www.icelandair.com/support/on-board/classes-of-service/"
+      "https://www.icelandair.com/support/on-board/classes-of-service/",
+      "https://www.icelandair.com/support/airports/new-york-john-f-kennedy-jfk/",
+      "https://www.jfkairport.com/alerts-advisories/terminal-6-opening",
+      "https://www.icelandair.com/frequent-flyer/levels/",
+      "https://www.icelandair.com/support/airports/frankfurt-fra/",
+      "https://corporate.airfrance.com/en/press-releases/air-france-unveils-its-new-lounge-frankfurt-airport",
+      "https://www.icelandair.com/en-gb/support/airports/copenhagen-kastrup-cph/",
+      "https://www.cph.dk/en/practical/workspaces-and-lounges/overview",
+      "https://www.icelandair.com/en-gb/support/airports/stockholm-arlanda-arn/",
+      "https://www.swedavia.com/arlanda/service/pearl-lounge32",
+      "https://www.icelandair.com/support/airports/vancouver-yvr/"
     ],
-    "hash": "3fd555556fc5fb12935e3b1547a92aacade02132f7f57a4cfa0379596a45d184"
+    "hash": "ea0f2162dd580a00425a4bd8c1669c8e87c053543d1fd21fdf2a362b5006c3c1"
   },
   "WB": {
     "state": "issue",
@@ -2222,5 +2231,47 @@
       "https://www.prioritypass.com/en-GB/lounges/poland/warsaw-chopin/waw3-preludium-lounge"
     ],
     "hash": "48d2861f7dc46cc146755bec05df5ad3f260a52e2193ff0c8ea0045bec343d33"
+  },
+  "GF.BAH": {
+    "state": "issue",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "原館10/7整修，替代Pearl資格不變；實際復業待證。",
+    "sources": [
+      "https://www.bahrainairport.bh/airport-service/?category=1574&service=1585",
+      "https://www.gulfair.com/en/flying-with-us/at-the-airport/bahrain-falcon-gold-lounge",
+      "https://www.gulfair.com/flying-with-us/at-the-airport/falcon-gold-lounge"
+    ],
+    "hash": "e5018e257a85aeab7e30f71d4ca789ca0bf1ddc2a2c1b92eaa8edabe406dfb83"
+  },
+  "FI.CPH": {
+    "state": "issue",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "機場公告Carlsberg Aviator暫停，冰航仍列；實際替代邀請須確認，SAS另列。",
+    "sources": [
+      "https://www.cph.dk/en/practical/workspaces-and-lounges/overview",
+      "https://www.icelandair.com/en-gb/support/airports/copenhagen-kastrup-cph/"
+    ],
+    "hash": "b64c33523980a4dc834106bf2e488c23ec380cef1f6d85dea5abd83f14c40410"
+  },
+  "FI.CDG": {
+    "state": "done",
+    "date": "2027-01-01",
+    "note": "冰航當前巴黎第一航廈站點頁明示不提供貴賓室。",
+    "sources": [
+      "https://www.icelandair.com/support/airports/paris-charles-de-gaulle-cdg/"
+    ],
+    "hash": "a5b6f34d3a5b17264b5832e080b91a95e132237a626adc67d0841257a624babc"
+  },
+  "FI.JFK": {
+    "state": "done",
+    "date": "2027-01-01",
+    "note": "機場12/3 T6開T7關，冰航現行美國頁T6 Horizons。",
+    "sources": [
+      "https://www.jfkairport.com/alerts-advisories/terminal-6-opening",
+      "https://www.icelandair.com/support/airports/new-york-john-f-kennedy-jfk/"
+    ],
+    "hash": "fa567d17d7489c36460fc69b81b380b2925c2d22a3a5522baf3795f2ef7af7aa"
   }
 }

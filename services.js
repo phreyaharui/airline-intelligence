@@ -1242,7 +1242,7 @@ const serviceNotes = {
    "0 或 1 件 23 kg",
    "Light 另購，Standard 及 Flex 為 1 件 23 kg，多航司聯程另查。"
   ],
-  "access": "Saga Premium 自2025/4/1後訂票僅含 KEF Saga Lounge；北美旅行業通路延至2025/5/1訂票。Saga Premium Flex 仍含適用外站館。機場購買 Saga Premium 升等只含 KEF 館，不含外站。Saga Silver/Gold 搭冰島航空 FI 班號自營定期／包機，可進合資格館；其他航司班號共掛不能只憑會籍。",
+  "access": "Saga Premium 自2025/4/1後訂票僅含 KEF Saga Lounge；北美旅行業通路延至2025/5/1訂票。Saga Premium Flex 仍含適用外站館。機場購買 Saga Premium 升等只含 KEF 館，不含外站。Saga Silver/Gold 搭冰島航空 FI 班號自營定期／包機，可進合資格館；其他航司班號共掛不能只憑會籍。 外站指定館按各站邀請；JFK T6 Horizons、FRA T3 法航 KLM 等已補。巴黎 CDG 目前無指定館。",
   "bagSources": [
    [
     "行李 · icelandair.com",
@@ -1427,7 +1427,7 @@ const serviceNotes = {
    "依航線試算",
    "請用官網輸入實際航段和票價。單件重量上限不等於票價內含額度。"
   ],
-  "access": "Falcon Gold 商務艙及 Falconflyer Black／Gold／Silver 搭海灣航空實際執飛航班，使用自營或指定外站合作館（非 GF 實際執飛之共掛不含）。通常起飛前3–4小時入場，依站點。有付費或哩程兌換入場。巴林自營館2026/10/7起整修，期間合格旅客使用 The Pearl Lounge；官網仍列臨時方案。DXB T1 05:00–00:00，LHR T4 06:00–22:00。",
+  "access": "Falcon Gold 商務艙及 Falconflyer Black／Gold／Silver 搭海灣航空實際執飛航班，使用自營或指定外站合作館（非 GF 實際執飛之共掛不含）。通常起飛前3–4小時入場，依站點。有付費或哩程兌換入場。巴林自營館2026/10/7起整修，期間合格旅客使用 The Pearl Lounge；官網仍列臨時方案。DXB T1 05:00–00:00，LHR T4 06:00–22:00。已逐站核對 38 個官方名錄城市；部分名錄與機場現況、航點不一致，請切換各地貴賓室查看已收錄指定館及服務說明。",
   "bagSources": [
    [
     "行李試算",

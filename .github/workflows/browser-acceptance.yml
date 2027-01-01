@@ -41,6 +41,8 @@ jobs:
           node tests/ey-lounges.cjs
           node tests/ek-lounge-review.cjs
           node tests/ui-qr-lounge.cjs
+          node tests/gf-lounges.cjs
+          node tests/fi-lounges.cjs
       - name: Test review checkout without publishing
         if: github.ref != 'refs/heads/main'
         run: |
@@ -55,3 +57,5 @@ jobs:
           node tests/ey-lounges.cjs
           node tests/ek-lounge-review.cjs
           node tests/ui-qr-lounge.cjs
+          node tests/gf-lounges.cjs
+          node tests/fi-lounges.cjs

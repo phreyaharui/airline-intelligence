@@ -657,16 +657,18 @@
     "hash": "b2b40eb4060359bc367914f89681a2961cc3f0cf4307cb47dd284f03f9bd8b46"
   },
   "FI": {
-    "state": "done",
-    "date": "2026-12-31",
-    "note": "2025/4/1 普通 Saga Premium 只KEF；Flex仍含指定外站；銀金搭FI班號，本館免費1與額外付費。機場升等只KEF。",
+    "state": "issue",
+    "lastDone": "2026-12-31",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "外站普通Saga Premium自2025/4/1後不含、北美旅行業過渡5/1；Flex及FI班號會員依指定館，外站攜伴/兒童不類推KEF。",
     "sources": [
       "https://www.icelandair.com/support/lounge-access/",
-      "https://www.icelandair.com/en-ie/support/airports/saga-lounge/",
       "https://www.icelandair.com/support/on-board/classes-of-service/",
-      "https://www.icelandair.com/frequent-flyer/levels/"
+      "https://www.icelandair.com/frequent-flyer/levels/",
+      "https://www.icelandair.com/support/terms-and-conditions/terms-and-conditions-for-saga-premium-airport-upgrades/"
     ],
-    "hash": "2d5dc407b417f7da69a11c62e53dd5793aeea490f814c743576ec4b526f89a24"
+    "hash": "786d9d35182d254c3dc4819436e5de22a36918ed5c422bc2aa942fe6f978ad42"
   },
   "DE": {
     "state": "done",
