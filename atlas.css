@@ -1409,3 +1409,22 @@ body:has(#comparison[open]){overflow:hidden}
 .birthdayPanel .birthdayConditions dd{margin:0;line-height:1.65;color:#334e69;font-size:.9rem;overflow-wrap:anywhere;min-width:0}
 .birthdayPanel .birthdayDate{margin:8px 0 0;font-size:.78rem;color:#657a93}
 @media(max-width:660px){.birthdayPanel .birthdayConditions>div{grid-template-columns:minmax(0,1fr);gap:4px}.birthdayPanel .criteria :is(th,td){padding:8px 7px}}
+
+/* SQ high-spend programme is separate from the Elite Miles ladder. */
+.ppsSection{border-top:1px solid #dae3ed;padding-top:18px}
+.ppsSection .levelExtra{margin:0 0 12px}
+.ppsTierSet .tier:hover{outline:none}
+.ppsTierSet .tierName{text-wrap:balance;overflow-wrap:normal}
+.ppsSection .upgradeCompare{margin-top:16px}
+.ppsSection .criteria{margin-top:14px}
+.ppsSection .criteria th,.ppsSection .criteria td{overflow-wrap:anywhere}
+.ppsNotes{margin:14px 0 0;padding:0;background:#fff}
+.ppsNotes>div{display:grid;grid-template-columns:minmax(115px,.27fr) minmax(0,1fr);gap:6px 12px;padding:10px 2px;border-bottom:1px solid #e3e9f2}
+.ppsNotes dt{margin:0;font-weight:650;color:#1e426b;font-size:.88rem}
+.ppsNotes dd{margin:0;font-weight:400;line-height:1.65;color:#334e69;font-size:.9rem;overflow-wrap:anywhere;min-width:0}
+.ppsSection .criteria table{table-layout:fixed}
+.ppsSection .criteria th:first-child{width:24%}
+@media(max-width:660px){
+ .ppsNotes>div{grid-template-columns:minmax(0,1fr);gap:4px}
+ .ppsSection .criteria th:first-child{width:20%}
+}

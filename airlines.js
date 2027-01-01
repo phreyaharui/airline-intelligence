@@ -213,7 +213,7 @@ const airlines = [
       "tiers": "KrisFlyer → Elite Silver → Elite Gold",
       "qual": "連續 12 個月內累積 25,000 或 50,000 Elite miles，分別可取得銀卡或金卡。",
       "earn": "可搭新航、酷航及適用的合作航班累積，KrisFlyer 哩程可換機票或升艙。",
-      "extra": "Elite Gold 對應星空聯盟金卡。另設 PPS Club 與 Solitaire PPS Club，依指定高艙等消費的 PPS Value 認定。 2027/1/1 起非 PPS 的 KrisFlyer 年度里程碑：符合條件的 Elite miles 達 40,000／75,000／100,000，分別獲 5,000／10,000／20,000 哩兌換折抵券，可用指定新航執飛酬賓票或哩程升等（效期 12 個月、不可疊用）；按達標日認定，2026 已獲權益依原效期。只計新航、酷航及合格非飛行消費，入門／銀卡非飛行最多計 5,000，金卡最多 10,000 Elite miles。PPS 另有獨立規則。",
+      "extra": "Elite Gold 對應星空聯盟金卡。2027/1/1 起非 PPS 的 KrisFlyer 年度里程碑：符合條件的 Elite miles 達 40,000／75,000／100,000，分別獲 5,000／10,000／20,000 哩兌換折抵券，可用指定新航執飛酬賓票或哩程升等（效期 12 個月、不可疊用）；按達標日認定，2026 已獲權益依原效期。只計新航、酷航及合格非飛行消費，入門／銀卡非飛行最多計 5,000，金卡最多 10,000 Elite miles。PPS Club 另有獨立制度，見 PPS 專區。",
       "links": [
         "https://www.singaporeair.com/en_UK/us/ppsclub-krisflyer/krisflyer/krisflyer-elite-silver/",
         "https://www.singaporeair.com/en_UK/us/ppsclub-krisflyer/krisflyer/krisflyer-elite-gold/",
@@ -238,7 +238,45 @@ const airlines = [
             "50,000"
           ]
         ],
-        "note": "升等看連續 12 個月的累積哩程，續卡須在現有會籍期間重新達標。"
+        "note": "升等看連續 12 個月的累積哩程，續卡須在現有會籍期間重新達標。",
+        "supplement": {
+          "label": "PPS Club 取得與續卡",
+          "period": "PPS Value（非 Elite miles）",
+          "columns": ["取得｜指定期間", "續卡｜會籍年度"],
+          "rows": [
+            ["PPS Club", "25,000\n連續 12 個月", "25,000"],
+            ["Solitaire PPS Club", "50,000\nPPS 會籍年內", "50,000"]
+          ],
+          "note": "兩級效期均為 12 個月；續卡可合併有效 Reserve Value。2018/6/1 前取得 Solitaire 者適用舊制，續卡只需 25,000。"
+        }
+      },
+      "pps": {
+        "intro": "新航高艙等與合格消費會籍；依 PPS Value 評定，並非先取得 KrisFlyer Elite Gold 才能加入。",
+        "cards": [
+          {"name": "PPS Club", "tone": "marine"},
+          {"name": "Solitaire PPS Club", "tone": "onyx"}
+        ],
+        "benefits": [
+          ["主要禮遇", "PPS Club", "Solitaire PPS Club"],
+          ["聯盟對標", "星空聯盟金卡", "星空聯盟金卡"],
+          ["貴賓室", "搭乘新航可使用 SilverKris 商務艙區，攜同班 1 人", "搭乘新航或酷航可使用 SilverKris 頭等艙區，攜同班 1 人"],
+          ["新航託運", "標準額度加倍；同行直系家屬同享", "同 PPS Club"],
+          ["搭機優先", "優先報到、登機、行李與候補；適用訂位優先", "另享新航頭等艙報到及更高候補優先"],
+          ["哩程", "符合資格之新航航段額外 25%；持有 PPS 會籍期間一般 KrisFlyer 哩程不失效（活動哩程可能例外）", "同 PPS Club"],
+          ["附卡", "—", "可指定一人，享多項旅遊禮遇及星空聯盟金卡，即使分開搭機"]
+        ],
+        "notes": [
+          ["PPS Value 累積", "新航實際承運套房、頭等及商務艙合格付費票，按新幣票價及適用附加費計，不含機場稅；混合哩程與現金付款只計現金部分，升艙按原票價艙等。Kris+、KrisShop、Pelago 合格消費每 SGD 3 可累積 1 PPS Value。"],
+          ["非飛行累積上限", "PPS Club 取得或續卡最多計 2,500；Solitaire 最多 5,000（舊制續卡 2,500）。"],
+          ["Reserve Value（保留點數）", "超過續卡門檻的合格 PPS Value 於會籍年度末結算，通常有效 3 年；2018/6/1 前升至 Solitaire 者有效 6 年。只能續卡，不可用於首次升至 Solitaire 或 PPS Rewards；未能續保 PPS Club 時失效。"],
+          ["貴賓室例外", "Solitaire 搭酷航限樟宜 T2 SilverKris 及外站 SilverKris（依營業時間）；並非 The Private Room。樟宜 SilverKris 不是一般星空聯盟金卡指定貴賓室；共掛班號依實際承運航空規則。"],
+          ["2027 PPS Rewards", "依當期會籍年 PPS Value：全體 PPS 會員達 30,000 獲兩張單航段雙倍哩程券、40,000 獲 50,000 哩折抵券；Solitaire 達 70,000 獲兩張 50,000 哩折抵券、100,000 獲預先升艙券（有效未用時可單向轉為兩張 50,000 哩折抵券，未用至到期自動轉換，新券自轉換日起有效 12 個月）。每 100,000 重新計算，最高至 500,000；既有獎券原效期不變，2026/12/31 前已達 70,000 而會籍年於 2027 結束者另適用官方過渡權益。"]
+        ],
+        "sources": [
+          ["PPS 取得與保留點數", "https://www.singaporeair.com/en_UK/at/ppsclub-krisflyer/ppsclub/ppsclub-qualification/"],
+          ["PPS 與 Solitaire 官方禮遇", "https://www.singaporeair.com/en_UK/de/ppsclub-krisflyer/ppsclub/ppsclub-privileges/"],
+          ["PPS Rewards 官方規則", "https://www.singaporeair.com/en_UK/bn/ppsclub-krisflyer/ppsclub/ppsrewards/"]
+        ]
       }
     }
   },

@@ -39,8 +39,9 @@ for(const r of [...guide.rooms,...guide.pending]){
       assert.equal(r.code,'TPE');
       assert.equal(r.terminal,'T2');
       const garden=r.name==='長榮航空 · The Garden';
-      assert.deepEqual(Object.keys(method),garden?['basis','excludesUpgradesAndAwards']:['basis']);
+      assert.deepEqual(Object.keys(method),garden?['basis','until','excludesUpgradesAndAwards']:['basis','until']);
       assert.equal(method.excludesUpgradesAndAwards,garden?true:undefined);
+      assert.equal(method.until,'2027-02-28');
       assert.ok(r.sources.includes('ax.taipei'));
       assert.equal(new URL(guide.links['ax.taipei']).hostname,'www.evaair.com');
       continue;
@@ -398,7 +399,14 @@ assert.equal(find('TPE','amexeva','T2','Star','2027-02-28').length,1);
 assert.equal(find('TPE','amexeva','T2','Club','2027-02-28').length,1);
 assert.equal(find('TPE','amexeva','T2','Star','2027-03-01').length,0);
 assert.equal(find('TPE','amexeva','T2','Club','2027-03-01').length,0);
-assert.equal(find('TPE','amexblack','T2','Star','2027-03-01').length,1);
+for(const name of ['Garden','Infinity','The Star','The Club']){
+  assert.equal(find('TPE','amexblack','T2',name,'2027-02-28').length,1);
+  assert.equal(find('TPE','amexblack','T2',name,'2027-03-01').length,0);
+}
+assert.equal(find('TPE','amexblack','','','2027-02-28').length,8);
+assert.equal(find('TPE','amexblack','','','2027-03-01').length,4);
+assert.equal(find('TPE','amexeva','T2','Garden','2027-03-01').length,1);
+assert.equal(amexRelated(guide,{airport:'TPE',program:'amexblack',terminal:'T2',query:'長榮'},'2027-03-01').notices.filter(r=>r.status.includes('屆滿')).length,4);
 assert.equal(find('TPE','amexeva','T2','Garden','2027-03-01').length,1);
 
 assert.equal(find('TPE','amex','','Garden').length,0);

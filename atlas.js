@@ -715,7 +715,7 @@ const activeList=()=>topic===3?directoryBrands:
   topic===0&&memberView==='program'&&!queryInfo().award?programCarriers:serviceCarriers;
 const mainPort=a=>a.category?a.port:[a.port,a.airport].filter(Boolean).join(' · ');
 const needsDirectoryProfile=a=>Boolean(a.category)||introOnly(a);
-const identityFields=a=>[a.zh,a.en,a.code,a.icao,a.display,...(a.aliases||'').split(' '),...(shortNames[a.id]||'').split(' ')].filter(Boolean).map(terms);
+const identityFields=a=>[a.zh,a.en,a.code,a.icao,a.display,...(a.aliases||'').split(' '),...(shortNames[a.id]||'').split(' '),...(a.program?.pps?['PPS Club','Solitaire PPS Club','PPS Value']:[])].filter(Boolean).map(terms);
 for(const a of directoryBrands){
  const note=serviceNotes[a.id];
  if(!note)continue;
@@ -864,7 +864,7 @@ function indexMark(a){
 }
 function directoryRow(a){
  const operator=topic===3&&formerOperators.get(terms(input.value).toUpperCase())===a.id;
- const note=operator?'區域航班承運資訊':topic===0?a.program.name:a.status||mainPort(a);
+ const note=operator?'區域航班承運資訊':topic===0?a.program.name+(a.program.pps?' · PPS Club':''):a.status||mainPort(a);
  const brief=introOnly(a)?'<span class="shortTag">簡介</span>':'';
  return '<button type="button" class="entry directoryRow" data-code="'+a.id+'" aria-haspopup="dialog">'+indexMark(a)+
   '<span class="names"><b>'+esc(a.zh)+'</b><small lang="en">'+esc(a.en)+'</small></span>'+
@@ -1151,7 +1151,7 @@ function row(a,award){
  }
  if(topic===2)return loungeEntry(a);
  if(topic===0&&memberView==='upgrade')return upgradeEntry(a);
- return '<button class="entry" data-code="'+a.id+'" aria-haspopup="dialog">'+tail(a)+'<span class="names"><b>'+esc(a.zh)+'</b><small lang="en">'+esc(a.en)+'</small></span><span class="planName">'+esc(a.program.name)+'</span><span class="place">'+icon('pin')+esc(a.country)+'</span><span class="codes"><b>'+a.code+'</b><small>'+(a.id==='QL'?'':a.icao)+'</small></span><span class="open">'+icon('add')+'</span></button>'+creditDetails(a)
+ return '<button class="entry" data-code="'+a.id+'" aria-haspopup="dialog">'+tail(a)+'<span class="names"><b>'+esc(a.zh)+'</b><small lang="en">'+esc(a.en)+'</small></span><span class="planName">'+esc(a.program.name+(a.program.pps?' · PPS Club':''))+'</span><span class="place">'+icon('pin')+esc(a.country)+'</span><span class="codes"><b>'+a.code+'</b><small>'+(a.id==='QL'?'':a.icao)+'</small></span><span class="open">'+icon('add')+'</span></button>'+creditDetails(a)
 }
 // Only the airport is shared. Airline queries and membership filters never limit the card directory.
 let cardView=topic===2&&!deepLink&&params.get('view')==='cards';
@@ -1433,6 +1433,7 @@ $('#clear').onclick=()=>{
 input.oninput=()=>{
  if(cardView){cardPanel.render();return}
  const {q,intent,member,upgrades,cross}=queryInfo();
+ if(intent===null&&['pps club','solitaire pps club','pps value'].includes(q)){topic=0;memberView='program';brandView='live';section='all';selectedAirport='';creditTarget='';sel.value='';options();render();return;}
  if(cross){
   const pair=creditPair(q);
   if(!creditMode()||pair)creditTarget='';
@@ -2582,12 +2583,11 @@ function upgradeEntry(a){
  const p=a.program;
  return '<section class="loungeEntry upgradeEntry" data-code="'+a.id+'">'+
   '<button type="button" aria-haspopup="dialog" class="loungeHeading" aria-label="查看'+esc(a.zh)+(p.upgrades?'升等門檻':'會籍取得方式')+'">'+tail(a)+
-  '<span class="loungeTitle"><b>'+esc(a.zh)+' <span class="bagCode">'+esc(a.code)+'</span></b><span>'+esc(p.name)+'</span></span>'+
+  '<span class="loungeTitle"><b>'+esc(a.zh)+' <span class="bagCode">'+esc(a.code)+'</span></b><span>'+esc(p.name+(p.pps?' · PPS Club':''))+'</span></span>'+
   '<span class="open">'+icon('add')+'</span></button>'+
   (p.upgrades?upgradeTable(a,tierScheme(a),false):'<div class="upgradeLine"><b>取得方式</b><span>'+esc(p.accountRule)+'</span></div>')+'</section>';
 }
-function upgradeTable(a,scheme,highlight){
- const grid=a.program.upgrades;
+function upgradeTable(a,scheme,highlight,grid=a.program.upgrades,includeSupplement=true){
  const target=highlight?1:requestedGrade(scheme);
  const unit=text=>esc(text).replace(/([0-9][0-9,]*) (哩|分|段|班|點|次|個月|天|年|公里|元|XP|UXP)/g,'$1&nbsp;$2');
  const cell=(value,separator)=>{
@@ -2613,7 +2613,7 @@ function upgradeTable(a,scheme,highlight){
     '<thead><tr>'+columns+'</tr></thead><tbody>'+body+'</tbody></table>'+
     (g.note?'<p class="bagFine">'+unit(g.note)+'</p>':'');
  }
- return '<div class="statusCompare upgradeCompare">'+matrix(grid)+(grid.supplement?matrix(grid.supplement):'')+
+ return '<div class="statusCompare upgradeCompare">'+matrix(grid)+(includeSupplement&&grid.supplement?matrix(grid.supplement):'')+
   (grid.review?'<div class="review">'+esc(grid.review)+'</div>':'')+'</div>';
 }
 function membershipLevels(a,scheme){
@@ -2629,11 +2629,24 @@ function membershipLevels(a,scheme){
    '<span class="tierText"><span class="tierName'+(a.id==='JX'?' caps':'')+'">'+label+'</span>'+
    (allianceLabel?'<span class="tierAlliance'+(allianceLabel==='無聯盟會籍'?' tierAllianceNone':'')+'">'+esc(allianceLabel)+'</span>':'')+'</span></button></li>';
  });
- return '<section class="levelSection"><div class="levelHeading"><h4>會員級別</h4><span>點選卡片，查看升等、聯盟禮遇與行李額度</span></div>'+
+ return '<section class="levelSection"><div class="levelHeading"><h4>'+(p.pps?'KrisFlyer 會員級別':'會員級別')+'</h4><span>點選卡片，查看升等、聯盟禮遇與行李額度</span></div>'+
   '<ol role="list" class="tierSet count'+cards.length+'" data-card-brand="'+esc(a.id)+'" aria-label="會員級別，由低至高">'+items.join('')+'</ol>'+
   '<div id="upgradeLine"><div class="entryStatus" hidden><b>'+esc(cards[0].name)+'</b>　'+
-   (a.id==='SA'?'需 3 筆合格的基礎哩程交易。':'此為入門會籍。')+'</div>'+upgradeTable(a,scheme,true)+'</div>'+
+   (a.id==='SA'?'需 3 筆合格的基礎哩程交易。':'此為入門會籍。')+'</div>'+upgradeTable(a,scheme,true,p.upgrades,!p.pps)+'</div>'+
   (extra?'<p class="levelExtra">'+esc(extra)+'。</p>':'')+(tierAllianceRecord(a)?.note?'<p class="levelExtra allianceTierNote">'+esc(tierAllianceRecord(a).note)+'</p>':'')+'<p class="tierDisclaimer">卡面為圖鑑示意設計。'+(a.alliance?'「無聯盟會籍」表示該卡級無聯盟對標；未標示不代表不具資格。各航空實際禮遇與例外依官方規則。':'')+'</p></section>';
+}
+function ppsMembership(a,scheme){
+ const p=a.program.pps;if(!p)return '';
+ const cards=p.cards.map(({name,tone},i)=>'<li><div class="tier '+esc(tone)+'">'+tierArt(a)+
+  '<span class="tierMarks" aria-hidden="true"><i class="filled"></i><i'+(i?' class="filled"':'')+'></i></span>'+
+  '<span class="tierText"><span class="tierName">'+esc(name)+'</span><span class="tierAlliance">星空聯盟金卡</span></span></div></li>').join('');
+ return '<section class="ppsSection"><div class="levelHeading"><h4>PPS Club 獨立會籍</h4><span>PPS Value</span></div>'+
+  '<p class="levelExtra">'+esc(p.intro)+'</p>'+
+  '<ul class="tierSet ppsTierSet" aria-label="PPS Club 會員級別">'+cards+'</ul>'+
+  upgradeTable(a,scheme,false,a.program.upgrades.supplement,false)+
+  benefitsTable(p.benefits,'PPS Club 與 Solitaire PPS Club 禮遇')+
+  '<dl class="ppsNotes">'+p.notes.map(([key,value])=>'<div><dt>'+esc(key)+'</dt><dd>'+esc(value)+'</dd></div>').join('')+'</dl>'+
+  travelLinks(p.sources)+'</section>';
 }
 function memberAccess(a){
  return '<details class="memberAccess"><summary>貴賓室與攜伴資格'+icon('down')+'</summary>'+
@@ -2664,8 +2677,8 @@ function membership(a,remark,sharedCount){
  const kind=({自有:'自有計畫',共用:'共用計畫'})[p.type]||p.type;
  const details=(heading,content)=>'<section class="memberNote"><h4>'+heading+'</h4><p>'+esc(content)+'</p></section>';
  const shared=sharedCount>1?'<button type="button" class="related">查看同一計畫的 '+sharedCount+' 筆資料</button>':'';
- return '<article class="loyalty"><div class="program"><h3>'+esc(p.name)+'</h3><small>'+esc(kind)+'</small></div>'+
-  creditDetails(a,creditMode())+membershipLevels(a,scheme)+allianceBenefits(a,scheme)+birthdayBenefit(a)+memberBagDetails(a)+memberAccess(a)+
+ return '<article class="loyalty"><div class="program"><h3>'+esc(p.name+(p.pps?' · PPS Club':''))+'</h3><small>'+esc(kind)+'</small></div>'+
+  creditDetails(a,creditMode())+membershipLevels(a,scheme)+ppsMembership(a,scheme)+allianceBenefits(a,scheme)+birthdayBenefit(a)+memberBagDetails(a)+memberAccess(a)+
   (scheme.cards.length?'':'<details class="qualificationDetail"><summary>帳戶與使用條件'+icon('down')+'</summary><p>'+esc(p.qual)+'</p></details>')+
   details('累積與使用',p.earn)+awardLinks(a)+details('搭機提醒',remark)+shared+'</article>'+refs(p.links,'會員制度來源')+(tierAllianceRecord(a)?.sources?.length?refs(tierAllianceRecord(a).sources,'聯盟會籍對標來源'):'');
 }

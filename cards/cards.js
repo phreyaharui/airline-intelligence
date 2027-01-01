@@ -6,7 +6,7 @@ const accessPlans = {
   amexblack: {
     label:'美國運通 Centurion 卡（黑卡）',badge:'Centurion 黑卡',terms:'at.1',reviewRefs:['ax.twglobal','ax.centurion'],
     aliases:'amex american express centurioncard centurion卡 黑卡 美運黑卡 美國運通黑卡 百夫長卡',
-    tip:'全球逾 1,550 間已包含 Priority Pass（PP）。使用 PP 須先申辦會籍，並確認適用館別、免費次數及同行費用。',
+    tip:'全球逾 1,550 間已包含 Priority Pass（PP）。使用 PP 須先申辦會籍，並確認適用館別、免費次數及同行費用。桃園長榮自營四館黑卡禮遇使用至 2027/2/28 為止，期滿續約尚無定案。',
     entry:amexProof
   },
   amex: {
@@ -129,9 +129,13 @@ const escapeCheck='台灣卡權益包含本人及最多 2 位同行者免費。�
 // The airport page documents location and hours. The Centurion rule is supplied separately.
 const evaBoardingNotice='航班準點時館內不提供登機廣播，請於起飛前 20 分鐘抵達登機門。';
 const evaGardenLimit='升等票及哩程兌換票不適用。';
-const evaBlack='台灣 Centurion 卡不限艙等，可使用桃園機場長榮航空各級貴賓室。憑黑卡進入 The Garden 時，'+evaGardenLimit;
-function evaBlackAccess(room){
-  return '憑 Centurion 黑卡不限艙等'+(room.methods.amexblack.excludesUpgradesAndAwards?'，但'+evaGardenLimit:'。');
+const evaBlackPeriod='本期使用至 2027/2/28 為止，期滿續約尚無定案。';
+const taipeiDate=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Taipei'}).format(new Date());
+const evaBlack='台灣 Centurion 卡本期不限艙等，可使用桃園機場長榮航空各級貴賓室。憑黑卡進入 The Garden 時，'+evaGardenLimit+evaBlackPeriod;
+function evaBlackAccess(room,day=taipeiDate()){
+  const method=room.methods.amexblack;
+  const expired=method.until&&day>method.until;
+  return (expired?'原憑 Centurion 黑卡不限艙等':'憑 Centurion 黑卡不限艙等')+(method.excludesUpgradesAndAwards?'，但'+evaGardenLimit:'。')+evaBlackPeriod+(expired?'本期已屆滿，請勿視為現行入場權益。':'');
 }
 const evaOnly='限主卡或附屬卡本人免費，不可攜伴。須搭乘長榮實際承運的國際線出發，出示長榮簽帳白金實體卡與當日登機證。';
 function amexEntry(room,id){
@@ -307,7 +311,7 @@ function amexQuery(guide,airport,program,words){
   return {card,terms,ppWords,ppOnly,tw,byName};
 }
 // A candidate is never an entry method. Do not infer eligibility from another card.
-function amexRelated(guide,{airport,program,terminal,query}){
+function amexRelated(guide,{airport,program,terminal,query},day=taipeiDate()){
   const words=roomWords(query);
   const result={notices:[],taiwanPP:[]};
   if(program&&!amexIds.includes(program))return result;
@@ -319,6 +323,11 @@ function amexRelated(guide,{airport,program,terminal,query}){
     result.taiwanPP=guide.rooms.filter(r=>tw.includes(r.code)&&r.methods.pp&&matches(r,card,ppWords));
   }
   if(!ppOnly&&(airport||program||words.length)) result.notices=guide.amexNotices.filter(r=>amexIds.some(id=>matches(r,id)));
+  if(!ppOnly&&(airport||program||words.length)&&(!program||program==='amexblack')&&(!card||card==='amexblack')){
+    for(const r of guide.rooms.filter(r=>r.amexNetwork==='eva'&&r.methods.amexblack?.until&&day>r.methods.amexblack.until&&matches(r,'amexblack'))){
+      result.notices.push({...r,status:'黑卡本期禮遇已屆滿',reason:evaBlackAccess(r,day),sources:[]});
+    }
+  }
   return result;
 }
 function findRooms(guide,filters,day){
@@ -477,13 +486,12 @@ function startGuide(guide, host=null){
   const countNetwork=(...nets)=>guide.rooms.filter(r=>nets.includes(r.amexNetwork)).length;
   const core=countNetwork('centurion','local','australia'), sideCount=countNetwork('sidecar');
   const evaCount=id=>guide.rooms.filter(r=>r.amexNetwork==='eva'&&r.methods[id]).length;
-  const blackTotal=guide.rooms.filter(r=>r.methods.amexblack).length;
-  const axTotals='<div class="axTotals"><h3>全球權益與本站收錄範圍</h3>'+
+  const axTotals=()=>'<div class="axTotals"><h3>全球權益與本站收錄範圍</h3>'+
     '<p>台灣美運列黑卡與一般簽帳白金全球逾 1,550 間，長榮簽帳白金逾 1,500 間。<strong>全球館數已包含 Priority Pass（PP）。</strong></p>'+
     '<p>PP 需另行申請。兩種入場方式可能適用同一間館，本站按實體館別計數，每館只算一次。</p>'+
     '<div class="links">'+axLinks(['ax.twglobal','ax.platinum','ax.evaglobal'])+'</div></div>'+
-    '<div class="axTotals"><h3>黑卡主卡適用館別 · '+blackTotal+' 間</h3>'+
-    '<p>一般館 '+core+' 間、Sidecar '+sideCount+' 間、墨西哥 '+countNetwork('mexico')+' 間、桃園長榮 '+evaCount('amexblack')+' 間、環亞 '+countNetwork('plaza')+' 間。</p>'+
+    '<div class="axTotals"><h3>黑卡主卡適用館別 · '+guide.rooms.filter(r=>r.methods.amexblack&&(!r.methods.amexblack.until||day<=r.methods.amexblack.until)).length+' 間</h3>'+
+    '<p>一般館 '+core+' 間、Sidecar '+sideCount+' 間、墨西哥 '+countNetwork('mexico')+' 間、桃園長榮 '+guide.rooms.filter(r=>r.amexNetwork==='eva'&&r.methods.amexblack&&(!r.methods.amexblack.until||day<=r.methods.amexblack.until)).length+' 間、環亞 '+countNetwork('plaza')+' 間。桃園長榮黑卡禮遇'+evaBlackPeriod+'</p>'+
     '<p>長白收錄 '+evaCount('amexeva')+' 間長榮指定館（其中 The Star、The Club 本期至 2027/2/28，期滿須核對續約）。</p>'+
     '<p>2026.10.01 起，三張卡的漢莎航空貴賓室禮遇均已終止。'+link('ax.lhEnd','美運公告')+'</p></div>';
   // Use the same help slot for every issuer. The program select is the only card picker.
@@ -492,7 +500,7 @@ function startGuide(guide, host=null){
   amexHelp.className='help axHelp';
   amexHelp.innerHTML='<summary>美運三卡入場與攜伴規定</summary>'+
     '<p class="axDate">台灣發卡 · 更新日期 '+esc(guide.amexUpdated)+'</p>'+
-    axTotals+amexComparison.map(([title,black,white,note,refs])=>{
+    '<div class="axTotalsWrap">'+axTotals()+'</div>'+amexComparison.map(([title,black,white,note,refs])=>{
       const evaOnly=refs.includes('ax.eva');
       return '<section class="axSection"><h3>'+esc(title)+'</h3>'+
         '<div class="axPair"><div><h4>Centurion 黑卡</h4><p>'+esc(black)+'</p></div>'+
@@ -614,6 +622,7 @@ function startGuide(guide, host=null){
   }
   function render(){
     day=today();
+    amexHelp.querySelector('.axTotalsWrap').innerHTML=axTotals();
     scheduleDays=localDays();
     const ap=airport.value, id=program.value, plan=planAt(id,day), query=search.value;
     help.hidden=amexIds.includes(id);
@@ -642,7 +651,7 @@ function startGuide(guide, host=null){
       '<p>時間以機場當地時間為準。免費次數、兒童與攜伴規定依卡別或會籍而異。</p>');
     const filters={airport:ap,program:id,terminal,query};
     const rows=findRooms(guide,filters,day);
-    const {notices,taiwanPP}=amexRelated(guide,filters);
+    const {notices,taiwanPP}=amexRelated(guide,filters,day);
     const twOnly=taiwanPP.length>0&&!rows.length;
     const diningOnly=!rows.length&&['amexblack','pp'].includes(id)&&['KHH','RMQ'].includes(ap);
     const groups=new Map();

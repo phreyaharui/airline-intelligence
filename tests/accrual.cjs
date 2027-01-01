@@ -450,6 +450,7 @@ assert.doesNotMatch(run('JSON.stringify(loungeGuide.records)'),loungeReview);
 const evaTpeCards=run('roomList("BR").filter(r=>r.code==="TPE").map(r=>[r.name,roomCard(r,"BR")])');
 for(const [name,markup] of evaTpeCards){
   assert.match(markup,/黑卡不限艙等/);
+  assert.match(markup,/使用至 2027\/2\/28 為止/);
   assert.equal(markup.includes('升等票及哩程兌換票不適用'),name==='The Garden');
   assert.equal(markup.includes('憑會籍入場，不限艙等及票價產品'),name==='The Garden');
   assert.equal(markup.includes('2021-01-01-americanexpress-promotion-card.html'),name==='The Garden');

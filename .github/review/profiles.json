@@ -3,11 +3,14 @@
     "state": "issue",
     "date": "2027-01-01",
     "due": "2027-01-04",
-    "note": "一般KrisFlyer元旦里程碑40k/75k/100k改列5k/10k/20k折抵券；不混用PPS轉換；其餘會員及史料本輪未全查。",
+    "note": "元旦 KrisFlyer 非 PPS 折抵券與獨立 PPS Club、Solitaire 門檻/續卡、禮遇、Reserve Value 及 PPS Rewards 已確認；其餘會員和史料非全案重查。",
     "sources": [
       "https://www.singaporeair.com/en_UK/bn/ppsclub-krisflyer/krisflyer/krisflyer-milestone-rewards/terms-conditions/",
-      "https://www.singaporeair.com/en_UK/au/ppsclub-krisflyer/programme-updates-2027/"
+      "https://www.singaporeair.com/en_UK/au/ppsclub-krisflyer/programme-updates-2027/",
+      "https://www.singaporeair.com/en_UK/at/ppsclub-krisflyer/ppsclub/ppsclub-qualification/",
+      "https://www.singaporeair.com/en_UK/de/ppsclub-krisflyer/ppsclub/ppsclub-privileges/",
+      "https://www.singaporeair.com/en_UK/bn/ppsclub-krisflyer/ppsclub/ppsrewards/"
     ],
-    "hash": "35fefc14cb95920e1e6a7b855bac04e690c5b7acddcbaef7f0415e0fb601b437"
+    "hash": "85d50479680cfab65647f8a7d52f4798b2a63be063e97e9dfd2037204a26e989"
   }
 }

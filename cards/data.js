@@ -4315,6 +4315,7 @@ const cardLoungeGuide = {
         },
         "amexblack": {
           "basis": "editorial",
+          "until": "2027-02-28",
           "excludesUpgradesAndAwards": true
         },
         "amexeva": {
@@ -4350,7 +4351,8 @@ const cardLoungeGuide = {
           "rule": "極致無限卡商務艙 I 艙酬賓或 Z 艙升等，依商務艙指定貴賓室使用；非自願升等依長榮會員卡籍。"
         },
         "amexblack": {
-          "basis": "editorial"
+          "basis": "editorial",
+          "until": "2027-02-28"
         }
       },
       "sources": [
@@ -4379,7 +4381,8 @@ const cardLoungeGuide = {
           "rule": "極致無限卡搭豪華經濟艙免費。"
         },
         "amexblack": {
-          "basis": "editorial"
+          "basis": "editorial",
+          "until": "2027-02-28"
         },
         "amexeva": {
           "source": "ax.eva",
@@ -4414,7 +4417,8 @@ const cardLoungeGuide = {
           "rule": "極致無限卡搭經濟艙免費；一般無限卡享付費使用（費用請向發卡行確認）。注意中午休館。"
         },
         "amexblack": {
-          "basis": "editorial"
+          "basis": "editorial",
+          "until": "2027-02-28"
         },
         "amexeva": {
           "source": "ax.eva",

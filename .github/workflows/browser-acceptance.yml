@@ -35,6 +35,9 @@ jobs:
           ATLAS_ENGINE=webkit node tests/ui-upgrade.cjs
           node tests/ui-followup.cjs
           ATLAS_ENGINE=webkit node tests/ui-followup.cjs
+          node tests/jan1-rights.cjs
+          node tests/eva-black-expiry.cjs
+          node tests/ui-pps.cjs
       - name: Test review checkout without publishing
         if: github.ref != 'refs/heads/main'
         run: |
@@ -43,3 +46,6 @@ jobs:
           ATLAS_ENGINE=webkit node tests/ui-upgrade.cjs
           node tests/ui-followup.cjs
           ATLAS_ENGINE=webkit node tests/ui-followup.cjs
+          node tests/jan1-rights.cjs
+          node tests/eva-black-expiry.cjs
+          node tests/ui-pps.cjs
