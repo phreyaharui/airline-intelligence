@@ -203,7 +203,11 @@ const memberBagsFor=id=>travel[id]?.memberBags||serviceNotes[id]?.memberBags;
 const memberBagCarriers=bagCarriers.filter(a=>memberBagsFor(a.id));
 const loungeCarriers=directoryBrands.filter(a=>loungeSections.has(a.id)||serviceNotes[a.id]?.access);
 const roomList=id=>loungesByCarrier[id]?.stations||[];
-const stationCodes=id=>[...new Set(roomList(id).map(r=>r.code))];
+const loungeHub={EY:'AUH',EK:'DXB',QR:'DOH'};
+const stationCodes=id=>{
+ const codes=[...new Set(roomList(id).map(r=>r.code))],hub=loungeHub[id];
+ return hub&&codes.includes(hub)?[hub,...codes.filter(code=>code!==hub)]:codes;
+};
 const stationAdvisories=loungeGuide.advisories||{};
 function noticeCodes(id){
  const codes=stationCodes(id);
@@ -419,7 +423,7 @@ function stationView(id,pick){
  const initial=mode?pick:codes[0];
  const notices=codes.length?'':noticeCodes(id).map(c=>stationNotice(id,c,c===pick)).join('');
  const switcher='<div class="bagSwitch stationSwitch" role="group" aria-label="貴賓室查詢方式">'+
- [['benefits',serviceNotes[id]?'入場條件':'卡別與艙等'],['airports','各地貴賓室']].map(([view,label],i)=>'<button type="button" data-lounge-view="'+view+'" aria-pressed="'+(!!i===mode)+'" aria-controls="lounge-'+view+'">'+label+'</button>').join('')+'</div>';
+ [['benefits',serviceNotes[id]?'入場條件':'卡別與艙等'],['airports','各地貴賓室 · '+codes.length+' 座']].map(([view,label],i)=>'<button type="button" data-lounge-view="'+view+'" aria-pressed="'+(!!i===mode)+'" aria-controls="lounge-'+view+'">'+label+'</button>').join('')+'</div>';
  return (codes.length?switcher:'')+'<div id="lounge-benefits" '+(mode?'hidden':'')+'>'+notices+lounges(id)+'</div>'+
  '<div id="lounge-airports" '+(!mode&&codes.length?'hidden':'')+'>'+stationPanel(id,initial)+'</div>';
 }

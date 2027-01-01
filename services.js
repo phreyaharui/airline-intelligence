@@ -1087,7 +1087,7 @@ const serviceNotes = {
    "15 kg",
    "特殊票價與國際轉機聯程可能不同。"
   ],
-  "access": "IndiGoStretch 國際票價比較列 Stretch+ 在 IST、MAN、AMS、ATH、LHR 含免費入場，一般 Stretch 不含。另有 Norse 實際執飛的專屬 FAQ 列 Stretch 及 Stretch+ 均可入場；請依實際機型與當班通知確認。",
+  "access": "IndiGoStretch 國際票價比較列 Stretch+ 在 IST、MAN、AMS、ATH、LHR 含免費入場，一般 Stretch 不含。另有 Norse 實際執飛的專屬 FAQ 列 Stretch 及 Stretch+ 均可入場；請依實際機型與當班通知確認。 另有付費預購 Lounge Services；AirportZo 合格服務每消費 INR100（未稅）可累積 5 BluChips，屬付費合作服務，不代表免費入場。",
   "bagSources": [
    [
     "行李 1 · goindigo.in",
@@ -1110,6 +1110,14 @@ const serviceNotes = {
    [
     "IndiGo · Norse 實際執飛 FAQ",
     "https://www.goindigo.in/travel-information/en/indigo-norse-faqs.html"
+   ],
+   [
+    "IndiGo · 預購附加服務",
+    "https://www.goindigo.in/information/benefits-of-pre-booked-add-on-services.html?loginPopup=true"
+   ],
+   [
+    "IndiGo · AirportZo 合作",
+    "https://www.goindigo.in/loyalty/partners/airportzo.html?loginPopup=true"
    ]
   ]
  },

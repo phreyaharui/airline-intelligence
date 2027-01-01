@@ -746,10 +746,11 @@ assert.match(roomHTML('BR','BNE'),/19:30–翌日 01:00.*20:30–23:30/);
 console.log('PASS Oceania lounge locations, guest rules, opening hours and closures');
 
 // Carrier-specific invitations remain separate from card-network entry.
-for(const [id,code,n] of [['QR','DOH',9],['EK','DXB',2],['EY','AUH',2],['TK','IST',4],['WY','MCT',3],['MH','KUL',3],['AI','DEL',3],['AI','BLR',2],['SV','JED',1]]){
+for(const [id,code,n] of [['QR','DOH',14],['EK','DXB',3],['EY','AUH',2],['TK','IST',4],['WY','MCT',3],['MH','KUL',3],['AI','DEL',3],['AI','BLR',2],['SV','JED',1]]){
   assert.equal(run('roomList("'+id+'").filter(r=>r.code==="'+code+'").length'),n,id+' '+code);
 }
 assert.match(roomHTML('EK','DXB'),/Special.*C 指廊頭等艙館暫停開放.*B 指廊/);
+assert.match(roomHTML('EK','DXB'),/Emirates Lounge（C9）/);
 assert.match(roomHTML('QR','DOH'),/Al Mourjan Business Lounge South.*Lite.*洽購南館/);
 assert.match(roomHTML('QR','DOH'),/The Garden.*Lite 不適用本館/);
 assert.match(roomHTML('QR','DOH'),/Silver Lounge South.*B1.*銀卡限本人/);

@@ -546,15 +546,17 @@
   },
   "6E": {
     "state": "issue",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "due": "2027-01-04",
-    "note": "官方票價比較 Stretch+ 限五站，Norse FAQ 同時列 Stretch；無法讀取完整互相適用的條款，保留實際執飛差異。",
+    "note": "Stretch+五站；Norse FAQ另列Stretch。官網另證Lounge Services付費預購與AirportZo消費贈點，實際館別/費用、機型差異續查。",
     "sources": [
       "https://www.goindigo.in/indigo-stretch/terms-and-conditions.html",
       "https://www.goindigo.in/indigo-stretch.html?loginPopup=true",
-      "https://www.goindigo.in/travel-information/en/indigo-norse-faqs.html"
+      "https://www.goindigo.in/travel-information/en/indigo-norse-faqs.html",
+      "https://www.goindigo.in/information/benefits-of-pre-booked-add-on-services.html?loginPopup=true",
+      "https://www.goindigo.in/loyalty/partners/airportzo.html?loginPopup=true"
     ],
-    "hash": "3fb81724220fde57e6dd3efd6748893f25186b4cdcaab5ea85755026584d91e8"
+    "hash": "1e2f305c812e7caae57352a9e34fcbde12c31c88b6d082ec6ae3b2125775d237"
   },
   "3C": {
     "state": "done",
@@ -581,15 +583,17 @@
   },
   "EK": {
     "state": "issue",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "due": "2027-01-04",
-    "note": "Tier and paid rates, QF/AC/FZ guests confirmed. Official paid page disagrees within itself re HKG paid access; advance-booking footnote, keep station eligibility conditional.",
+    "note": "核對自營／合作、會員與付費、加航雙邊及 Skywards+；個別合作館及香港付費頁條款差異待釐清。",
     "sources": [
       "https://www.emirates.com/tw/english/experience/our-lounges/partners/terms-and-conditions/",
       "https://www.emirates.com/us/english/experience/our-lounges/paid-lounge-access/",
-      "https://www.emirates.com/english/skywards/emirates-skywards-programme-rules/"
+      "https://www.emirates.com/english/skywards/emirates-skywards-programme-rules/",
+      "https://www.emirates.com/us/english/experience/our-lounges/partners/",
+      "https://www.emirates.com/us/english/travel-partners/air-canada/"
     ],
-    "hash": "d11ecbd7534ffbe23e9cc8e6182b7860aa887db5957bfb52ad4b19e2d7a91c13"
+    "hash": "6d77e2110859da689b99298c6b0d865fc0c9d5b3c8467fd8a828d3382a589460"
   },
   "FZ": {
     "state": "issue",

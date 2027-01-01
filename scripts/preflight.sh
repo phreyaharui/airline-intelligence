@@ -11,6 +11,7 @@ node --check atlas.js
 node --check cards/data.js
 node --check cards/cards.js
 node tests/card-lounges.cjs
+node tests/lounges-coverage.cjs
 node --check awards/awards.js
 node tests/accrual.cjs
 node tests/award-tickets.cjs

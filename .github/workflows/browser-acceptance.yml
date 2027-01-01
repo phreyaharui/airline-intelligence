@@ -38,6 +38,9 @@ jobs:
           node tests/jan1-rights.cjs
           node tests/eva-black-expiry.cjs
           node tests/ui-pps.cjs
+          node tests/ey-lounges.cjs
+          node tests/ek-lounge-review.cjs
+          node tests/ui-qr-lounge.cjs
       - name: Test review checkout without publishing
         if: github.ref != 'refs/heads/main'
         run: |
@@ -49,3 +52,6 @@ jobs:
           node tests/jan1-rights.cjs
           node tests/eva-black-expiry.cjs
           node tests/ui-pps.cjs
+          node tests/ey-lounges.cjs
+          node tests/ek-lounge-review.cjs
+          node tests/ui-qr-lounge.cjs

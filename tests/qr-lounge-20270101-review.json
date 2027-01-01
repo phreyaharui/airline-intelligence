@@ -1,0 +1,2665 @@
+{
+  "base": "804fcfaa925884132f22588d7c2bdbdf0dfab544",
+  "reviewed": "2027-01-01",
+  "queriedAirports": 209,
+  "addedRooms": 171,
+  "rooms": 187,
+  "stations": 146,
+  "checked": {
+    "LHR": [
+      [
+        "1139",
+        "Qatar Airways Premium Lounge",
+        "Business and Higher",
+        "Terminal 4 / After Security",
+        "05:00 to 22:00"
+      ],
+      [
+        "1653",
+        "Qatar Airways Frequent Flyer Lounge",
+        "Business and Higher / Gold and Higher",
+        "Terminal 4 / Level 2 / After Security",
+        "05:00 to 22:00"
+      ]
+    ],
+    "CDG": [],
+    "BKK": [
+      [
+        "1884",
+        "Miracle First Class Lounge",
+        "First / Platinum",
+        "Main Terminal / D / After Security",
+        ""
+      ],
+      [
+        "1084",
+        "Miracle Business Class Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Departure Terminal Level 3 / Concourse D / After Security",
+        ""
+      ],
+      [
+        "1445",
+        "Qatar Airways Premium Lounge",
+        "Business and Higher",
+        "International / D / After Security",
+        "05:20 to 09:10, 15:30 to 18:20 22:00 to 02:30"
+      ],
+      [
+        "1753",
+        "Oman Air First/Business Class Lounge",
+        "Business / Silver and Higher",
+        "International / E / After Security",
+        ""
+      ]
+    ],
+    "SIN": [
+      [
+        "1077",
+        "SATS Premier Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 2, Level 3, Departure Hall / After Security",
+        ""
+      ],
+      [
+        "1569",
+        "Qatar Airways Premium Lounge",
+        "Business and Higher",
+        "Terminal 1 / Above Transfer C / After Security",
+        "07:15 to 10:15, 17:15 to 03:15"
+      ]
+    ],
+    "BEY": [
+      [
+        "1690",
+        "Qatar Airways Premium Lounge",
+        "Gold and Higher",
+        "After Immigration . / 2nd Level / After Security",
+        "09:40 to 12:40, 16:35 to 19:35 21:40 to 00:40"
+      ]
+    ],
+    "HKG": [
+      [
+        "1069",
+        "Plaza Premium Lounge (East Hall)",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / After Security",
+        ""
+      ],
+      [
+        "1712",
+        "Plaza Premium Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / Near Gate 35, Departure Level (L6) / After Security",
+        "06:30 to 01:00"
+      ],
+      [
+        "1713",
+        "Plaza Premium First (East Hall)",
+        "",
+        "Terminal 1 / After Security",
+        "06:00 to 01:00"
+      ],
+      [
+        "1714",
+        "Plaza Premium Lounge (West Hall)",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / Near Gate 60, Departure Level (L7) / After Security",
+        ""
+      ]
+    ],
+    "NRT": [
+      [
+        "1015",
+        "Japan Airlines First Class Lounge",
+        "First / Platinum",
+        "Terminal 2 / Level 3 & 4 / After Security",
+        "07:30 to 22:00"
+      ],
+      [
+        "1014",
+        "Japan Airlines Sakura Lounge (International)",
+        "Business and Higher / Gold and Higher",
+        "Terminal 2 / Level 3 & 4 / After Security",
+        "07:30 to 22:00"
+      ]
+    ],
+    "HND": [
+      [
+        "1012",
+        "Japan Airlines First Class Lounge",
+        "First / Platinum",
+        "International Terminal / Level 4 / After Security",
+        "06:00 to 01:55"
+      ],
+      [
+        "1011",
+        "Japan Airlines Sakura Lounge (Sky View)",
+        "Business and Higher / Gold and Higher",
+        "International Terminal / Level 5 / After Security",
+        "06:00 to 01:55"
+      ],
+      [
+        "1724",
+        "Japan Airlines Sakura Lounge",
+        "Business and Higher / Gold and Higher",
+        "International Terminal / Level 4 / After Security",
+        "06:00 to 01:55"
+      ]
+    ],
+    "ICN": [
+      [
+        "1756",
+        "oneworld Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / After Security",
+        "05:30 to 01:30"
+      ]
+    ],
+    "KUL": [
+      [
+        "1887",
+        "Global Lounge",
+        "Business and Higher / Silver and Higher",
+        "Gate C21 - C27 and Gate C11 - C17 / International Airside / After Security",
+        ""
+      ]
+    ],
+    "MNL": [
+      [
+        "1133",
+        "PAGSS Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 3 / Level 4 / After Security",
+        "04:00 to 00:30"
+      ]
+    ],
+    "SGN": [
+      [
+        "1068",
+        "Apricot Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Terminal 2 / After Security",
+        "06:00 to 02:00"
+      ],
+      [
+        "1505",
+        "The Rose Business class Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Departure Terminal / Level 2 / After Security",
+        ""
+      ],
+      [
+        "1742",
+        "Jasmin Halal Lounge",
+        "Business and Higher / Silver and Higher",
+        "2nd Floor, International Departure (near Gate 17) / After Security",
+        ""
+      ],
+      [
+        "1838",
+        "Le Saigonnais",
+        "Business and Higher / Silver and Higher",
+        "Departure Terminal / After Security",
+        ""
+      ]
+    ],
+    "HAN": [
+      [
+        "1864",
+        "Lac Viet Premium Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 2 / 4/F / After Security",
+        ""
+      ]
+    ],
+    "DPS": [
+      [
+        "1761",
+        "Tujuwan Lounge",
+        "",
+        "International Terminal / Departure Area / After Security",
+        "07:00 to 02:00"
+      ]
+    ],
+    "CGK": [
+      [
+        "1484",
+        "Saphire - Plaza Premium Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Departure, Terminal 3 / After Security",
+        ""
+      ]
+    ],
+    "BOM": [
+      [
+        "1911",
+        "Adani East International Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 2 / International Concourse / After Security",
+        ""
+      ]
+    ],
+    "DEL": [
+      [
+        "1735",
+        "Encalm Prive Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 3 / After Security",
+        ""
+      ]
+    ],
+    "SYD": [
+      [
+        "1125",
+        "Qantas International Business",
+        "Business and Higher / Gold and Higher",
+        "Terminal 1 / Level 3 / After Security",
+        ""
+      ],
+      [
+        "1739",
+        "Air New Zealand Lounge",
+        "Business and Higher / Silver and Higher",
+        "After completing customs and security checks, turn right and walk towards gate 59, which is near the entrance to the lounge located on the mezzanine level above the departure gates / After Security",
+        "06:00 to 21:00"
+      ]
+    ],
+    "MEL": [
+      [
+        "1474",
+        "Marhaba Business Lounge",
+        "Business and Higher / Silver and Higher",
+        "2 / Main concourse - only 1 concourse in MEL / After Security",
+        "04:30 to 23:00"
+      ]
+    ],
+    "BNE": [
+      [
+        "1692",
+        "Air New Zealand Lounge",
+        "Business and Higher / Silver and Higher",
+        "Departures / Before Security",
+        "18:40 to 21:50"
+      ]
+    ],
+    "PER": [
+      [
+        "1669",
+        "Air New Zealand International Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / Level 2. Departures level of the international terminal / After Security",
+        "19:45 to 23:00"
+      ]
+    ],
+    "AKL": [
+      [
+        "1081",
+        "Strata Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Terminal / Level 1 / After Security",
+        "04:30 to 00:30"
+      ]
+    ],
+    "ADL": [
+      [
+        "1737",
+        "VA Business Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / Level 1 / Before Passport Control / Before Security",
+        "06:30 to 21:30"
+      ]
+    ],
+    "JFK": [
+      [
+        "829",
+        "British Airways and American Airlines Soho Lounge",
+        "First / Platinum",
+        "Terminal 8 / A / After Security",
+        "04:15 to 23:30"
+      ],
+      [
+        "699",
+        "American Airlines Admirals Club - Concourse C",
+        "Business and Higher / Gold and Higher",
+        "Terminal 8 / Concourse C / After Security",
+        "04:15 to 22:30"
+      ],
+      [
+        "828",
+        "British Airways and American Airlines Greenwich Lounge",
+        "Business and Higher / Gold and Higher",
+        "Terminal 8 / A / After Security",
+        "04:15 to 00:35"
+      ]
+    ],
+    "BOS": [],
+    "IAD": [
+      [
+        "1401",
+        "Turkish Airlines Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal B / After Security",
+        "06:00 to 22:00"
+      ]
+    ],
+    "ORD": [
+      [
+        "1788",
+        "LOT Business Lounge Chicago O'Hare",
+        "Business and Higher / Silver and Higher",
+        "Terminal 5 / After Security",
+        "07:00 to 00:00"
+      ]
+    ],
+    "DFW": [
+      [
+        "685",
+        "American Airlines Admirals Club - Terminal D",
+        "Business and Higher / Gold and Higher",
+        "Terminal D / After Security",
+        "05:00 to 22:15"
+      ],
+      [
+        "1138",
+        "The Club at DFW",
+        "Business and Higher / Silver and Higher",
+        "Terminal D / Airside / After Security",
+        "07:30 to 19:30"
+      ],
+      [
+        "1568",
+        "American Airlines Flagship Lounge - Terminal D",
+        "Business and Higher / Gold and Higher",
+        "Terminal D / After Security",
+        "05:00 to 23:15"
+      ]
+    ],
+    "LAX": [
+      [
+        "1131",
+        "Qantas First Lounge",
+        "First / Platinum",
+        "Tom Bradley International Terminal / Level 5 / After Security",
+        ""
+      ],
+      [
+        "692",
+        "The Los Angeles Business Lounge",
+        "Business and Higher / Gold and Higher",
+        "Tom Bradley International Terminal / Level 5 / After Security",
+        ""
+      ]
+    ],
+    "SFO": [
+      [
+        "1629",
+        "Alaska Lounge",
+        "Business and Higher / Silver and Higher",
+        "Harvey Milk Terminal 1 / B / After Security",
+        "05:00 to 11:00"
+      ]
+    ],
+    "SEA": [
+      [
+        "833",
+        "British Airways Lounge",
+        "Business and Higher / Gold and Higher",
+        "South Satellite / After Security",
+        "10:00 to 20:00"
+      ]
+    ],
+    "MIA": [
+      [
+        "695",
+        "American Airlines Admirals Club",
+        "Business and Higher / Gold and Higher",
+        "North Terminal / Concourse D / After Security",
+        "05:30 to 22:30"
+      ],
+      [
+        "1834",
+        "British Airways Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal E / After Shuttle Train to Gates E20 - E33 / After Security",
+        "13:00 to 23:00"
+      ],
+      [
+        "1515",
+        "Global (Turkish Airlines) Lounge",
+        "Business / Silver and Higher",
+        "Central Terminal / E / After Security",
+        ""
+      ]
+    ],
+    "ATL": [
+      [
+        "1213",
+        "The Club @ ATL",
+        "Business and Higher / Silver and Higher",
+        "International Terminal / Concourse F / After Security",
+        "06:00 to 22:00"
+      ]
+    ],
+    "PHL": [],
+    "YUL": [
+      [
+        "1214",
+        "National Bank Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Departures / After Security",
+        ""
+      ]
+    ],
+    "YYZ": [
+      [
+        "943",
+        "Plaza Premium Lounge - International Terminal 3",
+        "Business and Higher / Silver and Higher",
+        "International Terminal 3 / After Security",
+        "05:30 to 01:00"
+      ]
+    ],
+    "GRU": [
+      [
+        "1042",
+        "LATAM VIP Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 3 / Mezzanine Level / After Security",
+        ""
+      ]
+    ],
+    "EZE": [],
+    "MAD": [
+      [
+        "945",
+        "Iberia Premium Lounge Dali",
+        "Business and Higher / Gold and Higher",
+        "Terminal 4 / Domestic & Schengen Areas / After Security",
+        "06:00 to 23:00"
+      ],
+      [
+        "946",
+        "Iberia Premium Lounge Velazquez",
+        "Business and Higher / Gold and Higher",
+        "Terminal 4S / International & Non-Schengen Areas / After Security",
+        "06:00 to 01:00"
+      ]
+    ],
+    "BCN": [
+      [
+        "952",
+        "Joan Miro Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / Non-Schengen Area / After Security",
+        ""
+      ]
+    ],
+    "FCO": [
+      [
+        "934",
+        "Prima Vista (E Gates)",
+        "Business and Higher / Silver and Higher",
+        "Terminal 3, Pier E, area gates E51 to E61 / After Security",
+        "05:45 to 22:45"
+      ]
+    ],
+    "MXP": [
+      [
+        "852",
+        "Sala Montale Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / North Satellite / After Security",
+        "07:00 to 22:00"
+      ]
+    ],
+    "FRA": [
+      [
+        "1895",
+        "Priority Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 3 / After Security",
+        "06:00 to 21:00"
+      ]
+    ],
+    "MUC": [
+      [
+        "1464",
+        "Airport Lounge World",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / Level 04 / After Security",
+        "05:00 to 22:15"
+      ]
+    ],
+    "BER": [
+      [
+        "1581",
+        "Lounge Tempelhof",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / Before Immigration / After Security",
+        "05:00 to 21:30"
+      ]
+    ],
+    "DUS": [
+      [
+        "1636",
+        "DUS Sky Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal C / After Security",
+        "04:30 to 19:00"
+      ]
+    ],
+    "AMS": [
+      [
+        "1759",
+        "oneworld Lounge (Lounge No.40)",
+        "Business and Higher / Silver and Higher",
+        "Non-Schengen Area - Follow signs to Lounge No.40, the lounge is located on the 3rd floor / between D & E Gates (Area 2) / After Security",
+        "05:30 to 22:00"
+      ]
+    ],
+    "BRU": [
+      [
+        "1611",
+        "The View",
+        "Business and Higher / Silver and Higher",
+        "Non-Schengen / Pier B, Level 4 (via elevator) / After Security",
+        "05:00 to 22:00"
+      ]
+    ],
+    "ZRH": [
+      [
+        "1459",
+        "Primeclass Lounge",
+        "Business and Higher / Silver and Higher",
+        "Dock E / Level 3 / After Security",
+        "06:00 to 22:30"
+      ]
+    ],
+    "GVA": [
+      [
+        "781",
+        "Marhaba Lounge 2 (East Wing)",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1, After security and immigration in the main terminal / C Gates / After Security",
+        "06:00 to 21:00"
+      ]
+    ],
+    "VIE": [
+      [
+        "1608",
+        "Sky Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 3 / Level2 / After Security",
+        "04:30 to 23:00"
+      ],
+      [
+        "1648",
+        "Vienna lounge",
+        "Business / Silver and Higher",
+        "2 / After Security",
+        "04:30 to 22:00"
+      ]
+    ],
+    "CPH": [
+      [
+        "1898",
+        "Pearl Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 3 / Concourse C / After Security",
+        "05:15 to 21:30"
+      ]
+    ],
+    "ARN": [
+      [
+        "1940",
+        "ASPIRE LOUNGE",
+        "Business and Higher / Silver and Higher",
+        "5 / After Security",
+        "06:00 to 20:00"
+      ]
+    ],
+    "OSL": [
+      [
+        "856",
+        "OSL Lounge (International Terminal)",
+        "Business and Higher / Silver and Higher",
+        "International Terminal / After Security",
+        "05:30 to 20:30"
+      ]
+    ],
+    "HEL": [
+      [
+        "1593",
+        "Plaza Premium Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal / After Security",
+        "11:00 to 19:00"
+      ]
+    ],
+    "IST": [
+      [
+        "1477",
+        "IGA Lounge",
+        "Business and Higher / Silver and Higher",
+        "International / Mezzanine Level / After Security",
+        ""
+      ]
+    ],
+    "DXB": [
+      [
+        "1175",
+        "Ahlan First Class Lounge",
+        "First / Platinum",
+        "Terminal 1 / Concourse D / After Security",
+        ""
+      ]
+    ],
+    "AUH": [
+      [
+        "1763",
+        "Pearl Lounge",
+        "",
+        "A / After Security",
+        ""
+      ]
+    ],
+    "MCT": [
+      [
+        "1752",
+        "Oman Air Business Class",
+        "Business / Silver and Higher",
+        "Main Terminal / Level 5 / After Security",
+        ""
+      ]
+    ],
+    "BAH": [
+      [
+        "1613",
+        "The Pearl Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / After Security",
+        ""
+      ]
+    ],
+    "KWI": [
+      [
+        "1182",
+        "Pearl Lounge",
+        "Business and Higher / Silver and Higher",
+        "Departure Terminal / 2nd Floor / After Security",
+        ""
+      ]
+    ],
+    "JED": [
+      [
+        "1778",
+        "Aerotel Lobby Lounge",
+        "First / Silver and Higher",
+        "Terminal 1 / Aerotel Jeddah, Level 2, International Departure Area,King Abdulaziz International Airport / After Security",
+        ""
+      ]
+    ],
+    "RUH": [
+      [
+        "1783",
+        "HAYYAK Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 3 / After Security",
+        ""
+      ]
+    ],
+    "AMM": [
+      [
+        "1218",
+        "Royal Jordanian Crown Lounge",
+        "Business and Higher / Gold and Higher",
+        "Main Terminal / Passed duty free on Level 4 / After Security",
+        ""
+      ]
+    ],
+    "CAI": [
+      [
+        "1528",
+        "Ahlein Premium Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 2 / After Security",
+        ""
+      ]
+    ],
+    "CPT": [
+      [
+        "1168",
+        "Bidvest Premier 1 Lounge",
+        "Business and Higher / Silver and Higher",
+        "Departure Terminal / Level 3 / After Security",
+        "05:00 to 23:30"
+      ],
+      [
+        "1882",
+        "Bidvest Premier 2 Lounge",
+        "",
+        "Terminal 1 / After Security",
+        "05:00 to 00:30"
+      ]
+    ],
+    "JNB": [
+      [
+        "937",
+        "Shongololo Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Terminal A / After Security",
+        "08:00 to 21:30"
+      ],
+      [
+        "1873",
+        "Mashonzha Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal A / 1st floor near gate A7-8 / After Security",
+        "06:00 to 21:00"
+      ]
+    ],
+    "NBO": [
+      [
+        "1905",
+        "Pride Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / After Security",
+        ""
+      ],
+      [
+        "1914",
+        "Simba Lounge",
+        "Business and Higher / Silver and Higher",
+        "1A / Next to gate 15 / Gate 17 / After Security",
+        ""
+      ]
+    ],
+    "ADD": [
+      [
+        "1164",
+        "NHY Plaza Premium Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / After Security",
+        ""
+      ]
+    ],
+    "DOH": [
+      [
+        "1315",
+        "Al Safwa First Lounge",
+        "First",
+        "Main Terminal / Level 3, Duty Free Plaza South, Concourse B, Right of the yellow Lamp Bear, Access via lifts or escalators, After Security / After Security",
+        ""
+      ],
+      [
+        "1719",
+        "Al Mourjan Business Lounge - The Garden",
+        "Business and Higher",
+        "Central Zone North Node / Level 2, Duty Free Plaza North, Concourse C, Next to Louis Vuitton, Access via lifts, After Security / Before Security",
+        ""
+      ],
+      [
+        "1142",
+        "Al Mourjan Business Lounge - South",
+        "Business and Higher",
+        "Main Terminal / Level 3, Duty Free Plaza South, Concourse A, Left of the yellow Lamp Bear, Next to Harrods Tea Room, Access via lifts or escalators, After Security / After Security",
+        ""
+      ],
+      [
+        "123000",
+        "First and Business Arrival Lounge",
+        "Business and Higher",
+        "Main Terminal / Before and After Security",
+        ""
+      ],
+      [
+        "1141",
+        "Platinum Lounge - South",
+        "Platinum",
+        "Main Terminal / Level 1, Duty Free Plaza South, Concourse A, Next to gate A1, After Security / After Security",
+        ""
+      ],
+      [
+        "1668",
+        "Platinum and Gold Lounge - North",
+        "Business and Higher / Gold and Higher",
+        "HIA / Level 2, Duty Free Plaza North, Concourse C, Next to gate C14, Access via lifts or escalators, After Security / After Security",
+        ""
+      ],
+      [
+        "1656",
+        "Gold Lounge - South",
+        "Gold and Higher",
+        "Main Terminal / Level 1, Duty Free Plaza South, Concourse A, Next to gate A1, After Security / After Security",
+        ""
+      ],
+      [
+        "1140",
+        "Silver Lounge",
+        "Business and Higher / Gold and Higher",
+        "Main Terminal / Level 1, Duty Free Plaza South, Concourse B, Next to gate B1, After Security / After Security",
+        ""
+      ],
+      [
+        "123333",
+        "Al Maha Lounge",
+        "All",
+        "Main Terminal / After Security",
+        ""
+      ]
+    ],
+    "PEK": [],
+    "PKX": [
+      [
+        "1881",
+        "China Southern International VIP Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal of Beijing Daxing Intl' Airport / 3rd & 4th floor / After Security",
+        ""
+      ]
+    ],
+    "PVG": [
+      [
+        "1826",
+        "NO.77 VIP LOUNGE",
+        "Business and Higher / Silver and Higher",
+        "Terminal 2 / Departure Area / Before Security",
+        ""
+      ]
+    ],
+    "CAN": [
+      [
+        "1303",
+        "Premium Class Lounge",
+        "Silver and Higher",
+        "Terminal 2 / Level 3 / After Security",
+        "06:00 to 02:00"
+      ]
+    ],
+    "HGH": [
+      [
+        "914",
+        "First Class Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 2 (International Passenger Terminal) / After Security",
+        "06:00 to 22:30"
+      ]
+    ],
+    "TFU": [
+      [
+        "1782",
+        "Chengdu Tianfu International Airport First and Business Class Lounge",
+        "Business and Higher / Silver and Higher",
+        "3rd Floor, International Departure Concourse, Airside, Passenger Terminal 1, Chengdu Tianfu International Airport / Passenger Terminal 1 / International Departure Concourse (Airside) / After Security",
+        "05:30 to 04:30"
+      ]
+    ],
+    "CTU": [],
+    "CKG": [
+      [
+        "773",
+        "Chongqing Jiangbei International Airport VIP Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 3 / After Security",
+        "06:00 to 01:00"
+      ]
+    ],
+    "WUH": [],
+    "XIY": [],
+    "SZX": [],
+    "TPE": [],
+    "PNH": [
+      [
+        "1202",
+        "Plaza Premium Lounge",
+        "Business and Higher / Silver and Higher",
+        "Departures Area / Mezzanine Level / After Security",
+        "08:00 to 00:00"
+      ]
+    ],
+    "BJS": [],
+    "CMB": [
+      [
+        "1085",
+        "Araliya Lounge",
+        "Business and Higher / Silver and Higher",
+        "Level 1, Departure Gate Concourse / After Security",
+        ""
+      ]
+    ],
+    "MLE": [
+      [
+        "1839",
+        "Koveli Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / 2nd floor of Terminal 1 / After Security",
+        "06:00 to 23:59"
+      ]
+    ],
+    "KTM": [
+      [
+        "1661",
+        "Horizon Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Terminal Building / After Security",
+        "06:00 to 01:00"
+      ],
+      [
+        "1849",
+        "Executive Lounge",
+        "Business",
+        "Terminal 1 / Before Security",
+        "05:00 to 12:00"
+      ]
+    ],
+    "DAC": [
+      [
+        "1358",
+        "Balaka Executive Lounge",
+        "Business and Higher / Silver and Higher",
+        "Departure Terminal / After Security",
+        ""
+      ]
+    ],
+    "KHI": [
+      [
+        "1919",
+        "Majestic Lounge",
+        "Business and Higher / Silver and Higher",
+        "Departure / Level 2 Departure Area / After Security",
+        ""
+      ],
+      [
+        "1848",
+        "Sky Majestic Lounge",
+        "Business / Silver and Higher",
+        "Departure Hall after Duty Free Shop / International Departure Concourse / After Security",
+        ""
+      ]
+    ],
+    "LHE": [
+      [
+        "1206",
+        "CIP lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal Building / 1st Floor / After Security",
+        ""
+      ]
+    ],
+    "ISB": [
+      [
+        "1579",
+        "Prestigio Lounge",
+        "Business and Higher / Silver and Higher",
+        "Departure / After Security",
+        ""
+      ]
+    ],
+    "PEW": [
+      [
+        "1209",
+        "CIP Lounge",
+        "Business and Higher / Silver and Higher",
+        "Departure Terminal / After Security",
+        ""
+      ]
+    ],
+    "HYD": [
+      [
+        "942",
+        "Encalm Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Departures, Level E, beside Gate 23 / After Security",
+        ""
+      ]
+    ],
+    "BLR": [
+      [
+        "1662",
+        "080 BLR International Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Terminal 2 / After Security",
+        ""
+      ]
+    ],
+    "MAA": [
+      [
+        "1734",
+        "Travel Club Lounge - New Terminal 2",
+        "Business and Higher / Silver and Higher",
+        "Terminal 2 / Departure Concourse / After Security",
+        ""
+      ]
+    ],
+    "COK": [
+      [
+        "1309",
+        "Earth Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Departures Terminal 3 / Top Floor- SHA / After Security",
+        ""
+      ]
+    ],
+    "AMD": [
+      [
+        "1845",
+        "Adani Silver lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 2 / After Security",
+        ""
+      ]
+    ],
+    "GOI": [],
+    "CCU": [
+      [
+        "1204",
+        "TFS - Travel Club Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 2 / After Security",
+        ""
+      ]
+    ],
+    "TRV": [
+      [
+        "1876",
+        "Adani Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 2 / After Security",
+        ""
+      ]
+    ],
+    "DME": [
+      [
+        "1032",
+        "Domodedovo Airport Business Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Departures / 2nd Floor / After Security",
+        ""
+      ]
+    ],
+    "SVO": [
+      [
+        "1856",
+        "Malevich Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal C / After Security",
+        ""
+      ]
+    ],
+    "LED": [
+      [
+        "972",
+        "Pulkovo Business Lounge",
+        "Business / Silver and Higher",
+        "Main terminal, 4th Floor, International Departures / After Security",
+        ""
+      ]
+    ],
+    "TBS": [
+      [
+        "1161",
+        "Tbilisi Airport Primeclass Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / After Security",
+        ""
+      ]
+    ],
+    "BAK": [],
+    "EVN": [
+      [
+        "1149",
+        "Converse Bank Business Lounge",
+        "Business and Higher / Silver and Higher",
+        "Departures Hall / After Security",
+        ""
+      ]
+    ],
+    "ATH": [
+      [
+        "1378",
+        "Skyserv Business Lounge",
+        "Business and Higher / Silver and Higher",
+        "International / Non-Schengen Area / After Security",
+        ""
+      ]
+    ],
+    "SOF": [
+      [
+        "1891",
+        "Primeclass Business Lounge",
+        "Business / Silver and Higher",
+        "2 / After Security",
+        ""
+      ]
+    ],
+    "OTP": [
+      [
+        "734",
+        "MasterCard Business Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / After Security",
+        ""
+      ]
+    ],
+    "BUD": [
+      [
+        "841",
+        "Platinum Lounge Non Schengen Pier",
+        "Business and Higher / Silver and Higher",
+        "Terminal 2B (Non-Schengen) / After Security",
+        ""
+      ],
+      [
+        "1338",
+        "Platinum Lounge Schengen Pier",
+        "Business and Higher / Silver and Higher",
+        "Teminal 2A / Schengen Pier / After Security",
+        "05:00 to 20:00"
+      ]
+    ],
+    "WAW": [
+      [
+        "762",
+        "Fantazja Executive Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / Schengen Area, Level 1 / After Security",
+        ""
+      ],
+      [
+        "865",
+        "Etiuda Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / Non-Schengen Zone / After Security",
+        "06:30 to 21:00"
+      ],
+      [
+        "1156",
+        "Preludium Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal A / Schengen Area / After Security",
+        "05:00 to 21:00"
+      ]
+    ],
+    "PRG": [
+      [
+        "1612",
+        "Erste Premier Lounge",
+        "Business / Silver and Higher",
+        "Terminal 1 / Before Security",
+        "05:30 to 22:00"
+      ]
+    ],
+    "ZAG": [
+      [
+        "977",
+        "Primeclass Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal- Level 2 / After Security",
+        "05:00 to 22:00"
+      ]
+    ],
+    "BEG": [
+      [
+        "1152",
+        "Business Club",
+        "Silver and Higher",
+        "Terminal 2 / After Security",
+        "06:00 to 22:00"
+      ],
+      [
+        "1606",
+        "Air Serbia Premium Lounge",
+        "Business and Higher / Platinum",
+        "Terminal 2 / After Security",
+        "05:00 to 18:00"
+      ]
+    ],
+    "LCA": [
+      [
+        "1772",
+        "Skala Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / After Security",
+        "07:00 to 00:00"
+      ]
+    ],
+    "MLA": [
+      [
+        "775",
+        "La Valette Club",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / Boarding Area / After Security",
+        ""
+      ]
+    ],
+    "TUN": [
+      [
+        "1194",
+        "Espace Privilege Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / After Security",
+        ""
+      ]
+    ],
+    "ALG": [
+      [
+        "1871",
+        "Salon Air Algerie",
+        "Business and Higher",
+        "Terminal west / After Security",
+        ""
+      ]
+    ],
+    "CMN": [
+      [
+        "1536",
+        "Le Zénith I Lounge",
+        "Business and Higher / Silver and Higher",
+        "1 / After Security",
+        ""
+      ]
+    ],
+    "ACC": [
+      [
+        "978",
+        "Adinkra Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 3 / After Security",
+        "07:00 to 23:00"
+      ]
+    ],
+    "LOS": [
+      [
+        "1877",
+        "LSG Things Remembered",
+        "Business and Higher / Silver and Higher",
+        "Terminal 2 / After Security",
+        ""
+      ]
+    ],
+    "ABV": [
+      [
+        "1591",
+        "FAAN Executive VIP Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Terminal / After Security",
+        ""
+      ]
+    ],
+    "DKR": [],
+    "LUN": [
+      [
+        "1854",
+        "Pearl Lounge",
+        "Business and Higher / Silver and Higher",
+        "International (Terminal 2) / BOARDING GATE AREA / After Security",
+        ""
+      ]
+    ],
+    "HRE": [
+      [
+        "1627",
+        "The Airport Lounge",
+        "Business and Higher / Platinum",
+        "Main Terminal / After Security",
+        "06:00 to 19:00"
+      ],
+      [
+        "1628",
+        "Dzimbabwe Executive Lounge",
+        "Silver and Higher",
+        "Main Terminal / After Security",
+        ""
+      ]
+    ],
+    "WDH": [],
+    "MPM": [
+      [
+        "1875",
+        "Executivo 2000",
+        "Business and Higher / Silver and Higher",
+        "Terminal B / International departures after immigration / After Security",
+        ""
+      ]
+    ],
+    "DAR": [
+      [
+        "1860",
+        "The CIP Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 3 / Departure Area JNIA / After Security",
+        ""
+      ]
+    ],
+    "ZNZ": [
+      [
+        "1878",
+        "Marhaba Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 3 / After Security",
+        ""
+      ]
+    ],
+    "EBB": [
+      [
+        "1177",
+        "Karibuni Lounge",
+        "Business and Higher / Silver and Higher",
+        "2nd Floor, Passenger Terminal / After Security",
+        ""
+      ]
+    ],
+    "KGL": [
+      [
+        "1180",
+        "Pearl Lounge",
+        "Business and Higher / Silver and Higher",
+        "Departures Area / After Security",
+        ""
+      ]
+    ],
+    "SEZ": [
+      [
+        "1355",
+        "Salon Vallee De Mai",
+        "Business and Higher / Silver and Higher",
+        "Departure Lounge, 1st Floor left hand side, after immigration counters / After Security",
+        "00:00 to 23:59"
+      ]
+    ],
+    "MRU": [],
+    "TNR": [],
+    "DMM": [
+      [
+        "1513",
+        "Plaza Premium Lounge",
+        "Business and Higher / Silver and Higher",
+        "International / After Security",
+        ""
+      ]
+    ],
+    "MED": [
+      [
+        "1234",
+        "Primeclass Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / After Security",
+        ""
+      ]
+    ],
+    "ELQ": [
+      [
+        "1844",
+        "HAYYAK LOUNGE",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / After Security",
+        ""
+      ]
+    ],
+    "TUU": [
+      [
+        "1850",
+        "HAYYAK LOUNGE",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / After passing security check, 2nd floor / After Security",
+        ""
+      ]
+    ],
+    "AHB": [
+      [
+        "1843",
+        "HAYYAK LOUNGE",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / After Security",
+        ""
+      ]
+    ],
+    "HAS": [],
+    "GIZ": [],
+    "ULH": [
+      [
+        "1933",
+        "Camel Step",
+        "First / Silver and Higher",
+        "International Departure Terminal / N/A (Single Terminal Airport) / After Security",
+        ""
+      ]
+    ],
+    "AQI": [],
+    "SLL": [
+      [
+        "1751",
+        "Oman Air Lounge",
+        "Business / Silver and Higher",
+        "Main Terminal / Main / After Security",
+        ""
+      ]
+    ],
+    "SHJ": [
+      [
+        "1615",
+        "The Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / After Security",
+        ""
+      ]
+    ],
+    "RKT": [],
+    "BGW": [
+      [
+        "1840",
+        "Baghdad Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / After Security",
+        ""
+      ]
+    ],
+    "BSR": [
+      [
+        "1319",
+        "Royal Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / International Transit Area / After Security",
+        "07:30 to 20:00"
+      ]
+    ],
+    "EBL": [
+      [
+        "1233",
+        "Newroz Business class lounge",
+        "Business and Higher / Silver and Higher",
+        "Departure Terminal / After Security",
+        ""
+      ]
+    ],
+    "NJF": [],
+    "IKA": [
+      [
+        "1634",
+        "Hamrah Kousha Kish",
+        "Silver and Higher",
+        "Main Terminal / After Security",
+        ""
+      ]
+    ],
+    "MHD": [],
+    "SYZ": [],
+    "ISF": [],
+    "TIF": [
+      [
+        "1191",
+        "Hayyak Lounge",
+        "Business and Higher / Silver and Higher",
+        "After security checks, 1st Floor, turn left where the lounge is located / After Security",
+        ""
+      ]
+    ],
+    "HBE": [
+      [
+        "1601",
+        "Pearl Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / After Security",
+        ""
+      ]
+    ],
+    "LXR": [],
+    "ASW": [],
+    "SSH": [],
+    "HRG": [],
+    "ADB": [
+      [
+        "1518",
+        "Primeclass Lounge",
+        "Business and Higher / Silver and Higher",
+        "International / After Security",
+        ""
+      ]
+    ],
+    "SAW": [
+      [
+        "1602",
+        "Plaza Premium Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal Building / After Security",
+        ""
+      ]
+    ],
+    "ESB": [
+      [
+        "1523",
+        "Primeclass Comfort Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Terminal / After Security",
+        ""
+      ]
+    ],
+    "AYT": [
+      [
+        "1524",
+        "Comfort Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 2 (Terminal 1 currently closed) / International Departure Terminal / After Security",
+        ""
+      ]
+    ],
+    "SKG": [],
+    "PISA": [],
+    "PSA": [
+      [
+        "1325",
+        "Sala VIP Galilei Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1, 1st Floor, Departure Hall / After Security",
+        "11:30 to 19:30"
+      ]
+    ],
+    "MAN": [
+      [
+        "1906",
+        "The Executive by Escape Lounges",
+        "Business and Higher / Platinum",
+        "Terminal 2 / Upper departure lounge Level / After Security",
+        "03:00 to 20:45"
+      ],
+      [
+        "1795",
+        "Escape Lounge Terminal 2",
+        "Business / Silver and Higher",
+        "Terminal 2 / On the upper departure lounge level, turn right at the top of the escalators / After Security",
+        "03:00 to 20:00"
+      ]
+    ],
+    "EDI": [
+      [
+        "803",
+        "British Airways Lounge",
+        "Business and Higher / Gold and Higher",
+        "Main Departures Area / After Security",
+        "05:00 to 20:30"
+      ]
+    ],
+    "BHX": [
+      [
+        "1155",
+        "Clubrooms",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / After Security",
+        "04:30 to 21:00"
+      ]
+    ],
+    "LGW": [
+      [
+        "1872",
+        "Plaza Premium Lounge",
+        "Business and Higher / Silver and Higher",
+        "LGW-North Terminal / After Security",
+        "04:00 to 20:00"
+      ]
+    ],
+    "DUB": [
+      [
+        "1521",
+        "The Martello Lounge",
+        "Business and Higher / Silver and Higher",
+        "1 / After Security",
+        "04:00 to 20:30"
+      ]
+    ],
+    "TXL": [],
+    "NCE": [
+      [
+        "1376",
+        "The Canopy VIP Lounge",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 / Non-Schengen (Zone B) / After Security",
+        ""
+      ]
+    ],
+    "LYS": [],
+    "TLS": [
+      [
+        "861",
+        "La Croix du Sud Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main / Level 1 / After Security",
+        "05:15 to 20:00"
+      ]
+    ],
+    "NQT": [],
+    "NCL": [],
+    "BOD": [],
+    "GOX": [
+      [
+        "1857",
+        "Encalm Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / After Security",
+        ""
+      ]
+    ],
+    "RGN": [],
+    "KNO": [],
+    "JRO": [
+      [
+        "1861",
+        "Twiga Lounge",
+        "Business and Higher / Silver and Higher",
+        "Main Terminal / First Floor / After Security",
+        ""
+      ]
+    ],
+    "MBA": [],
+    "HGA": [],
+    "JIB": [
+      [
+        "1578",
+        "Beira Lounge",
+        "Business and Higher / Silver and Higher",
+        "Passenger Terminal / After Security",
+        ""
+      ]
+    ],
+    "DLA": [],
+    "FIH": [
+      [
+        "1809",
+        "Le Meilleur",
+        "",
+        "International Terminal / After Security",
+        ""
+      ]
+    ],
+    "DSS": [],
+    "HKT": [
+      [
+        "1075",
+        "The Coral Executive Lounge",
+        "Business and Higher / Silver and Higher",
+        "International Departures / After Security",
+        "06:00 to 00:00"
+      ]
+    ],
+    "KBV": [],
+    "CNX": [],
+    "UTP": [],
+    "CEB": [
+      [
+        "909",
+        "Plaza Premium Lounge (Terminal 2)",
+        "Business and Higher / Silver and Higher",
+        "Terminal 2 / Level 1, International Departure / After Security",
+        "08:00 to 20:00"
+      ]
+    ],
+    "CRK": [
+      [
+        "1847",
+        "Marhaba Lounge",
+        "Business",
+        "Terminal 2 / After Security",
+        "09:00 to 02:30"
+      ]
+    ],
+    "KIX": [
+      [
+        "1074",
+        "KIX Lounge Premium",
+        "First / Platinum",
+        "Terminal 1 International / After Security",
+        "06:30 to 00:30"
+      ],
+      [
+        "1705",
+        "KIX Lounge Kansai",
+        "Business and Higher / Silver and Higher",
+        "Terminal 1 International (Inside Security) / Central of terminal 1 / After Security",
+        "06:00 to 02:15"
+      ]
+    ],
+    "NGO": [],
+    "FUK": [],
+    "CTS": [],
+    "TYO": [],
+    "BWN": [],
+    "KCH": [],
+    "PEN": [
+      [
+        "1435",
+        "Plaza Premium Lounge (International)",
+        "Business and Higher / Silver and Higher",
+        "International Departures / Mezzanine Floor / Before Security",
+        ""
+      ]
+    ],
+    "JHB": [],
+    "MFM": [],
+    "REP": [],
+    "KTI": [],
+    "CBR": [],
+    "OOL": []
+  },
+  "held": [
+    [
+      "CDG",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "SIN",
+      "SATS Premier Lounge：T2 SATS；現行 QR 自營出發 T1，需班次確認"
+    ],
+    [
+      "HKG",
+      "Plaza Premium First (East Hall)：未載入場資格"
+    ],
+    [
+      "DPS",
+      "Tujuwan Lounge：未載入場資格"
+    ],
+    [
+      "ADL",
+      "VA Business Lounge：VA 國內館；航司交叉確認未證實 QR 國際出發可入場"
+    ],
+    [
+      "BOS",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "PHL",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "EZE",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "MAD",
+      "Iberia Premium Lounge Dali：Dali 位於申根區，不能視為 QR 非申根出發指定館"
+    ],
+    [
+      "VIE",
+      "Vienna lounge：T2 Vienna Lounge 位置與 QR 非申根出發動線待核"
+    ],
+    [
+      "AUH",
+      "Pearl Lounge：未載入場資格"
+    ],
+    [
+      "CPT",
+      "Bidvest Premier 2 Lounge：未載入場資格"
+    ],
+    [
+      "PEK",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "PVG",
+      "NO.77 VIP LOUNGE：官方查詢位置誤示安檢前，與出境 77 號館位置衝突；待核"
+    ],
+    [
+      "CTU",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "WUH",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "XIY",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "SZX",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "TPE",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "PNH",
+      "Plaza Premium Lounge：PNH 已於 2025/9/9 由 KTI 取代，舊館不收錄。"
+    ],
+    [
+      "BJS",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "GOI",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "BAK",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "BUD",
+      "Platinum Lounge Schengen Pier：申根區，非 QR 杜哈航段直接出發區"
+    ],
+    [
+      "WAW",
+      "Fantazja Executive Lounge：申根區，非 QR 杜哈航段直接出發區"
+    ],
+    [
+      "WAW",
+      "Preludium Lounge：申根區，非 QR 杜哈航段直接出發區"
+    ],
+    [
+      "PRG",
+      "Erste Premier Lounge：航廈及安檢位置待核（PRG Erste Premier 在 T2 申根區）"
+    ],
+    [
+      "DKR",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "WDH",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "MRU",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "TNR",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "HAS",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "GIZ",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "AQI",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "RKT",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "NJF",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "MHD",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "SYZ",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "ISF",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "LXR",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "ASW",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "SSH",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "HRG",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "SKG",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "PISA",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "TXL",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "LYS",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "NQT",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "NCL",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "BOD",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "RGN",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "KNO",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "MBA",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "HGA",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "DLA",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "FIH",
+      "Le Meilleur：未能確認入場資格 "
+    ],
+    [
+      "DSS",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "KBV",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "CNX",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "UTP",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "NGO",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "FUK",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "CTS",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "TYO",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "BWN",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "KCH",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "JHB",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "MFM",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "REP",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "KTI",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "CBR",
+      "查詢器未回傳館別；不等於無服務"
+    ],
+    [
+      "OOL",
+      "查詢器未回傳館別；不等於無服務"
+    ]
+  ],
+  "newAirportNames": {
+    "KHI": "喀拉蚩",
+    "LHE": "拉合爾",
+    "ISB": "伊斯蘭馬巴德",
+    "PEW": "白沙瓦",
+    "DME": "莫斯科多莫傑多沃",
+    "TBS": "提比里斯",
+    "SOF": "索菲亞",
+    "HRE": "哈拉雷",
+    "DMM": "達曼",
+    "ELQ": "蓋西姆",
+    "TUU": "塔布克",
+    "AHB": "艾卜哈",
+    "ULH": "歐拉",
+    "SHJ": "沙迦",
+    "BGW": "巴格達",
+    "BSR": "巴斯拉",
+    "EBL": "埃爾比勒",
+    "IKA": "德黑蘭",
+    "TIF": "塔伊夫",
+    "ADB": "伊茲密爾",
+    "SAW": "伊斯坦堡薩比哈",
+    "ESB": "安卡拉",
+    "PSA": "比薩",
+    "GOX": "果阿莫帕"
+  },
+  "newLinks": [
+    [
+      "卡達航空 · 全球貴賓室查詢",
+      "https://www.qatarairways.com/en/lounges/worldwide.html"
+    ],
+    [
+      "卡達航空 · 票種與會員入場表",
+      "https://www.qatarairways.com/tradeportal/en-it/ancillaryservices/Lounge-Services.html"
+    ],
+    [
+      "卡達航空 · Al Maha 各館與入場",
+      "https://www.qatarairways.com/en/lounges/almaha-lounge.html"
+    ],
+    [
+      "卡達航空 · SIN 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=SIN&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · LHR 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=LHR&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · BKK 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=BKK&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · BEY 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=BEY&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · DOH 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=DOH&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · GRU 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=GRU&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · CDG 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=CDG&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · HKG 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=HKG&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · NRT 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=NRT&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · HND 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=HND&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ICN 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ICN&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · KUL 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=KUL&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · MNL 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=MNL&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · SGN 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=SGN&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · HAN 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=HAN&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · CGK 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=CGK&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · BOM 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=BOM&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · DEL 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=DEL&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · SYD 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=SYD&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · MEL 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=MEL&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · BNE 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=BNE&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · PER 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=PER&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · AKL 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=AKL&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · JFK 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=JFK&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · IAD 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=IAD&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ORD 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ORD&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · DFW 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=DFW&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · LAX 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=LAX&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · SFO 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=SFO&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · SEA 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=SEA&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · MIA 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=MIA&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ATL 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ATL&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · YUL 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=YUL&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · YYZ 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=YYZ&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · MAD 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=MAD&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · BCN 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=BCN&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · FCO 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=FCO&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · MXP 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=MXP&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · FRA 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=FRA&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · MUC 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=MUC&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · BER 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=BER&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · DUS 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=DUS&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · AMS 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=AMS&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · BRU 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=BRU&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ZRH 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ZRH&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · GVA 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=GVA&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · VIE 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=VIE&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · CPH 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=CPH&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ARN 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ARN&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · OSL 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=OSL&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · HEL 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=HEL&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · IST 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=IST&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · DXB 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=DXB&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · MCT 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=MCT&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · BAH 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=BAH&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · KWI 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=KWI&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · JED 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=JED&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · RUH 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=RUH&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · AMM 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=AMM&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · CAI 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=CAI&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · CPT 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=CPT&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · JNB 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=JNB&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · NBO 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=NBO&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ADD 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ADD&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · PKX 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=PKX&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · CAN 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=CAN&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · HGH 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=HGH&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · TFU 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=TFU&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · CKG 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=CKG&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · CMB 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=CMB&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · MLE 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=MLE&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · KTM 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=KTM&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · DAC 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=DAC&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · KHI 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=KHI&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · LHE 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=LHE&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ISB 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ISB&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · PEW 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=PEW&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · HYD 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=HYD&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · BLR 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=BLR&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · MAA 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=MAA&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · COK 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=COK&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · AMD 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=AMD&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · CCU 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=CCU&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · TRV 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=TRV&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · DME 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=DME&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · SVO 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=SVO&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · LED 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=LED&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · TBS 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=TBS&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · EVN 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=EVN&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ATH 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ATH&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · SOF 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=SOF&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · OTP 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=OTP&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · BUD 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=BUD&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · WAW 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=WAW&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ZAG 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ZAG&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · BEG 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=BEG&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · LCA 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=LCA&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · MLA 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=MLA&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · TUN 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=TUN&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ALG 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ALG&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · CMN 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=CMN&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ACC 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ACC&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · LOS 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=LOS&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ABV 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ABV&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · LUN 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=LUN&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · HRE 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=HRE&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · MPM 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=MPM&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · DAR 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=DAR&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ZNZ 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ZNZ&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · EBB 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=EBB&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · KGL 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=KGL&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · SEZ 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=SEZ&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · DMM 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=DMM&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · MED 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=MED&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ELQ 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ELQ&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · TUU 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=TUU&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · AHB 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=AHB&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ULH 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ULH&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · SLL 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=SLL&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · SHJ 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=SHJ&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · BGW 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=BGW&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · BSR 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=BSR&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · EBL 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=EBL&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · IKA 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=IKA&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · TIF 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=TIF&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · HBE 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=HBE&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ADB 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ADB&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · SAW 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=SAW&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · ESB 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=ESB&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · AYT 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=AYT&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · PSA 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=PSA&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · MAN 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=MAN&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · EDI 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=EDI&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · BHX 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=BHX&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · LGW 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=LGW&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · DUB 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=DUB&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · NCE 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=NCE&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · TLS 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=TLS&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · GOX 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=GOX&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · JRO 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=JRO&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · JIB 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=JIB&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · HKT 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=HKT&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · CEB 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=CEB&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · CRK 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=CRK&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · KIX 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=KIX&platform=DESKTOP"
+    ],
+    [
+      "卡達航空 · PEN 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=PEN&platform=DESKTOP"
+    ],
+    [
+      "卡達 · 金邊遷移至 KTI 公告",
+      "https://www.qatarairways.com/en-kh/transition-to-KTI-airport.html"
+    ],
+    [
+      "卡達航空 · KTI 官方各館資格查詢",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=KTI&platform=DESKTOP"
+    ]
+  ]
+}

@@ -116,7 +116,7 @@ const allianceExceptions={
  HA:atmosRestriction+'夏威夷航空 Premier Club 不適用聯盟資格。',
  BA:'Concorde Room 與紐約 JFK 的 Chelsea Lounge 不適用聯盟入場資格。',
  AY:'單憑芬航 Business Light 機票無法使用貴賓室。',
- QR:'單憑 Business Lite 機票無法入場。杜哈 Al Safwa、Al Mourjan 及曼谷、巴黎、新加坡 Premium Lounge 須符合艙等與票種條件。',
+ QR:'單憑 Business Lite 機票無法入場。杜哈 Al Safwa、Al Mourjan 及曼谷、巴黎、新加坡 Premium Lounge 須符合艙等與票種條件；巴黎館現行營運與邀請請洽航空公司。',
  UL:'FlySmiLes 金卡、白金卡搭斯里蘭卡航空經濟艙往返可倫坡與指定印度、馬爾地夫航點時不適用，部分經可倫坡轉機行程亦受限。其他計畫的綠寶石、藍寶石不受此限制。'
 };
 const firstLoungeTitles={
@@ -178,6 +178,11 @@ function buildLoungeSections(a){
     ['翡翠卡、晶鑽卡','含雪梨、溫哥華的 SkyTeam Lounge 及指定夥伴館、合約館，依當站邀請入場','1 人']
    ]}
   ]);
+ }
+ if(id==='QR'){
+  primary.title='卡達自營與指定外站貴賓室';
+  primary.scope='杜哈自營館、海外 Premium Lounge／Frequent Flyer Lounge 及卡達官網列示的指定外站館。';
+  primary.codes=codes('自營','夥伴','合約','付費');
  }
  if(id==='QF'){
   setCarrierGroups(primary,[

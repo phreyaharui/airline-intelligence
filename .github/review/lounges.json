@@ -714,24 +714,28 @@
     "hash": "68195562d405593ff80ef0b59758e79eee9930bf8e0b12e60c8a07959ff2cbf8"
   },
   "EK.DXB": {
-    "state": "done",
-    "date": "2026-12-31",
-    "note": "官方2026/12/31頁仍顯示C頭等館關閉，改B頭等；C9一般館不同。",
+    "state": "issue",
+    "lastDone": "2026-12-31",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "C頭等館停用、B替代；C9一般館獨立。改裝完成及各館實際時段待證。",
     "sources": [
-      "https://www.emirates.com/us/english/experience/our-lounges/paid-lounge-access/"
+      "https://www.emirates.com/us/english/experience/our-lounges/paid-lounge-access/",
+      "https://www.emirates.com/us/english/experience/our-lounges/partners/"
     ],
-    "hash": "a368ff88d887f32b51e004e280db2e2503fa51028dea7ecba81c9aa0a1f7355b"
+    "hash": "0fde8083f55a31a3358b61bf5c5f6a2971e60067e351639f23705544a6390557"
   },
   "EY.AUH": {
     "state": "issue",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "due": "2027-01-04",
-    "note": "FAQ仍列暫停而赴美專頁仍列開放資格；保留衝突，確認一般2h/高階90min、1h截止。",
+    "note": "規劃FAQ仍明載預清關館暫停；全球名錄列06:00–10:30、23:00–03:30且專頁列資格，未計作已開放；保留同班實際安排。",
     "sources": [
       "https://www.etihad.com/en-ae/help/faq/plan-your-trip",
-      "https://www.etihad.com/en-us/abu-dhabi/us-cbp-preclearance"
+      "https://www.etihad.com/en-us/abu-dhabi/us-cbp-preclearance",
+      "https://www.etihad.com/en-ae/plan/fly-with-etihad/lounges"
     ],
-    "hash": "9900d6168b0aa3dc038a933ee39a64251ab03813a1071dbbd6ea2bd4e038f0b8"
+    "hash": "c0dd9e74d2cc884da4de4e718d7471c6ddc5c097642dada522cc9bc4e64f9d3f"
   },
   "CI.KMJ": {
     "state": "issue",
@@ -1746,44 +1750,41 @@
   },
   "EK": {
     "state": "issue",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "due": "2027-01-04",
-    "note": "全球官方免費館補18站；曼徹斯特T2 9/24開館、杜拜B臨時頭等11/18，C仍關閉；付費排除、香港曼谷條款矛盾不混用，各外站確切位置仍需補核。",
+    "note": "官方合作館、機場及館方核對；71筆57機場，新增桃園兩館；未查回外站與單館資格/攜伴/時段持續補證。",
     "sources": [
-      "https://www.emirates.com/us/english/experience/our-lounges/paid-lounge-access/",
-      "https://www.emirates.com/media-centre/emirates-unveils-spectacular-new-first-class-lounge-in-dubai-offering-first-glimpse-of-aed-400-million-transformation/",
-      "https://www.emirates.com/media-centre/emirates-reveals-full-details-of-new-10-million-manchester-airport-lounge/"
+      "https://www.emirates.com/tw/english/experience/our-lounges/partners/",
+      "https://www.emirates.com/us/english/experience/our-lounges/partners/",
+      "https://www.emirates.com/us/english/experience/our-lounges/paid-lounge-access/"
     ],
-    "hash": "ea355ffe3ac9bea456246153b8ed65edd44dc33055cd15a7abaf31bb4de436c2"
+    "hash": "2c9608743ba06e43ee3fbe1b0f89a3dffbce64c241b4d82adbe39f29a32e6adc"
   },
   "QR": {
     "state": "issue",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "due": "2027-01-04",
-    "note": "巴黎與DOH兩抵達館補入，6小時加購及會籍限制。阿文外站目錄含舊TXL及其他舊館，不能直接整批納入，其他外站需逐站確認。",
+    "note": "全球官方逐機場定位器查詢209碼，187筆/146機場含5筆Al Maha付費及服務館；CDG現行營運待確認，KTI新機場無館別佐證，72筆未充分確認留查核檔。各站會員與艙等依明載，不推定所有航班、攜伴及兒童適用。",
     "sources": [
-      "https://www.qatarairways.com/press-releases/en-WW/223015-qatar-airways-paris-premium-lounge-re-opens/",
-      "https://www.qatarairways.com/en-gb/lounges/paris-premium-lounge.html",
-      "https://www.qatarairways.com/en/legal/ancillary.html",
-      "https://www.qatarairways.com/en/lounges/first-and-business-class-arrival-lounges.html"
+      "https://www.qatarairways.com/en/lounges/worldwide.html",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=DOH&platform=DESKTOP",
+      "https://www.qatarairways.com/tradeportal/en-it/ancillaryservices/Lounge-Services.html"
     ],
-    "hash": "2f0fea571578e820ae89dff829e093c294274d59ef55fd3da3ddcdd81ef58b40"
+    "hash": "1551deda617554b0f693c9ce641c61be8031c31fdd7b8a70733700f517a5a953"
   },
   "EY": {
     "state": "issue",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "due": "2027-01-04",
-    "note": "JFK正式合作館名及兩美國站時段、AUH 24h、頂級 Emerald。美國預清關館FAQ暫停但目錄營業時間仍在，保守未列開放；其餘合作館尚待逐站。",
+    "note": "官方全球互動選單100城市逐站讀取：119館／97機場（含IAD專頁）；3站明載無館，CCJ暫停；AUH預清關仍矛盾，JFK兩處時段不同；名錄未涵蓋所有新航點，同行與兒童條款仍依各站。倫敦兩替代館按經營方時段。",
     "sources": [
       "https://www.etihad.com/en-ae/plan/fly-with-etihad/lounges",
       "https://www.etihad.com/en-ae/help/faq/manage",
       "https://www.etihad.com/en-gb/plan/fly-with-etihad/lounges",
-      "https://www.etihad.com/en-sa/help/faq/manage",
-      "https://www.etihad.com/en-ae/help/faq/plan-your-trip",
-      "https://www.etihad.com/en-us/etihadguest/tiers-and-benefits",
-      "https://www.etihad.com/en/help/faq/plan-your-trip"
+      "https://www.gulfair.com/flying-with-us/at-the-airport/falcon-gold-lounge",
+      "https://www.plazapremiumlounge.com/en-uk/find/europe/united-kingdom/london"
     ],
-    "hash": "e30da85fddb2b7dc8eb4343a25d5c9d0f78345f19b6e87d6c6b4974bc8ca4eb7"
+    "hash": "b8e4a0e4129a534a239d2504e482a3c2dd70a5a640570428efccfab126b32ca5"
   },
   "SA": {
     "state": "issue",
@@ -2164,5 +2165,62 @@
       "https://mediacentre.aerlingus.com/news/02122026/a-new-home-in-new-york-aer-lingus-moves-to-jfk-terminal-6-and-unveils-bespoke-new-lounge-concept/02122026"
     ],
     "hash": "a97f68a7663f4e425b3fa69ce4db71ad0b3951709dfc201ff5cab5c918c95682"
+  },
+  "QR.CDG": {
+    "state": "issue",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "巴黎既有官方高端館專頁仍在線，現行逐站定位器無館別；出發前確認營運及替代館。",
+    "sources": [
+      "https://www.qatarairways.com/en-gb/lounges/paris-premium-lounge.html",
+      "https://www.qatarairways.com/press-releases/en-WW/223015-qatar-airways-paris-premium-lounge-re-opens/",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=CDG&platform=DESKTOP"
+    ],
+    "hash": "c3a38bcfe595a88cd5b64380fdf5a675a313909c291cbb7fe4ad5f5fe42b84f0"
+  },
+  "QR.KTI": {
+    "state": "issue",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "官方已轉往KTI，定位器未獲館別；不沿用PNH舊館、資格與時間。",
+    "sources": [
+      "https://www.qatarairways.com/en-kh/transition-to-KTI-airport.html",
+      "https://m.qatarairways.com/mobile/vta/lounge/viewLoungeList.htm?airportCode=KTI&platform=DESKTOP"
+    ],
+    "hash": "227514966eb53b55e8f892b477e131dccdbbdf34a545e51c140dde87a0a80383"
+  },
+  "EK.FCO": {
+    "state": "issue",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "官方公告自營館關閉、環亞替代；重開日待證。",
+    "sources": [
+      "https://www.emirates.com/us/english/experience/our-lounges/partners/",
+      "https://www.plazapremiumlounge.com/en-uk/find/europe/italy/rome/leonardo-da-vinci-fiumicino-airport/schengen-area-departures-terminal-three",
+      "https://www.emirates.com/us/english/experience/our-lounges/paid-lounge-access/"
+    ],
+    "hash": "504a59c24c3c07c334ec644030994791a0077ffe77171df01b4a23ece41ad9a9"
+  },
+  "EK.EZE": {
+    "state": "issue",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "頭等艙館須前一日正午前確認，館名待證。",
+    "sources": [
+      "https://www.emirates.com/us/english/experience/our-lounges/partners/"
+    ],
+    "hash": "583abdf98236787fd7e0782c42481313aa8df98080774c78e633dba294d17716"
+  },
+  "EK.WAW": {
+    "state": "issue",
+    "date": "2027-01-01",
+    "due": "2027-01-04",
+    "note": "非申根 ETIUDA 可查回；另兩家申根或動線未明，不能保證赴杜拜旅客入場。",
+    "sources": [
+      "https://www.emirates.com/us/english/experience/our-lounges/partners/",
+      "https://www.prioritypass.com/en-GB/lounges/poland/warsaw-chopin/waw4-etiuda-executive-lounge-ex-bolero",
+      "https://www.prioritypass.com/en-GB/lounges/poland/warsaw-chopin/waw3-preludium-lounge"
+    ],
+    "hash": "48d2861f7dc46cc146755bec05df5ad3f260a52e2193ff0c8ea0045bec343d33"
   }
 }
