@@ -1119,11 +1119,29 @@
       "country": "香港",
       "group": "indie",
       "introOnly": false,
-      "roomRecords": 1,
-      "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 31,
+      "airportCount": 29,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://content.hongkongairlines.com/en_AU/airport-information/worldwide/airportinfo",
+        "https://content.hongkongairlines.com/en_AU/FFP/member-privileges/clubtiers",
+        "https://content.hongkongairlines.com/en_US/airport-information/hong-kong/lounge",
+        "https://www.plazapremiumlounge.com/en-uk/find/china-regions/taiwan/taipei/taiwan-taoyuan-international-airport",
+        "https://www.narita-airport.jp/en/service/lounge/airport/",
+        "https://www.airport.kr/ap_en/1536/subview.do?srchMlsfc=14&srchTerminalId=P01",
+        "https://www.kansai-airport.or.jp/en/service/lounge/airline",
+        "https://www.centrair.jp/en/service/lounge/index.html",
+        "https://www.kumamoto-airport.co.jp/en/facilities/lounge/",
+        "https://www.kumamoto-airport.co.jp/en/faq/",
+        "https://velana.macl.aero/lounges",
+        "https://www.plazapremiumlounge.com/en-uk/find/americas/canada/vancouver/vancouver-international-airport/international-departures-pier-d-gate-67",
+        "https://www.sawebsite.aws.sydneyairport.com.au/info-sheet/lounges",
+        "https://www.gochengdu.cn/en/article/column_167083285087556/4715",
+        "https://www.plazapremiumlounge.com/en-uk/find/china-regions/hong-kong/hong-kong/hong-kong-international-airport",
+        "https://content.hongkongairlines.com/en_hk/valueadd/VIPServices"
+      ],
+      "note": "官方具名網絡、遨堂替代時段及金鵬攜伴／兒童；MLE、KOJ、HAN、VTE 只列公告；部分機場館別時段與合作館個別資格仍缺證據。"
     },
     {
       "code": "HB",
@@ -1592,11 +1610,21 @@
       "country": "阿拉伯聯合大公國",
       "group": "indie",
       "introOnly": false,
-      "roomRecords": 1,
+      "roomRecords": 2,
       "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.flydubai.com/en/flying-with-us/business-class/worldwide-business-class-lounges/",
+        "https://www.flydubai.com/en/skywards/membership-tiers/",
+        "https://www.flydubai.com/en/skywards/membership-benefits-with-flydubai/",
+        "https://www.flydubai.com/en/flying-with-us/business-class/index/",
+        "https://www.flydubai.com/en/book-and-manage/upgrade-to-business-class/",
+        "https://www.flydubai.com/en/flying-with-us/check-in/online-check-in/",
+        "https://www.flydubai.com/en/help/operational-updates/flydubai-operations-dxb-terminal-3/",
+        "https://www.flydubai.com/en/flying-with-us/business-class/business-class-lounge/"
+      ],
+      "note": "T2/T3 航廈分流及金／白金攜伴、兒童和競價升等；全球有無服務逐站整理，但未具名外站僅列公告；個別館名、兒童及時段仍需證據。"
     },
     {
       "code": "G9",

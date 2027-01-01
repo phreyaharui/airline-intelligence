@@ -367,6 +367,7 @@ www.fukuoka-airport.jp
 www.garuda-indonesia.com
 www.gatwickairport.com
 www.glasgowairport.com
+www.gochengdu.cn
 www.goindigo.in
 www.greaterbay-airlines.com
 www.gru.com.br
@@ -483,6 +484,7 @@ www.samasamahotels.com
 www.sasgroup.net
 www.saudia.com
 www.saudiairlines.co.id
+www.sawebsite.aws.sydneyairport.com.au
 www.schiphol.nl
 www.sda.cn
 www.sendai-airport.co.jp
