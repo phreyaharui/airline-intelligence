@@ -248,6 +248,7 @@ weixin.loongair.cn
 www.aa.com
 www.aaco.org
 www.abci.com.jo
+www.aena.es
 www.aerlingus.com
 www.aerok.com
 www.aerolineas.com.ar
@@ -368,6 +369,7 @@ www.gatwickairport.com
 www.glasgowairport.com
 www.goindigo.in
 www.greaterbay-airlines.com
+www.gru.com.br
 www.guamairport.com
 www.gulfair.com
 www.gva.ch
@@ -416,6 +418,7 @@ www.kumamoto-airport.co.jp
 www.kuwaitairways.com
 www.latamairlines.com
 www.lifemiles.com
+www.lima-airport.com
 www.lionair.co.id
 www.loganair.co.uk
 www.loongair.cn

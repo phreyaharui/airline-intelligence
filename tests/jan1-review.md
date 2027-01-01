@@ -2,7 +2,7 @@
 
 本批不是全站複查。原 12/31 的待複查項目保留，1/4 續查。
 
-- 高雄：高雄國際航空站 1/1 14:53:52 FIDS，JX360 KHH–UKB 表訂 08:25，實際 08:58 離站，首班離站證實。其餘 JX361/362/363 當時僅為表訂。館別營運、初次入場等同航班離站與否分開。來源：https://www.kia.gov.tw/FIDS.html
+- 高雄：高雄國際航空站 1/1 14:53:52 FIDS，JX360 KHH–UKB 表訂 08:25，實際 08:58 離站，首班離站證實。同日23:23重新查機場FIDS，JX361 16:02到站、JX362 17:42離站、JX363 21:57到站，四班均有實際動態。館別營運、初次入場等同航班離站與否分開。來源：https://www.kia.gov.tw/FIDS.html
 - 神戶：官方市府航班公告及冬班表以國際包機列 JX360/361 等班號。COSMILE 7.0.0 官方 PDF 25 頁，印刷頁 11/16/23（PDF 12/17/24）分別排除包機機票累哩、包機航班換票及升等；個別班號例外不推定，官方 1 月符合條件付費艙搭機加贈獎勵哩程不相混。https://www.city.kobe.lg.jp/a11380/kurashi/access/airport/internationalization.html ； https://webassets2.starlux-airlines.com/zh-TW/Images/COSMILE%20Program_zh_700_tcm5-17657.pdf
 - 星空聯盟：ANA 日期條款已在基準版，補六筆泰航 BKK Royal First D1、Royal Silk D1、國內 A、Royal Orchid D4/E2 與 MNL T1 的不同資格。區分星盟同班、皇家風蘭同一泰航實際執飛、付費會籍，國內例外續查。E1 地勤 24 小時和旅客頁 05:00–02:00 互有落差，不保證凌晨開放。https://cad.www.ana.co.jp/en/se/travel-information/lounges/london/ ； https://www.thaiairways.com/en-th/content/status-and-benefits/ ； https://www.thaiairways.com/thaigroundservices/services/commercial-lounge-services
 - 新航：2027 年非 PPS 的 40k/75k/100k 達標分別 5k/10k/20k 折抵券；不可套用 PPS 的兩張 50k 轉換方案。達標日在 2026 年者沿用舊禮遇、非飛行累積上限 5k/10k；新券 12 個月，不可疊用、只適用合格新航執飛。https://www.singaporeair.com/en_UK/bn/ppsclub-krisflyer/krisflyer/krisflyer-milestone-rewards/terms-conditions/

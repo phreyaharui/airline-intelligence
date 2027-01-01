@@ -574,11 +574,16 @@
       "country": "阿根廷",
       "group": "sky",
       "introOnly": false,
-      "roomRecords": 1,
-      "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 2,
+      "airportCount": 2,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.aerolineas.com.ar/sala-vip-aep",
+        "https://www.aerolineas.com.ar/salon-condor",
+        "https://www.aerolineas.com.ar/en-us/salon-condor"
+      ],
+      "note": "官網搜尋結果確認 AEP Diamond 年齡及本人條件、EZE既有權益；直接瀏覽403，其他外站、時段及完整兒童規則待補。"
     },
     {
       "code": "AM",
@@ -598,11 +603,27 @@
       "country": "西班牙",
       "group": "sky",
       "introOnly": false,
-      "roomRecords": 2,
-      "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 56,
+      "airportCount": 50,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.aireuropa.com/es/en/aea/aexperience/vip-lounges.html",
+        "https://www.aena.es/en/passengers/vip-services/vip-lounges.html",
+        "https://www.aena.es/en/bilbao/vip-services/vip-lounges/urdaibai-vip-lounge-bilbao-airport.html",
+        "https://www.aena.es/en/palma-de-mallorca/vip-services/vip-lounges.html",
+        "https://www.aireuropa.com/es/en/aea/suma/nuestro-programa/nuestros-partners/aereos/air-europa.html",
+        "https://www.aireuropa.com/es/en/aea/aexperience/our-destinations.html",
+        "https://www.frankfurt-airport.com/en/locations/s/skyteam-gln/skyteam-gln-lounge.html",
+        "https://www.frankfurt-airport.com/en/airlines/A/ux.html",
+        "https://www.munich-airport.com/air-france-klm-lounge-728263",
+        "https://www.gru.com.br/en/passenger/discover-gru/relax/vip-lounges",
+        "https://www.plazapremiumlounge.com/en-uk/find/europe/italy/rome/leonardo-da-vinci-fiumicino-airport/plaza-premium-first",
+        "https://www.ana.pt/sites/default/files/2026-04/loungeana_rulesofuse_OPO.pdf#page=1",
+        "https://www.lima-airport.com/en/pasajeros/establecimientos/ver/354",
+        "https://www.gva.ch/en/passengers/travel-preparation/services/our-services/salons"
+      ],
+      "note": "實際展開國內17站／國際28選項（Ecuador重複）逐一擷取；跨區、舊名、關閉、替代及未具名留公告，各館實際入場與兒童等限制仍缺逐一證據。"
     },
     {
       "code": "MU",
@@ -658,11 +679,16 @@
       "country": "黎巴嫩",
       "group": "sky",
       "introOnly": false,
-      "roomRecords": 1,
-      "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 2,
+      "airportCount": 2,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.meag.com.lb/cedar-lounge",
+        "https://www.frankfurt-airport.com/en/locations/s/skyteam-gln/skyteam-gln-lounge.html",
+        "https://enews.vietnamairlines.com/2025/03/changes-to-skyteam-lounge-access-policy/"
+      ],
+      "note": "營運方 Cedar / Beirut 兩館介紹，FRA機場明列ME指定資格；BEY個別會籍及其他外站仍待補。"
     },
     {
       "code": "SK",
@@ -1430,9 +1456,16 @@
       "introOnly": false,
       "roomRecords": 2,
       "airportCount": 2,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://ir.airastana.com/media/8df03f68c82898a/air-astana-fy2025-investor-presentation.pdf#page=32",
+        "https://ir.airastana.com/media/8dd87c2731d2c9e/annual-report-en.pdf#page=91",
+        "https://ir.airastana.com/media/8dd129ceffea074/air-astana-presentation_eng_21-11.pdf#page=16",
+        "https://ir.airastana.com/en/about-us/company-news/air-astana-launches-new-diamond-card-status-for-nomad-club/",
+        "https://ir.airastana.com/media/8ddc02fc5935186/script-fy-2024-en.pdf#page=7"
+      ],
+      "note": "最新簡報及2024年報核實自營兩館及Gold/Diamond/商務；外站及當前攜伴細則仍需核對。"
     },
     {
       "code": "DD",
