@@ -537,11 +537,24 @@
       "country": "葡萄牙",
       "group": "star",
       "introOnly": false,
-      "roomRecords": 31,
-      "airportCount": 30,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 111,
+      "airportCount": 77,
+      "status": "partial",
+      "checked": "2027-01-01",
+      "sources": [
+        "https://www.flytap.com/en-at/manage-booking/extras/lounges",
+        "https://www.flytap.com/en-tg/miles-and-go/statuses",
+        "https://www.flytap.com/en-pt/manage-booking/extras/lounges",
+        "https://www.cph.dk/en/practical/workspaces-and-lounges/overview",
+        "https://www.brusselsairport.be/en/passenger/at-the-airport/services/lounges/brussels-airlines-lounges/",
+        "https://www.lot.com/us/en/journey/additional-services/executive-lounges/lot-business-lounge-in-chicago",
+        "https://www.flysfo.com/passengers/shop-dine-relax/lounges",
+        "https://www.jfkairport.com/dine-shop-relax/lounge-and-rest?structureName=Terminal+1",
+        "https://www.ana.pt/sites/default/files/2026-04/loungeana_rulesofuse_OPO.pdf",
+        "https://www.heathrow.com/airline-contact-info/tap-portugal",
+        "https://www.swiss.com/gr/en/fly/airport/lounges/lounges-geneva"
+      ],
+      "note": "95館／78機場免費矩陣逐條核對；免費與付費路徑分開，CPH、MPM、BRU整修；個別實際館別/時段、兒童與非矩陣站仍需核實。 BRU The Suite 舊館名待查；現行不作可用館。"
     },
     {
       "code": "TK",
@@ -801,11 +814,23 @@
       "country": "阿曼",
       "group": "one",
       "introOnly": false,
-      "roomRecords": 5,
-      "airportCount": 3,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 7,
+      "airportCount": 5,
+      "status": "partial",
+      "checked": "2027-01-01",
+      "sources": [
+        "https://sindbad.omanair.com/terms-and-conditions",
+        "https://sindbad.omanair.com/benefits",
+        "https://services.omanair.com/om/en/faqs-general-questions",
+        "https://services.omanair.com/om/en/prime-class-lounge",
+        "https://services.omanair.com/ae/en/lounges-bangkok",
+        "https://www.oneworld.com/airport-lounge-results?location=DXB&lounge=1588085",
+        "https://www.oneworld.com/airport-lounge-results?location=FCO",
+        "https://www.oneworld.com/airport-lounge-results?location=BKK",
+        "https://www.frankfurt-airport.com/en/locations/p/priority-lounge.html",
+        "https://www.oneworld.com/airport-lounge-results?location=SIN&lounge=1425"
+      ],
+      "note": "自營 MCT/BKK、付費方案、國內／聯程及 Silver/Gold 例外、DXB/FCO指定館；其他具名外站、SLL、FRA、SIN合約與實際動線待核。"
     },
     {
       "code": "AT",
@@ -825,11 +850,21 @@
       "country": "約旦",
       "group": "one",
       "introOnly": false,
-      "roomRecords": 5,
-      "airportCount": 2,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 8,
+      "airportCount": 5,
+      "status": "partial",
+      "checked": "2027-01-01",
+      "sources": [
+        "https://www.rj.com/en/fly-rj/crown-class/crown-lounge",
+        "https://www.rj.com/en/plan-and-book/rj-a-la-carte",
+        "https://rjprod-cd.rj.com/en/royal-club/welcome-to-royal-club/silver-jay",
+        "https://www.oneworld.com/airport-lounge-results?location=DXB&lounge=1588085",
+        "https://www.oneworld.com/airport-lounge-results?location=FCO",
+        "https://www.oneworld.com/airport-lounge-results?location=BKK",
+        "https://www.frankfurt-airport.com/en/locations/p/priority-lounge.html",
+        "https://www.oneworld.com/airport-lounge-results"
+      ],
+      "note": "AMM 自營券及會員攜伴、DXB/FCO/BKK指定館；其他外站、FRA與實際票種例外待查。"
     },
     {
       "code": "UL",
@@ -837,11 +872,21 @@
       "country": "斯里蘭卡",
       "group": "one",
       "introOnly": false,
-      "roomRecords": 3,
-      "airportCount": 2,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 5,
+      "airportCount": 4,
+      "status": "partial",
+      "checked": "2027-01-01",
+      "sources": [
+        "https://www.srilankan.com/en_uk/flying-with-us/serendib-lounge",
+        "https://ffpmobile.srilankan.com/si_lk/flying-with-us/lounge-policy",
+        "https://www.oneworld.com/airport-lounge-results",
+        "https://www.oneworld.com/airport-lounge-results?location=DXB&lounge=1588085",
+        "https://www.oneworld.com/airport-lounge-results?location=BKK",
+        "https://www.oneworld.com/airport-lounge-results?location=SIN&lounge=1425",
+        "https://www.changiairport.com/au/en/help/changi-app/baggage-tracker.html",
+        "https://www.frankfurt-airport.com/en/locations/p/priority-lounge.html"
+      ],
+      "note": "CMB兩館及8h轉機、十條短程自家會員例外、DXB/BKK聯盟指定館；SIN航廈差異、其他外站、細分館別待查。"
     },
     {
       "code": "B7",
@@ -1480,9 +1525,14 @@
       "introOnly": false,
       "roomRecords": 4,
       "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-01",
+      "sources": [
+        "https://www.kuwaitairways.com/en/Oasis/Pages/TierBenefits.aspx",
+        "https://www.kuwaitairways.com/en/information/pages/products-services.aspx",
+        "https://www.kuwaitairways.com/en/just-upgrade"
+      ],
+      "note": "KWI T4館別及 Platinum/Gold/Silver 攜伴、競價升等；外站具名館及兒童/營業時間待查。"
     },
     {
       "code": "FZ",
