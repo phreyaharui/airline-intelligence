@@ -233,6 +233,7 @@ upgrade.plusgrade.com
 upgradedpoints.com
 us.aircalin.com
 us.airtahitinui.com
+velana.macl.aero
 viennaairport.com
 vip.canlead.com.tw
 visaairportcompanion.ca
@@ -369,6 +370,7 @@ www.goindigo.in
 www.greaterbay-airlines.com
 www.guamairport.com
 www.gulfair.com
+www.gva.ch
 www.hainanairlines.com
 www.hawaiianairlines.com
 www.heathrow.com
@@ -421,7 +423,9 @@ www.lot.com
 www.loyaltyprogram.ita-airways.com
 www.lufthansa.com
 www.macau-airport.com
+www.macl.aero
 www.malaysiaairlines.com
+www.manchesterairport.co.uk
 www.mandarin-airlines.com
 www.mapleleafclub.ca
 www.marhabaservices.com
@@ -549,6 +553,7 @@ www.yyc.com
 www.zagreb-airport.hr
 www1.vietjetair.com
 wwws.airfrance.ca
+wwws.airfrance.de
 wwws.airfrance.fr
 wwws.airfrance.us
 x.com

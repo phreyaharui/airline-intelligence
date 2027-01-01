@@ -44,6 +44,7 @@ jobs:
           node tests/gf-lounges.cjs
           node tests/fi-lounges.cjs
           node tests/lounge-batch3.cjs
+          node tests/lounge-batch4.cjs
       - name: Test review checkout without publishing
         if: github.ref != 'refs/heads/main'
         run: |
@@ -61,3 +62,4 @@ jobs:
           node tests/gf-lounges.cjs
           node tests/fi-lounges.cjs
           node tests/lounge-batch3.cjs
+          node tests/lounge-batch4.cjs

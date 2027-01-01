@@ -9,7 +9,7 @@ if(!process.env.ATLAS_PUBLIC_BASE)await p.route('**/*',r=>{const u=new URL(r.req
 await p.goto(base+'?topic=lounge&airline=FI&airport=JFK');await p.locator('#chooseStation').waitFor({state:'visible'});assert.match(await p.locator('#airportContent').innerText(),/Horizons Lounge.*T6.*10:00–02:00/s);assert.match(await p.locator('[data-lounge-view=airports]').innerText(),/13 座/);
 await p.locator('.roomAccess summary').click();
 assert.match(await p.locator('#airportContent').innerText(),/2025\/4\/1 後購買一般 Saga Premium 只含 KEF/);
-await p.selectOption('#chooseStation','FRA');assert.match(await p.locator('#airportContent').innerText(),/Air France KLM Lounge.*T3.*05:00–21:30/s);
+await p.selectOption('#chooseStation','FRA');assert.match(await p.locator('#airportContent').innerText(),/Air France KLM Lounge.*T3.*05:30–20:30/s);
 await p.selectOption('#chooseStation','CPH');assert.equal(await p.locator('#airportContent .roomCard').count(),1);assert.match(await p.locator('#airportContent').innerText(),/Aviator Lounge 暫停營業公告/);
 await p.selectOption('#chooseStation','ARN');assert.match(await p.locator('#airportContent').innerText(),/SAS Lounge.*Pearl Lounge.*06:30–20:00/s);await p.locator('.roomAccess summary').nth(1).click();assert.match(await p.locator('#airportContent').innerText(),/Saga Silver 可使用/);
 await p.selectOption('#chooseStation','CDG');assert.equal(await p.locator('#airportContent .roomCard').count(),0);assert.match(await p.locator('#airportContent').innerText(),/目前無航空公司指定貴賓室/);assert.deepEqual(errors,[]);await p.close();console.log('PASS Icelandair airport assignment and fare exceptions',width)}
