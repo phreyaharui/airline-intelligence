@@ -61,6 +61,19 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
    assert.equal(await page.inputValue('#compareAirline2'),'IT');
    await page.click('#compareClose');
 
+   // Regression: open mileage page without picking an airline; switching tabs must
+   // not silently carry its default BR selection or open any detail modal.
+   await page.goto(base+'awards/');
+   for(const topic of ['brand','membership','baggage','lounge']){
+    await page.goto(base+'awards/');
+    const nav=page.locator('[data-directory-topic='+topic+']');
+    assert.equal(await nav.getAttribute('href'),'../?topic='+topic);
+    await nav.click();await page.waitForURL('**/?topic='+topic);
+    await page.locator('#groups').waitFor({state:'visible'});
+    assert.equal(await page.locator('#detail').isVisible(),false,topic+' must show directory');
+    assert.equal(await page.locator('#search').inputValue(),'');
+   }
+   await page.goto(base);
    if(width<660)assert.ok((await page.locator('.banner').boundingBox()).height<=115);
    await page.fill('#search','BR');
    await page.click('#topics [data-topic="0"]');
@@ -76,7 +89,14 @@ const engine=process.env.ATLAS_ENGINE||'chromium';
    await page.click('[data-mode=t]');
    assert.ok(await page.locator('[data-mode=t][aria-pressed=true]').isVisible());
    await page.click('[data-directory-topic=membership]');
-   await page.waitForURL('**/?topic=membership&airline=BR');
+   await page.waitForURL('**/?topic=membership');
+   await page.locator('#groups').waitFor({state:'visible'});
+   assert.equal(await page.locator('#detail').isVisible(),false);
+   // Explicit, carrier-specific profile link still opens the right airline.
+   await page.goto(base+'awards/?airline=BR');
+   await page.click('#profile');
+   await page.waitForURL('**/?airline=BR');
+   await page.locator('#detail').waitFor({state:'visible'});
    assert.equal(await page.innerText('#modalTitle'),'長榮航空');
    assert.ok(await page.locator('#panel0').isVisible());
    const evaCards=page.locator('.tierSet[data-card-brand=BR] .tier');

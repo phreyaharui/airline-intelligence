@@ -959,7 +959,8 @@ function draw(){
  $('#chosen').innerHTML='<div class="airName">'+tail(a)+'<h2>'+esc(a.zh)+'</h2><small>'+esc(a.code)+'</small>'+AtlasMemory.button(a)+'</div><p>'+(network==='own'?'':'<span class="planRole">哩程計畫</span>')+esc(a.program.name)+'</p>';
  $('#brand').src='../marks/logo/'+a.id+'.png';
  $('#profile').href='../?airline='+a.id;
- for(const link of document.querySelectorAll('[data-directory-topic]'))link.href='../?topic='+link.dataset.directoryTopic+'&airline='+encodeURIComponent(a.id);
+ // 主導航是整頁主題切換，不應攜帶預設或上次選取的航空公司；明確的 profile 連結才開啟航空資料。
+ for(const link of document.querySelectorAll('[data-directory-topic]'))link.href='../?topic='+link.dataset.directoryTopic;
  $('#profile').innerHTML=ic('book')+esc(a.zh)+'的會員制度與旅行資訊';
  const groups=optionsFor(a.id),other=network!=='own';
  const networks=$('#network');
