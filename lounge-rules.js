@@ -277,7 +277,8 @@ function buildLoungeSections(a){
   primary.codes=codes('夥伴','聯盟','合約');
  }
  if(id==='A3'){
-  primary.scope='雅典機場 · 自營與指定合作館';
+  primary.scope='自營與指定合作館；白金多位攜伴僅限愛琴海自營館';
+  primary.codes=[...new Set([...own,...codes('合約','夥伴')])];
   primary.rows=carrierRows.map(([who,where,guest])=>[who,where.replace('兩人改至','會員與同行者改至'),guest]);
  }
  if(id==='FJ')primary.codes=codes('自營','夥伴','合約');

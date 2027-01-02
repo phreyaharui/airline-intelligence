@@ -321,11 +321,46 @@
       "country": "希臘",
       "group": "star",
       "introOnly": false,
-      "roomRecords": 5,
-      "airportCount": 3,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 27,
+      "airportCount": 23,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://en.aegeanair.com/milesandbonus/about-the-program/gold/",
+        "https://en.aegeanair.com/milesandbonus/about-the-program/platinum/",
+        "https://en.aegeanair.com/milesandbonus/about-the-program/silver/",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounges-info/",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=TIA&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=EVN&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=CDG&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=VIE&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=FCO&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://www.primavistalounges.com/prima-vista-lounges-domus-rome/",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=BCN&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://airportcities.aena.es/en/web/pasajeros/vip-services/vip-lounges",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=MAD&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=LIS&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=STR&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=GVA&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://www.gva.ch/en/passengers/travel-preparation/services/our-services/salons",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=CPH&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://www.cph.dk/en/practical/workspaces-and-lounges/overview",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=HEL&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=PRG&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=BUD&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=BEG&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=TLV&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=BEY&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://www.dublinairport.com/enhance-your-journey/lounges/lounge-airline-partners",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=LHR&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://www.heathrow.com/airline-contact-info/aegean-airlines",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=ARN&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://production.swedavia.com/arlanda/service/sas-business-scandinavian2/",
+        "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=BRU&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false",
+        "https://www.brusselsairlines.com/ao/en/extra-services/lounges/worldwide-lounges"
+      ],
+      "note": "自營館與白金8/3、銀4券及雅典金卡暫代核對；36站商務艙篩選，僅取明列 A3 合約或機場明列合作，非所有星盟結果。部分選單無法讀取，BRU動線、外站時段、特定會籍及兒童仍需逐館確認。"
     },
     {
       "code": "AC",
@@ -446,11 +481,17 @@
       "country": "埃及",
       "group": "star",
       "introOnly": false,
-      "roomRecords": 7,
-      "airportCount": 2,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 9,
+      "airportCount": 4,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.egyptair.com/en/fly/lounges/Pages/default.aspx",
+        "https://www.dublinairport.com/enhance-your-journey/lounges/lounge-airline-partners",
+        "https://cad.www.ana.co.jp/en/es/travel-information/lounges/narita/",
+        "https://www.narita-airport.jp/en/flight/airline-search/msr/"
+      ],
+      "note": "實際操作官網國家城市機場選單，CAI六館原資料正確、LHR查詢有七館（包含通用資格，僅新增明列MS的漢莎館組），DUB機場明列；其餘全球站點及會籍攜伴需逐一再驗。"
     },
     {
       "code": "ET",
@@ -460,9 +501,14 @@
       "introOnly": false,
       "roomRecords": 8,
       "airportCount": 4,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://shebamiles.ethiopianairlines.com/status-and-benefits/program-benefits",
+        "https://www.ethiopianairlines.com/services/services-at-the-airport/lounges-at-addis-ababa",
+        "https://www.ethiopianairlines.com/lounge-access"
+      ],
+      "note": "ADD四館、前段商務不得憑續程經濟進Cloud Nine、會員各級與同行搭機規定確認；原8筆保留。其餘外站具名館、票價及年齡待核。"
     },
     {
       "code": "AZ",
@@ -482,11 +528,18 @@
       "country": "波蘭",
       "group": "star",
       "introOnly": false,
-      "roomRecords": 5,
-      "airportCount": 3,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 7,
+      "airportCount": 5,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.lot.com/pl/en/legal-documents/rules-of-entry-to-lot-business-lounges",
+        "https://www.lot.com/pl/en/legal-documents/rules-of-entry-to-polonez-gold-lounge",
+        "https://www.lot.com/us/en/journey/additional-services/executive-lounges/lot-business-lounge-in-chicago?hid=10_01",
+        "https://www.avinor.no/en/airport/bergen/info/lounge/",
+        "https://www.primavistalounges.com/prima-vista-lounges-domus-rome/"
+      ],
+      "note": "華沙三館、ORD時段及普通館轉機／付費限制確認；BGO/FCO營運方明列合作。其他外站館別與各站會員細則仍需逐家查證。"
     },
     {
       "code": "LH",
@@ -1599,11 +1652,27 @@
       "country": "愛爾蘭",
       "group": "indie",
       "introOnly": false,
-      "roomRecords": 3,
-      "airportCount": 3,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 38,
+      "airportCount": 36,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.aerlingus.com/prepare/airport-information/airport-lounges/",
+        "https://www.aerlingus.com/localized/en/modals/aerclub-terms-and-conditions.html",
+        "https://www.aerlingus.com/localized/en/modals/lounge-terms.html",
+        "https://mediacentre.aerlingus.com/news/19112024/aer-lingus-announces-new-benefits-for-aerclub-members-flying-with-american-airlines-and-british-airways",
+        "https://mediacentre.aerlingus.com/news/02122026/a-new-home-in-new-york-aer-lingus-moves-to-jfk-terminal-6-and-unveils-bespoke-new-lounge-concept/02122026",
+        "https://www.dublinairport.com/enhance-your-journey/lounges/lounge-airline-partners",
+        "https://www.dublinairport.com/enhance-your-journey/lounges/us-preclearance-lounge-51st-green",
+        "https://www.corkairport.com/at-the-airport/lounges-shops-restaurants/the-kinsale-lounge",
+        "https://www.swissport.com/en/network/europe/netherlands/ams",
+        "https://serviciosvip.aena.es/vip/en/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip/canudas",
+        "https://www.gva.ch/en/passengers/travel-preparation/services/our-services/salons",
+        "https://www.munich-airport.com/airport-lounge-world-35487554",
+        "https://www.flychicago.com/ohare/tofrom/connecting/Pages/default.aspx",
+        "https://www.aa.com/web/i18n/travelInformation/airportAmenities/pit-club.html"
+      ],
+      "note": "實際展開所有官方地區、卡級及區域機型目錄；IND餐飲非館。PIT更正營運方位置、JFK T6、ORK臨時館、BHX期限、銀卡直飛美國四站排除；剩餘實際各館時間、航廈及特定票價需再核對。"
     },
     {
       "code": "FI",
@@ -1632,8 +1701,8 @@
       "country": "拉脫維亞",
       "group": "indie",
       "introOnly": false,
-      "roomRecords": 77,
-      "airportCount": 76,
+      "roomRecords": 78,
+      "airportCount": 77,
       "status": "partial",
       "checked": "2027-01-02",
       "sources": [
@@ -1649,9 +1718,10 @@
         "https://www.dublinairport.com/enhance-your-journey/lounges/the-phoenix-lounge",
         "https://www.swedavia.com/arlanda/service/pearl-lounge4/",
         "https://production.swedavia.com/arlanda/service/pearl-lounge32/",
-        "https://www.prioritypass.com/en-GB/lounges/poland/warsaw-chopin/waw3-preludium-lounge"
+        "https://www.prioritypass.com/en-GB/lounges/poland/warsaw-chopin/waw3-preludium-lounge",
+        "https://www.avinor.no/en/airport/bergen/info/lounge/"
       ],
-      "note": "展開官方完整機場名錄；合格BT當日自營班與VIP＋1及12歲以下兒童、3h。逐列比對；AMS/LCA暫停，AYT等未提供，BRU整修、HAJ未具名，PMI/WAW部分舊館待定；其他各館細節待持續核實。"
+      "note": "展開官方完整機場名錄；合格BT當日自營班與VIP＋1及12歲以下兒童、3h。逐列比對；AMS/LCA暫停，AYT等未提供，BRU整修、HAJ未具名，PMI/WAW部分舊館待定；其他各館細節待持續核實。；卑爾根機場官方明列免費資格，新增1館，其他各館條件仍依原查核範圍。"
     },
     {
       "code": "DE",
@@ -1838,9 +1908,14 @@
       "introOnly": false,
       "roomRecords": 1,
       "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.voeazul.com.br/br/pt/programa-fidelidade/regulamento/niveis.html",
+        "https://www.voeazul.com.br/br/pt/sua-viagem/experimente/produtos-azul/internacional",
+        "https://www.viracopos.com/en_us/passager/"
+      ],
+      "note": "官方2026條款搜尋確認VCP Unique及一般Diamante/Itaú取消。實際網站訪問遭403限制，CGH名錄與外站具體合作未核實；不猜新增館或價格。"
     },
     {
       "code": "VA",

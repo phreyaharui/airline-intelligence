@@ -4,6 +4,7 @@ aeropuertolasamericas.com
 agencias.iberia.com
 airport.ee
 airport.mastercard.com
+airportcities.aena.es
 airports.hawaii.gov
 annualreport.cma.or.ke
 applications.skyteam.com
@@ -328,6 +329,7 @@ www.city.kobe.lg.jp
 www.condor.com
 www.copaair.com
 www.coralthailand.com
+www.corkairport.com
 www.cph.dk
 www.croatiaairlines.com
 www.csair.com
@@ -476,6 +478,7 @@ www.plazapremiumgroup.com
 www.plazapremiumlounge.com
 www.pointsjourney.com
 www.portom.jp
+www.primavistalounges.com
 www.prioritypass.com
 www.prod.aucklandairport.co.nz
 www.qantas.com

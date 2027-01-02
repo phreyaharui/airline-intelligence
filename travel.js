@@ -3737,7 +3737,7 @@ const travel = {
       [
         "Miles+Bonus 白金卡",
         "雅典、塞薩洛尼基及拉納卡愛琴海航空館；搭 A3/Olympic/星盟",
-        "同訂位最多8人，或同班不同訂位最多3人；全員同時入場"
+        "同訂位最多8位賓客（共9人），或同班最多3位賓客（共4人）；擇一並同時入場"
       ],
       [
         "金卡／白金卡星盟禮遇",
@@ -5125,12 +5125,12 @@ const travel = {
       [
         "ShebaMiles 白金卡",
         "ShebaMiles Platinum Lounge",
-        "其他出發站按會員 1 人規則；ADD 依當站"
+        "同日同航廈搭 ET 的賓客1位；星盟品牌館限同班"
       ],
       [
         "ShebaMiles 金卡或其他星空聯盟金卡",
         "Star Alliance Gold Lounge",
-        "一般星盟館 1 同班；ADD 自營館依當站"
+        "ShebaMiles金卡同日同航廈ET賓客1位；星盟品牌館限同班"
       ],
       [
         "ShebaMiles 銀卡",
@@ -5165,7 +5165,7 @@ const travel = {
         "https://www.ethiopianairlines.com/docs/globallibraries/default-document-library/lounge-access-terms-and-conditions.pdf"
       ]
     ],
-    "loungeNote": "阿迪斯阿貝巴 T2 自預計起飛前 5 小時開放入場。憑商務艙使用 Cloud Nine 時須出示本站出發的商務艙登機證。 Cloud Nine 轉機者下一段經濟艙不符資格，即使抵達為商務。ShebaMiles 鉑金／金卡搭 ET 或星盟可用指定館，出發站如非獨立會員館可用頭等或商務館；一般 ET 自營館攜同日同航廈 ET 旅客並同入場，星盟品牌館須同班。ADD 攜伴依當站規定；付費券可隨航班改日（視名額），主動取消不退款，非自願取消／改道／時間變更等依條款退款。"
+    "loungeNote": "阿迪斯阿貝巴 T2 自預計起飛前 5 小時開放入場。憑商務艙使用 Cloud Nine 時須出示本站出發的商務艙登機證。 Cloud Nine 轉機者下一段經濟艙不符資格，即使抵達為商務。ShebaMiles 鉑金／金卡搭 ET 或星盟可用指定館，出發站如非獨立會員館可用頭等或商務館；一般 ET 自營館攜同日同航廈 ET 旅客並同入場，星盟品牌館須同班。ADD 白金／金卡邀1位同日同航廈 ET 旅客；星盟品牌館限同班。付費券可隨航班改日（視名額），主動取消不退款，非自願取消／改道／時間變更等依條款退款。"
   },
   "AZ": {
     "scope": "歐洲線經濟艙",

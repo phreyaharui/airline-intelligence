@@ -1199,7 +1199,7 @@ const serviceNotes = {
    "1 件 10 kg",
    "可在櫃檯免費託運該件 10 kg 行李，與帶上機二擇一。跨大西洋線另查。"
   ],
-  "access": "AerClub Silver、Platinum、Concierge 出示有效電子會員卡及 Aer Lingus 登機證，館別及免費同行依卡級；未滿18歲須成人陪同。2024起美航／英航合資格跨大西洋另有合作館（不含加勒比），英航實際執飛跨大西洋 Platinum、Concierge 可用指定商務館。另購 Lounge Pass 須出示列印郵件與登機證，指定航班/日期/館別/本人，登機前最多2小時，逾期或未使用不退款。",
+  "access": "合格 EI 自營商務艙、歐洲 AerSpace，以及 AerClub 銀卡、白金、Concierge 等依指定館入場。銀卡限指定歐洲及美國直飛館（芝加哥、匹茲堡、羅利杜罕、舊金山除外；個別館另限白金／Concierge及商務艙），白金／Concierge 憑 EI 開票及執飛可進合作館；出示有效數位卡與登機證。區域線 Emerald Airlines 執飛 EI3000–3999 僅都柏林、科克、曼徹斯特、伯明罕指定會員館。赴美都柏林51st & Green限合格商務艙及白金／Concierge，EI109與EI139晚班用自營出發館；多倫多商務用自營出發館。預付券主要提供LHR及JFK，非DUB；列印券確認信及登機證、指定航班／館別／本人，登機前最多2小時。合格跨大西洋AA／BA指定合作館另依規定（不含加勒比），非寰宇一家通例。",
   "bagSources": [
    [
     "行李 1 · aerlingus.com",
@@ -1211,6 +1211,10 @@ const serviceNotes = {
    ]
   ],
   "loungeSources": [
+   [
+    "現行自營及合作館別",
+    "https://www.aerlingus.com/prepare/airport-information/airport-lounges/"
+   ],
    [
     "貴賓室 1 · aerlingus.com",
     "https://www.aerlingus.com/localized/en/modals/aerclub-terms-and-conditions.html"
@@ -1232,7 +1236,7 @@ const serviceNotes = {
     "https://www.britishairways.com/content/the-british-airways-club/about-the-club/tiers-and-benefits/lounge-access"
    ]
   ],
-  "guest": "英航合作 Platinum／Concierge 1 人；美航 AAdvantage Platinum、Platinum Pro、Executive Platinum 走 EI 跨大西洋（不含加勒比）指定館有1名同行；其他按 AerClub 當班及卡級。"
+  "guest": "AerClub 白金／Concierge 可邀請同行1位；超過2歲、未滿18歲兒童按一般同行者計額與付款資格，未滿18歲（美國未滿21歲）須成人陪同。美航 AAdvantage Platinum、Platinum Pro、Executive Platinum 搭 EI 合格跨大西洋（不含加勒比）指定館有1名同行；其他合作航空依個別條款。"
  },
  "FI": {
   "summary": [

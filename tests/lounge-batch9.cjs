@@ -2,8 +2,8 @@
 const assert=require('node:assert/strict'),path=require('node:path'),fs=require('node:fs'),vm=require('node:vm'),{chromium}=require('playwright');
 const root=path.resolve(__dirname,'..'),base=process.env.ATLAS_PUBLIC_BASE||'https://atlas.test/';
 const g=vm.runInNewContext(fs.readFileSync(path.join(root,'lounges.js'),'utf8')+';loungeGuide');
-for(const [id,n] of Object.entries({BT:77,G3:4,WB:3,KQ:4,HU:69}))assert.equal(g.records[id].stations.length,n,id);
-assert.equal(new Set(g.records.BT.stations.map(r=>r.code)).size,76);
+for(const [id,n] of Object.entries({BT:78,G3:4,WB:3,KQ:4,HU:69}))assert.equal(g.records[id].stations.length,n,id);
+assert.equal(new Set(g.records.BT.stations.map(r=>r.code)).size,77);
 for(const code of ['AMS','LCA','AYT','CFU','DXB','KTT','PLQ','RJK','TMP','TRD','TKU','KAO','BRU','HAJ'])assert.ok(g.advisories.BT[code]&&!g.records.BT.stations.some(r=>r.code===code),code);
 assert.equal(g.records.BT.stations.filter(r=>r.code==='ARN').length,2);
 assert.equal(g.records.BT.stations.filter(r=>r.code==='MXP').length,1);

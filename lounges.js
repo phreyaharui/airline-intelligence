@@ -660,7 +660,15 @@ const loungeGuide = {
   "TRD": "特隆赫姆",
   "TKU": "圖爾庫",
   "KAO": "庫薩莫",
-  "VRN": "維洛納"
+  "VRN": "維洛納",
+  "ORK": "科克",
+  "SNN": "香農",
+  "CLE": "克里夫蘭",
+  "BDL": "哈特福",
+  "BNA": "納許維爾",
+  "PIT": "匹茲堡",
+  "RDU": "羅利杜罕",
+  "IND": "印第安納波利斯"
  },
  "links": [
   [
@@ -6730,6 +6738,166 @@ const loungeGuide = {
   [
    "海南航空自營館位置及金鵬會員規則",
    "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=INT&LANGUAGE=GB&PAGE=VLIC&SITE=CBHZCBHZ"
+  ],
+  [
+   "愛琴海白金卡｜自營館攜伴",
+   "https://en.aegeanair.com/milesandbonus/about-the-program/platinum/"
+  ],
+  [
+   "愛琴海銀卡｜指定館券",
+   "https://en.aegeanair.com/milesandbonus/about-the-program/silver/"
+  ],
+  [
+   "Prima Vista Domus 營運方",
+   "https://www.primavistalounges.com/prima-vista-lounges-domus-rome/"
+  ],
+  [
+   "都柏林機場航空合作館",
+   "https://www.dublinairport.com/enhance-your-journey/lounges/lounge-airline-partners"
+  ],
+  [
+   "卑爾根機場官方合作資格",
+   "https://www.avinor.no/en/airport/bergen/info/lounge/"
+  ],
+  [
+   "Aena 西班牙機場正在營運館別",
+   "https://airportcities.aena.es/en/web/pasajeros/vip-services/vip-lounges"
+  ],
+  [
+   "愛琴海航空 TIA 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=TIA&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 EVN 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=EVN&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 CDG 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=CDG&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 VIE 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=VIE&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 FCO 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=FCO&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 BCN 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=BCN&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 MAD 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=MAD&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 LIS 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=LIS&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 STR 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=STR&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 GVA 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=GVA&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 CPH 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=CPH&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 HEL 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=HEL&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 PRG 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=PRG&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 BUD 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=BUD&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 BEG 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=BEG&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 TLV 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=TLV&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海航空 BEY 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=BEY&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "希斯洛機場愛琴海航空館別",
+   "https://www.heathrow.com/airline-contact-info/aegean-airlines"
+  ],
+  [
+   "愛琴海航空 LHR 商務艙查詢",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=LHR&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛琴海 BRU 館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=BRU&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "斯德哥爾摩機場 SAS Lounge 現行位置與時間",
+   "https://production.swedavia.com/arlanda/service/sas-business-scandinavian2/"
+  ],
+  [
+   "愛琴海航空 ARN 商務艙館別",
+   "https://en.aegeanair.com/travel-info/travelling-with-aegean/at-the-airport/lounge-finder/?AirlineCode=A3&AirportCode=ARN&CabinClass=B&FFPStatus=&FrequentFlyer=&PaymentMembershipCard=&ShowMore=false"
+  ],
+  [
+   "愛爾蘭航空現行自營及外站完整名錄",
+   "https://www.aerlingus.com/prepare/airport-information/airport-lounges/"
+  ],
+  [
+   "AerClub 英航美航跨大西洋合作",
+   "https://mediacentre.aerlingus.com/news/19112024/aer-lingus-announces-new-benefits-for-aerclub-members-flying-with-american-airlines-and-british-airways"
+  ],
+  [
+   "科克機場Kinsale館",
+   "https://www.corkairport.com/at-the-airport/lounges-shops-restaurants/the-kinsale-lounge"
+  ],
+  [
+   "都柏林機場51st & Green",
+   "https://www.dublinairport.com/enhance-your-journey/lounges/us-preclearance-lounge-51st-green"
+  ],
+  [
+   "美航匹茲堡現行館別",
+   "https://www.aa.com/web/i18n/travelInformation/airportAmenities/pit-club.html"
+  ],
+  [
+   "巴塞隆納機場Canudas館",
+   "https://serviciosvip.aena.es/vip/en/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip/canudas"
+  ],
+  [
+   "Swissport 阿姆斯特丹分館",
+   "https://www.swissport.com/en/network/europe/netherlands/ams"
+  ],
+  [
+   "芝加哥機場航廈動線",
+   "https://www.flychicago.com/ohare/tofrom/connecting/Pages/default.aspx"
+  ],
+  [
+   "Azul 國際航班及 Lounge Azul",
+   "https://www.voeazul.com.br/br/pt/sua-viagem/experimente/produtos-azul/internacional"
+  ],
+  [
+   "ShebaMiles 白金金銀｜現行官方規則",
+   "https://shebamiles.ethiopianairlines.com/status-and-benefits/program-benefits"
+  ],
+  [
+   "LOT 華沙普通館正式入場條款",
+   "https://www.lot.com/pl/en/legal-documents/rules-of-entry-to-lot-business-lounges"
+  ],
+  [
+   "LOT 芝加哥自營館",
+   "https://www.lot.com/us/en/journey/additional-services/executive-lounges/lot-business-lounge-in-chicago?hid=10_01"
   ]
  ],
  "records": {
@@ -36474,7 +36642,7 @@ const loungeGuide = {
      "name": "Alioth Lounge",
      "kind": "自營",
      "access": "埃及航空國際線商務艙或符合資格的星空聯盟金卡，依登機區及當日邀請入場。",
-     "guest": "同行者須另具資格或取得航空公司邀請。",
+     "guest": "星盟金卡同班1位，單憑商務艙限本人；其他同行者須另有資格。",
      "links": [
       237
      ]
@@ -36485,7 +36653,7 @@ const loungeGuide = {
      "name": "Gienah Lounge",
      "kind": "自營",
      "access": "埃及航空國際線商務艙或符合資格的星空聯盟金卡，依登機區及當日邀請入場。",
-     "guest": "同行者須另具資格或取得航空公司邀請。",
+     "guest": "星盟金卡同班1位，單憑商務艙限本人；其他同行者須另有資格。",
      "links": [
       237
      ]
@@ -36496,7 +36664,7 @@ const loungeGuide = {
      "name": "Almeisan Lounge",
      "kind": "自營",
      "access": "埃及航空國際線商務艙或符合資格的星空聯盟金卡，依登機區及當日邀請入場。",
-     "guest": "同行者須另具資格或取得航空公司邀請。",
+     "guest": "星盟金卡同班1位，單憑商務艙限本人；其他同行者須另有資格。",
      "links": [
       237
      ]
@@ -36533,8 +36701,33 @@ const loungeGuide = {
      "links": [
       237
      ]
+    },
+    {
+     "code": "DUB",
+     "name": "The Martello Lounge",
+     "area": "T1與T2連通走廊，安檢後 · 04:00起，結束時間依季節",
+     "kind": "合約",
+     "access": "都柏林機場明列埃及航空合格頭等及商務艙旅客。",
+     "guest": "其他會籍及同行者依航空邀請。",
+     "links": [
+      1520
+     ],
+     "note": "總頁及合作頁結束時間有所差異，依當日安排。"
+    },
+    {
+     "code": "LHR",
+     "name": "Lufthansa Lounge（Business／Senator）",
+     "area": "T2A 出發區5樓 · 05:00–22:00（目錄另列06:00起）",
+     "kind": "聯盟",
+     "access": "埃及航空世界館別名錄在希斯洛查詢列出漢莎 Business 與 Senator，且 Lufthansa Lounge 另明列 MS；依合格艙等／會籍及當班登機區。",
+     "guest": "商務艙只能本人，星盟金卡同班1位；商務艙本身不能進Senator。",
+     "links": [
+      237
+     ],
+     "note": "漢莎館的兩個目錄時段不同；其他查詢列出的聯盟館不代表MS特定邀請。"
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "ET": {
    "guide": 238,
@@ -36561,7 +36754,8 @@ const loungeGuide = {
      "links": [
       240,
       238,
-      1123
+      1123,
+      1554
      ],
      "note": "預計起飛前 5 小時起可入場。轉機旅客通過安檢後上樓至出發層，左轉往 A13。 可購買適用館入場券，限衣索比亞自營航班，依容量；星盟金卡本身不等於 Cloud Nine 商務館。"
     },
@@ -36570,12 +36764,13 @@ const loungeGuide = {
      "area": "T2 出發層 A13 登機門對面 · 24 小時",
      "name": "ShebaMiles Platinum Lounge",
      "kind": "自營",
-     "access": "限衣索比亞航空 ShebaMiles 白金卡會員。",
-     "guest": "依會籍及當日航班規定。",
+     "access": "ShebaMiles 白金卡搭乘 ET 或星盟成員航班，使用專屬館。",
+     "guest": "ShebaMiles 白金可邀請1位同日同航廈搭 ET 航班賓客，須一起入場。",
      "links": [
       240,
       238,
-      1123
+      1123,
+      1554
      ],
      "note": "預計起飛前 5 小時起可入場。轉機旅客通過安檢後上樓至出發層，左轉往 A13。 可購買適用館入場券，限衣索比亞自營航班，依容量；星盟金卡本身不等於 Cloud Nine 商務館。"
     },
@@ -36584,12 +36779,13 @@ const loungeGuide = {
      "area": "T2 出發層 A13 登機門對面 · 24 小時",
      "name": "Star Alliance Gold Lounge",
      "kind": "自營",
-     "access": "ShebaMiles 金卡或其他星空聯盟金卡會員。",
-     "guest": "依會籍及當日航班規定。",
+     "access": "ShebaMiles 金卡或其他星空聯盟金卡，依出發航班與館別安排。",
+     "guest": "ShebaMiles 金卡可邀同日同航廈搭 ET 的1位賓客；星盟品牌館限同班1位。",
      "links": [
       240,
       238,
-      1123
+      1123,
+      1554
      ],
      "note": "預計起飛前 5 小時起可入場。轉機旅客通過安檢後上樓至出發層，左轉往 A13。 可購買適用館入場券，限衣索比亞自營航班，依容量；星盟金卡本身不等於 Cloud Nine 商務館。"
     },
@@ -36598,11 +36794,12 @@ const loungeGuide = {
      "area": "T2 出發大廳內側走廊，靠近 A13",
      "name": "ShebaMiles Silver Lounge",
      "kind": "自營",
-     "access": "限衣索比亞航空 ShebaMiles 銀卡會員。",
-     "guest": "依會籍及當日航班規定。",
+     "access": "限 ShebaMiles 銀卡搭乘衣索比亞航空航班。",
+     "guest": "銀卡入場限本人，同行者須另具資格。",
      "links": [
       240,
-      238
+      238,
+      1554
      ],
      "note": "預計起飛前 5 小時起可入場。轉機旅客通過安檢後上樓至出發層，左轉往 A13。"
     },
@@ -36681,7 +36878,8 @@ const loungeGuide = {
      ],
      "note": "2026/12/17 星盟公告已開幕，接替原韓亞商務艙西館；依當班指示及現場營運安排入場。"
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "SA": {
    "guide": 242,
@@ -53027,7 +53225,7 @@ const loungeGuide = {
    "stations": [
     {
      "code": "ORD",
-     "area": "T5，安檢後 M16、M17 登機門附近",
+     "area": "T5，安檢後 M16、M17 登機門附近 · 08:00–24:00",
      "name": "LOT Business Lounge Chicago",
      "kind": "自營",
      "access": "波航商務艙或符合資格的星空聯盟金卡持有人。",
@@ -53035,7 +53233,8 @@ const loungeGuide = {
      "note": "其他旅客可按館方價格購票，信用卡方案另計。",
      "links": [
       358,
-      1145
+      1145,
+      1556
      ]
     },
     {
@@ -53074,9 +53273,29 @@ const loungeGuide = {
      "access": "合格LOT商務艙、星空聯盟商務艙、HON Circle、Senator或星空金；Frequent Traveller 依承運航空。",
      "guest": "會籍攜伴依聯盟與Miles & More各級規定。",
      "links": [
-      1141
+      1141,
+      1555,
+      1144
      ],
-     "note": "短中程經濟、長中程豪經等指定票種可另購，Gold專區不可使用購券入場。"
+     "note": "短中程經濟、長中程豪經等指定票種可另購，Gold專區不可使用購券入場。",
+     "rules": [
+      [
+       "轉機旅客",
+       "同張全程商務票，國內經濟或中程豪經銜接合格星盟商務可入場。"
+      ],
+      [
+       "星盟金卡",
+       "同班1位；非星盟實際承運 LO 共掛不含攜伴。"
+      ],
+      [
+       "未滿2歲",
+       "合資格成人陪同免費。"
+      ],
+      [
+       "停留",
+       "原則4小時，同日轉機或符合例外按官方。"
+      ]
+     ]
     },
     {
      "code": "WAW",
@@ -53086,9 +53305,29 @@ const loungeGuide = {
      "access": "合格LOT商務艙、星空聯盟商務艙、HON Circle、Senator或星空金；Frequent Traveller 依承運航空。",
      "guest": "會籍攜伴依聯盟與Miles & More各級規定。",
      "links": [
-      1142
+      1142,
+      1555,
+      1144
      ],
-     "note": "短中程經濟、長中程豪經等指定票種可另購，Gold專區不可使用購券入場。"
+     "note": "短中程經濟、長中程豪經等指定票種可另購，Gold專區不可使用購券入場。",
+     "rules": [
+      [
+       "轉機旅客",
+       "同張全程商務票，國內經濟或中程豪經銜接合格星盟商務可入場。"
+      ],
+      [
+       "星盟金卡",
+       "同班1位；非星盟實際承運 LO 共掛不含攜伴。"
+      ],
+      [
+       "未滿2歲",
+       "合資格成人陪同免費。"
+      ],
+      [
+       "停留",
+       "原則4小時，同日轉機或符合例外按官方。"
+      ]
+     ]
     },
     {
      "code": "WAW",
@@ -53099,11 +53338,36 @@ const loungeGuide = {
      "guest": "會籍及同班商務艙攜伴按官方特定級別。",
      "links": [
       1143,
-      1144
+      1144,
+      1555
      ],
-     "note": "付費入Polonez不含Gold專區。"
+     "note": "付費入Polonez不含Gold專區。 國內經濟銜接同張 LOT 長程商務可依正式條件入場；不把普通星盟商務艙一律視為Gold資格。"
+    },
+    {
+     "code": "BGO",
+     "name": "Bergen Lounge",
+     "area": "國際出發區 · 05:00–19:00",
+     "kind": "合約",
+     "access": "Avinor 官網明列波航商務、HON Circle、Senator及星盟金卡。",
+     "guest": "星盟金卡同班1位；其他依實際會籍及邀請。",
+     "links": [
+      1521
+     ],
+     "note": "起飛前3小時內；未滿18歲須家長陪同。"
+    },
+    {
+     "code": "FCO",
+     "name": "Prima Vista Domus",
+     "area": "T1 申根 A區上層夾層 · 05:15–21:45",
+     "kind": "合約",
+     "access": "營運方明列 LOT 合作航空；持合格航班登機證依航空發出的邀請及實際登機區。",
+     "guest": "票種／會員依航空邀請。",
+     "links": [
+      1519
+     ]
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "AZ": {
    "guide": 359,
@@ -53301,19 +53565,41 @@ const loungeGuide = {
      "guest": "同班機 1 人",
      "links": [
       366
-     ]
+     ],
+     "note": "金卡有同行者時的暫時安排，非所有AEGEAN旅客或白金卡大量攜伴皆可改至本館。"
     },
     {
      "code": "ATH",
      "area": "非申根區中央廣場前右側3樓 · 05:00–01:00",
      "name": "AEGEAN Business Lounge",
      "kind": "自營",
-     "access": "Miles+Bonus 金卡搭愛琴海、奧林匹克航空或星盟航班。",
-     "guest": "同班機 1 人",
+     "access": "合格愛琴海航空商務艙或 Miles+Bonus 金卡／白金卡、星空聯盟金卡；會員須搭乘愛琴海、奧林匹克或星盟成員航班，訂位填合格會員號並出示會員卡。",
+     "guest": "白金卡可攜同訂位最多8位，或同班不限同訂位最多3位；兩方案擇一，全員同時入場。",
      "links": [
       367,
       368,
-      1140
+      1140,
+      366,
+      1517,
+      1518
+     ],
+     "rules": [
+      [
+       "Miles+Bonus 白金卡",
+       "同訂位最多8位賓客（共9人）或同班最多3位（共4人），擇一。"
+      ],
+      [
+       "Miles+Bonus 金卡",
+       "同班1位，須同時入場。"
+      ],
+      [
+       "嬰兒",
+       "未滿2歲可隨合格旅客入場；官網以超過2歲者計入賓客。"
+      ],
+      [
+       "Miles+Bonus 銀卡",
+       "升／續卡4張指定館券，效期內每券本人及同班1位，額外每位再扣1券。"
+      ]
      ]
     },
     {
@@ -53321,12 +53607,33 @@ const loungeGuide = {
      "area": "出發層48至29號登機門之間 · 03:00–21:00",
      "name": "AEGEAN Business Lounge",
      "kind": "自營",
-     "access": "Miles+Bonus 金卡搭愛琴海、奧林匹克航空或星盟航班。",
-     "guest": "同班機 1 人",
+     "access": "合格愛琴海航空商務艙或 Miles+Bonus 金卡／白金卡、星空聯盟金卡；會員須搭乘愛琴海、奧林匹克或星盟成員航班，訂位填合格會員號並出示會員卡。",
+     "guest": "白金卡可攜同訂位最多8位，或同班不限同訂位最多3位；兩方案擇一，全員同時入場。",
      "links": [
       367,
       368,
-      1140
+      1140,
+      366,
+      1517,
+      1518
+     ],
+     "rules": [
+      [
+       "Miles+Bonus 白金卡",
+       "同訂位最多8位賓客（共9人）或同班最多3位（共4人），擇一。"
+      ],
+      [
+       "Miles+Bonus 金卡",
+       "同班1位，須同時入場。"
+      ],
+      [
+       "嬰兒",
+       "未滿2歲可隨合格旅客入場；官網以超過2歲者計入賓客。"
+      ],
+      [
+       "Miles+Bonus 銀卡",
+       "升／續卡4張指定館券，效期內每券本人及同班1位，額外每位再扣1券。"
+      ]
      ]
     },
     {
@@ -53334,12 +53641,33 @@ const loungeGuide = {
      "area": "出發區 · 週日至週五04:00–23:30，週六04:00–22:00",
      "name": "AEGEAN Business Lounge",
      "kind": "自營",
-     "access": "Miles+Bonus 金卡搭愛琴海、奧林匹克航空或星盟航班。",
-     "guest": "同班機 1 人",
+     "access": "合格愛琴海航空商務艙或 Miles+Bonus 金卡／白金卡、星空聯盟金卡；會員須搭乘愛琴海、奧林匹克或星盟成員航班，訂位填合格會員號並出示會員卡。",
+     "guest": "白金卡可攜同訂位最多8位，或同班不限同訂位最多3位；兩方案擇一，全員同時入場。",
      "links": [
       367,
       368,
-      1140
+      1140,
+      366,
+      1517,
+      1518
+     ],
+     "rules": [
+      [
+       "Miles+Bonus 白金卡",
+       "同訂位最多8位賓客（共9人）或同班最多3位（共4人），擇一。"
+      ],
+      [
+       "Miles+Bonus 金卡",
+       "同班1位，須同時入場。"
+      ],
+      [
+       "嬰兒",
+       "未滿2歲可隨合格旅客入場；官網以超過2歲者計入賓客。"
+      ],
+      [
+       "Miles+Bonus 銀卡",
+       "升／續卡4張指定館券，效期內每券本人及同班1位，額外每位再扣1券。"
+      ]
      ]
     },
     {
@@ -53347,13 +53675,288 @@ const loungeGuide = {
      "name": "AEGEAN Business Lounge · 申根",
      "area": "B 申根區 · 04:00–00:00",
      "kind": "自營",
-     "access": "合格愛琴商務艙、Miles+Bonus Gold及星空金。",
-     "guest": "星空金限同班1人，依會籍券資格另計。",
+     "access": "合格愛琴海航空商務艙或 Miles+Bonus 金卡／白金卡、星空聯盟金卡；會員須搭乘愛琴海、奧林匹克或星盟成員航班，訂位填合格會員號並出示會員卡。",
+     "guest": "白金卡可攜同訂位最多8位，或同班不限同訂位最多3位；兩方案擇一，全員同時入場。",
      "links": [
-      1140
+      1140,
+      366,
+      1517,
+      1518
+     ],
+     "rules": [
+      [
+       "Miles+Bonus 白金卡",
+       "同訂位最多8位賓客（共9人）或同班最多3位（共4人），擇一。"
+      ],
+      [
+       "Miles+Bonus 金卡",
+       "B區現因容量限制，有同行者時改至 Goldair Handling Lounge。"
+      ],
+      [
+       "嬰兒",
+       "未滿2歲可隨合格旅客入場；官網以超過2歲者計入賓客。"
+      ]
+     ],
+     "note": "第二座B區自營館仍為2027年初預計開幕；銀卡券不適用申根B區。白金卡多位同行者的安排請依當班館方指引。"
+    },
+    {
+     "code": "TIA",
+     "name": "Business Lounge",
+     "area": "主航廈2樓 · 03:30–22:00",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1523
      ]
+    },
+    {
+     "code": "EVN",
+     "name": "Airport Business Lounge",
+     "area": "出發層上方轉機夾層 · 24小時",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1524
+     ]
+    },
+    {
+     "code": "CDG",
+     "name": "Extime Lounge",
+     "area": "T2B／2D，D50附近上3樓 · 06:00–21:30",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1525
+     ]
+    },
+    {
+     "code": "VIE",
+     "name": "Vienna Lounge",
+     "area": "T1 2樓 · 04:30–22:00",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1526
+     ]
+    },
+    {
+     "code": "FCO",
+     "name": "Prima Vista Domus",
+     "area": "T1 申根區 A 登機區上層夾層 · 05:15–21:45",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1527,
+      1519
+     ]
+    },
+    {
+     "code": "BCN",
+     "name": "Pau Casals",
+     "area": "T1 · 04:30–23:59",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1528,
+      1522
+     ]
+    },
+    {
+     "code": "MAD",
+     "name": "Puerta de Alcalá",
+     "area": "T2 · 24小時",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1529,
+      1522
+     ],
+     "note": "另列 T3 Puerta del Sol，依實際出發區；非任選。"
+    },
+    {
+     "code": "MAD",
+     "name": "Puerta del Sol",
+     "area": "T3 登機區1樓 · 04:30–21:00",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1529,
+      1522
+     ],
+     "note": "限合適航廈及登機區，不保證跨航廈。"
+    },
+    {
+     "code": "LIS",
+     "name": "ANA Lounge",
+     "area": "T1 國際出發區6樓（申根側）",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1530
+     ]
+    },
+    {
+     "code": "STR",
+     "name": "The Aviator Gallery",
+     "area": "T3 · 05:00–21:30",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1531
+     ]
+    },
+    {
+     "code": "GVA",
+     "name": "Swissport Horizon Lounge",
+     "area": "T1 申根區，吸煙室附近",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1532,
+      1412
+     ],
+     "note": "機場現行名稱為 Swissport Horizon；依實際登機區。"
+    },
+    {
+     "code": "CPH",
+     "name": "Danske Bank Business Lounge",
+     "area": "T2 2樓 · 05:00–20:30，週六至20:00",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1533,
+      1385
+     ],
+     "note": "Carlsberg Aviator 目前暫停營運，不當作可任選替代館。"
+    },
+    {
+     "code": "HEL",
+     "name": "Aspire Lounge by Swissport",
+     "area": "T2 · 05:30–20:00",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1534
+     ]
+    },
+    {
+     "code": "PRG",
+     "name": "Erste Premier Lounge",
+     "area": "T2 3樓 · 依航班時間",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1535
+     ]
+    },
+    {
+     "code": "BUD",
+     "name": "Platinum Lounge",
+     "area": "T2A 安檢後 A12附近",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1536
+     ]
+    },
+    {
+     "code": "BEG",
+     "name": "Air Serbia Premium Lounge",
+     "area": "航廈出發區 A4–A5之間 · 05:00–01:00",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1537
+     ]
+    },
+    {
+     "code": "TLV",
+     "name": "Aspire Lounge E",
+     "area": "T3 E區 · 24小時",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1538
+     ]
+    },
+    {
+     "code": "BEY",
+     "name": "MEA Business Lounge",
+     "area": "轉機區1樓 · 24小時",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1539
+     ]
+    },
+    {
+     "code": "DUB",
+     "name": "The Phoenix Lounge",
+     "area": "T1 · 安檢後 · 04:00–21:00",
+     "kind": "合約",
+     "access": "都柏林機場官方列愛琴海航空為合作航空之一，限合格航空邀請。",
+     "guest": "依實際票種及當班航空邀請。",
+     "links": [
+      1520
+     ]
+    },
+    {
+     "code": "LHR",
+     "name": "United Club",
+     "area": "T2B Gate B46對面 · 05:00–22:00",
+     "kind": "聯盟",
+     "access": "A3 商務艙篩選及希斯洛機場航空頁均列本館；憑合格當日星盟出發資格，按實際動線。",
+     "guest": "商務艙本人；星盟金卡同班1位。",
+     "links": [
+      1541,
+      1540
+     ]
+    },
+    {
+     "code": "LHR",
+     "name": "Air Canada Maple Leaf Lounge",
+     "area": "T2B B44–B46間 · 機場列06:00–22:00",
+     "kind": "聯盟",
+     "access": "A3 商務艙篩選及希斯洛機場航空頁均列本館；憑合格當日星盟出發資格，按實際動線。",
+     "guest": "商務艙本人；星盟金卡同班1位。",
+     "links": [
+      1541,
+      1540
+     ]
+    },
+    {
+     "code": "ARN",
+     "name": "SAS Lounge",
+     "area": "T5 E1上層 · 首班 SAS 起飛前1小時至末班起飛前30分鐘",
+     "kind": "合約",
+     "access": "愛琴海航空官網按 A3 航班與商務艙篩選所列指定館；依實際航班、登機區和邀請入場。",
+     "guest": "商務艙本身限本人；其他會籍需符合本館資格，不套自營館白金多位攜伴。",
+     "links": [
+      1544,
+      1543
+     ],
+     "note": "愛琴海名錄列SAS Lounge，營運方非24小時；不將 Mastercard F26 館或天合聯盟資格套給 A3。"
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "SN": {
    "guide": 369,
@@ -57753,45 +58356,1015 @@ const loungeGuide = {
    "stations": [
     {
      "code": "DUB",
-     "area": "都柏林；官網購券時段05:15–21:00",
+     "area": "T2 出發區 · 依當班營運時段",
      "name": "Aer Lingus Lounge",
      "kind": "自營",
-     "access": "AerClub 銀卡、白金卡及 Concierge 會員須出示有效電子會員卡並符合航班及館別條件。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "Aer Lingus 自營合格艙等及 AerClub 指定會員；AerSpace 歐洲票，赴多數美國航點改用51st & Green；EI109 JFK及EI139 BOS晚班改用本館，赴多倫多商務艙亦用本館。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
      "links": [
+      1545,
       426,
       427,
-      426,
-      427
-     ]
+      1546
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ],
+     "note": "都柏林現不販售預付貴賓室券。區域線 EI3000–3999 另依會員資格。"
     },
     {
      "code": "LHR",
-     "area": "希斯洛 T2",
+     "area": "T2 安檢後 · 05:00–22:00",
      "name": "Aer Lingus Lounge",
      "kind": "自營",
-     "access": "AerClub 銀卡、白金卡及 Concierge 會員須出示有效電子會員卡並符合航班及館別條件。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "合格愛爾蘭航空自營商務艙、歐洲AerSpace、銀／白金／Concierge及適用指定卡或預付券。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
      "links": [
+      1545,
       426,
       427,
-      426
-     ]
+      1546
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ],
+     "note": "白金／Concierge 同張訂票含 EI 與 BA 航班時可依規使用英航館；須符合航廈動線。"
     },
     {
      "code": "JFK",
      "name": "Aer Lingus Lounge",
-     "area": "T6 · 安檢後約2分鐘",
+     "area": "T6 Gate602旁電梯上夾層 · 10:30–翌日00:30",
      "kind": "自營",
-     "access": "合格愛爾蘭航空商務艙及具此館資格的AerClub會員。",
-     "guest": "會員陪同者依等級及登機證。",
+     "access": "合格愛爾蘭航空自營商務艙、AerClub 銀／白金／Concierge及適用指定卡或預付券。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
      "links": [
+      1545,
       1147,
+      426,
+      1546
+     ],
+     "note": "2026/12/3起移至 T6，舊航廈不再適用；預付券須持列明姓名及航班、日期和館別的列印確認信＋登機證，最多登機前2小時。",
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "DUB",
+     "name": "Aer Lingus Revival Lounge",
+     "area": "T2 抵達大廳",
+     "kind": "自營",
+     "access": "僅合格 Aer Lingus 商務艙抵達旅客。",
+     "guest": "僅符合抵達艙等的旅客。",
+     "links": [
+      1545,
       426
      ],
-     "note": "2026/12/3起由T5移至T6，舊航廈不再適用。"
+     "rules": [
+      [
+       "商務艙",
+       "持抵達登機證。"
+      ]
+     ],
+     "note": "抵達館，非出發或一般會員入場。"
+    },
+    {
+     "code": "DUB",
+     "name": "51st & Green Lounge",
+     "area": "T2 美國預清關後，近美國出發登機門 · 07:15–17:00",
+     "kind": "合約",
+     "access": "赴美合格商務艙及白金／Concierge，須通過美國預清關；EI109 JFK、EI139 BOS 晚班改用自營出發館。",
+     "guest": "AerClub 白金／Concierge 可邀1位同行者，依當日美國預清關與實際資格；商務艙本身依航空邀請。",
+     "links": [
+      1545,
+      426,
+      1520,
+      1548
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "此館不適用銀卡單獨資格。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ],
+     "note": "不是銀卡所有航班的通例。"
+    },
+    {
+     "code": "ORK",
+     "name": "Kinsale（臨時館）",
+     "area": "安檢後 Food Court旁",
+     "kind": "合約",
+     "access": "原館翻修；合格 Aer Lingus 艙等／會員（含指定 Emerald Airlines 區域線 EI3000–3999）。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426,
+      1547
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ],
+     "note": "原館預計2027年初恢復，未公告實際開放日期。"
+    },
+    {
+     "code": "BHX",
+     "name": "Luxe by Aspire",
+     "area": "出發區",
+     "kind": "合約",
+     "access": "合格愛爾蘭航空艙等／會員（含指定 EI3000–3999 區域線）。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ],
+     "note": "航空公告適用至2027/3/1，之後依當班邀請。"
+    },
+    {
+     "code": "MAN",
+     "name": "Escape Lounge",
+     "area": "T2 出發區",
+     "kind": "合約",
+     "access": "合格愛爾蘭航空艙等／會員（含指定 EI3000–3999 區域線）。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "SNN",
+     "name": "Ború Lounge",
+     "area": "香農機場出發區",
+     "kind": "合約",
+     "access": "合格 Aer Lingus 實際執飛旅客，白金／Concierge 限 Aer Lingus 開票及執飛航班；按當班館方邀請。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "AMS",
+     "name": "Aspire Lounge",
+     "area": "非申根館依當班登機區",
+     "kind": "合約",
+     "access": "歐洲行程 AerSpace 票、銀卡及白金／Concierge 依航空指定館；合格商務艙銜接也依當班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426,
+      1551
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ],
+     "note": "營運方分為申根26及非申根41；航空只列Aspire，需按飛往愛爾蘭的實際登機區。"
+    },
+    {
+     "code": "BCN",
+     "name": "Sala VIP Canudas",
+     "area": "T2 1樓 U登機區",
+     "kind": "合約",
+     "access": "歐洲行程 AerSpace 票、銀卡及白金／Concierge 依航空指定館；合格商務艙銜接也依當班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426,
+      1550
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "BER",
+     "name": "Tempelhof Lounge",
+     "area": "出發區",
+     "kind": "合約",
+     "access": "歐洲行程 AerSpace 票、銀卡及白金／Concierge 依航空指定館；合格商務艙銜接也依當班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "BRU",
+     "name": "The View Lounge",
+     "area": "非申根 B區",
+     "kind": "合約",
+     "access": "歐洲行程 AerSpace 票、銀卡及白金／Concierge 依航空指定館；合格商務艙銜接也依當班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "DUS",
+     "name": "DUS Sky Lounge",
+     "area": "出發區",
+     "kind": "合約",
+     "access": "歐洲行程 AerSpace 票、銀卡及白金／Concierge 依航空指定館；合格商務艙銜接也依當班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "FRA",
+     "name": "Priority Lounge",
+     "area": "T3",
+     "kind": "合約",
+     "access": "歐洲行程 AerSpace 票、銀卡及白金／Concierge 依航空指定館；合格商務艙銜接也依當班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "GVA",
+     "name": "Marhaba Lounge",
+     "area": "依登機區",
+     "kind": "合約",
+     "access": "歐洲行程 AerSpace 票、銀卡及白金／Concierge 依航空指定館；合格商務艙銜接也依當班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426,
+      1412
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "MAD",
+     "name": "Iberia Velázquez Lounge",
+     "area": "T4S（限實際可到達之登機區）",
+     "kind": "合約",
+     "access": "歐洲行程 AerSpace 票、銀卡及白金／Concierge 依航空指定館；合格商務艙銜接也依當班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ],
+     "note": "航空所列館別與出發區需依當班安排，不能跨航廈自行入場。"
+    },
+    {
+     "code": "LIN",
+     "name": "British Airways Lounge",
+     "area": "出發區",
+     "kind": "合約",
+     "access": "歐洲行程 AerSpace 票、銀卡及白金／Concierge 依航空指定館；合格商務艙銜接也依當班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ],
+     "note": "航空已從 Club SEA Leonardo 改為本館。"
+    },
+    {
+     "code": "MUC",
+     "name": "Airport Lounge World",
+     "area": "T1 A區4樓 · 05:00–21:45",
+     "kind": "合約",
+     "access": "歐洲行程 AerSpace 票、銀卡及白金／Concierge 依航空指定館；合格商務艙銜接也依當班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426,
+      1411
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "FCO",
+     "name": "British Airways Lounge",
+     "area": "出發區",
+     "kind": "合約",
+     "access": "歐洲行程 AerSpace 票、銀卡及白金／Concierge 依航空指定館；合格商務艙銜接也依當班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "VIE",
+     "name": "Vienna Lounge",
+     "area": "T1 2樓",
+     "kind": "合約",
+     "access": "歐洲行程 AerSpace 票、銀卡及白金／Concierge 依航空指定館；合格商務艙銜接也依當班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "ZRH",
+     "name": "Aspire Lounge",
+     "area": "出發區，依航班",
+     "kind": "合約",
+     "access": "歐洲行程 AerSpace 票、銀卡及白金／Concierge 依航空指定館；合格商務艙銜接也依當班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "BOS",
+     "name": "United Club",
+     "area": "T B 3樓 Gate24旁 · 04:30–20:45",
+     "kind": "合約",
+     "access": "合格 Aer Lingus 商務艙、白金／Concierge 及適用直飛美國銀卡；依本館航班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ],
+     "note": "不含晚班；從T C安檢後往B區。"
+    },
+    {
+     "code": "CUN",
+     "name": "Mera VIP Lounge",
+     "area": "T3 安檢後上層 · 05:00–21:00",
+     "kind": "合約",
+     "access": "合格 Aer Lingus 實際執飛旅客，白金／Concierge 限 Aer Lingus 開票及執飛航班；按當班館方邀請。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "美國直飛銀卡權益不涵蓋本站；請依當班邀請。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ],
+     "note": "不將美國直飛銀卡資格自動延伸至墨西哥。"
+    },
+    {
+     "code": "ORD",
+     "name": "American Airlines Flagship Lounge",
+     "area": "T3 H/K指廊 · 05:00–21:00",
+     "kind": "合約",
+     "access": "限 Aer Lingus 實際執飛商務艙、AerClub 白金／Concierge；銀卡不適用本站。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426,
+      1552
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "此館不適用銀卡單獨資格。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "CLE",
+     "name": "United Club",
+     "area": "C14旁 · 05:00–20:00",
+     "kind": "合約",
+     "access": "合格 Aer Lingus 商務艙、白金／Concierge 及適用直飛美國銀卡；依本館航班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "BDL",
+     "name": "Escape Lounge",
+     "area": "安檢後 Gate1旁 · 05:00–20:00",
+     "kind": "合約",
+     "access": "限 Aer Lingus 實際執飛商務艙、AerClub 白金／Concierge；銀卡不適用本站。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "此館不適用銀卡單獨資格。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "LAX",
+     "name": "oneworld Lounge",
+     "area": "Tom Bradley航廈 Time Tower旁電梯上夾層5樓",
+     "kind": "合約",
+     "access": "合格 Aer Lingus 商務艙、白金／Concierge 及適用直飛美國銀卡；依本館航班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "MIA",
+     "name": "Turkish Airlines Lounge",
+     "area": "中央航廈 E區2樓",
+     "kind": "合約",
+     "access": "合格 Aer Lingus 商務艙、白金／Concierge 及適用直飛美國銀卡；依本館航班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "BNA",
+     "name": "American Airlines Admirals Club",
+     "area": "C區安檢後 C14–C16間夾層 · 04:00–19:00",
+     "kind": "合約",
+     "access": "限 Aer Lingus 實際執飛商務艙、AerClub 白金／Concierge；銀卡不適用本站。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "此館不適用銀卡單獨資格。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "EWR",
+     "name": "LOUNGE&CO",
+     "area": "B51–B57旁 · 15:00–22:45",
+     "kind": "合約",
+     "access": "合格 Aer Lingus 商務艙、白金／Concierge 及適用直飛美國銀卡；依本館航班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "MCO",
+     "name": "Plaza Premium Lounge",
+     "area": "T C Palm Court二樓",
+     "kind": "合約",
+     "access": "合格 Aer Lingus 商務艙、白金／Concierge 及適用直飛美國銀卡；依本館航班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "PHL",
+     "name": "American Airlines Admirals Club",
+     "area": "T A-West 安檢後 A15–A16間 · 05:00–22:00",
+     "kind": "合約",
+     "access": "合格 Aer Lingus 商務艙、白金／Concierge 及適用直飛美國銀卡；依本館航班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "PIT",
+     "name": "American Airlines Admirals Club",
+     "area": "安檢後主大廳夾層 · 04:30–20:15",
+     "kind": "合約",
+     "access": "限 Aer Lingus 實際執飛商務艙、AerClub 白金／Concierge；銀卡不適用本站。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426,
+      1549
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "此館不適用銀卡單獨資格。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ],
+     "note": "依營運方現行位置，非航空名錄誤植的T2 Gate C3。"
+    },
+    {
+     "code": "RDU",
+     "name": "American Airlines Admirals Club",
+     "area": "T2 C3對面 · 04:30–20:00",
+     "kind": "合約",
+     "access": "限 Aer Lingus 實際執飛商務艙、AerClub 白金／Concierge；銀卡不適用本站。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "此館不適用銀卡單獨資格。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "SFO",
+     "name": "American Airlines Admirals Club",
+     "area": "Gate B13旁 · 04:30–23:30",
+     "kind": "合約",
+     "access": "限 Aer Lingus 實際執飛商務艙、AerClub 白金／Concierge；銀卡不適用本站。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "此館不適用銀卡單獨資格。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
+    },
+    {
+     "code": "YYZ",
+     "name": "KLM Crown Lounge",
+     "area": "Gate C32附近",
+     "kind": "合約",
+     "access": "合格 Aer Lingus 實際執飛旅客，白金／Concierge 限 Aer Lingus 開票及執飛航班；按當班館方邀請。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "美國直飛銀卡權益不涵蓋本站；請依當班邀請。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ],
+     "note": "不將美國直飛銀卡資格延伸至加拿大。"
+    },
+    {
+     "code": "IAD",
+     "name": "British Airways Lounge",
+     "area": "T2 B50 · 14:30–22:30",
+     "kind": "合約",
+     "access": "合格 Aer Lingus 商務艙、白金／Concierge 及適用直飛美國銀卡；依本館航班安排。",
+     "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
+     "links": [
+      1545,
+      426
+     ],
+     "rules": [
+      [
+       "AerClub 銀卡",
+       "本人，限指定館。"
+      ],
+      [
+       "AerClub 白金／Concierge",
+       "可邀請1位同行者，須同行。"
+      ],
+      [
+       "兒童及未成年人",
+       "兒童超過2歲至未滿18歲按一般同行者計額（依實際資格付費）；未滿18歲須成人陪同，美國未滿21歲須成人陪同。"
+      ]
+     ]
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "FI": {
    "guide": 428,
@@ -60477,10 +62050,13 @@ const loungeGuide = {
      "links": [
       441,
       704,
-      983
-     ]
+      983,
+      1553
+     ],
+     "note": "2026/4/1起原一般Diamante及Itaú Visa Infinite、Mastercard Skyline與Platinum持卡免費資格取消；國際出發或合格國際線轉機方適用，獨立夥伴權益按條款。"
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "VA": {
    "guide": 796,
@@ -64349,6 +65925,23 @@ const loungeGuide = {
       1359
      ],
      "note": "airBaltic 同時仍列 Fantazja，請依當班邀請，勿認為兩館必然可用。"
+    },
+    {
+     "code": "BGO",
+     "name": "Bergen Lounge",
+     "area": "國際出發區 · 05:00–19:00",
+     "kind": "合約",
+     "access": "Avinor 官方明列當日國際線 airBaltic 商務艙或 Club VIP。起飛前3小時內入場。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      610,
+      611,
+      1500,
+      1521
+     ],
+     "note": "未滿18歲須由家長陪同；館方一般自費 NOK495，兒童價及卡客條款與航空邀請分開。"
     }
    ],
    "reviewed": "2027-01-02"
@@ -68023,6 +69616,42 @@ const loungeGuide = {
     "links": [
      923,
      298
+    ]
+   }
+  },
+  "A3": {
+   "BRU": {
+    "title": "The Loft 翻修期間",
+    "text": "愛琴海官網同列 The Loft 翻修、Sunrise 和 The View；後兩館的區域與適用航班不同，請依當班登機區及航空指定安排。",
+    "links": [
+     1542,
+     370
+    ]
+   }
+  },
+  "EI": {
+   "IND": {
+    "title": "餐飲合作（非貴賓室）",
+    "text": "航空列 Harry & Izzy’s 餐廳（Concourse A，06:00–21:00）；合格商務艙持登機證，銀／白金／Concierge 亦須出示會員卡。這是餐飲合作，不算獨立貴賓室。",
+    "links": [
+     1545
+    ]
+   },
+   "LHR": {
+    "title": "英航合作館及預付券",
+    "text": "白金／Concierge 同一張訂票含 EI 與 BA 航班時可依規進英航館；按實際航廈與登機區確認。LHR可現場刷卡購買航空自營館入場（視容量），亦有預付券，僅本人／指定航班、日期、館別，最早登機前2小時，需列印確認信及登機證。",
+    "links": [
+     1545,
+     427,
+     1546
+    ]
+   },
+   "JFK": {
+    "title": "跨大西洋合作航空（非聯盟通例）",
+    "text": "AerClub 與美航／英航就合格跨大西洋行程提供指定合作館權益（不含加勒比海航點），按卡級及實際航班、當班館別；非寰宇一家所有航空通用。EI合格商務艙搭美航執飛銜接航班亦可依條件使用Flagship／Admirals Club。",
+    "links": [
+     1545,
+     1546
     ]
    }
   }
