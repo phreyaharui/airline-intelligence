@@ -28,6 +28,7 @@ businesstravel.united.com
 ca.airtahitinui.com
 caa.gov.lb
 cad.www.ana.co.jp
+caigou.ceair.com
 careers.philippineairlines.com
 cdn-mfemas.xiamenair.com
 cdn.flyscoot.com
@@ -192,6 +193,7 @@ saleslink.aa.com
 salonesvip.cl
 saudiarabiaairports.com
 sawasdee.thaiairways.com
+scq.sda.cn
 sda.cn
 selfservice.ceair.com
 seo.vietjetair.com
@@ -492,6 +494,7 @@ www.sawebsite.aws.sydneyairport.com.au
 www.schiphol.nl
 www.sda.cn
 www.sendai-airport.co.jp
+www.shanghaiairport.com
 www.sharjahairport.ae
 www.shenzhenair.com
 www.sichuanair.com

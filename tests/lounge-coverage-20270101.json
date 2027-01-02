@@ -636,11 +636,27 @@
       "country": "中國大陸",
       "group": "sky",
       "introOnly": false,
-      "roomRecords": 21,
-      "airportCount": 8,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 38,
+      "airportCount": 20,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://global.ceair.com/global/static/Announcement/TravelTips/AirportInformation/airportinfo/K_Ariport/",
+        "https://global.ceair.com/global/static/Announcement/TravelTips/AirportInformation/airportinfo/X_Ariport/",
+        "https://global.ceair.com/global/static/Announcement/TravelTips/AirportInformation/airportinfo/N_Ariport/",
+        "https://global.ceair.com/global/static/Announcement/TravelTips/AirportInformation/airportinfo/C_Ariport/",
+        "https://global.ceair.com/global/static/Announcement/TravelTips/AirportInformation/airportinfo/Q_Ariport/202208/t20220822_22426.html",
+        "https://global.ceair.com/global/static/Announcement/TravelTips/AirportInformation/airportinfo/InternationalAirportInformation/",
+        "https://global.ceair.com/global/static/Announcement/TravelTips/AirportInformation/airportinfo/S_Ariport/",
+        "https://global.ceair.com/global/static/Announcement/AnnouncementMessage/chinaeasternnewstest/202610/t20261029_30602.html",
+        "https://global.ceair.com/global/static/Announcement/AnnouncementMessage/chinaeasternnewstest/202602/t20260211_29606.html",
+        "https://caigou.ceair.com/portal/portal/noticeDetails?id=ceaiecsysAnc1612556453686546432",
+        "https://globalgt.ceair.com/global/static/Announcement/AnnouncementMessage/chinaeasternnewstest/202404/t20240425_25331.html",
+        "https://globalgt.ceair.com/global/static/Announcement/TravelTips/AirportInformations/airportinfo/T_Ariport/",
+        "https://www.china-airlines.com/cn/en/about-china-airlines/media/news/20180906.html",
+        "https://www.taoyuan-airport.com/services_facilities?k=%E8%B2%B4%E8%B3%93&lang=ch&m=ED507406-B7AB-EB11-AB4D-D45D6481BBEB&p=1"
+      ],
+      "note": "核對昆明、西安、南京、成都市兩場、青島及雪梨、巴黎、金浦、香港、開羅、桃園等官方指南；成田、仁川、JFK舊資料待重核，未遍查全部國際與其他國內站。"
     },
     {
       "code": "GA",
@@ -672,7 +688,7 @@
       "country": "韓國",
       "group": "sky",
       "introOnly": false,
-      "roomRecords": 25,
+      "roomRecords": 26,
       "airportCount": 14,
       "status": "partial",
       "checked": "2027-01-02",
@@ -682,9 +698,11 @@
         "https://www.koreanair.com/plan-your-travel/at-the-airport/worldwide-airport",
         "https://www.koreanair.com/contents/plan-your-travel/at-the-airport/lounge?hl=en",
         "https://www.koreanair.com/contents/skypass/benefits/tier/morning-calm-select",
-        "https://www.koreanair.com/contents/booking/additional-service/lounge"
+        "https://www.koreanair.com/contents/booking/additional-service/lounge",
+        "https://www.airport.kr/ap_en/1536/subview.do",
+        "https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EC%9D%BC%EB%93%B1%EC%84%9D%C2%B7%ED%94%84%EB%A0%88%EC%8A%A4%ED%8B%B0%EC%A7%80-%EC%84%9C%ED%8E%B8-%EB%9D%BC%EC%9A%B4%EC%A7%80-%EB%A6%AC%EB%89%B4%EC%96%BC/"
       ],
-      "note": "LAX 三館重新核實，新增 First 6樓及Miler/Prestige 5樓；重開公告時段非最新逐日表。其他KE外站仍需完整檢查。"
+      "note": "LAX三館前批確認；本批新增ICN T1外航館及KE班號合資格票券預約方式、T2頭等館門號差異；其他KE外站仍需完整檢查。"
     },
     {
       "code": "ME",
@@ -781,11 +799,19 @@
       "country": "中國大陸",
       "group": "sky",
       "introOnly": false,
-      "roomRecords": 11,
-      "airportCount": 9,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 13,
+      "airportCount": 11,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://cdn-mfemas.xiamenair.com/cms_mobile/newMemberHandbook/fourth/two.html",
+        "https://ffp.xiamenair.com/zh-CN/upload/files/2023/b35f6bcc8b7ff30a.pdf#page=35",
+        "https://www.xiamenair.com/zh-ww/article-detail?articleLink=%2Fcms-i18n-ow%2Fcms-zh-ww%2Fcontents%2F4273.json",
+        "https://www.qantas.com/en-au/at-the-airport/lounges/locations/los-angeles-international-business",
+        "https://www.qantas.com/en-au/at-the-airport/lounges/locations",
+        "https://static.cninfo.com.cn/finalpage/2026-12-14/1225723185.PDF#page=1"
+      ],
+      "note": "核對2026年7月白鷺手冊、既有六館、虹橋自營及洛杉磯澳航合作與21歲陪同；銀卡8站自營限定；石家莊、南昌集團館實名與其他外站待查。"
     },
     {
       "code": "AS",
@@ -1388,11 +1414,23 @@
       "country": "中國大陸",
       "group": "indie",
       "introOnly": false,
-      "roomRecords": 1,
-      "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 10,
+      "airportCount": 9,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.sda.cn/channel/lounge/index.html",
+        "https://www.sda.cn/article/6402.html",
+        "https://www.sda.cn/article/7758.html",
+        "https://www.sda.cn/article/6610.html",
+        "https://www.sda.cn/article/4418.html",
+        "https://scq.sda.cn/securities/loginNotice",
+        "https://www.sda.cn/foreign/tenderNotice/purchase/7203.html",
+        "https://www.sda.cn/article/6993.html",
+        "https://sda.cn/foreign/tenderNotice/purchase/7649.html",
+        "https://www.shanghaiairport.com/ensh/gbfw/index.html"
+      ],
+      "note": "核對山航三個自營站、南昌／瀋陽深航合作、西安V22、上海兩場指定館及升艙券。浦東/虹橋分館、實際門號及其他國內外站仍待核。"
     },
     {
       "code": "FM",

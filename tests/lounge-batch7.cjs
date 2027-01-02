@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict'),path=require('node:path'),fs=require('node:fs'),vm=require('node:vm'),{chromium}=require('playwright');
 const root=path.resolve(__dirname,'..'),base=process.env.ATLAS_PUBLIC_BASE||'https://atlas.test/';
 const g=vm.runInNewContext(fs.readFileSync(path.join(root,'lounges.js'),'utf8')+';loungeGuide');
-for(const [c,n] of Object.entries({'3U':45,HO:4,KE:25,NX:1,OU:1,RO:3}))assert.equal(g.records[c].stations.length,n,c);
+for(const [c,n] of Object.entries({'3U':45,HO:4,KE:26,NX:1,OU:1,RO:3}))assert.equal(g.records[c].stations.length,n,c);
 assert.equal(new Set(g.records['3U'].stations.map(r=>r.code)).size,25);
 assert.equal(Object.keys(g.advisories['3U']).length,143);
 for(const c of Object.keys(g.advisories['3U']))assert.ok(g.airports[c],c);
