@@ -169,6 +169,7 @@ oman.klm.com
 onboard.srilankan.com
 onemileatatime.com
 oneskypass.koreanair.com
+packages.juneyaoair.com
 pages.c-ctrip.com
 pahang.anm.gov.my
 philippineairlines.statusmatch.com
@@ -181,6 +182,7 @@ press.jal.co.jp
 pressoffice.lot.com
 pro.delta.com
 publish-p133109-e1368204.adobeaemcloud.com
+rb.lsrbs.net
 rescms.xiamenair.cn
 rjprod-cd.rj.com
 ru.airchina.com
@@ -206,6 +208,7 @@ skypearl.csair.com
 spirit.vietnamairlines.com
 static.airchina.com.cn
 static.avianca.com
+static.cninfo.com.cn
 static.jejuair.net
 static.sse.com.cn
 static.tigerairtw.com
@@ -353,6 +356,7 @@ www.flydulles.com
 www.flyert.com.cn
 www.flyfrontier.com
 www.flyingblue.com
+www.flylax.com
 www.flypeach.com
 www.flyporter.com
 www.flyroyalbrunei.com
@@ -501,6 +505,7 @@ www.slow.co.za
 www.solaseedair.jp
 www.southwest.com
 www.specialoffers.jcb
+www.split-airport.hr
 www.srilankan.com
 www.starflyer.jp
 www.starlux-airlines.com

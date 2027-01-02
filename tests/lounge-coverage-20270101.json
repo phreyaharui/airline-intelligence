@@ -431,9 +431,14 @@
       "introOnly": false,
       "roomRecords": 1,
       "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.zagreb-airport.hr/en/passengers/at-the-airport/facilities-services/business-lounge/110",
+        "https://www.zagreb-airport.hr/UserDocsImages/dokumenti/Terms%20of%20use%20-%20Prime%20Class%20Lounge.pdf#page=2",
+        "https://www.split-airport.hr/business-lounge/"
+      ],
+      "note": "ZAG館方時段、申根動線、HON/星盟金與費用補查；SPU館存在但航空特定邀請未證實。其他外站待查。"
     },
     {
       "code": "MS",
@@ -667,11 +672,19 @@
       "country": "韓國",
       "group": "sky",
       "introOnly": false,
-      "roomRecords": 24,
+      "roomRecords": 25,
       "airportCount": 14,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2603-open-LAX-lounge",
+        "https://www.flylax.com/node/371",
+        "https://www.koreanair.com/plan-your-travel/at-the-airport/worldwide-airport",
+        "https://www.koreanair.com/contents/plan-your-travel/at-the-airport/lounge?hl=en",
+        "https://www.koreanair.com/contents/skypass/benefits/tier/morning-calm-select",
+        "https://www.koreanair.com/contents/booking/additional-service/lounge"
+      ],
+      "note": "LAX 三館重新核實，新增 First 6樓及Miler/Prestige 5樓；重開公告時段非最新逐日表。其他KE外站仍需完整檢查。"
     },
     {
       "code": "ME",
@@ -741,9 +754,14 @@
       "introOnly": false,
       "roomRecords": 3,
       "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.tarom.ro/en/access-business-lounge/",
+        "https://bucharestairports.ro/vip/servicii-protocol-henri-coanda/servicii-business-lounge/",
+        "https://bucharestairports.ro/2025/10/21/inchidere-salon-business-dacia-in-perioada-28-10-28-11-2025/"
+      ],
+      "note": "OTP三館現行天合政策與Vest 50–57登機門限制；外站指定館、兒童與國內試行資格仍須核實。"
     },
     {
       "code": "VS",
@@ -1109,9 +1127,14 @@
       "introOnly": false,
       "roomRecords": 1,
       "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.macau-airport.com/en/lounge-details",
+        "https://static.airchina.com.cn/cms/1811584275544276992.pdf#page=8",
+        "https://www.macau-airport.com/zh/lounge-details"
+      ],
+      "note": "澳航自營及鳳凰知音手冊釐清金白金同班攜伴、銀卡；澳門現行特定館會員邀請與海外站仍缺證據。"
     },
     {
       "code": "HX",
@@ -1389,11 +1412,23 @@
       "country": "中國大陸",
       "group": "indie",
       "introOnly": false,
-      "roomRecords": 2,
-      "airportCount": 2,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 45,
+      "airportCount": 25,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://flights.sichuanair.com/travel-preparation/check-in-information.html",
+        "https://serviceapp.sichuanair.com/views/staticinfo/static9290868cd7f2440980f64bdc8ed50d79.html",
+        "https://serviceapp.sichuanair.com/views/staticinfo/staticfe4a51d827194e70994bf1aab8143523.html",
+        "https://www.sichuanair.com/goldenpandaclub/member-notice.html",
+        "https://www.sichuanair.com/3utcms/webfile/page/affiche/44f719ad-fe6c-48c2-bb95-7c1eea2cf265-1.html",
+        "https://www.sichuanair.com/affiche/749.html",
+        "https://www.sichuanair.com/affiche/affiche.html?afficheId=752",
+        "https://static.cninfo.com.cn/finalpage/2026-12-14/1225723185.PDF#page=1",
+        "https://rb.lsrbs.net/index.php?a=view&aid=31326&c=Nparticle&m=home",
+        "https://www.sichuanair.com/affiche/415.html"
+      ],
+      "note": "實際官網139國內站休息室位置逐列；海外33站僅報到資料，個別館名仍需查證；無具名／動線疑義另公告。金熊貓成渝京兒童與甲米例外，CZ/MF國內合作資格分開。"
     },
     {
       "code": "9C",
@@ -1413,11 +1448,22 @@
       "country": "中國大陸",
       "group": "indie",
       "introOnly": false,
-      "roomRecords": 1,
-      "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 4,
+      "airportCount": 3,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.juneyaoair.com/membersArea/clubVipIndex",
+        "https://staticb2c.juneyaoair.com/ad/202310/dd9215bdd7e4412f9a95ba91c7120682_20231031012642.pdf#page=16",
+        "https://www.juneyaoair.com/lounge/index",
+        "https://www.juneyaoair.com/membersArea/clubExchangeProductsIndex",
+        "https://packages.juneyaoair.com/detail/19394",
+        "https://packages.juneyaoair.com/detail/19402",
+        "https://packages.juneyaoair.com/detail/19624",
+        "https://tokyo-haneda.com/site_resource/service/pdf/lounge_available_airlines_companies_tiat_lounge.pdf#page=1",
+        "https://static.airchina.com.cn/cms/1811584275544276992.pdf#page=9"
+      ],
+      "note": "浦東86/72、虹橋V6產品券及本人兒童條件；金白金及HO/NH共掛、鳳凰知音優連例外。其他海外站、現行自營館時段/精確資格仍待查。"
     },
     {
       "code": "GJ",

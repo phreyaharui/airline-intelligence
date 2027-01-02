@@ -47,6 +47,7 @@ jobs:
           node tests/lounge-batch4.cjs
           node tests/lounge-batch5.cjs
           node tests/lounge-batch6.cjs
+          node tests/lounge-batch7.cjs
       - name: Test review checkout without publishing
         if: github.ref != 'refs/heads/main'
         run: |
@@ -67,3 +68,4 @@ jobs:
           node tests/lounge-batch4.cjs
           node tests/lounge-batch5.cjs
           node tests/lounge-batch6.cjs
+          node tests/lounge-batch7.cjs
