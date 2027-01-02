@@ -387,9 +387,13 @@ const travel = {
       [
         "芝加哥 United Polaris 入場限制",
         "https://cad.www.ana.co.jp/en/eur/travel-information/lounges/chicago/"
+      ],
+      [
+        "全日空成田入場資格",
+        "https://www.ana.co.jp/en/jp/guide/lounge/international/nrt/"
       ]
     ],
-    "loungeNote": "以 ANA 集團或星盟成員自營航班為例。白金、鑽石會員可依規定用哩程或升等點數兌換第 2 至 4 位同行者的入場資格。經濟艙付費入場兒童同成人價，ANA SUITE LOUNGE 不適用。ANA Business Basic 或 United Base 票種不得進入舊金山／芝加哥 United Polaris Lounge，其他館依機場及資格確認；不得將此限制套用至 ANA 自營館。",
+    "loungeNote": "以 ANA 集團或星盟成員自營航班為例。白金、鑽石會員可依規定用哩程或升等點數兌換第 2 至 4 位同行者的入場資格。經濟艙付費入場兒童同成人價，ANA SUITE LOUNGE 不適用。ANA Business Basic 或 United Base 票種不得進入舊金山／芝加哥 United Polaris Lounge，其他館依機場及資格確認；不得將此限制套用至 ANA 自營館。 成田抵達館與國際出發館不同；T1南翼1樓安檢外，僅當日ANA集團實際承運及合格艙等/會籍，按成田館別日期及資格。",
     "loungeReviewed": "2026-12-20"
   },
   "SQ": {
@@ -3509,9 +3513,13 @@ const travel = {
       [
         "延誤保障條款 · PDF",
         "https://www.hkexpress.com/-/media/Plan/Extras/HK%20Express%20Priority/TNC/hk-express-flight-delay-protection_benefit-booklet_en.pdf"
+      ],
+      [
+        "香港快運優先服務+ 延誤保障繁中條款",
+        "https://www.hkexpress.com/-/media/Plan/Extras/HK%20Express%20Priority/TNC/hk-express-flight-delay-protection_benefit-booklet_tc.pdf"
       ]
     ],
-    "loungeNote": "須於起飛至少 48 小時前預訂合資格 UO 自營航班並網上加購優先服務+，完成報到並持有效登機證。延誤後依通知 7 天內選擇；同訂位同班旅客須選同一保障。貴賓室券發出後 6 個月內限用一次，不得超過券面人數，兒童依館方。現金 HK$80 替代選項僅限香港出發且有本人香港港幣銀行帳戶。",
+    "loungeNote": "須於起飛至少 48 小時前預訂合資格 UO 自營航班並網上加購優先服務+，完成報到並持有效登機證。延誤後依通知 7 天內選擇；同訂位同班旅客須選同一保障。選擇保障當日起最長6個月內限用一次，不得超過券面人數，兒童依館方。現金 HK$80 替代選項僅限香港出發且有本人香港港幣銀行帳戶。 憑證姓名須與登機證一致；指定清單可能含機場餐飲，不是每個機場都提供實體貴賓室。",
     "loungeReviewed": "2026-12-19"
   },
   "JQ": {
@@ -8257,7 +8265,7 @@ const travel = {
         "https://www.finnair.com/en/finnair-ticket-types"
       ]
     ],
-    "venue": "赫爾辛基機場 · 商務貴賓室",
+    "venue": "赫爾辛基自營及全球指定合作貴賓室",
     "loungeRows": [
       [
         "Finnair Plus 金卡",
@@ -8299,10 +8307,14 @@ const travel = {
       [
         "赫爾辛基貴賓室",
         "https://www.finnair.com/en/smooth-travelling-at-helsinki-airport/finnair-lounges-at-helsinki-airport"
+      ],
+      [
+        "芬航全球合作貴賓室及攜伴條款",
+        "https://www.finnair.com/en/smooth-travelling-at-helsinki-airport/lounges-around-the-world"
       ]
     ],
     "loungeReviewed": "2026-12-31",
-    "loungeNote": "所有聯盟會員賓客皆須搭乘 AY 或寰宇成員銷售且執飛航班，與會員在同一申根／非申根區域出發及一起進入；未滿2歲免費，未滿18歲須成人陪同。自有 Gold／Platinum／Lumo 可搭 AY 銷售的非寰宇共掛航班入 HEL 自營館。"
+    "loungeNote": "所有聯盟會員賓客皆須搭乘 AY 或寰宇成員銷售且執飛航班，與會員在同一申根／非申根區域出發及一起進入；未滿2歲免費，未滿18歲須成人陪同。自有 Gold／Platinum／Lumo 可搭 AY 銷售的非寰宇共掛航班入 HEL 自營館。 外站合作館限芬航實際承運及AY行銷等指定條件，通常最多3小時；JFK／DOH每人只可帶1位同行（含子女）。另有單艙等航點限制、特定館分流，請切換各地貴賓室。"
   },
   "HA": {
     "scope": "夏威夷島際線 · AS 班號",
@@ -11232,6 +11244,10 @@ const travel = {
       [
         "貴賓室計畫",
         "https://newsroom.southwest.com/news-and-stories/news-release/southwest-icon-lounge-is-denver-bound-planned-as-the-largest-airline-lounge-in-t-MCGMSAXEFS7JFA5LQCG4GBNJ6WMY"
+      ],
+      [
+        "貴賓室計畫",
+        "https://newsroom.southwest.com/news-and-stories/news-release/southwest-airlines-first-ever-lounges-to-debut-in-austin-baltimore-honolulu-and-MCITWQHOTTAVHDDKZ2TMPZFYBAGE"
       ]
     ],
     "loungeReviewed": "2026-12-31"

@@ -18,7 +18,7 @@ for(const a of queue.airlines){
  }
  assert.ok(Number.isInteger(a.roomRecords)&&Number.isInteger(a.airportCount)&&a.roomRecords>=a.airportCount,a.code);
 }
-for(const id of ['EY','EK','QR','GF','FI','TP','WY','KU','RJ','UL','SV','UX','AR','KC','ME','HX','FZ','3U','HO','NX','OU','RO','KE','SC','MF','MU','BT','G3','WB','KQ','HU','A3','EI','AD','MS','ET','LO']){
+for(const id of ['EY','EK','QR','GF','FI','TP','WY','KU','RJ','UL','SV','UX','AR','KC','ME','HX','FZ','3U','HO','NX','OU','RO','KE','SC','MF','MU','BT','G3','WB','KQ','HU','A3','EI','AD','MS','ET','LO','AY','NH','VY','B6','BX','D7','TR','UO','WN']){
  const a=queue.airlines.find(a=>a.code===id),rows=data.records[id].stations;
  assert.equal(rows.length,a.roomRecords,id);
  assert.equal(new Set(rows.map(r=>r.code)).size,a.airportCount,id);

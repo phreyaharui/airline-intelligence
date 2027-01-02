@@ -21,11 +21,18 @@
       "country": "日本",
       "group": "star",
       "introOnly": false,
-      "roomRecords": 81,
+      "roomRecords": 82,
       "airportCount": 49,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.ana.co.jp/en/jp/guide/lounge/international/nrt/",
+        "https://www.ana.co.jp/ja/jp/guide/lounge/international/nrt/",
+        "https://www.narita-airport.jp/en/service/lounge/airport/",
+        "https://www.ana.co.jp/ja/jp/guide/lounge/domestic/nrt/",
+        "https://www.ana.co.jp/en/jp/guide/lounge/search/lounge_service/"
+      ],
+      "note": "成田抵達與出發館、日期、不同資格與未滿2歲確認。其他NH各站、國內出發具體卡級、合作館待續。"
     },
     {
       "code": "SQ",
@@ -287,9 +294,15 @@
       "introOnly": false,
       "roomRecords": 1,
       "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.singaporeair.com/en_UK/tw/ppsclub-krisflyer/ppsclub/ppsclub-privileges/",
+        "https://www.singaporeair.com/en_UK/us/flying-withus/before-the-flight/lounges/silverkris/",
+        "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/flying-withus/lounge/SilverKris-Lounge-and-KrisFlyer-Gold-Lounge-Access.pdf",
+        "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/plaza-premium-lounge.html"
+      ],
+      "note": "Solitaire PPS特例、PPS/KF Gold/星盟金搭TR不適用及自費，海外指定館個別航班和營運待續。"
     },
     {
       "code": "UO",
@@ -299,9 +312,13 @@
       "introOnly": false,
       "roomRecords": 0,
       "airportCount": 0,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.hkexpress.com/-/media/Plan/Extras/HK%20Express%20Priority/TNC/hk-express-flight-delay-protection_benefit-booklet_tc.pdf",
+        "https://www.hkexpress.com/zh-tw/plan-your-trip/hk-express-priority-plus"
+      ],
+      "note": "優先服務+實際延誤90分鐘、同訂位共同選擇、7天內選擇和6月效期，不當免費常態館，其他加購/第三方合作仍需核對。"
     },
     {
       "code": "JQ",
@@ -915,11 +932,25 @@
       "country": "芬蘭",
       "group": "one",
       "introOnly": false,
-      "roomRecords": 7,
-      "airportCount": 4,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 89,
+      "airportCount": 76,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.finnair.com/en/smooth-travelling-at-helsinki-airport/lounges-around-the-world",
+        "https://www.finnair.com/en/smooth-travelling-at-helsinki-airport/finnair-lounges-at-helsinki-airport",
+        "https://www.oneworld.com/airport-lounges",
+        "https://www.bologna-airport.it/en/at-the-airport/lounge-and-premium-services-/business-lounge/?idC=62261",
+        "https://www.oneworld.com/airport-lounge-results?location=LAX",
+        "https://www.finnair.com/jp-en/destinations/americas/usa/los-angeles",
+        "https://www.munich-airport.com/airport-lounge-europe-725693",
+        "https://www.munich-airport.com/air-france-klm-lounge-728263",
+        "https://www.finnair.com/jp-en/destinations/asia-pacific/japan/tokyo",
+        "https://www.jal.co.jp/jp/en/inter/service/lounge/nrt/index.html",
+        "https://www.plazapremiumlounge.com/en-uk/find/asia/singapore/singapore/singapore-changi-airport/international-departures-terminal-one",
+        "https://www.primavistalounges.com/prima-vista-lounges-domus-rome/"
+      ],
+      "note": "官方下拉78目的地95列逐一讀取，按具名館/動線、卡級分流新增；BRU閉館改餐券、MEL非自營、SIN First名、WAW Fantazija、MUC AF限制暫不新增。個別館全部營業與實際邀請仍需逐站核對。"
     },
     {
       "code": "HA",
@@ -1206,9 +1237,13 @@
       "introOnly": false,
       "roomRecords": 0,
       "airportCount": 0,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://newsroom.southwest.com/news-and-stories/news-release/southwest-airlines-first-ever-lounges-to-debut-in-austin-baltimore-honolulu-and-MCITWQHOTTAVHDDKZ2TMPZFYBAGE",
+        "https://newsroom.southwest.com/news-and-stories/news-release/southwest-icon-lounge-is-denver-bound-planned-as-the-largest-airline-lounge-in-t-MCGMSAXEFS7JFA5LQCG4GBNJ6WMY"
+      ],
+      "note": "航空自營首批預計2027年末，沒有現行自營實體可收錄；卡和合作網絡未完整公布，非推定沒有其他付費/合作選項。"
     },
     {
       "code": "NX",
@@ -1337,9 +1372,13 @@
       "introOnly": false,
       "roomRecords": 1,
       "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.airbusan.com/content/common/service/loungePurchase",
+        "https://www.airbusan.com/content/common/service/lounge"
+      ],
+      "note": "釜山國際館現行預購與現場時段限制、票種及兒童；外站具名合作或其它航班條件待續。"
     },
     {
       "code": "LJ",
@@ -1409,9 +1448,13 @@
       "introOnly": false,
       "roomRecords": 3,
       "airportCount": 2,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.airasia.com/aa/about-us/en/gb/premium-flatbed-lounge.html",
+        "https://support.airasia.com/s/article/airasia-x-premium-flatbed-lounge-access?language=en_GB"
+      ],
+      "note": "2026/12/1起D7指定KUL兩分館與MEL、入場確認電郵及3h、ZoneUp限制；現場費率和各館細節待續。"
     },
     {
       "code": "OD",
@@ -1741,11 +1784,19 @@
       "country": "西班牙",
       "group": "low",
       "introOnly": false,
-      "roomRecords": 0,
-      "airportCount": 0,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 1,
+      "airportCount": 1,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.vueling.com/en/prepare-your-trip/at-the-airport/vip-lounges",
+        "https://help.vueling.com/hc/en-gb/articles/19798800411025-VIP-Airport-Lounges",
+        "https://static.vueling.com/corporative7/media/2463/tcs-vip-en.pdf",
+        "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/retiro",
+        "https://www.aena.es/en/passengers/vip-services/vip-lounges.html",
+        "https://serviciosvip.aena.es/vip/en/condiciones-compra-acceso-salas-vip"
+      ],
+      "note": "VY指定加購通路、時限、馬德里Retiro替代；Aena名錄與航空FAQ暫閉報告有差異，其他站實際指定館待續。"
     },
     {
       "code": "GF",
@@ -1827,9 +1878,13 @@
       "introOnly": false,
       "roomRecords": 2,
       "airportCount": 2,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.jetblue.com/bluehouse/terms-and-conditions",
+        "https://www.jetblue.com/bluehouse"
+      ],
+      "note": "正式12/1條款，JFK/BOS兩館、Mint及票種、單次券期限/返券與兒童、同日兩館分流；個別持卡驗證及價格矛盾待續。"
     },
     {
       "code": "F9",

@@ -6898,6 +6898,78 @@ const loungeGuide = {
   [
    "LOT 芝加哥自營館",
    "https://www.lot.com/us/en/journey/additional-services/executive-lounges/lot-business-lounge-in-chicago?hid=10_01"
+  ],
+  [
+   "芬航全球合作貴賓室及攜伴條款",
+   "https://www.finnair.com/en/smooth-travelling-at-helsinki-airport/lounges-around-the-world"
+  ],
+  [
+   "波隆那機場 Prima Vista",
+   "https://www.bologna-airport.it/en/at-the-airport/lounge-and-premium-services-/business-lounge/?idC=62261"
+  ],
+  [
+   "芬航洛杉磯值機航廈",
+   "https://www.finnair.com/jp-en/destinations/americas/usa/los-angeles"
+  ],
+  [
+   "慕尼黑 Airport Lounge Europe",
+   "https://www.munich-airport.com/airport-lounge-europe-725693"
+  ],
+  [
+   "芬航成田值機航廈",
+   "https://www.finnair.com/jp-en/destinations/asia-pacific/japan/tokyo"
+  ],
+  [
+   "樟宜環亞現行館名",
+   "https://www.plazapremiumlounge.com/en-uk/find/asia/singapore/singapore/singapore-changi-airport/international-departures-terminal-one"
+  ],
+  [
+   "ANA 成田日文日期表",
+   "https://www.ana.co.jp/ja/jp/guide/lounge/international/nrt/"
+  ],
+  [
+   "ANA 成田國內線出發館",
+   "https://www.ana.co.jp/ja/jp/guide/lounge/domestic/nrt/"
+  ],
+  [
+   "ANA 各館券及使用對象",
+   "https://www.ana.co.jp/en/jp/guide/lounge/search/lounge_service/"
+  ],
+  [
+   "Vueling 貴賓室加購",
+   "https://www.vueling.com/en/prepare-your-trip/at-the-airport/vip-lounges"
+  ],
+  [
+   "Vueling 指定及替代館 FAQ",
+   "https://help.vueling.com/hc/en-gb/articles/19798800411025-VIP-Airport-Lounges"
+  ],
+  [
+   "Vueling 貴賓室加購條款",
+   "https://static.vueling.com/corporative7/media/2463/tcs-vip-en.pdf"
+  ],
+  [
+   "Aena Retiro 館位置及營運",
+   "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/retiro"
+  ],
+  [
+   "Aena 一般入場規則",
+   "https://serviciosvip.aena.es/vip/en/condiciones-compra-acceso-salas-vip"
+  ],
+  [
+   "新航 PPS 會員及 Solitaire 特例",
+   "https://www.singaporeair.com/en_UK/tw/ppsclub-krisflyer/ppsclub/ppsclub-privileges/"
+  ],
+  [
+   "香港快運優先服務+ 延誤保障繁中條款",
+   "https://www.hkexpress.com/-/media/Plan/Extras/HK%20Express%20Priority/TNC/hk-express-flight-delay-protection_benefit-booklet_tc.pdf"
+  ],
+  [
+   "FRA Priority Lounge 位置與營業",
+   "https://www.frankfurt-airport.com/en/locations/p/priority-lounge/priority-lounge-1.html"
+  ],
+  [
+   "捷藍 BlueFirst 及持卡條件",
+   "https://www.jetblue.com/flying-with-us/bluefirst?pubDate=20261208"
   ]
  ],
  "records": {
@@ -11830,10 +11902,13 @@ const loungeGuide = {
      "guest": "1 人，須同班",
      "links": [
       91,
-      92
-     ]
+      92,
+      1571
+     ],
+     "note": "一般 PPS Club、KrisFlyer 金卡或星盟金卡搭 ScootPlus／經濟艙不含此館。Solitaire PPS 特例同班1位，依實際館別和營業時間。"
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "5J": {
    "guide": 94,
@@ -14083,7 +14158,7 @@ const loungeGuide = {
     },
     {
      "code": "NRT",
-     "area": "T1 · 第 5 衛星樓 4 樓",
+     "area": "T1 第5衛星樓4樓 · 07:00至ANA集團國際末班起飛",
      "name": "ANA SUITE LOUNGE",
      "kind": "自營",
      "access": "搭乘 ANA 集團或星盟成員自營航班。",
@@ -14105,12 +14180,14 @@ const loungeGuide = {
      "links": [
       112,
       113,
-      114
+      114,
+      1563,
+      49
      ]
     },
     {
      "code": "NRT",
-     "area": "T1 · 第 5 衛星樓 4 樓、第 2 衛星樓 2 樓",
+     "area": "T1 第5衛星樓4樓：07:00至ANA集團國際末班起飛；第2衛星樓2樓：至2027/1/31 13:00–19:10，2/1起13:00–19:20（日本時間）",
      "name": "ANA LOUNGE",
      "kind": "自營",
      "access": "搭乘 ANA 集團或星盟成員自營航班，豪經艙須符合 ANA 集團自營航班資格。",
@@ -14128,7 +14205,47 @@ const loungeGuide = {
      "links": [
       112,
       113,
-      114
+      114,
+      1563,
+      49
+     ]
+    },
+    {
+     "code": "NRT",
+     "name": "ANA ARRIVAL LOUNGE · 抵達／國內出發館",
+     "kind": "自營",
+     "area": "T1 南翼1樓抵達大廳 · 安檢外。日本時間：至2027/1/4 14:00–17:50；1/5–2/3 08:00–17:50；2/4–14 08:00–18:35；2/15–3/27 14:00–18:35。依ANA國內末班起飛時間調整。",
+     "access": "抵達入場只限當日ANA集團實際承運航班及下列資格，不適用其他星盟航班的抵達旅客。此館不是國際出發館；亦供合格國內出發旅客按卡級、艙等或使用券入場。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "ANA集團國際抵達：頭等艙",
+       "1位同行，亦須當日ANA集團國際線抵達"
+      ],
+      [
+       "ANA集團國際抵達：商務艙",
+       "僅本人"
+      ],
+      [
+       "ANA集團國際抵達：Diamond／Platinum／Super Flyers／Million Miler 貴賓室卡",
+       "1位同班同行者"
+      ],
+      [
+       "ANA集團國內抵達：Diamond／Million Miler 貴賓室卡",
+       "1位同班同行者"
+      ],
+      [
+       "ANA集團國際抵達：未滿2歲",
+       "免費，不占同行名額"
+      ]
+     ],
+     "note": "同行與合格旅客一起入場；國內出發為同一館但依ANA國內線及各卡級、票種或券條款（特定券須ANA集團實際承運，非所有共掛）。3/28起營業時段請查ANA最新公告。成田機場另有淋浴室，並非這座貴賓室。",
+     "links": [
+      113,
+      1563,
+      49,
+      1564,
+      1565
      ]
     },
     {
@@ -15953,7 +16070,8 @@ const loungeGuide = {
       1008
      ]
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "JL": {
    "guide": 115,
@@ -27753,7 +27871,8 @@ const loungeGuide = {
   },
   "WN": {
    "guide": 1022,
-   "stations": []
+   "stations": [],
+   "reviewed": "2027-01-02"
   },
   "AS": {
    "guide": 189,
@@ -46121,7 +46240,8 @@ const loungeGuide = {
   },
   "UO": {
    "guide": 303,
-   "stations": []
+   "stations": [],
+   "reviewed": "2027-01-02"
   },
   "7C": {
    "guide": 304,
@@ -48265,23 +48385,8 @@ const loungeGuide = {
    ]
   },
   "AY": {
-   "guide": 338,
+   "guide": 1557,
    "stations": [
-    {
-     "code": "JFK",
-     "area": "T8 · 12 號登機門上方，04:15–翌日 01:15",
-     "name": "Greenwich Lounge",
-     "kind": "夥伴",
-     "access": "持合格商務艙機票或寰宇一家藍寶石、綠寶石會籍。",
-     "guest": "依當站確認",
-     "links": [
-      339,
-      340,
-      175,
-      1174
-     ],
-     "note": " 合作館一般最多3小時，同班；JFK／DOH每位合格會員最多1名同行客。單一艙等目的地不提供（TLL、RIX、VNO、GOT、GDN例外）。"
-    },
     {
      "code": "HEL",
      "area": "非申根區 · 52 號登機門旁，10:30–午夜",
@@ -48305,7 +48410,7 @@ const loungeGuide = {
      ],
      "links": [
       341,
-      341
+      1557
      ],
      "note": "同行者須搭寰宇一家銷售並執飛的航班，與會員從同一區出發，並一起至櫃檯報到。"
     },
@@ -48316,7 +48421,7 @@ const loungeGuide = {
      "kind": "自營",
      "access": "當日從非申根區出發，航班須由寰宇一家航空公司銷售並執飛。符合下列資格的芬航會員另可搭 AY 班號的共掛航班。",
      "guest": "依下列資格",
-     "note": "同行者須搭寰宇一家銷售並執飛的航班，與會員從同一區出發，並一起至櫃檯報到。Business Saver 限日本出發往歐洲的適用行程。",
+     "note": "同行者須搭寰宇一家銷售並執飛的航班，與會員從同一區出發，並一起至櫃檯報到。Business Saver 限日本出發往歐洲的適用行程。 可另購合格 Business Lounge 入場，依當日出發區及容量；未滿18歲須成人陪同。",
      "rules": [
       [
        "商務艙 Classic、Flex、Saver",
@@ -48337,7 +48442,7 @@ const loungeGuide = {
      ],
      "links": [
       341,
-      341
+      1557
      ]
     },
     {
@@ -48363,9 +48468,9 @@ const loungeGuide = {
      ],
      "links": [
       341,
-      341
+      1557
      ],
-     "note": "同行者須搭寰宇一家銷售並執飛的航班，與會員從同一區出發，並一起至櫃檯報到。"
+     "note": "同行者須搭寰宇一家銷售並執飛的航班，與會員從同一區出發，並一起至櫃檯報到。 金卡或合格 Business Classic／Flex／Saver 旅客可於櫃檯依容量付費升級（成人 EUR30 或4,800 Avios；兒童 EUR15 或2,400 Avios）。非申根 Platinum Wing 不提供付費入場。"
     },
     {
      "code": "HEL",
@@ -48374,7 +48479,7 @@ const loungeGuide = {
      "kind": "自營",
      "access": "當日從申根區出發，航班須由寰宇一家航空公司銷售並執飛。符合下列資格的芬航會員另可搭 AY 班號的共掛航班。",
      "guest": "依下列資格",
-     "note": "同行者須搭寰宇一家銷售並執飛的航班，與會員從同一區出發，並一起至櫃檯報到。Business Saver 限日本出發往歐洲的適用行程。",
+     "note": "同行者須搭寰宇一家銷售並執飛的航班，與會員從同一區出發，並一起至櫃檯報到。Business Saver 限日本出發往歐洲的適用行程。 可另購合格 Business Lounge 入場，依當日出發區及容量；未滿18歲須成人陪同。",
      "rules": [
       [
        "商務艙 Classic、Flex、Saver",
@@ -48395,38 +48500,2595 @@ const loungeGuide = {
      ],
      "links": [
       341,
-      341
+      1557
      ]
     },
     {
-     "code": "MAD",
-     "area": "T4 · 安檢後",
-     "name": "Iberia Premium Lounge Dalí",
-     "kind": "夥伴",
-     "access": "持符合條件的芬航商務艙票或寰宇一家藍寶石、綠寶石會籍。",
-     "guest": "依當站確認",
+     "code": "AGA",
+     "name": "Aspire Lounge",
+     "area": "T2 A8附近",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
      "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "ALC",
+     "name": "Costa Blanca",
+     "area": "出發區3樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "AMS",
+     "name": "Aspire Lounge 26",
+     "area": "D門走廊旁2樓（申根）",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "BKK",
+     "name": "Miracle Lounge",
+     "area": "D區3樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "曼谷此指定館起飛前4小時才可入場；按當班邀請。多個館別不保證任選；同行須同班。"
+    },
+    {
+     "code": "BKK",
+     "name": "Oman Air Lounge",
+     "area": "G與E區交界3樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "曼谷此指定館起飛前4小時才可入場；按當班邀請。多個館別不保證任選；同行須同班。"
+    },
+    {
+     "code": "BCN",
+     "name": "Pau Casals",
+     "area": "T1 安檢後前往Sky Center右轉上樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "BGO",
+     "name": "Bergen Lounge",
+     "area": "國際出發區 · G26附近2樓 · 05:00–19:00",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398,
+      1521
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "BER",
+     "name": "Tempelhof Lounge",
+     "area": "A20附近",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "BLL",
+     "name": "King Amlet",
+     "area": "安檢後2樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "BLQ",
+     "name": "Prima Vista Lounge",
+     "area": "1樓安檢前 · 機場明列專用快速通道至登機區；預留安檢時間",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398,
+      1558
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "BUD",
+     "name": "Sky Court Lounge",
+     "area": "T2 Gallery層",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "CTA",
+     "name": "Angelo D'Arrigo VIP Lounge",
+     "area": "G5–6附近",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "ORD",
+     "name": "LOT Business Lounge",
+     "area": "T5 · M16／M17 區附近 · 08:00–24:00（營運方標示；芬航列M18附近）",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398,
+      1556,
+      1145
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "CPH",
+     "name": "Danske Bank Aviator Business Lounge",
+     "area": "T2 Le Sommelier上方2樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398,
+      1533,
+      1385
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "DFW",
+     "name": "Plaza Premium First",
+     "area": "T D 2樓D15對面",
+     "kind": "合約",
+     "access": "芬航官方列示之高階會籍指定館，限合格會員搭 AY 行銷及芬航實際承運航班；非僅持商務艙票或 Gold 即可入場。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Platinum Lumo",
+       "最多4位及自己的未滿18歲子女，同班；依本館規定"
+      ],
+      [
+       "Platinum",
+       "1位及自己的未滿18歲子女，同班；依本館規定"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "DFW",
+     "name": "Plaza Premium Lounge",
+     "area": "T D 2樓D15對面",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "DEL",
+     "name": "Encalm Prive Lounge",
+     "area": "T3安檢後3樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "DOH",
+     "name": "Qatar Airways Platinum Lounge",
+     "area": "A區A1安檢後",
+     "kind": "合約",
+     "access": "芬航官方列示之高階會籍指定館，限合格會員搭 AY 行銷及芬航實際承運航班；非僅持商務艙票或 Gold 即可入場。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Platinum Lumo／Platinum",
+       "最多1位同行者，同班"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "杜哈每位合資格會員最多1位同行者（含子女），不得套 Lumo 4位或額外子女名額。卡達自營館依指定安排，非全部館通用。"
+    },
+    {
+     "code": "DOH",
+     "name": "Qatar Airways Gold Lounge",
+     "area": "A區A1安檢後",
+     "kind": "合約",
+     "access": "芬航指定金卡旅客搭 AY 行銷且芬航實際承運時使用；非所有卡級皆進此館。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Gold",
+       "最多1位同行者，同班"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "杜哈每位合資格會員最多1位同行者（含子女），不得套 Lumo 4位或額外子女名額。卡達自營館依指定安排，非全部館通用。"
+    },
+    {
+     "code": "DOH",
+     "name": "Al Mourjan Business Lounge",
+     "area": "主航廈安檢後",
+     "kind": "合約",
+     "access": "合格芬航商務艙（Classic／Flex／符合條件的 Saver）依當班邀請使用，卡達票種與館方限制另計；非只憑會籍。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "合格商務艙",
+       "僅本人"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "杜哈每位合資格會員最多1位同行者（含子女），不得套 Lumo 4位或額外子女名額。卡達自營館依指定安排，非全部館通用。"
+    },
+    {
+     "code": "DXB",
+     "name": "Marhaba Lounge",
+     "area": "T1 D區貴賓室層",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "DUB",
+     "name": "The Phoenix Lounge",
+     "area": "T1 安檢後 · 04:00–21:00",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398,
+      1520
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "DBV",
+     "name": "Dubrovnik Airport Business Lounge",
+     "area": "國際出發3樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "DUS",
+     "name": "DUS Rhein Lounge",
+     "area": "T B 2樓護照查驗後右轉",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "EDI",
+     "name": "Turkish Airlines lounge by Plaza Premium Group",
+     "area": "G16附近",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "FLR",
+     "name": "VIP Club Lounge",
+     "area": "主航廈安檢後",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "FRA",
+     "name": "Air France/KLM Lounge",
+     "area": "T3 5樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "GVA",
+     "name": "Swissport Horizon Lounge",
+     "area": "主航廈安檢後2樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "GOT",
+     "name": "The Lounge by Menzies Aviation",
+     "area": "轉機區G18A附近",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "HAM",
+     "name": "Hamburg Airport Lounge",
+     "area": "T1安檢後Airport Plaza",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "HKG",
+     "name": "Plaza Premium First",
+     "area": "T1東大廳G1旁",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "芬航名錄明列 Gold、Platinum、Lumo 及合格商務艙適用 Plaza Premium First；不等於所有環亞館或其他航空會員均適用。"
+    },
+    {
+     "code": "KBV",
+     "name": "The Pearl Exclusive Lounge",
+     "area": "T1護照查驗後3樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "KRK",
+     "name": "Business Lounge",
+     "area": "國際出發+1 G2對面",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "LPA",
+     "name": "Sala Galdós",
+     "area": "C區2樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "LIS",
+     "name": "ANA Lounge",
+     "area": "T1 6樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "LJU",
+     "name": "Business Lounge",
+     "area": "出發廳安檢後",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "LHR",
+     "name": "Qantas Lounge",
+     "area": "T3",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "LHR",
+     "name": "No1 Lounge",
+     "area": "T3",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "LAX",
+     "name": "oneworld Business Lounge（Los Angeles Business Lounge）",
+     "area": "Tom Bradley 國際航廈 · 安檢後5樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398,
+      1153,
+      1559
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。 芬航舊位置列T4，實際館依聯盟及航空值機資訊位於國際航廈。"
+    },
+    {
+     "code": "LUX",
+     "name": "Business Lounge by Luxair",
+     "area": "安檢後",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "MAD",
+     "name": "Iberia Premium Lounge Dalí",
+     "area": "T4主航廈",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398,
       342,
       343,
       1174
      ],
-     "note": " 合作館一般最多3小時，同班；JFK／DOH每位合格會員最多1名同行客。單一艙等目的地不提供（TLL、RIX、VNO、GOT、GDN例外）。"
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "AGP",
+     "name": "Sala VIP Lounge",
+     "area": "T3安檢後向D區，ALDEASA旁樓梯至頂樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "MAN",
+     "name": "Aspire Lounge",
+     "area": "T2 D區",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "MIA",
+     "name": "British Airways Lounge",
+     "area": "E區E20–33附近4樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "LIN",
+     "name": "Sala Leonardo",
+     "area": "A17–18附近2樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "MXP",
+     "name": "Monteverdi",
+     "area": "A衛星廳2樓末端",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "MUC",
+     "name": "Airport Lounge Europe",
+     "area": "T1 D區5樓 · 申根航班",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398,
+      1560
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。 航空同時列 Air France KLM 館，該館自己的入場條款列天合適用，按芬航當班實際邀請。"
     },
     {
      "code": "NGO",
      "name": "Plaza Premium Lounge 環亞貴賓室",
+     "area": "T1國際管制區2樓",
      "kind": "合約",
-     "area": "T1 · 國際線出境區 2 樓，出境查驗後右轉搭專用電梯",
-     "access": "中部國際機場列為合作航空公司。僅限航空公司指定旅客，報到時請確認當班入場邀請。",
-     "guest": "以當班邀請為準。自行購買入場券或使用信用卡的規定另計。",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
      "links": [
+      1557,
+      398,
       513,
       514,
       1174
      ],
-     "note": " 合作館一般最多3小時，同班；JFK／DOH每位合格會員最多1名同行客。單一艙等目的地不提供（TLL、RIX、VNO、GOT、GDN例外）。"
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "NAP",
+     "name": "Pearl Lounge",
+     "area": "C19對面",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "JFK",
+     "name": "Greenwich Lounge",
+     "area": "T8 · 12 號登機門上方，04:15–翌日 01:15",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "最多1位同行（含子女），同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "最多1位同行（含子女），同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "最多1位同行（含子女），同班"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398,
+      339,
+      340,
+      175,
+      1174
+     ],
+     "note": "紐約每位合格會員最多1位同行者（含子女）；不套Lumo 4位或額外子女名額。"
+    },
+    {
+     "code": "NCE",
+     "name": "Infinity Lounge",
+     "area": "T2申根區A14旁",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "KIX",
+     "name": "KIX Lounge Kansai",
+     "area": "T1",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "KIX",
+     "name": "KIX Premium Lounge",
+     "area": "T1",
+     "kind": "合約",
+     "access": "芬航官方列示之高階會籍指定館，限合格會員搭 AY 行銷及芬航實際承運航班；非僅持商務艙票或 Gold 即可入場。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Platinum Lumo",
+       "最多4位及自己的未滿18歲子女，同班；依本館規定"
+      ],
+      [
+       "Platinum",
+       "1位及自己的未滿18歲子女，同班；依本館規定"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "OSL",
+     "name": "Oslo Lounge",
+     "area": "安檢後Lounge pavilion",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "CDG",
+     "name": "Extime Lounge",
+     "area": "T2B/2D 3樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "HKT",
+     "name": "Coral First Class Lounge",
+     "area": "國際出發4樓",
+     "kind": "合約",
+     "access": "芬航官方列示之高階會籍指定館，限合格會員搭 AY 行銷及芬航實際承運航班；非僅持商務艙票或 Gold 即可入場。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Platinum Lumo",
+       "最多4位及自己的未滿18歲子女，同班；依本館規定"
+      ],
+      [
+       "Platinum",
+       "1位及自己的未滿18歲子女，同班；依本館規定"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "HKT",
+     "name": "Coral Executive Lounge",
+     "area": "國際出發4樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "PRG",
+     "name": "Erste Premier Lounge",
+     "area": "T2轉機區",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "KEF",
+     "name": "Saga Lounge",
+     "area": "A16與C區之間",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "RIX",
+     "name": "Primeclass Business Lounge",
+     "area": "轉機區，原文護照查驗後右側",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "FCO",
+     "name": "Plaza Premium Lounge",
+     "area": "T1主廳2樓A61附近",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398,
+      1519
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "FCO",
+     "name": "Prima Vista Domus",
+     "area": "T1 申根A區上層夾層 · 05:15–21:45",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398,
+      1519
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "SEA",
+     "name": "British Airways Lounge",
+     "area": "S10附近",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "ICN",
+     "name": "oneworld Lounge",
+     "area": "T1 G28上4樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398,
+      587
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "PVG",
+     "name": "Lounge Number 77",
+     "area": "G77附近",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "PVG",
+     "name": "Lounge Number 71",
+     "area": "G71附近",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "SIN",
+     "name": "Marhaba Lounge",
+     "area": "T1 D區",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "SPU",
+     "name": "Business Lounge",
+     "area": "出發區",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "SVG",
+     "name": "North Sea Lounge",
+     "area": "安檢後G11–12間",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "ARN",
+     "name": "Pearl Lounge",
+     "area": "T2 2樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "TLL",
+     "name": "Tallinn Airport Business Lounge",
+     "area": "2樓 首班前1h至末班",
+     "kind": "合約",
+     "access": "僅芬航指定 Platinum Lumo、Platinum 或 Gold 會籍例外，須搭 AY 行銷且芬航實際承運；單艙等航點非一般商務艙資格。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "SKG",
+     "name": "Skyserv Lounge",
+     "area": "T2 G12旁",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "TIA",
+     "name": "Scanderbeg VIP Business Lounge",
+     "area": "安檢後免稅店上層",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "HND",
+     "name": "Japan Airlines Sakura Lounge",
+     "area": "國際線 G147旁",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "HND",
+     "name": "Japan Airlines First Class Lounge",
+     "area": "國際線 G112旁",
+     "kind": "合約",
+     "access": "芬航官方列示之高階會籍指定館，限合格會員搭 AY 行銷及芬航實際承運航班；非僅持商務艙票或 Gold 即可入場。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Platinum Lumo",
+       "最多4位及自己的未滿18歲子女，同班；依本館規定"
+      ],
+      [
+       "Platinum",
+       "1位及自己的未滿18歲子女，同班；依本館規定"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "NRT",
+     "name": "Japan Airlines Lounge（日航指定館）",
+     "area": "T2 主航廈國際出發區3樓 · 依邀請確認 Sakura／頭等專區",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398,
+      1561,
+      119
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。 芬航不識別特定日航館名，勿將頭等區視為商務票可進。"
+    },
+    {
+     "code": "YYZ",
+     "name": "Plaza Premium Landmark Lounge",
+     "area": "T3 C32附近",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "TRN",
+     "name": "Piemonte Lounge",
+     "area": "安檢後上層",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "VLC",
+     "name": "Joan Olivert VIP Lounge",
+     "area": "安檢後1樓A2附近",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "VCE",
+     "name": "Sala VIP Save Marco Polo Club",
+     "area": "安檢後電扶梯2樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "VRN",
+     "name": "Catullo Lounge by Aspire",
+     "area": "B區旁下層",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "VIE",
+     "name": "Vienna Lounge",
+     "area": "C區",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "VNO",
+     "name": "LUXE by Aspire",
+     "area": "安檢後免稅店樓梯上樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "WAW",
+     "name": "Preludium Executive Lounge",
+     "area": "T A 0樓G33–35",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
+    },
+    {
+     "code": "ZRH",
+     "name": "Aspire Lounge",
+     "area": "A/B區間，Airside Center 2樓",
+     "kind": "合約",
+     "access": "芬航官方指定合作館：合格 Finnair Plus Platinum Lumo／Platinum／Gold 及寰宇綠寶石／藍寶石，須搭 AY 行銷且芬航實際承運航班；商務艙限合格 AY 班號 Classic／Flex／Saver，非 Business Light。",
+     "guest": "依下列資格",
+     "rules": [
+      [
+       "Finnair Plus Platinum Lumo",
+       "4 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "Finnair Plus Platinum／Gold",
+       "1 位同行及自己的未滿18歲子女，均須同班"
+      ],
+      [
+       "寰宇一家綠寶石／藍寶石",
+       "1 位，同班；依實際指定館"
+      ],
+      [
+       "Business Classic／Flex／Saver",
+       "僅本人；Saver 限日本出發往歐洲"
+      ]
+     ],
+     "links": [
+      1557,
+      398
+     ],
+     "note": "一般合作館最多3小時；同行須同班，單艙等航點不提供（TLL、RIX、VNO、GOT、GDN例外）。多館依當班指派及出發區域，不保證可任選或重複進入。"
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "VS": {
    "guide": 344,
@@ -57640,7 +60302,7 @@ const loungeGuide = {
      "area": "金海機場國際線出境 3 樓",
      "name": "Air Busan Lounge",
      "kind": "自營",
-     "access": "釜山出發國際線 Premium 或 Smart Up 套餐含入場；起飛前 3 小時內出示當日登機證。06:00–22:00；其他航司旅客可現場購票，現場購票、PP／LoungeKey 於 21:30 後不入場。",
+     "access": "釜山出發國際線 Premium 或 Smart Up 套餐含入場；起飛前 3 小時內出示當日登機證。06:00–22:00；其他航司旅客可現場購票，現場購票、PP／LoungeKey 於 21:30 後不入場。 已預購旅客不受現場購票／PP／LoungeKey 21:30後停止受理之限制；一般仍依閉館時段與當日航班。",
      "guest": "未滿 24 個月免費；一般同行各自付費或憑有效券。PP／LoungeKey 免費額度由發卡行決定。",
      "links": [
       414,
@@ -57648,7 +60310,8 @@ const loungeGuide = {
       979
      ]
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "D7": {
    "guide": 416,
@@ -57663,7 +60326,8 @@ const loungeGuide = {
      "links": [
       416,
       980
-     ]
+     ],
+     "note": "航空要求起飛前一天發出的入場確認電郵及登機證。12/1/2026 起適用 D7 指定館方案，不適用舊環亞方案、其他亞航或延誤通行證。"
     },
     {
      "code": "KUL",
@@ -57675,7 +60339,8 @@ const loungeGuide = {
      "links": [
       416,
       980
-     ]
+     ],
+     "note": "航空要求起飛前一天發出的入場確認電郵及登機證。12/1/2026 起適用 D7 指定館方案，不適用舊環亞方案、其他亞航或延誤通行證。"
     },
     {
      "code": "MEL",
@@ -57690,9 +60355,11 @@ const loungeGuide = {
       592,
       821,
       980
-     ]
+     ],
+     "note": "航空要求起飛前一天發出的入場確認電郵及登機證。12/1/2026 起適用 D7 指定館方案，不適用舊環亞方案、其他亞航或延誤通行證。"
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "BI": {
    "guide": 938,
@@ -58732,13 +61399,15 @@ const loungeGuide = {
     {
      "code": "FRA",
      "name": "Priority Lounge",
-     "area": "T3",
+     "area": "T3 J區5樓 · 06:15–21:15",
      "kind": "合約",
      "access": "歐洲行程 AerSpace 票、銀卡及白金／Concierge 依航空指定館；合格商務艙銜接也依當班安排。",
      "guest": "AerClub 白金／Concierge 可帶1位同行者；須出示有效數位卡及登機證。",
      "links": [
       1545,
-      426
+      426,
+      1573,
+      1399
      ],
      "rules": [
       [
@@ -61235,26 +63904,31 @@ const loungeGuide = {
      "area": "T5 · 526號登機門對面 · 05:00–22:00",
      "name": "BlueHouse",
      "kind": "自營",
-     "access": "JFK T5／BOS C BlueHouse：Mint／Mint Flex 票價免費；Mint Base、BlueFirst 需另具 Mosaic 4、Premier 主／附卡、或符合購買通行證資格。Main Base、EvenMore Base 全部不適用；限 B6 實際執飛當日登機證、照片證件，非共掛或聯運。起飛前3小時或同日 B6 轉機可入場，不含單純抵達。Mosaic 1–3、Plus／Business 卡可購單次券（Mosaic 3 USD59，其餘 USD79），數位購買有效365日；符合條件同日兩館轉機可重複使用。",
-     "guest": "Mosaic 4／Premier 主附卡各1位免費，其餘 USD39；Mint／Mint Flex 本人免費、同行 USD39。未滿2歲嬰兒不占名額且免費。同行須持當日合格 B6 航班登機證，與邀請人同入場及停留，可不同航班／訂位。",
+     "access": "JFK T5／BOS C BlueHouse：Mint／Mint Flex 票價免費；Mint Base、BlueFirst 系列、Main／EvenMore（非Base）須另具合格 Mosaic、信用卡或單次券資格。Main Base、EvenMore Base 全部不適用。限 B6 實際執飛當日登機證及照片證件，非共掛或聯運；起飛前3小時或同日 B6 轉機，不含單純抵達。Mosaic 3 單次券 USD59；1／2 與 Plus／Business 卡 USD79。",
+     "guest": "Mosaic 4／Premier 合格主附卡各1位免費，其他同行 USD39；Mint／Mint Flex 本人免費、同行 USD39（正式條款）。未滿2歲免費不占額度，同行須持當日合格 B6 登機證，與邀請人一起入場及停留；未滿18歲須成人陪同，酒類滿21歲。",
      "links": [
       436,
-      981
-     ]
+      981,
+      1574
+     ],
+     "note": "BlueFirst 旅客單憑機票不含入場；無 Mosaic 會籍的 Premier 持卡人須用該卡購票。數位券有效365日，不可轉讓、最早到期先用，未實際獲准入場撤銷交易則返券；一般不退，符合例外至多恢復一次且原效期。不保證有容量；同日合格B6轉機在兩館使用同券，另一館仍依容量及資格。"
     },
     {
      "code": "BOS",
      "area": "C航廈 · C25號登機門對面 · 05:00–22:00",
      "name": "BlueHouse",
      "kind": "自營",
-     "access": "JFK T5／BOS C BlueHouse：Mint／Mint Flex 票價免費；Mint Base、BlueFirst 需另具 Mosaic 4、Premier 主／附卡、或符合購買通行證資格。Main Base、EvenMore Base 全部不適用；限 B6 實際執飛當日登機證、照片證件，非共掛或聯運。起飛前3小時或同日 B6 轉機可入場，不含單純抵達。Mosaic 1–3、Plus／Business 卡可購單次券（Mosaic 3 USD59，其餘 USD79），數位購買有效365日；符合條件同日兩館轉機可重複使用。",
-     "guest": "Mosaic 4／Premier 主附卡各1位免費，其餘 USD39；Mint／Mint Flex 本人免費、同行 USD39。未滿2歲嬰兒不占名額且免費。同行須持當日合格 B6 航班登機證，與邀請人同入場及停留，可不同航班／訂位。",
+     "access": "JFK T5／BOS C BlueHouse：Mint／Mint Flex 票價免費；Mint Base、BlueFirst 系列、Main／EvenMore（非Base）須另具合格 Mosaic、信用卡或單次券資格。Main Base、EvenMore Base 全部不適用。限 B6 實際執飛當日登機證及照片證件，非共掛或聯運；起飛前3小時或同日 B6 轉機，不含單純抵達。Mosaic 3 單次券 USD59；1／2 與 Plus／Business 卡 USD79。",
+     "guest": "Mosaic 4／Premier 合格主附卡各1位免費，其他同行 USD39；Mint／Mint Flex 本人免費、同行 USD39（正式條款）。未滿2歲免費不占額度，同行須持當日合格 B6 登機證，與邀請人一起入場及停留；未滿18歲須成人陪同，酒類滿21歲。",
      "links": [
       436,
-      981
-     ]
+      981,
+      1574
+     ],
+     "note": "BlueFirst 旅客單憑機票不含入場；無 Mosaic 會籍的 Premier 持卡人須用該卡購票。數位券有效365日，不可轉讓、最早到期先用，未實際獲准入場撤銷交易則返券；一般不退，符合例外至多恢復一次且原效期。不保證有容量；同日合格B6轉機在兩館使用同券，另一館仍依容量及資格。"
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "WS": {
    "guide": 437,
@@ -65945,6 +68619,29 @@ const loungeGuide = {
     }
    ],
    "reviewed": "2027-01-02"
+  },
+  "VY": {
+   "guide": 1566,
+   "stations": [
+    {
+     "code": "MAD",
+     "name": "Retiro VIP Lounge（替代安排）",
+     "kind": "付費",
+     "area": "T4 出境區2樓 · 05:00–00:00",
+     "access": "Vueling FAQ 明列持 Plaza Mayor 入場資格的旅客可到 Retiro 替代。限 VY 實際承運、官網或App訂位的合格預購服務；須憑入場券與當班登機證，依航廈與當天安排。",
+     "guest": "同行各自具入場憑證；未成年人須按館規由成人陪同，不是會籍免費館。",
+     "note": "航空FAQ仍稱 Plaza Mayor 暫閉及替代安排；Aena目前名錄兩館均開放，勿視為永久關閉或所有機票均可任選。航空加購一般限起飛前4小時；Aena一般自購為3小時（轉機4小時），依實際產品及館方。",
+     "links": [
+      1566,
+      1567,
+      1568,
+      1569,
+      1420,
+      1570
+     ]
+    }
+   ],
+   "reviewed": "2027-01-02"
   }
  },
  "advisories": {
@@ -69652,6 +72349,47 @@ const loungeGuide = {
     "links": [
      1545,
      1546
+    ]
+   }
+  },
+  "AY": {
+   "BRU": {
+    "title": "指定館翻修替代餐飲",
+    "text": "THE LOFT 目前關閉；芬航通知合格客人可到 Pier A 的 A42 附近 Diamond Lounge 櫃檯領餐券，在指定餐飲店使用。領券不代表可進 Diamond Lounge。",
+    "links": [
+     1557
+    ]
+   },
+   "MEL": {
+    "title": "合作航班與指定館",
+    "text": "芬航目錄列 T2 Qantas Business／First；該航點並非芬航一般自營目的地，若為聯盟／合作行程請依實際承運、票種及澳航指定館確認，不能將芬航自有全部會員攜伴套用。",
+    "links": [
+     1557,
+     398
+    ]
+   },
+   "SIN": {
+    "title": "指定館及名稱差異",
+    "text": "芬航列 Marhaba 及 Plaza Premium First；後者營運方現行樟宜T1頁為 Plaza Premium Lounge。請依當班邀請確認，不將兩名稱視為獨立兩館或自動適用頭等區。",
+    "links": [
+     1557,
+     1562
+    ]
+   },
+   "WAW": {
+    "title": "指定館分流",
+    "text": "芬航列 Preludium 與 Fantazija；第二館實際營運和動線請依當班邀請，避免按舊名走錯區域。",
+    "links": [
+     1557
+    ]
+   },
+   "MUC": {
+    "title": "同區兩館",
+    "text": "芬航名錄也列 T1 D區5樓 Air France KLM Lounge；館方官網列天合之合格艙等及會籍。請以芬航登機證指定邀請為準，勿直接以芬航或寰宇會籍推定該館可用。",
+    "links": [
+     1557,
+     1426,
+     1560
     ]
    }
   }

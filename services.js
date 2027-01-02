@@ -272,7 +272,7 @@ const serviceNotes = {
    "0 或 1 件 15 kg",
    "特價與活動票不含，實惠及一般票為 1 件 15 kg。關島依專表。"
   ],
-  "access": "釜山出發國際線 Premium 或 Smart Up 套餐含入場。當日出示登機證，起飛前 3 小時內使用；一般旅客可於出發前 2 天在線購買／退款（官網列 KRW 27,000），現場 KRW 32,000，其他航司旅客亦可現場購票。PP、LoungeKey 依發卡行；現場購票及兩卡計畫 21:30 後不入場。未滿 24 個月免費，券限本人不轉讓，容量限制。",
+  "access": "釜山出發國際線 Premium 或 Smart Up 套餐含入場。當日出示登機證，起飛前 3 小時內使用；一般旅客可於出發前 2 天在線購買／退款（官網列 KRW 27,000），現場 KRW 32,000，其他航司旅客亦可現場購票。PP、LoungeKey 依發卡行；現場購票及兩卡計畫 21:30 後不入場。未滿 24 個月免費，券限本人不轉讓，容量限制。 已預購者依券及當日航班安排，不受上述21:30現購截止。",
   "bagSources": [
    [
     "行李 1 · airbusan.com",
@@ -1396,7 +1396,7 @@ const serviceNotes = {
    "不含",
    "Fly 套餐可在 10 kg 上方置物櫃行李與 25 kg 託運中擇一。"
   ],
-  "access": "指定館加購限 Vueling 實際執飛且官網或 APP 訂位；購票時僅 APP 可加購，或購票後進管理訂位。西班牙機場一般限起飛前 4 小時，指定旺季期間可縮至 3 小時；其他國家依各館。會員等級與 Premium 快速通關不等於免費貴賓室；館別依購買憑證或適用的其他禮遇。",
+  "access": "指定館加購限 Vueling 實際執飛且官網或 App 訂位；購票時僅 App 可加購，或購票後進管理訂位。出示電子或列印憑證及登機證，同行各有憑證，不轉讓。西班牙航空加購一般限起飛前4小時；Aena一般自購3小時（轉機4小時），依館別及產品條款。馬德里替代安排見各地貴賓室。會員等級與 Premium 快速通關不等於免費貴賓室。",
   "label": "付費入場",
   "bagSources": [
    [
@@ -1410,8 +1410,8 @@ const serviceNotes = {
   ],
   "loungeSources": [
    [
-    "貴賓室 · vueling.com",
-    "https://www.vueling.com/en/vueling-services/prepare-your-trip/vip-lounges/"
+    "Vueling 貴賓室加購",
+    "https://www.vueling.com/en/prepare-your-trip/at-the-airport/vip-lounges"
    ],
    [
     "Vueling · 貴賓室 FAQ",
@@ -1420,6 +1420,14 @@ const serviceNotes = {
    [
     "Vueling Club · 會員等級",
     "https://help.vueling.com/hc/en-gb/articles/19798798803985-Vueling-Club-tiers"
+   ],
+   [
+    "Vueling 貴賓室加購條款",
+    "https://static.vueling.com/corporative7/media/2463/tcs-vip-en.pdf"
+   ],
+   [
+    "Aena 一般入場規則",
+    "https://serviciosvip.aena.es/vip/en/condiciones-compra-acceso-salas-vip"
    ]
   ]
  },
@@ -1608,8 +1616,8 @@ const serviceNotes = {
    "依票種",
    "BlueFirst、BlueFirst Flex、Mint 與 Mint Flex 含 2 件託運。一般票請查適用費用。"
   ],
-  "access": "JFK T5／BOS C BlueHouse：Mint／Mint Flex 票價免費；Mint Base、BlueFirst 需另具 Mosaic 4、Premier 主／附卡、或符合購買通行證資格。Main Base、EvenMore Base 全部不適用；限 B6 實際執飛當日登機證、照片證件，非共掛或聯運。起飛前3小時或同日 B6 轉機可入場，不含單純抵達。Mosaic 1–3、Plus／Business 卡可購單次券（Mosaic 3 USD59，其餘 USD79），數位購買有效365日；符合條件同日兩館轉機可重複使用。",
-  "guest": "Mosaic 4／Premier 主附卡各1位免費，其餘 USD39；Mint／Mint Flex 本人免費、同行 USD39。未滿2歲嬰兒不占名額且免費。同行須持當日合格 B6 航班登機證，與邀請人同入場及停留，可不同航班／訂位。",
+  "access": "JFK T5／BOS C BlueHouse：Mint／Mint Flex 票價免費；Mint Base、BlueFirst 系列、Main／EvenMore（非Base）須另具合格 Mosaic、信用卡或單次券資格。Main Base、EvenMore Base 全部不適用。限 B6 實際執飛當日登機證及照片證件，非共掛或聯運；起飛前3小時或同日 B6 轉機，不含單純抵達。Mosaic 3 單次券 USD59；1／2 與 Plus／Business 卡 USD79。 BlueFirst 旅客單憑機票不含入場；無 Mosaic 會籍的 Premier 持卡人須用該卡購票。數位券有效365日，不可轉讓、最早到期先用，未實際獲准入場撤銷交易則返券；一般不退，符合例外至多恢復一次且原效期。不保證有容量；同日合格B6轉機在兩館使用同券，另一館仍依容量及資格。",
+  "guest": "Mosaic 4／Premier 合格主附卡各1位免費，其他同行 USD39；Mint／Mint Flex 本人免費、同行 USD39（正式條款）。未滿2歲免費不占額度，同行須持當日合格 B6 登機證，與邀請人一起入場及停留；未滿18歲須成人陪同，酒類滿21歲。",
   "bagSources": [
    [
     "行李 1 · jetblue.com",
