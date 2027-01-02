@@ -647,7 +647,20 @@ const loungeGuide = {
   "YSQ": "松原查干湖",
   "HTN": "和田昆岡",
   "LSG": "樂山",
-  "NNY": "南陽姜營"
+  "NNY": "南陽姜營",
+  "BOJ": "布爾加斯",
+  "HER": "伊拉克利翁",
+  "KTT": "基蒂萊",
+  "PLQ": "帕蘭加",
+  "PRN": "普里斯提納",
+  "RHO": "羅德島",
+  "RJK": "里耶卡",
+  "RZE": "熱舒夫",
+  "TMP": "坦佩雷",
+  "TRD": "特隆赫姆",
+  "TKU": "圖爾庫",
+  "KAO": "庫薩莫",
+  "VRN": "維洛納"
  },
  "links": [
   [
@@ -6649,6 +6662,74 @@ const loungeGuide = {
   [
    "桃園國際機場貴賓室",
    "https://www.taoyuan-airport.com/services_facilities?k=%E8%B2%B4%E8%B3%93&lang=ch&m=ED507406-B7AB-EB11-AB4D-D45D6481BBEB&p=1"
+  ],
+  [
+   "airBaltic 票種權益",
+   "https://www.airbaltic.com/en/before-you-fly/ticket-types"
+  ],
+  [
+   "哥本哈根機場 Danske Bank 合作館",
+   "https://public.cph.dk/en/practical/workspaces-and-lounges/danske-bank-business-lounge"
+  ],
+  [
+   "布魯塞爾航空館別整修",
+   "https://www.brusselsairlines.com/it/en/extra-services/lounges/brussels-airport-lounges"
+  ],
+  [
+   "法蘭克福機場漢莎商務館",
+   "https://www.frankfurt-airport.com/en/locations/l/lufthansa-business-lounge.html"
+  ],
+  [
+   "馬略卡 Aena 現行銷售名錄",
+   "https://serviciosvip.aena.es/vip/en/aeropuertos/palma-de-mallorca"
+  ],
+  [
+   "塔林機場現行 Airport Lounge",
+   "https://airport.ee/en/services/airport-lounge/"
+  ],
+  [
+   "斯德哥爾摩 T2 Pearl Lounge",
+   "https://www.swedavia.com/arlanda/service/pearl-lounge4/"
+  ],
+  [
+   "斯德哥爾摩 T5 Pearl Lounge",
+   "https://production.swedavia.com/arlanda/service/pearl-lounge32/"
+  ],
+  [
+   "GOL 四館現行時段及全規則",
+   "https://www.voegol.com.br/en/web/guest/servicos-gol/lounge-gol-smiles"
+  ],
+  [
+   "GOL Smiles 聯名信用卡規則",
+   "https://www.voegol.com.br/en/servicos-gol/cartao-de-credito-gol-smiles"
+  ],
+  [
+   "RwandAir 會員會籍常見問題（2026/12/8）",
+   "https://www.rwandair.com/nl-en/help-center/dreammiles/what-are-the-dreammiles-membership-tiers-and-their-benefits"
+  ],
+  [
+   "RwandAir Gold／Diamond 會員細則",
+   "https://www.rwandair.com/us-en/loyalty-program/dream-miles/gold"
+  ],
+  [
+   "RwandAir Diamond 會員細則",
+   "https://www.rwandair.com/tr-en/loyalty-program/dream-miles/diamond"
+  ],
+  [
+   "肯亞航空本地站貴賓室規定",
+   "https://www.kenya-airways.com/en-ke/experience/at-the-airport/lounge-services/"
+  ],
+  [
+   "Asante Rewards 2027起兌換條款",
+   "https://asante.kenya-airways.com/pages/terms-and-conditions"
+  ],
+  [
+   "海南航空現行海外合作館名錄",
+   "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CZ&LANGUAGE=GB&PAGE=AIST&SITE=CBHZCBHZ"
+  ],
+  [
+   "海南航空自營館位置及金鵬會員規則",
+   "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=INT&LANGUAGE=GB&PAGE=VLIC&SITE=CBHZCBHZ"
   ]
  ],
  "records": {
@@ -40290,7 +40371,10 @@ const loungeGuide = {
       257,
       718,
       719,
-      991
+      991,
+      1513,
+      1041,
+      1514
      ],
      "rules": [
       [
@@ -40304,6 +40388,14 @@ const loungeGuide = {
       [
        "兒童及嬰兒",
        "2–12 歲半價，未滿 2 歲免費"
+      ],
+      [
+       "Asante Rewards Ruby／Silver",
+       "肯亞航空自營館依會員規則享10%／最高15%入場折扣，不等於免費。"
+      ],
+      [
+       "點數兌換",
+       "Asante Rewards 另提供內羅畢 JKIA 指定館點數兌換；依官方兌換適用館及本人／指定受益人規則。"
       ]
      ],
      "note": "付費券不可轉讓或退費；合作航空旅客依館方合約、容量。付費服務05:00–翌日00:01，不等於館的整體營業時間。"
@@ -40318,7 +40410,10 @@ const loungeGuide = {
      "links": [
       257,
       718,
-      991
+      991,
+      1513,
+      1041,
+      1514
      ],
      "rules": [
       [
@@ -40332,9 +40427,17 @@ const loungeGuide = {
       [
        "兒童及嬰兒",
        "2–12 歲半價，未滿 2 歲免費"
+      ],
+      [
+       "Asante Rewards Ruby／Silver",
+       "肯亞航空自營館依會員規則享10%／最高15%入場折扣，不等於免費。"
+      ],
+      [
+       "點數兌換",
+       "Asante Rewards 另提供內羅畢 JKIA 指定館點數兌換；依官方兌換適用館及本人／指定受益人規則。"
       ]
      ],
-     "note": "付費券不可轉讓或退費；合作航空旅客依館方合約、容量。付費服務05:00–翌日00:01，不等於館的整體營業時間。"
+     "note": "付費券不可轉讓或退費；合作航空旅客依館方合約、容量。付費服務05:00–翌日00:01，不等於館的整體營業時間。 私人VIP室另收費，官網各地費率與容量有差異，請向館方確認。"
     },
     {
      "code": "NBO",
@@ -40347,7 +40450,10 @@ const loungeGuide = {
       257,
       718,
       720,
-      991
+      991,
+      1513,
+      1041,
+      1514
      ],
      "rules": [
       [
@@ -40361,9 +40467,17 @@ const loungeGuide = {
       [
        "兒童及嬰兒",
        "2–12 歲半價，未滿 2 歲免費"
+      ],
+      [
+       "Asante Rewards Ruby／Silver",
+       "肯亞航空自營館依會員規則享10%／最高15%入場折扣，不等於免費。"
+      ],
+      [
+       "點數兌換",
+       "Asante Rewards 另提供內羅畢 JKIA 指定館點數兌換；依官方兌換適用館及本人／指定受益人規則。"
       ]
      ],
-     "note": "付費券不可轉讓或退費；合作航空旅客依館方合約、容量。付費服務05:00–翌日00:01，不等於館的整體營業時間。"
+     "note": "付費券不可轉讓或退費；合作航空旅客依館方合約、容量。付費服務05:00–翌日00:01，不等於館的整體營業時間。 本地官網列T1C及統一付費；其他地區舊頁有不同航廈與費率，以當天櫃檯公告為準。"
     },
     {
      "code": "NBO",
@@ -40376,7 +40490,10 @@ const loungeGuide = {
       241,
       718,
       721,
-      991
+      991,
+      1513,
+      1041,
+      1514
      ],
      "rules": [
       [
@@ -40390,11 +40507,20 @@ const loungeGuide = {
       [
        "兒童及嬰兒",
        "2–12 歲 10 美元，未滿 2 歲免費"
+      ],
+      [
+       "Asante Rewards Ruby／Silver",
+       "肯亞航空自營館依會員規則享10%／最高15%入場折扣，不等於免費。"
+      ],
+      [
+       "點數兌換",
+       "Asante Rewards 另提供內羅畢 JKIA 指定館點數兌換；依官方兌換適用館及本人／指定受益人規則。"
       ]
      ],
      "note": "付費入場服務時間為 05:00–翌日 00:01，視現場空位供應。"
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "CX": {
    "guide": 258,
@@ -41679,7 +41805,8 @@ const loungeGuide = {
      "access": "搭乘海航出發航班，依報到櫃檯的貴賓室邀請入場。",
      "guest": "依當站確認",
      "links": [
-      286
+      286,
+      1515
      ]
     },
     {
@@ -41690,7 +41817,8 @@ const loungeGuide = {
      "access": "搭乘海航出發航班，依報到櫃檯的貴賓室邀請入場。",
      "guest": "依當站確認",
      "links": [
-      286
+      286,
+      1515
      ]
     },
     {
@@ -41725,8 +41853,10 @@ const loungeGuide = {
      "access": "搭乘海航出發航班，依報到櫃檯的貴賓室邀請入場。",
      "guest": "依當站確認",
      "links": [
-      286
-     ]
+      286,
+      1515
+     ],
+     "note": "21:30–22:00 暫停新旅客入場，已入場旅客不受影響；22:00–翌日06:30僅供應點心與飲品。"
     },
     {
      "code": "HKG",
@@ -41736,7 +41866,8 @@ const loungeGuide = {
      "access": "搭乘海航出發航班，依報到櫃檯的貴賓室邀請入場。",
      "guest": "依當站確認",
      "links": [
-      286
+      286,
+      1515
      ]
     },
     {
@@ -41747,7 +41878,8 @@ const loungeGuide = {
      "access": "搭乘海航出發航班，依報到櫃檯的貴賓室邀請入場。",
      "guest": "依當站確認",
      "links": [
-      286
+      286,
+      1515
      ]
     },
     {
@@ -41758,7 +41890,8 @@ const loungeGuide = {
      "access": "搭乘海航出發航班，依報到櫃檯的貴賓室邀請入場。",
      "guest": "依當站確認",
      "links": [
-      286
+      286,
+      1515
      ]
     },
     {
@@ -41780,7 +41913,8 @@ const loungeGuide = {
      "access": "搭乘海航出發航班，依報到櫃檯的貴賓室邀請入場。",
      "guest": "依當站確認",
      "links": [
-      286
+      286,
+      1515
      ]
     },
     {
@@ -41791,7 +41925,8 @@ const loungeGuide = {
      "access": "搭乘海航出發航班，依報到櫃檯的貴賓室邀請入場。",
      "guest": "依當站確認",
      "links": [
-      286
+      286,
+      1515
      ]
     },
     {
@@ -41826,8 +41961,10 @@ const loungeGuide = {
      "access": "搭乘海航出發航班，依報到櫃檯的貴賓室邀請入場。",
      "guest": "依當站確認",
      "links": [
-      286
-     ]
+      286,
+      1515
+     ],
+     "note": "未滿18歲須由成人或監護人陪同；依海航當班邀請。"
     },
     {
      "code": "MAN",
@@ -41837,7 +41974,8 @@ const loungeGuide = {
      "access": "海航商務艙或金鵬白金卡旅客。",
      "guest": "依當站確認",
      "links": [
-      286
+      286,
+      1515
      ]
     },
     {
@@ -41848,7 +41986,8 @@ const loungeGuide = {
      "access": "海航指定的其他高卡會員，依報到櫃檯安排。",
      "guest": "依當站確認",
      "links": [
-      286
+      286,
+      1515
      ]
     },
     {
@@ -41974,14 +42113,17 @@ const loungeGuide = {
     },
     {
      "code": "DUB",
-     "area": "T1 · 報到櫃檯 5 附近上樓，通過快速安檢後",
+     "area": "T1 · 快速安檢後夾層 · 機場公布04:00–21:00",
      "name": "Phoenix Lounge",
      "kind": "合約",
      "access": "海航公布的出境合作館。須依當班報到櫃檯核發的邀請入場，服務時間配合航班作業。",
      "guest": "以該站邀請為準，金鵬會員一般攜伴名額不直接套用。",
      "links": [
-      286
-     ]
+      286,
+      1515,
+      395
+     ],
+     "note": "海航規定未滿18歲須由成人陪同。"
     },
     {
      "code": "FCO",
@@ -42114,8 +42256,10 @@ const loungeGuide = {
      "access": "海航公布的出境合作館。須依當班報到櫃檯核發的邀請入場，服務時間配合航班作業。",
      "guest": "以該站邀請為準，金鵬會員一般攜伴名額不直接套用。",
      "links": [
-      286
-     ]
+      286,
+      1515
+     ],
+     "note": "海航公布2026/10/11啟用，館方酒精飲品限年滿21歲，這不是一般入場年齡限制。"
     },
     {
      "code": "KIX",
@@ -42563,7 +42707,8 @@ const loungeGuide = {
       926,
       928,
       1131,
-      1132
+      1132,
+      1516
      ],
      "rules": [
       [
@@ -42649,7 +42794,7 @@ const loungeGuide = {
      ]
     }
    ],
-   "reviewed": "2026-12-21"
+   "reviewed": "2027-01-02"
   },
   "CA": {
    "guide": 898,
@@ -60145,7 +60290,9 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       440,
-      982
+      982,
+      1508,
+      1509
      ],
      "rules": [
       [
@@ -60169,10 +60316,15 @@ const loungeGuide = {
        "搭 Avianca 或 GOL，8次共用本人及同行額度"
       ],
       [
-       "付費／方案",
-       "DragonPass；其他方案依館方"
+       "付費／其他方案",
+       "DragonPass；LoungeKey 不適用。各方案免費額度／費用依發卡方。"
+      ],
+      [
+       "另購入場券",
+       "可洽客服或館內櫃檯，持登機證並視空位。Flex 須距預定登機至少6小時提出退款；Basic／Light／Classic 無退款。"
       ]
-     ]
+     ],
+     "note": "僅本站出發，最長4小時；合作航司、信用卡及付費方案權益依各自規則，不能疊加推定。"
     },
     {
      "code": "GRU",
@@ -60183,7 +60335,9 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       440,
-      982
+      982,
+      1508,
+      1509
      ],
      "rules": [
       [
@@ -60207,10 +60361,15 @@ const loungeGuide = {
        "搭 Avianca 或 GOL，8次共用本人及同行額度"
       ],
       [
-       "付費／方案",
-       "DragonPass；其他方案依館方"
+       "付費／其他方案",
+       "DragonPass；LoungeKey 不適用。各方案免費額度／費用依發卡方。"
+      ],
+      [
+       "另購入場券",
+       "可洽客服或館內櫃檯，持登機證並視空位。Flex 須距預定登機至少6小時提出退款；Basic／Light／Classic 無退款。"
       ]
-     ]
+     ],
+     "note": "僅本站出發，最長4小時；合作航司、信用卡及付費方案權益依各自規則，不能疊加推定。"
     },
     {
      "code": "GIG",
@@ -60221,7 +60380,9 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       440,
-      982
+      982,
+      1508,
+      1509
      ],
      "rules": [
       [
@@ -60245,10 +60406,15 @@ const loungeGuide = {
        "搭 Avianca 或 GOL，8次共用本人及同行額度"
       ],
       [
-       "付費／方案",
-       "DragonPass；Priority Pass"
+       "付費／其他方案",
+       "DragonPass、Priority Pass；LoungeKey 不適用。"
+      ],
+      [
+       "另購入場券",
+       "可洽客服或館內櫃檯，持登機證並視空位。Flex 須距預定登機至少6小時提出退款；Basic／Light／Classic 無退款。"
       ]
-     ]
+     ],
+     "note": "僅本站出發，最長4小時；合作航司、信用卡及付費方案權益依各自規則，不能疊加推定。"
     },
     {
      "code": "GIG",
@@ -60259,7 +60425,9 @@ const loungeGuide = {
      "guest": "依下列資格",
      "links": [
       440,
-      982
+      982,
+      1508,
+      1509
      ],
      "rules": [
       [
@@ -60283,12 +60451,18 @@ const loungeGuide = {
        "搭 Avianca 或 GOL，8次共用本人及同行額度"
       ],
       [
-       "付費／方案",
-       "DragonPass；Priority Pass；LoungeKey（限國內）"
+       "付費／其他方案",
+       "DragonPass、Priority Pass、LoungeKey。"
+      ],
+      [
+       "另購入場券",
+       "可洽客服或館內櫃檯，持登機證並視空位。Flex 須距預定登機至少6小時提出退款；Basic／Light／Classic 無退款。"
       ]
-     ]
+     ],
+     "note": "僅本站出發，最長4小時；合作航司、信用卡及付費方案權益依各自規則，不能疊加推定。"
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "AD": {
    "guide": 441,
@@ -61220,11 +61394,32 @@ const loungeGuide = {
      "name": "Dream Lounge",
      "kind": "自營",
      "access": "盧安達航空商務艙或符合資格的 DreamMiles 菁英會員。其他旅客可至館內櫃檯詢問付費入場，視空位供應。",
-     "guest": "Diamond 本人加 1 位同行；Gold 本人。Emerald／Silver 可用哩程兌換，依當班資格。",
+     "guest": "Diamond 本人＋1位，Gold 本人；Emerald／Silver 可用哩程兌換。",
      "links": [
       449,
       1038,
-      1039
+      1039,
+      1510,
+      1511,
+      1512
+     ],
+     "rules": [
+      [
+       "Diamond",
+       "會員本人及1位免費入場。額外賓客可用哩程兌換。"
+      ],
+      [
+       "Gold",
+       "本人免費，賓客可用哩程兌換。"
+      ],
+      [
+       "Emerald／Silver",
+       "限吉佳利 Dream Lounge，依哩程兌換。"
+      ],
+      [
+       "Gold／Diamond 追加賓客",
+       "吉佳利館4小時內4,000哩；超過4小時6,000哩。"
+      ]
      ]
     },
     {
@@ -61239,7 +61434,8 @@ const loungeGuide = {
       718,
       719,
       1040,
-      1041
+      1041,
+      1513
      ],
      "rules": [
       [
@@ -61264,7 +61460,8 @@ const loungeGuide = {
       241,
       718,
       1040,
-      1041
+      1041,
+      1513
      ],
      "rules": [
       [
@@ -61278,7 +61475,8 @@ const loungeGuide = {
      ],
      "note": "同行者逐人計費，入場券不可轉讓或退費。"
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   },
   "HO": {
    "guide": 512,
@@ -63070,15 +63268,14 @@ const loungeGuide = {
      "name": "Primeclass Business Lounge",
      "kind": "合約",
      "area": "安檢後 · 轉機中心旁，往 C 登機門方向 · 05:00–23:00",
-     "access": "持當日 airBaltic 機票並搭乘該公司自營航班的商務艙旅客或 airBaltic Club VIP 會員。每次最多 3 小時。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
      "links": [
       608,
       609,
       610,
       611,
-      608,
-      610
+      1500
      ],
      "note": "憑 VIP 會員身分入場，須同時出示有效登機證與 VIP 卡。"
     },
@@ -63087,11 +63284,12 @@ const loungeGuide = {
      "name": "Aalborg Airport Lounge",
      "kind": "合約",
      "area": "機場單一航廈",
-     "access": "持當日 airBaltic 機票並搭乘該公司自營航班的商務艙旅客或 airBaltic Club VIP 會員。每次最多 3 小時。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
      "links": [
       608,
-      608
+      609,
+      1500
      ]
     },
     {
@@ -63099,11 +63297,12 @@ const loungeGuide = {
      "name": "Pearl Lounge",
      "kind": "合約",
      "area": "主航廈出發區，依 airBaltic 邀請指引前往",
-     "access": "持當日 airBaltic 機票並搭乘該公司自營航班的商務艙旅客或 airBaltic Club VIP 會員。每次最多 3 小時。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
      "links": [
       608,
-      608
+      609,
+      1500
      ],
      "note": "限當日合格自營航班。國際線 Aspire Lounge 的信用卡權益另計。"
     },
@@ -63112,14 +63311,1047 @@ const loungeGuide = {
      "name": "Costa Blanca VIP Lounge",
      "kind": "合約",
      "area": "登機區 1 樓",
-     "access": "持當日 airBaltic 機票並搭乘該公司自營航班的商務艙旅客或 airBaltic Club VIP 會員。每次最多 3 小時。",
-     "guest": "免費攜伴名額請洽當班航空公司。",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
      "links": [
       608,
-      608
+      609,
+      1500
      ]
+    },
+    {
+     "code": "ATH",
+     "name": "Goldair Handling CIP Lounge",
+     "area": "主航廈 · 依當班登機區",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "GYD",
+     "name": "Business Class Lounge",
+     "area": "T1",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "BCN",
+     "name": "Canudas VIP Lounge",
+     "area": "T2",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "BUS",
+     "name": "Primeclass Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "BEG",
+     "name": "Dufry Lounge",
+     "area": "T2",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "BER",
+     "name": "Tempelhof Lounge",
+     "area": "T1",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "BIO",
+     "name": "Bilbao VIP Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "BLL",
+     "name": "King Amlet Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "OTP",
+     "name": "Dacia Business Lounge",
+     "area": "國際出發管制區2樓，3號門上方",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "BUD",
+     "name": "Platinum Lounge",
+     "area": "T2A",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "BOJ",
+     "name": "Business Lounge",
+     "area": "T2",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "CTA",
+     "name": "VIP Lounge SAC",
+     "area": "單一航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "DBV",
+     "name": "Adriatic Lounge",
+     "area": "申根區3樓",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "DUS",
+     "name": "Rhein Lounge",
+     "area": "B區",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "FAO",
+     "name": "ANA Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "GVA",
+     "name": "marhaba Jura Lounge",
+     "area": "主航廈 · 申根區",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "LPA",
+     "name": "Galdós VIP Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "非館方營業時間依 airBaltic 公告提供代用券，非另一座貴賓室。"
+    },
+    {
+     "code": "HAM",
+     "name": "Hamburg Airport Lounge",
+     "area": "T2",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "HEL",
+     "name": "Aspire Lounge HEL",
+     "area": "T2（依當班登機區）",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "HER",
+     "name": "Skyserv Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "HRG",
+     "name": "Pearl Lounge",
+     "area": "T2 · 報到後往證照查驗處，查驗前左側",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "IST",
+     "name": "iGA Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "KRK",
+     "name": "Krakow Airport Business Lounge",
+     "area": "安檢後夾層+1，2號門對面",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "LIS",
+     "name": "ANA Lounge",
+     "area": "T1",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "LJU",
+     "name": "Business Lounge Airport Ljubljana",
+     "area": "A航廈申根區",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "LGW",
+     "name": "No1 Lounge",
+     "area": "南航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "AGP",
+     "name": "VIP Lounge",
+     "area": "T3",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "MLA",
+     "name": "La Valette Club Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "RAK",
+     "name": "Royal Air Maroc Oasis Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "MXP",
+     "name": "Monteverdi Lounge",
+     "area": "T1 · A區申根出發",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "NAP",
+     "name": "Pearl Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "NCE",
+     "name": "The Library VIP Lounge",
+     "area": "T1",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "OSL",
+     "name": "SSP Lounge",
+     "area": "主航廈，依當班邀請",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "CDG",
+     "name": "Extime Lounge",
+     "area": "T2B/D",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "PSA",
+     "name": "Galilei VIP Lounge",
+     "area": "1樓",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "OPO",
+     "name": "ANA Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "PRG",
+     "name": "Erste Premier Lounge",
+     "area": "T2",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "PRN",
+     "name": "17/02 Lounge",
+     "area": "T1 · 證照查驗及免稅店後出發區",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "KEF",
+     "name": "Saga Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "RHO",
+     "name": "Goldair Handling Lounge",
+     "area": "2樓，12號門對面",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "FCO",
+     "name": "Prima Vista Domus Lounge",
+     "area": "T1",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "RZE",
+     "name": "Salon Business Lounge",
+     "area": "安檢後申根區4號門附近",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "SZG",
+     "name": "Salzburg Airport Business Lounge",
+     "area": "單一航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "SSH",
+     "name": "Pearl Lounge",
+     "area": "T1",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "SKP",
+     "name": "Primeclass Lounge",
+     "area": "出發層安檢及證照查驗後，203–204號門間",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "SOF",
+     "name": "Primeclass Business Lounge",
+     "area": "T2",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "SPU",
+     "name": "Business Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "SVG",
+     "name": "North Sea Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "STR",
+     "name": "Airport Lounge",
+     "area": "T3",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "TBS",
+     "name": "Primeclass CIP Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "TLV",
+     "name": "Aspire Lounge",
+     "area": "T3",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "TFS",
+     "name": "Montaña Roja VIP Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "SKG",
+     "name": "Business Aegean Lounge",
+     "area": "T2",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "TIA",
+     "name": "Scanderbeg VIP Lounge",
+     "area": "出發區地面層，3號門前",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "TIV",
+     "name": "Business Lounge",
+     "area": "T1",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "TRN",
+     "name": "Piemonte Lounge",
+     "area": "出發區 · 依邀請",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "VLC",
+     "name": "Joan Olivert VIP Lounge",
+     "area": "T1",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "VCE",
+     "name": "Marco Polo Club",
+     "area": "單一航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "VRN",
+     "name": "Catullo Lounge by Aspire",
+     "area": "安檢後出發地面層B登機門區",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "VIE",
+     "name": "Vienna Lounge",
+     "area": "T1 · C區附近",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "VNO",
+     "name": "Aspire Lounge",
+     "area": "管制區3樓",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "EVN",
+     "name": "Converse Bank Business Lounge",
+     "area": "主航廈",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "ZRH",
+     "name": "marhaba Lounge",
+     "area": "T2",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "CPH",
+     "name": "Danske Bank Aviator Business Lounge",
+     "area": "安檢後 A、B區之間，O’Learys 樓上",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500,
+      1501
+     ],
+     "note": "與暫時關閉的 Carlsberg Aviator Lounge 為不同館。"
+    },
+    {
+     "code": "DUB",
+     "name": "The Phoenix Lounge",
+     "area": "T1 · 快速安檢後夾層或安檢通道之間入口 · 04:00–21:00",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500,
+      395
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "FRA",
+     "name": "Lufthansa Business Lounges（A13／A West／Panorama）",
+     "area": "T1 · A區",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500,
+      1503
+     ],
+     "note": "airBaltic 名錄列三個商務分館，具體館別、可達動線依當班分配，非三館通行證。"
+    },
+    {
+     "code": "MAD",
+     "name": "Plaza Mayor／Retiro Lounge（指定館）",
+     "area": "T4 · 出發區，官網列1樓05:00–22:00及2樓05:00–00:00",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "官網合併列名及時段，依當班可達館及邀請，非兩館任選。"
+    },
+    {
+     "code": "MUC",
+     "name": "Lufthansa Lounge（指定分館）",
+     "area": "T2 · 依當班邀請",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500
+     ],
+     "note": "官網未分配具體商務分館；依報到指示。"
+    },
+    {
+     "code": "TLL",
+     "name": "Airport Lounge（原 LHV Lounge）",
+     "area": "旅客航廈2樓",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500,
+      1505
+     ],
+     "note": "機場現行官網稱 Airport Lounge，明列 airBaltic 合資格旅客。"
+    },
+    {
+     "code": "ARN",
+     "name": "Pearl Lounge · T2",
+     "area": "T2",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500,
+      1506
+     ],
+     "note": "請依當班報到指引；館方時段依營運安排。"
+    },
+    {
+     "code": "ARN",
+     "name": "Pearl Lounge · T5",
+     "area": "T5 · C37附近",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500,
+      1507
+     ],
+     "note": "airBaltic 官網另外列 T5 可用；跨航廈須符合安檢後轉乘動線，非必然可達。"
+    },
+    {
+     "code": "PMI",
+     "name": "Valldemossa VIP Lounge",
+     "area": "主航廈 · 依當班邀請",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500,
+      1422,
+      1504
+     ],
+     "note": "airBaltic 同時列 Formentor，Aena 現行售票名錄未列該館，勿假定兩館任選。"
+    },
+    {
+     "code": "WAW",
+     "name": "Preludium Lounge",
+     "area": "申根區 · 34–35號門附近",
+     "kind": "合約",
+     "access": "限持當日 airBaltic 機票、搭乘 airBaltic 實際執飛航班的合格商務艙旅客或 airBaltic Club VIP 會員；最多3小時。",
+     "guest": "VIP 會員可帶1位賓客及12歲（含）以下兒童；依當站容量及規定。僅憑商務艙票種不等於有相同攜伴權。",
+     "links": [
+      608,
+      609,
+      1500,
+      1359
+     ],
+     "note": "airBaltic 同時仍列 Fantazja，請依當班邀請，勿認為兩館必然可用。"
     }
-   ]
+   ],
+   "reviewed": "2027-01-02"
   }
  },
  "advisories": {
@@ -63616,16 +64848,118 @@ const loungeGuide = {
   "BT": {
    "AMS": {
     "title": "暫停提供貴賓室",
-    "text": "airBaltic 現行商務貴賓室名單將 AMS 列為暫停提供。一般當日 BT 票且實際執飛商務艙／VIP 會員最多3小時入場的通則，此站暫不適用。",
+    "text": "airBaltic 現行指定館名錄列本站暫停提供，商務艙／VIP一般權益暫不適用。",
     "links": [
      608
     ]
    },
    "AYT": {
-    "title": "未提供貴賓室",
-    "text": "airBaltic 現行商務貴賓室名單將 AYT 列為未提供。BT 商務艙或VIP會籍並不保證本站有貴賓室。",
+    "title": "航空特定館服務未提供",
+    "text": "airBaltic 官網列本站未提供或未有合作業者；不代表機場其他自費館不存在。",
     "links": [
      608
+    ]
+   },
+   "LCA": {
+    "title": "暫停提供貴賓室",
+    "text": "airBaltic 現行指定館名錄列本站暫停提供，商務艙／VIP一般權益暫不適用。",
+    "links": [
+     608
+    ]
+   },
+   "CFU": {
+    "title": "航空特定館服務未提供",
+    "text": "airBaltic 官網列本站未提供或未有合作業者；不代表機場其他自費館不存在。",
+    "links": [
+     608
+    ]
+   },
+   "DXB": {
+    "title": "航空特定館服務未提供",
+    "text": "airBaltic 官網列本站未提供或未有合作業者；不代表機場其他自費館不存在。",
+    "links": [
+     608
+    ]
+   },
+   "KTT": {
+    "title": "航空特定館服務未提供",
+    "text": "airBaltic 官網列本站未提供或未有合作業者；不代表機場其他自費館不存在。",
+    "links": [
+     608
+    ]
+   },
+   "PLQ": {
+    "title": "航空特定館服務未提供",
+    "text": "airBaltic 官網列本站未提供或未有合作業者；不代表機場其他自費館不存在。",
+    "links": [
+     608
+    ]
+   },
+   "RJK": {
+    "title": "航空特定館服務未提供",
+    "text": "airBaltic 官網列本站未提供或未有合作業者；不代表機場其他自費館不存在。",
+    "links": [
+     608
+    ]
+   },
+   "TMP": {
+    "title": "航空特定館服務未提供",
+    "text": "airBaltic 官網列本站未提供或未有合作業者；不代表機場其他自費館不存在。",
+    "links": [
+     608
+    ]
+   },
+   "TRD": {
+    "title": "航空特定館服務未提供",
+    "text": "airBaltic 官網列本站未提供或未有合作業者；不代表機場其他自費館不存在。",
+    "links": [
+     608
+    ]
+   },
+   "TKU": {
+    "title": "航空特定館服務未提供",
+    "text": "airBaltic 官網列本站未提供或未有合作業者；不代表機場其他自費館不存在。",
+    "links": [
+     608
+    ]
+   },
+   "KAO": {
+    "title": "航空特定館服務未提供",
+    "text": "airBaltic 官網列本站未提供或未有合作業者；不代表機場其他自費館不存在。",
+    "links": [
+     608
+    ]
+   },
+   "BRU": {
+    "title": "The Loft 翻修期間",
+    "text": "airBaltic 明列 The Loft 自2026/1/5關閉至另行公告；布魯塞爾航空有 Pop-up Loft 及 Sunrise 等臨時館，但請依 airBaltic 當班邀請確認替代安排。",
+    "links": [
+     608,
+     1502
+    ]
+   },
+   "HAJ": {
+    "title": "依當班指定館",
+    "text": "airBaltic 名錄列有服務及 A 區，但未具名館，請依報到邀請前往。",
+    "links": [
+     608
+    ]
+   },
+   "PMI": {
+    "title": "指定館名錄差異",
+    "text": "airBaltic 同時列 Formentor 及 Valldemossa，但 Aena 現行售票名錄僅能證實 Valldemossa 等館；依當班邀請，勿自行前往其他館。",
+    "links": [
+     608,
+     1422,
+     1504
+    ]
+   },
+   "WAW": {
+    "title": "依當班指定館",
+    "text": "airBaltic 官網列 Preludium & Fantazja，Preludium 在申根區34–35號門附近；另一館仍依當班安排。",
+    "links": [
+     608,
+     1359
     ]
    }
   },

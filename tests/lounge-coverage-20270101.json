@@ -678,9 +678,16 @@
       "introOnly": false,
       "roomRecords": 4,
       "airportCount": 1,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.kenya-airways.com/en-ke/experience/at-the-airport/lounge-services/",
+        "https://www.kenya-airways.com/en-sl/experience/at-the-airport/lounge-services/",
+        "https://asante.kenya-airways.com/pages/benefit",
+        "https://asante.kenya-airways.com/pages/terms-and-conditions",
+        "https://asante.kenya-airways.com/pages/lounge"
+      ],
+      "note": "核對肯亞本地站4館、Asante Ruby/Silver折扣、內羅畢點數兌換、地區站費率與航廈衝突；外站指定館待查。"
     },
     {
       "code": "KE",
@@ -1057,9 +1064,14 @@
       "introOnly": false,
       "roomRecords": 69,
       "airportCount": 61,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=CZ&LANGUAGE=GB&PAGE=AIST&SITE=CBHZCBHZ",
+        "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?COUNTRY_SITE=INT&LANGUAGE=GB&PAGE=VLIC&SITE=CBHZCBHZ",
+        "https://www.dublinairport.com/enhance-your-journey/lounges/the-phoenix-lounge"
+      ],
+      "note": "複核海南官方海外及自營館：檳城開幕日/酒類年齡、DUB/LHR未成年、ICN時段、MAN分館、TPE等；舊名、未逐卡級及其餘站點仍待查。"
     },
     {
       "code": "AK",
@@ -1620,11 +1632,26 @@
       "country": "拉脫維亞",
       "group": "indie",
       "introOnly": false,
-      "roomRecords": 4,
-      "airportCount": 4,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "roomRecords": 77,
+      "airportCount": 76,
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.airbaltic.com/en/extra-services/business-lounge",
+        "https://www.airbaltic.com/en/airbaltic-club/airbaltic-club-levels-benefits",
+        "https://www.airbaltic.com/en/before-you-fly/ticket-types",
+        "https://public.cph.dk/en/practical/workspaces-and-lounges/danske-bank-business-lounge",
+        "https://www.brusselsairlines.com/it/en/extra-services/lounges/brussels-airport-lounges",
+        "https://www.frankfurt-airport.com/en/locations/l/lufthansa-business-lounge.html",
+        "https://www.aena.es/en/palma-de-mallorca/vip-services/vip-lounges.html",
+        "https://serviciosvip.aena.es/vip/en/aeropuertos/palma-de-mallorca",
+        "https://airport.ee/en/services/airport-lounge/",
+        "https://www.dublinairport.com/enhance-your-journey/lounges/the-phoenix-lounge",
+        "https://www.swedavia.com/arlanda/service/pearl-lounge4/",
+        "https://production.swedavia.com/arlanda/service/pearl-lounge32/",
+        "https://www.prioritypass.com/en-GB/lounges/poland/warsaw-chopin/waw3-preludium-lounge"
+      ],
+      "note": "展開官方完整機場名錄；合格BT當日自營班與VIP＋1及12歲以下兒童、3h。逐列比對；AMS/LCA暫停，AYT等未提供，BRU整修、HAJ未具名，PMI/WAW部分舊館待定；其他各館細節待持續核實。"
     },
     {
       "code": "DE",
@@ -1795,9 +1822,13 @@
       "introOnly": false,
       "roomRecords": 4,
       "airportCount": 2,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.voegol.com.br/en/web/guest/servicos-gol/lounge-gol-smiles",
+        "https://www.voegol.com.br/en/servicos-gol/cartao-de-credito-gol-smiles"
+      ],
+      "note": "四座自營館時段、僅出發4h、Diamante/Magno、合格票種、信用卡網路及Flex退款。合作航司各站具體條件仍待核。"
     },
     {
       "code": "AD",
@@ -1879,9 +1910,16 @@
       "introOnly": false,
       "roomRecords": 3,
       "airportCount": 2,
-      "status": "pending",
-      "checked": null,
-      "sources": []
+      "status": "partial",
+      "checked": "2027-01-02",
+      "sources": [
+        "https://www.rwandair.com/nl-en/help-center/dreammiles/what-are-the-dreammiles-membership-tiers-and-their-benefits",
+        "https://www.rwandair.com/us-en/loyalty-program/dream-miles/gold",
+        "https://www.rwandair.com/tr-en/loyalty-program/dream-miles/diamond",
+        "https://www.kenya-airways.com/en-ke/experience/at-the-airport/lounge-services/",
+        "https://www.kenya-airways.com/en-sl/experience/at-the-airport/lounge-services/"
+      ],
+      "note": "吉佳利Gold本人、Diamond＋1、里程兌換加賓客；內羅畢合作館付費與免費分開。其他外站具名及精確免費條件待核。"
     },
     {
       "code": "LM",

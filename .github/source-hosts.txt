@@ -2,6 +2,7 @@ activity.ceair.com
 aerolineas.com.ar
 aeropuertolasamericas.com
 agencias.iberia.com
+airport.ee
 airport.mastercard.com
 airports.hawaii.gov
 annualreport.cma.or.ke
@@ -182,6 +183,8 @@ press.brusselsairlines.com
 press.jal.co.jp
 pressoffice.lot.com
 pro.delta.com
+production.swedavia.com
+public.cph.dk
 publish-p133109-e1368204.adobeaemcloud.com
 rb.lsrbs.net
 rescms.xiamenair.cn
